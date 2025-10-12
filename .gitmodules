@@ -1,0 +1,3 @@
+[submodule "modal-inference"]
+	path = modal-inference
+	url = https://github.com/sciencialab/modal-inference.git
