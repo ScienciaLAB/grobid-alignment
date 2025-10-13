@@ -15,4 +15,11 @@ cd grobid-alignment
 git submodule update --init --recursive
 ```
 
+## Models 
 
+We plan to focus on these models
+
+- QWEN 2.5 VL
+- MinerU
+- Docling granite 285M
+- dot.ocr
