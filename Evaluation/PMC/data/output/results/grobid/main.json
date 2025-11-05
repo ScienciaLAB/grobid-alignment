@@ -1,0 +1,2224 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Media coverage of COVID-19 and its relationship with climate change indices: A dynamic connectedness analysis of four pandemic waves",
+    "authors": [
+      "Onur Polat",
+      "Rim Khoury",
+      "Muneer Alshater",
+      "Seong-Min Yoon"
+    ],
+    "doi": "10.1016/j.jclimf.2023.100010",
+    "hash": "D6E22C7E30338B0D30814406A7670019",
+    "publication_date": "2023-03",
+    "publication_year": 2023,
+    "publisher": "Elsevier BV",
+    "journal": "Journal of Climate Finance",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "This study explores the impact of the COVID-19 media coverage index (MCI) on the return and volatility connectedness of five MSCI Climate Changes Indices (the USA, Emerging Markets (EMU), Japan, Europe, and the Asia Pacific). The sample period was from 11 March 2020-19 January 2022, divided into sub-samples based on four waves of the COVID-19 pandemic. Thus, we use the time-varying parameter vector autoregression (TVP-VAR) model besides the frequency-dependent connectedness network approach. The key findings are as follows.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "First, the results demonstrate that the MCI is a net receiver of shocks in all waves, and the highest level of connectedness occurs in the first wave. The findings concerning volatility are similar, with the majority of MSCI Climate Change Indices being net transmitters, potentially indicating the severity of the pandemic. Second, estimating the short-, medium-, and long-term return network connectedness indicates the dominance of strongterm connectedness suggesting the spread of shocks within a week. Our results are robust by replacing MCI with Panic Index (PI). These results have implications for investors and policymakers.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 2,
+        "text": "Recently, there has been increasing interest in global warming and climate change, which has led to the emergence of sustainable stock indices and the concept of Socially Responsible Investments (SRI). Investors have started to consider low-carbon assets (Monasterolo & De Angelis, 2020) and Environmental, Social, and Governance (ESG) (Clementino and Perkins, 2021) as appealing investment opportunities, attracting an increasing number of investors (Cortez et al., 2009). Several indices dedicated to socially responsible investment have been created, such as the Dow Jones Sustainability Index (DJSI), KLD Analytics, the FTSE4Good Index, and Morgan Stanley Capital International (MSCI). From the MSCI series, we are interested in the index related to climate change (MSCI Climate Change). This index was launched in June 2020 and includes companies that are part of the low-carbon economy.",
+        "coords": [],
+        "refs": [
+          {
+            "type": "bibr",
+            "target": "#b16",
+            "text": "(Cortez et al., 2009)",
+            "offset_start": 451,
+            "offset_end": 472
+          }
+        ]
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_c68d504b",
+      "text": "The novel coronavirus health crisis has significantly influenced the returns and volatility of financial markets (Cheng et al., 2022), creating an unprecedented situation in several countries due to the failure of government policies in managing the repercussions of the crisis (Alshater et al., 2021). This has caused panic among individual and institutional investors, influencing their buying and selling decisions (Aggarwal et al., 2021;Atri et al., 2021;Padungsaksawasdi & Treepongkaruna, 2021). To monitor the impact of the pandemic on the returns and volatility of financial markets, researchers have developed specific COVID-19 news-related indices, such as the media coverage index (MCI), to identify relevant news, especially during a crisis (García, 2013).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(Cheng et al., 2022)",
+          "offset_start": 113,
+          "offset_end": 133
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(Alshater et al., 2021)",
+          "offset_start": 278,
+          "offset_end": 301
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(Aggarwal et al., 2021;",
+          "offset_start": 418,
+          "offset_end": 441
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "Atri et al., 2021;",
+          "offset_start": 441,
+          "offset_end": 459
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "Padungsaksawasdi & Treepongkaruna, 2021)",
+          "offset_start": 459,
+          "offset_end": 499
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(García, 2013)",
+          "offset_start": 752,
+          "offset_end": 766
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_8d4f51e8",
+      "text": "With the increasing interest in climate change, a greater understanding of the performance of these indices is important. The pandemic has presented a unique opportunity to study the impact of market sentiment, as proxied by the media coverage index (MCI), on the returns and volatility of climate change indices.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_c78c1058",
+      "text": "Since the outbreak of the COVID-19 pandemic, literature has focused on the pandemic's impact on financial contagion and equity returns and volatilities (Adekoya & Oliyide, 2021;Akhtaruzzaman et al., 2021;Gubareva, 2021). Many researchers have employed COVID-19 news-related indices for various objectives. For example, Gubareva and Umar (2020) studied the impact and interdependence of the Media Coverage Index (MCI) on the volatility and returns of 11 bond indices using the wavelet approach. Akhtaruzzaman et al. (2022) and Umar & Gubareva (2021b) studied the influence of the MCI on Environmental, Social, and Governance (ESG) indices and found a significant role of the MCI in the volatility of the studied ESG indices. Umar and Gubareva (2021a) studied the influence of the MCI on the volatility of Islamic equity indices and found coherence between the MCI and Islamic stock movements. Furthermore, Umar et al. (2021c) studied the dynamics of selected cryptocurrencies with the MCI, along with additional studies about the role of the MCI on commodity markets, short stocks, and other aspects. Bolton et al. (2020) found that the health crisis caused by the COVID-19 virus and climate change have common elements and argue that the crisis has highlighted interest in sustainability. Moreover, the COVID-19 pandemic offers a great opportunity for businesses to shift towards more genuine and authentic Corporate Social Responsibility (CSR) and contribute to addressing urgent global social and environmental challenges (He and Harris, 2020).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(Adekoya & Oliyide, 2021;",
+          "offset_start": 152,
+          "offset_end": 177
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "Akhtaruzzaman et al., 2021;",
+          "offset_start": 177,
+          "offset_end": 204
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "Gubareva, 2021)",
+          "offset_start": 204,
+          "offset_end": 219
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "Gubareva and Umar (2020)",
+          "offset_start": 319,
+          "offset_end": 343
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "Akhtaruzzaman et al. (2022)",
+          "offset_start": 494,
+          "offset_end": 521
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "Umar & Gubareva (2021b)",
+          "offset_start": 526,
+          "offset_end": 549
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "Umar and Gubareva (2021a)",
+          "offset_start": 724,
+          "offset_end": 749
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "Umar et al. (2021c)",
+          "offset_start": 905,
+          "offset_end": 924
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "Bolton et al. (2020)",
+          "offset_start": 1100,
+          "offset_end": 1120
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "(He and Harris, 2020)",
+          "offset_start": 1524,
+          "offset_end": 1545
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_d8f78f10",
+      "text": "However, the current literature lacks research on the interconnection between climate change indices on one side and the impact of the media coverage index on their performance. Akhtaruzzaman et al. (2022) have shown that there is a dynamic connection between the COVID-19 media coverage index (MCI) and ESG leader indices. However, it is unclear how precisely this connection functions or how significant its impact will be. MSCI has published articles on how COVID-19 will affect carbon emissions and how to combat global warming,foot_0 suggesting a possible spillover effect between COVID-19 coverage and MSCI climate change indices due to the pandemic's impact on global markets and investor sentiment. News related to the pandemic has been shown to cause panic, stress, and uncertainty, leading to extreme spillover effects in financial assets. Furthermore, there is an increasing emphasis on climate transition indices, funds, and products in response to the threat of climate change. During the COVID-19, MSCI ESG indexes were contrasted with their parent indexes 7 and COVID-19 coverage may have an impact on investor behavior and ultimately, investments in climate change indices. Both COVID-19 and climate change have a significant impact on society and the economy, which can be attributed to three factors. The first factor is changes in public perceptions and behavior. Media coverage of COVID-19 can influence how people perceive and respond to public health issues, including those related to climate change. The pandemic has brought attention to underlying environmental and social factors that contribute to the spread of diseases, such as air pollution and global travel. This has increased demand for sustainable investments, which are tracked by MSCI climate change indices, and driven investment flows towards companies that are taking steps to address both climate change and public health risks. The second factor is the impact of COVID-19 on the performance of companies that are included in MSCI climate change indices. Due to decreased demand and supply chain disruptions, businesses in the energy and transportation sectors have been particularly hard hit by the pandemic. The performance of the MSCI climate change indices, which track the performance of businesses across various sectors, has been impacted as a result. The third channel is through changes in policy and regulation. Media coverage of COVID-19 can influence policymakers and regulators to introduce new policies or regulations to address public health and environmental challenges. This can then impact the performance of companies included in MSCI climate change indices that are taking steps to address these issues.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "Akhtaruzzaman et al. (2022)",
+          "offset_start": 178,
+          "offset_end": 205
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_b2592de7",
+      "text": "This study aims to bridge this gap by investigating the relationship between pandemic-driven market sentiment and indices representative of the low-carbon economy, with a focus on the environmental dimension of socially responsible investment. Specifically, the study explores the relationship between COVID-19 media coverage and the MSCI Climate Change Indices in five major regions during the pandemic. The study also examines the net receiver and net transmitter of return and volatility spillovers and analyzes the short-, medium-, and long-term connectedness networks in the time and frequency domains. Additionally, the study investigates the relationship among media sentiment, panic index, and short selling of the MSCI indices during the COVID-19 health crisis, providing valuable insights for investors and stakeholders. The COVID-19 pandemic has attracted scholars' attention to the behavior of various financial assets (Akhtaruzzaman, Boubaker, & Umar, 2022;Salisu, Vo, & Lawal, 2021). During times of financial or geopolitical turbulence, media coverage may significantly influence investor sentiment. This paper adds to this literature by documenting climate change indices' reactions to the pandemic, providing valuable insights for responsible investors pursuing investments in climate change indices. The findings of this study will also benefit researchers interested in understanding the impact of market sentiment on financial assets during times of crisis.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(Akhtaruzzaman, Boubaker, & Umar, 2022;",
+          "offset_start": 931,
+          "offset_end": 970
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "Salisu, Vo, & Lawal, 2021)",
+          "offset_start": 970,
+          "offset_end": 996
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_c789f8ec",
+      "text": "This study makes several contributions to the literature. First, it contributes to the literature on the COVID-19 health crisis by investigating the role of MCI in the returns and volatilities of equity markets. This helps to understand the stock market's reaction to the pandemic. Second, the paper fills an existing gap related to the dynamic interdependence between MCI and MSCI Climate Change indices, which is an important topic given the strong interest in climate indices. Third, it disentangles the net receiver and net transmitter of return and volatility spillovers during the current pandemic, providing insights to policymakers, portfolio managers, and investors to diversify their portfolios. Fourth, it augments the time-varying parameter vector autoregressive (TVP-VAR) connectedness methodology with the frequency-dependent connectedness networks approach of Ellington and Barunik (2020) to examine the short-, medium-, and long-term connectedness networks at diverse time scales, which has been rarely examined.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "Ellington and Barunik (2020)",
+          "offset_start": 875,
+          "offset_end": 903
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_66f0f520",
+      "text": "Understanding the frequency linkages among financial agents is vital as they behave differently in their investment perceptions (Barunik and Křehlík, 2018). To estimate the connectedness between assets in different frequency horizons, such as short, medium, and long-term, the frequency connectedness (BK) approach was developed by Barunik and Křehlík (2018). Recent studies have focused on measuring frequency linkages among various assets, including Ferrer et al. (2018), Kang et al. (2019), Polat (2019), Naeem et al. (2020), Fousekis and Tzaferi (2021), and Jiang and Chen (2022). However, in our study, we use a novel methodology to analyze frequency-based connectedness. We employ the approach of Ellington and Barunik (2020), which uses a locally stationary TVP VAR model and Quasi-Bayesian Local Likelihood (QBLL) methods to construct frequency-dependent connectedness networks. This approach allows for the estimation of time-varying and locally stationary connectedness networks, accurate and reliable estimation of the model parameters, and construction of frequency-dependent connectedness networks. Our study estimates the transitory and permanent linkages between the returns and volatilities in the four COVID-19 waves, focusing on frequency-dependent returns and volatilities transmissions among the indices. The Bayesian framework of this approach allows us to incorporate prior shrinkage and estimate uncertainty from the network's posterior distribution. This is the methodology's main difference from conventional approaches that provide only point estimates by bootstrapping confidence intervals. Moreover, this approach does not suffer from dimensionality and inference issues. Our study supplements the work of Akhtaruzzaman et al., (2021) and Umar and Gubareva (2021b), who examine the impact of MCI on ESG indices, and Haroon and Rizvi (2020) and Cepoi (2020), who examine the effect of media on the market and industry level, respectively.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(Barunik and Křehlík, 2018)",
+          "offset_start": 128,
+          "offset_end": 155
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "Barunik and Křehlík (2018)",
+          "offset_start": 332,
+          "offset_end": 358
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "Ferrer et al. (2018)",
+          "offset_start": 452,
+          "offset_end": 472
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "Kang et",
+          "offset_start": 474,
+          "offset_end": 481
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "Jiang and Chen (2022)",
+          "offset_start": 562,
+          "offset_end": 583
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "Ellington and Barunik (2020)",
+          "offset_start": 703,
+          "offset_end": 731
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "Akhtaruzzaman et al., (2021)",
+          "offset_start": 1734,
+          "offset_end": 1762
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "Umar and Gubareva (2021b)",
+          "offset_start": 1767,
+          "offset_end": 1792
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "Haroon and Rizvi (2020)",
+          "offset_start": 1844,
+          "offset_end": 1867
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "Cepoi (2020)",
+          "offset_start": 1872,
+          "offset_end": 1884
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_5e21ae87",
+      "text": "This study presents several interesting findings. First, the study shows that there is a higher dynamic return connectedness than volatility connectedness, with medium to high spillover between various MSCI Climate Change Indices and the MCI. This suggests that the returns of the markets are more related than the volatility of the markets. Second, the study finds that the highest average total connectedness indices among both return and volatility series were observed in the first pandemic wave, indicating that the markets reacted more strongly during the first wave of the pandemic than in the following waves. This is consistent with previous studies (Umar et al., 2022b). Third, the study reveals that the MCI is a net receiver of shocks for return spillovers in all waves, contrary to the expectation that information transmission is from the MCI to the MSCI Climate Change Index. However, the MCI is a net transmitter of volatility shock in the second and fourth waves, indicating that the relationship between the indices is more complex than previously thought, and the MCI may be influenced by other factors in addition to the MSCI Climate Change Indices. Fourth, the study distinguishes the different behaviors of the indices in the COVID-19 waves and shows how the market reacted differently during the different waves of the pandemic and how the behavior of the indices changed during this period. Fifth, the study suggests potential contagion effects in financial markets due to the high connectedness between returns and volatility of financial markets, consistent with previous studies (So et al., 2020;Bouri et al., 2021;Benlagha and El Omari, 2022). Thus, our results support the expectation that investors pursue sustainable investments as a hedging strategy. Finally, the study shows that geographical proximity plays a role in measuring the connectedness of climate change indices, and the findings support geographical market segmentation. This suggests that the relationship between the indices varies depending on the region and that the market behavior in different regions is not the same. This finding is unsurprising and signifies that geographical proximity plays a role in measuring the connectedness of climate change indices.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "(Umar et al., 2022b)",
+          "offset_start": 659,
+          "offset_end": 679
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(So et al., 2020;",
+          "offset_start": 1606,
+          "offset_end": 1623
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "Bouri et al., 2021;",
+          "offset_start": 1623,
+          "offset_end": 1642
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "Benlagha and El Omari, 2022)",
+          "offset_start": 1642,
+          "offset_end": 1670
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_8fe1d762",
+      "text": "The frequency-dependent network structure revealed several interesting findings. Firstly, short-term (transitory) return linkages were found to be larger relative to medium and long-term (persistent) interdependencies only during the first wave, while links in the medium term appeared to be stronger for all other waves. This is consistent with the idea that the relationship between indices is more disrupted in shorter horizons. This finding demonstrates that shorter horizons dominate both return and volatility spillovers and is in line with previous studies (Polat, 2021;Alshater et al., 2022;Umar et al., 2022b;Umar et al., 2022c). Secondly, the short-term total connectedness index (TCI) peaked on 30 June 2020 (43.39 %) during the first wave, while the TCIs for the medium and permanent connections peaked respectively on 10 December 2021 (32.27 %) and 13 November 2020 (26.91 %) during the third wave. Thirdly, the results suggest that Europe and the EMU transmit the largest spillovers using short-term network connectedness topologies for both returns and volatilities, while the MCI propagates the lowest total spillovers. Fourthly, Europe and the EMU exhibit close association for returns and volatilities in every period, indicating that investment horizons can be a source of risk.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(Polat, 2021;",
+          "offset_start": 564,
+          "offset_end": 577
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "Alshater et al., 2022;",
+          "offset_start": 577,
+          "offset_end": 599
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "Umar et al., 2022b;",
+          "offset_start": 599,
+          "offset_end": 618
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "Umar et al., 2022c)",
+          "offset_start": 618,
+          "offset_end": 637
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_36e70fcf",
+      "text": "The remainder of this paper is organized as follows. Section 2 presents the data. Section 3 explains the methodology used in this study. Section 4 provides the empirical results, and Section 5 concludes the paper.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_71258ed6",
+      "text": "Our dataset consists of daily prices of five MSCI Climate Change Indices (USA, EMU, Japan, Europe, and the Asia Pacific) collected from Refinitiv. We use the RavenPack Coronavirus MCI to measure media coverage of the pandemic and the Panic Index (PI) to measure panic and hysteria led by the pandemic as a robustness test. 8 The returns are calculated as the first difference of the logarithmic price, whereas volatility is estimated using 10-day rolling historical volatility. The historical volatility is calculated as the annualized standard deviation of log returns of closing prices in a 10-day rolling window. The 10-day rolling historical volatility, which was extensively used by researchers, analysts, and traders in determining portfolio strategies, is used for two reasons. First, it is a measure of past performance and a statistical measure of the dispersion of returns. Second, it allows for a more longterm interpretation of risk (Umar et al., 2022a).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Umar et al., 2022a)",
+          "offset_start": 945,
+          "offset_end": 965
+        }
+      ],
+      "head_section": "Data"
+    },
+    {
+      "id": "p_4971307d",
+      "text": "The sample period was from 11 March 2020foot_3 to 19 January 2022, starting from when the coronavirus began affecting countries before being officially declared a global pandemic by the WHO. Following (Iftimie et al., 2021), this period was divided into four waves to track the pandemic evolutionfoot_4 : The first wave (11 March 2020-30 June 2020), the second wave (1 July 2020-15 October 2020), the third wave (1 November 2020-31 March 2021), and the fourth wave (1 December 2021-19 January 2022). Table 1 presents the descriptive statistics for the entire sample period.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "(Iftimie et al., 2021)",
+          "offset_start": 201,
+          "offset_end": 223
+        }
+      ],
+      "head_section": "Data"
+    },
+    {
+      "id": "p_bc9ca4dc",
+      "text": "Notably, the USA MSCI Climate Change Index has the highest mean (2384.20) among MSCI indices, whereas Europe has the lowest mean value of 1285.37 over the study period. The average value of MCI is 69.97, indicating that 70% of news is related to the pandemic. All the MSCI Climate Change Indices and the MCI have negative skewness values, indicating a fatter tail on the left side of their distribution. Kurtosis statistics propose the leptokurtic nature of asset returns. Excess Jarque-Bera (JB) values indicate that the series are non-normally distributed. Fig. 1 displays the dynamics of MSCI Climate Change Indices and the MCI from 11 March 2020-19 January 2022.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Data"
+    },
+    {
+      "id": "p_0513eeb9",
+      "text": "All MSCI Climate Change Indices surged from the second half of March 2020, following a common trend. The MSCI indices peaked in late 2021 (EMU in November 2021, and Japan in September 2021) or early 2022 (Europe and the USA in January 2022, and the Asia Pacific in February 2022). The MCI skyrocketed following the official announcement of COVID-19 as a pandemic, reaching its peak on 4 April 2020 (82.95).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Data"
+    },
+    {
+      "id": "p_f2988cb2",
+      "text": "We apply two methodologies to measure both the time and frequency-based connectedness using the time-varying parameter vector autoregressive (TVP-VAR) model (Antonakakis et al., 2020) and the frequency approach (Ellington and Barunik, 2020).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(Antonakakis et al., 2020)",
+          "offset_start": 157,
+          "offset_end": 183
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(Ellington and Barunik, 2020)",
+          "offset_start": 211,
+          "offset_end": 240
+        }
+      ],
+      "head_section": "Methodology"
+    },
+    {
+      "id": "p_d2fd2581",
+      "text": "Both methodologies have several advantages over other methods used in previous literature, particularly wavelet-based methods. One major advantage is that these approaches can handle time-varying volatility in the data, which is a common feature of many economic and financial time series. Second, they can capture the dynamic interactions between different variables in the data, rather than just focusing on individual time series. Third, they can provide more accurate and reliable predictions of future trends and patterns in the data, as they are able to account for the non-linear and non-stationary nature of many time series. Moreover, the second model's advantage is that it allows us to uncover spillovers while accounting for the investment horizons of market participants that often vary across frequencies. Such an analysis allows for a more comprehensive and detailed exploration of the frequency components of the data. This is especially useful for economic and financial applications, where the data is often characterized by high volatility and non-stationary behavior. It is also useful and informative as it allows traders, investors, risk managers, and arbitragers to adjust their portfolios and risk management strategies according to their investment horizons.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methodology"
+    },
+    {
+      "id": "p_1c5df944",
+      "text": "Although several studies have examined the frequency-domain connectedness using Baruník and Křehlík (2018), only a limited number of studies have examined the frequency-based connectedness network based on the TVP-VAR model by implementing the methodology of Ellington and Barunik (2020). These two approaches have some different features, while they both compute connectedness in different frequency horizons. First, the latter employs a locally stationary TVP VAR model using Quasi-Bayesian Local Likelihood (QBLL) methods to construct frequency-dependent connectedness networks. This methodology provides a more powerful and flexible framework for exploring frequency-based connectedness that allows for the estimation of time-varying and locally stationary connectedness networks, while Baruník and Křehlík (2018) approach uses a simpler framework based on crosscorrelations between frequency bands. Additionally, the use of QBLL methods allows for a more accurate and reliable estimation of the model parameters, which can improve the overall performance of the connectedness analysis. This methodology can provide a more accurate and reliable analysis of the frequency-based connectedness in the financial markets and other complex systems.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "Baruník and Křehlík (2018)",
+          "offset_start": 80,
+          "offset_end": 106
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "Ellington and Barunik (2020)",
+          "offset_start": 259,
+          "offset_end": 287
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "Baruník and Křehlík (2018)",
+          "offset_start": 791,
+          "offset_end": 817
+        }
+      ],
+      "head_section": "Methodology"
+    },
+    {
+      "id": "p_0600a675",
+      "text": "We investigate the nexus between the MSCI Climate Change Indices and MCI using the time-varying parameter vector autoregressive (TVP-VAR) model by Antonakakis et al. (2020), which extends the originally proposed dynamic connectedness by Diebold and Yilmaz (2009); Diebold and Yilmaz (2012). Using the TVP-VAR model has three main advantages: (1) there is no loss of observations, (2) it can handle lowfrequency data, and (3) it does not depend on an arbitrary selection of the rolling window size. Specifically, we apply this methodology to analyze the pandemic's degree of influence on the returns and volatilities of the MSCI Climate Change Index, as measured by the MCI.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "Antonakakis et al. (2020)",
+          "offset_start": 147,
+          "offset_end": 172
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Diebold and Yilmaz (2009)",
+          "offset_start": 237,
+          "offset_end": 262
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "Diebold and Yilmaz (2012)",
+          "offset_start": 264,
+          "offset_end": 289
+        }
+      ],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_888594f0",
+      "text": "The TVP-VAR model is specified as follows: = + y z u u N S , (0, ), t t t t t t 1 (1) = + vec vec v v N R ( ) ( ) , (0, ), t t t t t 1",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_235d545f",
+      "text": "(2) where y t and z t 1 are × N 1 and × Np 1 dimensional vectors, respec- tively. t is × N Np dimensional time-varying coefficient matrix, while u t is × N 1 dimensional error disturbance vector with an × N N time- varying variance-covariance matrix S t . Finally, v t is × N p 1 2 dimensional error matrix, with an × N p N p 2 2 time-varying variance-covariance matrix of the error term R t .",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_002ca34b",
+      "text": "We use the Wold theorem (Eq. 3) to transform the TVP-VAR into the TVP-vector moving average (VMA) to calculate the generalized impulse response function (GIRF) and generalized forecast error variance decomposition (GFEVD) developed by Koop et al. (1996) and Pesaran and Shin (1998).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "Koop et al. (1996)",
+          "offset_start": 235,
+          "offset_end": 253
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "Pesaran and Shin (1998)",
+          "offset_start": 258,
+          "offset_end": 281
+        }
+      ],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_99092d39",
+      "text": "(3) Due to shocks to variable j, we focus on the h-step error variance in forecasting variable i.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_5a6494af",
+      "text": "where h ( )",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_0807ab17",
+      "text": ". The total connectedness index (TCI) is constructed from GEVD, as follows:",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_ecdd0940",
+      "text": "100.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_de295187",
+      "text": "Eq. ( 6) measures the 'total directional connectedness to others' (TO), or the degree to which a shock in variable i affects the other variable j.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_8d978a15",
+      "text": "Eq. ( 7) measures the 'total directional connectedness from others' (FROM), or the influence all other variables j have on variable i.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_be9011d7",
+      "text": "Finally, Eq. ( 8) measures the 'net total directional connectedness' (NET) to indicate whether a variable is a net transmitter driving the network (positive value) or a net receiver driven by the network (negative value).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Time-varying parameter vector autoregressive connectedness"
+    },
+    {
+      "id": "p_078c6ea4",
+      "text": "Given that TVP-VAR is useful to estimate the spillover effects in the time domain, it is important to determine whether the results are coincident across different frequency domains. Ellington and Barunik (2020) introduced a dynamic network form, which indicates the effects of transitory and persistent shocks from i on the future variance of j.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_5a999204",
+      "text": "This methodology employs a locally stationary TVP-VAR model by using Quasi-Bayesian Local Likelihood (QBLL) methods. The framework of the methodology embodies prior shrinkage and estimating uncertainty from the posterior distribution of the network. Additionally, this methodology is not influenced by dimensionality issues with inference. This novel structure of this approach is more advantageous than the conventional methodologies that employ only point estimates by bootstrapping for confidence intervals. All in all, this approach estimates connectedness networks in different frequency horizons.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_58f31d8a",
+      "text": "The model is defined as follows: Let's define Y ( )",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_f24b77b7",
+      "text": "t T t T T N , 1 , with = … Y Y Y ( , , ) t T t T t T N T , , 1 , , where t denotes the time index and T as the \"sharpness of the local approximation of the time series Y ( ) t T t T T N , 1 , by a stationary one\" (Ellington and Barunik, 2020). (Ellington and Barunik, 2020) structure Y ( ) t T t T T N , 1 , as follows: = + …+ + Y t T Y t T Y ( / ) ( / ) , t T t T p t p T t T , 1 1, , ,",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_8965820e",
+      "text": "where = t T ( / ) t T t T , , 1 2 with NID I (0, ) t T N , , and = … t T t T t T ( / ) ( ( / ), , ( / )) p T 1 are time-varying autoregressive coefficients. At fixed time neighborhood of = t T / 0 0 , a stationary process Y ( ) t 0 approximates the process Y t T , as",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_307b5e0c",
+      "text": "with t and suitable regularity conditions",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_640f9885",
+      "text": "are satisfied. The time-varying VMA ( ) representation of the process is given as:",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_4a56f001",
+      "text": "here t T h ( / , ) t T , is a stochastic process with = O h t sup ( / ) l t l p 2 for h t 1 as t . The spectral density of Y t T , at frequency, d is defined as: = = = + + S v w E Y Y e e e ( , ) [ ( ) ( )] { ( ) } ( ){ ( ) } Y h t h t T iwh iw iw T (12) Let Y t T , is a weakly locally stationary process with < = e j k [ ( ) ( )] , , . kk h iw j k 1 0 , The time-frequency variance decompositions of the jth variable at a rescaled time = t T / 0 due to shock in ith variable on the frequency band = < d a b a b a b ( , ): , ( , ), form a dynamic adjacency matrix = + d e dw e e dw [ ( , )] |[ ( ) ( )] | [{ ( ) } ( ){ ( ) } ] j i kk a b iw j k iw iw T j j , 1 , 2 ,",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_d1dfb084",
+      "text": "We normalize each element in the row of the network by the corresponding row sum:",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness"
+    },
+    {
+      "id": "p_4eec8683",
+      "text": "The empirical analysis is conducted as follows. The first part investigates the static and dynamic spillover effects of both the return and volatility in the time domain using TVP-VAR. The second part explores the spillover effects in the frequency domain using (Ellington and Barunik, 2020).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(Ellington and Barunik, 2020)",
+          "offset_start": 262,
+          "offset_end": 291
+        }
+      ],
+      "head_section": "Empirical results"
+    },
+    {
+      "id": "p_f2592574",
+      "text": "The first step was to estimate the time-varying return connectedness among the MSCI Climate Change Indices and the MCI for the four COVID-19 pandemic waves using TVP-VAR connectedness analysis. Fig. 2 demonstrates that the TCI for the first COVID-19 wave fluctuated between 79.83 % and 81.66 %. It increased slightly between March 15th and March 18th, 2020. The index dropped moderately before peaking on June 30th, 2020 (81.66 %). The TCI reached considerably low values during the second wave and oscillated between 49.08 % and 59.46 %. It peaked on July 21st, 2020, coinciding with the global spread of the Delta variant. During the third wave, TCI fluctuated between 77.39 % and 80.56 %, and it increased in the fourth wave from 65.09 % to 73.02 % approximately, peaking on January 11th, 2022. This sharp rise in return connectedness can be associated with the emergence of the Omicron variant in late November 2021. Thus, the highest TCI observed during the first wave suggests that a significant increase in vaccination globally or alleviating the virus's symptoms may reduce interconnectedness in subsequent periods.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Dynamic connectedness"
+    },
+    {
+      "id": "p_e0067a51",
+      "text": "Because the virus was still new and little was known about its spread and impact, the first wave of outbreaks was marked by a high level of uncertainty and unpredictability. This may have led to a stronger connectedness, as investors may have been more reactive to news and information about the pandemic. As the outbreak progressed and more information became available, the impact of MCI may have decreased. For example, in the second and third waves of outbreaks, investors may have become more accustomed to the impacts of the pandemic and may have incorporated this information into their investment strategies. In the fourth wave of the outbreak, the situation might be different as the pandemic is still ongoing and the number of cases and deaths are increasing, but on the other side, the vaccination is being distributed, and the possibility of having a new normal is coming into sight. This could lead to a change in investors' perceptions and expectations about the future, which could affect the level of connectedness. Thus, the level of connectedness changes based on the four waves of outbreaks, as investors' perceptions and expectations about the pandemic and its impacts may evolve.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Dynamic connectedness"
+    },
+    {
+      "id": "p_3eddcfb9",
+      "text": "The second step involved estimating the average spillovers among the return series for the four waves, as presented in Table 2. The four key factors are the average TCI, unidirectional spillovers, total spillovers to and from a particular asset, and net directional spillovers for individual assets. The first COVID-19 wave indicated that, on aggregate, MSCI Climate Change Indices propagated more (77.02 %) to the MCI than they received (49.89 %). All MSCI indices were net transmitters of shocks, whereas the MCI was the persistent net receiver. The Asia Pacific was the largest transmitter of risk (88.54 %), followed by Europe (88.17 %). On the other hand, the MCI received the least from the MSCI indices. This finding is not surprising and signifies the prominent roles of the Asia Pacific and Europe in transmitting return shocks during the first wave. The directional spillovers and TCI were considerably low compared to the first wave, which can be related to a significant drop in the COVID-19 mortality rates. During the second wave, the USA, Europe, and the Asia Pacific maintained their roles as net risk transmitters, whereas EMU, Japan, and the MCI became net receivers. It should be noted that the second wave corresponds to the discovery of the SARS-CoV-2 Delta variant and the pandemic's rapid spread in the United States, Europe, and Asia Pacific. Therefore, our findings of these countries transmitting the highest return spillovers to the other nodes can be related to this. Likewise, the Asia Pacific catalysts had the highest risk (80.28 %) compared to others, and the MCI received the lowest risk from the MSCI Climate Change Indices. The TCI in the third wave was higher compared to the second wave. As clearly shown in Fig. 2 and in line with our result, the overall TCI skyrocketed in October 2020 with the emergence of the Delta variant. Cumulatively, MSCI indices transmitted more (76.96 %) to the MCI than they received (37.32 %). All MSCI indices were net transmitters of shocks, whereas the MCI was a net receiver. Japan received the highest risk spillovers to and from other indices (80.02 % and 93.67 %, respectively). This finding is rather surprising yet consistent with that of Karako et al. (2021). Finally, the MCI and the Asia-Pacific were net receivers during the fourth wave, whereas the other MSCI indices (USA, EMU, Japan, and Europe) were the net transmitters. Europe transmitted the largest spillovers, while Asia-Pacific received the lowest spillovers from the other indices. It should be noted that the Omicron variant originated in this period, and the number of identified cases, particularly in Europe, notably surged during this wave. However, the MCI continued to be a net risk receiver but transmitted considerably higher spillovers to the MSCI indices (particularly for the EMU and Europe) compared to the other waves. Cumulatively, the MSCI indices transmitted more (69.03%) to the MCI than they received (36.07%).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "Karako et al. (2021)",
+          "offset_start": 2215,
+          "offset_end": 2235
+        }
+      ],
+      "head_section": "Dynamic connectedness"
+    },
+    {
+      "id": "p_42cffcf6",
+      "text": "The results once again support that the relationship is based on the four waves of outbreaks. The reasons for this are twofold. First, as the pandemic progressed and more information became available, investors may have become more accustomed to the impacts of the pandemic and may have incorporated this information into their investment strategies, which could lead to a decrease in the impact of MCI on the returns and volatility correlations of the MSCI climate change indices over time. Second, the economic and financial impacts of the pandemic have been significant, and investors may have been more focused on the pandemic and its effects on the economy and the stock market, rather than on other factors such as climate change. This could have led to a decrease in the impact of MCI on the returns and volatility connectedness of the MSCI climate change indices, as investors may have been more focused on the pandemic than on other factors. As for why MCI would be a net receiver of spillover, it is because the media coverage of an event or phenomenon is a key factor in shaping public perception and opinion. The more coverage an event receives, the more likely it is to be considered important and to have an impact on public opinion and behavior. In the case of the COVID-19 pandemic, extensive media coverage has likely played a significant role in shaping public perception and opinion about the pandemic, as well as its economic and financial impacts. This extensive media coverage has likely led to the pandemic having a large impact on the economy and the stock market. As a result, the MCI, which reflects the level of media coverage of the pandemic, would be a net receiver of spillover from the pandemic. Figs. A1-A4 depict the total net time-varying connectedness of the returns for the four COVID-19 waves, detailing the third step. The MCI was the net receiver of shocks, receiving a significant magnitude at the end of the wave (Fig. A1). Sharing a common trend, the USA and the Asia Pacific were the net transmitters of return shocks during the first wave. This finding is not surprising since the pandemic first emerged in the Asia-Pacific region and has spread around the globe since then. Furthermore, the United States was the first in identifying the \"infodemic\" in the first wave (Chhibber-Goel et al., 2021). Japan propagated noteworthy net return shocks, particularly in March 2020, and this finding can be attributed to the close geographical proximity of Japan to the origin of the virus. Additionally, Europe and EMU were net transmitters of shocks from April 2020 until the end of the period.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "(Chhibber-Goel et al., 2021)",
+          "offset_start": 2313,
+          "offset_end": 2341
+        }
+      ],
+      "head_section": "Dynamic connectedness"
+    },
+    {
+      "id": "p_94c76e70",
+      "text": "Expectedly, the USA and the Asia Pacific kept their roles as the net transmitters of shocks during the second wave, owing to the heightened severity of the pandemic in these regions. It is worth noting that India, one state located in the Asia region, experienced a remarkable surge of cases in this wave. Europe was the net receiver between July and August 2020 and a net transmitter of risk between August and October 2020 (Fig. A2). This finding can be associated with the significant surge in COVID-19 cases in Europe because the Delta variant emerged in this period. Except for the MCI and the PI, all returns in the third wave were net shock transmitters. This finding is most probably due to the emergence of the Delta variant in the previous wave and the rapid spread of the identified cases of the pandemic in the third wave. Finally, all MSCI returns except those from Asia Pacific kept their roles as net transmitters of shock (Fig. A4). On the other hand, the Asia Pacific was the net recipient of shocks in the fourth wave. This finding is rather surprising, yet can be related to the alleviation of the pandemic in this region or lifting Covid test requirements. 11 Furthermore, the MCI and the PI were the net recipients of return shocks in all waves.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Dynamic connectedness"
+    },
+    {
+      "id": "p_c68175c4",
+      "text": "Fig. 3 shows the overall volatility and its time-varying connectedness for the four waves. The TCI increased significantly between March and April 2020, peaking on March 26, 2020 (80.32 %). It then decreased and remained stable at approximately 76 % for the remainder of the first wave. The TCI increased significantly at the start of the second wave, peaking at 56.29 % on September 3, 2020. By the end of the second wave, it had dropped to 46.57 %. During the third wave, the TCI fluctuated between 50% and 64%, with a peak on 18 December 2020 (63.29 %). It then fell to 52.56 % on February 26th, 2021. A massive increase was observed during the fourth wave, starting on 7 December 2021. The TCI sharply surged from 65.16 % to 72.75 % on 14 December 2021 and peaked on 11 January 2022 (73.02 %). This significant increase was probably triggered by the notable surge of Omicron cases during the fourth wave.",
+      "coords": [],
+      "refs": [],
+      "head_section": "TVP-VAR volatility connectedness"
+    },
+    {
+      "id": "p_8191ae3f",
+      "text": "Table 3 presents the average spillover results for the volatilities. During the first wave, Japan and the MCI were net receivers, while the USA, the EMU, Europe, and the Asia Pacific were the net transmitters of shock. The TCI was 76.78, indicating strong volatility connectedness. The USA was the largest transmitter of shocks to the other indices (92.19 %), followed by the EMU (91.63 %) and Europe (91.5 %). This finding is consistent with the significant increase in 11 See, https://www.ft.com/content/abefb06e-a5a7-432b-85bf-b3250b53-836f. Notes: This table reports the average connectedness results for the volatilities. Pairwise spillovers and total connectedness indices (TCIs) are also provided. the number of SARS-CoV-2 cases in these regions. In contrast, the MCI received the lowest spillovers from the MSCI indices. In the second wave, the EMU, Europe, and MCI were the net transmitters of shocks, while the Asia Pacific, Japan, and the USA were the net recipients. The EMU was the largest transmitter of shocks (79.73 %), followed by Europe (71.97 %), which can be attributed to the rapid spread of Delta variants across Europe. Notably, the MCI transmitted significant spillovers to the MSCI indices, indicating a remarkable increase in media coverage of COVID-19. The USA received the lowest spillovers from other indices (42.75 %), followed by Japan (44.78 %).",
+      "coords": [],
+      "refs": [],
+      "head_section": "TVP-VAR volatility connectedness"
+    },
+    {
+      "id": "p_aac74054",
+      "text": "Overall, the third and fourth waves of COVID-19 showed a different pattern of volatility connectivity compared to the first and second waves. The USA, Europe, and the Asia Pacific were net transmitters in the third wave, while the EMU, Japan, and the MCI were net receivers. In the fourth wave, Europe and EMU were the net transmitters, while the USA and Japan were the net propagators of shock, with Asia Pacific as the persistent net receiver. The TCI was 56.48 % in the third wave, and the USA was the largest transmitter and recipient of shocks. The MCI received the lowest spillovers from the MSCI indices. In the fourth wave, Europe was the largest transmitter of shocks (102.27 %), followed by the EMU (96.38 %). Japan was the largest recipient of shocks, while the MCI received the lowest spillovers from the MSCI indices. This finding can be related to the amplification of COVID-19 cases owing to the Omicron variant in Europe and the EMU. Japan was the largest recipient of shocks (73.44 %), while the magnitudes of spillovers received by other MSCI indices were relatively close. The MCI received the lowest spillovers from the MSCI indices (63.16 %).",
+      "coords": [],
+      "refs": [],
+      "head_section": "TVP-VAR volatility connectedness"
+    },
+    {
+      "id": "p_193d70f5",
+      "text": "Fig. A5 shows that, except for the USA, all volatility indices were net transmitters of shocks during the first wave. The USA flipped its role from net transmitter to net recipient of shocks after April 2020. This finding is very similar to the spillover results for the returns, indicating the role of these countries in transmitting volatility shocks and being in line with their rank in terms of the identified SARS-CoV-2 cases in the first wave. Fig. 6 shows that in the second wave, Europe, EMU, and the US were net transmitters of volatility shock, whereas Asia Pacific and Japan were either net receivers or net transmitters of shock depending on the wave's duration. It is worth remarking that they were the net transmitters of shocks at the end of the wave, most probably due to the emergence of the Delta variant.",
+      "coords": [],
+      "refs": [],
+      "head_section": "TVP-VAR volatility connectedness"
+    },
+    {
+      "id": "p_6845120e",
+      "text": "Fig. 7 reports that all MSCI indices except for Japan were the net transmitters of volatility shocks. Likewise, the results for the returns, this finding can be related to the emergence of the Delta variant in the second wave and the rapid spread of the pandemic in the third wave in these regions. Finally, only Europe and EMU were the net transmitters of volatility shocks in the fourth wave, while the USA and Japan were the net propagators of shocks over most of the wave, explaining the marked impact of the Omicron variant on the volatilities of these MSCI indices in the fourth wave. Conversely, and similar to the result for the returns, Asia Pacific was the persistent net receiver. Additionally, the MCI and the PI were the net recipients of volatility shocks in all waves.",
+      "coords": [],
+      "refs": [],
+      "head_section": "TVP-VAR volatility connectedness"
+    },
+    {
+      "id": "p_1e8e3dfc",
+      "text": "Using the frequency-dependent network connectedness of Ellington and Baruník (2020), we estimated the short-. medium-, and long-term connectednessfoot_5 among returns and volatilities for the four COVID-19 waves as shown in Figs. 4 and 5, respectively.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness 4.3.1. The frequency-dependent network connectedness indices"
+    },
+    {
+      "id": "p_0bfe52f7",
+      "text": "The first wave returns connectedness networks indicated that transitory linkages were relatively larger than persistent interdependencies, signifying that the interlinkages were more pronounced in the short term. The medium-term connections are larger relative to the transitory and permanent connections indices in the second, third, and fourth waves.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness 4.3.1. The frequency-dependent network connectedness indices"
+    },
+    {
+      "id": "p_dddea442",
+      "text": "The third wave graph reveals a similarity in patterns of the transitory and persistent spillovers. Finally, the short-and medium-term connections were stronger than the long-term linkages in the fourth wave.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness 4.3.1. The frequency-dependent network connectedness indices"
+    },
+    {
+      "id": "p_f902a354",
+      "text": "Based on the frequency-based volatility network connectedness indices, Fig. 5 indicates the following results: (i) the transitory linkages were tighter than the persistent interdependencies during the major portion of wave durations; (ii) the medium and long-term connectedness indices displayed similar patterns in all waves; and (iii) the short-term connectedness index tends to amplify at the end of each wave.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The frequency-based TVP-VAR network connectedness 4.3.1. The frequency-dependent network connectedness indices"
+    },
+    {
+      "id": "p_c02af3a0",
+      "text": "Following Ellington and Baruník (2020), we examined the connectedness network topologies at a turbulent time for each COVID-19 wave. We estimated the network topologies of the short-term connectedness for each wave when the short-term connectedness peaked (30 June 2020, 3 July 2020, 29 March 2021, and 2 December 2021, respectively)foot_6 considering several short-term shock spills, particularly during the burst episodes. Figs. 6 and 7 present the network topologies for returns and volatilities for returns, respectively.",
+      "coords": [],
+      "refs": [],
+      "head_section": "The short-term connectedness networks for returns"
+    },
+    {
+      "id": "p_be002503",
+      "text": "Considering the network topologies of volatilities, the results are remarkably similar to those obtained from the return topologies. First, the MCI maintained the lowest total short-term spillovers to MSCI index returns, ranging from 0.021 in the second wave to 0.0504 in the fourth wave. Second, Europe recorded the highest transmission of short-term spillovers to other nodes during all waves except the second wave. This finding signifies Europe's prominent role in the short-term volatility connectedness network and is in line with previous studies (Umar et al., 2021c). Third, the Europe-EMU pair maintained its highest directional spillovers in all waves (similar to the return results), in addition to the EMU-USA pair, while the pair with the lowest directional spillover depended on the wave, with it being the Japan-MCI pair in the third and fourth waves.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "(Umar et al., 2021c)",
+          "offset_start": 554,
+          "offset_end": 574
+        }
+      ],
+      "head_section": "The short-term connectedness networks for returns"
+    },
+    {
+      "id": "p_d486766c",
+      "text": "To strengthen our analysis, we conducted a robustness test by using an alternative proxy for COVID uncertainty. Specifically, we followed Haroon and Rizvi (2020) and used Ravenpack's Panic Index Fig. 7. Short-term network connectedness topologies for the volatilities several results emerged based on the network topology of returns. First, the MCI propagated the lowest total short-term spillovers to the MSCI Climate Change Index returns in all network topologies, ranging from 0.021 in the second and fourth waves to 0.0494 in the first wave. This finding is not surprising since most of the shocks within the system were transmitted among the MSCI indices. Second, the period affected the index that transmitted the most short-term spillovers to other nodes. While the top three indices in all periods were Europe, the Asia Pacific, and the EMU, their rankings were not the same. Europe transmitted the most short-term spillovers to other nodes in the first and third waves at 0.0978 and 0.0526, respectively, while it was second in the second and fourth waves at 0.0625, respectively. This finding is unsurprising given the significant escalation of identified COVID-19 cases during the first and third waves, as well as the negative effects on Europe's economic/financial system accompanied by lockdowns. Moreover, the EMU was one of the most influenced regions by the adverse effects of the pandemic. However, the Asia Pacific has the highest total spillovers to other nodes in the second and fourth waves at 0.0631, while transmitting the second-largest spillover in the first wave (0.0958) and the third-largest in the third wave (0.0487). Furthermore, EMU was third-placed in transmitting spillovers during all waves except the third. Third, the Europe-EMU pair maintained the highest directional spillovers, while the MCI-USA pair had the lowest during all waves except the fourth. This finding indicates that geographical proximity plays a significant role in spillovers among returns. In the fourth wave, Japan and the MCI had the lowest interdependence, proposing a low level of short-term linkages between the media coverage and Japan's MSCI index. and the color (red, green, and blue, respectively) of the lines represent the magnitude of the interdependencies, and the sizes of the vertices are represented by total TO spillovers pertaining to that node.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "Haroon and Rizvi (2020)",
+          "offset_start": 138,
+          "offset_end": 161
+        }
+      ],
+      "head_section": "Robustness test"
+    },
+    {
+      "id": "p_19c56930",
+      "text": "(PI) as a proxy for Covid-19 induced panic. We then re-estimated the connectedness system by replacing the MCI with the PI in the TVP-VAR model. Figs. 8 and 9 display the TCI of the system comprising PI and the MSCI indices for the four COVID waves for return and volatility, respectively. Both figures exhibit a similar pattern to the ones in Figs. 2 and 3, confirming our previous findings of timevarying connectedness.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Robustness test"
+    },
+    {
+      "id": "p_12d3f992",
+      "text": "Tables 4 and 5 present the average connectedness results for the MSCIs and the PI for return and volatility, respectively. The results are comparable to our primary findings in Tables 2 and 3, indicating that our findings are robust and accurate. 14 The TCI was highest in the first wave and lowest in the second wave. All MSCI Climate Change indices transmitted more to the PI than they received. Although the PI was a persistent net receiver in all waves, the MSCI indices were the net transmitters. Furthermore, the magnitudes and signs of the average spillovers are similar to those given in Tables 2 and 3.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Robustness test"
+    },
+    {
+      "id": "p_0dccd85b",
+      "text": "Finally, we computed the short-, medium-, and long-term connectedness between returns and volatilities of MSCIs and the PI for the four COVID-19 waves, as shown in Figs. 10 and 11, respectively. The results exhibit very similar patterns to those given in Figs. 4 and 5, indicating the accuracy of our estimates. 14 The net time-varying connectedness for the MSCIs and the PI returns are not provided to save space. They are available upon request.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Robustness test"
+    },
+    {
+      "id": "p_77e02fa4",
+      "text": "This study contributes to advanced knowledge in two main areas: (i) the dynamic connectedness of MSCI Climate Change indices; and (ii) the impact of the Covid-19 pandemic on their connectedness. We use the pandemic media coverage index (MCI) as a proxy for investors' sentiment during the pandemic. As a robustness test, we replace MCI with the panic index (PI). Thus, this study investigates the static and dynamic return and volatility connectedness between the MCI and five MSCI Climate Change Indices encompassing the USA, emerging markets, Japan, Europe, and the Asia Pacific from March 11, 2020, to January 19, 2022. The return and volatility dynamic connectedness measures are estimated for all four waves using the TVP-VAR-based approaches of Antonakakis et al. (2020) (time connectedness) and Ellington and Barunik (2020) (frequency connectedness). This study enhances the literature on connectedness by offering new research on the impact of pandemic-related news on the connectedness of financial market networks.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "Antonakakis et al. (2020)",
+          "offset_start": 751,
+          "offset_end": 776
+        }
+      ],
+      "head_section": "Conclusion"
+    },
+    {
+      "id": "p_40e77e82",
+      "text": "First, the dynamic time connectedness analysis results reveal that the overall return and volatility connectedness of the system is high, indicating strong interactions among the variables in the system. Second, the results show a connection between the degree of spillovers and the occurrence of major events, represented by a significant increase in TCI. TCI was highest during the first wave and lowest during the second wave. Thus, the connectedness had increased significantly with the escalation of the pandemic outbreak and more specifically during the onset of the pandemic. Third, the results highlight that MSCI Climate Change indices are integrated, indicating that the hedging and diversification benefit from MSCI climate indices is minimal during a crisis period. Fourth, MCI kept its role as a net receiver during the sample period, while MSCI indices had different roles depending on the period. Thus, heterogeneity occurred in the role of MSCI climate indices. Fifth, in the frequency domain, it is evident that the level of volatility connectedness among the variables was significantly greater in the short term (1-5 days) than in the long term. This indicates that the markets respond quickly to shocks in the first few trading days. Finally, the connectedness decreased during the second wave, which might indicate that during recovery, investors may benefit from diversification.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusion"
+    },
+    {
+      "id": "p_aa4b3a78",
+      "text": "Our study has relevant implications for policymakers, investors, and future research. Firstly, policymakers should pay attention to media monitoring and regulation related to COVID-19, particularly during the pandemic period. Policymakers can use our results to design policies to reduce connectedness during pandemic-related turbulence. Secondly, investors should be cautious in designing cross-geographical hedging strategies during a global crisis like the COVID-19 pandemic. Knowing the intensities of directional spillover effects on these markets can help investors choose the best investment portfolio to reduce their risk and maximize their profits. Our study can aid portfolio investors in making decisions regarding optimal asset allocation. Finally, policymakers should focus on time-varying spillover effects among variables as they are strongly associated with international conditions. This information can improve portfolio decisions, design hedging strategies, and maintain financial stability.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusion"
+    },
+    {
+      "id": "p_58cbd58d",
+      "text": "Our study can also motivate further research. The ongoing COVID-19 pandemic can profoundly and persistently influence every sector. Future research could explore whether COVID-19 media-related indices have different impacts on diverse sectors. Additionally, collecting highfrequency financial data to calculate realized volatility can help uncover the contribution of jumps in the network of spillovers during COVID-19. Lastly, alternative techniques could be used to measure the portfolio implications of including such investments in a portfolio choice framework.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusion"
+    },
+    {
+      "id": "p_c48d430b",
+      "text": "The last author is grateful for financial support from the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea (NRF-2020S1A5B8103268).",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_5787c686",
+      "text": "Seong-Min Yoon is grateful for financial support from the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea (NRF-2020S1A5B8103268).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Funding"
+    },
+    {
+      "id": "p_3dee69e2",
+      "text": "Average connectedness results for the volatilities of the MSCIs and the PI.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Table 5"
+    },
+    {
+      "id": "p_866b6f47",
+      "text": "First COVID-19 Wave Second COVID-19 Wave USA EMU Japan Europe Asia Pacific PI FROM USA EMU Japan Europe Asia Pacific PI FROM USA 25.14 15.94 17.99 17.88 18.71 4.33 74.86 USA 68.54 4.71 16.6 6.42 2.18 1.56 31.46 EMU 13.91 23.87 18.2 22.78 20.58 0.66 76.13 EMU 8.76 45.17 2.79 40.56 1.47 1.24 54.83 Japan 15.91 18.74 23.51 19.58 19.14 3.12 76.49 Japan 13.34 11.58 57.27 15.28 1.27 1.27 42.73 Europe 15.01 22.36 18 23 20.61 1.02 77 Europe 8.43 38.56 4.87 43.69 1.46 2.98 56.31 Asia Pacific 15.22 20.9 18.71 21.04 22.46 1.68 77.54 Asia Pacific 14.1 3.62 2.62 0.94 65.5 13.22 34.5 PI 13.3 5.92 17.07 8.28 11.02 44.42 55.58 PI 4.37 4.73 13.95 4.64 26.07 46.24 53.76 Contribution TO others 73.35 83.85 89.97 89.56 90.06 10.81 437.59 Contribution TO others 49 63.19 40.84 67.84 32.45 20.28 273.6 NET directional connectedness -1.51 7.72 13.48 12.56 12.52 -44.77 TCI= 72.93 NET directional connectedness 17.54 8.36 -1.9 11.53 -2.05 -33.48 TCI= 45.6 Third COVID-19 Wave Fourth COVID-19 Wave USA EMU Japan Europe Asia Pacific PI FROM USA EMU Japan Europe Asia Pacific PI FROM USA 37.75 17.15 11.85 16.53 16.06 0.67 62.25",
+      "coords": [],
+      "refs": [],
+      "head_section": "Table 5"
+    },
+    {
+      "id": "p_d6bbfdc1",
+      "text": "The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Declaration of Competing Interest"
+    },
+    {
+      "id": "p_7a3723ca",
+      "text": "See Table A1 and Figs. A1-A8.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_b5834485",
+      "text": "Table A1 Index description. Index Description MSCI USA Climate Change Index The MSCI USA Climate Change Index includes large and mid-cap 584 securities of the U.S. equity markets. MSCI EMU Climate Change Index",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_43986ca9",
+      "text": "The MSCI Emerging Markets Climate Change Index includes 1269 large and mid-cap securities across 25 Emerging Markets (EM) countries (Brazil, Chile, China, Colombia, Czech Republic, Egypt, Greece, Hungary, India, Indonesia, Korea, Kuwait, Malaysia, Mexico, Peru, Philippines, Poland, Qatar, Russia, Saudi Arabia, South Africa, Taiwan, Thailand, Turkey, and United Arab Emirate). MSCI Japan Climate Change Index",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_bb2bdd0c",
+      "text": "The MSCI Japan Climate Change Index includes 251 large and mid-cap securities of the Japanese equity markets. MSCI Europe Climate Change Index",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_8a60f8ef",
+      "text": "The MSCI Europe Climate Change Index includes 403 large and mid-cap securities across 15 Developed Markets (DM) in Europe (Austria, Belgium, Denmark, Finland, France, Germany, Ireland, Italy, the Netherlands, Norway, Portugal, Spain, Sweden, Switzerland, and the UK.) MSCI Asia Pacific Climate Change Index",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_27357b99",
+      "text": "The MSCI AC Asia Pacific Climate Change Index includes 1394 large and mid-cap securities across 5 Developed Markets (DM) countries (Australia, Hong Kong, Japan, New Zealand, and Singapore) and 8 Emerging Markets (EM) countries (China, India, Indonesia, Korea, Malaysia, the Philippines, Taiwan, and Thailand) in Asia Pacific region Media Coverage Index (MCI)",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_fa842515",
+      "text": "It is the percentage of news sources that cover the coronavirus. The index ranges between 0 and 100. The value of 50 on a particular day implies that 50% of all news providers cover the COVID-19. Coronavirus Panic Index (PI)",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    },
+    {
+      "id": "p_005e0dc9",
+      "text": "It measures panic through the level of news that reflect panic or hysteria led by a coronavirus. It ranges between 0 and 100, with 0 meaning 0% news concerning panic and coronavirus and 100 meaning vice versa.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Appendix"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Fig. 1 .",
+      "type": "figure",
+      "desc": "Fig. 1. Dynamics of MSCI Climate Change Indices and the MCI.",
+      "note": "",
+      "coords": [
+        {
+          "x": 5.0,
+          "y": 45.64,
+          "width": 182.76,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "Fig. 2 .",
+      "type": "figure",
+      "desc": "Fig. 2. Dynamic returns connectedness of the MSCIs and the MCI for the four COVID-19 pandemic waves.",
+      "note": "",
+      "coords": [
+        {
+          "x": 7.0,
+          "y": 87.59,
+          "width": 52.44,
+          "height": 420.05
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "3",
+      "head": "Fig. 3 .",
+      "type": "figure",
+      "desc": "Fig. 3. Dynamic volatilities connectedness of the MSCIs and the MCI for the four waves of the COVID-19 pandemic.",
+      "note": "",
+      "coords": [
+        {
+          "x": 9.0,
+          "y": 69.62,
+          "width": 52.42,
+          "height": 456.05
+        }
+      ]
+    },
+    {
+      "id": "fig_3",
+      "label": "4",
+      "head": "Fig. 4 .",
+      "type": "figure",
+      "desc": "Fig. 4. Connectedness network graphs for returns.",
+      "note": "",
+      "coords": [
+        {
+          "x": 11.0,
+          "y": 45.64,
+          "width": 52.4,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_4",
+      "label": "5",
+      "head": "Fig. 5 .",
+      "type": "figure",
+      "desc": "Fig. 5. Connectedness network graphs for volatilities.",
+      "note": "",
+      "coords": [
+        {
+          "x": 11.0,
+          "y": 45.64,
+          "width": 407.43,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_5",
+      "label": "6",
+      "head": "Fig. 6 .",
+      "type": "figure",
+      "desc": "Fig. 6. Short-term network connectedness topologies for the returns.",
+      "note": "",
+      "coords": [
+        {
+          "x": 12.0,
+          "y": 69.62,
+          "width": 52.42,
+          "height": 456.05
+        }
+      ]
+    },
+    {
+      "id": "fig_6",
+      "label": "8",
+      "head": "Fig. 8 .",
+      "type": "figure",
+      "desc": "Fig. 8. Dynamic returns connectedness of MSCIs and PI for the four COVID-19 pandemic waves.",
+      "note": "",
+      "coords": [
+        {
+          "x": 14.0,
+          "y": 87.59,
+          "width": 52.41,
+          "height": 420.05
+        }
+      ]
+    },
+    {
+      "id": "fig_7",
+      "label": "9",
+      "head": "Fig. 9 .",
+      "type": "figure",
+      "desc": "Fig. 9. Dynamic volatilities connectedness of the MSCIs and the PI for the four waves of the COVID-19 pandemic.",
+      "note": "",
+      "coords": [
+        {
+          "x": 14.0,
+          "y": 87.59,
+          "width": 324.44,
+          "height": 420.05
+        }
+      ]
+    },
+    {
+      "id": "fig_8",
+      "label": "10",
+      "head": "Fig. 10 .",
+      "type": "figure",
+      "desc": "Fig. 10. Connectedness network graphs for returns of the MSCIs and the PI.",
+      "note": "",
+      "coords": [
+        {
+          "x": 17.0,
+          "y": 45.64,
+          "width": 52.42,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_9",
+      "label": "11",
+      "head": "Fig. 11 .",
+      "type": "figure",
+      "desc": "Fig. 11. Connectedness network graphs for volatilities of the MSCIs and the PI.",
+      "note": "",
+      "coords": [
+        {
+          "x": 17.0,
+          "y": 45.64,
+          "width": 376.68,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_10",
+      "label": "A1",
+      "head": "Fig. A1 .",
+      "type": "figure",
+      "desc": "Fig. A1. Total time-varying net returns connectedness for the first COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 19.0,
+          "y": 45.64,
+          "width": 52.42,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_11",
+      "label": "A2",
+      "head": "Fig. A2 .",
+      "type": "figure",
+      "desc": "Fig. A2. Total time-varying net returns connectedness for the second COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 20.0,
+          "y": 45.64,
+          "width": 52.4,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_12",
+      "label": "A3",
+      "head": "Fig. A3 .",
+      "type": "figure",
+      "desc": "Fig. A3. Total time-varying net returns connectedness for the third COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 21.0,
+          "y": 45.64,
+          "width": 52.41,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_13",
+      "label": "A4",
+      "head": "Fig. A4 .",
+      "type": "figure",
+      "desc": "Fig. A4. Total time-varying net returns connectedness for the fourth COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 22.0,
+          "y": 45.64,
+          "width": 52.41,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_14",
+      "label": "A5",
+      "head": "Fig. A5 .",
+      "type": "figure",
+      "desc": "Fig. A5. Total time-varying net volatility connectedness for the first COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 23.0,
+          "y": 45.64,
+          "width": 52.4,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_15",
+      "label": "A6",
+      "head": "Fig. A6 .",
+      "type": "figure",
+      "desc": "Fig. A6. Total time-varying net volatility connectedness for the second COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 24.0,
+          "y": 45.64,
+          "width": 52.4,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_16",
+      "label": "A7",
+      "head": "Fig. A7 .",
+      "type": "figure",
+      "desc": "Fig. A7. Total time-varying net volatility connectedness for the third COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 25.0,
+          "y": 45.64,
+          "width": 52.43,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "fig_17",
+      "label": "A8",
+      "head": "Fig. A8 .",
+      "type": "figure",
+      "desc": "Fig. A8. Total time-varying net volatility connectedness for the fourth COVID-19 wave.",
+      "note": "",
+      "coords": [
+        {
+          "x": 26.0,
+          "y": 45.64,
+          "width": 52.43,
+          "height": 504.0
+        }
+      ]
+    },
+    {
+      "id": "bfb8075e",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "",
+      "note": "",
+      "coords": [
+        {
+          "x": 13.0,
+          "y": 69.62,
+          "width": 52.41,
+          "height": 456.05
+        }
+      ]
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1",
+      "type": "table",
+      "desc": "Summary statistics for MSCI climate change indices and MCI.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Mean",
+            "Maximum",
+            "Minimum",
+            "Skewness",
+            "Kurtosis",
+            "Jarque-Bera"
+          ],
+          [
+            "USA",
+            "2384.20",
+            "3031.22",
+            "1355.05",
+            "-0.35",
+            "-0.88",
+            "25.36 ***"
+          ],
+          [
+            "EMU",
+            "1362.72",
+            "1644.98",
+            "881.36",
+            "-0.32",
+            "-1.01",
+            "28.99 ***"
+          ],
+          [
+            "Japan",
+            "1461.39",
+            "1720.03",
+            "1016.80",
+            "-0.57",
+            "-0.90",
+            "42.69 ***"
+          ],
+          [
+            "Europe",
+            "1285.37",
+            "1522.85",
+            "894.36",
+            "-0.27",
+            "-1.01",
+            "26.26 ***"
+          ],
+          [
+            "Asia Pasific",
+            "1473.81",
+            "1715.27",
+            "1020.13",
+            "-0.81",
+            "-0.52",
+            "59.10 ***"
+          ],
+          [
+            "MCI",
+            "69.97",
+            "82.95",
+            "55.86",
+            "-0.18",
+            "-0.86",
+            "17.24 ***"
+          ]
+        ],
+        "metadata": {
+          "row_count": 7,
+          "column_count": 7,
+          "has_headers": false
+        }
+      },
+      "note": "Notes: *** indicates 1 % significance level.",
+      "coords": []
+    },
+    {
+      "id": "tab_5",
+      "label": "2",
+      "head": "Table 2",
+      "type": "table",
+      "desc": "Average returns connectedness results for the MSCIs and the MCI.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "First COVID-19 Wave"
+          ]
+        ],
+        "metadata": {
+          "row_count": 1,
+          "column_count": 1,
+          "has_headers": false
+        }
+      },
+      "note": "Notes: This table reports the average connectedness results for the returns. Pairwise spillovers and total connectedness indices (TCIs) are also provided.",
+      "coords": []
+    },
+    {
+      "id": "tab_6",
+      "label": "3",
+      "head": "Table 3",
+      "type": "table",
+      "desc": "Average connectedness results for the volatilities of the MSCIs and the MCI.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "First COVID-19 Wave"
+          ]
+        ],
+        "metadata": {
+          "row_count": 1,
+          "column_count": 1,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_7",
+      "label": "4",
+      "head": "Table 4",
+      "type": "table",
+      "desc": "Average returns connectedness results for the MSCIs and the PI.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "First COVID-19 Wave"
+          ]
+        ],
+        "metadata": {
+          "row_count": 1,
+          "column_count": 1,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "How COVID-19 drives connectedness among commodity and financial markets: Evidence from TVP-VAR and causality-in-quantiles techniques",
+      "authors": [
+        "O Adekoya",
+        "J Oliyide"
+      ],
+      "journal": "Resources Policy",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "70",
+      "doi": "10.1016/j.resourpol.2020.101898",
+      "urls": [
+        "https://doi.org/10.1016/j.resourpol.2020.101898",
+        "https://doi.org/10.1016/j.resourpol.2020.101898"
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "What caused global stock market meltdown during the COVID pandemic-Lockdown stringency or investor panic",
+      "authors": [
+        "S Aggarwal",
+        "S Nawn",
+        "A Dugar"
+      ],
+      "journal": "Finance Research Letters",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "38",
+      "doi": "10.1016/j.frl.2020.101827",
+      "urls": [
+        "https://doi.org/10.1016/j.frl.2020.101827",
+        "https://doi.org/10.1016/j.frl.2020.101827"
+      ]
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Financial contagion during COVID-19 crisis",
+      "authors": [
+        "M Akhtaruzzaman",
+        "S Boubaker",
+        "A Sensoy"
+      ],
+      "journal": "Finance Research Letters",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "38",
+      "doi": "10.1016/j.frl.2020.101604",
+      "urls": [
+        "https://doi.org/10.1016/j.frl.2020.101604",
+        "https://doi.org/10.1016/j.frl.2020.101604"
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "COVID-19 media coverage and ESG leader indices",
+      "authors": [
+        "M Akhtaruzzaman",
+        "S Boubaker",
+        "Z Umar"
+      ],
+      "journal": "Finance Research Letters",
+      "publication_date": "2022",
+      "year": 2022,
+      "doi": "10.1016/j.frl.2021.102170",
+      "urls": [
+        "https://doi.org/10.1016/j.frl.2021.102170",
+        "https://doi.org/10.1016/j.frl.2021.102170"
+      ]
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "What do we know about business and economics research during COVID-19: A bibliometric review",
+      "authors": [
+        "M Alshater",
+        "O Atayah",
+        "A Khan"
+      ],
+      "journal": "Economic Research-Ekonomska Istraživanja",
+      "publication_date": "2021",
+      "year": 2021,
+      "page_start": "1",
+      "page_end": "29",
+      "doi": "10.1080/1331677X.2021.1927786",
+      "urls": [
+        "https://doi.org/10.1080/1331677X.2021.1927786",
+        "https://doi.org/10.1080/1331677X.2021.1927786"
+      ]
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Dynamic connectedness among regional FinTech indices in times of turbulences",
+      "authors": [
+        "M Alshater",
+        "O Polat",
+        "R El Khoury",
+        "S Yoon"
+      ],
+      "journal": "Applied Economics Letters",
+      "publication_date": "2022",
+      "year": 2022,
+      "page_start": "1",
+      "page_end": "6"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Refined measures of dynamic connectedness based on time-varying parameter vector autoregressions",
+      "authors": [
+        "N Antonakakis",
+        "I Chatziantoniou",
+        "D Gabauer"
+      ],
+      "journal": "Journal of Risk and Financial Management",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "13",
+      "issue": "4",
+      "pages": "84"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "The impact of COVID-19 news, panic and media coverage on the oil and gold prices: An ARDL approach",
+      "authors": [
+        "H Atri",
+        "S Kouki",
+        "M Gallali"
+      ],
+      "journal": "Resources Policy",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "72",
+      "doi": "10.1016/j.resourpol.2021.102061",
+      "urls": [
+        "https://doi.org/10.1016/j.resourpol.2021.102061",
+        "https://doi.org/10.1016/j.resourpol.2021.102061"
+      ]
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Measuring the frequency dynamics of financial connectedness and systemic risk",
+      "authors": [
+        "J Baruník",
+        "T Křehlík"
+      ],
+      "journal": "Journal of Financial Econometrics",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "16",
+      "issue": "2",
+      "page_start": "271",
+      "page_end": "296",
+      "doi": "10.1093/jjfinec/nby001",
+      "urls": [
+        "https://doi.org/10.1093/jjfinec/nby001",
+        "https://doi.org/10.1093/jjfinec/nby001"
+      ]
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Connectedness of stock markets with gold and oil: New evidence from COVID-19 pandemic",
+      "authors": [
+        "N Benlagha",
+        "S El Omari"
+      ],
+      "journal": "Finance Research Letters",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "46"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "The green swan",
+      "authors": [
+        "P Bolton",
+        "M Despres",
+        "L Da Silva",
+        "F Samama",
+        "R Svartzman",
+        "Others"
+      ],
+      "publisher": "BIS Books",
+      "publication_date": "2020",
+      "year": 2020
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Return connectedness across asset classes around the COVID-19 outbreak",
+      "authors": [
+        "E Bouri",
+        "O Cepni",
+        "D Gabauer",
+        "R Gupta"
+      ],
+      "journal": "International review of financial analysis",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "73",
+      "pages": "101646"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Asymmetric dependence between stock market returns and news during COVID-19 financial turmoil",
+      "authors": "C Cepoi",
+      "journal": "Finance Research Letters",
+      "publication_date": "2020",
+      "year": 2020,
+      "pages": "36",
+      "doi": "10.1016/j.frl.2020.101658",
+      "urls": [
+        "https://doi.org/10.1016/j.frl.2020.101658",
+        "https://doi.org/10.1016/j.frl.2020.101658"
+      ]
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "The impact of COVID-19 pandemic on the volatility connectedness network of global stock market",
+      "authors": [
+        "T Cheng",
+        "J Liu",
+        "W Yao",
+        "A Zhao"
+      ],
+      "journal": "Pacific Basin Finance Journal",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "71",
+      "doi": "10.1016/j.pacfin.2021.101678",
+      "urls": [
+        "https://doi.org/10.1016/j.pacfin.2021.101678",
+        "https://doi.org/10.1016/j.pacfin.2021.101678"
+      ]
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "The profiles of first and second SARS-CoV-2 waves in the top ten COVID-19 affected countries",
+      "authors": [
+        "J Chhibber-Goel",
+        "S Malhotra",
+        "N Krishnan",
+        "A Sharma"
+      ],
+      "journal": "Journal of Global Health Reports",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "5"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "How do companies respond to environmental, social and governance (ESG) ratings? Evidence from Italy",
+      "authors": [
+        "E Clementino",
+        "R Perkins"
+      ],
+      "journal": "Journal of Business Ethics",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "171",
+      "issue": "2",
+      "page_start": "379",
+      "page_end": "397"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "The performance of European socially responsible funds",
+      "authors": [
+        "M Cortez",
+        "F Silva",
+        "N Areal"
+      ],
+      "journal": "Journal of Business Ethics",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "87",
+      "issue": "4",
+      "page_start": "573",
+      "page_end": "588"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Measuring financial asset return and volatility spillovers, with application to global equity markets*",
+      "authors": [
+        "F Diebold",
+        "K Yilmaz"
+      ],
+      "journal": "The Economic Journal",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "119",
+      "issue": "534",
+      "page_start": "158",
+      "page_end": "171",
+      "doi": "10.1111/j.1468-0297.2008.02208.x",
+      "urls": [
+        "https://doi.org/10.1111/j.1468-0297.2008.02208.x",
+        "https://doi.org/10.1111/j.1468-0297.2008.02208.x"
+      ]
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Better to give than to receive: Predictive directional measurement of volatility spillovers",
+      "authors": [
+        "F Diebold",
+        "K Yilmaz"
+      ],
+      "journal": "International Journal of Forecasting",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "28",
+      "issue": "1",
+      "page_start": "57",
+      "page_end": "66",
+      "doi": "10.1016/j.ijforecast.2011.02.006",
+      "urls": [
+        "https://doi.org/10.1016/j.ijforecast.2011.02.006",
+        "https://doi.org/10.1016/j.ijforecast.2011.02.006"
+      ]
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Dynamic networks in large financial and economic systems",
+      "note_report_type": "ArXiv Preprint",
+      "authors": [
+        "M Ellington",
+        "J Barunik"
+      ],
+      "publication_date": "2020",
+      "year": 2020,
+      "identifiers": {
+        "monograph_identifiers_unknown": "ArXiv:2007.07842",
+        "biblstruct_identifiers_unknown": "ArXiv:2007.07842"
+      }
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Time and frequency dynamics of connectedness between renewable energy stocks and crude oil prices",
+      "authors": [
+        "R Ferrer",
+        "S Shahzad",
+        "R López",
+        "F Jareño"
+      ],
+      "journal": "Energy Economics",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "76",
+      "page_start": "1",
+      "page_end": "20"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Returns and volume: Frequency connectedness in cryptocurrency markets",
+      "authors": [
+        "P Fousekis",
+        "D Tzaferi"
+      ],
+      "journal": "Economic Modelling",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "95",
+      "page_start": "13",
+      "page_end": "20"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Sentiment during recessions",
+      "authors": "D García",
+      "journal": "Journal of Finance",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "68",
+      "issue": "3",
+      "page_start": "1267",
+      "page_end": "1300",
+      "doi": "10.1111/jofi.12027",
+      "urls": [
+        "https://doi.org/10.1111/jofi.12027",
+        "https://doi.org/10.1111/jofi.12027"
+      ]
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Covid-19 and high-yield emerging market bonds: insights for liquidity risk management",
+      "authors": "M Gubareva",
+      "journal": "Risk Management",
+      "publication_date": "2021",
+      "year": 2021,
+      "doi": "10.1057/s41283-021-00074-7",
+      "urls": [
+        "https://doi.org/10.1057/s41283-021-00074-7",
+        "https://doi.org/10.1057/s41283-021-00074-7"
+      ]
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Emerging market debt and the COVID-19 pandemic: A time-frequency analysis of spreads and total returns dynamics",
+      "authors": [
+        "M Gubareva",
+        "Z Umar"
+      ],
+      "journal": "International Journal of Finance and Economics",
+      "publication_date": "2020",
+      "year": 2020,
+      "doi": "10.1002/ijfe.2408",
+      "urls": [
+        "https://doi.org/10.1002/ijfe.2408",
+        "https://doi.org/10.1002/ijfe.2408"
+      ]
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "COVID-19: Media coverage and financial markets behavior -A sectoral inquiry",
+      "authors": [
+        "O Haroon",
+        "S Rizvi"
+      ],
+      "journal": "Journal of Behavioral and Experimental Finance",
+      "publication_date": "2020",
+      "year": 2020,
+      "page_start": "27",
+      "page_end": "100343",
+      "doi": "10.1016/j.jbef.2020.100343",
+      "urls": [
+        "https://doi.org/10.1016/j.jbef.2020.100343",
+        "https://doi.org/10.1016/j.jbef.2020.100343"
+      ]
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "The impact of Covid-19 pandemic on corporate social responsibility and marketing philosophy",
+      "authors": [
+        "H He",
+        "L Harris"
+      ],
+      "journal": "Journal of Business Research",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "116",
+      "page_start": "176",
+      "page_end": "182"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "First and second waves of coronavirus disease-19: A comparative study in hospitalized patients in Reus",
+      "authors": [
+        "S Iftimie",
+        "A López-Azcona",
+        "I Vallverdú",
+        "S Hernández-Flix",
+        "G De Febrer",
+        "S Parra",
+        "A Hernández-Aguilera",
+        "F Riu",
+        "J Joven",
+        "N Andreychuk",
+        "Others"
+      ],
+      "journal": "PLOS One",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "16",
+      "issue": "3",
+      "notes": "Article e0248029"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "The time-frequency connectedness among carbon, traditional/new energy and material markets of China in pre-and post-COVID-19 outbreak periods",
+      "authors": [
+        "W Jiang",
+        "Y Chen"
+      ],
+      "journal": "Energy",
+      "publication_date": "2022",
+      "year": 2022,
+      "pages": "246"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Exploring the timefrequency connectedness and network among crude oil and agriculture commodities V1",
+      "authors": [
+        "S Kang",
+        "A Tiwari",
+        "C Albulescu",
+        "S Yoon"
+      ],
+      "journal": "Energy Economics",
+      "publication_date": "2019",
+      "year": 2019,
+      "pages": "84"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Overview of the characteristics of and responses to the three waves of COVID-19 in Japan during 2020-2021",
+      "authors": [
+        "K Karako",
+        "P Song",
+        "Y Chen",
+        "W Tang",
+        "N Kokudo"
+      ],
+      "journal": "Bioscience Trends",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "15",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "8"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Impulse response analysis in nonlinear multivariate models",
+      "authors": [
+        "G Koop",
+        "M Pesaran",
+        "S Potter"
+      ],
+      "journal": "Journal of Econometrics",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "74",
+      "issue": "1",
+      "page_start": "1753",
+      "page_end": "1754",
+      "doi": "10.1016/0304-4076(95)01753-4",
+      "urls": [
+        "https://doi.org/10.1016/0304-4076",
+        "https://doi.org/10.1016/0304-4076"
+      ]
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Blind to carbon risk? An analysis of stock market reaction to the Paris Agreement",
+      "authors": [
+        "I Monasterolo",
+        "L De Angelis"
+      ],
+      "journal": "Ecological Economics",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "170"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Time and frequency connectedness among oil shocks, electricity and clean energy markets",
+      "authors": [
+        "M Naeem",
+        "Z Peng",
+        "M Suleman",
+        "R Nepal",
+        "S Shahzad"
+      ],
+      "journal": "Energy Economics",
+      "publication_date": "2020",
+      "year": 2020,
+      "pages": "104914"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Chasing for information during the COVID-19 panic: The role of Google search on global stock market",
+      "authors": [
+        "C Padungsaksawasdi",
+        "S Treepongkaruna"
+      ],
+      "journal": "Cogent Economics and Finance",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "9",
+      "issue": "1",
+      "doi": "10.1080/23322039.2021.1930669",
+      "urls": [
+        "https://doi.org/10.1080/23322039.2021.1930669",
+        "https://doi.org/10.1080/23322039.2021.1930669"
+      ]
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Generalized impulse response analysis in linear multivariate models",
+      "authors": [
+        "H Pesaran",
+        "Y Shin"
+      ],
+      "journal": "Economics Letters",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "58",
+      "issue": "1",
+      "page_start": "214",
+      "page_end": "214",
+      "doi": "10.1016/S0165-1765(97)00214-0",
+      "urls": [
+        "https://doi.org/10.1016/S0165-1765",
+        "https://doi.org/10.1016/S0165-1765"
+      ]
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Systemic risk contagion in FX market: A frequency connectedness and network analysis",
+      "authors": "O Polat",
+      "journal": "Bulletin of Economic Research",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "71",
+      "issue": "4",
+      "page_start": "585",
+      "page_end": "598"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Dynamic network connectedness of BRICS equity markets during the Covid-19 era. Ömer Halisdemir Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
+      "authors": "O Polat",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "14",
+      "page_start": "1486",
+      "page_end": "1498"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Hedging oil price risk with gold during COVID-19 pandemic",
+      "authors": [
+        "A Salisu",
+        "X Vo",
+        "A Lawal"
+      ],
+      "journal": "Resources Policy",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "70"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Visualizing COVID-19 pandemic risk through network connectedness",
+      "authors": [
+        "M So",
+        "A Tiwari",
+        "A Chu",
+        "J Tsang",
+        "J Chan"
+      ],
+      "journal": "International Journal of Infectious Diseases",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "96",
+      "page_start": "558",
+      "page_end": "561"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Faith-based investments and the Covid-19 pandemic: Analyzing equity volatility and media coverage time-frequency relations",
+      "authors": [
+        "Z Umar",
+        "M Gubareva"
+      ],
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "67",
+      "doi": "10.1016/j.pacfin.2021.101571",
+      "urls": [
+        "https://doi.org/10.1016/j.pacfin.2021.101571",
+        "https://doi.org/10.1016/j.pacfin.2021.101571"
+      ]
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "The relationship between the Covid-19 media coverage and the Environmental, Social and Governance leaders equity volatility: a timefrequency wavelet analysis",
+      "authors": [
+        "Z Umar",
+        "M Gubareva"
+      ],
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "53",
+      "page_start": "3193",
+      "page_end": "3206",
+      "doi": "10.1080/00036846.2021.1877252",
+      "urls": [
+        "https://doi.org/10.1080/00036846.2021.1877252",
+        "https://doi.org/10.1080/00036846.2021.1877252"
+      ]
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "The impact of COVID-19-related media coverage on the return and volatility connectedness of cryptocurrencies and fiat currencies",
+      "authors": [
+        "Z Umar",
+        "F Jareño",
+        "M González"
+      ],
+      "journal": "Technological Forecasting and Social Change",
+      "publication_date": "2021",
+      "year": 2021,
+      "pages": "172",
+      "doi": "10.1016/j.techfore.2021.121025",
+      "urls": [
+        "https://doi.org/10.1016/j.techfore.2021.121025",
+        "https://doi.org/10.1016/j.techfore.2021.121025"
+      ]
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Analysis of the dynamic return and volatility connectedness for non-ferrous industrial metals during the COVID-19 pandemic crisis",
+      "authors": [
+        "Z Umar",
+        "F Jareño",
+        "A Escribano"
+      ],
+      "journal": "Studies in Economics and Finance",
+      "publication_date": "2022",
+      "year": 2022,
+      "notes": "(ahead-of-print"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "The impact of the Russia-Ukraine conflict on the connectedness of financial markets",
+      "authors": [
+        "Z Umar",
+        "O Polat",
+        "S.-Y Choi",
+        "T Teplova"
+      ],
+      "journal": "Finance Research LettersArticle",
+      "publication_date": "2022",
+      "year": 2022
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Dynamic connectedness between non-fungible tokens, decentralized finance, and conventional financial assets in a time-frequency framework",
+      "authors": [
+        "Z Umar",
+        "O Polat",
+        "S Choi",
+        "T Teplova"
+      ],
+      "journal": "Pacific-Basin Finance Journal",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "76",
+      "pages": "101876"
+    }
+  ]
+}
