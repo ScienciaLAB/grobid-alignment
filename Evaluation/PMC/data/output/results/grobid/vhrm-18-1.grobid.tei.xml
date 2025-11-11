@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Huge Thoracic Aortic Aneurysm Presenting with Jaundice: A Case Report</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Informa UK Limited</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-01-11">11 January 2022</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Othman</forename><surname>Nasser</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Faculty of Surgery</orgName>
+								<orgName type="department" key="dep2">College of Medicine</orgName>
+								<orgName type="institution">King Faisal University</orgName>
+								<address>
+									<settlement>Al-Ahsa</settlement>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Al</forename><surname>Mulhim</surname></persName>
+							<email>oalmulhim@kfu.edu.sa</email>
+							<idno type="ORCID">0000-0002-6074-9721</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Faculty of Surgery</orgName>
+								<orgName type="department" key="dep2">College of Medicine</orgName>
+								<orgName type="institution">King Faisal University</orgName>
+								<address>
+									<settlement>Al-Ahsa</settlement>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Othman</forename><forename type="middle">Nasser</forename><surname>Al</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Mulhim Faculty of Surgery</orgName>
+								<orgName type="department" key="dep2">College of Medicine</orgName>
+								<orgName type="institution">King Faisal University</orgName>
+								<address>
+									<addrLine>Al-Ahsa</addrLine>
+									<postBox>P.O. Box 400</postBox>
+									<postCode>31982</postCode>
+									<country key="SA">Saudi Arabia</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Huge Thoracic Aortic Aneurysm Presenting with Jaundice: A Case Report</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Vascular Health and Risk Management</title>
+						<title level="j" type="abbrev">VHRM</title>
+						<idno type="eISSN">1178-2048</idno>
+						<imprint>
+							<publisher>Informa UK Limited</publisher>
+							<biblScope unit="volume">Volume18</biblScope>
+							<biblScope unit="page" from="1" to="4"/>
+							<date type="published" when="2022-01-11">11 January 2022</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">CC66B576062A07A55206FDF48FE90EAB</idno>
+					<idno type="DOI">10.2147/vhrm.s346041</idno>
+					<note type="submission">Received: 24 October 2021 Accepted: 4 January 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>ascending aortic aneurysm</term>
+					<term>thoracic aortic aneurysm</term>
+					<term>clinical presentation</term>
+					<term>jaundice</term>
+					<term>transthoracic echocardiography</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Introduction: Thoracic aortic aneurysms (TAA) are encountered frequently in the emergency department with an obscure presentation. Most of these aneurysms are incidentally discovered while doing routine imaging studies. This report describes a case of unusual presentation of TAAs. Case Presentation: A 37-year-old male presented to the emergency department with jaundice, shortness of breath, abdominal swelling, and lower limb edema, which worsened during the previous month. The patient was worked up and diagnosed with an ascending aortic aneurysm measuring 6.9 cm associated with severe aortic insufficiency and heart failure.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion:</head><p>TAA is a life-threatening condition with indistinct signs and symptoms. A high index of suspicion and early implementation of radiological studies are prerequisites to reach a diagnosis.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Background</head><p>Thoracic aortic aneurysms are often silent. <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref> Their diagnosis usually follows a pathway in which a radiological study is being performed for a different reason, and the aneurysm is discovered coincidentally. <ref type="bibr" target="#b4">5</ref> The etiology of aneurysmal formation is incompletely understood. <ref type="bibr" target="#b5">6</ref> Most aortic aneurysms are caused by degenerative, infectious, or genetic conditions that weaken the aortic wall. <ref type="bibr" target="#b5">6</ref> Symptomatic aortic aneurysms may manifest as chest pain, discomfort, a new cardiac murmur, or more drastically as heart failure, aortic dissection, or rupture. <ref type="bibr" target="#b5">6</ref> It is estimated that 21% of patients suffering from acute aortic syndromes die before reaching the hospital. <ref type="bibr" target="#b1">2</ref> Jaundice is mainly caused by choledocholithiasis, carcinoma of the head of the pancreas, biliary strictures, pancreatitis, and sclerosing cholangitis. <ref type="bibr" target="#b6">7</ref> Jaundice is a rare presentation of abdominal aneurysms due to obstruction to the biliary tree. <ref type="bibr" target="#b6">7</ref> CT or MRI confirms the diagnosis of aortic aneurysms. <ref type="bibr" target="#b5">6</ref> Intervention by surgery or percutaneous technology is indicated when the size of the aneurysm reaches a threshold where the risk for developing complications according to the natural history of the disease is significant. <ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b7">8</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Case Presentation</head><p>A 37-year-old man who smokes but denies any previous medical illness was referred to Prince Sultan Cardiac Center complaining of worsening shortness of breath, especially during exertion, abdominal swelling, and lower limb edema. He has no family history of connective tissue disorders. Upon examination, the patient looked tired, jaundiced, and unable to lie flat on the bed. The patient was afebrile. His heart rate was 113 beats per minute, his blood pressure was 101/70 mmHg, and he saturated 97% on room air. On chest auscultation, there was an audible diastolic murmur all over the chest. The abdominal exam was unremarkable, and there was bilateral pitting edema up to the shaft of the leg. Laboratory investigations showed the following: hemoglobin of 13 g/dl, normal platelet count, elevated liver enzymes with AST of 843 U/L (Normal: 0-32 U/ L), ALT 1766 U/L (Normal 0-41 U/L), total bilirubin of 290 umol/L (Normal: 0-21 umol/L), and direct bilirubin of 200 umol/L (Normal: 0-3.4 umol/L). Creatinine was also elevated at 120 umol/L (Normal: 62-106 umol/L). The coagulation profile was abnormal, with INR 2.15 sec., while cardiac enzymes were within normal. The patient's chest x-ray showed an enlarged cardiac silhouette (Figure <ref type="figure" target="#fig_0">1</ref>). The abdominal ultrasound was normal. The patient had transthoracic echocardiography (TTE), which showed severely reduced ventricular function with an ejection fraction of about 25%, dilated both ventricles, a bicuspid aortic valve with severe regurgitation, dilated inferior vena cava, congested liver, and an ascending aortic aneurysm with a maximum diameter of 6.9 cm (Figure <ref type="figure" target="#fig_1">2</ref>). CT scan with contrast further delineated the aneurysm and its extension into the distal aorta, which was only confined to the ascending aorta (Figure <ref type="figure" target="#fig_2">3</ref>). Following an urgent heart team discussion, the patient was admitted to the intensive care unit for close observation and started on intravenous inotropes to support his circulation and optimize his condition for surgery. His blood pressure was maintained at less than 120 mmHg, and his heart rate was sustained to 55 beats per minute. The patient underwent a modified Bentall procedure in the second week of admission. The surgery was uneventful, and the patient was discharged home one week post-surgery. Tissue pathology showed degenerative changes only. The follow-up echo four weeks later  <ref type="url" target="https://doi.org/10.2147/VHRM.S346041">https://doi.org/10.2147/VHRM.S346041</ref> DovePress </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>An aneurysm can generally be defined as the enlargement of a blood vessel to more than 150% of the diameter expected for gender, age, and weight. <ref type="bibr" target="#b3">4</ref> Although the true prevalence of TAAs is unknown, it is estimated to have an incidence of at least 5-10 per 100,000 person-years. <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b8">9</ref> More than half of these aneurysms are in the ascending aorta followed in frequency by the descending thoracic aorta. Less than 10% are confined to the aortic arch. <ref type="bibr" target="#b4">5</ref> Atherosclerosis along with its risk factors, connective tissue disease (eg, Marfan syndrome), and abnormalities of the aortic valve (eg, bicuspid aortic valve) are strongly associated with the development of ascending aortic aneurysms, but sporadic cases have also been reported. <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> The majority of TAAs are asymptomatic, and identifying a patient with them represents a true challenge to health care providers. <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> TAA can be encountered during a routine radiological examination, as an acute presentation with dissection, as a part of screening the relative of a patient with a known aneurysm, or as a part of a known congenital cardiac defect. <ref type="bibr" target="#b0">1</ref> Frequently reported symptoms of thoracic aortic aneurysm include dyspnea, cough, dysphagia, hoarseness of voice, claudication, cerebrovascular events, as well as chest, abdominal, or back pain. <ref type="bibr" target="#b10">11</ref> Other unusual presentations of thoracic aneurysms reported in the literature include erosion of the overlying skin and sternum, rupture into the esophagus, compression and invasion of the pulmonary artery, superior vena cava syndrome, and recurrent laryngeal and phrenic nerve palsy. <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b17">18</ref> The most common causes of jaundice are choledocholithiasis, biliary strictures, carcinoma of the head of the pancreas, pancreatitis, and sclerosing cholangitis. <ref type="bibr" target="#b6">7</ref> Jaundice has been reported in the literature as a rare presentation of abdominal aortic aneurysm (not TAAs) because of compression and obstruction of biliary ducts. <ref type="bibr" target="#b15">16</ref> Right ventricular failure may precipitate liver congestion, while congestion reduces hepatic blood flow, decreases arterial oxygen saturation, and increases hepatic venous pressure. <ref type="bibr" target="#b18">19</ref> Laboratory abnormalities include elevated serum aminotransferase level to two to three times the upper limit of normal and hyperbilirubinemia. <ref type="bibr" target="#b18">19</ref> In our case, the patient developed biventricular failure, which resulted in hepatic congestion, and consequently, jaundice.</p><p>Unrecognized aneurysms risk rupture and dissection, which carry higher morbidity and mortality burden. <ref type="bibr" target="#b17">18</ref> To diagnose these aneurysms, the clinical history should be focused on the symptoms, risk factors, family history, and followed by detailed physical examination looking for signs of aneurysmal dilatation or its complications. <ref type="bibr" target="#b10">11</ref> Aortic imaging with echocardiography, computed tomography angiography, and magnetic resonance angiography remain the cornerstone to diagnose aortic aneurysms. <ref type="bibr" target="#b10">11</ref> Screening with transesophageal echocardiography is reasonable to evaluate the aorta in predisposed populations (eg, connective tissue disorders, bicuspid aortic valve, or screening first-degree relatives of patients with TAA). There is no recommendation for screening the general population. <ref type="bibr" target="#b4">5</ref> Blood pressure control is the cornerstone of nonsurgical management of small uncomplicated aneurysms. <ref type="bibr" target="#b17">18</ref> The significant determinants for intervention are the size of the aneurysm, rate of expansion, and associated conditions. <ref type="bibr" target="#b10">11</ref> Aneurysms are repaired when the risk of rupture exceeds the risk of repair. 5</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>The presentation of TAAs can be obscured. Focused clinical history, physical examination, and early implementation of diagnostic imaging aid in early recognition and management of aneurysms and avoid significant morbidity and mortality. Vascular Health and Risk Management 2022:18 <ref type="url" target="https://doi.org/10.2147/VHRM.S346041">https://doi.org/10.2147/VHRM.S346041</ref> DovePress 3</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 Chest X-ray showing enlarged cardiac silhouette with cardiothoracic ratio of 70%, and mild pulmonary congestion.</figDesc><graphic coords="2,54.77,456.81,235.20,234.96" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2</head><label>2</label><figDesc>Figure 2 Transthoracic echocardiography; (A) parasternal long axis view showing an ascending aortic aneurysm (#) and (B) subcostal view showing dilated inferior vena cava (**) and congested liver (***).</figDesc><graphic coords="2,305.46,54.62,235.20,445.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3</head><label>3</label><figDesc>Figure 3 CT chest axial view showing a huge ascending aortic aneurysm (*).</figDesc><graphic coords="3,71.77,54.62,235.20,237.12" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_0"><p>Al Mulhim DovepressPowered by TCPDF (www.tcpdf.org)</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Powered by TCPDF (www.tcpdf.org)</p></note>
+		</body>
+		<back>
+
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head><p>There is no funding to report.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abbreviations</head><p>TAA, thoracic aortic aneurysm; CT, computed tomography; MRI, magnetic resonance imaging; AST, aspartate aminotransferase; ALT, alanine aminotransferase; TTE, transthoracic echocardiography.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics Approval and Consent</head><p>Approved by the institutional review board at King Faisal University. The patient provided written informed consent for the case report to be published.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclosure</head><p>The author reports no conflicts of interest in this work.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">A review of thoracic aortic aneurysm disease</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Clift</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Cervi</surname></persName>
+		</author>
+		<idno type="DOI">10.1530/ERP-19-0049</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Echo Res Pract</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="R10" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Thoracic aortic aneurysm: unlocking the &quot;silent killer&quot; secrets</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Saeyeldin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Velasquez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sub</forename><surname>Mahmood</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11748-017-0874-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Gen Thorac Cardiovasc Surg</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Thoracic aortic aneurysm clinically pertinent controversies and uncertainties</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Elefteriades</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Farkas</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jacc.2009.08.084</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Coll Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="841" to="857" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Aneurysms of the ascending aorta</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lavall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Schäfers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Böhm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Laufs</surname></persName>
+		</author>
+		<idno type="DOI">10.3238/arztebl.2012.0227</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dtsch Arztebl Int</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="227" to="233" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Diagnosis and Management of Thoracic Aortic Disease</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Dudzinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Isselbacher</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11886-015-0655-z</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Cardiol Rep</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">106</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">guidelines for the diagnosis and management of patients with Thoracic Aortic Disease: a report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines, American Association for Thoracic Surgery, American College of Radiology</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Hiratzka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Bakris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Beckman</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/CIR.0b013e3181d4739e</idno>
+		<ptr target="ACCF/AHA/AATS/ACR/ASA/SCA/SCAI/SIR/STS/SVM" />
+	</analytic>
+	<monogr>
+		<title level="j">Circulation</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="266" to="e369" />
+			<date type="published" when="2010">2010. 2010</date>
+			<publisher>American Stroke Association, Society of Cardiovascular Anesthesiologists, Society for Cardiovascular Angiography and Interventions, Society of Interventional Radiology, Society of Thoracic Surgeons, and Society for Vascular Medicine</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Jaundice as a Rare Indication for Aortic Aneurysm Repair</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Rieß</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tsilimparis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Behrendt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wipper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Debus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Larena-Avellaneda</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.avsg.2015.04.080</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Vasc Surg</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page">14543</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Overview of aortic aneurysm management in the endovascular era</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Calero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Illig</surname></persName>
+		</author>
+		<idno type="DOI">10.1053/j.semvascsurg.2016.07.003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Semin Vasc Surg</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="3" to="17" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Aortic aneurysm</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mathur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Mohan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ameta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gaurav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haranahalli</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/jtim-2016-0008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Transl Int Med</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="35" to="41" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Ascending aortic aneurysm</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Alhabdan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Alsehly</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00246-011-0103-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Pediatr Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1266" to="1268" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Thoracic aortic aneurysm: optimal surveillance and treatment</title>
+		<author>
+			<persName><forename type="first">Tkm</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Desai</surname></persName>
+		</author>
+		<idno type="DOI">10.3949/ccjm.87a.19140-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cleve Clin J Med</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="557" to="568" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">An unusual presentation of thoracic aortic aneurysm rupturing into the esophagus: an autopsy case report</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Ambepitiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Michiue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bessho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kamikodai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ishikawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Maeda</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12024-009-9137-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Forensic Sci Med Pathol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="121" to="126" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Pulmonary Artery Compression and Invasion by a Ruptured Giant Thoracic Aortic Aneurysm: a Rare Presentation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Felix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Alves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Felipe</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.case.2018.02.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">CASE</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="201" to="206" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Combined Left Recurrent Laryngeal Nerve and Phrenic Nerve Palsy: a Rare Presentation of Thoracic Aortic Aneurysm</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Sarangi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Sagar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Kisku</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mohanty</surname></persName>
+		</author>
+		<idno type="DOI">10.7860/JCDR/2017/25035.9765</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Diagn Res</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The Largest Reported Giant Ascending Aortic Aneurysm Presented with Superior Vena Cava Syndrome</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bicer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Yuksel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">I</forename><surname>Kan</surname></persName>
+		</author>
+		<idno type="DOI">10.21470/1678-9741-2019-0151</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Braz J Cardiovasc Surg</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="834" to="837" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Unusual presentation of silently growing abdominal aortic aneurysm causing biliary obstruction</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Changal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sunkara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">U</forename><surname>Hamdani</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bcr-2017-220539</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ Case Rep</title>
+		<imprint>
+			<date type="published" when="2017">2017. 2017. 2017220539</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Impending rupture of aortic aneurysm eroding skin and sternum: a rare condition</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Porapakkham</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0218492319833280</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Asian Cardiovasc Thorac Ann</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="307" to="309" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Diagnosis and management issues in thoracic aortic aneurysm</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Booher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Eagle</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ahj.2011.04.010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am Heart J</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="38" to="46" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hilscher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Congestive</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cld.573</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Liver Dis</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="68" to="71" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Vascular Health and Risk Management Dovepress Publish your work in this journal Vascular Health and Risk Management is an international, peerreviewed journal of therapeutics and risk management, focusing on concise rapid reporting of clinical studies on the processes involved in the maintenance of vascular health; the monitoring, prevention and treatment of vascular disease and its sequelae; and the involvement of metabolic disorders, particularly diabetes</title>
+		<ptr target="https://www.dovepress.com/vascular-health-and-risk-management-journal" />
+	</analytic>
+	<monogr>
+		<title level="j">DovePress Vascular Health and Risk Management</title>
+		<imprint>
+			<biblScope unit="volume">2022</biblScope>
+			<biblScope unit="page">18</biblScope>
+		</imprint>
+	</monogr>
+	<note>This journal is indexed on PubMed Central and MedLine. The manuscript management system is completely online and includes a very quick and fair peerreview system, which is all easy to use Submit your manuscript here</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

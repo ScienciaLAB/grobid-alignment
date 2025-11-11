@@ -1,0 +1,1296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">SENP5 promotes endometrial cancer cell growth by regulating β-catenin deSUMOylation to enhance GPX4-resistance to ferroptosis</title>
+				<funder ref="#_V9N3Tmz">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_HTGvY9G">
+					<orgName type="full">Ningxia Natural Science Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-05-24">2025-05-24</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Ziyuan</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Yongmei</forename><surname>Zhang</surname></persName>
+							<email>zhangyongmei008@163.com</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yongfang</forename><surname>Zhang</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Qiuhong</forename><surname>Deng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yandong</forename><surname>Xi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wanxia</forename><surname>He</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiaolong</forename><surname>Ma</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Gynecology</orgName>
+								<orgName type="institution">Yinchuan First People&apos;s Hospital</orgName>
+								<address>
+									<addrLine>No. 2 Liqun West Street</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department">Xingqing District</orgName>
+								<address>
+									<postCode>750001</postCode>
+									<settlement>Yinchuan City Ningxia</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">SENP5 promotes endometrial cancer cell growth by regulating β-catenin deSUMOylation to enhance GPX4-resistance to ferroptosis</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">European Journal of Medical Research</title>
+						<title level="j" type="abbrev">Eur J Med Res</title>
+						<idno type="eISSN">2047-783X</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<biblScope unit="volume">30</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<date type="published" when="2025-05-24" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">C8F4D76BDCDE7F7219DCC9558C3A71B7</idno>
+					<idno type="DOI">10.1186/s40001-025-02662-9</idno>
+					<note type="submission">Received: 30 December 2024 Accepted: 4 May 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Endometrial cancer</term>
+					<term>Ferroptosis</term>
+					<term>DeSUMOylation</term>
+					<term>SENP5</term>
+					<term>β-Catenin</term>
+					<term>GPX4</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background Endometrial cancer (EC) is a significant and serious gynecological cancer, constituting a considerable risk to women's health. The desumoylation of SUMO specific peptidase 5 (SENP5) is intricately linked with various cancers. Nonetheless, the function of SENP5 in EC and its regulation of EC progression through the related mechanism of desumoylation modification remain elusive.</p><p>Methods Five samples of EC tumor tissues, along with para-cancerous tissues, were obtained. The expression of SENP5 in EC was assessed using reverse transcription-polymerase chain reaction (RT-qPCR), immunohistochemistry (IHC), and Western blot. HEC-1-B cells were treated with liposomes to interfere SENP5 and/or β-catenin expression. The methodologies employed to assess the impact of SENP5 on the proliferation of EC cells via β-catenin included RT-qPCR, Western blot, CCK8, EDU, and C11-BODIPY methods. Western blot, co-immunoprecipitation (CO-IP), and SUMOylation analysis were conducted to investigate the desumoylation modification of β-catenin by SENP5.</p><p>Results SENP5 exhibited elevated expression levels in EC cancer tissues and was correlated with a negative prognosis for patients diagnosed with EC. The suppression of SENP5 inhibited the expression of β-catenin and GPX4, activated ferroptosis, and inhibited HEC-1-B -cell proliferation. Knockdown of β-catenin counteracted the impact of SENP5 overexpression on ferroptosis and HEC-1-B proliferation. In addition, SENP5 stabilized β-catenin level in HEC-1-B cells through desumoylation modification of the β-catenin protein.</p><p>Conclusions SENP5 promotes GPX4-mediated ferroptosis resistance, thereby enhancing the proliferation of EC cells by regulating β-catenin desumoylation, this finding indicates that SENP5 may serve as a promising target for therapeutic interventions in the treatment of EC.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Background</head><p>Endometrial carcinoma (EC) is a prevalent gynecological cancer globally and ranks among the three primary malignancies affecting female reproductive tract. Its incidence tends to rise with advancing age <ref type="bibr" target="#b0">[1]</ref>. According to statistics, the 5-year survival rate for patients with early stage EC exceeds 90%, while it is only 20% for advanced stage patients <ref type="bibr" target="#b1">[2]</ref>. Currently, with the increasing stress in people's lives, the incidence of EC is becoming younger. However, the treatment options for EC, such as surgical resection, hormone therapy, chemotherapy, and radiation therapy, are mainly suitable for early stage patients and have poor efficacy for advanced-stage patients <ref type="bibr" target="#b2">[3]</ref>. Therefore, elucidating the molecular mechanisms of EC progression and finding new potential biomarkers are critical for enhancing clinical diagnosis, treatment, and prognosis of EC.</p><p>Ferroptosis is a type of non-apoptotic cell death characterized by oxidative damage to cell membrane phospholipids, which is driven by iron. Several studies have highlighted that inducing ferroptosis may become a new cancer treatment method. Much evidences show that the advancement of malignant tumors, including endometrial cancer, prostate cancer, breast cancer, and others, can be effectively hindered by promoting ferroptosis <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref>. Glutathione peroxidase 4 (GPX4), a member of the glutathione peroxidase family, is essential for reducing lipid peroxides, thereby safeguarding cells against oxidative damage <ref type="bibr" target="#b6">[7]</ref>. It is crucial in controlling the process of ferroptosis. Research has indicated that GPX4 can inhibit ferroptosis and promote the metastasis of prostate cancer <ref type="bibr" target="#b7">[8]</ref> and gastric cancer <ref type="bibr" target="#b8">[9]</ref>. Interestingly, a recent study showed that GPX4 is significantly expressed in EC tissues and inhibits ferroptosis and promotes the aggressive development of EC through the transcriptional activation of ELK1 <ref type="bibr" target="#b3">[4]</ref>. However, the upstream molecular mechanisms regulating GPX4 in EC remain shrouded in mystery.</p><p>β-Catenin is a protein that has been conserved throughout evolution and is encoded by the CTNNB1 gene, which is dysregulated in the early stages of EC <ref type="bibr" target="#b9">[10]</ref>. Dysregulated β-catenin translocates to the nucleus, regulating cancer cell death and proliferation, further inducing earlier and more aggressive endometrial carcinoma <ref type="bibr" target="#b10">[11]</ref>. β-Catenin was found to have an inhibitory effect on ferroptosis in cancer in recent years <ref type="bibr" target="#b11">[12]</ref>. Dysregulated β-catenin can trigger the expression of genes that regulate ferroptosis, including GPX4 <ref type="bibr" target="#b12">[13]</ref>, COX2 <ref type="bibr" target="#b13">[14]</ref>, SCD1 <ref type="bibr" target="#b14">[15]</ref>, which can prevent ferroptosis in cancer and accelerating the progression of cancer. However, the regulatory mechanism of β-catenin on ferroptosis in EC is remains uncertain.</p><p>SUMOylation is crucial in the development of several diseases, including tumors <ref type="bibr" target="#b15">[16]</ref>. SUMOylation modification can regulate the stability, degradation, or localization of proteins, thereby exerting regulatory effects in multiple organs and systems of the body, such as the activation of transcription factors and protein-protein interactions <ref type="bibr" target="#b16">[17]</ref>. Numerous proteins that play a crucial role in maintaining normal cellular functions are influenced by SUMOylation. Interestingly, relevant research reports have indicated that β-catenin transcriptional activity is affected by SUMOylation <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b18">19]</ref>. SUMOspecific proteases (SENP) play a crucial role in reversing SUMOylation, helping to regulate the balance between SUMOylated and unmodified proteins within cells <ref type="bibr" target="#b19">[20]</ref>. SUMO specific peptidase 5 (SENP5) is a functional SUMO-specific protease <ref type="bibr" target="#b20">[21]</ref>, and research indicates that SENP5 is instrumental in controlling the function of oncogenes in various cancers, including hepatocellular carcinoma, breast cancer, osteosarcoma, and oral squamous cell carcinoma <ref type="bibr" target="#b21">[22]</ref>. Nonetheless, the function of SENP5 in EC progression through the regulation of β-catenin protein deSUMOylation remains unclear.</p><p>Therefore, in this study, we collected EC cancer tissues and para-cancerous tissues samples to detect the expression of SENP5. Furthermore, we further explored the specific role of SENP5 in EC in vitro and uncovered a novel mechanism by which SENP5 suppresses ferroptosis by deSUMOylating β-catenin in EC, suggesting that SENP5 could be a potential target for clinical treatment of EC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical specimens</head><p>Five paired EC cancer tissues and para-cancerous tissues were collected from EC patients who underwent the surgery to remove endometrial cancer at Yinchuan First People's Hospital during February 2023 to May 2024. All patients were pathologically diagnosed with cancer by three pathologists. Inclusion criteria: (1) all patients had no history of other cancer-related treatment; (2) all patients did not receive immunotherapy; and (3) not all patients underwent chemotherapy or radiation treatment. The Ethics Committee of Yinchuan First People's Hospital granted approval for the collection of specimens, and all participants provided their informed consent by signing the necessary forms.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cells culture</head><p>The EC cell line HEC-1-B was purchased from Pricella Biotechnology Co., Ltd. (Wuhan, China). HEC-1-B cells were cultured in RPMI 1640 medium containing 10% fetal bovine serum, 1 × 10 5 U/L penicillin, and 100 mg/L streptomycin at a 37 °C, 5% CO 2 incubator.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cells transfection</head><p>When HEC-1-B cells reached 85% confluency, they were transfected using Lipofectamine 2000 (11668-030, Thermo Fisher Scientific, USA) according to the manufacturer's instructions. The transfected cells were divided into three subgroups.</p><p>Subgroups one: For the si-SENP5 group and si-NC group, HEC-1-B cells were transfected with si-SENP5 or si-NC utilizing the Lipofectamine transfection reagent.</p><p>Subgroups two: For the si-SENP5 + Fer-1 group, si-SENP5 + Lip-1 group, si-SENP5 + Nec-1 group, and si-SENP5 + Z-VAD-FMK group, Liproxstatin-1 (Lip-1) at a concentration of 0.2 µmol/L, Ferrostatin-1 (Fer-1) at a concentration of 1 µmol/L, Necrostatin-1 (Nec-1) at a concentration of 10 µmol/L, and Z-VAD-FMK at a concentration of 10 µmol/L were separately added to HEC-1-B cells with SENP5 knockdown.</p><p>Subgroups three: For the NC + si-NC group, SENP5 + si-NC group, NC + si-β-catenin group, and SENP5 + si-β-catenin group, OE-SENP5 or OE-NC was first transfected into HEC-1-B cells using Lipofectamine, followingly, si-β-catenin or si-NC were transfected into HEC-1-B cells previously treated with OE-SENP5 or OE-NC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cells counting kit-8 (CCK-8) assay</head><p>HEC-1-B cells from each experimental group were carefully placed into 96-well plates and cultured for 48 h and then the old medium was discarded for fresh medium, and a splash of 10 μL of CCK 8 solution was introduced to each well, setting the stage for the next phase of experimentation. Following a 2-h incubation period, the absorbance was recorded at a wavelength of 450 nm with the help of a microplate reader (Varioskan LUX, Thermo Fisher Scientific, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5-Ethynyl-2ʹ-deoxyuridine (EdU) assay</head><p>The HEC-1-B cells in each group were seeded in 96-well plates. 10 μM EdU (C0071L, Beyotime) was introduced and the cells were incubated for 2 h at 25 °C. Following this incubation, the cells were stained with DAPI for 10 min and subsequently examined using a fluorescence microscopy (bx53, Olympus, Japan).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunofluorescence staining</head><p>HEC-1-B in each experimental group were fixed with 4% paraformaldehyde for 30 min at 25 °C, and another 0.5% immunostained permeable solution (Triton X-100) was added for 15 min. Subsequently, the antibody supplemented with SENP5 (1:200, PA5-104468, Thermo Fisher Scientific, USA) or β-catenin (1:200, MA5-34961, Thermo Fisher Scientific, USA) was incubated for 4℃ overnight. Cells were incubated with fluorescently labeled secondary antibody (1:100, P0186, Beyotime, Shanghai, China) for 1 h before staining nuclei with DAPI in following day. Following, the diluent of the DAPI was added to incubate for 10 min. Finally, fluorescence images were taken under a fluorescence microscope (bx53, Olympus, Japan).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Co-immunoprecipitation (CO-IP) assay</head><p>Co-IP assay was conducted in accordance with established protocols as referenced in the literature <ref type="bibr" target="#b22">[23]</ref>. In summary, cells were collected using IP lysis buffer, followed by a 40-min incubation on ice. Subsequently, the samples were centrifuged at 12,000×g for 10 min at a temperature of 4 °C. Cell lysates were treated overnight with a gentle swirl, using antibodies that target SENP5 (19529-1-AP, Proteintech, Wuhan, China) and β-catenin (17565-1-AP, Proteintech, Wuhan, China), or a negative control IgG, along with protein A/G agarose beads. Once the samples were separated using SDS-PAGE, the resulting immunoprecipitates were then put through the rigorous process of Western blot analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SUMOylation assay</head><p>Following previous report <ref type="bibr" target="#b23">[24]</ref>, in brief, we lysed the cells with RIPA buffer and subsequently sonicated the lysates. The cell lysates were subsequently centrifuged at 14,000 rpm for 10 min at a temperature of 4 ℃, after which the clear supernatant was carefully gathered. The supernatant was subsequently incubated with the primary antibody: β-catenin (1:1000, ab32572, Abcam, Shanghai, China) or SUMO2 (1:1000, 11251-1-AP, proteintech, Wuhan, China) gently shaken for 4 h at 4 ℃, after which 50 μL of magnetic protein A/G was introduced, and the beads were treated for 120 min at 4 ℃ and assessed by protein blot analysis. The fusion protein vector HA-βcatenin, as well as SUMO1, SUMO2 and SUMO3 labeled by Myc for Co-IP cell transfection and Flag-SENP5, were developed and produced by LMAI Bio (Shanghai, China).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lipid reactive oxygen species (ROS) level assay</head><p>Lipid ROS was identified using C11-BODIPY ® 581/591 (D3861, Thermo Fisher Scientific). HEC-1-B cells were seeded in six-well plates and stimulated with Liperfluo (1 mM) for 30 min at 37 ℃. The samples were then meticulously examined using FlowJo V10 software (FACS Calibur, BD Biosciences, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Glutathione (GSH) and Fe 2+ assay</head><p>Cells were collected and RIPA buffer was used to lyse the cells. Following the manufacturer's guidelines, we evaluated the levels of GSH and Fe 2+ within the cells using the GSH ratio assay kit (ab138881, Abcam, Shanghai, China) and the Fe 2+ assay kit (ab83366, Abcam, Shanghai, China).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reverse transcription-polymerase chain reaction (RT-qPCR)</head><p>Cells were treated with Trizol reagent (T9108, TaKaRa, Japan) to extract their total RNA. cDNA synthesis was performed following the instructions of the reverse transcription kit (RR036 A, Takara, Japan). The reaction parameters included denaturation at 95 °C for 10 min, annealing at 95 °C for 15 s, extension at 60 °C for 1 min, and 40 cycles. The results were calculated by 2 -ΔΔCt . Primer sequences are shown in Table <ref type="table" target="#tab_0">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Western blot</head><p>The total protein concentration was measured using the BCA protein quantification kit (ab102536, Abcam, Shanghai, China). A sample of twenty micrograms of protein was put through the exciting process of 10% SDSpolyacrylamide gel electrophoresis, and then it made its way onto a PVDF membrane for further analysis. The membrane was treated with 5% BSA in PBST at 25 °C for 2 h to block it, and afterward, it was incubated overnight at 4 °C with antibodies targeting SENP5 (ab58420, Abcam, Shanghai, China), β-catenin (ab32572, Abcam, Shanghai, China), GPX4 (ab41787, Abcam, Shanghai, China), β-actin (ab8227, Abcam, Shanghai, China), and GAPDH (ab9485, Abcam, Shanghai, China). On the second day, the membrane was incubated with HRP-conjugated secondary antibodies (ab288151, Abcam, Shanghai, China) at 25 ℃ for 1.5 h. The chemiluminescence reagent was applied dropwise onto the membrane. The protein bands were subsequently visualized using a developing solution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>We conducted our statistical analysis with the help of SPSS 21.0 and GraphPad Prism 7.0 software. The data were expressed as mean ± standard deviation (SD). To compare two groups, we employed the independent sample t test, while for multiple groups, we turned to oneway analysis of variance. A P value of less than 0.05 was deemed to hold statistical significance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>High expression of SENP5 in EC tissues is associated with poor prognosis in EC patients</head><p>First, we collected 5 pairs of EC cancer tissues and paracancerous tissues to assess SENP5 level in EC. The IHC results showed abnormal expression of SENP5 in EC tissues, with a significant increase in the positive expression levels of SENP5 observed in cancerous tissues (Fig. <ref type="figure" target="#fig_0">1A</ref>). Furthermore, RT-qPCR and Western blot results also indicated a notably higher expression of SENP5 in EC cancer tissues when compared to para-cancerous tissues (P &lt; 0.001) (Fig. <ref type="figure" target="#fig_0">1B</ref>, <ref type="figure">C</ref>). Importantly, through GEPIA bioinformatics analysis, our research indicates that elevated levels of SENP5 expression are strongly associated with unfavorable outcomes in patients with EC, as it notably reduces their overall survival rates (Fig. <ref type="figure" target="#fig_0">1D</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SENP5 promotes proliferation of EC cells by inhibiting ferroptosis</head><p>Ferroptosis is an important mechanism in the progression of EC <ref type="bibr" target="#b24">[25]</ref>. To explore the role of SENP5 in the progression of EC through the regulation of ferroptosis, we first transfected si-NC or si-SENP5 into HEC-1-B cells and evaluated the transfection efficiency by RT-qPCR and Western blot (P &lt; 0.001) (Fig. <ref type="figure" target="#fig_1">2A</ref>, <ref type="figure">B</ref>), confirming successful knockdown of SENP5 expression in HEC-1-B cells. Subsequently, we treated HEC-1-B cells with ferroptosis inhibitor Fer-1 and Lip-1, necrosis inhibitor Nec-1, and apoptosis inhibitor Z-VAD-FMK, respectively. CCK-8 results showed that silencing SENP5 obviously reduced the viability of HEC-1-B cells (P &lt; 0.001), and treatment with Fer-1 or Lip-1 reversed the effect of si-SENP5 on cell viability, to some extent enhancing the viability of HEC-1-B cells (P &lt; 0.001). Treatment with Nec-1 or Z-VAD-FMK also partly reversed the inhibition of cell viability by si-SENP5, but this reversal effect was not as pronounced as that seen after Fer-1 or Lip-1 treatment (P &lt; 0.05, Fig. <ref type="figure" target="#fig_1">2C</ref>). Similarly, the findings from the EdU assays revealed that silencing SENP5 resulted in a decrease in the proliferation of EC cells (P &lt; 0.001). Inhibition of ferroptosis alleviated the growth inhibition caused by SENP5 silencing (P &lt; 0.001), while inhibition of necrosis and apoptosis had a limited effect on the inhibition of cell growth caused by SENP5 silencing (P&lt; 0.05, Fig. <ref type="figure" target="#fig_1">2D</ref>, <ref type="figure">E</ref>). The findings indicate that SENP5 plays a role in inhibiting ferroptosis, and thus facilitates the proliferation of EC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Silencing SENP5 inhibits the expression of β-catenin and GPX4 to activate ferroptosis in EC cells</head><p>We then investigated the molecular mechanisms through which SENP5 influences ferroptosis in EC. As we known, β-catenin and GPX4 are crucial elements that prevent ferroptosis <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>, we, therefore, evaluated the effects of SENP5 knockdown on β-catenin and GPX4 expression. The RT-qPCR results showed that silencing SENP5 significantly decreased GPX4 mRNA levels (P &lt; 0.001), while only slightly decreased β-catenin mRNA levels in HEC-1-B cells (P &lt; 0.05) (Fig. <ref type="figure" target="#fig_2">3A</ref>). The findings from the Western blot analysis revealed silencing SENP5 evidently downregulated β-catenin (P &lt; 0.001) and GPX4 (P &lt; 0.001) protein levels in HEC-1-B cells (Fig. <ref type="figure" target="#fig_2">3B</ref>). Moreover, we found that silencing SENP5 significantly elevated the concentration of Fe 2 + (P &lt; 0.001), promoted ROS accumulation (P &lt; 0.001), and decreased the antilipid oxidation factor GSH/GSSG level in HEC-1-B cells (P &lt;0.001, Fig. <ref type="figure" target="#fig_2">3C-E</ref>). The findings indicate that knockdown of SENP5 activates ferroptosis by inhibiting β-catenin and GPX4 level in EC cells.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SENP5 promotes the expression of GPX4 in EC cells through β-catenin</head><p>It is known that GPX4 can act as a cancer-promoting factor by inhibiting ferroptosis to promote cancer progression, including EC <ref type="bibr" target="#b27">[28]</ref>. Research has unveiled that β-catenin has the remarkable ability to enhance GPX4 level and inhibit ferroptosis <ref type="bibr" target="#b28">[29]</ref>. Based on this, we investigated whether SENP5 affects ferroptosis in EC cells through β-catenin/GPX4. We first transfected OE-NC, OE-SENP5, si-NC, and si-β-catenin into HEC-1-B cells, and the findings from RT-qPCR and Western blot analyses disclosed a successful and significant increase in the levels of SENP5 expression (P &lt; 0.001) and a knockdown of β-catenin (P &lt; 0.001) in HEC-1-B cells (Fig. <ref type="figure" target="#fig_3">4A-D</ref>).</p><p>The findings revealed that when SENP5 levels were heightened, there was a notable boost in GPX4 expression within HEC-1-B cells (P &lt; 0.001), while silencing β-catenin blocked the enhancing influence of SENP5 overexpression on GPX4 expression in HEC-1-B cells, obviously downregulating GPX4 expression (P &lt; 0.001, Fig. <ref type="figure" target="#fig_3">4E</ref>, <ref type="figure">F</ref>). In all, SENP5 upregulates GPX4 level in EC cells via β-catenin.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SENP5 overexpression inhibits ferroptosis and promotes proliferation of EC cells through β-catenin</head><p>We further investigated whether SENP5 regulates ferroptosis and proliferation of EC cells through β-catenin. CCK-8 and EdU results indicated that boosting SENP5 levels enhanced the viability (P &lt; 0.001) and proliferation (P&lt; 0.001) of HEC-1-B cells; however, this effect was somewhat diminished in the si-β-catenin group (P&lt;0.001, Fig. <ref type="figure" target="#fig_4">5A-C</ref>). In addition, overexpression of SENP5 significantly reduced the levels of Fe 2+ and ROS (P &lt; 0.001), but promoted GSH/GSSG level (P &lt; 0.001). Consistently, silencing β-catenin reversed these effects, leading to increased accumulation of Fe 2+ and ROS (P &lt; 0.001) and decreased GSH/GSSG levels (P &lt; 0.001) after overexpression of SENP5 (Fig. <ref type="figure" target="#fig_4">5D-F</ref>). The above results suggest that SENP5 inhibits ferroptosis and promotes proliferation of EC cells through β-catenin. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SENP5 promotes the β-catenin deSUMOylation to stabilize its expression</head><p>Research has indicated that β-catenin is controlled by SUMOylation <ref type="bibr" target="#b29">[30]</ref>, and SENP5 belongs to the SENP family, which is capable of controlling the deSUMOylation of target proteins <ref type="bibr" target="#b30">[31]</ref>. Therefore, we next investigated whether SENP5 regulates the deSUMOylation of β-catenin. First, immunofluorescence staining revealed co-expression of SENP5 and β-catenin in HEC-1-B cells (Fig. <ref type="figure" target="#fig_5">6A</ref>). Co-IP analysis also indicated an interaction between SENP5 and β-catenin (Fig. <ref type="figure" target="#fig_5">6B</ref>). Next, based on the SUMOplot ™ scoring system (<ref type="url" target="https://www.abcepta.com/sumoplot">https:// www. abcep  ta. com/ sumop lot</ref>), we predicted potential SUMOylation sites on β-catenin, and K233 was found to have a high probability of being a SUMOylation site, indicating that SUMOylation could be crucial for the stability and expression of β-catenin (Fig. <ref type="figure" target="#fig_5">6C</ref>). To confirm that SENP5 regulates the deSUMOylation of β-catenin in EC cells, HEC-1-B cells were simultaneously transfected with HA-tagged β-catenin and Myc-tagged SUMO1, SUMO2, or SUMO3, and then analyzed through immunoblotting using an HA antibody. The results showed that when β-catenin was co-expressed with SUMO2, an HA antibody identified a band with a greater molecular weight than β-catenin, indicating that β-catenin can bind to SUMO2 (Fig. <ref type="figure" target="#fig_5">6D</ref>). Furthermore, the addition of a SUMOylation inhibitor (ML-792) reversed the inhibitory effect of SENP5 silencing on β-catenin and promoted β-catenin level (P &lt; 0.001, Fig. <ref type="figure" target="#fig_5">6E</ref>). In all, SENP5 stabilizes the expression of β-catenin through regulating its deSUMOylation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>EC is a type of epithelial malignant tumor that originates from the endometrial gland, accounting for 20-30% of malignant tumors that afflict the female reproductive system, with a high incidence and mortality rate <ref type="bibr" target="#b31">[32]</ref>. Therefore, identifying new molecules and related molecular mechanisms that promote the progression of EC will aid in the formulation of more effective EC treatment strategies. SENP5 is a member of the SENP-specific proteinase family and plays a significant role in a range of biological processes, including cell cycle, autophagy, and apoptosis by mediating protein de-SUMOylation <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b30">31]</ref>.</p><p>Research has indicated that an imbalance in the expression of SENP5 may result in cellular dysfunction and induce various cancers. Several studies based on clinical tumor samples have reported high expression of SENP5 in various malignancies, including liver cancer, colorectal cancer, and breast cancer, and patients with high SENP5 expression have poor prognosis <ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref><ref type="bibr" target="#b34">[35]</ref>. However, the function of SENP5 in EC progression remains ambiguous. In this research, we observed that SENP5 exhibited elevated expression levels in EC cancer tissues and was associated with unfavorable prognostic outcomes in patients diagnosed with EC, which suggests that SENP5 has the potential to function as an oncogene in EC. However, the role and related mechanisms of SENP5 in EC still need further exploration.</p><p>Ferroptosis is an emerging form of non-apoptotic regulated cell death pathway, which is marked by the buildup of lipid peroxides that depend on iron and has shown great potential in cancer treatment <ref type="bibr" target="#b35">[36]</ref>. Many studies have validated the important function of ferroptosis in eliminating cancer cells and preventing the progression of cancer <ref type="bibr" target="#b36">[37]</ref>. Yin et al. <ref type="bibr" target="#b37">[38]</ref> found that the NRF1/RAN/DLD protein complex regulated the transcription of CLTRN, thus activating the ferroptosis pathway and increasing the radiation sensitivity of hepatocellular carcinoma cells. Ovarian cancer cells are susceptible to ferroptosis. Greenshields et al. <ref type="bibr" target="#b38">[39]</ref> demonstrated that artemisinin has the remarkable ability to trigger ferroptosis in ovarian cancer cells in an ROSdependent manner, showing strong anti-proliferative and cytotoxic effects. In addition, researchers have found that in EC, the process of ferroptosis is abnormally regulated, and the application of ferroptosis activators can lead to apoptosis <ref type="bibr" target="#b3">[4]</ref>. Interestingly, recent studies have confirmed that SENP5, a homologous protein of SENP1, can inhibit ferroptosis and participate in cancer progression, such as squamous cell carcinoma and lung cancer <ref type="bibr" target="#b39">[40,</ref><ref type="bibr" target="#b40">41]</ref>. However, the role of SENP5 in the progression of EC through the regulation of ferroptosis remains ambiguous. In the present study, we observed that silencing SENP5 significantly decreased cell viability and proliferation in EC cells. Importantly, our results demonstrated that ferroptosis inhibitors, specifically Fer-1 and Lip-1, effectively reversed the effects of SENP5 knockdown on EC cell proliferation and viability. Specifically, treatment of HEC-1-B cells with either Fer-1 or Lip-1 significantly alleviated the inhibitory effects of SENP5 knockdown on cell growth, indicating that ferroptosis plays a central role in mediating the biological functions of SENP5 in EC. In contrast, inhibitors of necrosis (Nec-1) and apoptosis (Z-VAD-FMK) had limited effects on reversing the proliferation inhibition caused by SENP5 silencing, further highlighting the specificity of ferroptosis in this context. In addition, we found that silencing SENP5 promoted the accumulation of Fe 2 ⁺ and ROS in EC cells while reducing GSH content, corroborating the activation of ferroptosis-specific metabolic signatures. These findings underscore the importance of targeting ferroptosis pathways in EC therapy and provide mechanistic insights into how SENP5 promotes EC progression by suppressing ferroptosis. Our findings provide the first evidence that SENP5 promotes EC cell proliferation through inhibition of ferroptosis.</p><p>GPX4 serves as a crucial regulatory element in ferroptosis, which employs reduced glutathione to transform lipid hydroperoxides into alcohols, thereby reducing lipid peroxidation and inhibiting ferroptotic cell death <ref type="bibr" target="#b41">[42]</ref>. The elevated expression of GPX4 in tumors is strongly correlated with tumor occurrence and metastasis. Multiple studies have confirmed that dysregulated GPX4 facilitates the malignant progression of EC by suppressing ferroptosis <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b42">43]</ref>. Our research revealed that silencing SENP5 markedly inhibited GPX4 expression in EC cells, suggesting that SENP5 may facilitate the advancement of EC by modulating GPX4 to inhibit ferroptosis.</p><p>β-Catenin is a protein that has been conserved throughout evolution and is essential for cell adhesion as well as the transduction of Wnt signaling pathways. In addition, it is significantly involved in the process of tumorigenesis <ref type="bibr" target="#b43">[44]</ref>. Specifically, changes in β-catenin or components of the destruction complex have been confirmed as early events in EC <ref type="bibr" target="#b10">[11]</ref>, but the exact molecular mechanisms regulating β-catenin in EC are largely unknown. Our data suggest that silencing SENP5 significantly inhibits β-catenin expression in EC cells, and knockdown of β-catenin reverses the proliferative influence of SENP5 on EC cells, indicating that SENP5 may participate in the progression of EC by modulating β-catenin activity. Interestingly, several studies have emphasized the inhibitory function of β-catenin in ferroptosis in cancer. Wang et al. <ref type="bibr" target="#b41">[42]</ref> demonstrated that the β-catenin/TCF4 transcriptional complex directly interacts with the promoter region of GPX4, resulting in an increase in it and conferring resistance to ferroptotic cell death in gastric cancer. Tang et al. <ref type="bibr" target="#b44">[45]</ref> demonstrated that USP8 plays a crucial role in stabilizing the β-catenin protein by preventing K48-specific polyubiquitination, upregulating GPX4 protein levels, and inhibiting ferroptosis, promoting the development of hepatocellular carcinoma. Similarly, our research findings indicate that silencing β-catenin can reverse the effects of SENP5 overexpression on multiple cellular parameters. Specifically, silencing β-catenin counteracted the SENP5-induced increases in GPX4 levels and decreased in intracellular Fe 2 ⁺ levels while also mitigating the reduction in lipid ROS accumulation and the increase in GSH/GSSG ratios. These findings suggest that β-catenin plays a crucial role in mediating the antiferroptotic and proliferative effects of SENP5 through the regulation of GPX4 expression. However, the regulatory mechanism of SENP5 on β-catenin still needs further elucidation.</p><p>The activity of β-catenin is a critical factor in the regulation of tumor development. Research has demonstrated that the protein stability of the β-catenin can be modulated via post-translational modification (SUMOylation) <ref type="bibr" target="#b29">[30]</ref>. Research has demonstrated that SUMO-specific proteinases (SENPs) regulate the SUMOylation status of β-catenin protein. SENP7S modulates the deSUMOylation process of β-catenin, thereby suppressing β-catenin signaling and the transformation of mammary epithelial cells <ref type="bibr" target="#b19">[20]</ref>. SENP2 is instrumental in modulating the proliferation of hepatocellular carcinoma (HCC) cells by regulating the stability of β-catenin through SUMOylation <ref type="bibr" target="#b45">[46]</ref>. SENP5 stands out as a key player in the SENP family, but the mechanism of its regulation of β-catenin SUMOylation is not clear. SENP5 exhibits an interaction with β-catenin in EC cells, and silencing SENP5 inhibits β-catenin expression, while treatment with a SUMOylation inhibitor (ML-792) significantly upregulates β-catenin protein expression in EC cells, as found in this study. SENP5 stabilizes the expression of β-catenin in EC cells through deSUMOylation modification, as first demonstrated in this experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Our results indicate that SENP5 is significantly elevated in EC cancer tissues and correlates with a less favorable prognosis for patients with EC. Silencing SENP5 inhibits β-catenin and GPX4 levels, activates ferroptosis, and inhibits HEC-1-B-cell proliferation. Mechanistically, SENP5 stabilizes β-catenin expression in HEC-1-B cells through deSUMOylation modification of β-catenin protein, promoting resistance to GPX4-mediated ferroptosis and further accelerating the progression of EC. Our findings indicate that inhibiting SENP5 could be a key approach in treating EC and offer novel perspectives on the role of post-translational modifications in EC.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1</head><label>1</label><figDesc>Fig. 1 High expression of SENP5 in EC tissues is associated with poor prognosis in EC patients. Five pairs of EC cancer tissues and para-cancerous tissues were collected. A SENP 5 expression in EC cancer tissues and para-cancerous tissues was detected by IHC staining. B, C RT-qPCR and Western blot in the evaluation of SENP5 mRNA and protein expression in EC cancer tissues and para-cancerous tissues. D GEPIA analysis revealed the correlation between high SENP 5 expression and prognosis in EC patients (***P &lt; 0.001 vs. para-cancerous tissue group)</figDesc><graphic coords="5,62.38,88.58,470.52,310.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2</head><label>2</label><figDesc>Fig. 2 SENP5 promotes proliferation of EC cells by inhibiting ferroptosis. SENP5 was knocked down in HEC-1-B cells and HEC-1-B cells were subsequently treated with the ferroptosis inhibitors Fer-1 and Lip-1, the necroptosis inhibitor Nec-1, and the apoptosis inhibitor Z-VAD-FMK. A, B RT-qPCR and Western blot to assess the transfection efficiency of SENP 5 in HEC-1-B. C HEC-1-B-cell viability was measured by CCK-8. D, E EdU staining was used to assay HEC-1-B-cell proliferation (***P &lt; 0.001 vs. control group; # P &lt; 0.05, ### P &lt; 0.001 vs. si-SENP5 group; &amp;&amp;&amp; P &lt; 0.001 vs. si-SENP5 + Fer-1 group; ^^^P &lt; 0.001 vs. si-SENP5 + Lip-1 group)</figDesc><graphic coords="6,62.38,88.58,470.52,461.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3</head><label>3</label><figDesc>Fig. 3 Silencing SENP5 inhibits the expression of β-catenin and GPX4 to activate ferroptosis in EC cells. Si-NC or si-SENP5 were transfected into HEC-1-B cells. A, B RT-qPCR and Western blot were used to detect β-catenin and GPX4 expression in HEC-1-B cells. C Fe 2+ content of HEC-1-B cells was measured by Fe 2+ assay kit. D ROS levels in HEC-1-B cells were determined by C11-BODIPY assay. E Level of GSH/GSSG in HEC-1-B cells was detected by ELISA (*P &lt; 0.05, ***P &lt; 0.001 vs. si-NC group)</figDesc><graphic coords="7,62.38,88.58,470.52,268.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4</head><label>4</label><figDesc>Fig. 4 SENP5 promotes the expression of GPX4 in EC cells through β-catenin. OE-NC, OE-SENP5, si-NC, and si-β-catenin were transfected into HEC-1-B cells, and then transfected si-NC and si-β-catenin into OE-NC or OE-SENP5-treated HEC-1-B cells. A, B RT-qPCR and Western blot was used to assess the transfection efficiency of SENP5 in HEC-1-B cells. C, D RT-qPCR and Western blot assessed the transfection efficiency of β-catenin in HEC-1-B cells. E, F RT-qPCR and Western blot assessed the effects of SENP5 overexpression and β-catenin silencing on GPX4 expression in HEC-1-B cells (***P &lt; 0.001 vs. control group and NC + si-NC group; ### P &lt; 0.001 vs. SENP5 + si-NC group)</figDesc><graphic coords="8,62.38,88.58,470.52,407.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5</head><label>5</label><figDesc>Fig. 5 SENP5 overexpression inhibits ferroptosis and promotes proliferation of EC cells through β-catenin. OE-NC and OE-SENP5 were transfected into HEC-1-B cells, and then transfected si-NC or si-β-catenin into OE-NC or OE-SENP5-treated HEC-1-B cells. A CCK8 assay was used to evaluate the viability of HEC-1-B cells. B, C. EdU staining was performed to assess the proliferation of HEC-1-B cells. D Fe 2+ content of HEC-1-B cells was measured by Fe 2+ assay kit. E C11-BODIPY staining was used to detect the level of ROS in HEC-1-B cells. F Level of GSH/GSSG in HEC-1-B cells was detected by ELISA (***P &lt; 0.001 vs. NC + si-NC group; ### P &lt; 0.001 vs. SENP5 + si-NC group)</figDesc><graphic coords="9,62.38,88.58,470.52,450.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6</head><label>6</label><figDesc>Fig. 6 SENP5 promotes the β-catenin deSUMOylation to stabilize its expression. A Immunofluorescence co-localization analysis of SENP5 and β-catenin proteins in HEC-1-B cells. B Co-IP analysis of the interaction between SENP5 and β-catenin. C SUMOplot ™ score system (https:// www. abcep ta. com/ sumop lot) predicted the SUMOylation modification sites of β-catenin protein. D HEC-1-B cells were co-transfected with HA-tagged β-catenin and Myc-tagged SUMO1, SUMO2, or SUMO3, and then treated with the SUMOylation inhibitor (ML-792) in SENP5 knockdown HEC-1-B cells. E SUMOylation inhibitor (ML-792) was added to SENP5 knockdown HEC-1-B cells, and western blot analysis assessed β-catenin expression (***P &lt; 0.001 vs. si-NC group; ### P &lt; 0.001 vs. si-SENP5 group)</figDesc><graphic coords="10,62.38,88.58,470.52,443.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Primer sequences used for RT-qPCR</figDesc><table><row><cell>Genes</cell><cell>Forward (5ʹ-3ʹ)</cell><cell>Reverse (5ʹ-3ʹ)</cell></row><row><cell>SENP5</cell><cell>ATG GCA GTT TGG TTC CAC TC</cell><cell>CGT CCA TAT CCA GCA TGT GT</cell></row><row><cell>β-Catenin</cell><cell>CGT TTC GCC TTC ATG GAC TA</cell><cell>GCC GCT GGG TCC TGA TGT CCT GAT</cell></row><row><cell>GPX4</cell><cell>AGA GAT CAA AGA GTT CGC CGC</cell><cell>TCT TCA TCC ACT TCC ACA GCG</cell></row><row><cell>β-Actin</cell><cell>CCC AAG GCC AAC CGC GAG AAG ATG</cell><cell>GTC CCG GCC AGC CAG GTC CAGA</cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>Not applicable.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Funding</head><p>In 2023, <rs type="funder">Ningxia Natural Science Foundation</rs>, "<rs type="grantNumber">SENP5</rs> promotes SUMO modification of β-catenin protein, regulates GPX4-mediated iron death Resistance and Promotes endometrial cancer Progression", No. <rs type="grantNumber">2023AAC03870</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_HTGvY9G">
+					<idno type="grant-number">SENP5</idno>
+				</org>
+				<org type="funding" xml:id="_V9N3Tmz">
+					<idno type="grant-number">2023AAC03870</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Availability of data and materials</head><p>The datasets used during the present study are available from the corresponding author upon reasonable request. All the data obtained in the current study were available from the corresponding authors on reasonable request.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>Ziyuan Wang, Yongmei Zhang: Methodology, Investigation, Data curation, original draft. Yongfang Zhang,Qiuhong Deng,Yandong Xi, Wanxia He, Xiaolong Ma: Methodology, Investigation, Data curation, original draft. Ziyuan Wang, Yongmei Zhang: Writing, review and editing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declarations Ethics approval and consent to participate</head><p>The Ethics Committee of Yinchuan First People's Hospital granted approval for the collection of specimens, and all participants provided their informed consent by signing the necessary forms.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Consent for publication</head><p>All the participants agreed to the publication of the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Publisher's Note</head><p>Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ferlay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Siegel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">CA Cancer J Clin</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="209" to="249" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Cancer statistics</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jemal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">CA Cancer J Clin</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="7" to="30" />
+			<date type="published" when="2017">2017. 2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Endometrial carcinoma: a review of chemotherapy, drug resistance, and the search for new agents</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Moxley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Mcmeekin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncologist</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1026" to="1033" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">GPX4 suppresses ferroptosis to promote malignant progression of endometrial carcinoma via transcriptional activation by ELK1</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Cancer</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">881</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Ferroptosis and autophagy induced cell death occur independently after siramesine and lapatinib treatment in breast cancer cells</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Dielschneider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Henson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">182921</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Dependency of a therapyresistant state of cancer cells on a lipid peroxidase pathway</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Viswanathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">D</forename><surname>Dhruv</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">547</biblScope>
+			<biblScope unit="issue">7664</biblScope>
+			<biblScope unit="page" from="453" to="457" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Copper-dependent autophagic degradation of GPX4 drives ferroptosis</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Xue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Autophagy</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1982" to="1996" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">SGK2 promotes prostate cancer metastasis by inhibiting ferroptosis via upregulating GPX4</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Death Dis</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">74</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<monogr>
+		<title level="m" type="main">CST1 inhibits ferroptosis and promotes gastric cancer metastasis by regulating GPX4 protein stability via OTUB1. Oncogene</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dong</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="83" to="98" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Proteogenomic insights suggest druggable pathways in endometrial carcinoma</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Dou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Katsnelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Gritsenko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1586" to="1605" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>e15</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Mechanisms of mutant β-catenin in endometrial cancer progression</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Parrish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Broaddus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Gladden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Oncol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">1009345</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Role of CELF2 in ferroptosis: potential targets for cancer therapy (Review)</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Mol Med</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">88</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Frizzled-7 identifies platinum-tolerant ovarian cancer cells susceptible to ferroptosis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Condello</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can Res</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="384" to="399" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">ASTN1 is associated with immune infiltrates in hepatocellular carcinoma, and inhibits the migratory and invasive capacity of liver cancer via the Wnt/β-catenin signaling pathway</title>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">F</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncol Rep</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1425" to="1440" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Long noncoding RNA LINC01606 protects colon cancer cells from ferroptotic cell death and promotes stemness by SCD1-Wnt/β-catenin-TFE3 feedback loop signalling</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Transl Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">752</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">SUMO and the robustness of cancer</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Seeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dejean</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Cancer</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="184" to="197" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Cancer-associated dysregulation of sumo regulators: proteases and ligases</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Lara-Urea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jafari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Garca-Domnguez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Mol Sci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page">8012</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">siRNA off-target effects in genome-wide screens identify signaling pathway members</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Buehler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Marine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">428</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Characterization of SENP7, a SUMO-2/3-specific isopeptidase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Geoffroy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Jaffray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem J</title>
+		<imprint>
+			<biblScope unit="volume">421</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="223" to="230" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Novel SUMO-protease SENP7S regulates β-catenin signaling and mammary epithelial cell transformation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Karami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kumar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">46477</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">SENP5, a SUMO isopeptidase, induces apoptosis and cardiomyopathy</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Beketaev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Cell Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="154" to="164" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">The SUMO-specific protease SENP5 controls DNA damage response and promotes tumorigenesis in hepatocellular carcinoma</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">L</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur Rev Med Pharmacol Sci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="3566" to="3573" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">E3 ligase TRIM15 facilitates non-small cell lung cancer progression through mediating Keap1-Nrf2 signaling pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Sun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Commun Signal</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">62</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">SENP5 deteriorates traumatic brain injury via SUMO2-dependent suppression of E2F1 SUMOylation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Biochim Biophys Sin</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1193" to="1203" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Ferroptosis: opportunities and challenges in treating endometrial cancer</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Mol Biosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">929832</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Systems theory facilitates student practice in selfdirected learning courses</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Peterson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dyck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nurse Educ</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="12" to="15" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Gallic acid promotes ferroptosis in hepatocellular carcinoma via inactivating Wnt/β-catenin signaling pathway</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Naunyn Schmiedebergs Arch Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">397</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="2437" to="2445" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Ferroptosis, metabolic rewiring, and endometrial cancer</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Žalytė</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Mol Sci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">75</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Fusobacterium nucleatum induces oxaliplatin resistance by inhibiting ferroptosis through E-cadherin/β-catenin/GPX4 axis in colorectal cancer</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Free Rad Biol Med</title>
+		<imprint>
+			<biblScope unit="volume">220</biblScope>
+			<biblScope unit="page" from="125" to="138" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">β-catenin SUMOylation is involved in the dysregulated proliferation of myeloma cells</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Fu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="309" to="320" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">SUMO-specific proteases and the cell cycle. An essential role for SENP5 in cell proliferation</title>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Bacco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Cycle Georgetown Tex</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="2310" to="2313" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Intentional weight loss and endometrial cancer risk</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Chlebowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hendryx</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Oncol</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1189" to="1193" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Saikosaponin-d inhibits the hepatoma cells and enhances chemosensitivity through SENP5-dependent inhibition of gli1 SUMOylation under hypoxia</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">M</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">F</forename><surname>Ma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">1039</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">SENP5 promotes homologous recombinationmediated DNA damage repair in colorectal cancer cells through H2AZ deSUMOylation</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Clin Cancer Res CR</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">234</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">SENP5 mediates breast cancer invasion via a TGFβRI SUMOylation cascade</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cashman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ben-Hamo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncotarget</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1071" to="1082" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Ferroptosis in cancer therapy: a novel approach to reversing drug resistance</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jin</forename><forename type="middle">S</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cancer</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">47</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Multi-stage differentiation defines melanoma subtypes with differential vulnerability to drug-induced iron-dependent oxidative stress</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tsoi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Robert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Paraiso</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Cell</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="890" to="904" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>e5</note>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">CLTRN, regulated by NRF1/RAN/DLD protein complex, enhances radiation sensitivity of hepatocellular carcinoma cells through ferroptosis pathway</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Radiat Oncol Biol Phys</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="859" to="871" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Contribution of reactive oxygen species to ovarian cancer cell growth arrest and killing by the anti-malarial drug artesunate</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Greenshields</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Shepherd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Hoskin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Carcinog</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="75" to="93" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">SENP1 inhibits ferroptosis and promotes head and neck squamous cell carcinoma by regulating ACSL4 protein stability via SUMO1</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Feng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncol Rep</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">34</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">SENP1 inhibition suppresses the growth of lung cancer cells through activation of A20-mediated ferroptosis</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Transl Med</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">224</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Wnt/beta-catenin signaling confers ferroptosis resistance by targeting GPX4 in gastric cancer</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Shang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Death Differ</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="2190" to="2202" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Silencing of PTPN18 induced ferroptosis in endometrial cancer cells through p-P38-mediated GPX4/xCT down-regulation</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Manage Res</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1757" to="1765" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Wnt/β-catenin signalling: function, biological mechanisms, and therapeutic opportunities</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xiao</forename><forename type="middle">Q</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Signal Transduct Target Ther</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">3</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">USP8 positively regulates hepatocellular carcinoma tumorigenesis and confers ferroptosis resistance through β-catenin stabilization</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xiao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Death Dis</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">360</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">SENP2 regulated the stability of β-catenin through WWOX in hepatocellular carcinoma cell</title>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">F</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">W</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Tumour Biol</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="9677" to="9682" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

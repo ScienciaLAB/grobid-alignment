@@ -1,0 +1,1684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Contrasting a Cassian-Merton model of mystical prayer with moments of Big-C creativity in contemporary music</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Frontiers Media SA</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2024-11-21">21 November 2024</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">David</forename><surname>Priilaid</surname></persName>
+							<email>david.priilaid@uct.ac.za</email>
+							<affiliation key="aff0">
+								<orgName type="department">School of Management Studies</orgName>
+								<orgName type="institution">University of Cape Town</orgName>
+								<address>
+									<settlement>Cape Town</settlement>
+									<country key="ZA">South Africa</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christian</forename><surname>Callaghan</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">School of Management</orgName>
+								<orgName type="institution">Anglia Ruskin University</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="institution">Missouri State University</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="institution">Missouri State University</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff4">
+								<orgName type="institution">University of Copenhagen</orgName>
+								<address>
+									<country key="DK">Denmark</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Contrasting a Cassian-Merton model of mystical prayer with moments of Big-C creativity in contemporary music</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Frontiers in Psychology</title>
+						<title level="j" type="abbrev">Front. Psychol.</title>
+						<idno type="eISSN">1664-1078</idno>
+						<imprint>
+							<publisher>Frontiers Media SA</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<date type="published" when="2024-11-21">21 November 2024</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">7C9AAF5F0536EBF04D06DD67467AE3CB</idno>
+					<idno type="DOI">10.3389/fpsyg.2024.1388789</idno>
+					<note type="submission">RECEIVED 20 February 2024 ACCEPTED 31 October 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>creativity</term>
+					<term>mysticism</term>
+					<term>prayer</term>
+					<term>music</term>
+					<term>interdiscipinary</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Within the psychology literature there is a dearth in understanding how and why instances of heightened creativity, or 'Big-C', may manifest randomly, often at an early age with minimal practice and experience. In contrast to ordinary "little-c" creativity, depictions of profound creative moments and the means by which they can be attained therefore remain as enigmatic as acts of mystical prayer. Pursuing this metaphor: with little-p equating to ordinary prayer and Big-P equating to mystical prayer, from the work of St. John Cassian and Thomas Merton, we contrast the developmental path of prayer with subjective accounts of little-c and Big-C moments of creativity in the lives of famous 20th century Anglophone artist-musicians. Here, we identify a symmetry between the aetiology of prayer and creativity. As with little-p, the development of little-c creativity is sequential, tracing a path from authenticity to task motivation, to practice and then experience. By contrast, akin to Big-P, Big-C creativity may be obtained moving from authenticity to task motivation, but thereafter circumventing the requirements of elevated practice and experience. Moreover, in moments of extreme creativity, artists manifest a profound surrender of agency as Big-C emerges spontaneously with minimal deliberate thought and an absence of ownership. Thus, drawing on the insights of Cassian-Merton, we present a historically grounded perspective on the spontaneous and enigmatic emergence of Big-C creativity.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>while <ref type="bibr">Feldman et al. (1994, p.</ref> 1) define it as "the attainment of something extraordinary and innovative, something capable of transforming and significantly altering a particular field of endeavor. " In contrast, little-C encompasses the realm of everyday, commonplace creativity that arises from routine practice <ref type="bibr" target="#b43">(Merrotsy, 2013)</ref>. Although these two terms are conventionally considered as opposing concepts, little-C has since been expanded by <ref type="bibr" target="#b34">Kaufman and Beghetto (2009)</ref> to encompass three distinct sub-types: the creative activities of children, known as mini-C; the endeavours of amateur artists, referred to as little-c; and the polished, professional work of seasoned creative experts, termed Pro-c.</p><p>In light of these distinct categories of creativity and the corresponding discussions and elucidations provided by Beghetto and <ref type="bibr" target="#b5">Kaufman (2007)</ref>; <ref type="bibr" target="#b34">Kaufman and Beghetto (2009)</ref>, the central question shifts from mere delineation within this four-part typology, turning instead to the essence of what enables Big-C creativity to manifest. In essence, to echo Lubart's inquiry <ref type="bibr">(Lubart, 2001)</ref>, what is it, exactly then, that makes Big-C so creative?</p><p>It is intriguing to note that among the many brilliant artists and thinkers who have reached the pinnacles of Big-C creativity, none of them seem to grasp the precise process that leads to such moments. The stark reality is that most individuals often operate within the shallows of little-c creativity, only occasionally, and sometimes seemingly by chance, venturing into the realm of genuine creative brilliance. The question that arises is: Why is this the case? While many can attain moments within the lower limbs of the creative architecture, few attain the upper reaches, and if they do, most have little or no clue how they got there, and on their return to little-c, declare themselves uncertain as to whether they can attain such creative heights again.</p><p>As the singer-songwriter Leonard <ref type="bibr" target="#b12">Cohen (2011)</ref> wryly observed on receiving the Prince of Asturias poetry award: "Poetry comes from a place that no one commands, that no one conquers. So I feel somewhat like a charlatan to accept an award for an activity which I do not command. In other words, if I knew where the good songs came from I would go there more often. " In 1969, Paul Simon's composition of "Bridge over Troubled Water" flowed so effortlessly that he later pondered, "Where did that come from? It does not sound like me" <ref type="bibr">(Eliot, 2010, p. 105)</ref>. Later, on separating from Art Garfunkel, Simon was so unsure of his song writing abilities that he took song writing lessons. Similarly, the songwriter, Jimmy Webb, was living in the back of his car when he wrote the Grammy winning "Up, Up and Away" in 1967 for the 5th Dimension. Later, on finding success with songs covered by Glen Campbell, he bought a fantastic house, added a recording studio, and then found he could not write. By the close of the decade, Webb's magic touch had completely disappeared <ref type="bibr" target="#b53">(Rachel, 2013)</ref>.</p><p>Faced with such anecdotal evidence, existing models of creativity development (see for example <ref type="bibr" target="#b1">: Amabile, 1983;</ref><ref type="bibr" target="#b27">Fürst et al., 2017;</ref><ref type="bibr" target="#b35">Kozbelt et al., 2010;</ref><ref type="bibr" target="#b49">Nijstad and Stroebe, 2006;</ref><ref type="bibr" target="#b52">Priilaid and Callaghan, 2023;</ref><ref type="bibr" target="#b71">Simonton, 2014;</ref><ref type="bibr" target="#b77">Torrance, 1988</ref><ref type="bibr" target="#b78">Torrance, , 1995;;</ref><ref type="bibr" target="#b83">Watts et al., 2019)</ref> have little to say about how moments of Big-C creativity emerge and then disappear. Here, one of the major confounding issues is why moments of creative genius may occur in contexts of little artistic experience and practice. This contradicts intuitive expectations that creativity should correlate inherently with degrees of experience, and practice: which is to say that given sufficient perseverance, Big-C events should inevitably occur and then re-occur. Yet more often than not, Big-C creativity remains beyond the reach of mere domain-specific experts <ref type="bibr" target="#b69">(Simonton, 2000)</ref>. If anything, moments of Big-C creativity track a hit-and-miss trajectory, with an aetiology that even great artists struggle to explain.</p><p>Recognizing the limitations of current theories in elucidating the nature of Big-C creativity, we commence this study with the assertion that it remains an enigmatic and inadequately explained phenomenonan intellectual "black box, " so to speak. Consequently, we position moments of Big-C within the frontier-realm of paranormal psychology, drawing a parallel with a profoundly ancient spiritual framework, that of Mysticism, and more specifically, mystical prayer. Building upon the foundational concepts laid out by St. John Cassian over 1,600 years ago, we put forth a comprehensive theory of mystical manifestation further developed by the erudite Trappist monk, Thomas Merton. This theory, which we term the Cassian-Merton Theory of Mystical Prayer, offers a more detailed and contemporary perspective on the mystical experience.</p><p>So doing, with little-p and Big-P, respectively, denoting ordinary prayer and mystical prayer, we compare this "spiritual" theory to moments of little-C and Big-C creativity as subjectively defined by major icon-level artists spanning the singer-songwriting era of the 1960s, 1970s, and 1980s. Here our aim is to show how Cassian-Merton applies also in the development of Big-C creativity.</p><p>In pursuing this endeavour, we aim to contribute to the creativity literature across several overarching domains:</p><p>1 Rediscovery and formalization of the Cassian-Merton model:</p><p>Previously hidden in obscure 4th-century Latin texts originally authored by St. John Cassian and briefly alluded to in a 2012 audio-book containing some of Merton's lectures, we now identify, formalize, and establish a direct connection between the Cassian-Merton model and the body of literature central to creative development. This synthesis draws from the works of influential scholars such as <ref type="bibr" target="#b0">Acar and Runco (2019)</ref>, <ref type="bibr" target="#b1">Amabile (1983)</ref>, <ref type="bibr" target="#b3">Andreasen (1987)</ref>, <ref type="bibr" target="#b4">Baas et al. (2016</ref><ref type="bibr">), Lubart (2001</ref><ref type="bibr" target="#b69">), and Simonton (2000)</ref>. 2 Mystical prayer as a counterpart to flow-driven creativity:</p><p>Building on this foundation, we propose that the non-sequential model of mystical prayer stands in stark contrast to processoriented conceptions of conventional prayer. In its depiction of how moments of mystical prayer may manifest in the relatively young and inexperienced, it exhibits a strong symmetry with explanations of how states of flow lead to the emergence of Big-C creativity, aligning with the insights of <ref type="bibr" target="#b48">Nakamura and Csikszentmihalyi (2002)</ref>. 3 Biographical analysis of late-20th century Anglophone music culture: Our research endeavours extend to a more comprehensive understanding and modelling of the highly creative contributions within the late-20th-century Anglophone musical culture. In doing so, we contribute to the tradition of biographical analysis in the creativity literature, drawing inspiration from the works of <ref type="bibr" target="#b3">Andreasen (1987)</ref>, <ref type="bibr" target="#b16">Dávila and</ref><ref type="bibr">Ruiz (2019), Hadamard (1945)</ref>, <ref type="bibr" target="#b38">Ludwig (1992</ref><ref type="bibr">), Post (1994)</ref>, <ref type="bibr" target="#b51">Priilaid and</ref><ref type="bibr" target="#b52">Callaghan (2023), and</ref><ref type="bibr" target="#b61">Rossman (1931)</ref>. We recognize that this cohort exclusively comprises successful musicians, acknowledging the variances found within crosscultural groupings, as demonstrated by research from <ref type="bibr" target="#b6">Benedek et al. (2014)</ref> and <ref type="bibr" target="#b67">Sica et al. (1997)</ref>. 4 Positioning Big-P and Big-C within the evolution of modern Mysticism: By aligning Big-P and Big-C as interconnected facets originating from the same mystical source, following <ref type="bibr" target="#b64">Schmidt's (2003)</ref> two-stage aetiology of modern Mysticism, we identify Big-C as a third stage in its evolution. While these contributions are transdisciplinary, they are rooted in the field of psychology, as best as it advances our understanding of behaviour, cognition and the intricacies of the human condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">Materials and methods</head><p>The approach of this study is as follows. After reviewing the mystical and prayer-related literature, we introduce the Cassian-Merton model. This model distinguishes between mystical prayer, termed Big-P, and regular prayer, denoted as little-p. We uncover the distinctive attributes of little-p, which follows a sequential developmental path, contrasting with the non-sequential trajectory of Big-P. To enhance clarity, we depict this model diagrammatically, emphasizing the divergent dimensions of these two prayer forms.</p><p>With this groundwork laid, we outline and incorporate biographical material from the creative lives of certain music luminaries from the 1960s, 1970s, and 1980s to demonstrate how moments of Big-C development echo the Cassian-Merton descriptions of Big-P. Included here are the singer songwriters: Bob Dylan, Neil Young and Leonard Cohen; the 'Rock 'n Rollers' Keith Richards and Bruce Springsteen, and the jazz-driven musicians Donald Fagen and Bill Evans. While open to critiques of subjectivity, lack of verifiability and risk of overgeneralization, biographic analysis (viz: <ref type="bibr" target="#b3">Andreasen, 1987;</ref><ref type="bibr" target="#b16">Dávila and Ruiz, 2019;</ref><ref type="bibr" target="#b24">Ferrarotti, 2005)</ref> provides a useful methodology when the objective of study is to derive personal insight, contextual richness and emotional connection in understanding an individual's behaviour and career progression.</p><p>Our subsequent model of creative development unveils a fusion of stages, encompassing both sequential and non-sequential phases, mirroring the principles inherent in the Cassian-Merton framework. These intricate dynamics have, until now, received insufficient attention within existing theories on creativity. Consequently, our objective here is to delineate and elucidate the origins of both Big-C and little-c variants of creativity, with the aim of addressing the fundamental questions of "what causes what, and why, and how the outcome of this causal mechanism varies depending on the circumstances" <ref type="bibr">(Carlile and Christensen, 2005, p. 16</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3">Mysticism</head><p>Before introducing the work of Merton, a foregrounding of the concept of Mysticism and its historical development is appropriate. Writing for a post-Cold-War world; in the year before his coronation as Pope of the Catholic Church, the then Cardinal Joseph Ratzinger acknowledged the ongoing pull of Mysticism as portent of an alternate realm, observing that:</p><p>In the leaden loneliness of a God-forsaken world, in its interior boredom, the search for mysticism, for any sort of contact with the divine has sprung up anew. Everywhere there is talk about visions and messages from the other world, and wherever there is a report of an apparition, thousands travel there, in order to discover perhaps, a crack in the world, through which heaven might look down on them and send them consolation <ref type="bibr">(Ratzinger, 2004, p. 487, emphasis added)</ref>.</p><p>To expand on Ratzinger; it is evident that Mysticism encompasses a broad spectrum of beliefs, practices, and experiences aimed at establishing direct communion with profound spiritual truths and the transcendent divine. This pursuit integrates deeply intuitive encounters facilitated through techniques such as meditation, contemplation, ritual, and inner exploration, and it is a common thread woven throughout various religious traditions.</p><p>Spanning Christianity, Islam, Judaism, Hinduism, and Buddhism, mystics across history have consistently reported ineffable encounters with unity, transcendence, and an overwhelming sense of oneness with the universe or a higher spiritual reality. Mysticism has exerted a profound influence on the evolution of religious and philosophical thought over the ages and continues to be a subject of interest and academic inquiry within the realms of theology, philosophy, comparative religion <ref type="bibr" target="#b64">(Schmidt, 2003)</ref> and the ongoing interest in mapping AI's comparative characteristics compared to that of human consciousness <ref type="bibr" target="#b17">(Dehaene et al., 2021;</ref><ref type="bibr" target="#b66">Settecase, 2024)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1">The theological concept of mystical prayer</head><p>The study of prayer holds a peripheral position within the scientific academy, largely due to challenges in achieving replicable results and a prevailing view that metaphysical subjects extend beyond empirical investigation. Nonetheless, within theological epistemology, prayer, and particularly mystical prayer, remains a focal subject. Mystical prayer is regarded as a practice dedicated to fostering receptive silence, inner stillness, and a profound sense of unity with the divine, rather than verbal requests or communication. This form of prayer, aimed at transcending ordinary thought through deep spiritual connection, is integral to various religious traditions, including Zen meditation, Christian Centering Prayer, Islamic Sufi Dhikr, and Hindu Bhakti Yoga.</p><p>Within the last century, prominent scholars and their works related to mystical prayer include: the Harvard University psychologist and philosopher, James, and his classic work on different types of mystical experiences, "The Varieties of Religious Experience" <ref type="bibr" target="#b32">(James, 1902)</ref>; Underhill, and her foundational text: "Mysticism: A Study in the Nature and Development of Spiritual Consciousness" <ref type="bibr" target="#b81">(Underhill, 1910)</ref>, which examined mystical practices across different religious traditions, and McGinn's "The Foundations of Mysticism: Origins to the Fifth Century" <ref type="bibr" target="#b42">(McGinn, 1991)</ref>.</p><p>Allied to these formative writings of the modern era, Mysticism has been explored through the Buddhist concept of mindfulness by mostly non-religious writers and practitioners such as Sam Harris, Tara Brach, Mark Epstein, Jon Kabat-Zinn, and Eckhart Tolle. A number of academics have also explored non-religious approaches to contemplative practices, including aspects of mystical prayer; doing much to bridge the gap between traditional spiritual practices and modern secular contexts. Within this cohort are included: the psychologists Ronald Siegel, Rick Hanson, Kristin Neff and Christopher Germer; the neuroscientist Shinzen Young, as well as Emily Esfahani Smith and Rhonda Magee.</p><p>Central to our study is the inquiry into the enduring relevance of foundational texts from the first millennium in today's contemporary landscape and how these might offer cognitive insights into modern spiritual practices, and the search for meaning. Despite the marked differences in historical and cultural contexts between these early texts and the present day, they contain timeless themes that continue to strike a chord with individuals seeking, spiritual growth, purpose and insight. Prominent figures engaged in the interpretation and application of these texts include the esteemed spiritual teacher, Andrew Harvey, as well as three distinguished faculty members from the Center for Action and Contemplation in Albuquerque, Cynthia Bourgeault, James Finley and Richard Rohr. Notable voices in this realm also encompass luminaries such as Karen Armstrong, Mirabai Starr, Wayne Teasdale, and the revered Trappist monk and scholar, Thomas Merton. It is around the profound contributions of Merton that our study pivots; serving as the formative focal point of our study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2">Background on Merton</head><p>Thomas Merton was a writer, theologian, mystic, poet, social activist and scholar of comparative religion. Born in January 1915, he became a Trappist monk after a radical conversion experience, where-after he was ordained to the Catholic priesthood in May 1949. Until his death in December 1968, Merton was a member of the Abbey of Our Lady of Gethsemani, near Bardstown, Kentucky.</p><p>Over 27 years Merton wrote more than 50 books on spirituality, social justice and a quiet pacifism. Among his most enduring works is his autobiography The Seven Storey Mountain <ref type="bibr" target="#b44">(Merton, 1948)</ref>. In time Merton became a keen proponent of interfaith understanding, exploring Eastern religions and comparing these to Christian mystical practice; subsequently pioneering dialogue with prominent Asian spiritual figures, including the Dalai Lama; Japanese writer D.T. Suzuki; Thai Buddhist monk Buddhadasa, and Vietnamese monk Thich Nhat Hanh. From there he went on to write books on Eastern faith-sets and how Christianity related to them; this at a time when attempts at such integration were highly unusual, especially within established religious orders. In his biography on Merton, the theologyscholar, Cunningham (1999), cited him as perhaps the most important spiritual writer-and-master of the last century.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3">Recording background</head><p>During the latter part of his life, Merton undertook the training of noviciate monks. A recording of his teaching sessions was released in 2012, capturing a series of his lessons delivered over the period 1962 to 1964 <ref type="bibr" target="#b45">(Merton, 2012)</ref>. The lesson critical to this study was delivered on 19 May 1963 on the topic "Cassian on Prayer. " Separated by 15 centuries, John Cassian (AD 360-435) was a Christian ascetic acknowledged for his mystical writings and his monastic practices. Cassian was one of the so-called "Desert Mystics, " who, after the mainstream formalization of Christianity by Constantine in 313, withdrew into the arid areas of Egypt, Syria, Palestine and eastern Turkey to practice a pared down version of their faith. Key to this practice was a psychologically contingent version of centering prayer and a contemplative lifestyle <ref type="bibr" target="#b58">(Rohr, 2015)</ref>. Raised in Asia Minor as part of this desert tradition, in the last two decades of his life, Cassian founded a monastery in vicinity of Marseilles, in southern France. There, in about 420, he wrote a piece dealing with spiritual training entitled: The Conferences of the Desert Fathers. Comprised of 24 section-conferences, and originally in Latin, The Conferences were subsequently translated into Greek, and rapidly integrated within the traditions of Eastern monasticism <ref type="bibr" target="#b30">(Harmless, 2004)</ref>. Conferences 9 and 10, on prayer, especially "fiery prayer, " is the focus of Merton's teaching in the May 1963 recording under study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4">Forms of prayer</head><p>In this lesson explaining to his noviciates the contemplative and mystical prayer-forms, Merton's rendering of Cassian's text moved beyond just words to focus especially on meaning, context and interpretation, so as to convey a richer, more accurate rendering of the original Latin into English. So doing, in the recording Merton observed that prayer, in any form, is inherently intuitive and does not consist of reasoning (audio timing: 1:12). True prayer, he stated, is about "letting go" (1:13), about turning back to God, "like an apple thrown back into a barrel from whence it came" (1:15). Prayer may be considered as a form of abandonment, annihilation even, where "you simply fall apart and collapse into God" (1:16). Merton offered too that it may be considered as communication with one's own father, one's own personal truth (1:17).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.1">Ordinary contemplative prayer (little-p)</head><p>After outlining these fundamental attributes of prayer, Merton went on to draw a clear distinction between the lower forms of contemplative prayer and the loftier realm of mystical prayer, here denoted as little-p and Big-P, respectively. He characterized little-p as a state of being, a form of everyday prayer that is readily accessible to all individuals (1:19). This baseline format inherently embodies a passive and pre-mystical nature (1:20). Within the realm of contemplative prayer, Merton identified four distinct states, forming a progressive hierarchy. At the base, we find the prayer for pardon (obsecratio) (1:24), aimed at achieving absolution from guilt. Once this state is reached, it paves the way for the second state, the prayer for spiritual needs (orationes), attainable through a level of spiritual confidence and fluency. Subsequently, the third state emerges-the prayer for others (postulationes)-achieved through a profound commitment to the wellbeing of others. Finally, at the apex of the contemplative prayer states, we find the prayer of thanksgiving (gratiarum actio) (1:25).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.2">Higher mystical prayer (Big-P)</head><p>Having thus described the sequential little-p prayer hierarchy, Merton elaborated on how its hierarchy may be short-circuited by an intervening moment of higher mystical Big-P prayer: but here's the thing that is interesting -what people have not noticed so far in Cassian. … Here's something he says that is not like all the others -and this I think is very, very good -you have got these four states -four kinds of prayer-but he says it can happen that in any one of these four states you can suddenly get hit -so to speak -by lightning -and you go zing! And you go out of the picture and you are on top of everything-you can go from the lowest kind of prayer into this-or from the second kind-or from the third kind-or the top kind-and if you are hit by this-at any level of the spiritual life-you go beyond all levels-but you get into a wholly different sphere in which all graces of all levels are fulfilled at once (1:26-1:27).</p><p>With reference to the quotation above, for the widely read Merton, it seems that this feature of Big-P prayer had remained unrecognized until his discovery of it, and our review of pre-existing and subsequently published English examinations of the Cassian text appears to corroborate Merton's claim of novelty. 1  Introduced as such, Merton then characterised mystical prayer as not a state, as per the earlier versions of contemplative prayer, but rather an act (1:27). In duration it may last thirty seconds to two minutes or even five minutes, but no longer (1:27). In such moments, earlier states of little-p become irrelevant. With no little-p hierarchy, to quote Merton, you are "in no-man's land" (1:28). Translating Cassian from the Latin, Merton states: This is something quite original: "Yet sometimes the mind which is advancing to the true state of purity, and has begun to be rooted in it"-see-always this idea of purity of heart in the background-"can conceive all these kind of prayers in a single action. It cannot be understood but may be compared to the leaping of a flame. It consists of a powerful and wordless pouring forth of prayer to God, which the Spirit, with groanings that cannot be uttered, sends up, though not conscious of its content. In that moment it conceives and puts forth what no one can describe, and which the mind-apart from that moment-cannot remember. So it happens that whatever state of life a man has reached, he sometimes can offer pure and devout prayer" (italics: quoting Cassian directly, 1:29).</p><p>Explaining the Cassian text above, Merton continued: "When he's talking about pure prayer, he's talking about this act in which one is grabbed by God and taken out of his state and put into another condition and put back again. Translating Cassian's Latin, again he continued: "So it happens that whatever state of life a man has reached: he sometimes can offer pure and devout prayer; even the lowliest place where a man is repenting from fear of punishment. " Qualifying Cassian, he stated: "see-even the degree of fear-where man is simply a slave-he can suddenly be wrapped up in this" (1:29).</p><p>At this point Merton expanded on the nature of this mystical prayer, noting that it is a free gift from God, "when God gives what he wants to whom he wants" (1:30). Critically he noted that the higher points of the ordinary prayer hierarchy are not important here: "This also means that it is not important, really, to get yourself up into a high degree of prayer. The thing is to pray with your whole heart and with all sincerity on the level where you are. That's all that's important. So that I think is very beautiful" (1:30).</p><p>Merton explained further that mystical prayer is momentary and transient (1:31), seldom understood (1:33), or remembered, and that it is explained, if at all, by a condition of humility and a shedding of ego and self-consciousness (1:35). He concluded this section of the lesson by quoting and explaining St. Anthony's (251-356) view that prayers of this form cannot be owned or shaped or mastered: "That prayer is not perfect in which the monk understands himself and the words that he is praying" -you see what St Anthony is 1 We acknowledge that much of the historical work on prayer was recorded in Latin or ancient Greek and there might well be such texts that have as yet not been translated into English.</p><p>saying … is that in this pure prayer it is not a question of being exceptionally aware of yourself. … Therefore if you think it's something you can take away -see -and you sort of hug it to your heart -and take it off to a little corner some place -and take it out and look at-see -this is mine-see -that is not the kind of thing it is at all. … There's a radical difference between this act of prayer and any other time -and the difference is so radical that you cannot even remember a lot of it (italics: quoting Anthony directly, 1:36).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5">Extrapolating the desert mystic narrative</head><p>What becomes apparent from analysing the Merton transcript is that Big-P prayer is a rare phenomenon, transient in nature; not earned, not owned, not understood, and not remembered. While considered the highest version of prayer, in the practice of prayer one does not set out to engage in mystical prayer. The common goal is rather prayer, pure and simple, and here versions of little-p typically prevail.</p><p>To be clear: you can have all the lower levels of little-p and still never activate an instance of Big-P. All you can do is prepare yourself, to "set the table" as it were. Once set, something different might happen, but this is irrespective of one's efforts or spiritual evolvement. To rephrase: "setting the table" is a metaphor equivalent to the laying of groundwork, or the priming of a canvas; describing a requisite degree of inner preparation, of locating one's inner authentic self. It is the gateway to Big-P, though it does not guarantee entry. Common requirements to entry are: authenticity, getting your mind out of the way, whole heartedness, sincerity, and the absence of ego. <ref type="bibr" target="#b59">Rohr (2023)</ref> speaks also of having the mind of the child: a tabula rasa-a willingness to be in constant awe and excitement. For <ref type="bibr" target="#b59">Rohr (2023)</ref>, this is the place where "someone who's not in their mind yet"; a place of nakedness, alertness and surrender, a characterization which ties with the Zen concept of "shoshin, " or beginner's mind, where there is no need for attainment. <ref type="bibr" target="#b74">Suzuki (2020)</ref>, a contemporary of Merton, emphasizes that if the mind becomes overly demanding or greedy, it loses its depth and selfsufficiency. Here, for Rohr, the essence lies not in earning or achieving, but in cultivating relationships over results or stringent requirements. As <ref type="bibr">Rohr (2003, 33)</ref> succinctly states, "Once we perceive, the rest naturally follows. "</p><p>Figure <ref type="figure" target="#fig_0">1</ref> depicts the prayer dynamic outlined above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4">Comparison with the musical domain 4.1 The little-C/Big-C format in music</head><p>Relative to the little-p/Big-P of mystical religion, in contemporary art, the little-c/Big-C continuum is better understood and more widely applied, especially in the creation of music. Within song-writing, the process of creation typically begins with little-c-where the amateur composer is merely trying to find some kind-any kind-of expression. With skilled writing professionals, given sufficient perseverance and practice, little-c outputs may even morph into Pro-c 10.3389/fpsyg.2024.1388789</p><p>Frontiers in Psychology 06 frontiersin.org outputs. Big-C moments are comparatively harder to conjure, and may involve additional non-creative inputs such as reputation and luck <ref type="bibr" target="#b62">(Runco, 2014)</ref>. That said, while Big-C creativity is usually followed by some broader market recognition-this may not necessarily hold. The 1970 Sixto Rodriguez album Cold Fact, is such a case. Though it hardly registered in the US, unbeknown to Rodriguez, in Australia and Apartheid South Africa, the album found broad acceptance as a remarkable piece of creative work. In 2012 it attained global recognition in the Oscar winning documentary, Searching for Sugar Man. Generally speaking, instances of Big-C creativity may happen to anyone, whether they are famous or not. As per <ref type="bibr">Runco (2014, p. 132)</ref>, outputs from Big-C and lesser versions of creativity "differ mostly in things that occur after the act". Cognizant of these considerations, in this study we limit our data to instances of subjectively reported Big-C outputs by recognised artists <ref type="bibr" target="#b73">(Stein, 1953)</ref>. Though not universal in scope it does offer a sample of undisputed greatness. What now becomes important is how we explain the developmental path of creativity and whether and how Big-C creativity differs from those at the lower rungs of such development.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2">Models explaining little-C creativity</head><p>Early theories on the development of creativity are typically presented as a set of sequential steps. The earliest model by <ref type="bibr" target="#b82">Wallas (1926)</ref> proposed a four-stage model negotiating stages of preparation, incubation, illumination, and verification. The Torrance model <ref type="bibr" target="#b77">(Torrance, 1988</ref><ref type="bibr" target="#b78">(Torrance, , 1995) )</ref> also included four stages: defining the problem, hypothesis formation and then testing and finally communication of output; while <ref type="bibr" target="#b1">Amabile's (1983)</ref> model posited a five-stages involving problem presentation, preparation, response generation, response validation and outcome. The Treffinger Creative Problem Solving six-stage model <ref type="bibr" target="#b79">(Treffinger, 1995)</ref> spanned mess finding, fact finding, problem finding, idea finding, solution finding, and finally acceptance finding.</p><p>While these sequential models are helpful in explaining the process of idea creation, the addition of biographically derived antecedents of creativity also contribute to explain the process that leads to meaningful creative output. Amabile's (1983) model, for example, assumed that various factors like intrinsic motivation, domain knowledge and skill exerted their effects on different stages of the process. Likewise, Simonton's model <ref type="bibr" target="#b71">(Simonton, 2014)</ref> argued that creative performance is determined by deliberate practice and driven primarily by dispositional traits and cognitive abilities, as well as genetic and environmental factors. The resolution of creative performance, concluded Simonton, is certainly non-sequential and probably best described through the above factors via a structural equation model-styled analysis.</p><p>Supplementary to Amabile (1983) and Simonton's (2014) incorporation of biographical markers, are the so-called evolutionary models of <ref type="bibr" target="#b7">Campbell (1960)</ref>, <ref type="bibr" target="#b68">Simonton (1999)</ref>, and Priilaid and The Cassian-Merton model of mystical prayer. Note that stage 5 is not attained as a progression but received as a gift.</p><p>Priilaid and Callaghan 10.3389/fpsyg.2024.1388789 Frontiers in Psychology 07 frontiersin.org</p><p>Callaghan (2023). These introduce Darwinian ideas of creativity as a recursive process of random idea variation and the selective retention of those that seem most likely to succeed. Drawing additional insights from Gardner's (2011) theory of creative asynchrony, <ref type="bibr" target="#b51">Priilaid (2023)</ref> and <ref type="bibr" target="#b52">Priilaid and Callaghan (2023)</ref> describe how formative stages of creative development (namely Pathology, The Rage to Master, and Authenticity) carry with them important dispositional antecedents and personality attributes. Thus on one hand, creatives may be overly susceptible to anxiety and psycho-pathology while on the other, they may also exhibit notable levels of self-confidence, independence of judgement and commitment <ref type="bibr" target="#b20">(Feist, 1998</ref><ref type="bibr" target="#b21">(Feist, , 2010</ref><ref type="bibr" target="#b22">(Feist, , 2019))</ref>. These early emotional markers, argue <ref type="bibr" target="#b52">Priilaid and Callaghan (2023)</ref>, serve as the primal drivers of key creative behaviors including perseverance (see also <ref type="bibr" target="#b25">Forgeard, 2024)</ref>, practice, the development of fluency and insight, and possibly flow.</p><p>At this point it is important to grasp that here the creative output is always tentative, and almost always limited to little-c. In this liminal space no one is actively seeking to write a Big-C song. Everyone is just emerging; always with a goal just to express as best as one may. As an exemplative anecdote, the great Eagles song-writer, Glen Frey, relates the story of how, when aged 19 in Detroit, his 21-year-old mentor at the time, Bob Segar, advised him to simply keep writing. On interview <ref type="bibr" target="#b18">(Ellwood, 2013)</ref>, Frey recalled how Segar had said to him: "You know, if you want to make it you have to write your own songs. And I said, well, what if they are bad? And he said, well they are going to be bad; so just keep writing and eventually you'll write a good song. " As per this insight, it is clear that song writing is a stumbling process of just writing regularly. Reflecting on his craft, <ref type="bibr" target="#b26">Frey (2015)</ref> said: "I do not think you should work thinking about hit songs. The only thing you have to do is you have to write. And you have to write every day. So when I do write I make sure I do it every day. "</p><p>To summarise to this point, the developmental pathway to little-c versions of creativity may be fairly described as approximately path dependent; initiated by some form of emotional spur; from which would follow habits of perseverance and practice; out of which would flow a degree of expertise from which perspective, voice and professional mastery would ultimately emerge. Given this developmental trajectory, how then does one transit from regular moments of little-c, to less-common instances of the higher version of Big-C? To paraphrase <ref type="bibr">Lubart (2001)</ref>, who asked how processrelated differences may lead to different levels of creative performance, the vexed issue here is what the preconditions of Big-C might be, and how a conversion from such preconditions to Big-C might be triggered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3">Higher (mystical) creativity (Big-C)</head><p>From the outset we stipulate that Big-C is dichotomously distinct from lesser forms of creativity. As Neil Young puts it: "It's not a craft. Crafts usually involve a bit of training and expertise and you draw on your experiences" <ref type="bibr">(McDonough, 2002a,b, p. 127</ref>). Young's inference is that training, expertise and experience do not guarantee access to the Big-C and there is simply no straight forward path from regular crafttype mastery to outputs of Big-C. It is no surprise therefore that irrespective of perseverance and practice, domain-specific experts struggle to transit automatically to upward moments of Big-C <ref type="bibr" target="#b69">(Simonton, 2000)</ref>. In the literature such moments might be equated to "flow". <ref type="bibr">Nakamura and Csikszentmihalyi (2002, p. 89)</ref> reference the flow concept, with its origin in the work of Csíkszentmihályi in the 1960s:</p><p>Csíkszentmihályi was struck by the fact that when work on a painting was going well, the artist persisted single-mindedly, disregarding hunger, fatigue, and discomfort-yet rapidly lost interest in the artistic creation once it had been completed. Flow research and theory had their origin in a desire to understand this phenomenon of intrinsically motivated or autotelic, activity rewarding in and of itself (auto = self, telos = goal), quite apart from its end product or any extrinsic good that might result from the activity.</p><p>While quite how flow is accessed remains one of the great mysteries, in conditions of flow, the subject is likely to experience intense and profound concentration, a merging of action and awareness, and an absence of reflective self-consciousness and control where creativity "seamlessly unfolds from moment to moment" <ref type="bibr">(Nakamura and Csikszentmihalyi, 2002, p. 90)</ref>. In their model of creative development <ref type="bibr" target="#b52">Priilaid and Callaghan (2023)</ref> suggest that as a foregrounding, though not a guarantee for accessing flow, the artist should proverbially "set the table," a process which requires a degree of inner work, reorientation, and preparation. Neil Young described this preliminary process well: "And sometimes I cannot get them (songs) to come, y'know, but then if I just get high or something, and if I just sit there and wait, all of a sudden it comes gushing out. I just got to get to the right level. It's like having a mental orgasm" <ref type="bibr">(McDonough, 2002a,b, p. 126)</ref>. By contrast, Leonard Cohen has struggled to cross the Big-C threshold: 'I never had the sense that I was standing in front of a buffet table with a multitude of choices…I felt I was operating in more what Yeats used to say was the "foul rag and bone shop of the heart. " I just pick it together. I do not work with a sense of great abundance' <ref type="bibr" target="#b11">(Cocker, 2012)</ref>. Donald Fagen, from Steely Dan, speaks also of his frustration at the problems of repeatedly accessing moments of flow over time: "That's what most artists have, just a couple of years. You're very lucky if you have them, and very lucky if you can maintain such standards. There are only a few people, great artists, who work until they die. Stravinsky or Vladimir Nabokov" <ref type="bibr">(Sweet, 1994, p. 198)</ref>.</p><p>With little definitive literature on how the Big-C may be accessed, as our base-data we deploy song-writing accounts of acknowledged singer-song-writers from the 60's, 70s and 80's. From these, three features emerge as factors that characterise the Big-C. Firstly, Big-C songs emerge with little or no preamble. Secondly, the process appears to be unconscious, with minimal rational intervention. There is a dream-like quality to their emergence, and most major artists appear to have accessed their dream-world in the writing of some of their best music. Thirdly, it seems that the Big-C music exists beyond them in some universal bank or repository. To this extent musicians all attest to an almost total sense of non-ownership of their great songs. Further extrapolated below, each of these factors point to one crucial governing condition of the Big-C: which is a total lack of agency, or control, or ego on how high-level creativity is accessed. involved in everyday creativity are the same as those involved in high end creative achievements" <ref type="bibr">(Runco, 2014, p. 131)</ref>. Based on the evidence presented in our study, we have reached a contrasting conclusion. We find that in terms of character and development, little-c and Big-C are indeed distinct and dichotomous. This statement requires some qualification however; for those finding themselves in the Big-C proceed in good faith from the disposition of little-c. At the top end of the little-c continuum, we argue that all creatives are aiming to produce creditable output and work from the same suite of technical options. Even controlling for degrees of perseverance, practice and experience, in truth it seems that they can do no more. There is nothing, it seems, that one can do to earn entry to Big-C. For song-writers, Big-C is the momentary access to an upland which no one conquers, to paraphrase Leonard Cohen. Those that gain access do so as absolute beginners, by not trying, by not controlling through the application of any imagined method or formula. For Dan Fogelberg, songwriting was something deeply counter-intuitive, stating: "I do it and I do not understand it. It's just so amazingly unconscious. It's the most mystical thing I've ever experienced" <ref type="bibr" target="#b85">(Zollo, 2021)</ref>. At this point of our understanding, Fogelberg's conclusion is perhaps the most we can say of Big-C: that like Big-P, deeply creative songwriting is indeed a mystical phenomenon that we can characterise, but not explain. As such the practice of Big-C has attracted shibboleth notions of "invoking the muse," of possessing the "magic touch," of meriting "divine inspiration, " and finding moments of "serendipity. " These are terms that we reach for in the absence of anything to explain the mystery that it happens randomly, and often irrespective of age and experience.</p><p>Within in this context it is worth returning to the bigger issue of Mysticism and its relation to creativity. Tracking its historical development, <ref type="bibr" target="#b64">Schmidt (2003)</ref> argues that Mysticism has evolved through various sea changes, commencing from a specifically Christian position, to one which, by 1900, had become universalist in character. This is best captured by William James, who, in 1901, put it that "the mother sea and fountain head of all religions lies in the mystical experiences of the individual, taking the word mystical in a very wide sense" <ref type="bibr">(James, 2001, p. 501)</ref>. In line with James's liberalunitarian perspective and recognizing the kinship between Big-P and Big-C, which both draw from the same mystical source, we posit tentatively that Big-C could be regarded as a third wave of Mysticism. Derived from the Big-C experiences cited in this paper, this third wave positioning suggests that Big-C serves as an equivalent means of connecting with the Mystic. The little-c/Big-C model of creative development. Note that while little-c is shown to develop sequentially through stages 1 to 4, in contradistinction, the attainment of Big-C is not sequentially path-dependent. Presuming sufficient authenticity and perseverance/task motivation (stages 1 and 2), degrees of practice (stage 3) and experience (stage 4) become less relevant in accessing Big-C whose characteristics map with those of Big-P.</p><p>Priilaid and Callaghan 10.3389/fpsyg.2024.1388789 Frontiers in Psychology 13 frontiersin.org</p><p>While so observing the profoundly mystical character of both Big-P and Big-C, we believe however that they are probably not identical phenomena. In this sense what we are more likely looking at is a two-set Venn diagram depicting overlapping similarities, the extent of which, for now, remains scientifically unclear. And this is a frontier of psychology to be explored. One approach here lies in neuropsychology (see <ref type="bibr" target="#b39">Mastria et al., 2021;</ref><ref type="bibr" target="#b50">Ovando-Tellez et al., 2022)</ref>, which seeks to integrate psychoanalytic models with the insights of modern neuroscience in order to unravel the neural and psychological underpinnings of such experiences. A further applied extension of our findings would be to discover what neurological triggers assist in clearing the barriers of ego and agency towards a less self-conscious version of creativity. What kind of scientific intervention might enable this in art? in sport? in work? in elevating the mundane moments of the creative dog-day? This represents a frontier opportunity for the application of rigorous scientific endeavour. That said, as per Big-C descriptions offered by the songwriters in this study, we caution however that profound creativity is likely to resist attempts to domesticate, commoditize, monetize and, in today's age of AI, automate it. As with Big-P, moments of Big-C in song writing appear to be achieved when exactly the opposite occurs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6">Summary and conclusion</head><p>To summarise our study: the progression towards achieving "little-c" creativity can be characterized as following a somewhat predetermined path. It begins with an emotional trigger, leading to the development of perseverance and regular practice. This, in turn, leads to a level of expertise, from which perspective, unique expression, and professional mastery ultimately arise. Given this developmental path, our research was motivated to explore the differences between "little-c" and "Big-C" moments of creativity, especially how and why instances of "Big-C" creativity occur as randomly as they do. To initiate this study we formalize the Cassian-Merton model of prayer development where we liken little-p to conventional prayer and Big-P to mystical prayer. So doing, we compare the developmental paths of prayer to subjective accounts of creativity in famous Anglophone artist-musicians from the period 1960 to 1980. Our main findings reveal a symmetry between the development of prayer and creativity. "Little-c" creativity follows a sequential path, whereas "Big-C" creativity can bypass extensive practice and experience, emerging spontaneously with a sense of agency surrender.</p><p>In conclusion, we note that these findings are specific to songwriting and may not easily extend to other creative fields, despite any related aspects. We would be interested in comparative studies in domains of science and technology as well as longer creative projects such as novel writing.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1</head><label>1</label><figDesc>FIGURE 1</figDesc><graphic coords="6,68.79,90.64,457.92,322.32" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 2</head><label>2</label><figDesc>FIGURE 2</figDesc><graphic coords="12,68.67,90.64,457.68,343.68" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Priilaid and Callaghan</p></note>
+		</body>
+		<back>
+
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head><p>The author(s) declare that no financial support was received for the research, authorship, and/or publication of this article.</p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability statement</head><p>The original contributions presented in the study are included in the article/supplementary material, further inquiries can be directed to the corresponding author.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"> <ref type="bibr">10.3389/fpsyg.2024.1388789</ref> <p>Frontiers in Psychology 08 frontiersin.org</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.1">Big-C emerges with no preamble</head><p>The first key feature of Big-C is that it emerges as a state of spontaneous and inspired non-conscious action. As per Table <ref type="table">1</ref> below, the jazz pianist Bill Evans eloquently relates Japanese calligraphy to the spontaneity of jazz: 'these artists must practice a particular discipline, that of allowing the idea to express itself in communication with their hands in such a direct way that deliberation cannot interfere.' Likewise, the popular song writer Barry Gibb likens song composition to a flash of an idea, or a flash of a chorus of a song, which can come literally in the middle of the night. Getting into such a 'flash space' can be key to unlocking the creative experience. His brother Maurice describes getting into a zone with the others, a creative chain, which if broken was problematic. Most of their successful songs were written quickly. When recording, Springsteen would avoid over preparation and to just go with the flow: Said he: 'It's fascinating to record a song when musicians do not know it…if people learn their parts too well, they consciously perform rather than play flat out. ' Paul Simon reports that his "Bridge over Troubled Water" came out so fast that he did not know where it came from, while Graham Nash reports how his Setting the table by avoiding preamble, reveals a flash-space: Following a freak motorbike accident in July 1966, Dylan sought sanctuary on a farm close to Woodstock.</p><p>Dismissive of the popular psychedelic format, songs from the 1968 album, John Wesley Harding, were pared-down and countrified, taking took only nine hours to record.</p><p>Dylan's drummer, Kenney Buttery, confirmed the new inclination towards the less polished format: "We went in and knocked 'em out like demos. It seemed to be the rougher the better. He would hear a mistake and laugh a little bit to himself as if [to say], 'Great, man, that's just great. Just what I'm looking for. <ref type="bibr">'" (Sounes, 2011)</ref> 2 Bruce Springsteen:</p><p>Setting the table (do not over-learn) reveals a flash-space: Springsteen is similar in respect to his recording sessions: no over preparation, just going with the flow and staying with the vibe. Said Springsteen on the subject: "It's fascinating to record a song when musicians do not know it. … if people learn their parts too well, they consciously perform rather than play flat out. When you just launch into it, it breaks down another barrier between you and the audience. One less layer of formality. " In a recent studio session, Springsteen was seen shushing the band to silence and gently admonishing them: "That's good! If it gets any better than that, it'll be worse. " <ref type="bibr">(Carlin, 2012)</ref> 3 Paul Simon:</p><p>Setting the table (sitting in a darkened bathroom) reveals a flash-space: "Bridge over Troubled Water" came very quickly to Paul Simon. So fast did he compose it that he asked subsequently: "Where did that come from? It does not sound like me. " <ref type="bibr">(Eliot, 2010, p. 105)</ref> 4 Barry Gibb (Bee Gees):</p><p>Setting the table (at night) reveals a flash-space: "What songwriting's always been to me is basically like a flash. I have a flash of an idea or a flash of a chorus, or a flash of a song before it's actually constructed. That has not changed, it's continued right through my life. I'll get up in the middle of the night and put something on a dictaphone and go back to sleep. " <ref type="bibr">(Bee Gees, n.d.)</ref> 5 Ray Davies on Jimmy Webb:</p><p>Setting the table (by living in a car) reveals a flash-space: asked whether the muse had stayed with him over time, Ray Davies of The Kinks carefully replied: "To a degree. … Alone in a quiet room I tend to be too reverential of the space needed. It's the old Jimmy Webb theory: apparently when he wrote "Up, Up and Away" and the hits for the 5th Dimension, he lived in a car and had a very transient lifestyle. According to folklore he had all the success, bought a fantastic house, put a studio in it and then could not write. " <ref type="bibr">(Rachel, 2013, p. 8)</ref> 6 Graham Nash:</p><p>Setting the table (by avoiding preamble,) reveals a flash-space: talking about "Teach Your Children" off <ref type="bibr" target="#b15">Crosby et al. (1970)</ref>: The song features a pedal steel guitar solo from Jerry Garcia. According to Wally Heider, while CSN&amp;Y were in one studio, the Jefferson Airplane were in another studio, and the Dead were in another studio. "And so we were all hanging out. We got to "Teach Your Children" and we put our voices on it and Stephen (Stills) goes, "You know, a guitar solo does not feel right for this. " Crosby said, "Hey, I heard Garcia is playing pedal steel. Why do not you ask him to try a pedal steel solo? … So he brought his pedal steel in, he set it up, we recorded the first track and I said, "That was fucking great, fantastic. " He said, "You know, I fucked up a little in the chorus. Can we do a second take?" I said, "Absolutely, we can do a second take. But I'll tell ya, I'm not going to use it. " <ref type="bibr" target="#b63">(Runtagh, 2018)</ref> 7 Maurice Gibb (Bee Gees):</p><p>Setting the table (at night in a collective) reveals a flash-space: "It's something that we have been gifted with, and we have just nurtured all the years. It's something that happens, and we all get into the same 'zone. ' … That's why if one of us is a little off that night, it's like, 'I do not feel too good tonight. ' We do not write. Because we need that input.</p><p>We need to be joined like a chain. If there's a broken link, we cannot do it right. " … "Most of the songs we have written that have been successful have been written quickly. " <ref type="bibr">(Bee Gees, n.d.)</ref> 8 Lady Gaga:</p><p>Setting the table (dropping the needle) reveals a flash-space: the rapidly aging and infirm saxophonist Clarence Clemons, for years one of Bruce Springsteen's sidesmen was asked to play some sessions with Lady Gaga. When he asked her what and how she wanted him to play, she replied "'Just be Clarence Clemons. Play what you want, be who you are. I'm gonna drop the needle and you go. '" Smiling, he recalled: "So that's what I did and she loved it. That was very cool. Something I had not experienced in a long time, not since Bruce's first albums. Sit down and play, just play. It reminded me of why I love being a musician and doing what I do. " <ref type="bibr">(Carlin, 2012, p. 444)</ref> 9 Bill Evans:</p><p>His linear notes to his 1959 album Kind of Blue illustrate this by describing a style of Japanese calligraphy that requires brushwork using watered-down black paint over a thin tissue-like parchment. Erasure is impossible and the visual integrity of the work is destroyed if the brushstroke is hesitant, unsure, overly deliberate or unnatural. Just as easily, a lack of skill can rupture the delicate parchment. Because of these constrictions, wrote Evans, "these artists must practice a particular discipline, that of allowing the idea to express itself in communication with their hands in such a direct way that deliberation cannot interfere. " <ref type="bibr" target="#b19">(Evans, 1959)</ref> Priilaid and Callaghan 10.3389/fpsyg.2024.1388789</p><p>Frontiers in Psychology 09 frontiersin.org recording of Jerry Garcia's pedal steel guitar on "Teach Your Children" was done in one miraculous take.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.2">Big-C process appears to be unconscious and irrational</head><p>A careful study of the biographical evidence suggests also that there is a well-recognised state of unconscious or sub-conscious receptivity that plays a key role in achieving Big-C, with musicians reporting the attainment of a state of unthinking creativity. As per Table <ref type="table">2</ref>, a case in point is Neil Young, who, with a bad dose of flu, and in an almost delirious semi-conscious state, in a single day wrote 'Cinnamon Girl' , 'Cowgirl in the Sand' , and 'Down by the River' . According to Young, 'I do not feel the need to write a song. It's not like that. It's almost like the song feels the need for me to write it and I'm just there. It's not like I'm doing a job. Songwriting, for me, is like a release. … If you are thinking … while you are writing, do not! If I can do it without thinking about it I'm doing great' Likewise, Bob Dylan, explains that: 'If your mind is intellectually in the way, it will stop you. ' In the words of Keith Richards: 'With songwriting it's a constant experiment. I've never done it consciously, like saying, I've got to explore such and such a thing. '</p><p>As an adjunct to this semi-conscious component of Big-C, significant musician-artists also report a dream-like state when composing some of their material (see Table <ref type="table">3</ref>). Richards recorded the chord structure for the Rolling Stones hit 'Satisfaction' while experimenting late at night before falling asleep, leaving the recorder on. Similarly, he says, "'Wild Horses' almost wrote itself…It's like 'Satisfaction. ' You just dream it, and suddenly it's all in your hands. "</p><p>According to Paul McCartney, the melody for 'Yesterday' was composed in a dream, and so it was for John Lennon with the song '#9 Dream' , for Robin Gibb with 'You Win Again' , and for Jimi Hendrix for 'Purple Haze.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.3">Big-C music is externally vested in a universal repository</head><p>Finally, as show-cased in Table <ref type="table">4</ref>, artists identified in this study report that their truly great material is accessed from a place beyond themselves. According to Dylan, 'The songs are there. They exist all by themselves just waiting for someone to write them down. I just put them down on paper. If I did not do it, someone else would. ' According to him, the songs 'just come through me…It wasn't like I was having to compose them' . Asked whether he believes music is a product of the mind alone, Pink Floyd's David Gilmour responded along the same lines: "I'm an atheist, so I hate to say it out loud, but there are times when it feels like music is channelling itself when I'm writing. It does not always feel like it's something I've done -it's somehow just comes through me" <ref type="bibr" target="#b36">(Lord, 2024)</ref>. Similarly, said Keith Richards: ' …And it's that weird mixture of your actual rock and roll and at the same time this weird echo of very, very ancient music that you do not even know. It's much older than I am, and that's unbelievable! It's like a recall of something and I do not know where it came from' . As Bowie explains, 'Searching for music is like searching for God. They're very similar. There's an effort to reclaim the unmentionable, the unsayable, the unseeable, the unspeakable, all those things, comes into being a composer and to writing music and to searching for notes and pieces of musical information that do not exist' . According to <ref type="bibr">Amabile (2011, p. 3)</ref>, creativity is "the production of a novel and appropriate response, product, or solution to an open-ended "If your mind is intellectually in the way, it will stop you, " said Dylan. And so you have to train your brain to let go and not to theorise too much. Looking back at the time when writing came easily, Dylan reflected on the process of songwriting: "Still staying in the unconscious frame of mind, you can pull yourself out and throw up two rhymes first and work it back. You get the rhymes first and work it back to see if you can make sense of it another way. You can still stay in the unconscious frame of mind to pull it off, which is the state of mind you have to be in anyway. " <ref type="bibr" target="#b56">(Ricks, 2003)</ref> 2 Neil Young: "I do not feel the need to write a song. It's not like that. It's almost like the song feels the need for me to write it and I'm just there. It's not like I'm doing a job. Songwriting, for me, is like a release. It's not a craft. Crafts usually involve a bit of training and expertise and you draw on your experiences -but if you are thinking about that while you are writing, do not! If I can do it without thinking about it I'm doing great. " <ref type="bibr">(McDonough, 2002a,b)</ref> 3 Keith Richards:</p><p>"With songwriting, it's a constant experiment. I've never done it consciously, like saying, I've got to explore such and such a thing. " <ref type="bibr" target="#b55">(Richards, 2010)</ref> 4 Bill Evans:</p><p>Evans noted that learning jazz required relocating the technical problems of playing from the outer layer of cognition to the inner level of the unconscious. "Now when that becomes subconscious then you can begin concentrating on that next problem which will allow you to do a little bit more -and so on and so on. … We must remember that in an absolute sense jazz is more of a certain process of spontaneity than a style, " he said <ref type="bibr" target="#b9">(Cavrell, 1966)</ref> 5 Tim Rice-Oxley (Keane):</p><p>Setting the table (in the country) reveals flash-space: talking to his song "Somewhere only we know, " Keane pianist/song-writer Tim Rice-Oxley, said: "The song is about us being back and having something to cling to. I picture a particular place in Sussex, just a bit of scrub where we used to go when we were kids. There was a fallen pine tree and it seemed like a place to escape from the reality of the band's failure that seemed to be fast approaching. Richard <ref type="bibr">[Hughes, drummer]</ref> recently sent me a photo of the three of us on that exact spot, when we were 11 or something, and I wonder if I' d subconsciously remembered the photo when I wrote the song. " <ref type="bibr" target="#b72">(Simpson, 2019a)</ref> 6 Mick Hucknall (Simply Red):</p><p>Writing good music in a stream of consciousness. As a teenager, in 1978, Hucknall wrote the 1985 hit, "Holding Back the Years, " which subsequently reached number 1 on the Billboard Hot 100. Taking up the story, Hucknall says "At art school, a teacher said: "The best paintings are when you get lost in a piece of work and start painting in a stream of consciousness. " I wanted to do music, not art, so started writing lyrics that way. The first song I wrote was called Ice Cream and Wafers.  Writing good music from a dream. Dylan wrote "One more cup of coffee" off Desire (1976) from a dream <ref type="bibr" target="#b65">(Scorsese, 2019)</ref>.</p><p>2 Neil Young:</p><p>Writing good music while delirious. On one day in 1968, during a bad dose of flu, a half delirious, semi-conscious Neil Young wrote three epic tunes: "Cinnamon Girl", "Cowgirl in the Sand" and "Down by the River" (Young, 2013).</p><p>3 Graham Nash:</p><p>Writing good music while delirious. "There's a big difference between smoking dope and drinking beer -a huge difference. I was smoking dope and the Hollies were all drinking beer. I was getting high at the Oulton Motel after this particular show in <ref type="bibr">Leeds [in 1968</ref>], and I just wrote "Lady of the Island, " "Right Between the Eyes" and part of "Teach Your Children. " It happened all in one night <ref type="bibr" target="#b63">(Runtagh, 2018)</ref>.</p><p>4 Keith Richards:</p><p>Writing good music is dream-like. ""Wild Horses" almost wrote itself. … It's like "Satisfaction. " You just dream it, and suddenly it's all in your hands. " <ref type="bibr" target="#b55">(Richards, 2010)</ref> 5 John Lennon:</p><p>Writing good music from a dream. The song, "#9 Dream" came to Lennon in a dream. Writing good music from a dream. The melody for "Yesterday" was composed in a dream. His first worry was that it wasn't original. "For about a month I went round to people in the music business and asked them whether they had ever heard it before. Eventually it became like handing something in to the police. I thought if no one claimed it after a few weeks then I could have it" <ref type="bibr" target="#b14">(Cross, 2005)</ref>. Until the lyrics were fully composed, McCartney substituted "Scrambled Eggs" into the words. The opening verse ran:</p><p>"Scrambled eggs/Oh my baby how I love your legs/Not as much as I love scrambled eggs. " <ref type="bibr">(Miles, 1997)</ref> 7 Robin Gibb (Bee Gees):</p><p>Writing good music from a dream. Robin Gibb developed the melody for their 1987 hit "You Win Again" when he awoke from a dream with the song's key line and melody running through his head. He was able to locate a tape recorder and so sang the line into the machine: "There's no fight you cannot fight/This battle of love with me/You win again" <ref type="bibr">(Rachel, 2013, p. 25)</ref>. When asked when he preferred to write his music, replied Gibb: "I would have to say the early hours of the morning when it's quiet, about 2 a.m.</p><p>You cannot write when there are people around. It' a vexation to the spirit" <ref type="bibr">(Rachel, 2013, p. 26)</ref> 8 Jimi Hendrix:</p><p>Writing good music from a dream. After reading a science fiction novel, the words to "Purple Haze" (1967) came to Hendrix in a dream <ref type="bibr" target="#b84">(Wegman, 2000)</ref>.</p><p>9 Lloyd Cole and the Commotions:</p><p>Writing good music from a dream. On describing how "Rattlesnakes" (1984) was written, guitarist, Neil Clark, recalled: "I woke up one morning with the riff for Rattlesnakes in my head. I said to my girlfriend: "I've got to get this down on the Portastudio NOW!" She was like: "You've what?" <ref type="bibr" target="#b72">(Simpson, 2019b)</ref> task" which is "appropriate to the task to be completed or the problem to be solved; that is, it must be valuable, correct, feasible, or somehow fitting to a particular goal. " The problem to be solved by our subjects is however seemingly mystical, or requires a mystical perspective to be open to the necessary inspiration. For Leonard Cohen, 'We all know that the activity depends not just on perseverance, perspiration but also a certain kind of grace and illumination. " It is precisely this mystery of where the source of creativity is that makes the study of this source so important. Paraphrasing further from Table <ref type="table">4</ref>, James Taylor admitted that 'it's such a mysterious and sub-conscious process that I could not really say that I wrote those songs. I just channelled them. " For Paul Simon the process was similar: ' …there are times when … you are plugged into the universe and all of a sudden something comes through you, and it's yours but it is not yours. "</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4">The Big-C narrative</head><p>Similar to the Big-P phenomenon, from the evidence above we can infer that that Big-C moments are equally rare, transient and random. Paraphrasing from <ref type="bibr" target="#b1">Amabile (1983)</ref>, <ref type="bibr" target="#b71">Simonton (2014)</ref>, and <ref type="bibr" target="#b52">Priilaid and Callaghan (2023)</ref>, we suggest that with sufficient perseverance and task motivation, Big-C moments may occur non-sequentially with varying levels of expertise and experience; both high and low. Within this frame, committed novices like a 21-year old Paul Simon stand as much chance of producing moments of creative genius (like "Sounds of Silence") as wizened masters like a 78-year old Bob Dylan (when he wrote "Murder most Foul"). As with Cassian-Merton, our findings indicate that Big-C moments are seldom if ever owned, or rationally understood. Likewise, their preconditions are also similar to those of Big-P. Both involve table-setting: being in the moment, staying true to one's self, shedding ego and letting go. Setting the table becomes thus a portal, a magical Narnia cupboard, though with no guarantee of automatic entry. Figure <ref type="figure">2</ref> depicts the little-c/ Big-C dynamic as per above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5">Discussion</head><p>He remembered her saying: I do not believe artists know half the time what they are creating. Oh yes, all the tralala, the techniquethat's another matter. But like ordinary people who get out of bed, <ref type="bibr">Priilaid and Callaghan 10.3389/fpsyg.2024.1388789</ref> Frontiers in Psychology 11 frontiersin.org wash their faces, comb their hair, cut the tops off their boiled eggs, they do not act, they are instruments which are played on, or vessels which are filled -in many cases only with longing. Was it this? or had he dreamed or imagined, or heard it from another quarter? Patrick White, The Vivisector.</p><p>Going to the deepest level of communication, Where back and forth has never stopped. Where I am not the initiator but the transmission wire itself. <ref type="bibr" target="#b60">Rohr (2024)</ref>.</p><p>While a singular study may not be enough to firmly establish a thesis, in this particular work, by drawing upon the cumulative evidence from multiple cases, we offer an insightful perspective on how numerous artists experience profound creativity. Within the sample of the artists observed, we note how they have employed the same language to both describe their Big-C experiences and to distinguish between these and more common moments of little-c creativity. So doing, we conclude that there is indeed a difference between the two. By contrast, in 2014 Runco described the Big-C/ little-c construct as a false dichotomy, arguing that "the processes 1 Bob Dylan: "The songs are there. They exist all by themselves just waiting for someone to write them down. I just put them down on paper. If I did not do it, someone else would" <ref type="bibr" target="#b80">(Turner, 1962)</ref>.</p><p>He is reported to have told Steve Jobs about the songs he wrote back in the 60s and 70s. "They just came through me, " he told Jobs. "It wasn't like I was having to compose them" <ref type="bibr" target="#b31">(Isaacson, 2011)</ref>.</p><p>2 Keith Richards: "But Flash is particularly interesting. "It's all right now. " It's almost Arabic or very old, archaic, classical, the chord setups you could only hear in Gregorian chants or something like that. And it's that weird mixture of your actual rock and roll and at the same time this weird echo of very, very ancient music that you do not even know. It's much older than I am, and that's unbelievable! It's like a recall of something, and I do not know where it came from" <ref type="bibr">(Richards, 2010, p. 210)</ref> 3 Bill Evans:</p><p>"I believe that all people are in possession of what I call a universal musical mind. Any true music speaks with this universal mind to the universal mind in all people. The understanding that results will vary only insofar as people have or have not been conditioned to the various styles of music in which the universal mind speaks. Consequently, some effort and exposure is often necessary to understand some of the music from a different period or a different culture -the knack to which the listener has been conditioned" <ref type="bibr" target="#b9">(Cavrell, 1966)</ref>.</p><p>4 Leonard Cohen:</p><p>"When I was packing in Los Angeles, I had a sense of unease because I've always felt some ambiguity about an award for poetry. Poetry comes from a place that no one commands, that no one conquers. So I feel somewhat like a charlatan to accept an award for an activity which I do not command. In other words, if I knew where the good songs came from I would go there more often" <ref type="bibr" target="#b12">(Cohen, 2011)</ref> "We all know that the activity depends not just on perseverance and perspiration but also a certain kind of grace and illumination…" <ref type="bibr" target="#b11">(Cocker, 2012)</ref> 5 David Bowie:</p><p>Searching for God. "Searching for music is like searching for God. They're very similar. There's an effort to reclaim the unmentionable, the unsayable, the unseeable, the unspeakable, all those things, comes into being a composer and to writing music and to searching for notes and pieces of musical information that do not exist" <ref type="bibr" target="#b39">(Macatee, 2016)</ref> 6 Elvis Costello:</p><p>Writing good music is like being a lightning rod. "I do not want to sound spiritual, but I try to make an antenna out of myself, a lightning rod out of myself, so that whatever is out there can come in" <ref type="bibr">(Montandon, 2007)</ref> 7 James Taylor:</p><p>Writing good music is like channelling. Speaking about the truly great songs he's written like "Sweet Baby James, " "Fire and Rain" and "Carolina On My Mind, " Taylor confesses: "Yes they are good songs, I still sing them, I still connect with them, and I am thrilled to have written them. But I do not really feel as though I write songs, I feel as if I hear them first, and remember them and get them down. But it's such a mysterious and sub-conscious process that I could not really say that I wrote those songs. I just channelled them; they happened to me first. … There is a sort of lightning bolt kind of moment when you are visited by a song; sometimes a whole song, sometimes just a fragment. And you have to collect those fragments and later on sequester yourself, hideaway somewhere and work them. " <ref type="bibr" target="#b76">(Taylor, 2011)</ref> 8 Barry Gibb (Bee Gees):</p><p>A vault of instinctive music. "There's is an instinctive information vault that's indigenous to songwriters, a little box you can go to and all of your songs are in there. An imaginary barrel -that's what I always used to call it. " <ref type="bibr">(Bee Gees, n.d.)</ref> 9 Bruce Springsteen:</p><p>Trying to describe the creative process, Springsteen says: "When you are writing well, you are not exactly sure how you have done it, or if you'll ever do it again. You're looking for the element you cannot explain. The element that breathes life and character into the people or situation you are writing about. … So to do that, you gotta tap something more than … well, it cannot just be math. There's got to be some mystical aspect to it. And when that third element arrives, it's sort of one and one makes three" <ref type="bibr">(Carlin, 2012, p. 72)</ref>.</p><p>10 Paul Simon:</p><p>Writing good music is like plugging into the universe. Reflecting on his writing of the epic "Sounds of Silence": "I was really too young to know that there are times when-I do not want to sound silly-but when you are plugged into the universe and all of a sudden something comes through you, and it's yours but it is not yours. … It comes out and you do not know where it comes from. I do not know why or how I wrote that song when I was 21 or 22 years old. It was certainly beyond me. " <ref type="bibr" target="#b29">(Gonzales, 2016)</ref> Author contributions DP: Writing -original draft, Conceptualization. CC: Writingreview &amp; editing, Methodology, Formal analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of interest</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Publisher's note</head><p>All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Divergent thinking: new methods, recent research, and extended theory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Acar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Runco</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/aca0000231</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Aesthet. Creat. Arts</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="153" to="158" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The social psychology of creativity: a componential conceptualization</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Amabile</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0022-3514.45.2.357</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pers. Soc. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="357" to="376" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<monogr>
+		<title level="m" type="main">Componential theory of creativity</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Amabile</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Harvard Business School</publisher>
+			<biblScope unit="page" from="538" to="559" />
+			<pubPlace>Boston, MA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Creativity and mental illness: prevalence rates in writers and their first-degree relatives</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Andreasen</surname></persName>
+		</author>
+		<idno type="DOI">10.1176/ajp.144.10.1288</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">144</biblScope>
+			<biblScope unit="page" from="1288" to="1292" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Mad genius revisited: vulnerability to psychopathology, biobehavioral approach-avoidance, and creativity</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Nijstad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Boot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>De Dreu</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/bul0000049</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Bull</title>
+		<imprint>
+			<biblScope unit="volume">142</biblScope>
+			<biblScope unit="page" from="668" to="692" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Toward a broader conception of creativity: a case for</title>
+		<author>
+			<persName><forename type="first">Beatles</forename><surname>Bible ; Beghetto</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">En.beatlesbible.com Bee Gees</orgName>
+			</affiliation>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Kaufman</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">En.beatlesbible.com Bee Gees</orgName>
+			</affiliation>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename></persName>
+			<affiliation>
+				<orgName type="collaboration">En.beatlesbible.com Bee Gees</orgName>
+			</affiliation>
+		</author>
+		<idno type="DOI">10.1037/1931-3896.1.2.73</idno>
+		<ptr target="https://www.beegees-world.com/quotes.html" />
+	</analytic>
+	<monogr>
+		<title level="m">#9 Dream</title>
+		<imprint>
+			<date type="published" when="2007">2010. December 11. 2020. 12 December 2020. 2007</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="73" to="79" />
+		</imprint>
+	</monogr>
+	<note>Quotes: What the Bee Gees have said about…</note>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Creativity and personality in classical, jazz and folk musicians</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Benedek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Borovnjak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Neubauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kruse-Weber</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.paid.2014.01.064</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Personal. Individ. Differ</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="117" to="121" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Blind variation and selective retention in creative thoughts in other knowledge processes</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/h0040373</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="380" to="400" />
+			<date type="published" when="1960">1960</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The cycles of theory building in management research</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Carlile</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Christensen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Division of Research, Harvard Business School</title>
+		<editor>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Carlin</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge, MA; Bruce; London</addrLine></address></meeting>
+		<imprint>
+			<publisher>Simon &amp; Schuster</publisher>
+			<date type="published" when="2005">2005. 2012</date>
+			<biblScope unit="page">424</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<monogr>
+		<title level="m" type="main">The Universal Mind of Bill Evans [Film]. Rhapsody Films</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cavrell</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2024.1388789</idno>
+		<imprint>
+			<date type="published" when="1966">1966</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Leonard Cohen to Jarvis Cocker: &apos;I&apos;ve always felt I was scraping the bottom of the barrel</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cocker</surname></persName>
+		</author>
+		<ptr target="https://www.nme.com/news/music/leonard-cohen-24-1274530" />
+	</analytic>
+	<monogr>
+		<title level="j">NME</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<monogr>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cohen</surname></persName>
+		</author>
+		<title level="m">How I got my song: Prince of Asturias awards</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>video recording</note>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Youtube</surname></persName>
+		</author>
+		<ptr target="https://www.youtube.com/watch?v=VIR5ps8usuo" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<monogr>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Cross</surname></persName>
+		</author>
+		<title level="m">The Beatles: Day-by-Day, Song-by-Song, Record-by-Record</title>
+		<meeting><address><addrLine>London</addrLine></address></meeting>
+		<imprint>
+			<publisher>Lincoln</publisher>
+			<date type="published" when="2005">2005</date>
+			<biblScope unit="page" from="464" to="465" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Déjà Vu [Album]. Atlantic Records. Cunningham, L</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Crosby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Stills</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Nash</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Thomas Merton and the monastic vision</title>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>William, B. Eerdmans Publishing Company</publisher>
+			<date type="published" when="1970">1970. 1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Subjects analysing subjects in the biographical approach: a generational study of Chilean musicians</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Dávila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">O</forename><surname>Ruiz</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/21582041.2018.1448939</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Contemp. Soc. Sci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="463" to="474" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">What is consciousness, and could machines have it? Robot</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dehaene</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kouider</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-030-54173-6_4</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Paul Simon: a life</title>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>John Wiley &amp; Sons</publisher>
+			<date type="published" when="2010">2021. 2010</date>
+			<biblScope unit="page" from="43" to="56" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<monogr>
+		<title level="m" type="main">History of the eagles [Flim]. [DVD] AV Channel</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ellwood</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<monogr>
+		<title level="m" type="main">Kind of Blue [CD</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Evans</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1959">1959</date>
+		</imprint>
+	</monogr>
+	<note>in Linear Notes</note>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A meta-analysis of personality in scientific and artistic creativity</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Feist</surname></persName>
+		</author>
+		<idno type="DOI">10.1207/s15327957pspr0204_5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Personal. Soc. Psychol. Bull</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="290" to="309" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<monogr>
+		<title level="m" type="main">The function of personality in creativity: the nature and nurture of the creative personality&quot; in The Cambridge handbook of creativity</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Feist</surname></persName>
+		</author>
+		<editor>J. C. Kaufman and R. J. Sternberg</editor>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<publisher>Cambridge University Press</publisher>
+			<biblScope unit="page" from="113" to="130" />
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Creativity and the big two model of personality: plasticity and stability</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Feist</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cobeha.2018.07.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Behav. Sci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="31" to="35" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<monogr>
+		<title level="m" type="main">Changing the world: A framework for the study of creativity</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Feldman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Csikszentmihalyi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gardner</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1994">1994</date>
+			<publisher>Praeger</publisher>
+			<pubPlace>Westport, CT</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<monogr>
+		<title level="m" type="main">On the science of uncertainty: The biographical method in social research</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ferrarotti</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+			<publisher>Lexington Books</publisher>
+			<pubPlace>Lanham, MD</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Creativity and resilience: creativity from, or through adversity?</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Forgeard</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10400419.2023.2299639</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Creat. Res. J</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<monogr>
+		<title level="m" type="main">Glenn Frey on the Dan Patrick show</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Frey</surname></persName>
+		</author>
+		<ptr target="https://www.youtube.com/watch?v=kUcncHXnlVE" />
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">An experimental study of the creative process in writing</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fürst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ghisletta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lubart</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/aca0000106</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Aesthet. Creat. Arts</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="202" to="215" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<monogr>
+		<title level="m" type="main">Creating minds: An anatomy of creativity seen through the lives of Freud</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gardner</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Einstein</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Picasso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eliot</forename><surname>Stravinsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Graham</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ghandi</forename></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Civitas Books</publisher>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Songwriter Paul Simon speaks about beauty and the &apos;infinity&apos; of pleasurable pursuits. Yale News</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gonzales</surname></persName>
+		</author>
+		<ptr target="http://news.yale.edu/2016/04/06/songwriter-paul-simon-speaks-about-beauty-and-infinity-pleasurable-pursuitsHadamard" />
+	</analytic>
+	<monogr>
+		<title level="j">J</title>
+		<imprint>
+			<date type="published" when="1945">2016. September 13, 2016. 1945</date>
+			<publisher>Princeton University Press</publisher>
+			<pubPlace>Princeton, NJ</pubPlace>
+		</imprint>
+	</monogr>
+	<note>An essay on the psychology of invention in the mathematical field</note>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<monogr>
+		<title level="m" type="main">Desert Christians: An introduction to the literature of early monasticism</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Harmless</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>Oxford, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">W</forename><surname>Isaacson</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Little-Brown</publisher>
+			<biblScope unit="page" from="415" to="416" />
+			<pubPlace>Steve Jobs. London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<monogr>
+		<title level="m" type="main">The varieties of religious experience: a study in human nature</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>James</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1902">1902</date>
+			<publisher>Longmans, Green and Co</publisher>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<monogr>
+		<title level="m" type="main">The correspondence of William James</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>James</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1899">2001. July 1899-1901</date>
+			<publisher>University Press of Virginia</publisher>
+			<pubPlace>Charlottesville</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Beyond big and little: the four c model of creativity</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kaufman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Beghetto</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0013688</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Rev. Gen. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<monogr>
+		<title level="m" type="main">Theories of creativity&quot; in The Cambridge handbook of creativity</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kozbelt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Beghetto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Runco</surname></persName>
+		</author>
+		<editor>J. C. Kaufman and R. J. Sternberg</editor>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<publisher>Cambridge University Press</publisher>
+			<biblScope unit="page" from="20" to="47" />
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">The reader interview. David Gilmour: &apos;the rich and powerful have siphoned off the majority of music industry money&apos; . Guardian</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lord</surname></persName>
+		</author>
+		<ptr target="https://www.theguardian.com/music/2024/oct/03/david-gilmour-the-rich-and-powerful-have-siphoned-off-the-majority-of-music-industry-moneyLubart" />
+	</analytic>
+	<monogr>
+		<title level="j">Creat. Res</title>
+		<imprint>
+			<date type="published" when="2001">2024. October 28, 2024. 2001</date>
+		</imprint>
+	</monogr>
+	<note>Models of the creative process: past, present and future T. I.</note>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.1207/S15326934CRJ1334_07</idno>
+		<imprint>
+			<biblScope unit="page" from="295" to="308" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Creative achievement and psychopathology: comparison among professions</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Ludwig</surname></persName>
+		</author>
+		<idno type="DOI">10.1176/appi.psychotherapy.1992.46.3.330</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Psychother</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="330" to="354" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Clustering and switching in divergent thinking: neurophysiological correlates underlying flexibility during idea generation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Macatee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mastria</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Agnoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zanon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Acar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Runco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Corazza</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2021.107890</idno>
+		<ptr target="https://www.eonline.com/news/730566/david-bowie-talks-about-searching-for-god-and-spirituality-in-unaired-60-minutes-interview" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">158</biblScope>
+			<biblScope unit="page">107890</biblScope>
+			<date type="published" when="2016-10-13">2016. October 13. 2020. 2021</date>
+		</imprint>
+	</monogr>
+	<note>David bowie talks about &quot;searching for god&quot; and &quot;spirituality&quot; in unaired 60 minutes interview. E! Online</note>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mcdonough</surname></persName>
+		</author>
+		<title level="m">Shakey: Neil Young&apos;s biography</title>
+		<meeting><address><addrLine>London</addrLine></address></meeting>
+		<imprint>
+			<publisher>Random House</publisher>
+			<date type="published" when="2002">2002a</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mcdonough</surname></persName>
+		</author>
+		<title level="m">Shakey: Neil Young&apos;s Biography</title>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Random House</publisher>
+			<date type="published" when="2002">2002b</date>
+			<biblScope unit="volume">127</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<monogr>
+		<title level="m" type="main">The foundations of mysticism: Origins to the fifth century</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mcginn</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1991">1991</date>
+			<publisher>Crossroads</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">A note on big C creativity and little-c creativity</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Merrotsy</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10400419.2013.843921</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Creat. Res. J</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="474" to="476" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<monogr>
+		<title level="m" type="main">The seven storey mountain</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Merton</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1948">1948</date>
+			<publisher>Garden City Books</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<monogr>
+		<title level="m" type="main">Thomas Merton on contemplation (unabridged)</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Merton</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>audio CD</note>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<monogr>
+		<title level="m" type="main">Paul McCartney: Many Years From Now</title>
+		<author>
+			<persName><forename type="first">Anthony</forename><surname>Ciorra</surname></persName>
+		</author>
+		<editor>Miles, B.</editor>
+		<imprint>
+			<date type="published" when="1997">1997</date>
+			<publisher>Henry Holt &amp; Company</publisher>
+			<biblScope unit="page" from="201" to="202" />
+			<pubPlace>Rockville, MD; New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+	<note>introduction Now You Know Media</note>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<monogr>
+		<title level="m">Innocent When You Dream: Tom Waits: The Collected Interviews</title>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Montandon</surname></persName>
+		</editor>
+		<meeting><address><addrLine>London</addrLine></address></meeting>
+		<imprint>
+			<publisher>Orion Books</publisher>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="page">155</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<monogr>
+		<title level="m" type="main">The concept of flow&quot; in Handbook of positive psychology</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Nakamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Csikszentmihalyi</surname></persName>
+		</author>
+		<editor>C. R. Snyder and S. J. Lopez</editor>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+			<publisher>Oxford University Press</publisher>
+			<biblScope unit="page" from="89" to="105" />
+			<pubPlace>Oxford, England</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">How the group affects the mind: a cognitive model of idea generation in groups</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Nijstad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Stroebe</surname></persName>
+		</author>
+		<idno type="DOI">10.1207/s15327957pspr1003_1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Personal. Soc. Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="186" to="213" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">An investigation of the cognitive and neural correlates of semantic memory search related to creative ability</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ovando-Tellez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Benedek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">N</forename><surname>Kenett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hills</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bouanane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bernard</surname></persName>
+		</author>
+		<idno type="DOI">10.1192/bjp.165.1.22</idno>
+		<idno>doi: 10.1192/bjp.165.1.22</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Psychiatry</title>
+		<editor>
+			<persName><forename type="first">F</forename><surname>Post</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="22" to="34" />
+			<date type="published" when="1994">2022. 1994</date>
+		</imprint>
+	</monogr>
+	<note>Creativity and psychopathology a study of 291 world-famous men Commun. Biol.</note>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<monogr>
+		<title level="m" type="main">Creativity explained -From music and art to innovation in business</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Priilaid</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<publisher>Cape Town: Press</publisher>
+			<pubPlace>Open Access</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The creative development process: biographical insights on innovation in Anglophone music</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Priilaid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Callaghan</surname></persName>
+		</author>
+		<idno type="DOI">10.4102/ac.v23i1.1129</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Commercii</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Isle of noises -Conversations with great British songwriters</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rachel</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<publisher>Picador</publisher>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Introduction to Christianity: yesterday, today and tomorrow</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Ratzinger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Commun. Int. Catholic Rev</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="481" to="495" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<monogr>
+		<title level="m" type="main">Life</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Richards</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<publisher>Weidenfeld &amp; Nicolson</publisher>
+			<biblScope unit="page">182</biblScope>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<monogr>
+		<title level="m" type="main">Dylan&apos;s Visions of Sin</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ricks</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<publisher>Penguin Books</publisher>
+			<biblScope unit="page">47</biblScope>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<monogr>
+		<title level="m" type="main">Everything belongs: The gift of contemplative prayer</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rohr</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<publisher>Crossroad Publ</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rohr</surname></persName>
+		</author>
+		<title level="m">Desert Christianity and the eastern fathers of the church, the mendicant</title>
+		<imprint>
+			<date type="published" when="2015-03">2015. march 2015</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">1</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<monogr>
+		<title level="m" type="main">Richard Rohr&apos;s daily meditation. The Centre for Action and Contemplation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rohr</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<monogr>
+		<title level="m" type="main">Richard Rohr&apos;s daily meditation. The Centre for Action and Contemplation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rohr</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">The motives of inventors</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rossman</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1883903</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Q. J. Econ</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="522" to="528" />
+			<date type="published" when="1931">1931</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Big C, little c&quot; creativity as a false dichotomy: reality is not categorical</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Runco</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10400419.2014.873676</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Creat. Res. J</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="131" to="132" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b63">
+	<monogr>
+		<title level="m" type="main">Graham Nash Tells the Wild Tales Behind His Most Enduring Songs</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Runtagh</surname></persName>
+		</author>
+		<ptr target="https://jonimitchell.com/library./print.cfm?id=4187" />
+		<imprint>
+			<date type="published" when="2018-01-11">2018. 11 January 2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b64">
+	<analytic>
+		<title level="a" type="main">The making of modern mysticism</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Schmidt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Acad. Relig</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="273" to="302" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b65">
+	<monogr>
+		<title level="m" type="main">Rolling Thunder Revue: A Bob Dylan Story</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Scorsese</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<publisher>DVD] AV Channel</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Can we think machines are conscious? A survey of philosophical problems facing the attribution of consciousness to machines</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Settecase</surname></persName>
+		</author>
+		<idno type="DOI">10.1142/S2705078524500073</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Artif. Intell. Conscious</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="35" to="50" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Coping strategies: evidence for cross-cultural differences? A preliminary study with the Italian version of coping orientations to problems experienced (COPE)</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Novara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dorz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sanavio</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0191-8869(97)00112-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Personal. Individ. Differ</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1025" to="1029" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Creativity as blind variation and selective retention. Is the creative process Darwinian?</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Simonton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Enquiry</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="309" to="328" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Creative development as acquired expertise: theoretical issues and an empirical test</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Simonton</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2024.1388789</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Rev</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="283" to="318" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b70">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Creative perfomance, expertise acquisition, individual differences and developmental antecedents: an integrative research agenda</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Simonton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.intell.2013.04.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Intelligence</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="66" to="73" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Keane: how we made Somewhere Only We Know. The Guardian</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Simpson</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">D</orgName>
+			</affiliation>
+		</author>
+		<ptr target="https://www.theguardian.com/music/2019/oct/08/lloyd-cole-and-the-commotions-how-we-made-rattlesnakesSounes" />
+	</analytic>
+	<monogr>
+		<title level="m">Lloyd Cole and the Commotions: how we made Rattlesnakes. The Guardian</title>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Doubleday</publisher>
+			<date type="published" when="2011">2018. December 11, 2020. 2019a. November 15. 2019. 2019b. December 11, 2020. 2011</date>
+			<biblScope unit="page">230</biblScope>
+		</imprint>
+	</monogr>
+	<note>Simply Red: how we made Holding Back the Years. The Guardian Down the highway: the life of bob Dylan</note>
+</biblStruct>
+
+<biblStruct xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Creativity and culture</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Stein</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/00223980.1953.9712897</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="311" to="322" />
+			<date type="published" when="1953">1953</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b74">
+	<monogr>
+		<title level="m" type="main">Zen mind, beginner&apos;s mind. 50th anniversary Edn</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Suzuki</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Shambhala</publisher>
+			<pubPlace>Boston, MA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b75">
+	<monogr>
+		<title level="m" type="main">Steely Dan -Reelin&apos; in the years</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Sweet</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1994">1994</date>
+			<publisher>Omnibus Press</publisher>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b76">
+	<monogr>
+		<title level="m" type="main">Interview extract -quoted off interview on the Charlie Rose show [Video recording</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Taylor</surname></persName>
+		</author>
+		<ptr target="https://charlierose.com/videos/14497" />
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b77">
+	<analytic>
+		<title level="a" type="main">The nature of creativity as manifest in its testing</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Torrance</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The nature of creativity: Contemporary psychological perspectives</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Sternberg</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="1988">1988</date>
+			<biblScope unit="page" from="43" to="75" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b78">
+	<monogr>
+		<title level="m" type="main">Why fly?</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Torrance</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1995">1995</date>
+			<publisher>Greenwood Publishing Group</publisher>
+			<pubPlace>Westport, CT</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Creative problem solving: overview and educational Educ</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Treffinger</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF02213375</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="301" to="312" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Bob Dylan: A New Voice Singing New Songs</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Turner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sing Out Magazine</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="7" />
+			<date type="published" when="1962">1962</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b81">
+	<monogr>
+		<title level="m" type="main">Mysticism: A study in nature and development of spiritual consciousness</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Underhill</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1910">1910</date>
+			<publisher>Dutton</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b82">
+	<monogr>
+		<title level="m" type="main">The art of thought</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wallas</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1926">1926</date>
+			<publisher>Harcourt</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Minding the gap between generation and implementation: effects of idea source, goals, and climate on selecting and refining creative ideas</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Watts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Steele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Medeiros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Mumford</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/aca0000157</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Aesthet. Creat. Arts</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="2" to="14" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b84">
+	<monogr>
+		<title level="m" type="main">The Story Behind &apos;Purple Haze&apos; . npr.org</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wegman</surname></persName>
+		</author>
+		<ptr target="https://www.npr.org/2000/09/18/1088122/jimi-hendrix-purple-hazeYoung" />
+		<imprint>
+			<date type="published" when="2000-12-11">2000. December 11, 2020. 2013</date>
+			<publisher>Plume</publisher>
+			<biblScope unit="page">344</biblScope>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Waging Heavy Peace: A Hippie Dream</note>
+</biblStruct>
+
+<biblStruct xml:id="b85">
+	<monogr>
+		<title level="m" type="main">Behind the song: Dan Fogelberg, &quot;to the morning</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zollo</surname></persName>
+		</author>
+		<ptr target="https://americansongwriter.com/todays-song-for-12-16-2020-dan-fogelberg-to-the-morning/" />
+		<imprint>
+			<date type="published" when="2021-10-28">2021. October 28, 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

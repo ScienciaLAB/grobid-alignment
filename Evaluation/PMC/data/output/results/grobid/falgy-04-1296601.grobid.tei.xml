@@ -1,0 +1,1400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Discrepancy in the suppressive function of regulatory T cells in allergic asthmatic vs. allergic rhinitis subjects upon low-dose allergen challenges</title>
+				<funder>
+					<orgName type="full">Allergen NCE</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Canadian Institutes for Health Research</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Frontiers Media SA</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2023-12-01">01 December 2023</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Martin</forename><surname>Klein</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Sophie</forename><surname>Plante</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marie-Ève</forename><surname>Boulay</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Louis-Philippe</forename><surname>Boulet</surname></persName>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Jamila</forename><surname>Chakir</surname></persName>
+							<email>jamila.chakir@fmed.ulaval.ca</email>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">CORRESPONDENCE Jamila Chakir</orgName>
+								<orgName type="department" key="dep2">Centre de Recherche de l&apos;Institut Universitaire de Cardiologie et de Pneumologie de Québec</orgName>
+								<orgName type="institution">Université Laval</orgName>
+								<address>
+									<settlement>Quebec City</settlement>
+									<region>QC</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="institution">University of Leicester</orgName>
+								<address>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="institution">INRA Centre Angers-Nantes Pays de la Loire</orgName>
+								<address>
+									<country key="FR">France</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Discrepancy in the suppressive function of regulatory T cells in allergic asthmatic vs. allergic rhinitis subjects upon low-dose allergen challenges</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Frontiers in Allergy</title>
+						<title level="j" type="abbrev">Front. Allergy</title>
+						<idno type="eISSN">2673-6101</idno>
+						<imprint>
+							<publisher>Frontiers Media SA</publisher>
+							<biblScope unit="volume">4</biblScope>
+							<date type="published" when="2023-12-01">01 December 2023</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">B7A964F612525F9D9AAD357FF61BF136</idno>
+					<idno type="DOI">10.3389/falgy.2023.1296601</idno>
+					<note type="submission">RECEIVED 18 September 2023 ACCEPTED 15 November 2023</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:35+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>bronchoalveolar lavage fluid (BALF)</term>
+					<term>Tregs</term>
+					<term>allergy</term>
+					<term>allergen exposure</term>
+					<term>Foxp3</term>
+					<term>IL-10</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: Regulatory T cells (Tregs) contribute to the maintenance of immunological tolerance. There is evidence of impaired function of these cells in people with asthma and allergy. In this study, we evaluated and compared the function of Tregs in allergic asthmatic and allergic non-asthmatic patients, both before and after low-dose allergen challenges. Methods: Three groups of subjects were recruited for a baseline evaluation: healthy controls without allergy or asthma, allergic asthmatic subjects, and allergic non-asthmatic subjects. All of them were subjected to expiratory flow measurements, sputum induction, and blood sampling. In addition, both groups of allergic subjects underwent low-dose allergen challenges. Tregs were isolated from whole blood using CD4 + CD25 high and CD127 low staining. The suppression function was measured by flow cytometry. The levels of IL-10, IFN-γ, IgG4, IgA, and TGF-β were measured using ELISA, and sputum Foxp3 was evaluated using qRT-PCR. Results: The suppressive function of Tregs in healthy controls was significantly higher than in allergic asthmatic or allergic non-asthmatic subjects. Repeated exposure to low doses of allergen increased the suppressor function of Tregs in allergic non-asthmatic subjects but decreased it in allergic asthmatic subjects. Foxp3 gene expression was increased in induced sputum in allergic nonasthmatic subjects, whereas it did not change in asthmatic subjects. Serum IL-10 level was decreased in allergic asthmatic subjects after allergen challenge but not in allergic non-asthmatic subjects. IFN-γ level increased upon allergen challenge in allergic non-asthmatic subjects. IgG4 level was higher in allergic non-asthmatic subjects than in allergic asthmatic subjects. Conclusions: Low-dose allergen challenges stimulate the suppressor function of Tregs in non-asthmatic allergic subjects but not in allergic asthmatic subjects.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Allergic rhinitis and asthma are primarily mucosal diseases triggered by repeated aeroallergen antigen exposure in the upper and lower respiratory tracts. They generate a surge in immune response, involving innate and adaptive immunity components such as innate lymphoid cell type (ILC2), activated T helper type 2 (Th2) cells, eosinophils, IgE-producing B cell, mast cells, and basophil degranulation. These inflammatory cascades are usually balanced by an immune regulation mediated by anti-inflammatory cells maintaining allergen tolerance. In allergic diseases, allergen tolerance is disrupted because of the breakdown of usually operative immune regulatory mechanisms, which leads to aberrant and uncontrolled inflammatory responses. Regulatory T cells (Tregs) represent a specific subset of T cells that contribute to the maintenance of this tolerance. These cells can be classified into naturally occurring and inducible Tregs deriving from thymus and peripheral lymphoid tissues, respectively. Both express forkhead transcription factor (Foxp3) and CD25, but their IL-7 receptor (CD127) expression is low <ref type="bibr" target="#b0">(1)</ref>.</p><p>In pediatric asthma, regulatory T cells and Foxp3 expression are decreased in bronchoalveolar lavage fluid (BALF), and their suppressive function is impaired <ref type="bibr" target="#b1">(2)</ref>. Similar observations have been reported in several studies on the peripheral blood and sputum of asthmatic adults <ref type="bibr" target="#b3">(3)</ref><ref type="bibr" target="#b4">(4)</ref><ref type="bibr" target="#b5">(5)</ref>. In humans, blood peripheral CD4 + CD25 + Treg cells derived from atopic donors (mainly allergic rhinitis) have been shown to be suppressive in allergen-stimulated cultures. This suppressive activity is similar to that in healthy controls <ref type="bibr" target="#b6">(6)</ref>. In contrast, Ling et al. have shown that Foxp3 Tregs are defective in atopic individuals. This defect is markedly visible during the pollen season in pollen-sensitive atopic subjects <ref type="bibr" target="#b7">(7)</ref>. A more recent study has shown that Foxp3 expression in the nasal fluid of allergic rhinitis patients is lower than in healthy individuals outside of pollen season <ref type="bibr" target="#b8">(8)</ref> and increases during pollen season <ref type="bibr" target="#b9">(9)</ref>. Although increased Foxp3 expression in allergic rhinitis upon allergen exposure suggests the establishment of a counterregulatory mechanism, it is still insufficient to control the whole allergic inflammation. In contrast, Foxp3 expression in asthmatic patients remains low upon allergen exposure (10, 11), suggesting a worsened impaired function of T regulatory cells compared with that of allergic rhinitis patients. In line with this finding, the role of repeated allergen exposure on the suppressive function of Tregs remains to be explored. To evaluate the effect of repeated low-dose allergen challenges on Treg function, we exposed allergic asthmatic and allergic non-asthmatic (allergic rhinitis) subjects to low-dose allergen challenges and compared them with non-asthmatic and non-allergic subjects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Material and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Subject characteristics</head><p>A total of 10 mild steroid-naïve allergic asthmatic subjects, 13 allergic non-asthmatic subjects, and 10 healthy control subjects were included in this study. All were non-smokers and none had a respiratory tract infection for at least 1 month prior to the study. Allergic subjects had a positive reaction to one or more allergens on prick tests and none of them were under allergen immunotherapy (AIT) before or during the study protocol. Asthmatic subjects had a history of asthma for at least 6 months, as defined by the criteria of the American Thoracic Society (ATS) <ref type="bibr" target="#b10">(12)</ref>. They were using only inhaled β 2 agonists on an as-needed basis for their asthma treatment. They had a PC 20 [the provocative concentration of methacholine inducing a 20% fall in forced expiratory volume in 1 s (FEV 1 ) ≤8 mg/ml (tidal breathing method). Allergic non-asthmatic subjects had normal airway responsiveness (as shown by a PC 20 methacholine &gt;16 mg/ml) and they had never experienced any asthma symptoms or taken any asthma medication in the past. Informed consent was obtained from each volunteer, and the protocol was approved by the ethics committee of our institution, the IUCPQ (CER#20398). The baseline characteristics of the subjects are presented in Table <ref type="table" target="#tab_1">1</ref>. They participated in the allergen challenges and none of them experienced any allergic or asthmatic symptoms during the challenge days. No significant change in FEV 1 was observed throughout the study period (less than 5% within and between visits in both groups).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study design</head><p>On a baseline visit, the subjects underwent allergy skin prick tests, spirometry, and methacholine broncho-provocation. Induced sputum and blood sampling were also obtained. We specified for each subject whether all data were obtained for each sampling and we included only those subjects for whom we had all data, as specified in Supplementary Table <ref type="table" target="#tab_1">S1</ref>.</p><p>Both groups of allergic subjects underwent "low-dose" wholelung allergen challenge on four consecutive days. Induced sputum was obtained on days 2 and 4, 6 h post challenge, and blood samples were obtained only 6 h following the last day of challenge (Supplementary Figure <ref type="figure" target="#fig_0">S1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Skin prick tests and titration</head><p>Atopy was determined from allergy tests with 26 common aeroallergens [trees, grasses, cats, house dust mites (Dermatophagoides pteronyssinus and Dermatophagoides farinae)].</p><p>Normal saline and histamine were used as negative and positive controls, respectively. The skin wheal diameter was recorded for each allergen at 10 min as the mean of two perpendicular measurements. A positive response was defined as a skin wheal diameter of 3 mm or more (Supplementary Table <ref type="table" target="#tab_1">S1</ref>). When the prick test indicated sensitivity to several allergens, the allergen inducing the largest skin wheal diameter was chosen for the challenge protocol, and when several allergens induced the same skin wheal diameter, we chose one of them (Supplementary Table <ref type="table">S2</ref>).</p><p>To determine the allergen dose to be given on bronchial allergen challenge, skin titration was done with the allergen to which the subject reacted the most on prick tests. Serial two-fold dilutions of the allergen were applied on the forearm, and the skin wheal diameter was measured at 15 min. The smallest concentration with a 2 mm diameter in wheal response was defined as the end-point titration and was used to determine the allergen concentration to be inhaled.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spirometry and methacholine inhalation test</head><p>Baseline FEV 1 and forced vital capacity (FVC) were measured according to the ATS criteria <ref type="bibr" target="#b10">(12)</ref>. Methacholine bronchial challenge was performed as described by Juniper et al. <ref type="bibr" target="#b11">(13)</ref>. Briefly, following a 2-min inhalation of 0.9% saline, increasing concentrations of methacholine were inhaled for 2 min via a Wright nebulizer (Roxon Meditech, Montreal, QC, Canada) delivering 0.13 ml/min. FEV 1 was measured at 30 and 90 s following inhalation or until FEV 1 had increased. The test was stopped when a ≥20% fall in FEV 1 from the lowest post-saline value was recorded or when the last methacholine dose was administered. The response was expressed as the PC 20 methacholine obtained from the log dose-response curve.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Low-dose allergen challenges</head><p>Aerosolized allergen was inhaled via a Wright nebulizer (Roxon Meditech) calibrated to deliver 0.13 ml/min. The first allergen inhalation dose was determined using the Cockcroft equation, which takes into account the end-point titration and PC 20 <ref type="bibr" target="#b12">(14)</ref>. "Low-dose" lung allergen challenge was performed as described previously <ref type="bibr" target="#b13">(15)</ref>. Briefly, subjects visited the clinic on four consecutive mornings to undergo their allergen provocation. Three allergen doses were given for inhalation, corresponding to nine, eight, and seven doubling doses below the calculated PD 20 (the provocative dose of allergen inducing a 20% fall in FEV 1 ). The inhalation lasted for 2 min and FEV 1 was measured 10 min following the inhalation. If FEV 1 levels did not fall by more than 5% from the highest baseline FEV 1 , the next concentration was given; otherwise, the test was stopped. FEV 1 was measured at 10-min intervals for 30 min following inhalation of the last allergen concentration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cell isolation</head><p>Peripheral blood samples (150 ml) were obtained from all three groups of subjects at baseline and from allergic non-asthmatic and allergic asthmatic subjects after 3 days of low-dose allergen challenges. Serum was also obtained from clotted blood. Peripheral blood mononuclear cells (PBMCs) were isolated by Lymphocyte Separation Media density gradient centrifugation (Wisent). Monocytes were separated from total lymphocytes by adhesion for 1 h at 37°C. CD4 + CD25 - and CD4 + CD25 + CD127 low were isolated using CD4 + T cell isolation Kit II and the CD4 + CD25 + CD127 dim/-Regulatory T cell Isolation Kit according to the manufacturer's instructions (Miltenyi Biotec). The purity rate of the isolated Tregs (CD4 + CD25 + ) was &gt;90%. The expression of CD4, CD25, CD127, and Foxp3 was analyzed by flow cytometry using anti-CD4 (GK1.5), anti-CD25 (REA570), anti-CD127 (REA614) (Miltenyi Biotec), and anti-Foxp3 (PCH101) (eBiosciences) using Coulter EPICS XL-MCL and Expo32 software (Beckman Coulter).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CFSE labeling</head><p>Lyophilized CellTrace TM CFSE (Carboxyfluorescein diacetate succinimidyl ester) (Invitrogen) was diluted in dimethylsulfoxide (DMSO) right before use (5 mM working solution). Freshly isolated CD4 + CD25 -were resuspended in PBS/0.1% BSA at 1 × 10 6 cells/ml, and 1 μl/ml of CFSE stock solution was added for a final concentration of 5 μM. Labeling was done according to the manufacturer's protocol. Cells were washed and resuspended in RPMI 1640 (Invitrogen) for proliferation assay.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Proliferation and suppression assay</head><p>96-well round-bottom plates (Corning Life Sciences) were coated with a 10 μg/ml anti-CD3 antibody (eBiosciences). CFSElabeled CD4 + CD25 -T cells were cultured at 2 × 10 4 cells/well with 4 × 10 4 irradiated autologous monocytes. Unlabeled CD4 + CD25 + regulatory T cells at a ratio of 1:1 were added to the CFSE-labeled CD4 + CD25 -T cells. After 5 days of culture, the supernatants were frozen and cells were harvested, washed, and analyzed by flow cytometry for obtaining CFSE signals on Coulter EPICS XL-MCL using Expo32 software (Beckman Coulter).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Enzyme-linked immunosuppression assay</head><p>The levels of immunoglobulin A(IgA), total IgG4, IL-10, and transforming growth factor-beta (TGF-β) were measured in serum from the three groups of subjects at baseline and after allergen challenge for atopic and asthmatic subjects. IL-4, IL-10, and IFNγ levels were measured in supernatants from suppression assays using ELISA (RnD systems) following the manufacturer's directions and analyzed on a ThermoMax Microplate Reader using SoftMax Pro software (Molecular Device).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Induced sputum and qRT-PCR</head><p>Sputum was induced and processed using the method described by Pin et al. <ref type="bibr" target="#b14">(16)</ref> and modified by Pizzichini et al. <ref type="bibr" target="#b15">(17)</ref> by Inhalation of hypertonic saline at baseline, and 6 h after the second and fourth days of allergen challenge. Briefly, mucus plugs were selected from saliva and treated with dithiothreitol (DTT). Total cell count and viability were determined using the trypan blue exclusion method. Cells were placed in an RLT buffer (Qiagen, Toronto, ON, Canada). Total RNA was extracted using an RNAspin extraction kit (GE) following the manufacturer's protocol. The RNA concentration of each sample was measured by fluorescence using a RiboGreen RNA quantification reagent (Invitrogen). The data were analyzed using a FluoroSkan Ascent FL microplate reader and software. RT-PCR for the FoxP3 gene was performed using 100 ng of total RNA per sample. Samples were denatured at 65°C for 10 min and incubated at 37°C for 30 min. One microliter of each cDNA was used for performing RT-PCR (Opticon, MJ Research) with SyBrGreen (Bio-Rad)). The primer sequences for the FoxP3 gene are as follows: forward 5′-CTA CGC CAC GCT CAT CCG CTG G-3′ and reverse 5′-GTA GGG TTG GAA CAC CTG CTG GG-3′ and for GAPDH as the housekeeping gene: forward 5′-ATG CAA CGG ATT TGG TCG TAT-3′ and reverse 5′-TCT CGC TCC TGG AAG ATG GTG-3′ making a 221pb amplicon.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>Continuous variables were expressed using mean ± SD and categorical variables were expressed as N (%) to summarize the clinical characteristics of the patients. Baseline characteristics were analyzed using a one-way ANOVA to compare asthmatic, allergic, non-asthmatic, and normal control subjects. A repeated mixedeffect model was designed with two experimental fixed factors for comparison between the three groups at baseline (first factor) and between the allergic non-asthmatic and allergic asthmatics post challenge (second factor). This second factor was analyzed as repeated measures using a compound covariance structure to appreciate the dependence among repeated measurements. The multivariate normality assumption was verified using the Shapiro-Wilk test after a Cholesky factorization, and Brown and Forsythe's variation of Levene's test was used to verify the homogeneity of variances. For some variables, values were log-transformed to stabilize variances. The reported P-values are based on these transformations. The results were considered significant with P-values ≤ 0.05. All analyses were conducted using the statistical package SAS (SAS Institute Inc., Cary, NC, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Subject characteristics</head><p>The baseline characteristics of the subjects are presented in Table <ref type="table" target="#tab_1">1</ref>. All allergic subjects participated in the allergen challenges and none of them experienced any allergic or asthmatic symptoms during the challenge days. No significant change in FEV 1 was observed throughout the study period (less than 5% within and between visits in both groups).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Treg cells but not their Foxp3 expression remain unchanged before and after allergen exposure</head><p>First, we aimed to measure Tregs in PBMC among controls, allergic non-asthmatic, and allergic asthmatic participants at baseline. There was no significant difference in the percentage of CD4 + CD25 + FoxP3 + CD127 -among controls, allergic nonasthmatic subjects, and allergic asthmatic subjects (7.5% ± 1%; 10.7% ± 0.1%; and 8.8% ± 0.8%, respectively) at baseline (Figure <ref type="figure" target="#fig_0">1A</ref>). Although there was no significant change, we observed an increasing trend in the percentage of these cells in allergic non-asthmatic and asthmatic subjects after low-dose allergen challenges (Figures <ref type="figure" target="#fig_0">1B</ref>,<ref type="figure">C</ref>). Next, we assessed Foxp3 expression by measuring its mean fluorescence intensity (MFI) among Tregs, which partly reflects their functional phenotype. At baseline, no differences in Foxp3 expression were observed among the three groups (Figure <ref type="figure" target="#fig_1">2A</ref>). Interestingly, while no changes in Foxp3 expression in Tregs were observed in allergic asthmatic post challenge (Figure <ref type="figure" target="#fig_1">2B</ref>), we noticed that Foxp3 expression in Tregs increased after challenges in allergic nonasthmatic subjects ( p = 0.036) (Figure <ref type="figure" target="#fig_1">2C</ref>). These results suggest that Tregs from both asthmatic and allergic nonasthmatics can be generated after low allergen exposure, but Tregs from allergic non-asthmatics are more potent to increase their Foxp3 expression post challenge and could be more functional.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tregs from allergic non-asthmatics are more suppressive than those from allergic asthmatics</head><p>Following our previous results, we investigated the Treg function. We measured the suppressive function of Tregs by coculturing CD4 + CD25 + FoxP3 + CD127 -cells with CD4 + CD25 - as effector T cells. At baseline, the capacity of Tregs to suppress the proliferation of CD4 + CD25 -was higher in healthy controls (76.7% ± 4.7% of inhibition) than in asthmatic (41.4% ± 7.0%; p = 0.004) or allergic non-asthmatic subjects (37.0% ± 6.8%; p = 0.003). Tregs isolated from the blood of asthmatic subjects had a lower suppressive function (41.4% ± 7.0% vs. 18.7% ± 11.5%; p = 0.044) than Tregs isolated from allergic non-asthmatic subjects, who had a higher suppressive function after allergen challenges (37.0% ± 6.8% vs. 59.8% ± 3.1%; p = 0.01) but did not reach the baseline level of healthy controls (59.8% ± 3.1% vs. 76.7% ± 4.7%; p = 0.011, Figures <ref type="figure" target="#fig_2">3A</ref>,<ref type="figure">B</ref>). These results show that allergic non-asthmatic Tregs are more efficient in suppressing effector T cell proliferation after allergen exposure, while allergic asthmatic Tregs lose their suppressive function. IL-10 and IFN-γ cytokines have been shown to inhibit effector T cell proliferation in allergic diseases, and both can be produced by Tregs <ref type="bibr" target="#b16">(18)</ref><ref type="bibr" target="#b17">(19)</ref><ref type="bibr" target="#b18">(20)</ref> Consequently, IL-10 and IFN-γ levels were measured in culture supernatants using a suppression assay. At baseline, we observed that the IL-10 level was higher in control subjects than in allergic non-asthmatic and allergic asthmatic subjects (42 ± 15 vs. 15 ± 1.5 and 10 ± 1.3 pg/ml, respectively; p = 0.05 and p = 0.004; Figures <ref type="figure" target="#fig_3">4A</ref>,<ref type="figure">B</ref>). After allergen challenge, IL-10 production in culture supernatants tended to increase in allergic non-asthmatic subjects (15 ± 1.5 vs. 68 ± 28; p = 0.054; Figure <ref type="figure" target="#fig_3">4A</ref>), but no changes were observed in allergic asthmatic subjects (10 ± 1.3 vs. 6.5 ± 1.5 pg/ml; p = 0.405; Figure <ref type="figure" target="#fig_2">3B</ref>). IFN-γ followed the same production profile as that of IL-10 before and after allergen challenge. At baseline, the IFN-γ level was higher in control nonallergic subjects than in allergic non-asthmatic and allergic asthmatic subjects (450 ± 126 vs. 87 ± 23 and 19 ± 12 pg/ml, respectively; p = 0.0003 and p &lt; 0.0001; Figure <ref type="figure" target="#fig_3">4B</ref>). After allergen challenge, the production of IFN-γ in the culture supernatants increased significantly in allergic non-asthmatic subjects (87 ± 23 vs. 310 ± 84; p = 0.002; Figure <ref type="figure" target="#fig_3">4B</ref>), while no changes were observed in allergic asthmatic subjects (19 ± 12 pg/ml at baseline vs. 15 ± 11 pg/ml post challenge). These results show that the increased suppressive function observed in allergic non-asthmatic subjects is associated with the increase in effector T cells inhibiting cytokines.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Foxp3 gene expression increase in allergic non-asthmatic sputum</head><p>We evaluated Foxp3 gene expression in induced sputum at baseline, 2 and 4 days after allergen challenges. Baseline Foxp3 gene expression was similar in allergic non-asthmatic and allergic asthmatic subjects. Foxp3 gene increased significantly 2 days after allergen challenges (p = 0.04) in allergic non-asthmatic subjects and remained elevated at day 4 post challenge. However, no change was observed in allergic asthmatic subjects over time (Figure <ref type="figure" target="#fig_4">5</ref>). Klein et al. 10.3389/falgy.2023.1296601</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Anti-inflammatory cytokine and Ig measurement</head><p>IL-10, TGF-β, IgA, and total IgG4 levels were measured using ELISA in serum. No differences were observed in IL-10 among healthy controls, allergic asthmatics, and allergic nonasthmatics at baseline. In asthmatic subjects, IL-10 showed a significant decrease after allergen challenges, while no significant change was observed in allergic non-asthmatic subjects (Figure <ref type="figure" target="#fig_5">6A</ref>). Total IgG4 was higher in allergic nonasthmatic subjects than in healthy controls and asthmatic subjects (164 ± 22 vs. 77 ± 21, p = 0.01; and 76 ± 30 µg/ml, p = 0.02, respectively). No change was observed between baseline and post-challenge conditions in allergic non-asthmatic and allergic asthmatic subjects (Figure <ref type="figure" target="#fig_5">6B</ref>). No significant difference was found in serum among the three groups for TGF-β at baseline or after allergen challenge (Supplementary Figure <ref type="figure" target="#fig_2">S3</ref>). The levels of IgA were similar at baseline among the three groups and after allergen challenge in the asthmatic and allergic non-asthmatic groups (Supplementary Figure <ref type="figure" target="#fig_3">S4</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The present work demonstrates that the function of regulatory T cells is decreased in allergic non-asthmatic and allergic asthmatic subjects compared with healthy controls. Repeated exposure to low doses of allergen restored the suppressive function of Tregs in allergic non-asthmatic subjects, while it decreased it in allergic asthmatic subjects. This restored suppressive function is associated with increased Foxp3 frequency in Tregs and is correlated with increased Foxp3 gene expression in cells from induced sputum after allergen challenge in allergic non-asthmatics.</p><p>T regulatory cell function and number have been studied in allergic disease, but there are discrepancies among studies. Most studies showed a decrease in the number and the function of Tregs in allergic diseases <ref type="bibr" target="#b19">(21)</ref><ref type="bibr" target="#b20">(22)</ref><ref type="bibr">(23)</ref><ref type="bibr" target="#b21">(24)</ref>. However, Lee et al. showed an increase in Tregs and Foxp3 expression in the blood of children with severe asthma or persistent allergic rhinitis compared with milder disease <ref type="bibr" target="#b22">(25)</ref>. This could be explained by the fact that patients with severe asthma or allergic rhinitis were treated with corticosteroids, which have been shown to improve Treg function (26). Tregs and their suppressive activity have been shown to be Klein et al. 10.3389/falgy.2023.1296601</p><p>decreased in the blood depending on the dose and type of allergen (27). Tregs from grass-pollen-allergic donors failed to inhibit proliferation of effector T cells at high allergen concentrations, while Tregs from non-atopic donors retained their regulatory capacity even at these high concentrations. Foxp3 protein expression within Tregs was shown to be significantly decreased in the blood of asthmatic patients <ref type="bibr" target="#b20">(22)</ref>. Foxp3 expression was higher in bronchoalveolar lavage (BAL) after allergen challenge (4). Despite this increase of Foxp3 after allergen challenge, the levels of Th2 cytokines are still high in BAL, suggesting an impaired function of T regulatory cells in asthmatic subjects. Foxp3 is well described as a transcription factor that confers T cells their regulatory phenotype and function <ref type="bibr" target="#b23">(28)</ref><ref type="bibr" target="#b24">(29)</ref><ref type="bibr" target="#b25">(30)</ref>. In this study, we found no difference in the baseline percentage of Tregs or Foxp3 among Tregs among the three studied groups. However, the Treg function was decreased in allergic subjects with and without asthma when compared with non-allergic nonasthmatic individuals. Interestingly, in allergic non-asthmatic individuals, repeated exposure to low doses of allergen increased the suppressive activity of Tregs and their Foxp3 expression. In addition, Foxp3 gene expression increased in induced sputum in allergic non-asthmatic subjects, whereas in asthmatics, the suppressive function of Tregs was significantly decreased, and no change was observed in Foxp3 in Tregs and in induced sputum, suggesting that Foxp3 regulation in allergic non-asthmatics differs from that in allergic asthmatics. Regulatory T cells are heterogeneous in phenotype and their manner of generation. They can be classified into two major categories: thymus-derived natural Treg cells and those induced in the periphery under tolerogenic conditions <ref type="bibr" target="#b26">(31)</ref>. Both naturally occurring thymusderived regulatory T cells and inducible regulatory T cells suppress the development of allergic diseases mainly mediated by the suppressive cytokines IL-10 and TGF-β (32), and other studies have demonstrated that Tregs can also produce IFN-γ <ref type="bibr" target="#b17">(19,</ref><ref type="bibr" target="#b27">33,</ref><ref type="bibr" target="#b28">34)</ref>. Inducible Tregs producing IL-10 are reduced in the blood of unstable severe asthmatic patients compared with patients with mild and severe stable asthma (35). Although the detection level was low, we observed a decrease in IL-10 levels in the serum of allergic asthmatic subjects post-allergen challenges, whereas no significant change was found in the non-asthmatic group. IL-10, TGF-β, and to a lesser extent, IFN-γ can counteract effector T cells by inhibiting their polarization and proliferation <ref type="bibr" target="#b16">(18,</ref><ref type="bibr" target="#b29">36)</ref>. We observed an increase in IL-10 and IFN-γ levels in  Klein et al. 10.3389/falgy.2023.1296601 In allergic diseases, IgG4 counteracts immediate hypersensitivity symptoms through different blocking mechanisms such as allergen trapping, competes with IgE to bind CD23, and so on (37). We observed that the total IgG4 level was increased in allergic non-asthmatics, whereas no change was observed in the level of IgA. A study by Meiler et al. showed that allergen-specific Tregs induce IgG4 but have no effect on IgA <ref type="bibr" target="#b30">(38)</ref>. Total IgG4 can also be induced by naturally occurring Tregs (CD4 + CD25 + CD127 low Foxp3 + ) via GITR/GITR-L interaction and IL-10 (39), suggesting that an increased number of Tregs and increased IL-10 levels observed in allergic nonasthmatics post challenge may explain the rise in the total IgG4 level. However, in this study, we measured only total IgG4 and, therefore, we could not correctly interpret IgG4 data without performing an allergen-specific IgG4 measurement. Using this model of repeated low-dose allergen challenge, we found that eosinophil counts were still high in the lower airways of allergic asthmatics but not in non-asthmatic allergic subjects after 4 days of daily low-dose challenges <ref type="bibr" target="#b32">(40)</ref>. This may be attributed to the development of effective immune regulation in allergic nonasthmatics. Altogether, these data suggest that Treg phenotype and functions are partially maintained in allergic non-asthmatic subjects, whereas they are completely lost in allergic asthmatics upon low-dose allergen exposure. This study has some limitations. First, the number of subjects is low, and some included subjects could not produce enough sputum during the protocol, resulting in low sample availability compared with the initially recruited subjects. Second, we focused on Treg phenotype and functions to compare our groups, but we did not investigate allergen-specific Treg (Tr1). Tr1 is induced following chronic allergen exposure and does not express Foxp3 but produces IL-10, TGF-β, and cell contact-inhibiting molecules in high quantities <ref type="bibr" target="#b33">(41)</ref>. Further experiments should be performed to better identify these Treg subsets. Other cells actively participate Foxp3 gene expression in induced sputum. Cells were isolated from the mucus plug and were counted using a viability marker. Live cell mRNAs were extracted and Foxp3 gene expression was quantified by qRT-PCR before and after allergen exposure. Foxp3 gene expression in healthy controls (black square, n = 7), allergic non-asthmatic subjects (white triangle, n = 7), and allergic asthmatic subjects (black lozenge, n = 5) was normalized on the GAPDH housekeeping gene. Data were expressed using mean ± SD. in immune regulation during allergic diseases, such as dendritic cells, regulatory B cells (Bregs) <ref type="bibr" target="#b34">(42,</ref><ref type="bibr">43)</ref>, and the recently discovered CD8 + regulatory cells (CD8 + CD25 + Foxp3 + ) <ref type="bibr" target="#b36">(44,</ref><ref type="bibr" target="#b37">45)</ref>, and we will study these cells in our future work. Third, our study was designed only for short-term exposure to allergen, but it would be interesting to investigate whether the suppressive function of allergic non-asthmatic subjects would be maintained upon long-term exposure to low-dose allergen. In this study, three out of five asthmatic patients and four out of seven allergic non-asthmatic patients were challenged with allergens considered to be perennial (house dust mites and cat hair); consequently, they may have been continuously exposed to these allergens and they may have different immunological parameters compared to patients exposed to seasonal allergen regarding the baseline state of our study. Baseline analysis comparing asthmatic allergic and non-asthmatic allergic subjects did not reveal any differences between the use of seasonal or perennial allergens for each group. However, the limited number of subjects in this study could mask the difference between perennial and seasonal challenges, as perennial allergen challenges are known to induce markedly different and distinct symptoms <ref type="bibr" target="#b32">(40,</ref><ref type="bibr" target="#b38">46)</ref> and, therefore, should be taken into consideration in further studies. Nonetheless, the discrepancy in the suppressive Treg shortterm responding profile in allergic non-asthmatic and allergic asthmatic individuals may be relevant, requiring further studies to unravel the mechanisms of impaired Treg function between allergic diseases.</p><p>In conclusion, our study suggests that, unlike allergic asthmatic subjects, allergic non-asthmatic subjects were able to develop shortterm mechanisms of tolerance when they were exposed to repeated allergen challenges.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 PBMC</head><label>1</label><figDesc>FIGURE 1 PBMC percentage of Tregs (CD4 + CD25 + FoxP3 + CD127 -) before and after allergen challenges. (A,B) Tregs were isolated from patients' PBMC, gated, and quantified by flow cytometry using CD4 + CD25 + Foxp3 + CD127 -discriminating markers. (C,D) Treg PBMC frequency before and after allergen challenges. Tregs from healthy controls (black square, n = 7), allergic non-asthmatics (white triangle, n = 7), and allergic asthmatics (black lozenge, n = 5) are expressed in terms of percentage among CD4 + T cells. Data are expressed using mean ± SD.</figDesc><graphic coords="5,63.89,91.90,468.00,317.48" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 2 PBMC</head><label>2</label><figDesc>FIGURE 2PBMC Foxp3 expression among Tregs before and after allergen challenges. (A-C) Foxp3 MFI among CD4 + CD25 + Foxp3 + CD127 -Tregs were quantified by flow cytometry before and after allergen challenges in healthy controls (black square, n = 7), allergic non-asthmatics (white triangle, n = 7), and allergic asthmatics (black lozenge, n = 5). Data were expressed using mean ± SD.</figDesc><graphic coords="6,63.89,91.90,468.00,332.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 3</head><label>3</label><figDesc>FIGURE 3Allergic non-asthmatic Tregs are more suppressive. (A) Isolated Tregs (CD25 + FoxP3 + CD127 -) co-cultured with CFSE-labeled CD4 + CD25 - cells from PBMC before and after allergen exposure. (B) Suppressive function of Tregs from healthy controls (black square, n = 7), allergic asthmatic subjects (black lozenge, n = 5), and allergic non-asthmatic subjects (white triangle, n = 7) are presented as median and percentage of inhibition before and after allergen exposure. Data were expressed using mean ± SD.</figDesc><graphic coords="7,62.70,91.90,215.26,292.03" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>FIGURE 4 IL</head><label>4</label><figDesc>FIGURE 4IL-10 and IFN-γ increases in culture supernatants from suppression assay. (A,B) IL-10 and IFN-γ from healthy controls (black square, n = 7), allergic asthmatic subjects (black lozenge, n = 5), and allergic nonasthmatic subjects (white triangle, n = 7) before and after allergen exposure were measured in supernatants from suppression assay by ELISA. Data were expressed using mean ± SD.</figDesc><graphic coords="7,317.42,91.90,216.00,297.81" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>FIGURE 5</head><label>5</label><figDesc>FIGURE 5</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>FIGURE 6 IL</head><label>6</label><figDesc>FIGURE 6IL-10 level (A) decreases in allergic asthmatic patients, while total IgG4 (B) increases in allergic non-asthmatic patients' serum after allergen exposure. IL-10 and total IgG4 were measured in the serum of healthy controls (black square, n = 7), allergic asthmatics (black lozenge, n = 6-7) and allergic non-asthmatic subjects (white triangle, n = 7) by ELISA before and after allergen exposure. Data were expressed using mean ± SD.</figDesc><graphic coords="8,64.23,341.75,212.15,292.03" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>TABLE 1</head><label>1</label><figDesc>Subject characteristics.</figDesc><table><row><cell>Klein et al.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>10.3389/falgy.2023.1296601</cell></row><row><cell>Group</cell><cell>Age (years)</cell><cell>Sex (M/F)</cell><cell cols="2">FEV 1 (% pred)</cell><cell></cell><cell>PC 20 (mg/ml)</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Baseline</cell><cell>Post challenge</cell><cell>Baseline</cell><cell>Post challenge</cell></row><row><cell>Allergic asthmatics</cell><cell>27.6 ± 1.6</cell><cell>1/9</cell><cell>102.4 ± 4.0</cell><cell>105.7 ± 4.9</cell><cell>3.5 ± 1.2</cell><cell>3.2 ± 0.9</cell></row><row><cell>Allergic non-asthmatics</cell><cell>24.7 ± 0.9</cell><cell>6/7</cell><cell>103.6 ± 4.7</cell><cell>104.0 ± 6.8</cell><cell>57.4 ± 10.4</cell><cell>47.4 ± 8.3</cell></row><row><cell>Healthy controls</cell><cell>35.4 ± 3.5</cell><cell>5/5</cell><cell>102.4 ± 5.1</cell><cell>-</cell><cell>63.3 ± 13.3</cell><cell>-</cell></row><row><cell>F, female; M, male.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Allergy</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>Frontiers in Allergy 04 frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_3"><p>Frontiers in Allergy 07 frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_4"><p>Frontiers in Allergy 10 frontiersin.org</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>We thank all volunteers for their participation in this study. We are grateful to <rs type="person">Hélène Villeneuve</rs> for her help with blood collection and to <rs type="person">Serge Simard</rs> for the statistical analysis.</p></div>
+			</div>
+			<div type="funding">
+<div><head>Funding</head><p>The author(s) declare financial support was received for the research, authorship, and/or publication of this article.</p><p>This work was supported by <rs type="funder">Allergen NCE</rs> and the <rs type="funder">Canadian Institutes for Health Research</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability statement</head><p>The original contributions presented in the study are included in the article/Supplementary Material, further inquiries can be directed to the corresponding author.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics statement</head><p>The studies involving humans were approved by the IUCPQ Ethics Committee (CER#20398). The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of interest</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Publisher's note</head><p>All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p>The Supplementary Material for this article can be found online at: <ref type="url" target="https://www.frontiersin.org/articles/10.3389/falgy.2023.1296601/full#supplementary-material">https://www.frontiersin.org/articles/10.3389/falgy.2023.  1296601/full#supplementary-material</ref> </p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Human FoxP3(+)CD4(+) regulatory T cells: their knowns and unknowns</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Miyara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sakaguchi</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/icb.2010.137</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Immunol Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="346" to="351" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Quantitative and functional impairment of pulmonary CD4+CD25hi regulatory</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hartl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Koller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Mehlhorn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Reinhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nicolai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Schendel</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/falgy.2023.1296601</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">cells in pediatric asthma</title>
+		<idno type="DOI">10.1016/j.jaci.2007.02.023</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Allergy Clin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page" from="1258" to="1266" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">T-cell activation during exacerbations: a longitudinal study in refractory asthma</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mamessier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nieves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Lorec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dupuy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pinot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pinet</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2008.01687.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Allergy</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1202" to="1210" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Allergen provocation increases TH2-cytokines and FOXP3 expression in the asthmatic lung</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Thunberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gafvelin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nord</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Grönneberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grunewald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Eklund</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2009.02218.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Allergy</title>
+		<imprint>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="311" to="318" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The imbalance of FOXP3/ GATA3 in regulatory T cells from the peripheral blood of asthmatic patients</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Hou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2018/3096183</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol Res</title>
+		<imprint>
+			<biblScope unit="page">3096183</biblScope>
+			<date type="published" when="2018">2018. 2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Human CD4+CD25+ T cells derived from the majority of atopic donors are able to suppress TH1 and TH2 cytokine production</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Bellinghausen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Klostermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Knop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Saloga</surname></persName>
+		</author>
+		<idno type="DOI">10.1067/mai.2003.1412</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Allergy Clin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="862" to="868" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Relation of CD4+CD25+ regulatory T-cell suppression of allergen-driven T-cell activation to atopic status and expression of allergic disease</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Ling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">D</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pridgeon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dallman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Arbery</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(04)15592-X</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="issue">9409</biblScope>
+			<biblScope unit="page" from="608" to="615" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Regulatory-T, T-helper 1, and T-helper 2 cell differentiation in nasal mucosa of allergic rhinitis with olive pollen sensitivity</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sogut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Yilmaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kirmaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ozbilgin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Onur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Celik</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000329159</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int Arch Allergy Immunol</title>
+		<imprint>
+			<biblScope unit="volume">157</biblScope>
+			<biblScope unit="page" from="349" to="353" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The functional insufficiency of human CD4 +CD25 high T-regulatory cells in allergic asthma is subjected to TNF-alpha modulation</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Malmhäll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bossios</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Pullerits</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J ;</forename><surname>Lötvall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y-L</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C-C</forename><surname>Shieh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-Y ;</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">X</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2007.01526.x</idno>
+		<idno>10.1111/j.1398-9995.2007.01526.x 11</idno>
+		<ptr target="10.1111/j.1398-9995.2007.01420.x10" />
+	</analytic>
+	<monogr>
+		<title level="j">Zhonghua Er Ke Za Zhi</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="267" to="271" />
+			<date type="published" when="2006">2007. 2008. 2006</date>
+		</imprint>
+	</monogr>
+	<note>Effects of pollen and nasal glucocorticoid on FOXP3+, GATA-3+ and T-bet+ cells in allergic rhinitis Allergy. Role of Foxp3 expression and CD4+CD25+ regulatory T cells on the pathogenesis of childhood asthma Allergy.</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Standards for the diagnosis and care of patients with chronic obstructive pulmonary disease (COPD) and asthma. This official statement of the American Thoracic Society was adopted by the ATS board of directors</title>
+		<idno type="DOI">10.1164/ajrccm/136.1.225</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am Rev Respir Dis</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="225" to="244" />
+			<date type="published" when="1986-11">November 1986. 1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Reproducibility and comparison of responses to inhaled histamine and methacholine</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Juniper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dunnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Cockcroft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">E</forename><surname>Hargreave</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/thx.33.6.705</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Thorax</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="705" to="710" />
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Determinants of allergen-induced asthma: dose of allergen, circulating IgE antibody concentration, and bronchial responsiveness to inhaled histamine</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Cockcroft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Ruffin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cartier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Juniper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dolovich</surname></persName>
+		</author>
+		<idno type="DOI">10.1164/arrd.1979.120.5.1053</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am Rev Respir Dis</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="1053" to="1058" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Metalloproteinase-9 in induced sputum correlates with the severity of the late allergen-induced asthmatic response</title>
+		<author>
+			<persName><forename type="first">M-E</forename><surname>Boulay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Prince</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Deschesnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chakir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L-P</forename><surname>Boulet</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000077418</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Respiration</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="216" to="224" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Changes in the cellular profile of induced sputum after allergen-induced asthmatic responses</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Pin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Freitag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Byrne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Girgis-Gabardo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Dolovich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.1164/ajrccm/145.6.1265</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am Rev Respir Dis</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="1265" to="1269" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Indices of airway inflammation in induced sputum: reproducibility and validity of cell and fluid-phase measurements</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pizzichini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Pizzichini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Efthimiadis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Squillace</surname></persName>
+		</author>
+		<idno type="DOI">10.1164/ajrccm.154.2.8756799</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Respir Crit Care Med</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page" from="308" to="317" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Anti-proliferative effect of IFN-gamma in immune regulation. I. IFN-gamma inhibits the proliferation of Th2 but not Th1 murine helper T lymphocyte clones</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Gajewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">W</forename><surname>Fitch</surname></persName>
+		</author>
+		<idno type="DOI">10.4049/jimmunol.140.12.4245</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="4245" to="4252" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">IFNγ+ Treg in-vivo and in-vitro represent both activated nTreg and peripherally induced aTreg and remain phenotypically stable in-vitro after removal of the stimulus</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Daniel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Trojan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Adamek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Opelz</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12865-015-0111-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Immunol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">45</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Interferon-gamma producing regulatory T cells as a diagnostic and therapeutic tool in organ transplantation</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Daniel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sadeghi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Opelz</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/08830185.2013.845181</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int Rev Immunol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="195" to="211" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Diesel exhaust particles stimulate adaptive immunity by acting on pulmonary dendritic cells</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Provoost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Willart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Joos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Lambrecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Tournoy</surname></persName>
+		</author>
+		<idno type="DOI">10.4049/jimmunol.0902564</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">184</biblScope>
+			<biblScope unit="page" from="426" to="432" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Decreased FOXP3 protein expression in patients with asthma</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Provoost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">M</forename><surname>Van Durme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gevaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bachert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Schmidt-Weber</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2005.00844.x</idno>
+		<idno>doi: 10.1111/j.1398-9995.2005.00844.x</idno>
+	</analytic>
+	<monogr>
+		<title level="m">CD4CD25 regulatory T lymphocytes in allergy and asthma</title>
+		<imprint>
+			<date type="published" when="2005">2009. 2005</date>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="986" to="995" />
+		</imprint>
+	</monogr>
+	<note>Allergy.</note>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Regulatory CD4+CD25+ T lymphocytes in peripheral blood from patients with atopic asthma</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Z</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">F</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">J</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">N</forename><surname>Zhong</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.clim.2004.06.009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="172" to="178" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Regulatory activity of human CD4 CD25 T cells depends on allergen concentration, type of allergen and atopy status of the donor</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Chiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Karagiannidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akdis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Holopainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Woolley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hense</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rückert</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1365-2567.2005.02205.x</idno>
+		<idno>doi: 10.1111/j.1365- 2567.2005.02205.x</idno>
+		<ptr target="10.1111/j.1365-2249.2007.03329.x26" />
+	</analytic>
+	<monogr>
+		<title level="j">J Allergy Clin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">148</biblScope>
+			<biblScope unit="page" from="103" to="111" />
+			<date type="published" when="2004">2007. 2004. 2005</date>
+		</imprint>
+	</monogr>
+	<note>Glucocorticoids upregulate FOXP3 expression and regulatory T cells in asthma Clin Exp Immunol. The levels of CD4 +CD25+ regulatory T cells in paediatric patients with allergic rhinitis and bronchial asthma Immunology.</note>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">FOXP3 ensembles in T-cell regulation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Samanta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Furuuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Iacono</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kennedy</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.0105-2896.2006.00405.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Immunol Rev</title>
+		<imprint>
+			<biblScope unit="volume">212</biblScope>
+			<biblScope unit="page" from="99" to="113" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Transcription factor Foxp3 and its protein partners form a complex regulatory network</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rudra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chaudhry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Niec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Arvey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Samstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1038/ni.2402</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Immunol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1010" to="1019" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Structural and biological features of FOXP3 dimerization relevant to regulatory T cell function</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.celrep.2012.04.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="665" to="675" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Immune responses in healthy and allergic individuals are characterized by a fine balance between allergen-specific T regulatory 1 and T helper 2 cells</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jonuleit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E ;</forename><surname>Schmitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akdis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Verhagen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Karamloo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Karagiannidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Crameri</surname></persName>
+		</author>
+		<idno type="DOI">10.1084/jem.20032058</idno>
+		<idno>doi: 10.1084/jem.20032058</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page" from="1567" to="1575" />
+			<date type="published" when="2003">2003. 2004</date>
+		</imprint>
+	</monogr>
+	<note>The regulatory T cell family: distinct subsets and their interrelations J Exp Med</note>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Identification of a human Th1-like IFNγ-secreting Treg subtype deriving from effector T cells</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Venigalla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Guttikonda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Eckstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sertel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Lorenz</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jaut.2012.06.004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Autoimmun</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="377" to="387" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Decrease of interleukin-10-producing T cells in the peripheral blood of severe unstable atopic asthmatics</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B ;</forename><surname>Sawitzki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Matsumoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Inoue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fukuyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tsuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ikegami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kibe</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000079167</idno>
+		<idno>doi: 10. 1159/000079167</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int Arch Allergy Immunol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="295" to="302" />
+			<date type="published" when="2004">2006. 2004</date>
+		</imprint>
+	</monogr>
+	<note>Interferon gamma: a crucial role in the function of induced regulatory T cells in vivo Trends Immunol.</note>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">James LK, Till SJ. Potential mechanisms for IgG4 inhibition of immediate hypersensitivity reactions</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Palomares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Martín-Fontecha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lauener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Traidl-Hoffmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Cavkaytar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akdis</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11882-016-0600-2</idno>
+		<idno>doi: 10.1007/ s11882-016-0600-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Allergy Asthma Rep</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">23</biblScope>
+			<date type="published" when="2014">2014. 2016</date>
+		</imprint>
+	</monogr>
+	<note>Regulatory T cells and immune regulation of allergic diseases: roles of IL-10 and TGF-β Genes Immun</note>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Distinct regulation of IgE, IgG4 and IgA by T regulatory cells and toll-like receptors</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Meiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Klunker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zimmermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Akdis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akdis</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2008.01774.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Allergy</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="1455" to="1463" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Tr1 and naturally occurring regulatory T cells induce IgG4 in B cells through GITR/GITR-L interaction, IL-10 and TGF-beta</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Satoguina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Adjobimey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Arndts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hoch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Oldenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Layland</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/eji.200838193</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="3101" to="3113" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Lower airway inflammatory responses to repeated verylow-dose allergen challenge in allergic rhinitis and asthma</title>
+		<author>
+			<persName><forename type="first">M-E</forename><surname>Boulay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L-P</forename><surname>Boulet</surname></persName>
+		</author>
+		<idno type="DOI">10.1046/j.1365-2745.2002.01508.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Exp Allergy</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1441" to="1447" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Regulatory T cells and their roles in immune dysregulation and allergy</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pellerin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Jenks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bégin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bacchetta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Nadeau</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12026-014-8512-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Immunol Res</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="358" to="368" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Dendritic cells and the regulation of the allergic immune response</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Lambrecht</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1398-9995.2005.00708.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Allergy</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="271" to="282" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Role of regulatory B cells in immune tolerance to allergens and beyond</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Van De Veen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Stanic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">F</forename><surname>Wirz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Globinska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akdis</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jaci.2016.07.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Allergy Clin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="654" to="665" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Allergy-related changes in levels of CD8+CD25+FoxP3(bright) Treg cells and FoxP3 mRNA expression in peripheral blood: the role of IL-10 or TGF-beta</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eusebio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kuna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kraszula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kupczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pietruczuk</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Regul Homeost Agents</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="461" to="470" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">The relative values of CD8+CD25+Foxp3brigh Treg cells correlate with selected lung function parameters in asthma</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eusebio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kuna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kraszula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kupczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pietruczuk</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0394632015584508</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Immunopathol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="218" to="226" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Allergeninduced early and late asthmatic responses to inhaled seasonal and perennial allergens</title>
+		<author>
+			<persName><forename type="first">L-P</forename><surname>Boulet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gauvreau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-E</forename><surname>Boulay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Byrne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Cockcroft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename></persName>
+		</author>
+		<idno type="DOI">10.3389/falgy.2023.1296601</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Experimental Allergy</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="1647" to="1653" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

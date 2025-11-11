@@ -1,19 +1,19 @@
+import argparse
 import os
 import re
 import json
 import logging
 import unicodedata
 from difflib import SequenceMatcher
+import Levenshtein
 from nltk.translate.bleu_score import sentence_bleu, SmoothingFunction
 from rouge_score import rouge_scorer
 from tqdm import tqdm
 
-GT_DIR = "../data/output/txt_from_xml"     # ground truth folder (from PMC XML)
-PRED_DIR = "../data/output/grobid_txt"     # predicted text folder (from GROBID)
 OUT_DIR = "../data/output/eval_results"    
 
 # --- Logging Setup ---
-def setup_logging(out_dir):
+def setup_logging(out_dir): 
     os.makedirs(out_dir, exist_ok=True)
     log_file = os.path.join(out_dir, "evaluation.log")
     
@@ -42,7 +42,12 @@ def normalize_text(t: str, lowercase=True, remove_citations=True) -> str:
     except Exception as e:
         logger.error(f"Error normalizing text: {e}")
         return t 
-
+def clean_section_titles(text: str) -> str:
+    # Remove lines starting with '## ' (Grobid)
+    text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
+    # Remove lines like [Section] (XML)
+    text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
+    return text.strip()
 def normalized_edit_distance(a: str, b: str) -> float:
     """Return 1 - normalized Levenshtein distance """
     if not a and not b:
@@ -55,19 +60,24 @@ def normalized_edit_distance(a: str, b: str) -> float:
         logger.warning(f"Error calculating edit distance: {e}. Returning 0.0.")
         return 0.0
 
+
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     """Evaluate a single pair of GT and predicted texts."""
     logger = logging.getLogger(__name__)
     try:
+        gt_text = clean_section_titles(gt_text)
+        pred_text = clean_section_titles(pred_text)
+
         gt = normalize_text(gt_text)
         pr = normalize_text(pred_text)
-
         smooth = SmoothingFunction().method1
         rouge = rouge_scorer.RougeScorer(['rougeL'], use_stemmer=True)
 
         # Calculate metrics
         bleu = sentence_bleu([gt.split()], pr.split(), smoothing_function=smooth)
         rouge_l = rouge.score(gt, pr)['rougeL'].fmeasure
+        
+
         ned = normalized_edit_distance(gt, pr)
         em = 1.0 if gt == pr else 0.0
 
@@ -77,6 +87,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     except Exception as e:
         logger.error(f"Error evaluating pair for file '{file_name}': {e}", exc_info=True)
         return {"ned": 0.0, "bleu": 0.0, "rouge_l": 0.0, "em": 0.0}
+
 
 
 def evaluate_text_folders(gt_dir, pred_dir, out_dir):
@@ -122,7 +133,7 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
                 gt_text = f1.read()
             with open(pred_files[name], "r", encoding="utf-8") as f2:
                 pred_text = f2.read()
-
+            
             metrics = evaluate_pair(gt_text, pred_text, file_name=name)
             metrics["file"] = name
             all_results.append(metrics)
@@ -167,4 +178,12 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
 
 if __name__ == "__main__":
     logger = setup_logging(OUT_DIR)
-    evaluate_text_folders(GT_DIR, PRED_DIR, OUT_DIR)
+    parser = argparse.ArgumentParser(
+        description="Extract full body text from PMC JATS XML files"
+    )
+    parser.add_argument("xml_txt_dir", help="Path to directory containing txt files extracted from xml files")
+    parser.add_argument("grobid_txt_dir", help="Path to directory where text files extracted from grobid outputs")
+
+    args = parser.parse_args()
+
+    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir,OUT_DIR)

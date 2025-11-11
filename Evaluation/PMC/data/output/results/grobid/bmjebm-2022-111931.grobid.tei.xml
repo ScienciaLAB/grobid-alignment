@@ -1,0 +1,1511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Using individual participant data to improve network meta-analysis projects</title>
+				<funder ref="#_xKuhAuC">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_Q7aDsR2 #_J2Kveam #_q99nwxt #_YARZ5HB">
+					<orgName type="full">UK Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_ZabJXm7">
+					<orgName type="full">Swiss National Science Foundation</orgName>
+				</funder>
+				<funder ref="#_9F63YJp">
+					<orgName type="full">MRC Better Methods Better Research panel</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>BMJ</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-08-10">2022-08-10</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>Professor</roleName><forename type="first">Richard</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+							<email>r.riley@keele.ac.uk</email>
+							<idno type="ORCID">0000-0001-8699-0735</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Medicine</orgName>
+								<orgName type="institution">Keele University</orgName>
+								<address>
+									<settlement>Keele</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sofia</forename><surname>Dias</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Centre for Reviews and Dissemination</orgName>
+								<orgName type="institution">University of York</orgName>
+								<address>
+									<settlement>York</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sarah</forename><surname>Donegan</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Health Data Science</orgName>
+								<orgName type="institution">University of Liverpool</orgName>
+								<address>
+									<settlement>Liverpool</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jayne</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="laboratory">MRC Clinical Trials Unit at UCL</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lesley</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Centre for Reviews and Dissemination</orgName>
+								<orgName type="institution">University of York</orgName>
+								<address>
+									<settlement>York</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Orestis</forename><surname>Efthimiou</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Institute of Social and Preventive Medicine (ISPMU)</orgName>
+								<orgName type="institution">University of Bern</orgName>
+								<address>
+									<settlement>Bern</settlement>
+									<country key="CH">Switzerland</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">M</forename><surname>Phillippo</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">Bristol Medical School</orgName>
+								<orgName type="institution" key="instit1">Population Health Sciences</orgName>
+								<orgName type="institution" key="instit2">University of Bristol</orgName>
+								<address>
+									<settlement>Bristol</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff6">
+								<orgName type="department">School of Medicine</orgName>
+								<orgName type="institution">Keele University</orgName>
+								<address>
+									<postCode>ST5 5BG</postCode>
+									<settlement>Keele</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Using individual participant data to improve network meta-analysis projects</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">BMJ Evidence-Based Medicine</title>
+						<title level="j" type="abbrev">BMJ EBM</title>
+						<idno type="ISSN">2515-446X</idno>
+						<idno type="eISSN">2515-4478</idno>
+						<imprint>
+							<publisher>BMJ</publisher>
+							<biblScope unit="volume">28</biblScope>
+							<biblScope unit="issue">3</biblScope>
+							<biblScope unit="page" from="197" to="203"/>
+							<date type="published" when="2022-08-10" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">54B3D3B189E609F2E0A6C982A435A0B0</idno>
+					<idno type="DOI">10.1136/bmjebm-2022-111931</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>A network meta-analysis combines the evidence from existing randomised trials about the comparative efficacy of multiple treatments. It allows direct and indirect evidence about each comparison to be included in the same analysis, and provides a coherent framework to compare and rank treatments. A traditional network metaanalysis uses aggregate data (eg, treatment effect estimates and standard errors) obtained from publications or trial investigators. An alternative approach is to obtain, check, harmonise and meta-analyse the individual participant data (IPD) from each trial. In this article, we describe potential advantages of IPD for network metaanalysis projects, emphasising five key benefits:</p><p>(1) improving the quality and scope of information available for inclusion in the meta-analysis, (2) examining and plotting distributions of covariates across trials (eg, for potential effect modifiers), (3) standardising and improving the analysis of each trial, (4) adjusting for prognostic factors to allow a network meta-analysis of conditional treatment effects and (5) including treatmentcovariate interactions (effect modifiers) to allow relative treatment effects to vary by participantlevel covariate values (eg, age, baseline depression score). A running theme of all these benefits is that they help examine and reduce heterogeneity (differences in the true treatment effect between trials) and inconsistency (differences in the true treatment effect between direct and indirect evidence) in the network. As a consequence, an IPD network meta-analysis has the potential for more precise, reliable and informative results for clinical practice and even allows treatment comparisons to be made for individual patients and targeted populations conditional on their particular characteristics.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>A network meta-analysis (NMA) project compares multiple treatments that have been evaluated in existing randomised trials. <ref type="bibr" target="#b0">1</ref> A conventional NMA uses aggregate data (AD) on treatment effects extracted from study publications, such as estimates of odds ratios (ORs), hazard ratios (HRs) or mean differences and corresponding standard errors, or the total participants and events per treatment group. An alternative approach is an NMA of individual participant data (IPD), in which the participant-level data are obtained from multiple studies then checked, harmonised and synthesised. <ref type="bibr" target="#b1">2</ref> IPD refers to the raw information recorded for each participant in a study, such as baseline characteristics, prognostic factors, treatments received, outcomes and follow-up details. In this article, we describe the potential benefits that IPD offers for NMA projects compared with using AD, emphasising how IPD enables more precise, reliable and informative results for patients and clinical decision makers. This work adapts and extends our recent book chapter on this topic. <ref type="bibr" target="#b2">3</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>WHAT IS ALREADY KNOWN ON THIS TOPIC</head><p>⇒ A network meta-analysis provides a framework to compare and rank all available treatments for a specific disease, using both direct evidence and indirect evidence. Most network meta-analysis projects use aggregate data obtained from study publications or study authors.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>WHAT THIS STUDY ADDS</head><p>⇒ The use of individual participant data (IPD), rather than aggregate data, can enhance network meta-analysis projects by increasing the quality and scope of information available; by allowing participant characteristics to be compared across studies; by standardising and improving statistical analyses; and by inclusion of prognostic factors and treatment effect modifiers to reduce concerns of inconsistency and heterogeneity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>HOW THIS STUDY MIGHT AFFECT RESEARCH, PRACTICE OR POLICY</head><p>⇒ The use of IPD in network metaanalysis projects can produce more precise, reliable and informative results for patients and clinical decision makers. We recommend network meta-analysis projects consider using IPD where possible.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research methods and reporting</head><p>What is an NMA?</p><p>A pairwise meta-analysis compares two treatments (eg, A and B) by combining the evidence only from trials that directly compared those treatments. However, different trials often evaluate different sets of treatments (eg, some compare A and B, others compare A and C or B and C), and then the pairwise meta-analysis approach is unable to provide a coherent comparison of all treatments. Moreover, for some pairs of treatments there may be no studies comparing them directly at all. To address this, NMA provides a comprehensive framework to coherently compare and rank all available treatments for a specific disease. It does so by synthesising data from all trials in a single analysis, using both direct evidence (eg, about A vs B from trials that compared A to B head-to-head) and indirect evidence (eg, about A vs B from trials that compared A to C and trials that compared B to C). <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> The premise is as follows. For a randomised trial in a particular population of patients, the following relationship holds exactly Treatment contrast of A vs B = (treatment contrast of A vs C) -(treatment contrast of B vs C) where 'treatment contrast' is the true relative effect between two treatments, measured on a scale such as a log risk ratio, log OR, log HR or mean difference. In an NMA, we assume that this relationship also holds (on average) across the populations of patients in different trials. This notion is often referred to as the consistency assumption (or coherence), <ref type="bibr" target="#b6">7</ref> and it allows us to combine direct and indirect evidence from trials comparing different sets of treatments.</p><p>The validity of combining studies in a pairwise meta-analysis relies on the assumption that relative treatment effects are exchangeable between trials. <ref type="bibr" target="#b7">8</ref> This is appropriate when trials are sufficiently similar with respect to all study-level and patient-level characteristics that might impact on the relative effect of the treatments being compared (eg, quality, length of follow-up, casemix). Exchangeability also underpins the validity of combining direct and indirect evidence in a network meta-analysis (and thus the statistical consistency, ie, the agreement between direct and indirect evidence), and it implies that the relative effects between any pair of treatments observed directly in some trials would be the same in other trials where they are unobserved. This concept is also known as transitivity, 9 10 and when transitivity does not hold, there is likely to be inconsistency (incoherence) in the NMA such that the direct and indirect evidence disagree.</p><p>Between-study heterogeneity in treatment effects is another important concept in NMA, which refers to genuine differences in the true treatment effects (eg, for A vs B) across trials, and is caused by differences in treatment effect modifiers across trials making the same comparison(s) (eg, trials of A vs B). Effect modifiers are methodological or clinical characteristics of trials that influence the magnitude of relative treatment effects on a given scale, and examples include duration of follow-up, outcome definitions, trial quality (risk of bias) and participant-level characteristics. <ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> Figure <ref type="figure">1</ref> Distribution of age as derived directly from the IPD for each of 17 sites ('studies') included in the IPD NMA of Donegan et al. <ref type="bibr" target="#b50">51</ref> The distribution is similar in most studies, though slightly more skewed in some studies (eg, Mbarara, Tororo), which may lead to heterogeneity or inconsistency in the network due to age. Figure originally presented in online supplemental material of Donegan et al. <ref type="bibr" target="#b50">51</ref> CD+A, chlorproguanil-dapsone plus artesunate; IPD, individual participant data; NMA, network meta-analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research methods and reporting</head><p>Inconsistency is also a consequence of treatment effect modifiers, but specifically when there are systematic imbalances in effect modifiers across trials making different comparisons. Thus, an effect modifier might differ across the trials in a network (eg, some trials were performed in younger patients, some in older patients, and age impacts on relative treatment effects); this might cause heterogeneity. However, if there are systematic differences in age across comparisons (eg, all A vs B studies are in younger patients and all A vs C studies are in older patients), this might cause inconsistency.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Potential benefits of using IPD for NMA</head><p>Compared with using AD from existing trials, the availability of IPD brings important advantages for NMA projects, and five key benefits are now described. 3</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefit 1: improving the quality and scope of information available</head><p>A key benefit of IPD over AD is the potential to improve the quantity, completeness, and validity of data available for each trial, because there is no need to be limited by the study-level information (ie, AD) that has been published for each trial. This enhances data quality, <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> provides independent scrutiny of the trial data and enables more information to be available for the NMA. This may lead to more reliable and informative conclusions, with potentially reduced heterogeneity and inconsistency.</p><p>For instance, there is greater ability to standardise outcome and covariate definitions across trials, and to include outcomes that were not reported in the original publications, or participants who were inappropriately excluded from the original trial analyses. <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> This can help reduce potential trial reporting biases <ref type="bibr" target="#b18">19</ref> and increase the quantity of information available for the NMA, boosting the statistical power to compare treatments. <ref type="bibr" target="#b19">20</ref> For example, studies of depression often report the outcome 'response to treatment', with the definition varying across different studies. <ref type="bibr" target="#b20">21</ref> One study might define response as 20% reduction in baseline severity and another study might use a 50% reduction, while a third study might define response as a different endpoint severity being below another arbitrary threshold (on some scale). When using AD we are limited to using these highly variable definitions of response, which may lead to large heterogeneity and greater scope for inconsistency. If IPD are available, we can better harmonise the definition of response and the severity score can be analysed on its continuous scale, thus avoiding dichotomisation and allowing a more powerful investigation of the outcome as originally measured. For example, in their IPD NMA, Karyotaki et al used IPD to convert depression scores to the same Patient Health Questionnaire-9 (PHQ-9) scale, <ref type="bibr" target="#b21">22</ref> and subsequently chose to analyse PHQ-9 on its continuous scale rather than dichotomising into high-score and low-score groups.</p><p>Most IPD NMA projects are collaborative endeavours, involving direct contact with trial investigators, which can help to identify trials not easily identifiable via other forms of searching, <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> and to clarify the eligibility of potentially relevant trials. Trial investigators can also provide extra information leading to more reliable risk of bias assessments than what is achievable from trial reports, <ref type="bibr" target="#b22">23</ref> and if potential biases or errors are identified, they may be able to supply additional data to resolve or minimise these. <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> IPD also allow more flexible and detailed modelling of the survival function, <ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref> potentially including longer follow-up times (or even larger numbers of participants), for example, for those trials that continued monitoring (or recruiting) participants beyond the timepoint when the original analyses were conducted.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefit 2: examining and plotting distributions of covariates across trials</head><p>Before undertaking an NMA, it is important to select only those trials relevant to the population of clinical interest and to then identify any systematic differences in variables that might affect measures of relative treatment effect. Of particular interest are suspected effect modifiers or, specifically when analysing ORs or HRs, prognostic factors that modify baseline risk, as these may lead to heterogeneity or inconsistency in the NMA if their distribution is different across trials (see also benefits 4 and 5).</p><p>When using only AD, statistical summaries of the distributions of participant-level characteristics need to be extracted from the trial publications (or obtained from the trial investigators). Such AD may be the mean and SD for a continuous covariate, or the proportion of participants in each category for a categorical covariate. In contrast, when IPD are available for each trial, researchers can summarise and plot covariate distributions</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Box 1 Example of how heterogeneity and inconsistency can arise in an NMA when the distribution of prognostic factors differs across trials</head><p>Consider a hypothetical example where, regardless of the trial, the underlying (true) probability (P) of having an adverse outcome depends on whether treatment B or A is used and, in particular, whether a participant smokes, as defined by the equation,</p><formula xml:id="formula_0">logit ( p ) = -0.5 + ( 4 × smoker ) - ( 0.5 × B )</formula><p>where B = 1 if in treatment group B and B = 0 if treatment group A, and smoker = 1 if a participant currently smokes and 0 otherwise. Hence, after adjusting for the strong prognostic effect of smoking, the true treatment effect for B vs A is an OR of exp(-0.5)=0.61. Note that there are no treatment effect modifiers (eg, no treatment-smoker interaction). Now consider that two randomised trials of B vs A were conducted: trial 1 used a population where 20% of participants smoked, and trial 2 had a population where 80% of participants smoked. Regardless of the proportion of smokers, the equation tells us that both trials have a true OR of 0.61 for the treatment effect adjusted for the prognostic effect of smoking.</p><p>However, when ignoring smoking, the unadjusted treatment effect is considerably different in the two trials. The true unadjusted OR for B vs A is 0.69 for trial 1 and 0.77 for trial 2. Hence, there is genuine between-trial heterogeneity in the unadjusted OR for trials 1 and 2 (as available in a typical AD NMA), but no heterogeneity in the OR adjusted for smoking (as available from an IPD NMA).</p><p>Similarly, if the distribution of smokers is different in each subset of trials that provide direct and indirect evidence for a particular comparison, then the unadjusted ORs will differ for each subset, leading to inconsistency in the NMA for that comparison. However, with IPD such inconsistency can be removed by synthesising ORs adjusted for smoking for each trial.</p><p>AD, aggregate data; IPD, individual participant data; NMA, network meta-analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>methods and reporting</head><p>themselves, <ref type="bibr">27 28</ref> and may have access to a broader set of recorded covariates than summarised in the original trial publication. An example is provided in figure <ref type="figure">1</ref>. This allows better comparison of how covariate distributions differ across comparisons and across trials to help assess their potential to cause heterogeneity and inconsistency in the network. <ref type="bibr" target="#b28">29</ref> For example, to assess the plausibility of the consistency assumption in their IPD NMA, Karyotaki et al 'checked the distribution of possible effect size modifiers in the studies grouped by comparison' and did not identify any systematic differences across comparisons.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefit 3: standardising and improving the analysis of each trial</head><p>With IPD, effect measures can be standardised across trials, and this allows NMA researchers to define their own estimands of interest, rather than being limited to those presented in the original trial publications. For example, many published trials report ORs, but with IPD the NMA researcher may rather be able to estimate HRs in order to account for censoring and time-to-event information. Similarly, restricted mean survival time differences could be used rather than HRs if non-proportional hazards are a concern. <ref type="bibr" target="#b29">30</ref> Such decisions can be informed by using the IPD to check model assumptions (eg, proportional hazards assumption) and model fit, <ref type="bibr" target="#b30">31</ref> after addressing other issues such as outliers, none of which are likely to be possible without IPD.</p><p>IPD also enable more appropriate or advanced analytical approaches, in particular for the modelling of time-to-event data <ref type="bibr">32 33</ref> ; the analysis of continuous variables on their continuous scale (rather than dichotomised); the examination of non-linear relationships between covariates and the outcome <ref type="bibr" target="#b33">34</ref> ; the inclusion of prognostic factors and treatment-covariate interactions (see benefits 4 and 5); and the handling of missing data, which is especially important for trials that originally used suboptimal or inappropriate methods to deal with missing values.</p><p>IPD also facilitate a multivariate NMA approach, to compare treatments across multiple outcomes simultaneously (eg, benefits and harms; systolic and diastolic blood pressure; surrogate outcomes like disease-free and overall survival; pain scores at 6 and 12 months), while accounting for the (participant-level and study-level) correlation among outcomes. <ref type="bibr" target="#b34">35</ref> This can lead to more precise inferences and even change the ranking of treatments, <ref type="bibr">36 37</ref> compared with an NMA of each outcome separately. For example, in an NMA of 68 trials comparing 13 active antimanic drugs and placebo for acute mania, <ref type="bibr" target="#b37">38</ref> two negatively correlated outcomes of interest were efficacy (defined as the proportion of participants with at least a 50% reduction in manic symptoms from baseline to week 3) and acceptability (defined as the proportion of participants with treatment discontinuation before 3 weeks). When performing a separate NMA for each outcome, carbamazepine ranked as the most effective treatment in terms of response; however, when analysing outcomes jointly in a multivariate NMA, carbamazepine fell to fourth place.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefit 4: adjusting for prognostic factors in the analysis of each trial</head><p>IPD allow the NMA to compare treatment effects conditional on (ie, adjusting for) prognostic factors, which is important. <ref type="bibr" target="#b1">2</ref> First, adjustment for prognostic factors in a single trial (eg, using regression) is often preferred to increase power to detect treatment effects (and, for continuous outcomes, to increase the precision of the estimates), as prognostic factors may explain variation in outcomes across participants, <ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref> and is necessary to obtain correct estimates of uncertainty when stratified randomisation has been employed <ref type="bibr" target="#b42">43</ref> ; thus, subsequent NMA results may also be more powerful and appropriately quantify uncertainty. <ref type="bibr" target="#b43">44</ref> Second, conditional treatment effects also align more closely with the drive toward personalised medicine tailoring treatment decisions to each patient given their particular characteristics and outcome risks. Third, conditioning on observed prognostic factors improves the plausibility of the missing at random assumption for participants with missing outcomes, and so improves on a complete-case analysis of unadjusted treatment effect estimates.</p><p>Fourth, adjustment for prognostic factors can improve homogeneity and consistency of treatment effects in an NMA. Even in situations where there are no effect modifiers, differences in the distribution of prognostic factors between trials can lead to heterogeneity and inconsistency to when the treatment effect is measured on the OR or HR scale. <ref type="bibr" target="#b2">3</ref> IPD help to address this by adjusting for prognostic factors in the analysis of each trial, and an example is provided in box 1. Occasionally a prognostic factor may also be an effect modifier, <ref type="bibr" target="#b44">45</ref> which can also be better modelled using IPD, as considered in benefit 5.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefit 5: including treatment-covariate interactions (effect modifiers)</head><p>One of the most important advantages of IPD is that it allows the examination and inclusion of participant-level effect modifiers (treatment-covariate interactions) that would otherwise cause heterogeneity or inconsistency in the NMA. Single trials are rarely powered to detect treatment-covariate interactions, and typically an AD meta-analysis can only examine across-trial relationships, which are prone to aggregation bias and trial-level confounding. <ref type="bibr">46 47</ref> In contrast, IPD meta-analysis allows participantlevel relationships to be modelled directly and more precisely, for example in a regression that models a covariate's interaction with treatment effect while adjusting for the covariate's prognostic effect (and potentially also other prognostic factors). This allows NMA results to compare treatments for specific patient populations, subgroups or at covariate values defined by participantlevel characteristics. Indeed, since the magnitude of treatment effects may change in the presence of effect modification, the best ranking treatment(s) may differ across populations, subgroups, and covariate values defined by effect modifiers. <ref type="bibr">3 13 48-50</ref> In this situation, treatment recommendations will need to be tailored to a chosen target population, or for subgroups or individual patients, according to their corresponding (distribution of) covariate values. This type of analysis (adjustment for effect modifiers, followed by the production of population-targeted treatment effect estimates) is known as 'population adjustment' . <ref type="bibr" target="#b48">49</ref> Riley et al describe how to include participant-level treatment-covariate interactions in two-stage or one-stage IPD metaanalysis models with a single pairwise comparison. <ref type="bibr">2 47</ref> These can be extended to NMA situations to accommodate treatmentcovariate interactions corresponding to the multiple treatment effects. Ideally, these interactions are assumed to be independent (ie, different for each treatment), but to aid model convergence, it may be necessary to assume interactions are exchangeable (eg, by including random effects) or even common for each treatment. <ref type="bibr" target="#b50">51</ref> Consider an NMA presented by Donegan et al, <ref type="bibr" target="#b50">51</ref> who use IPD to examine four artemisinin-based combination therapies for uncomplicated malaria: amodiaquine-artesunate, dihydroartemisinin-piperaquine (DHAPQ), artemether-lumefantrine (AL), and chlorproguanil-dapsone plus artesunate. The binary outcome of interest was treatment success at 28 days. IPD were available from 17 sites, which for simplicity can be considered as 17 'trials' here.</p><p>Age was prespecified as a potential treatment effect modifier, since in areas with endemic malaria older patients are more likely to achieve success on treatment because they have greater immunity. There is strong evidence of an interaction between treatment effects and age. This leads to larger summary treatment effects at higher ages (figure <ref type="figure" target="#fig_0">2</ref>). For example, the summary OR for AL versus DHAPQ is 0.51 (95% CI 0.26 to 1.06) at 1 year of age, and 0.22 (95% CI 0.09 to 0.54) at 5 years of age, when assuming interactions are independent for each treatment comparison.</p><p>Karyotaki et al <ref type="bibr" target="#b21">22</ref> provide an online calculator for estimating and comparing treatment effects conditional on participant-level characteristics of baseline PHQ-9 score, age, gender, relationship status and employment status following their IPD NMA. The tool is illustrated in figure <ref type="figure" target="#fig_1">3</ref>. Such predictions often require shrinkage and penalisation techniques, <ref type="bibr">47 52 53</ref> in order to mitigate against overfitting (extreme predictions), and Karyotaki et al used the least absolute shrinkage and selection operator (LASSO) for this purpose. <ref type="bibr" target="#b21">22</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Potential challenges</head><p>IPD meta-analysis projects also face challenges. <ref type="bibr" target="#b1">2</ref> They are a considerable undertaking, often taking upwards of 2 years to obtain, check, harmonise and synthesise IPD. Negotiating and maintaining collaboration with trial investigators takes considerable effort, and care is needed to arrange and adhere to datasharing agreements, including how IPD are transferred and stored. To safeguard against future conflicts, data-sharing agreements should make clear that the central IPD NMA research team are responsible for making final decisions (eg, about design, IPD included, risk of bias judgements, analysis methods), while still valuing advice from the trial investigators. An independent advisory group may facilitate this.</p><p>Inevitably, the requested IPD may not be available from all studies, leading to availability bias concerns, <ref type="bibr" target="#b53">54</ref> and the need for methods to combine IPD and AD. <ref type="bibr">48 50 55</ref> Multilevel network metaregression extends the IPD NMA framework to incorporate IPD and AD (with full-IPD NMA as a special case), <ref type="bibr" target="#b47">48</ref> and is implemented in the multinma R package. <ref type="bibr">56</ref> The approach avoids aggregation bias by integrating the individual-level regression model over the covariate distributions in each aggregate study population, and can produce estimates in any target population of interest. Other methods including matching-adjusted indirect comparison, simulated treatment comparison and predictive-adjusted indirect comparison have also been proposed for 'population adjustment' with limited IPD, but are limited to a two-study indirect comparison (one IPD and one AD study) and can only produce estimates relevant to the population of the AD study. <ref type="bibr" target="#b48">49</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Concluding remarks</head><p>In summary, the use of IPD adds value to NMA projects by improving quality (eg, through improved homogeneity and consistency in the network) and scope (eg, additional outcomes and longer follow-up), leading to more reliable and tailored NMA results for clinical practice. In the coming years, we anticipate further methodological research to improve and extend IPD NMA projects, and the website <ref type="url" target="http://www.ipdma.co.uk">www.ipdma.co.uk</ref> provides signposts to new methodological developments.   <ref type="bibr" target="#b21">22</ref> The tool is available here: <ref type="url" target="https://esm.ispm.unibe.ch/shinies/iCBT/">https://esm.ispm.  unibe.ch/shinies/iCBT/</ref>). iCBT, internet-based cognitive behavioural therapy; IPD, individual participant data; NMA, network meta-analysis; TAU, treatment as usual.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research methods and reporting</head><p>Twitter Richard D @Richard_D_Riley and Sofia Dias @ sdias_stats</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 2</head><label>2</label><figDesc>Figure 2 Results reported by Donegan et al 51 after estimation of an NMA allowing for treatment-age interactions, as applied to compare four treatments for malaria using IPD from 11 sites. Figure adapted from Donegan et al, 51 and results assume treatment-age interactions are independent for each treatment comparison. AQ+AS, amodiaquine-artesunat; AL, artemether-lumefantrine; DHAPQ, dihydroartemisinin-piperaquine; IPD, individual participant data; NMA, network meta-analysis.</figDesc><graphic coords="5,141.03,50.00,313.22,139.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 3</head><label>3</label><figDesc>Figure 3Example output from an online calculator of treatment effects for depression (measured on Patient Health Questionaire-9 (PHQ-9) scale) conditional on patient-level characteristics, as derived from the IPD NMA results of Karyotaki et al.<ref type="bibr" target="#b21">22</ref> The tool is available here: https://esm.ispm. unibe.ch/shinies/iCBT/). iCBT, internet-based cognitive behavioural therapy; IPD, individual participant data; NMA, network meta-analysis; TAU, treatment as usual.</figDesc><graphic coords="5,56.70,252.11,233.94,279.98" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0"><graphic coords="2,56.70,353.18,481.88,343.83" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>We thank the Editor and two anonymous reviewers for their constructive suggestions that helped us to improve our article upon revision.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><p>Funding RR was supported by funding from the <rs type="funder">MRC Better Methods Better Research panel</rs> (grant reference: <rs type="grantNumber">MR/V038168/1</rs>). was supported by the <rs type="funder">Swiss National Science Foundation</rs> (Ambizione grant number <rs type="grantNumber">180083</rs>). JT was funded by the <rs type="funder">UK Medical Research Council</rs> (<rs type="grantNumber">MC_UU_00004/06</rs>). DP was supported by the <rs type="funder">UK Medical Research Council</rs>, grant numbers <rs type="grantNumber">MR/ P015298/1</rs>, <rs type="grantNumber">MR/R025223/1</rs> and <rs type="grantNumber">MR/W016648/1</rs>. SD was partly supported by the <rs type="funder">UK Medical Research Council</rs>, grant number <rs type="grantNumber">MR/R025223/1</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_9F63YJp">
+					<idno type="grant-number">MR/V038168/1</idno>
+				</org>
+				<org type="funding" xml:id="_ZabJXm7">
+					<idno type="grant-number">180083</idno>
+				</org>
+				<org type="funding" xml:id="_Q7aDsR2">
+					<idno type="grant-number">MC_UU_00004/06</idno>
+				</org>
+				<org type="funding" xml:id="_J2Kveam">
+					<idno type="grant-number">MR/ P015298/1</idno>
+				</org>
+				<org type="funding" xml:id="_xKuhAuC">
+					<idno type="grant-number">MR/R025223/1</idno>
+				</org>
+				<org type="funding" xml:id="_q99nwxt">
+					<idno type="grant-number">MR/W016648/1</idno>
+				</org>
+				<org type="funding" xml:id="_YARZ5HB">
+					<idno type="grant-number">MR/R025223/1</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Data availability statement Data sharing not applicable as no datasets generated and/or analysed for this study. The work presented simply discusses and shares examples from published work, and therefore, no actual individual-level data are available for sharing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Open access</head><p>This is an open access article distributed in accordance with the Creative Commons Attribution 4.0 Unported (CC BY 4.0) license, which permits others to copy, redistribute, remix, transform and build upon this work for any purpose, provided the original work is properly cited, a link to the licence is given, and indication of whether changes were made. See: <ref type="url" target="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ORCID iD</head><p>Richard D Riley <ref type="url" target="http://orcid.org/0000-0001-8699-0735">http://orcid.org/0000-0001-8699-0735</ref> </p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Contributors RR wrote the first draft, building on previous methodology work from RR, SD and DP. RR revised following additional comments and examples from all authors. All authors approved the final version, and contributed to revisions after feedback from the journal's Editors and reviewers. RR is the guarantor.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests None declared.</head><p>Patient and public involvement Patients and/or the public were not involved in the design, or conduct, or reporting, or dissemination plans of this research.</p><p>Patient consent for publication Not applicable.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics approval Not applicable.</head><p>Provenance and peer review Not commissioned; externally peer reviewed.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<monogr>
+		<title level="m" type="main">Network meta-analysis for decision making</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Ades</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Welton</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<publisher>Wiley</publisher>
+			<pubPlace>Chichester</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Individual Participant Data Meta-Analysis: A Handbook for Healthcare Research</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<publisher>Wiley</publisher>
+			<pubPlace>Chichester, West Sussex</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<monogr>
+		<title level="m" type="main">Individual participant data metaanalysis: a Handbook for healthcare research</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Phillippo</surname></persName>
+		</author>
+		<editor>Riley RD, Tierney JF, Stewart LA</editor>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<publisher>Wiley</publisher>
+			<pubPlace>Chichester, West Sussex</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Network Meta-Analysis Using IPD</note>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Indirect and mixed-treatment comparison, network, or multipletreatments meta-analysis: many names, many benefits, many concerns for the next generation evidence synthesis tool</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Salanti</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jrsm.1037</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Res Synth Methods</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="80" to="97" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Multivariate Random-effects meta-regression: updates to Mvmeta</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>White</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1536867X1101100206</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stata J</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="255" to="270" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Network meta-analysis</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>White</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1536867X1501500403</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stata J</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="951" to="985" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Assessing evidence inconsistency in mixed treatment comparisons</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Ades</surname></persName>
+		</author>
+		<idno type="DOI">10.1198/016214505000001302</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Stat Assoc</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="447" to="459" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Modeling between-trial variance structure in mixed treatment comparisons</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ades</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/biostatistics/kxp032</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biostatistics</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="792" to="805" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Conceptual and technical challenges in network meta-analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cipriani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jpt</forename><surname>Higgins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Geddes</surname></persName>
+		</author>
+		<idno type="DOI">10.7326/0003-4819-159-2-201307160-00008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Intern Med</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="page" from="130" to="137" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Indirect treatment comparison/network meta-analysis study questionnaire to assess relevance and credibility to inform health care decision making: an ISPOR-AMCP-NPC good practice Task force report</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Jansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Trikalinos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Cappelleri</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jval.2014.01.004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Value Health</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="157" to="173" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Inconsistency between direct and indirect comparisons of competing interventions: meta-epidemiological study</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Xiong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Parekh-Bhurke</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.d4909</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">343</biblScope>
+			<biblScope unit="page">4909</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Is network meta-analysis as valid as standard pairwise meta-analysis? it all depends on the distribution of effect modifiers</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Jansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Naci</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1741-7015-11-159</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">159</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Combining individual patient data and aggregate data in mixed treatment comparison metaanalysis: individual patient data may be beneficial if only for a subset of trials</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Donegan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Williamson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>'alessandro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.5584</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="914" to="930" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">An overview of methods for network meta-analysis using individual participant data: when do benefits arise?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Schuit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Efthimiou</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0962280216660741</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Methods Med Res</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1351" to="1364" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Practical methodology of meta-analyses (overviews) using updated individual patient data. Cochrane Working group</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Clarke</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.4780141902</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="2057" to="2079" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">To IPD or not to IPD? advantages and disadvantages of systematic reviews using individual patient data</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0163278702025001006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eval Health Prof</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="76" to="97" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Individual participant data (IPD) metaanalyses of randomised controlled trials: guidance on their use</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Riley</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pmed.1001855</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">1001855</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Individual Participant Data</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Clarke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Cochrane Handbook for systematic reviews of interventions</title>
+		<editor>
+			<persName><forename type="first">Jpt</forename><surname>Higgins</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Chandler</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Cumpston</surname></persName>
+		</editor>
+		<meeting><address><addrLine>London</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cochrane</publisher>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Do systematic reviews based on individual patient data offer a means of circumventing biases associated with trial publications?</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Burdett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Publication bias in meta-analysis: prevention, assessment and adjustments</title>
+		<editor>
+			<persName><forename type="first">H</forename><surname>Rothstein</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Sutton</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Borenstein</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Chichester</addrLine></address></meeting>
+		<imprint>
+			<publisher>John Wiley &amp; Sons</publisher>
+			<date type="published" when="2005">2005</date>
+			<biblScope unit="page" from="261" to="286" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Comparison of aggregate and individual participant data approaches to meta-analysis of randomised trials: an observational study</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Fisher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Burdett</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pmed.1003019</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Med</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page">1003019</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Forks in the road: definitions of response, remission, recovery, and other dichotomized outcomes in randomized controlled trials for adolescent depression. A scoping review</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Courtney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename><surname>Chan</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/da.23200</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Depress Anxiety</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1152" to="1168" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Internet-Based cognitive behavioral therapy for depression: a systematic review and individual patient data network meta-analysis</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Karyotaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Efthimiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Miguel</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jamapsychiatry.2020.4364</idno>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="361" to="371" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Can trial quality be reliably assessed from published reports of cancer trials: evaluation of risk of bias assessments in systematic reviews</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Burdett</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.f1798</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">346</biblScope>
+			<biblScope unit="page">1798</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Survival analysis for economic evaluations alongside clinical trials-extrapolation with patient-level data: inconsistencies, limitations, and a practical guide</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">R</forename><surname>Latimer</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0272989X12472398</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Med Decis Making</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="743" to="754" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Multilevel mixed effects parametric survival models using adaptive Gauss-Hermite quadrature with application to recurrent events and individual participant data meta-analysis</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Crowther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Look</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.6191</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="3844" to="3858" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Network meta-analysis of survival data with fractional polynomials</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Jansen</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1471-2288-11-61</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med Res Methodol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">61</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Graphs of study contributions and covariate distributions for network meta-regression</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Donegan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tudur-Smith</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jrsm.1292</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Res Synth Methods</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="243" to="260" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Three-Dimensional evidence network plot system: covariate imbalances and effects in network meta-analysis explored using a new software tool</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Batson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Score</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sutton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jclinepi.2017.03.008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="182" to="195" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>Research methods and reporting</note>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">A process for the feasibility of a network meta-analysis: a case study of everolimus in combination with hormonal therapy versus chemotherapy for advanced breast cancer</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Saletan</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1741-7015-12-93</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">93</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Individual patient data network meta-analysis using either restricted mean survival time difference or hazard ratios: is there a difference? A case study on locoregionally advanced nasopharyngeal carcinomas</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Petit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Blanchard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Pignon</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13643-019-0984-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Syst Rev</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">96</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The impact of individual patient data in a network meta-analysis: an investigation into parameter estimation and model selection</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Leahy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Leary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Afdhal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename></persName>
+		</author>
+		<idno type="DOI">10.1002/jrsm.1305</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Res Synth Methods</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="441" to="469" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Penalized Poisson model for network meta-analysis of individual patient time-to-event data</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ollier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Blanchard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Le</forename><surname>Teuff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.9240</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="340" to="355" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Bayesian one-step IPD network meta-analysis of time-to-event data using Royston-Parmar models</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Freeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Carpenter</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jrsm.1253</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Res Synth Methods</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="451" to="464" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Multivariate meta-analysis for non-linear and other multi-parameter associations</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gasparrini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Armstrong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Kenward</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.5471</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="3821" to="3839" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Incorporation of individual-patient data in network meta-analysis for multiple continuous endpoints, with application to diabetes treatment</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.6519</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="2794" to="2819" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Multivariate and network metaanalysis of multiple outcomes and multiple treatments: rationale, concepts, and examples</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jackson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Salanti</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.j3932</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">358</biblScope>
+			<biblScope unit="page">3932</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Joint synthesis of multiple correlated outcomes in networks of interventions</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Efthimiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mavridis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/biostatistics/kxu030</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biostatistics</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="84" to="97" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cipriani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Barbui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Salanti</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(11)60873-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">378</biblScope>
+			<biblScope unit="page" from="1306" to="1315" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Randomized controlled trials with time-to-event outcomes: how much does prespecified covariate adjustment increase power?</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Hernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mjc</forename><surname>Eijkemans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Steyerberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.annepidem.2005.09.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="41" to="48" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">IMPACT recommendations for improving the design and analysis of clinical trials in moderate to severe traumatic brain injury</title>
+		<author>
+			<persName><forename type="first">Air</forename><surname>Maas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Steyerberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Marmarou</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nurt.2009.10.020</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurotherapeutics</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="127" to="134" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Baseline characteristics and statistical power in randomized controlled trials: selection, prognostic targeting, or covariate adjustment?</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Roozenbeek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Air</forename><surname>Maas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Lingsma</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/CCM.0b013e3181ab85ec</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Crit Care Med</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="2683" to="2690" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Covariate adjustment in randomized controlled trials with dichotomous outcomes increases statistical power and reduces sample size requirements</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Hernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Steyerberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jdf</forename><surname>Habbema</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jclinepi.2003.09.014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="454" to="460" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Improper analysis of trials randomised using stratified blocks or minimisation</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Kahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.4431</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="328" to="340" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">When does the use of individual patient data in network meta-analysis make a difference? A simulation study</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kanters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Karim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Thorlund</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12874-020-01198-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med Res Methodol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page">21</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<monogr>
+		<title level="m" type="main">Prognosis research in healthcare: concepts, methods and impact</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Van Der Windt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Croft</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>Oxford, UK</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Meta-analytical methods to identify who benefits most from treatments: daft, deluded, or deft approach</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Fisher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Carpenter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.j573</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">356</biblScope>
+			<biblScope unit="page">573</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Individual participant data metaanalysis to examine interactions between treatment effect and participantlevel covariates: statistical recommendations for conduct and planning</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tpa</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fisher</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.8516</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="2115" to="2137" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Multilevel network meta-regression for population-adjusted treatment comparisons</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Phillippo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Ades</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/rssa.12579</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J R Stat Soc Ser A Stat Soc</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page" from="1189" to="1210" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<monogr>
+		<title level="m" type="main">NICE DSU technical support document 18: methods for population-adjusted indirect comparisons in submission to NICE</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Phillippo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Ades</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dias</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<monogr>
+		<title level="m" type="main">Calibration of treatment effects in network meta-analysis using individual patient data University of Bristol</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Phillippo</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Assessing the consistency assumption by exploring treatment by covariate interactions in mixed treatment comparison meta-analysis: individual patient-level covariates versus aggregate trial-level covariates</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Donegan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Williamson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>'alessandro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.5470</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="3840" to="3857" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">A tutorial on individualized treatment effect prediction from randomized trials with a binary endpoint</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hoogland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Inthout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Belias</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.9154</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="5961" to="5981" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Comparing methods for estimating patient-specific treatment effects in individual patient data meta-analysis</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Seo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Furukawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sim.8859</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="1553" to="1573" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Assessment of publication bias, selection bias, and unavailable data in meta-analyses using individual participant data: a database survey</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.d7762</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">344</biblScope>
+			<biblScope unit="page">7762</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Network meta-analysis combining individual patient and aggregate data from a mixture of study designs with an application to pulmonary arterial hypertension</title>
+		<author>
+			<persName><forename type="first">Hhz</forename><surname>Thom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Capkun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cerulli</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12874-015-0007-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med Res Methodol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">34</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<monogr>
+		<title level="m" type="main">56 multinma: Bayesian network meta-analysis of individual and aggregate data</title>
+		<ptr target="https://dmphillippo.github.io/multinma/" />
+		<imprint/>
+	</monogr>
+	<note>R package version 0.4.2, 2022. Available</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

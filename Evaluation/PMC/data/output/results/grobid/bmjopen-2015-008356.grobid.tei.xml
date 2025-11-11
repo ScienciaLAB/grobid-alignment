@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Multicentre, randomised, placebo-controlled trial of extract of Japanese herbal medicine Daikenchuto to prevent bowel dysfunction after adult liver transplantation (DKB 14 Study)</title>
+				<funder>
+					<orgName type="full">Tsumura &amp; Co, Tokyo, Japan</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>BMJ</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2015-09">2015-09</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>Professor</roleName><forename type="first">Toshimi</forename><surname>Kaido</surname></persName>
+							<email>kaido@kuhp.kyoto-u.ac.jp</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Division of Hepato-Biliary-Pancreatic and Transplant Surgery</orgName>
+								<orgName type="department" key="dep2">Department of Surgery</orgName>
+								<orgName type="department" key="dep3">Graduate School of Medicine</orgName>
+								<orgName type="institution">Kyoto University</orgName>
+								<address>
+									<settlement>Kyoto</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tsuyoshi</forename><surname>Shimamura</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Division of Organ Transplantation</orgName>
+								<orgName type="institution">Hokkaido University Hospital</orgName>
+								<address>
+									<settlement>Sapporo</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yasuhiko</forename><surname>Sugawara</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Surgery</orgName>
+								<orgName type="department" key="dep2">Graduate School of Medicine</orgName>
+								<orgName type="laboratory">Artificial Organ and Transplantation Division</orgName>
+								<orgName type="institution">The University of Tokyo</orgName>
+								<address>
+									<settlement>Tokyo</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hiroshi</forename><surname>Sadamori</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Department of Gastroenterological Surgery</orgName>
+								<orgName type="department" key="dep2">Dentistry and Pharmaceutical Sciences</orgName>
+								<orgName type="institution">Okayama University Graduate School of Medicine</orgName>
+								<address>
+									<settlement>Okayama</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ken</forename><surname>Shirabe</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Surgery and Science</orgName>
+								<orgName type="department" key="dep2">Graduate School of Medical Sciences</orgName>
+								<orgName type="institution">Kyushu University</orgName>
+								<address>
+									<settlement>Fukuoka</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michio</forename><surname>Yamamoto</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shinji</forename><surname>Uemoto</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Division of Hepato-Biliary-Pancreatic and Transplant Surgery</orgName>
+								<orgName type="department" key="dep2">Department of Surgery</orgName>
+								<orgName type="department" key="dep3">Graduate School of Medicine</orgName>
+								<orgName type="institution">Kyoto University</orgName>
+								<address>
+									<settlement>Kyoto</settlement>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Multicentre, randomised, placebo-controlled trial of extract of Japanese herbal medicine Daikenchuto to prevent bowel dysfunction after adult liver transplantation (DKB 14 Study)</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">BMJ Open</title>
+						<title level="j" type="abbrev">BMJ Open</title>
+						<idno type="ISSN">2044-6055</idno>
+						<imprint>
+							<publisher>BMJ</publisher>
+							<biblScope unit="volume">5</biblScope>
+							<biblScope unit="issue">9</biblScope>
+							<biblScope unit="page">e008356</biblScope>
+							<date type="published" when="2015-09" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">696EAFCD714CC0437F2A6449238B4115</idno>
+					<idno type="DOI">10.1136/bmjopen-2015-008356</idno>
+					<note type="submission">Received 31 March 2015 Revised 26 June 2015 Accepted 7 August 2015</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Trial registration number</term>
+					<term>The DKB 14 Study was registered in the University Hospital Medical Information Network Clinical Trial Registration (UMIN-CTR), Japan (registration number</term>
+					<term>UMIN000014326) during 2014</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Introduction: This multicentre randomised controlled clinical trial will aim to determine the ability of an extract (TJ-100) of Daikenchuto (traditional Japanese herbal medicine; Kampo) to prevent bowel dysfunction in at least 110 patients after liver transplantation (LT).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods and analysis:</head><p>The following co-primary end points will be evaluated on postoperative day 7: total oral and enteral caloric intake, abdominal distension and abdominal pain. The secondary end points will comprise sequential changes of total oral and enteral caloric intake after LT, sequential changes in numeric rating scales for abdominal distension and pain, elapsed time to the first postoperative passage of stool, quality of life assessment using the Gastrointestinal Symptom Rating Scale score ( Japanese version), postoperative liver function, liver regeneration rate, incidence of bacteraemia and bacterial strain, trough level of immunosuppressants, occurrence of acute cellular rejection, discharge or not within 2 months after LT, sequential changes of portal venous flow to the graft and ascites discharge. The two arms of the study will comprise 55 patients per arm.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>Liver transplantation (LT) is one of the most extensive surgeries for patients with end-stage liver diseases including liver cirrhosis, hepatocellular carcinoma and acute liver failure. Moreover, protein-energy malnutrition is common in patients with end-stage liver disease requiring LT and closely associated with post-transplant risk of morbidity and mortality. <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> Such patients are usually accompanied by bowel dysfunction after LT due to long surgical durations and wide abdominal incisions, which prevents early postoperative food intake either orally or via an enteral tube and subsequently leads to worsening malnutrition.</p><p>The enhanced recovery after surgery (ERAS) protocol has recently been introduced to various types of surgery including organ transplantation. <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> Postoperative management recommended by the ERAS protocol includes the early initiation of normal food intake or enteral feeding after gastrointestinal surgery. Moreover, early tube feeding (within 24 h) is indicated for patients in whom early oral nutrition cannot be initiated due to obvious undernutrition at the time of surgery. However, normal food intake or enteral feeding cannot be started when a patient has bowel dysfunction.</p><p>Daikenchuto is a traditional Japanese herbal medicine (Kampo) that has been frequently prescribed to prevent and treat postoperative ileus in Japan. <ref type="bibr">8 9</ref> The powdered extract of Daikenchuto, TJ-100 (Tsumura &amp; Co, Tokyo, Japan), is available as an aqueous extract containing 2.2% Japanese pepper, 5.6% processed ginger, 3.3% ginseng and 88.9% powdered maltose syrup. A recent multicentre phase III trial ( JFMC40-1001) found that TJ-100 significantly reduced the elapsed time to the first bowel movement compared with a placebo after hepatic resection. <ref type="bibr" target="#b9">10</ref> However, the ability of TJ-100 to normalise bowel paralysis after LT and its effects on early total caloric intake delivered orally or enterally after surgery (a key element of the ERAS protocol) have not been prospectively investigated. Therefore, we designed a multicentre, randomised, double-blind, placebo-controlled trial to determine the enhancement effects of TJ-100 on oral and enteral caloric intake and its ability to prevent postoperative paralytic ileus in patients after undergoing living donor LT (LDLT) or deceased donor LT (DDLT).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>METHODS AND ANALYSIS Objective</head><p>Postoperative early oral or enteral intake is a crucial element of the ERAS protocol. The DKB 14 Study is a multicentre randomised, double-blind, placebo-controlled trial that aims to determine the enhancement effect of TJ-100 on oral and enteral caloric intake and its ability to prevent postoperative paralytic ileus in patients after LDLT and DDLT.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Resources</head><p>A research grant from Tsumura &amp; Co, Tokyo, Japan.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>End points</head><p>The following primary end points will be evaluated at postoperative day (POD) 7: ▸ Total oral or enteral caloric intake; ▸ Abdominal distension determined using numeric rating scales (NRS); ▸ Abdominal pain determined using NRS. The following secondary end points will be evaluated: ▸ Chronological changes in total oral or enteral caloric intake at POD 3, 5, 7, 10 and 14; ▸ Chronological changes in NRS at POD 5, 7, 10 and 14; ▸ Elapsed time from extubation until the first postoperative defaecation; ▸ Quality of life assessment using the Gastrointestinal Symptom Rating Scale score ( Japanese V.</p><p>1.2) at POD 7 and 14; ▸ Liver function determined by measuring total protein, albumin, total bilirubin, direct bilirubin, aspartate aminotransferase, alanine aminotransferase, γ-glutamyl transpeptidase, choline esterase at POD 3, 5, 7, 10 and 14; ▸ Liver regeneration rates determined by CT and calculated as postoperative liver volume/graft liver weight at the time of LT between POD 14 and 21 and graft volume for all patients except those who underwent whole LT; ▸ The incidence of bacteraemia until POD 14 and bacterial strain; ▸ Trough levels of immunosuppressants at POD 3, 5, 7, 10 and 14; ▸ The incidence of acute cellular rejection until POD 14; ▸ Discharge or not within 2 months after LT; ▸ Flow speed and volume of the portal vein at POD 3, 5, 7, 10 and 14; ▸ Ascites volume (mL/day) from abdominal drain at POD 3, 5, 7, 10 and 14. Eligibility criteria Inclusion ▸ Patients with end-stage liver disease who are scheduled to undergo LT ▸ Age ≥20 years at the time of registration ▸ Satisfies the indication criteria for LT at each participating institution ▸ Written informed consent provided to participate in the study Exclusion ▸ Uncontrollable active infection other than liver ▸ Uncontrollable malignant diseases other than hepatocellular carcinoma ▸ Clinically problematic dysfunction of other organs ▸ Likely to have severe intra-abdominal adhesion due to a history of surgeries or past history of mechanical ileus ▸ Medication with antipsychotic, antidepressant or gastrointestinal prokinetic drugs ▸ Patients who take other Kampo medicines ▸ Women who are pregnant or lactating ▸ Any other medical condition that would render a patient unsuitable for inclusion according to the opinion of the investigator (at each institution).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Registration</head><p>An eligibility report form will be delivered to the registration centre at the Institute for Advancement of Clinical and Translational Science, Kyoto University Hospital. Eligible patients will be centrally randomised to either Arm A (TJ-100) or Arm B ( placebo) in accordance with the minimisation method for assigning patients to Arm A or Arm B according to the type of LT (LDLT or DDLT), body weight (&lt;60 or ≥60 kg), age (&lt;50 or ≥50 years) and the institution as variables before LT. Information regarding required follow-up evaluations will then be sent from the registration centre at the Institute for Advancement of Clinical and Translational Science.</p><p>The randomisation list will not be known in advance by the investigators. The statistical analysis and preparation of tables and graphs for the report of the study by the statistician of the study will be blinded to the extent possible. The unblinding may take place only after all data have been entered into the database of the study, all requests have been closed and the database has been frozen by the Data Manager of the study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Treatment methods</head><p>Arm A: TJ-100 group TJ-100 (5 g in solution) will be administered either orally or enterally via a tube three times per day immediately before meals or every 8 h for 14 consecutive days between POD 1 and 14.</p><p>Arm B: placebo group Placebo (5 g in solution) will be administered either orally or enterally via a tube three times per day immediately before meals or every 8 h for 14 consecutive days between POD 1 and 14.</p><p>TJ-100 and a matching placebo were manufactured by Tsumura &amp; Co (Tokyo, Japan).</p><p>We monitor adherence by hearing each patient and checking the number of trial drugs (TJ-100 or placebo) that are not administered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Prohibited or permitted drugs</head><p>Prohibited drugs: drugs that are known to promote bowel movement are prohibited during the protocol treatment: erythromycin, acetylcholine chloride, itopride hydrochloride, mosapride citrate, aclatonium napadisilate, neostigmine methylsulfate, pantethine, panthenol, prostaglandin F2α, prosultiamine, fursultiamine, trimebutine maleate, amidotrizoate sodium meglumine.</p><p>Permitted drugs: metoclopramide or domperidone to treat postoperative nausea/vomiting, and immunosuppressants including tacrolimus, cyclosporine, steroid, azathioprine, mizoribin and mycophenolate mofetil.</p><p>Criteria for discontinuing the protocol treatment Grade 3 postoperative diarrhoea or other clinical adverse effects (CTCAE V.4.0 criteria).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data collection</head><p>Prospective data about all patients including medical history, physical findings, laboratory findings, perioperative clinical information and complications will be collected.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study design and statistical analysis</head><p>The primary end points will be statistically evaluated at POD 7 (total oral or enteral caloric intake, abdominal distension and abdominal pain determined using NRS).</p><p>The multiplicity issue (inflation of type I error) due to the analysis of three end points will be addressed using the fixed-sequence testing method. The order of the tests will be fixed, which controls the familywise error rate. The testing procedure will start from a hypothesis about the total oral and enteral caloric intake, and will be followed by the NRS for abdominal distension and the NRS for abdominal symptoms in that order. Each test will proceed only if all previously tested hypotheses have been rejected. Each hypothesis will be tested at the 5% significance level. The sample size was calculated on the basis of our previous finding that the mean value of the total oral and enteral caloric intake at POD 7 without the administration of TJ-100 is about 1000 kcal/ day (SD=850) (unpublished data). We speculated that patients administered with TJ-100 would have an intake of 500 kcal/day more than those who were not administered with TJ-100. Thus, assuming that the two arms have the same SD, the sample size was calculated on the basis of a t test with a two-sided significance level of 5% and a power of 80%, which resulted in a requirement of 47 patients per group. Taking about 15% exclusion from analysis into account, the number of patients to be accrued was set at 55 per treatment arm (110 in total). If the sample for analyses is 47 per group and the twosided significance level is 5%, and if the probability of an event in which the value of the NRS in Arm A is larger than that in Arm B is about 0.62, then the Wilcoxon rank-sum test would have an approximate power of 80% for each NRS test of abdominal distension and abdominal symptoms. The first primary end point, the total oral and enteral caloric intake at POD 7, will be compared between the two treatment groups using the t test. The second and the third primary end points, the values of NRS on abdominal distension and abdominal pain, will be compared between the two treatment groups using the Wilcoxon rank-sum test. When the total oral and caloric enteral intake data at POD 7 for 50 patients are collected, we will conduct an interim analysis to confirm the distribution of total oral and enteral caloric intake at POD 7 under double-blind conditions. If the distribution obviously deviates from the normal distribution, then the Wilcoxon rank-sum test will be used for the primary analysis of the total oral and enteral caloric intake at POD 7.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participating institutions</head><p>Fourteen leading Japanese institutions that perform LT will participate in this trial.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Registration of the protocol</head><p>The protocol was approved by the institutional review board of each participating institute and conducted in accordance with the Declaration of Helsinki of 1996. Written informed consent will be obtained from all patients before enrolment and randomisation by investigators. The DKB 14 Study was registered in the University Hospital Medical Information Network Clinical Trial Registration (UMIN-CTR), Japan (registration number: UMIN000014326) during 2014.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study status</head><p>This study is currently collecting data and there has not been any publication concerning the analysis of the data collected to date.</p><p>Institute for Advancement of Clinical and Translational Science, Kyoto University Hospital, Kyoto, Japan Contributors TK and SU conceived the study. All the authors were involved in development of the study protocol. TK prepared the first draft of the manuscript and all the authors critically reviewed, revised and approved the subsequent and final version.</p></div>		</body>
+		<back>
+
+			<div type="funding">
+<div><p>Funding This work was supported by a research grant from <rs type="funder">Tsumura &amp; Co, Tokyo, Japan</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Ethics and dissemination: The study has been conducted according to the CONSORT statement. All participants signed a written consent form, and the study has been approved by the institutional review board of each participating institute and conducted in accordance with the Declaration of Helsinki of 1996. The findings will be disseminated through scientific and professional conferences, and in peer-reviewed journals.</p><p>Competing interests None declared.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics approval</head><p>The protocol was approved by the institutional review board of each participating hospital.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Patient consent Obtained.</head><p>Provenance and peer review Not commissioned; externally peer reviewed.</p><p>Open Access This is an Open Access article distributed in accordance with the Creative Commons Attribution Non Commercial (CC BY-NC 4.0) license, which permits others to distribute, remix, adapt, build upon this work noncommercially, and license their derivative works on different terms, provided the original work is properly cited and the use is non-commercial. See: <ref type="url" target="http://creativecommons.org/licenses/by-nc/4.0/">http://  creativecommons.org/licenses/by-nc/4.0/</ref> </p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Identification of high-and low-risk patients before liver transplantation: a prospective cohort study of nutritional and metabolic parameters in 150 patients</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Selberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Böttcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tusch</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hep.510250327</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hepatology</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="625" to="657" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Nutrition for the liver transplant patient</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Aranda-Michel</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/lt.20894</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Liver Transplant</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1310" to="1316" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Role of nutrition in liver transplantation for end-stage chronic liver disease</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Stickel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Inderbitzin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Candinas</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1753-4887.2007.00005.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutr Rev</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="47" to="54" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">ESPEN Guidelines on Enteral Nutrition: Surgery including organ transplantation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Weimann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Braga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Harsanyi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.clnu.2006.01.015</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Nutr</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="224" to="244" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">European Society for Clinical Nutrition and Metabolism; International Association for Surgical Metabolism and Nutrition. Guidelines for perioperative care for pancreaticoduodenectomy: Enhanced Recovery After Surgery (ERAS®) Society recommendations</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lassen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Coolsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Slim</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.clnu.2012.08.011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ERAS® Society</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="817" to="830" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>Clin Nutr</note>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Enhanced Recovery After Surgery Society. Guidelines for perioperative care in elective colonic surgery: Enhanced Recovery After Surgery (ERAS®) Society recommendations</title>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">O</forename><surname>Gustafsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Schwenk</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.clnu.2012.08.013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Nutr</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="783" to="800" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Enhanced Recovery After Surgery (ERAS®) Group. Consensus guidelines for enhanced recovery after gastrectomy: Enhanced Recovery After Surgery (ERAS®) Society recommendations</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mortensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nilsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Slim</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/bjs.9582</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br J Surg</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="1209" to="1229" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Dai-kenchu-to, a Chinese herbal medicine, improves stasis of patients with total gastrectomy and jejunal pouch interposition</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Endo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nishida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nishikawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.amjsurg.2006.01.022</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Surg</title>
+		<imprint>
+			<biblScope unit="volume">192</biblScope>
+			<biblScope unit="page" from="9" to="13" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Effects of herbal medicine Dai-Kenchu-to on anorectal function in children with severe constipation</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Iwai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kume</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Kimura</surname></persName>
+		</author>
+		<idno type="DOI">10.1055/s-2007-965016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Pediatr Surg</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="115" to="118" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Effect of TU-100, a traditional Japanese medicine, administered after hepatic resection in patients with liver cancer: a multi-center, phase III trial ( JFMC40-1001)</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shimada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Morine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nagano</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10147-014-0678-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Clin Oncol</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="95" to="104" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

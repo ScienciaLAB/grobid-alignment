@@ -1,0 +1,2974 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Goats distinguish between positive and negative emotion-linked vocalisations",
+    "authors": [
+      "Luigi Baciadonna",
+      "Elodie Briefer",
+      "Livio Favaro",
+      "Alan Mcelligott"
+    ],
+    "doi": "10.1186/s12983-019-0323-z",
+    "hash": "3C28BFEAAF1C717A8AF1A3986F717A3E",
+    "publication_date": "2019-07-10",
+    "publication_year": 2019,
+    "publisher": "Springer Science and Business Media LLC",
+    "journal": "Frontiers in Zoology",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Background: Evidence from humans suggests that the expression of emotions can regulate social interactions and promote coordination within a group. Despite its evolutionary importance, social communication of emotions in non-human animals is still not well understood. Here, we combine behavioural and physiological measures, to determine if animals can distinguish between vocalisations linked to different emotional valences (positive and negative). Using a playback paradigm, goats were habituated to listen to a conspecific call associated with positive or negative valence (habituation phase) and were subsequently exposed to a variant of the same call type (contact call) associated with the opposite valence (dishabituation phase), followed by a final call randomly selected from the habituation phase as control (rehabituation phase). The effects of the calls on the occurrence of looking and cardiac responses in these phases were recorded and compared. Results: We found that when the valence of the call variant changed, goats were more likely to look at the source of the sound, indicating that they could distinguish calls based on their valence. Heart rate was not affected by the valence of the calls played, whereas heart-rate variability tended to be higher in the habituation and rehabituation phases, when positive calls were played compared to negative ones. Together, the behavioural and physiological measures provide evidence suggesting, first, that goats are able to distinguish call variants based on their valence, and second, that goat behaviour and cardiac responses are affected by call valence. Conclusion: This study indicates that auditory modalities are a potent means to communicate emotions in nonhuman animals. These findings can contribute to our understanding of the evolution of emotion perception in non-human animals.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_ecf2f242",
+      "text": "Emotions have an adaptive value because they allow animals to respond appropriately to salient stimuli. Negative emotions enable individuals to respond appropriately to potentially life-threatening situations. Positive emotions, by contrast, guide responses to stimuli or events that enhance fitness and widen the individual cognitive and behavioural repertoire [1][2][3][4]. Given the adaptive importance of emotions, their occurrence should be phylogenetically widespread, and their basic underlying mechanisms might be preserved across taxa [5].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 362,
+          "offset_end": 365
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 365,
+          "offset_end": 368
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 368,
+          "offset_end": 371
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 371,
+          "offset_end": 374
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 544,
+          "offset_end": 547
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_b011de95",
+      "text": "In comparative psychology, substantial progress has been made in identifying animal emotions using behavioural [6,7], physiological [8], and cognitive indicators [9,10]. Accordingly, emotions are often accompanied by visible changes in a subject's facial expression, behaviour [11,12] and vocalisations [6,13,14]. Although emotionrelated changes are not necessarily intentionally communicated, they could be used as cues to the emotional states of conspecifics [15,16]. Behavioural and physiological responses of the receivers of the cue can be used to assess whether these animals simply perceive the difference between emotional stimuli or whether they are also affected by these stimuli in a way that matches the emotion of the producer of the cues [17][18][19][20][21].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6,",
+          "offset_start": 111,
+          "offset_end": 114
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7]",
+          "offset_start": 114,
+          "offset_end": 116
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 132,
+          "offset_end": 135
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[9,",
+          "offset_start": 162,
+          "offset_end": 165
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10]",
+          "offset_start": 165,
+          "offset_end": 168
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11,",
+          "offset_start": 277,
+          "offset_end": 281
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12]",
+          "offset_start": 281,
+          "offset_end": 284
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6,",
+          "offset_start": 303,
+          "offset_end": 306
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "13,",
+          "offset_start": 306,
+          "offset_end": 309
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "14]",
+          "offset_start": 309,
+          "offset_end": 312
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[15,",
+          "offset_start": 461,
+          "offset_end": 465
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16]",
+          "offset_start": 465,
+          "offset_end": 468
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "[17]",
+          "offset_start": 752,
+          "offset_end": 756
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "[18]",
+          "offset_start": 756,
+          "offset_end": 760
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19]",
+          "offset_start": 760,
+          "offset_end": 764
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20]",
+          "offset_start": 764,
+          "offset_end": 768
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21]",
+          "offset_start": 768,
+          "offset_end": 772
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_f6c6645a",
+      "text": "Non-human animals are able to perceive the emotional state of conspecifics and even heterospecifics (including humans) by using one sensory modality or a combination of sensory modalities [22][23][24]. Additionally, state-matching of emotions between producers and receivers has been shown in some species [20,25,26]. For example, exposure to odour or vocal cues from a stressed individual in cattle (Bos taurus) and pigs (Sus scrofa) or witnessing a family member being involved in an agonistic interaction in geese (Anser anser) can affect the behaviour of the subject by increasing fearfulness and modifying physiology (cortisol level and heart rate; [25][26][27] [26][27][28][29]. Horses (Equus caballus) show a left gaze bias and increased heart rate when facing photos of angry human faces compared to happy human faces [30]. In rodents, exposure to negative ultrasonic calls causes anxiety-related behaviours, while exposure to positive sounds triggers approach behaviours [31,32]. Further evidence is required to understand the mechanism through which emotions affect conspecifics [33].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22]",
+          "offset_start": 188,
+          "offset_end": 192
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 192,
+          "offset_end": 196
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 196,
+          "offset_end": 200
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20,",
+          "offset_start": 306,
+          "offset_end": 310
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "25,",
+          "offset_start": 310,
+          "offset_end": 313
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26]",
+          "offset_start": 313,
+          "offset_end": 316
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 654,
+          "offset_end": 658
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 658,
+          "offset_end": 662
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 662,
+          "offset_end": 666
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 658,
+          "offset_end": 662
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 662,
+          "offset_end": 666
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 675,
+          "offset_end": 679
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 679,
+          "offset_end": 683
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "[30]",
+          "offset_start": 826,
+          "offset_end": 830
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31,",
+          "offset_start": 980,
+          "offset_end": 984
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32]",
+          "offset_start": 984,
+          "offset_end": 987
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 1089,
+          "offset_end": 1093
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_ed493da1",
+      "text": "Goats (Capra hircus) are highly social and are an excellent model to investigate the mechanisms underlying the social dimension of emotions. Goat contact calls encode important information about the arousal and valence of the emotional state of the caller, along with information on caller's individuality, sex and age [6,30]. Accordingly, it is likely that the expression of emotions in goat contact calls can be detected by other members of the group in a similar way to other types of information [33][34][35]. In addition, goats are sensitive to human facial expressions and show a preference for happy compared with angry faces [36]. The aims of this study were to investigate whether goats can discriminate conspecific calls conveying positive and negative emotional information and to assess the potential impact of the emotional valence conveyed by the calls on the behavioural and physiological responses of receivers. In particular, to achieve our aims, we used a habituation-dishabituation-rehabituation playback design [37], in which conspecific contact calls recorded during situations triggering emotions of positive or negative valence were played back to the goats in the habituation phase, before changing the valence in the dishabituation phase. We expected to find an increased level of attention (looking towards the source of the sound for longer) when the dishabituation stimulus was played, if perceived as different from the calls used in the habituation phase. In addition, to verify that the response pattern in the dishabituation phase was not due to a random change of attention, the playback ended with the same variant of calls used during the habituation phase. In this control condition, we expected shorter duration of looking towards the source of the sound compared to the dishabituation phase, because the calls would have been played already during habituation.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6,",
+          "offset_start": 319,
+          "offset_end": 322
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30]",
+          "offset_start": 322,
+          "offset_end": 325
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 500,
+          "offset_end": 504
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "[34]",
+          "offset_start": 504,
+          "offset_end": 508
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "[35]",
+          "offset_start": 508,
+          "offset_end": 512
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36]",
+          "offset_start": 633,
+          "offset_end": 637
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "[37]",
+          "offset_start": 1031,
+          "offset_end": 1035
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_d01c5515",
+      "text": "We assessed the effect of the perception of emotionallinked calls at a physiological level by recording heart rate (HR) and heart-rate variability (HRV) during the playback experiments. HR is controlled by activation of the sympathetic (increase in HR) and vagal (decrease in HR) systems and therefore is considered an indicator of emotional arousal [7,38]. By contrast, HRV is mainly under the vagal regulation and thus indicates when only the vagal branch of the autonomic nervous system is activated [39,40]. Because low HRV is associated, in humans, with depression and post-traumatic stress disorder, it has been proposed as a potential indicator of emotional valence in other species [39][40][41][42][43]. Overall, physiological parameters can provide strong evidence in addition to behavioural data when investigating the arousal and valence of emotions [7,44,45]. We predicted that HR would decrease during the habituation phase and increase when the dishabituation stimulus was played regardless of the valence of calls, while the opposite would occur for HRV. We hypothesized that HRV, because it negatively correlates with HR, would increase over time during the habituation phase. Furthermore, in the dishabituation phase, we expected an increase in HR and therefore predicted reduced HRV regardless of call valence upon hearing the first call. We also expected an increase in HRV over the two subsequent calls, as for the habituation phase.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 350,
+          "offset_end": 353
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "38]",
+          "offset_start": 353,
+          "offset_end": 356
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "[39,",
+          "offset_start": 503,
+          "offset_end": 507
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "40]",
+          "offset_start": 507,
+          "offset_end": 510
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "[39]",
+          "offset_start": 690,
+          "offset_end": 694
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "[40]",
+          "offset_start": 694,
+          "offset_end": 698
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "[41]",
+          "offset_start": 698,
+          "offset_end": 702
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "[42]",
+          "offset_start": 702,
+          "offset_end": 706
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "[43]",
+          "offset_start": 706,
+          "offset_end": 710
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 861,
+          "offset_end": 864
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "44,",
+          "offset_start": 864,
+          "offset_end": 867
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "45]",
+          "offset_start": 867,
+          "offset_end": 870
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_97761028",
+      "text": "In this study, we considered several critical issues often not controlled in related research: 1) the emotional state of both the caller and the receiver were assessed, and 2) only contact calls were used, so that the reaction of the receiver would be purely dependent on the encoded emotions rather than the type of vocalisations [46].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "[46]",
+          "offset_start": 331,
+          "offset_end": 335
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_626dcf6d",
+      "text": "During the habituation phase (calls H1-H9), goats reduced the occurrence of looking towards the speaker (Generalised Linear Mixed-Effect Model: χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_e7dbfb7d",
+      "text": "(1) = 30.01, p < 0.0001; Fig. 1), indicating that they habituated to the call type, regardless of call valence (GLMM; valence: χ 2 (1) = 0.13, p = 0.71; interaction between call number and valence: χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_2828a3c7",
+      "text": "(1) = 0.26, p = 0.60). There was a tendency for goats to further reduce the occurrence of looking between the last call of habituation (H9) and the 1st call of dishabituation (D10; GLMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_11fafd7f",
+      "text": "(1) = 3.76, p = 0.052), regardless of the valence of the calls (GLMM; valence: χ 2 (1) = 0.18, p = 0.66; interaction between call number and valence: χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_829d0ca1",
+      "text": "(1) = 1.63, p = 0.20). When the last call of habituation (H9) and the 2nd call of dishabituation (D11) were compared, we did not find any significant effect of call number, valence or their interaction (p ≥ 0.18) . During the dishabituation phase, subjects increased the occurrence of looking between the 1st (D10) and the 2nd call (D11; GLMM; χ 2 (1) = 5.58, p = 0.018), regardless of the valence of the calls (GLMM; valence: χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_17c5dc4d",
+      "text": "(1) = 0.004, p = 0.94; interaction between call number and valence: χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_12a674a3",
+      "text": "(1) = 0.88, p = 0.34). Call number, valence or their interaction (p ≥ 0.53) were not significant when the 2nd (D11) and 3rd (D12) calls were compared. Finally, the occurrence of looking decreased between the 2nd call of dishabituation (D11) and the rehabituation call (R13; G LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_79ad86c2",
+      "text": "(1) = 8.12, p = 0.004). Additionally, they looked more at the call (D11 or R13) that was negative (frustration and isolation calls combined; mean ± SD = 0.41 ± 0.14) compared to the positive call (0.21 ± 0.11; G LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_1c09669e",
+      "text": "(1) = 8.12, p = 0.004). The interaction between call number and valence was not significant (D11 vs R13; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_8a5ea7f2",
+      "text": "(1) = 0.00, p = 1.00). Call number, valence or their interaction on the occurrence of looking between the 1st dishabituation call (D10) and the rehabituation call (R13; p ≥ 0.40) were not significant. When the 3rd call of dishabituation (D12) and the rehabituation call (R13) were analysed, we found that goats looked more at the call (D12 or R13) that was negative (mean ± SD = 0.29 ± 0.13) compared to the positive call (0.17 ± 0.10;GLMM; χ 2 (1) = 5.38, p = 0.020). However, call number (χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_8793157a",
+      "text": "(1) = 1.68, p = 0.19) and the interaction between call number (D12, R13) and valence (χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_cb2bb10e",
+      "text": "(1) = 0.20, p = 0.65) were not significant. In summary, when the valence changed from the last call of habituation to the first call of dishabituation, goats tended to decrease the occurrence of looking. This behaviour then increased to reach a similar value as at the end of the habituation when the second call of the dishabituation was played back. This suggests an ability to detect a change in call valence, indicated by a drop in the occurrence of looking suggesting a freezing response.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Occurrence of looking towards the speaker"
+    },
+    {
+      "id": "p_2bd1b687",
+      "text": "HR decreased during habituation (calls H1-H9; LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_bf859b9b",
+      "text": "(1) = 26.24, p < 0.001; Fig. 2), but did not change during the dishabituation or rehabituation phases. Neither the valence of the calls played during the habituation phase (LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_722c5b33",
+      "text": "(1) = 2.50, p = 0.11) nor the interaction between call number (H1-H9) and valence (LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_c41ccddb",
+      "text": "(1) = 0.31, p = 0.57) had an effect on HR. When the last habituations call (H9) and the dishabituation calls (D10, D11, and D12) were analysed, HR was not affected by call number, valence or their interaction (p ≥ 0.97). When the dishabituation calls (D10 vs D11 and 11 vs 12) were considered, HR was not affected by call number, valence or their interaction (p ≥ 0.09). Finally, when the calls of dishabituation (D10, D11, and D12) and the rehabituation call (R13) were considered, HR was not affected by call number, valence or their interaction (p ≥ 0.23).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_8df9248e",
+      "text": "There was a possible interaction effect between valence and call number for heart-rate variability during habituation (calls H1-H9; LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_5862f5e2",
+      "text": "(1) = 3.75, p = 0.052; mean ± SD positive valence = 57.16 ± 1.87 ms vs negative valence = 53.55 ± 2.39 ms; Fig. 3). However, post-hoc Tukey tests investigating the valence effect on each habituation call did not reveal any statistical differences in HRV between positive and negative calls (p > 0.74). The comparison between the last call of habituation (H9) and the 1st call of dishabituation (D10) revealed that HRV was higher for the call (H9 or D10) that was positive (mean ± SD = 59.59 ± 4.95 ms) compared to the negative call (48.53 ± 6.1 ms; LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_067f1718",
+      "text": "(1) = 4.37, p = 0.036), regardless of call number (LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_2f1cef70",
+      "text": "(1) = 0.03, p = 0.86; interaction between call number and valence LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_7696c462",
+      "text": "(1) = 1.58, p = 0.20). The comparison between the 1st (D10) and 2nd (D11), and between the 2nd (D11) and 3rd (D12) calls of dishabituation did not reveal any significant effect of call number, valence or their interaction (p ≥ 0.61). Finally, the 3rd call (D12) of dishabituation was compared to the rehabituation call (R13) and an interaction effect was found between call number and valence (LMM; χ 2",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_4ca299e5",
+      "text": "(1) = 4.36, p = 0.036). Posthoc analyses revealed a tendency for the HRV to be lower for negative rehabituation calls (R13; mean ± SD = 51.76 ± 7.33 ms) than for positive rehabituation calls (70.12 ± 3.52 ms; Tukey HSD; z = 2.45, p = 0.064). There was also a tendency for the HRV to be higher when the rehabituation call was positive (R13; mean ± SD = 70.12 ± 3.52 ms) than when the 3rd dishabituation call was positive (D12; 51.83 ± 7.20 ms; z = 2.44, p = 0.067). All the other comparisons included in the post-hoc analyses were not significant (p ≥ 0.17). In summary, HR decreased during habituation and did not change in the dishabituation and rehabituation phases. Heart-rate variability tended to be higher when positive calls were played compared to negative ones in the habituation and rehabituation phases.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiology: heart rate (HR) and heart rate variability (HRV)"
+    },
+    {
+      "id": "p_baa9ea8c",
+      "text": "The ability of goats to discriminate the emotional valence conveyed by conspecific calls and the effect of these calls on their physiology were investigated using a habituation-dishabituation-rehabituation paradigm. We provide evidence which suggests that goats are probably able to discriminate between conspecific calls associated with opposing emotional valences. Behavioural and physiological responses suggest that the discrimination occurred with a short delay and on the second call of dishabituation. Our study suggests that vocalisations are Fig. 3 Heart-rate variability (RMSSD) in response to the playbacks. Mean +/-SE RMSSD during the habituation phase (H1-H9), dishabituation phase (D10-D12) and rehabituation phase (R13). The black line (PNP) represents the sequence positive (habituation)negative (dishabituation)positive (rehabituation) calls and the grey line (NPN) represents the sequence negative (habituation)positive (dishabituation)negative (rehabituation) calls.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_328c6345",
+      "text": "The habituation phase revealed an interaction effect between the valence of the call broadcasted and the call number (H1-H9). The comparison between the last call of habituation (H9) and the 1st call of dishabituation (D10) revealed an effect of valence. An interaction effect between call number and valence was found when the 3rd call of dishabituation (D12) was compared with the rehabituation call (R13). *** p < 0.001; ** p < 0.01; * p = 0.052; NS = not significant a potentially powerful channel for expressing emotions that can be perceived by conspecifics. It therefore paves the way for the investigation of the evolutionary importance of emotional perception in non-human animals [19,25,26].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19,",
+          "offset_start": 690,
+          "offset_end": 694
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "25,",
+          "offset_start": 694,
+          "offset_end": 697
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26]",
+          "offset_start": 697,
+          "offset_end": 700
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_7ff2a11b",
+      "text": "As expected, during the habituation phase, goats gradually reduced the duration of looking towards the sound source, and heart rate also decreased, suggesting that habituation to the valence of the stimuli occurred. Later, the occurrence of looking increased immediately after the second call of dishabituation, and decreased during rehabituation, suggesting that goats perceived the change in call valence. Since all calls played back were of the same call type, this suggests the ability of goats to perceive the calls as different based solely on valence information [47][48][49]. The calls played during the dishabituation phase differed in valence compared to those played in the habituation phase, but were not different in amplitude (loudness), because the stimuli had been rescaled to the same maximum amplitude or onset. The delay in the behavioural response, in comparison with the faster physiological reaction, could be explained by the way in which acoustic stimuli are processed. Stimuli that are loud and have abrupt onsets are more efficient at inducing responses [50]. These stimuli induce visible changes within a short period of time (10 ms) at behavioural (e.g. stopping ongoing activity, moving the body towards the source of the noise) and physiological levels (increase in heart rate and blood pressure), similarly to those that we would expect to occur when, for example, a first call of habituation is played [50,51]. This strong reaction is caused by direct circuits connecting the auditory nerve to posterior parts of the brain (i.e. nucleus pontis caudalis of the reticular formation; [50]). In our experiment, by contrast, the calls played during the dishabituation phase differed from those played in the habituation phase only by their context of production. The absence of variation in the heart rate could be due to the fact that the stimuli used had a relatively similar arousal level and, in addition, the call used in each sequence belonged to the same subject. We suggest that the subtle and slower behavioural response could be due to the regulation of the emotional changes in the listener. The regulation of emotional states is controlled by cholinergic and dopaminergic systems [51,52] and potentially by the amygdala receiving projections from the thalamus, directly connected with the cochlear root neurons [53]. We interpret the short time delay (2 calls over 40 s) in goat responses to the dishabituation calls as resulting from the time needed to process the emotional change conveyed in the call [51][52][53]. Indeed, the response observed during the first call of dishabituation (low looking duration) might be explained by a \"freezing\" response, where goats were gathering more information on the valence of the calls before reacting to it [54]. In the rehabituation phase, the occurrence of looking increased when negative calls were played compared with positive calls. In evolutionary terms, it is important to attend to negative signals with life-threatening consequences, and the responses of the goats are in line with this expectation [2,48,55,56].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "[47]",
+          "offset_start": 570,
+          "offset_end": 574
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 574,
+          "offset_end": 578
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "[49]",
+          "offset_start": 578,
+          "offset_end": 582
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "[50]",
+          "offset_start": 1080,
+          "offset_end": 1084
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "[50,",
+          "offset_start": 1434,
+          "offset_end": 1438
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "51]",
+          "offset_start": 1438,
+          "offset_end": 1441
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "[50]",
+          "offset_start": 1613,
+          "offset_end": 1617
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "[51,",
+          "offset_start": 2219,
+          "offset_end": 2223
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "52]",
+          "offset_start": 2223,
+          "offset_end": 2226
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "[53]",
+          "offset_start": 2350,
+          "offset_end": 2354
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "[51]",
+          "offset_start": 2543,
+          "offset_end": 2547
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "[52]",
+          "offset_start": 2547,
+          "offset_end": 2551
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "[53]",
+          "offset_start": 2551,
+          "offset_end": 2555
+        },
+        {
+          "type": "bibr",
+          "target": "#b53",
+          "text": "[54]",
+          "offset_start": 2789,
+          "offset_end": 2793
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2,",
+          "offset_start": 3091,
+          "offset_end": 3094
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "48,",
+          "offset_start": 3094,
+          "offset_end": 3097
+        },
+        {
+          "type": "bibr",
+          "target": "#b54",
+          "text": "55,",
+          "offset_start": 3097,
+          "offset_end": 3100
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "56]",
+          "offset_start": 3100,
+          "offset_end": 3103
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_9783d40d",
+      "text": "During the habitation phase, there was a tendency for heart-rate variability to be higher when positive calls were played back compared to negative ones. In addition, heartrate variability was higher in the rehabituation phase when the calls were positive. Several studies proposed that heart-rate variability is a reliable indicator of emotional valence in non-human animals [42,43,57,58] and humans [59,60]. However, we suggest that this has to be further investigated, especially when the situations inducing positive and negative emotional states are characterised by different levels of arousal [7,61,62]. In the present study, positive calls induced higher heart-rate variability of goats, indicating greater involvement of the parasympathetic over the sympathetic system during the habituation phase [39]. Thus, we suggest that goats were experiencing relatively low levels of arousal throughout the dishabituation and rehabituation phases. The HR was low throughout the phases of the playback and vagal activation was high in response to positively-valenced calls because HRV increased upon hearing positive calls.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "[42,",
+          "offset_start": 376,
+          "offset_end": 380
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "43,",
+          "offset_start": 380,
+          "offset_end": 383
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "57,",
+          "offset_start": 383,
+          "offset_end": 386
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "58]",
+          "offset_start": 386,
+          "offset_end": 389
+        },
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "[59,",
+          "offset_start": 401,
+          "offset_end": 405
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "60]",
+          "offset_start": 405,
+          "offset_end": 408
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 600,
+          "offset_end": 603
+        },
+        {
+          "type": "bibr",
+          "target": "#b60",
+          "text": "61,",
+          "offset_start": 603,
+          "offset_end": 606
+        },
+        {
+          "type": "bibr",
+          "target": "#b61",
+          "text": "62]",
+          "offset_start": 606,
+          "offset_end": 609
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "[39]",
+          "offset_start": 807,
+          "offset_end": 811
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_a16a0823",
+      "text": "Heart rate gradually decreased during the habituation phase and did not increase when the valence of the call changed, both in the dishabituation and rehabituation phases. Heart rate is usually affected by the type of signal presented and the physiological state of the animal [63]. In domestic ungulates, this parameter increases mainly when hearing sudden noises, during novel object presentation and when unpredictable events are presented [64]. Goats experienced a stable level of HR during dishabituation and rehabituation phases, even when the call valence changed. Nevertheless, heart-rate variability, suggests that goats discriminated the subtle information about valence conveyed by the call structure.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b62",
+          "text": "[63]",
+          "offset_start": 277,
+          "offset_end": 281
+        },
+        {
+          "type": "bibr",
+          "target": "#b63",
+          "text": "[64]",
+          "offset_start": 443,
+          "offset_end": 447
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_751a3491",
+      "text": "To summarise, our combined behavioural and physiological measures provide evidence that non-human animals can discriminate subtle changes within call types as a result of the emotional valence experienced by the producers. Perceiving the emotional state of another individual through its vocalisations and being affected by those vocalisations have a strong adaptive value considering the dynamics of social organisations where, for example, group size and composition changes over time. Many social animals live under environmental conditions where individuals are not always in visual contact with one another during the day or night [65,66], and therefore, could acquire an evolutionary advantage through the discrimination of the emotional content of conspecifics' calls [67]. Furthermore, expressing emotions using vocalisations and being able to detect and share the emotional state of a conspecific may facilitate motor coordination among the individuals in a group and strengthen social bonds and group cohesion [21,22,[68][69][70].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "[65,",
+          "offset_start": 636,
+          "offset_end": 640
+        },
+        {
+          "type": "bibr",
+          "target": "#b65",
+          "text": "66]",
+          "offset_start": 640,
+          "offset_end": 643
+        },
+        {
+          "type": "bibr",
+          "target": "#b66",
+          "text": "[67]",
+          "offset_start": 775,
+          "offset_end": 779
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21,",
+          "offset_start": 1020,
+          "offset_end": 1024
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "22,",
+          "offset_start": 1024,
+          "offset_end": 1027
+        },
+        {
+          "type": "bibr",
+          "target": "#b67",
+          "text": "[68]",
+          "offset_start": 1027,
+          "offset_end": 1031
+        },
+        {
+          "type": "bibr",
+          "target": "#b68",
+          "text": "[69]",
+          "offset_start": 1031,
+          "offset_end": 1035
+        },
+        {
+          "type": "bibr",
+          "target": "#b69",
+          "text": "[70]",
+          "offset_start": 1035,
+          "offset_end": 1039
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_085a429d",
+      "text": "Although a substantial amount of research has been done to investigate emotion expression in non-human animals and to reveal their importance for survival at the individual level, the investigation of emotion perception in group living animals is sparse [21]. Here we provide evidence for the ability of non-human animals to discriminate emotions conveyed in calls emitted by conspecifics. We also provide evidence for the impact of emotionally-valenced calls on the behaviour (occurrence of looking) and physiological responses (HRV) of goats. When the behavioural and physiological parameters are combined, our results suggest that non-human animals are not only attentive, but might also be sensitive to the emotional states of other individuals.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21]",
+          "offset_start": 254,
+          "offset_end": 258
+        }
+      ],
+      "head_section": "Conclusion"
+    },
+    {
+      "id": "p_f9e34f2c",
+      "text": "The study was carried out at Buttercups Sanctuary for Goats (http://www.buttercups.org.uk) in Kent, UK. At the sanctuary, goats are released into a large field during the day and are confined indoors either in individual or shared pens (average size = 3.5 m 2 ) at night. Goats have ad libitum access to hay, grass, and water and are also fed with a commercial concentrate according to their health condition and age. In total, 24 adult goats (12 females and 12 castrated males) of different breeds and ages (Table 1) were tested from May to September 2015, at Buttercups Sanctuary for Goats in Kent (UK). An experimental arena (7 m × 5 m) was set up and placed in one of the fields where the goats are released during the day. The arena consisted of a rectangular area composed of a start pen connected by a gate to a central arena made with a commercial opaque agricultural metal fence (Fig. 4). A loudspeaker was placed outside the perimeter of the arena, on the opposite side to the main gate. The speaker was not visible to the goats and was concealed with camouflage netting.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Subjects and experimental apparatus"
+    },
+    {
+      "id": "p_afbb2c91",
+      "text": "The vocalisations used in this study were obtained from a previous study [7] conducted at the same location. The calls selected belonged to goats that did not share a pen with the subjects during the night, or to goats that were no longer at the sanctuary at the time of testing. Calls were recorded at distances of 3-5 m from the focal animal using a Sennheiser MKH-70 directional microphone (frequency response 50-20,000 Hz; max SPL 124 dB at 1 kHz) connected to a Marantz PMD-660 digital recorder (sampling rate: 44.1 kHz with amplitude resolution of 16 bits in WAV format). Three different contexts inducing emotions were considered: 1) food anticipation (positive, high arousal), in which the goats, tested in pairs in two adjacent pens, learned to anticipate a food reward after three days of training and were recorded on the fourth day when the experimenter approached the tested goats with a bucket of food; 2) food frustration (negative, high arousal), in which only one of the goats in a pair received food from the experimenter, and the other one was recorded while its pair mate was eating; 3) isolation (negative, low arousal), in which the tested goats were recorded while isolated in a pen alone for 5 min away from the other goats but within their usual daytime range, after 3 days of habituation to this situation. The changes in the behaviour and physiology of the subjects in these three contexts were examined. The arousal and the valence of each recording context were determined using physiological and behavioural indicators of emotions (used to validate of the emotional arousal and valence; [7]. Food anticipation and food frustration induced higher arousal compared to isolation. Food anticipation and food frustration were also associated with lower heart-rate variability, higher respiration rate, more movements, more calls, more time spent with ears pointing forwards and less time with ears on the side. In the food anticipation condition, goats had their ears oriented backwards less often and spent more time with their tails up compared to the food frustration and isolation conditions [7]. The detailed vocal parameter analysis identified six acoustic parameters affected by the arousal. F0 contour over time and energy quartile increased with arousal, whereas the first formant decreased. F0 variation within the call was influenced by valence and decreased from negative to positive valence. The acoustic structure of the calls is described in more detail in Briefer et al. [7].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 73,
+          "offset_end": 76
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 1617,
+          "offset_end": 1620
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 2121,
+          "offset_end": 2124
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 2512,
+          "offset_end": 2515
+        }
+      ],
+      "head_section": "Sound recordings"
+    },
+    {
+      "id": "p_66ecf42f",
+      "text": "The habituation-dishabituation-rehabituation paradigm (modified from Charlton et al., [37,48,49]) was used to investigate whether goats are able to perceive conspecific vocal expression of emotional valence. The paradigm is based on the repeated presentation of a stimulus, for example a positive call produced while a goat was experiencing a given emotional valence, to a subject (habituation), followed by the presentation of a different stimulus [dishabituation; in our case, calls produced while a goat was experiencing a situation with emotional valence opposite to the situation used during the habituation phase (e.g. negative)]. The response (behavioural and/or physiological) of the subject should indicate whether the element that distinguishes the two stimuli (in our case, change in valence) is conspicuous enough to be detected. A reduction in the response of the subject (habituation) after a repeated presentation of the stimulus, followed by an increment in the response when a new stimulus is presented (dishabituation) would indicate that the two stimuli are perceived as different [48,49,71]. After the dishabituation, the stimulus used in the habituation is presented again (rehabituation), in order to ensure that the response occurring during the dishabituation is robust and not a random consequence of a renewal of attention [48,49]. Twenty four sessions (six goats in total, playback sequences played FEFR = 5, FRFE = 7, FEIS = 8, ISFE = 4) were excluded from the final analysis because: 1) subjects did not react to the first habituation call, i.e. individuals did not look towards the source of the playback during the first call of habituation, and/or 2) subjects failed to habituate, defined as sessions where the time spent looking towards the speaker during the last playback of the habituation phase was more than two times longer than the first playback of the habituation phase [37].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "[37,",
+          "offset_start": 86,
+          "offset_end": 90
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "48,",
+          "offset_start": 90,
+          "offset_end": 93
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "49]",
+          "offset_start": 93,
+          "offset_end": 96
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48,",
+          "offset_start": 1100,
+          "offset_end": 1104
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "49,",
+          "offset_start": 1104,
+          "offset_end": 1107
+        },
+        {
+          "type": "bibr",
+          "target": "#b70",
+          "text": "71]",
+          "offset_start": 1107,
+          "offset_end": 1110
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48,",
+          "offset_start": 1349,
+          "offset_end": 1353
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "49]",
+          "offset_start": 1353,
+          "offset_end": 1356
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "[37]",
+          "offset_start": 1912,
+          "offset_end": 1916
+        }
+      ],
+      "head_section": "Playback experiments and exclusion criteria"
+    },
+    {
+      "id": "p_d1313f68",
+      "text": "Each playback sequence consisted of 13 calls, separated by a time interval of 20 s. Only good quality calls with low background noise were selected to prepare the playback sequences as follows: three calls per individual with a signal-to-noise ratio > 10 dB were selected from eight individuals in the food anticipation context, from six individuals in the food frustration context and from five individuals in the isolation context (i.e. 57 calls in total) within the original pool of 180 calls (i.e. 40 calls in food anticipation; 80 calls in food frustration and 60 calls in isolation; [7]. In order to test if the valence of the calls was perceived regardless of context (two contexts of negative valence; frustration and isolation) and order (i.e. which valence was used for the habituation or dishabituation phase), the sequences included the following combinations of valence and context: six sequences included food anticipation (habituation)food frustration (dishabituation)food anticipation (rehabituation) calls, (hereafter, \"FEFR\"); six sequences included food frustration (habituation)food anticipation (dishabituation)food frustration (rehabituation) calls, (hereafter, \"FRFE\"); five sequences included food anticipation (habituation) -isolation (dishabituation)food anticipation (rehabituation) calls, (hereafter, \"FEIS\"); and five sequences included isolation (habituation)food anticipation (dishabituation) -isolation (rehabituation) calls, (hereafter, \"ISFE\").",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 589,
+          "offset_end": 592
+        }
+      ],
+      "head_section": "Playback sequence and procedure"
+    },
+    {
+      "id": "p_5b001c7a",
+      "text": "Calls within the sequence were emitted by the same individual, but were produced in two different emotional contexts. The first nine calls (three different calls produced in a given contextfood anticipation, food frustration or isolation -repeated three times each and combined in random order) constituted the habituation phase (H); the following three calls (three different calls produced in a context of opposite valence compared to the habituation calls, and combined in a random order) constituted the dishabituation phase (D); and the final call (a single call randomly selected from the habituation phase) constituted the rehabituation phase (R).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Playback sequence and procedure"
+    },
+    {
+      "id": "p_bad01115",
+      "text": "Each vocalisation was broadcasted from a Mackie Thump TH-12A loudspeaker (LOUD Technologies Inc., Woodinville, WA; frequency response: 57 Hz -20 kHz ± 3 dB) connected to an active box to boost the sound (Active Box DI-100 Fame) and to an audio player (Technika MP111), at an approximately natural amplitude (88.99 ± 0.93 dB) measured at 1 m using an ASL-8851 sound level meter. The original duration of the calls was maintained, in order not to remove any information contained in their structure (feeding = 0.71 ± 0.02 s; frustration = 0.70 ± 0.03 s and isolation = 0.71 ± 0.02 s). The peak amplitude of each call had been equalised during the preparation of the sequences. The presentation order of the playback sequences was balanced within each group of 12 subjects (tested in the same day), so that half of the subjects experienced first the Positive -Negative -Positive (PNP) sequence and the opposite Negative -Positive -Negative (NPN) sequence in the following session. The other half of the group experienced NPN first and PNP in the following session. The sex of the goat that produced the calls used in the playback sequence was counterbalanced within and between subjects (half the males and half the females were tested with same sex playbacks and the other half with opposite sex playback). Overall, each subject was tested on two different days, with one session per day, and a three-day interval between sessions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Playback sequence and procedure"
+    },
+    {
+      "id": "p_e9190907",
+      "text": "Before the experiment started, goats were released twice (i.e. one for each consecutive day) for 5 min inside the arena to familiarise with the experimental setup. During the test phase, individuals were gently brought to the start pen, where a familiar experimenter placed the heart rate monitor BioHarness belt around the goats' thorax. When a clear electrocardiogram (ECG) was obtained, the main gate that provided access to the central arena was opened. After 30 s, the first playback call was played and the session continued until the last call was played.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Playback sequence and procedure"
+    },
+    {
+      "id": "p_1e933e54",
+      "text": "The duration of looking towards the speaker was measured and defined as the time from when the subject directed the head towards the playback location (start) until when the head was turned away and the animal stopped looking (end), within the 20 s following each call. If the subjects were already looking towards the speaker when one of the calls of a sequence was broadcasted, then this behaviour was considered to begin at the onset of the playback [48]. When the goat looked away and then looked back to the speaker within the 20 s following each call, the time was scored again. The total duration of looking towards the sound source was calculated for each subject and for each of the 13 calls. All trials were video recorded using a digital video camera placed at the entrance of the arena (Sony HDR-CX190E). The videos were analysed frame by frame using QuickTime player (Apple Inc.). A second observer, blind to the experimental hypothesis, scored 30% of the sessions to test the reliability of the parameters measured by the two observers. Inter-observer agreement for the behaviour scored was high (Spearman rank correlation; r s = 0.990, p < 0.001).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 453,
+          "offset_end": 457
+        }
+      ],
+      "head_section": "Behavioural and physiological data collection and analyses"
+    },
+    {
+      "id": "p_158ec94c",
+      "text": "The physiological parameters were recorded using a non-invasive Bluetooth device (EC38 Type 3, BioHarness Physiology Monitoring System, Zephyr Technology Corporation, Annapolis, MD, USA) fixed to a belt placed around the goat's chest. A small patch of hair (7 cm X 15 cm) was clipped before the experiment in order to obtain a clearer ECG trace. This procedure took place a week before the testing to avoid any confounding effects of being manipulated. The continuous ECG trace was transmitted in real time to a laptop (ASUS S200E) and registered using the software AcqKnowledge v.4.4 (BIO-PAC System Inc.). During the playbacks, we entered visible markers in the ECG trace at the beginning of each call to be able to link the physiological data to the specific calls and phases of the experiments. The time of occurrence of each heart beat identified on the ECG trace was extracted during the 20 s following each call. HR and HRV (measured as root mean square of successive inter-beat interval differences, RMSSD) were further calculated from the extracted heart beats on the longest selection possible within 20 s.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Behavioural and physiological data collection and analyses"
+    },
+    {
+      "id": "p_7810944a",
+      "text": "Analyses were conducted using Linear and Generalised Mixed-Effects Models (lmer function, lme4 library; Pinheiro 2000) in R v.3.2.2 [72,73]. First, the occurrence of looking towards the speaker, HR and RMSSD were compared over the nine calls played during the habituation phase (H1-H9) to determine whether goats habituated to the sounds throughout this phase (indicated by a significant decrease in occurrence of looking and in HR throughout the phase). Subsequently, responses to the last habituation call (H9) were compared to those of the first dishabituation call (D10). Responses were also compared to dishabituation calls D10 vs D11, and D11 vs D12, to investigate the response pattern within the dishabituation phase. Finally, responses to the dishabituation calls (D10, D11, and D12) were compared to those of the rehabituation call (R13). The model selection and the variable considered were call number (1 to 13; or a combination of these for further post-hoc tests) and call valence (positive or negative), as well as their interaction as fixed effects. The duration of the measurement period (9.34 ± 0.17 s) was also included as a control factor in the model carried out on RMSSD, because it could potentially affect this value. The factor \"Session\" [1 and 2] nested within the identity of the goats (\"ID\") nested within \"Group\" [1 and 2] was included as a random factor, crossed with the identity and the sex of the goat producing the playback calls. Non-significant interactions between call number and valence were removed from the models [74]. The statistical significance of the factors was assessed by comparing the models with and without the factor included using a likelihood-ratio test. When an interaction effect was found, further post-hoc comparisons were performed using a Tukey HSD test.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "[72,",
+          "offset_start": 132,
+          "offset_end": 136
+        },
+        {
+          "type": "bibr",
+          "target": "#b72",
+          "text": "73]",
+          "offset_start": 136,
+          "offset_end": 139
+        },
+        {
+          "type": "bibr",
+          "target": "#b73",
+          "text": "[74]",
+          "offset_start": 1555,
+          "offset_end": 1559
+        }
+      ],
+      "head_section": "Data analysis"
+    },
+    {
+      "id": "p_eb059b84",
+      "text": "Q-Q plots and scatterplots of the residuals of the model were checked visually for normal distribution and homoscedasticity. In order to meet the model assumptions, HR was log-transformed. HR (log-transformed) and RMSSD were input into LMMs fit with Gaussian family distribution and identity link function. The occurrence of looking towards the speaker did not meet the assumptions despite log-transformation. It was thus transformed to binary data (looked at the speaker = 1; did not look = 0) and input into a GLMM fit with binomial family distribution and logit link function.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Data analysis"
+    },
+    {
+      "id": "p_aa6b73a7",
+      "text": "We are grateful to Ednei dos Santos, Katherine Herborn, Christian Nawroth, Monica Padilla de la Torre, Stuart Semple, Caroline Spence, and two anonymous reviewers for their helpful comments on the manuscript. We thank the staff members and the volunteers at Buttercups Sanctuary for Goats (www.buttercups.org.uk) for their excellent help and for providing free access to the animals.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Acknowledgements"
+    },
+    {
+      "id": "p_72c7333e",
+      "text": "All data generated or analysed during the study are included in this submitted article and its supplementary information file.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Availability of data and materials"
+    },
+    {
+      "id": "p_bb7dd4e3",
+      "text": "Authors' contributions LB, EFB, LF and AGM conceived/designed the study; EFB collected the recordings; LB conducted experiments; LB and EFB analysed the data; LB, EFB, LF and AGM wrote the manuscript. All authors gave final approval for publication.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_d8426c95",
+      "text": "During this study, Livio Favaro was supported by the University of Torino through a System S.p.A. research grant for bioacoustics, and Elodie F Briefer by a Swiss National Science Foundation fellowship (PZ00P3_148200).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Funding"
+    },
+    {
+      "id": "p_4dc6b4be",
+      "text": "Animal care and all experimental procedures were conducted in accordance with the Association for the Study of Animal Behaviour guidelines [75]. The study was approved by the Animal Welfare and Ethical Review Board of Queen Mary University of London (001/2016AWERBqmul). The tests were non-invasive and none of the goats displayed any sign of stress during the experiment.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b74",
+          "text": "[75]",
+          "offset_start": 139,
+          "offset_end": 143
+        }
+      ],
+      "head_section": "Ethics approval and consent to participate"
+    },
+    {
+      "id": "p_0b58327b",
+      "text": "Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Consent for publication"
+    },
+    {
+      "id": "p_0d375c78",
+      "text": "The authors declare that they have no competing interests.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Competing interests"
+    },
+    {
+      "id": "p_49b19f1c",
+      "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Publisher's Note"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Fig. 1",
+      "type": "figure",
+      "desc": "Fig. 1 Occurrence of looking in response to the playbacks. The mean +/-SE occurrence of looking towards the loudspeaker is indicated in light grey for Positive (H1-H9)-Negative (D10-D12)-Positive (R13) call sequences in dark grey for the Negative (H1-H9)-Positive (D10-D12)-Negative (R13) call sequences. *** p < 0.001; ** p < 0.01; * p < 0.05",
+      "note": "",
+      "coords": [
+        {
+          "x": 3.0,
+          "y": 127.28,
+          "width": 94.85,
+          "height": 340.76
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "Fig. 2",
+      "type": "figure",
+      "desc": "Fig. 2 Heart rate during the playbacks. Mean +/-SE heart rate (HR) during the habituation phase (H1-H9), dishabituation phase (D10-D12) and rehabituation phase (R13). During the habituation phase, HR decreased and did not vary significantly throughout dishabituation and rehabituation. *** p < 0.001; NS = not significant",
+      "note": "",
+      "coords": [
+        {
+          "x": 4.0,
+          "y": 127.28,
+          "width": 94.85,
+          "height": 340.76
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "4",
+      "head": "Fig. 4",
+      "type": "figure",
+      "desc": "Fig. 4 Experimental enclosure. The experimental apparatus (7 m × 5 m) consisted of a start pen connected by a door to a central arena. The loudspeaker was placed at the far end of the arena (outside the perimeter) and was covered with hunting net and natural vegetation. The experimenter remained inside the start pen during the tests, out of view, behind a PVC garden screening fence",
+      "note": "",
+      "coords": [
+        {
+          "x": 7.0,
+          "y": 155.68,
+          "width": 492.95,
+          "height": 283.87
+        }
+      ]
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1",
+      "type": "table",
+      "desc": "Goats tested and experimental design. PNP indicates a Positive (habituation) -Negative (dishabituation) -Positive (rehabituation) sequence; NPN indicates a Negative (habituation) -Positive (dishabituation) -Negative (rehabituation) sequence. FEFR indicates sequences built with FEeding anticipation and feeding FRustration calls; FRFE indicates sequences built with feeding FRustration and FEeding anticipation calls; FEIS indicates sequences built with FEeding anticipation and ISolation calls and ISFE indicates sequences built with ISolation and FEeding anticipation calls",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "D",
+            "Sex",
+            "Age Group Session Playback Sex Sequence"
+          ],
+          [
+            "1",
+            "Male",
+            "8",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "2",
+            "Male",
+            "NA",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "3",
+            "Male",
+            "7",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "4",
+            "Female 9",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "5",
+            "Female 9",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "6",
+            "Female 4",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "7",
+            "Male",
+            "12",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "8",
+            "Male",
+            "4",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "9",
+            "Male",
+            "9",
+            "1",
+            "1",
+            "Female",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "10 Female 5",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "11 Female NA",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "12 Female 8",
+            "1",
+            "1",
+            "Male",
+            "PNP (FEIS)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "13 Male",
+            "7",
+            "2",
+            "1",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "14 Male",
+            "9",
+            "2",
+            "1",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEIS)"
+          ],
+          [
+            "15 Male",
+            "10",
+            "2",
+            "1",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "16 Female 3",
+            "2",
+            "1",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "17 Female 3",
+            "2",
+            "1",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEFR)"
+          ],
+          [
+            "18 Female 11",
+            "2",
+            "1",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "19 Male",
+            "NA",
+            "2",
+            "1",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEFR)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 39,
+          "column_count": 3,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "1",
+      "head": "Table 1",
+      "type": "table",
+      "desc": "Goats tested and experimental design. PNP indicates a",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Positive (habituation) -Negative (dishabituation) -Positive"
+          ],
+          [
+            "(rehabituation) sequence; NPN indicates a Negative (habituation) -"
+          ],
+          [
+            "Positive (dishabituation) -Negative (rehabituation) sequence. FEFR"
+          ],
+          [
+            "indicates sequences built with FEeding anticipation and feeding"
+          ],
+          [
+            "FRustration calls; FRFE indicates sequences built with feeding"
+          ],
+          [
+            "FRustration and FEeding anticipation calls; FEIS indicates sequences"
+          ],
+          [
+            "built with FEeding anticipation and ISolation calls and ISFE indicates"
+          ],
+          [
+            "sequences built with ISolation and FEeding anticipation calls"
+          ],
+          [
+            "(Continued)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "D",
+            "Sex",
+            "Age Group Session Playback Sex Sequence"
+          ],
+          [
+            "20 Male",
+            "4",
+            "2",
+            "1",
+            "Female",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEIS)"
+          ],
+          [
+            "21 Male",
+            "13",
+            "2",
+            "1",
+            "Female",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Female",
+            "PNP (FEFR)"
+          ],
+          [
+            "22 Female NA",
+            "2",
+            "1",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEIS)"
+          ],
+          [
+            "23 Female 5",
+            "2",
+            "1",
+            "Male",
+            "NPN (FRFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEFR)"
+          ],
+          [
+            "24 Female 12",
+            "2",
+            "1",
+            "Male",
+            "NPN (ISFE)"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "2",
+            "Male",
+            "PNP (FEIS)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 20,
+          "column_count": 1,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "The evolutionary origins of mood and its disorders",
+      "authors": [
+        "D Nettle",
+        "M Bateson"
+      ],
+      "journal": "Curr Biol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "22",
+      "page_start": "712",
+      "page_end": "721"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "What good are positive emotions",
+      "authors": "B Fredrickson",
+      "journal": "Rev Gen Psychol",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "2",
+      "page_start": "300",
+      "page_end": "319"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Animal emotion: descriptive and prescriptive definitions and their implications for a comparative perspective",
+      "authors": [
+        "E Paul",
+        "M Mendl"
+      ],
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "205",
+      "page_start": "202",
+      "page_end": "209"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Negative emotional contagion and cognitive bias in common ravens (Corvus corax)",
+      "authors": [
+        "Jec Adriaense",
+        "J Martin",
+        "M Schiestl",
+        "C Lamm",
+        "T Bugnyar"
+      ],
+      "journal": "PNAS",
+      "publication_date": "2019",
+      "year": 2019,
+      "doi": "10.1073/pnas.1817066116",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1817066116",
+        "https://doi.org/10.1073/pnas.1817066116"
+      ]
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "A framework for studying emotions across species",
+      "authors": [
+        "D Anderson",
+        "R Adolphs"
+      ],
+      "journal": "Cell",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "157",
+      "page_start": "187",
+      "page_end": "200"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Vocal expression of emotions in mammals: mechanisms of production and evidence",
+      "authors": "E Briefer",
+      "journal": "J Zool",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "288",
+      "page_start": "1",
+      "page_end": "20"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Emotions in goats: mapping physiological, behavioural and vocal profiles",
+      "authors": [
+        "E Briefer",
+        "F Tettamanti",
+        "A Mcelligott"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "99",
+      "page_start": "131",
+      "page_end": "143"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Behavioural and physiological expression of arousal during decision-making in laying hens",
+      "authors": [
+        "A Davies",
+        "A Radford",
+        "C Nicol"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "123",
+      "page_start": "93",
+      "page_end": "99"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "The use of judgement bias to assess welfare in far livestock",
+      "authors": [
+        "L Baciadonna",
+        "A Mcelligott"
+      ],
+      "journal": "Animal Welfare",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "24",
+      "page_start": "81",
+      "page_end": "91"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Making Decisions under Ambiguity: Judgment Bias Tasks for Assessing Emotional State in Animals",
+      "authors": [
+        "Sanne Roelofs",
+        "Hetty Boleij",
+        "Rebecca Nordquist",
+        "Franz Josef Van Der Staay"
+      ],
+      "journal": "Frontiers in Behavioral Neuroscience",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "10"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "EquiFACS: the equine facial action coding system",
+      "authors": [
+        "J Wathan",
+        "A Burrows",
+        "B Waller",
+        "K Mccomb"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "10",
+      "page_start": "1",
+      "page_end": "35"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Are eyes a mirror of the soul? What eye wrinkles reveal about a horse's emotional state",
+      "authors": [
+        "S Hintze",
+        "S Smith",
+        "A Patt",
+        "I Bachmann",
+        "H Würbel"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "11",
+      "pages": "164017"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Communication of adult rats by ultrasonic vocalization: biological, sociobiological, and neuroscience approaches",
+      "authors": "S Brudzynski",
+      "journal": "ILAR J",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "50",
+      "page_start": "43",
+      "page_end": "50"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Segregation of information about emotional arousal and valence in horse whinnies",
+      "authors": [
+        "E Briefer",
+        "A-L Maigrot",
+        "R Mandel",
+        "S Freymond",
+        "I Bachmann",
+        "E Hillmann"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "4",
+      "pages": "9989"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Meaning and emotion in animal vocalizations",
+      "authors": [
+        "R Seyfarth",
+        "D Cheney"
+      ],
+      "journal": "Ann N Y Acad Sci",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "1000",
+      "page_start": "32",
+      "page_end": "55"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Valence of facial cues influences sheep learning in a visual discrimination task",
+      "authors": [
+        "L Bellegarde",
+        "H Erhard",
+        "A Weiss",
+        "A Boissy",
+        "M Haskell"
+      ],
+      "journal": "Front Vet Sci",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "4",
+      "pages": "188"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Perception of emotional valence in horse whinnies",
+      "authors": [
+        "E Briefer",
+        "R Mandel",
+        "A Maigrot",
+        "S Freymond",
+        "I Bachmann",
+        "E Hillmann"
+      ],
+      "journal": "Front Zool",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "14",
+      "pages": "8"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Measuring empathic responses in animals",
+      "authors": [
+        "J Edgar",
+        "C Nicol",
+        "Cca Clark",
+        "E Paul"
+      ],
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "138",
+      "page_start": "182",
+      "page_end": "193"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Mammalian empathy: behavioural manifestations and neural basis",
+      "authors": [
+        "Fbm De Waal",
+        "S Preston"
+      ],
+      "journal": "Nat Rev Neurosci",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "18",
+      "page_start": "498",
+      "page_end": "509"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Putting the altruism back into altruism: the evolution of empathy",
+      "authors": "Fbm De Waal",
+      "journal": "Annu Rev Psychol",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "59",
+      "page_start": "279",
+      "page_end": "300"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Looking on the bright side of livestock emotions-the potential of their transmission to promote positive welfare",
+      "authors": [
+        "L Baciadonna",
+        "S Duepjan",
+        "E Briefer",
+        "M Padilla De La Torre",
+        "C Nawroth"
+      ],
+      "journal": "Front Vet Sci",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "5",
+      "pages": "218"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Social dimension of emotions and its implication for animal welfare",
+      "authors": "M Spinka",
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "138",
+      "page_start": "170",
+      "page_end": "181"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Dogs recognize dog and human emotions",
+      "authors": [
+        "N Albuquerque",
+        "K Guo",
+        "A Wilkinson",
+        "C Savalli",
+        "E Otta",
+        "D Mills"
+      ],
+      "journal": "Biol Lett",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "12"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Dog-directed speech: why do we use it and do dogs pay attention to it?",
+      "authors": [
+        "T Ben-Aderet",
+        "M Gallego-Abenza",
+        "D Reby",
+        "N Mathevon"
+      ],
+      "journal": "Proc R Soc B",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "284"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Empathy: its ultimate and proximate bases",
+      "authors": [
+        "S Preston",
+        "Fbm De Waal"
+      ],
+      "journal": "Behav Brain Sci",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "25",
+      "page_start": "1",
+      "page_end": "20"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Toward a cross-species understanding of empathy",
+      "authors": [
+        "J Panksepp",
+        "J Panksepp"
+      ],
+      "journal": "Trends Neurosci",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "36",
+      "page_start": "489",
+      "page_end": "496"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Presence of cues from stressed conspecifics increases reactivity to aversive events in cattle: evidence for the existence of alarm substances in urine",
+      "authors": [
+        "A Boissy",
+        "C Terlouw",
+        "Le Neindre",
+        "P"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "63",
+      "page_start": "489",
+      "page_end": "495"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Differential vocal responses to physical and mental stressors in domestic pigs (Sus scrofa)",
+      "authors": [
+        "S Dupjan",
+        "P Schon",
+        "B Puppe",
+        "A Tuchscherer",
+        "G Manteuffel"
+      ],
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "114",
+      "page_start": "105",
+      "page_end": "115"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Heart rate modulation in bystanding geese watching social and non-social events",
+      "authors": [
+        "Caf Wascher",
+        "Ibr Scheiber",
+        "K Kotrschal"
+      ],
+      "journal": "Proc R Soc B",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "275",
+      "page_start": "1653",
+      "page_end": "1659"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Functionally relevant responses to human facial expressions of emotion in the domestic horse (Equus caballus)",
+      "authors": [
+        "A Smith",
+        "L Proops",
+        "K Grounds",
+        "J Wathan",
+        "K Mccomb"
+      ],
+      "journal": "Biol Lett",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "12"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Empathy is moderated by genetic background in mice",
+      "authors": [
+        "Q Chen",
+        "J Panksepp",
+        "G Lahvis"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "4",
+      "page_start": "1",
+      "page_end": "14"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Social transmission of fear in rats: the role of 22-kHz ultrasonic distress vocalization",
+      "authors": [
+        "E Kim",
+        "E Kim",
+        "E Covey",
+        "J Kim"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "5"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Vocal contagion of emotions in non-human animals",
+      "authors": "E Briefer",
+      "journal": "Proc R Soc B",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "285"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Indicators of age, body size and sex in goat kid calls revealed using the source-filter theory",
+      "authors": [
+        "E Briefer",
+        "A Mcelligott"
+      ],
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "133",
+      "page_start": "175",
+      "page_end": "185"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Mutual mother-offspring vocal recognition in an ungulate hider species (Capra hircus)",
+      "authors": [
+        "E Briefer",
+        "A Mcelligott"
+      ],
+      "journal": "Anim Cogn",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "14",
+      "page_start": "585",
+      "page_end": "598"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Goats prefer positive human emotional facial expressions",
+      "authors": [
+        "C Nawroth",
+        "N Albuquerque",
+        "C Savalli",
+        "M-S Single",
+        "A Mcelligott"
+      ],
+      "journal": "R Soc Open Sci",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "5",
+      "pages": "180491"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Female perception of size-related formant shifts in red deer, Cervus elaphus",
+      "authors": [
+        "B Charlton",
+        "D Reby",
+        "K Mccomb"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "74",
+      "page_start": "707",
+      "page_end": "714"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Assessment of positive emotions in animals to improve their welfare",
+      "authors": [
+        "A Boissy",
+        "G Manteuffel",
+        "M Jensen",
+        "R Moe",
+        "B Spruijt",
+        "L Keeling",
+        "C Winckler",
+        "B Forkman",
+        "I Dimitrov",
+        "J Langbein"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "92",
+      "page_start": "375",
+      "page_end": "397"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Heart rate variability as a measure of autonomic regulation of cardiac activity for assessing stress and welfare in farm animals -a review",
+      "authors": [
+        "E Von Borell",
+        "J Langbein",
+        "G Després",
+        "S Hansen",
+        "C Leterrier",
+        "J Marchant-Forde",
+        "R Marchant-Forde",
+        "M Minero",
+        "E Mohr",
+        "A Prunier"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "92",
+      "page_start": "293",
+      "page_end": "316"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Neurovisceral integration in cardiac and emotional regulation",
+      "authors": [
+        "J Thayer",
+        "G Siegle"
+      ],
+      "journal": "IEEE Eng Med Biol",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "21",
+      "page_start": "24",
+      "page_end": "29"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Inducing positive emotions: Behavioural and cardiac responses to human and brushing in ewes selected for high vs low social reactivity",
+      "authors": [
+        "P Tamioso",
+        "Maiolino Molento",
+        "C Boivin",
+        "X Chandèze",
+        "H Andanson",
+        "S Delval",
+        "É Hazard",
+        "D Da Silva",
+        "G Taconeli",
+        "C Boissy",
+        "A"
+      ],
+      "journal": "Appl Anim Behav Sci",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "208",
+      "page_start": "56",
+      "page_end": "65"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Do lambs perceive regular human stroking as pleasant? Behavior and heart rate variability analyses",
+      "authors": [
+        "M Coulon",
+        "R Nowak",
+        "J Peyrat",
+        "H Chandèze",
+        "A Boissy",
+        "X Boivin"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "10",
+      "pages": "118617"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Assessing positive emotional states in dogs using heart rate and heart rate variability",
+      "authors": [
+        "M Zupan",
+        "J Buskas",
+        "J Altimiras",
+        "L Keeling"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "155",
+      "page_start": "102",
+      "page_end": "111"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Lateralized behavior and cardiac activity of dogs in response to human emotional vocalizations",
+      "authors": [
+        "M Siniscalchi",
+        "S Ingeo",
+        "S Fornelli",
+        "A Quaranta"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "8",
+      "pages": "77"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "An integrative and functional framework for the study of animal emotion and mood",
+      "authors": [
+        "M Mendl",
+        "Ohp Burman",
+        "E Paul"
+      ],
+      "journal": "Proc R Soc B",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "277",
+      "page_start": "2895",
+      "page_end": "2904"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Call type signals caller goal: a new take on ultimate and proximate influences in vocal production",
+      "authors": [
+        "I Schamberg",
+        "R Wittig",
+        "C Crockford"
+      ],
+      "journal": "Biol Rev",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "93",
+      "page_start": "2071",
+      "page_end": "2082"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Vocal recognition of individuals and kin in free-ranging rhesus monkeys",
+      "authors": [
+        "D Rendall",
+        "P Rodman",
+        "R Emond"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "51",
+      "page_start": "1007",
+      "page_end": "1015"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Perception of size-related formant information in male koalas (Phascolarctos cinereus)",
+      "authors": [
+        "B Charlton",
+        "Wah Ellis",
+        "R Larkin",
+        "W Fitch"
+      ],
+      "journal": "Anim Cogn",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "15",
+      "page_start": "999",
+      "page_end": "1006"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Perception of male caller identity in koalas (Phascolarctos cinereus): acoustic analysis and playback experiments",
+      "authors": [
+        "B Charlton",
+        "Wah Ellis",
+        "A Mckinnon",
+        "J Brumm",
+        "K Nilsson",
+        "W Fitch"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "6",
+      "page_start": "1",
+      "page_end": "8"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "The neurobiology of startle",
+      "authors": "M Koch",
+      "journal": "Prog Neurobiol",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "59",
+      "page_start": "107",
+      "page_end": "128"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Vocalizations as tools for influencing the affect and behavior of others",
+      "authors": [
+        "D Rendall",
+        "M Owren"
+      ],
+      "journal": "Handb Mamm Vocalization",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "19",
+      "page_start": "177",
+      "page_end": "185"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Ultrasonic calls of rats as indicator variables of negative or positive states: acetylcholine-dopamine interaction and acoustic coding",
+      "authors": "S Brudzynski",
+      "journal": "Behav Brain Res",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "182",
+      "page_start": "261",
+      "page_end": "273"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "Topographic organization of neurons in the acoustic thalamus that project to the amygdala",
+      "authors": [
+        "J Ledoux",
+        "C Farb",
+        "D Ruggiero"
+      ],
+      "journal": "J Neurosci",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "10",
+      "page_start": "1043",
+      "page_end": "1054"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "title": "Freeze, flight, fight, fright, faint: Adaptationist perspectives on the acute stress response spectrum",
+      "authors": "H Bracha",
+      "journal": "CNS Spectr",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "9",
+      "page_start": "679",
+      "page_end": "685"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "title": "The information content of giant panda, Ailuropoda melanoleuca, bleats: acoustic cues to sex, age and size",
+      "authors": [
+        "B Charlton",
+        "Z Zhihe",
+        "R Snyder"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "78",
+      "page_start": "893",
+      "page_end": "898"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "Unexpected rewards induce dopaminedependent positive emotion-like state changes in bumblebees",
+      "authors": [
+        "C Perry",
+        "L Baciadonna",
+        "L Chittka"
+      ],
+      "journal": "Science",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "353",
+      "page_start": "1529",
+      "page_end": "1537"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "Autonomic reactions indicating positive affect during acoustic reward learning in domestic pigs",
+      "authors": [
+        "M Zebunke",
+        "J Langbein",
+        "G Manteuffel",
+        "B Puppe"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "81",
+      "page_start": "481",
+      "page_end": "489"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Behavioural and physiological assessment of positive and negative emotion in sheep",
+      "authors": [
+        "N Reefmann",
+        "B Wechsler",
+        "L Gygax"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "78",
+      "page_start": "651",
+      "page_end": "659"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "Is heart rate variability (HRV) an adequate tool for evaluating human emotions?a focus on the use of the international affective picture system (IAPS)",
+      "authors": [
+        "K-H Choi",
+        "J Kim",
+        "O Kwon",
+        "M Kim",
+        "Y Ryu",
+        "J-E Park"
+      ],
+      "journal": "Psychiatry Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "251",
+      "page_start": "192",
+      "page_end": "196"
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "Heart rate variability as a potential indicator of positive valence system disturbance: a proof of concept investigation",
+      "authors": [
+        "J Gruber",
+        "D Mennin",
+        "A Fields",
+        "A Purcell",
+        "G Murray"
+      ],
+      "journal": "Int J Psychophysiol",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "98",
+      "page_start": "240",
+      "page_end": "248"
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "Prefrontal cortex activity, sympathovagal reaction and behaviour distinguish between situations of feed reward and frustration in dwarf goats",
+      "authors": [
+        "L Gygax",
+        "N Reefmann",
+        "M Wolf",
+        "J Langbein"
+      ],
+      "journal": "Behav Brain Res",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "239",
+      "page_start": "104",
+      "page_end": "114"
+    },
+    {
+      "id": "b62",
+      "target": "b61",
+      "title": "How good is this food? A study on dogs' emotional responses to a potentially pleasant event using infrared thermography",
+      "authors": [
+        "T Travain",
+        "E Colombo",
+        "L Grandi",
+        "Eul Heinzl",
+        "A Pelosi",
+        "E Prato-Previde",
+        "P Valsecchi"
+      ],
+      "journal": "Physiol Behav",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "159",
+      "page_start": "80",
+      "page_end": "87"
+    },
+    {
+      "id": "b63",
+      "target": "b62",
+      "title": "Influence of various types of species-specific acoustic signals on the heart rate of mammals",
+      "authors": "V Movchan",
+      "journal": "Neurosci Behav Physiol",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "26",
+      "page_start": "305",
+      "page_end": "310"
+    },
+    {
+      "id": "b64",
+      "target": "b63",
+      "title": "On the way to assess emotions in animals: do lambs (Ovis aries) evaluate an event through its suddenness, novelty, or unpredictability?",
+      "authors": [
+        "L Désiré",
+        "I Veissier",
+        "G Després",
+        "A Boissy"
+      ],
+      "journal": "J Comp Psychol",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "118",
+      "page_start": "363",
+      "page_end": "374"
+    },
+    {
+      "id": "b65",
+      "target": "b64",
+      "title": "Some aspects of social behaviour in a population of geral goats (Capra hircus L)",
+      "authors": "C Shank",
+      "journal": "Z Tierpsychol",
+      "publication_date": "1972",
+      "year": 1972,
+      "volume": "30",
+      "page_start": "488",
+      "page_end": "528"
+    },
+    {
+      "id": "b66",
+      "target": "b65",
+      "title": "Consistent social structure and optimal clique size revealed by social network analysis of feral goats, Capra hircus",
+      "authors": [
+        "C Stanley",
+        "Rim Dunbar"
+      ],
+      "journal": "Anim Behav",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "85",
+      "page_start": "771",
+      "page_end": "779"
+    },
+    {
+      "id": "b67",
+      "target": "b66",
+      "title": "Cross-modal recognition of familiar conspecifics in goats",
+      "authors": [
+        "B Pitcher",
+        "E Briefer",
+        "L Baciadonna",
+        "A Mcelligott"
+      ],
+      "journal": "R Soc Open Sci",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "4",
+      "pages": "160346"
+    },
+    {
+      "id": "b68",
+      "target": "b67",
+      "title": "Dynamics of social coordination: the synchronization of internal states in close relationships",
+      "authors": [
+        "R Vallacher",
+        "A Nowak",
+        "M Zochowski"
+      ],
+      "journal": "Interact Stud",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "6",
+      "page_start": "35",
+      "page_end": "52"
+    },
+    {
+      "id": "b69",
+      "target": "b68",
+      "title": "The evolutionary significance of affect in groups: communication and group bonding",
+      "authors": [
+        "J Spoor",
+        "J Kelly"
+      ],
+      "journal": "Gr Process Intergr Relations",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "7",
+      "page_start": "398",
+      "page_end": "412"
+    },
+    {
+      "id": "b70",
+      "target": "b69",
+      "title": "The chameleon effect as social glue: evidence for the evolutionary significance of nonconscious mimicry",
+      "authors": [
+        "J Lakin",
+        "V Jefferis",
+        "C Cheng",
+        "T Chartrand"
+      ],
+      "journal": "J Nonverbal Behav",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "27",
+      "page_start": "145",
+      "page_end": "162"
+    },
+    {
+      "id": "b71",
+      "target": "b70",
+      "title": "Speech perception in infants",
+      "authors": [
+        "D Eimas",
+        "R Siqueland",
+        "P Jusczyk",
+        "J Vigorito"
+      ],
+      "journal": "Science",
+      "publication_date": "1971",
+      "year": 1971,
+      "volume": "171",
+      "page_start": "303",
+      "page_end": "306"
+    },
+    {
+      "id": "b72",
+      "target": "b71",
+      "title": "Mixed-effects models in S and",
+      "authors": [
+        "Sjc Pinheiro",
+        "S-Plus S Newyork"
+      ],
+      "editors": "Pinheiro JC",
+      "publisher": "Springer-Verlag",
+      "publication_date": "2000",
+      "year": 2000
+    },
+    {
+      "id": "b73",
+      "target": "b72",
+      "title": "R Development Core Team. R foundation for statistical computing",
+      "publication_date": "2013",
+      "year": 2013
+    },
+    {
+      "id": "b74",
+      "target": "b73",
+      "title": "The mistreatment of covariate interaction terms in linear model analyses of behavioural and evolutionary ecology studies",
+      "authors": "L Engqvist",
+      "journal": "Anim Behav",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "70",
+      "page_start": "967",
+      "page_end": "971"
+    },
+    {
+      "id": "b75",
+      "target": "b74",
+      "title": "Association for the Study of Animal Behaviour. Guidelines for the treatment of animals in behavioural research and teaching",
+      "journal": "Anim Behav",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "147"
+    }
+  ]
+}

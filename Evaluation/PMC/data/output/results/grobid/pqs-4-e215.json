@@ -1,0 +1,1503 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Becoming Trauma Informed: Validating a Tool to Assess Health Professional’s Knowledge, Attitude, and Practice",
+    "authors": [
+      "Simmy King",
+      "Kuan-Lung Daniel Chen",
+      "Binny Chokshi"
+    ],
+    "doi": "10.1097/pq9.0000000000000215",
+    "hash": "B69787A1A82DFD1CB87F70AC4410A515",
+    "publication_date": "2019-09-09",
+    "publication_year": 2019,
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "journal": "Pediatric Quality & Safety",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Introduction: To effectively address the negative health effects of early childhood trauma and adversity, healthcare professionals and healthcare institutions must understand the impact of adverse childhood experiences and trauma on health. This study aimed to validate a tool to assess knowledge, attitude, and practice of trauma-informed care among interdisciplinary pediatric healthcare staff. Methods: A 36-item survey tool, \"Knowledge, Attitudes, and Practices of Trauma-Informed Practice,\" was adopted and modified with permission from the author. We administered the survey electronically to 2,659 staff at a pediatric healthcare institution. To assess the tool's reliability and validity, internal consistency reliability testing, content validity, and construct validity assessments were conducted. Results: A total of 592 surveys were collected, representing a 22.3% response rate. Confirmatory factor analysis revealed that 21 items provided the strongest internal consistency reliability for the overall tool and each factor. The overall Cronbach's alpha for the 21-item tool was 0.86, with 0.84 for the knowledge factor, 0.74 for the attitude factor, and 0.78 for the practice factor. The goodness of fit based on this analysis was good to adequate, with a 0.077 root mean square error of approximation. Conclusions: Healthcare professionals and organizations are in a unique position to improve the health and well-being of their patients by implementing a trauma-informed approach to minimize the impact of adverse childhood experiences and trauma. This validated tool will allow organizations to identify gaps in knowledge, attitude, and practice among staff to subsequently begin developing pointed strategies to achieve a culture of trauma-informed practice.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_e45995c3",
+      "text": "In the United States, two-thirds of individuals have been exposed to ≥1 traumatic event in their childhood. These exposures to trauma can place children at risk for emotional, physical, and functional impairment. 1 Although there are many definitions of trauma, the most commonly referred to definition is from the Substance Abuse and Mental Health Services Administration. They define trauma as \"an event, series of events, or set of circumstances experienced by an individual as physically or emotionally harmful or life-threatening with lasting adverse effects on the individuals functioning and mental, physical, social, emotional, or spiritual well being.\" 2 Although this definition provides context for healthcare professionals, it is important to note that trauma is a subjective experience; how an individual responds to trauma may evolve and change over time and well into adulthood. 3 The seminal study conducted by Felitti et al 4 underscores the impact of 10 specific childhood traumas, now commonly known as \"adverse childhood experiences\" (ACEs), by demonstrating how exposure to ACEs can lead to risky health behaviors and poor health outcomes in a dose-dependent manner. These findings, together with current research regarding the negative impact of childhood experiences on the future health and functioning of pediatric patients, serve as a call to action for healthcare professionals to incorporate trauma-informed care (TIC) into their routine clinical practice. [4][5][6][7] TIC is an approach to healthcare that is rooted in the realization of the widespread incidence of trauma, recognition of the signs and symptoms of trauma, response to trauma in a full and integrated manner, and resisting retraumatization by organizations and healthcare professionals. 2 Furthermore, TIC includes adherence to the following key principles: (1) safety, (2) trustworthiness, (3) peer support, (4) collaboration, (5) empowerment and choice, and (6) cultural, historical, and sex issues. 2,8 TIC has historically been used among health professionals in social work, mental health, child services, and the juvenile justice program to inform their work, but it has not been routinely practiced by pediatric healthcare professionals. 1,8 Now with increasing evidence that TIC can lead to improved patient care outcomes, healthcare institutions are recognizing the importance of clinician competency in TIC. 9,10 In 2014, the AAP's (American Academy of Pediatrics) \"Trauma Toolbox for Primary Care\" highlighted the role of a trauma-informed approach in addressing childhood adversity and trauma in the pediatric primary care setting. 11 Subsequent literature has highlighted the need for pediatric healthcare organizations to advance TIC 12 by educating healthcare professionals and developing competency in TIC. 13 Regional data from the 2016 National Child Health Survey showed that 47% of the children in our region have had ≥1 ACE. 14 These data underscored the need for a coordinated approach to address trauma in the pediatric patients we care for at Children's National Health System. As a first step, we assessed the learning needs of our target audience, a crucial first step in developing a learning curriculum. 15 Specifically, we wanted to measure knowledge, attitude, and practice (KAP) as they related to TIC to inform our educational intervention. The KAP method is a reliable and valid method to enhance KAP around a specific theme, establish baseline data, and suggest learner-centric intervention strategies. 16 For larger organizations, the best method of conducting a formal learning needs gap analysis is to use a valid and reliable survey tool. 15 Therefore, we searched for a validated tool for our needs assessment.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "1",
+          "offset_start": 213,
+          "offset_end": 214
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2",
+          "offset_start": 662,
+          "offset_end": 663
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3",
+          "offset_start": 894,
+          "offset_end": 895
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4",
+          "offset_start": 941,
+          "offset_end": 942
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 1485,
+          "offset_end": 1488
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 1488,
+          "offset_end": 1491
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6]",
+          "offset_start": 1491,
+          "offset_end": 1494
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 1494,
+          "offset_end": 1497
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2",
+          "offset_start": 1783,
+          "offset_end": 1784
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2,",
+          "offset_start": 1998,
+          "offset_end": 2000
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8",
+          "offset_start": 2000,
+          "offset_end": 2001
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "1,",
+          "offset_start": 2241,
+          "offset_end": 2243
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8",
+          "offset_start": 2243,
+          "offset_end": 2244
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "9,",
+          "offset_start": 2414,
+          "offset_end": 2416
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10",
+          "offset_start": 2416,
+          "offset_end": 2418
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11",
+          "offset_start": 2640,
+          "offset_end": 2642
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12",
+          "offset_start": 2744,
+          "offset_end": 2746
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "13",
+          "offset_start": 2819,
+          "offset_end": 2821
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "14",
+          "offset_start": 2942,
+          "offset_end": 2944
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "15",
+          "offset_start": 3228,
+          "offset_end": 3230
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16",
+          "offset_start": 3533,
+          "offset_end": 3535
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "15",
+          "offset_start": 3673,
+          "offset_end": 3675
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_4d1a9306",
+      "text": "From our literature review, we found one study that measured nursing knowledge and experience related to TIC, but it was a qualitative study. 17 Another study by Bruce et al 18 surveyed providers working at a trauma center regarding TIC; however, this survey included questions related to posttraumatic stress, and these questions were not aligned with the intent of our work. Baker et al 19 was the only article that developed and validated a tool to measure TIC, the ARTIC (Attitudes Related to Trauma-Informed Care Scale). In this study, psychometric analysis established strong internal consistency and test-retest reliability for 45-item form with 7 subscales and a 35-item composite and 10-item short form. Although this tool was intended for use across disciplines, participants in the original study worked in education and human service settings.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17",
+          "offset_start": 142,
+          "offset_end": 144
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "18",
+          "offset_start": 174,
+          "offset_end": 176
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19",
+          "offset_start": 389,
+          "offset_end": 391
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_22ebdb1a",
+      "text": "Additionally, survey items were geared to measure the extent to which an individual or system is trauma-informed, with a lack of focus on understanding the important link between traumatic exposures and health outcomes. Missing from the available literature was a validated tool that measured KAP related to TIC among healthcare professionals within a healthcare setting. As such, this study aimed to validate a tool to assess KAP of TIC among interdisciplinary pediatric healthcare staff.",
+      "coords": [],
+      "refs": [],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_692b1f23",
+      "text": "After a comprehensive literature review, we identified a survey tool that we could adapt for widespread use among healthcare professionals. The \"Knowledge, Attitudes, and Practices of Trauma-Informed Practice Survey\" is a 36-item unpublished and unvalidated tool developed by Abdoh et al. 20 Abdoh et al 20 designed the tool based on a literature review, then conducted face validity assessment with staff at their community center and pilot-tested the tool with 17 multidisciplinary staff members at that site. The community center provides housing to individuals with substance dependencies and concurrent physical and mental health issues. Its staff consist of various professional disciplines, including physicians, social workers, nurses, and mental health support staff. Among the 36 survey items, 29 questions measure knowledge, attitudes, and practice; 12 items related to knowledge, 11 related to attitudes, and 6 related to practices. Each item has a 5-point Likert scale response format with options from strongly disagree to strongly agree. The other 7 items of the survey capture demographic data, including the respondent's role, department, years of experience, age group, and previous experience with TIC. We adopted this survey for our learning needs assessment after discussion with, and permission from, the author.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "20",
+          "offset_start": 289,
+          "offset_end": 291
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "20",
+          "offset_start": 304,
+          "offset_end": 306
+        }
+      ],
+      "head_section": "Adopting Existing Survey Instrument"
+    },
+    {
+      "id": "p_34e57842",
+      "text": "To establish face validity, internal experts in the field of childhood adversity and trauma reviewed each item to assess the degree to which it would measure each of the 3 factors: KAP related to TIC. Internal expert qualifications included serving as faculty facilitators for continuing medical education on TIC institutionally, peer-reviewed publications related to mental health and trauma, employing TIC principles in their pediatric practice, coordinating federal and private funding on childhood trauma, and presenting at national conferences. We provided the following definitions of knowledge, attitudes, and practice to the internal experts as reference. Knowledge was defined as the degree to which staff members were aware of, informed about, or familiar with the applicability of TIC in the healthcare setting. Attitude was defined as how staff felt or thought about TIC, and practice was defined as how staff applied their knowledge and attitudes about TIC into their practice. We also asked these experts to review and assess whether the items on the tool should be included. Based on the review by the internal experts, only 1 item in the original tool, \"Trauma-informed practice (TIP) shares many similarities to harm reduction,\" was removed from the survey because our survey was being implemented in a pediatric healthcare institution whose staff is not well versed in harm reduction techniques. Additionally, the word \"client\" was replaced with \"patient\" to better align with the context of a large healthcare institution, versus a community setting. When determining content validity, institutional experts considered the item's (1) relevance to TIP in general, (2) relevance to its associated factor, (3) alignment with common wording used at the institution, and (4) clarity of wording.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Face and Content Validity"
+    },
+    {
+      "id": "p_8725df67",
+      "text": "Before data collection, the organizational Institutional Review Board reviewed and approved the study. We collected the initial data between November and December 2017. An online survey platform, SurveyMonkey® (San Mateo, Calif.), was used to administer the survey tool, and the initial request to participate was sent via hospital email, followed by 2 subsequent email reminders until the survey closing date.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Data Collection"
+    },
+    {
+      "id": "p_d97237c0",
+      "text": "The survey tool was adopted specifically for its ability to assess the 3 latent factors: knowledge, attitudes, and practices. Therefore, the priority for tool validation was to investigate whether the survey items are indeed manifest variables of the 3 factors.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Construct Validity: Confirmatory Factor Analysis"
+    },
+    {
+      "id": "p_84cd6f69",
+      "text": "Using confirmatory factor analysis (CFA) to assess the association between survey items and the 3 theorized latent factors, we assigned numeric values to each response for the analysis: Strongly disagree was assigned the value of 0, disagree a value of 1, neutral a value of 2, agree a value of 3, and strongly agree a value of 4. We assessed model fit based on factor loadings for individual survey items and goodness of fit tests commonly used in literature, [21][22][23] including chi-square test, the Bentler comparative fit index 24,25 (CFI), Tucker-Lewis index (TLI), and root mean square error of approximation (RMSEA). Akaike information criterion and Bayesian information criterion were also used to compare models. We tested survey items with a high residual for association with different factors based on modification indices. 26 Items sharing a standard covariance residual of ≥1.96 would prompt a review of the modification indices. If the item's modification index was >3.84, it would then prompt an attempt to assess whether the item fits better with a different factor. 27 We removed items if the model fit did not improve as a result of changing the associated factor. 26,27",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21]",
+          "offset_start": 461,
+          "offset_end": 465
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22]",
+          "offset_start": 465,
+          "offset_end": 469
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 469,
+          "offset_end": 473
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "24,",
+          "offset_start": 535,
+          "offset_end": 538
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "25",
+          "offset_start": 538,
+          "offset_end": 540
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26",
+          "offset_start": 839,
+          "offset_end": 841
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27",
+          "offset_start": 1087,
+          "offset_end": 1089
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26,",
+          "offset_start": 1187,
+          "offset_end": 1190
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27",
+          "offset_start": 1190,
+          "offset_end": 1192
+        }
+      ],
+      "head_section": "Construct Validity: Confirmatory Factor Analysis"
+    },
+    {
+      "id": "p_deabdded",
+      "text": "We assessed internal consistency by calculating Cronbach's alpha for each factor and the overall tool each time CFA produced an acceptable model. 28 Using a combination of CFA and Cronbach's alpha for survey tool validation is consistent with similar research in the field. 23,28",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28",
+          "offset_start": 146,
+          "offset_end": 148
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23,",
+          "offset_start": 274,
+          "offset_end": 277
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28",
+          "offset_start": 277,
+          "offset_end": 279
+        }
+      ],
+      "head_section": "Reliability: Internal Consistency"
+    },
+    {
+      "id": "p_6e0a4f92",
+      "text": "We distributed the survey to 2,659 staff members. A total of 592 survey responses were collected-representing a 22.3% response rate. Among the responses collected, 37 were removed for no response on scale items, and 4 were removed for repeat entries. We deleted entries with missing scale item data listwise. Among the remaining 511 respondents, 54.4% were nurses, and 19.2% were attending physicians. Age distribution among the respondents was mostly even. A quarter of respondents (24.1%) had <2 years of experience in their current role, and 41.7% had ≥10 years in their current role. Approximately onethird of the respondents received some TIP training before completing the survey (Table 1).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Survey Respondents: Descriptive Data"
+    },
+    {
+      "id": "p_e810e7c0",
+      "text": "We conducted CFA using Stata 15 software (StataCorp LLC, College Station, TX) to assess model fit and adjust the model to improve fit. The sample exceeds the commonly recommended minimum size of 300. 29 Data distribution for all items, except for one, meet multivariate normality. Therefore, we use maximum likelihood, which allows for mild departure for multivariate normality, as the estimation method for CFA. 21 As part of the model fitting process, we removed 7 items from the survey. The final 21-item model showed adequate overall model fit with a 0.077 RMSEA. 28 The chi-square statistics is 748.05 with a P value of <0.001. However, for sample sizes >500, it is common for the chi-square test to find statistical significance. 29 The CFI is 0.857, and the TLI is 0.839, each falls slightly below the 0.9 cutoff for \"good fit.\" [23][24][25] Altogether, the indices suggest an acceptable model. Internal consistency was good: Cronbach's alpha values were within acceptable range with values of ≥0.74 for each of the 3 factors. 30 Specifically, the values were 0.84 for knowledge (with an item-to-total correlation range of 0.42-0.59), 0.74 for attitude (0.37-0.66), and 0.78 for practice (0.30-0.59).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "29",
+          "offset_start": 200,
+          "offset_end": 202
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "21",
+          "offset_start": 413,
+          "offset_end": 415
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28",
+          "offset_start": 568,
+          "offset_end": 570
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "29",
+          "offset_start": 736,
+          "offset_end": 738
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 836,
+          "offset_end": 840
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 840,
+          "offset_end": 844
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 844,
+          "offset_end": 848
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30",
+          "offset_start": 1034,
+          "offset_end": 1036
+        }
+      ],
+      "head_section": "Factor Analysis"
+    },
+    {
+      "id": "p_73915d43",
+      "text": "The standardized interfactor correlation coefficients were 0.55 for knowledge-attitude (P < 0.001), 0.28 for knowledge-practice (P < 0.001), and 0.65 for attitude-practice (P < 0.001). The interfactor correlations suggest, by theory, some level of association among KAP factors for TIP. The medium to low value of the interfactor correlations also suggests that it is not redundant for the tool to include all 3 factors.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Factor Analysis"
+    },
+    {
+      "id": "p_ce6e77d4",
+      "text": "We reduced the total number of items from 28 to 21 in the final model (Table 2). In the final 21-item model, 7 items measure knowledge (5 items removed), 8 items measure attitude (2 items removed), and 6 items measure practice (0 items removed). The 7 removed items and any subset of the 7 do not form a fourth factor that would be theoretically meaningful.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Factor Analysis"
+    },
+    {
+      "id": "p_5cb6fe77",
+      "text": "This study aimed to establish the validity of the \"Knowledge, Attitude, and Practice Related to Trauma-Informed Practice\" tool. Our analysis indicated that the 21-item version could reliably assess KAP related to TIC among healthcare professionals in a pediatric institution. With increased awareness among healthcare professionals regarding the health impact of ACEs and trauma, healthcare organizations will need to effectively assess the learning needs of their staff to address gaps in KAP to implement a TIC approach that meets the needs of their patients.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_79448def",
+      "text": "At our institution, we used our survey results to develop and deliver an educational intervention for hospital staff. We partnered with the National Center on Trauma-Informed Care and Alternatives to Restraint and Seclusion, part of the Substance Abuse and Mental Health Services Administration, to provide 7 half-day learning sessions between January and March 2018. We have trained over 700 staff members and measured pre and post KAP using the validated KAP related to TIC tool. Our next steps include analyzing postintervention 20 and begin with 8 since the first 7 items are demographic questions. Eight items from the original 36-item survey were removed: 10, trauma can have lifelong effects that may span generations; 14, TIP requires providers to recognize, understand, and respond to the effects of trauma; 15, TIP aims to create safe environments that promote healing and recovery from trauma exposure; 16, TIP includes understanding the physical, psychological, and emotional safety of both the patient and the provider; 17, when using TIP, you must know specific details of a patient's history of trauma; 19, retraumatization can occur in both community and institutional settings; 24, TIP shares many similarities to harm reduction (removed after content validity review, before confirmatory factor analysis); and 29, I have all the resources I need to engage in TIP.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "20",
+          "offset_start": 532,
+          "offset_end": 534
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_bca33ffb",
+      "text": "ACE, adverse childhood experience; CD, coefficient of determination; SRMR, standardized root mean square residual; TIP, trauma-informed practice.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_137ab4e7",
+      "text": "data and performing additional tool analysis that we will share in a future article.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_ab8f2c94",
+      "text": "The first limitation of this work is that we adopted a preexisting tool that had not been previously assessed for validity and reliability. We based the initial item generation process on literature review findings, and we conducted the pilot test with a small sample-without assessment for construct validity. Recognition of these limitations was the primary motivation to validate the tool further using quantitative methods.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Limitations"
+    },
+    {
+      "id": "p_c67250f0",
+      "text": "The second limitation is that we did not apply other forms of reliability and validity, such as alternate forms reliability, test-retest reliability, and criterion-related validity. We distributed a single version of the survey to hospital staff only once before we conducted the education program. Without distributing an alternate survey that worded questions differently, we could not assess alternate forms reliability. With a single round of baseline data, we could not examine the tool's temporal stability. We conducted a literature search but could not find an existing \"gold standard\" scale for measuring TIC KAP for healthcare workers or workers in other professional sectors. Without a \"gold standard\" scale to compare against, we could not assess criterion-related validity. 31 A third limitation is the generalizability of the survey. The primary objective of this study is to test the theorized item-factor relationships using CFA, for which the sample size is large enough. However, the sample is drawn exclusively from a single institution, and the response rate (22.3%) is low compared with typical online surveys. 32 Although there was diversity in the role and department affiliation, the possibility of bias exists. To make the scale truly generalizable for the field, we recommend that additional data be collected through a multicenter study approach from other healthcare agencies and institutions for further validation. Also, this study was done only in a pediatric institution. The original literature on ACE exposure was done in an adult cohort, 3 and therefore, it is well known that this science is relevant to adult populations as well. Further testing of this tool for applicability in adult healthcare institutions is needed because this work is of equal importance in the adult healthcare field.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "31",
+          "offset_start": 787,
+          "offset_end": 789
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32",
+          "offset_start": 1132,
+          "offset_end": 1134
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3",
+          "offset_start": 1573,
+          "offset_end": 1574
+        }
+      ],
+      "head_section": "Limitations"
+    },
+    {
+      "id": "p_3a068b4d",
+      "text": "Finally, goodness of fit indices CFI and TLI came close but still fell short of the commonly accepted threshold for good model fit. However, experts have recommended a balanced approach to consider both the theory and model fit. Too much focus on adhering to cutoffs of goodness of fit indices could lead to type 1 error, incorrectly rejecting an acceptable model. 23,33 In other words, theory and the RMSEA suggest that this is an acceptable model. It would be incorrect to reject it solely due to CFI and TLI values missing the commonly accepted thresholds. Having considered both the theory and the model fit, we believe our scale will be useful for implementing TIC in healthcare settings despite not meeting all of the goodness of fit indices.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23,",
+          "offset_start": 365,
+          "offset_end": 368
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "33",
+          "offset_start": 368,
+          "offset_end": 370
+        }
+      ],
+      "head_section": "Limitations"
+    },
+    {
+      "id": "p_3ab5201e",
+      "text": "We believe that healthcare organizations can take a proactive approach to improve the health and well-being of their patients by implementing a trauma-informed approach to minimize the impact of childhood trauma and adversity. Accurately assessing the needs of learners is an essential step in transforming the KAP among healthcare organizations and healthcare professionals as they relate to TIC. This tool will allow pediatric organizations to identify gaps in KAP among staff to subsequently develop strategies to achieve a culture of TIP.",
+      "coords": [],
+      "refs": [],
+      "head_section": "CONCLUSIONS"
+    },
+    {
+      "id": "p_83e42d9e",
+      "text": "The authors have no financial interest to declare in relation to the content of this article.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCLOSURE"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1 .",
+      "type": "table",
+      "desc": "Descriptive Data for the 511 Respondents Whose Questionnaires Were Used for Confirmatory Factor Analysis",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Variable",
+            "N (%)"
+          ],
+          [
+            "Age, y",
+            ""
+          ],
+          [
+            "20-25",
+            "39 (7.63)"
+          ],
+          [
+            "26-30",
+            "67 (13.11)"
+          ],
+          [
+            "31-35",
+            "83 (16.24)"
+          ],
+          [
+            "36-40",
+            "70 (13.70)"
+          ],
+          [
+            "41-50",
+            "92 (18.00)"
+          ],
+          [
+            "50+",
+            "160 (31.31)"
+          ],
+          [
+            "Role",
+            ""
+          ],
+          [
+            "Nurse",
+            "278 (54.40)"
+          ],
+          [
+            "Attending physician",
+            "98 (19.18)"
+          ],
+          [
+            "Advanced practice nurse",
+            "25 (4.89)"
+          ],
+          [
+            "Nonphysician other",
+            "25 (4.89)"
+          ],
+          [
+            "Social worker",
+            "16 (3.13)"
+          ],
+          [
+            "Psychologist",
+            "14 (2.74)"
+          ],
+          [
+            "Child psychiatric specialist",
+            "12 (2.35)"
+          ],
+          [
+            "Emergency/trauma technician",
+            "12 (2.35)"
+          ],
+          [
+            "Resident physician",
+            "12 (2.35)"
+          ],
+          [
+            "Fellow physician",
+            "9 (1.76)"
+          ],
+          [
+            "Psychiatry technician",
+            "4 (0.78)"
+          ],
+          [
+            "Patient care technician",
+            "3 (0.59)"
+          ],
+          [
+            "Unit clerk/front desk support",
+            "3 (0.59)"
+          ],
+          [
+            "Years of experience in current role",
+            ""
+          ],
+          [
+            "<2",
+            "123 (24.07)"
+          ],
+          [
+            "2-5",
+            "94 (18.40)"
+          ],
+          [
+            "6-10",
+            "81 (15.85)"
+          ],
+          [
+            ">10",
+            "213 (41.68)"
+          ],
+          [
+            "Participated in any trauma-informed",
+            ""
+          ],
+          [
+            "practice training/education since",
+            ""
+          ],
+          [
+            "working at Children's National",
+            ""
+          ],
+          [
+            "Yes",
+            "179 (35.03)"
+          ],
+          [
+            "No",
+            "331 (64.77)"
+          ],
+          [
+            "No response",
+            "1 (0.20)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 33,
+          "column_count": 2,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "2",
+      "head": "Table 2 .",
+      "type": "table",
+      "desc": "Final 21-item Scale to Assess Staff Knowledge, Attitude, and Practice Related to Trauma-informed Care, Following Confirmatory Factor Analysis",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "Factor",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Initial",
+            "Loading",
+            "Standard",
+            "Cronbach's"
+          ],
+          [
+            "Factor",
+            "Survey Question",
+            "Number*",
+            "(Standardized)",
+            "Error",
+            "alpha"
+          ],
+          [
+            "Knowledge 1. Exposure to trauma is common.",
+            "8",
+            "0.4188",
+            "0.0389 0.8592"
+          ],
+          [
+            "",
+            "2. Trauma affects physical, emotional, and mental well-being.",
+            "9",
+            "0.6266",
+            "0.0295",
+            ""
+          ],
+          [
+            "",
+            "3. Substance use issues can be indicative of past traumatic experiences or",
+            "11",
+            "0.8753",
+            "0.0145",
+            ""
+          ],
+          [
+            "",
+            "ACEs.",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "4. There is a connection between mental health issues and past traumatic",
+            "12",
+            "0.8218",
+            "0.0177",
+            ""
+          ],
+          [
+            "",
+            "experiences or ACEs.",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "5. Distrusting behavior can be indicative of past traumatic experiences or",
+            "13",
+            "0.8247",
+            "0.0175",
+            ""
+          ],
+          [
+            "",
+            "ACEs.",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "6. Retraumatization can occur unintentionally.",
+            "18",
+            "0.6264",
+            "0.0296",
+            ""
+          ],
+          [
+            "Attitude",
+            "7. Recovery from trauma is possible.",
+            "20",
+            "0.4750",
+            "0.0391 0.7593"
+          ],
+          [
+            "",
+            "8. Paths to healing/recovery from trauma are different for everyone.",
+            "21",
+            "0.6344",
+            "0.0317",
+            ""
+          ],
+          [
+            "",
+            "9. People are experts in their own healing/recovery from trauma.",
+            "22",
+            "0.3703",
+            "0.0424",
+            ""
+          ],
+          [
+            "",
+            "10. Informed choice is essential in healing/recovery from trauma.",
+            "23",
+            "0.6746",
+            "0.0294",
+            ""
+          ],
+          [
+            "",
+            "11. TIP is essential for working effectively with our patients and their families.",
+            "25",
+            "0.7472",
+            "0.0254",
+            ""
+          ],
+          [
+            "",
+            "12. I have a comprehensive understanding of TIP.",
+            "26",
+            "0.3327",
+            "0.0447",
+            ""
+          ],
+          [
+            "",
+            "13. I believe in and support the principles of TIP.",
+            "27",
+            "0.6691",
+            "0.0304",
+            ""
+          ],
+          [
+            "",
+            "14. I share my expertise and collaborate effectively with colleagues regarding",
+            "28",
+            "0.4392",
+            "0.0411",
+            ""
+          ],
+          [
+            "",
+            "the use of TIP.",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "15. I would like to receive more training on TIP.",
+            "30",
+            "0.3654",
+            "0.0425",
+            ""
+          ],
+          [
+            "Practice",
+            "16. I maintain transparency in all interactions with patients.",
+            "31",
+            "0.5771",
+            "0.0337 0.7735"
+          ],
+          [
+            "",
+            "17. I offer patients' choices and respect their decisions.",
+            "32",
+            "0.7443",
+            "0.0249",
+            ""
+          ],
+          [
+            "",
+            "18. I help patients and peers to recognize their own strengths.",
+            "33",
+            "0.7301",
+            "0.0257",
+            ""
+          ],
+          [
+            "",
+            "19. I inform all patients of my actions before I perform them.",
+            "34",
+            "0.6992",
+            "0.0274",
+            ""
+          ],
+          [
+            "",
+            "20. My interaction with each patient is unique and tailored to their specific",
+            "35",
+            "0.7608",
+            "0.0241",
+            ""
+          ],
+          [
+            "",
+            "needs.",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "21. I practice self-care (taking care of my own needs and well-being).",
+            "36",
+            "0.2828",
+            "0.0445",
+            ""
+          ],
+          [
+            "Goodness of fit",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Chi-square",
+            "748.05; P < 0.001",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "RMSEA",
+            "0.077",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "CFI",
+            "0.857",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "TLI",
+            "0.839",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SRMR",
+            "0.067",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "CD",
+            "0.995",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "*Original numbers represent those of Abdoh et al",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 37,
+          "column_count": 6,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Implementing a trauma-informed approach in pediatric health care networks",
+      "authors": [
+        "M Marsac",
+        "N Kassam-Adams",
+        "A Hildenbrand"
+      ],
+      "journal": "JAMA Pediatr",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "170",
+      "page_start": "70",
+      "page_end": "77"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach (HHS Publication No. SMA 14-4884)",
+      "series": "Substance Abuse and Mental Health Services Administration",
+      "publication_date": "2014",
+      "year": 2014,
+      "notes": "Substance Abuse and Mental Health Services Administration"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Trauma-informed care: an intentional approach",
+      "authors": "J Boles",
+      "journal": "Pediatric Nursing",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "43",
+      "issue": "5",
+      "pages": "250"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults. The Adverse Childhood Experiences (ACE) Study",
+      "authors": [
+        "V Felitti",
+        "R Anda",
+        "D Nordenberg"
+      ],
+      "journal": "Am J Prev Med",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "14",
+      "page_start": "245",
+      "page_end": "258"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Committee on psychosocial aspects of child and family health; committee on early childhood, adoption, and dependent care; section on developmental and behavioral pediatrics. The lifelong effects of early childhood adversity and toxic stress",
+      "authors": [
+        "J Shonkoff",
+        "A Garner",
+        "B Siegel"
+      ],
+      "journal": "Pediatrics",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "129",
+      "page_start": "232",
+      "page_end": "e246",
+      "doi": "10.1542/peds.2011-2663"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Action steps using ACEs and trauma-informed care: a resilience model",
+      "authors": "L Leitch",
+      "journal": "Health Justice",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "5",
+      "pages": "5"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Prevent, screen, heal: collective action to fight the toxic effects of early life adversity",
+      "authors": [
+        "Burke Harris",
+        "N",
+        "Silvério Marques",
+        "S Oh",
+        "D"
+      ],
+      "journal": "Acad Pediatr",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "17",
+      "issue": "7S",
+      "page_start": "14",
+      "page_end": "S15"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Trauma-informed care: helping patients with a painful past",
+      "authors": "C Koetting",
+      "journal": "J Christ Nurs",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "33",
+      "page_start": "206",
+      "page_end": "213"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Twelve-month outcomes of trauma-informed interventions for women with co-occurring disorders",
+      "authors": [
+        "J Morrissey",
+        "E Jackson",
+        "A Ellis"
+      ],
+      "journal": "Psychiatr Serv",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "56",
+      "page_start": "1213",
+      "page_end": "1222"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Project Kealahou: improving Hawai'i's system of care for at-risk girls and young women through gender-responsive, trauma-informed care",
+      "authors": [
+        "E Suarez",
+        "D Jackson",
+        "L Slavin"
+      ],
+      "journal": "Hawaii J Med Public Health",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "73",
+      "page_start": "387",
+      "page_end": "392"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Trauma Toolbox for Primary Care",
+      "publisher": "American Academy of Pediatrics",
+      "publication_date": "2014-10-31",
+      "year": 2014,
+      "urls": [
+        "https://www.aap.org/en-us/advocacy-and-policy/aap-health-initiatives/healthy-foster-care-america/Pages/Trauma-Guide.aspx",
+        "https://www.aap.org/en-us/advocacy-and-policy/aap-health-initiatives/healthy-foster-care-america/Pages/Trauma-Guide.aspx"
+      ]
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Key Ingredients for Successful Trauma-Informed Care Implementation",
+      "authors": [
+        "C Menschner",
+        "A Maul"
+      ],
+      "journal": "Center for Health Care Strategies",
+      "publication_date": "2016-10-31",
+      "year": 2016,
+      "notes": "INC",
+      "urls": [
+        "https://www.chcs.org/media/Brief-Key-Ingredients-for-TIC-Implementation-1.pdf",
+        "https://www.chcs.org/media/Brief-Key-Ingredients-for-TIC-Implementation-1.pdf"
+      ]
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Do pediatricians ask about adverse childhood experiences in pediatric primary care?",
+      "authors": [
+        "B Kerker",
+        "A Storfer-Isser",
+        "M Szilagyi"
+      ],
+      "journal": "Acad Pediatr",
+      "publisher": "Pediatric Quality and Safety",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "16",
+      "page_start": "154",
+      "page_end": "160"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "The National Survey of Children's Health",
+      "publisher": "Data Resource Center for Child & Adolescent Health",
+      "publication_date": "2018-10-31",
+      "year": 2018,
+      "urls": [
+        "http://childhealthdata.org/learn/NSCH",
+        "http://childhealthdata.org/learn/NSCH"
+      ]
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Learning needs assessment: not only for continuing education",
+      "authors": "J Pilcher",
+      "journal": "J Nurses Prof Dev",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "32",
+      "page_start": "122",
+      "page_end": "129",
+      "doi": "10.1097/NND.0000000000000245"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "The Knowledge, Attitudes, and Behaviors Approach: How to evaluate performance and learning in complex environments",
+      "authors": [
+        "P Schrader",
+        "K Lawless"
+      ],
+      "journal": "Perform Improv",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "43",
+      "page_start": "8",
+      "page_end": "15"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Exploring nurses' knowledge and experiences related to trauma-informed care",
+      "authors": [
+        "Y Stokes",
+        "J Jacob",
+        "W Gifford"
+      ],
+      "journal": "Glob Qual Nurs Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "4",
+      "page_start": "1",
+      "page_end": "10"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Trauma providers' knowledge, views, and practice of trauma-informed care",
+      "authors": [
+        "M Bruce",
+        "N Kassam-Adams",
+        "M Rogers"
+      ],
+      "journal": "J Trauma Nurs",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "25",
+      "page_start": "131",
+      "page_end": "138"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Development and psychometric evaluation of the Attitudes Related to Trauma-Informed Care (ARTIC) Scale",
+      "authors": [
+        "C Baker",
+        "S Brown",
+        "P Wilcox",
+        "S Overstreet",
+        "P Arora"
+      ],
+      "journal": "School Ment Health",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "8",
+      "page_start": "61",
+      "page_end": "76",
+      "doi": "10.1007/s12310-015-9161-0"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Attitudes, and Practices of Trauma-Informed Practice: A Survey of Health Care Professionals and Support Staff at Alexander Street Community",
+      "authors": [
+        "N Abdoh",
+        "E Bernardi",
+        "A Mccarthy",
+        "Knowledge"
+      ],
+      "publication_date": "2017-10-31",
+      "year": 2017,
+      "notes": "Unpublished paper",
+      "urls": [
+        "https://open.library.ubc.ca/media/down-load/pdf/52966/1.0343062/5",
+        "https://open.library.ubc.ca/media/down-load/pdf/52966/1.0343062/5"
+      ]
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Reporting practices in confirmatory factor analysis: an overview and some recommendations",
+      "authors": [
+        "D Jackson",
+        "J Gillaspy",
+        "R Purc-Stephenson"
+      ],
+      "journal": "Psychol Methods",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "14",
+      "page_start": "6",
+      "page_end": "23"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Measuring Model Fit",
+      "authors": "D Kenny",
+      "publication_date": "2015-05-24",
+      "year": 2015,
+      "urls": [
+        "http://davidak-enny.net/cm/fit.htm",
+        "http://davidak-enny.net/cm/fit.htm"
+      ]
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Structural equation modelling: guidelines for determining model fit",
+      "authors": [
+        "D Hooper",
+        "J Coughlan",
+        "M Mullen"
+      ],
+      "journal": "Electron J Bus Res Methods",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "6",
+      "page_start": "53",
+      "page_end": "60"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Comparative fit indexes in structural models",
+      "authors": "P Bentler",
+      "journal": "Psychol Bull",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "107",
+      "page_start": "238",
+      "page_end": "246"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Significance tests and goodness of fit in the analysis of covariance structures",
+      "authors": [
+        "P Bentler",
+        "D Bonnet"
+      ],
+      "journal": "Psychol. Bull",
+      "publication_date": "1980",
+      "year": 1980,
+      "volume": "88",
+      "page_start": "588",
+      "page_end": "606"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Respecification of Latent Variable Models",
+      "authors": "D Kenny",
+      "publication_date": "2011-07-29",
+      "year": 2011,
+      "urls": [
+        "http://davidakenny.net/cm/respec.htm",
+        "http://davidakenny.net/cm/respec.htm"
+      ]
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Confirmatory Factor Analysis for Applied Research",
+      "authors": "T Brown",
+      "publisher": "The Guilford Press",
+      "publication_date": "2006",
+      "year": 2006
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Power analysis and determination of sample size for covariance structure modeling",
+      "authors": [
+        "R Maccallum",
+        "M Browne",
+        "H Sugawara"
+      ],
+      "journal": "Psychol Methods",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "1",
+      "page_start": "130",
+      "page_end": "149",
+      "doi": "10.1037/1082-989X.1.2.130"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Sample size and power estimates for a confirmatory factor analytic model in exercise and sport: a Monte Carlo approach",
+      "authors": [
+        "N Myers",
+        "S Ahn",
+        "Jin"
+      ],
+      "journal": "Res Q Exerc Sport",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "82",
+      "page_start": "412",
+      "page_end": "423"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Making sense of Cronbach's alpha",
+      "authors": [
+        "M Tavakol",
+        "R Dennick"
+      ],
+      "journal": "Int J Med Educ",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "2",
+      "page_start": "53",
+      "page_end": "55"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "authors": [
+        "R Devellis",
+        "Development"
+      ],
+      "publisher": "Sage",
+      "publication_date": "2017",
+      "year": 2017
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "The adequacy of response rates to online and paper surveys: what can be done?",
+      "authors": "D Nulty",
+      "journal": "Assess Eval High Edu",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "33",
+      "page_start": "301",
+      "page_end": "314"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "In search of golden rules: comment on hypothesis-testing approaches to setting cutoff values for fit indexes and dangers in overgeneralizing Hu and Bentler's findings",
+      "authors": [
+        "H Marsh",
+        "K Hau",
+        "Z Wen"
+      ],
+      "journal": "Struct Equ Modeling",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "11",
+      "page_start": "320",
+      "page_end": "341"
+    }
+  ]
+}

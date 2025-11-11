@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">School-Based Eating Interventions—Are Students Eating Healthily?</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>MDPI AG</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2024-09-13">13 September 2024</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Mariana</forename><surname>Calle</surname></persName>
+							<email>mcalle@worcester.edu</email>
+							<idno type="ORCID">0000-0001-6847-7583</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Health Sciences Department</orgName>
+								<orgName type="institution">Worcester State University</orgName>
+								<address>
+									<postCode>01602</postCode>
+									<settlement>Worcester</settlement>
+									<region>MA</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elinor</forename><surname>Fondell</surname></persName>
+							<email>efondell@worcester.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Health Sciences Department</orgName>
+								<orgName type="institution">Worcester State University</orgName>
+								<address>
+									<postCode>01602</postCode>
+									<settlement>Worcester</settlement>
+									<region>MA</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">School-Based Eating Interventions—Are Students Eating Healthily?</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Nutrients</title>
+						<title level="j" type="abbrev">Nutrients</title>
+						<idno type="eISSN">2072-6643</idno>
+						<imprint>
+							<publisher>MDPI AG</publisher>
+							<biblScope unit="volume">16</biblScope>
+							<biblScope unit="issue">18</biblScope>
+							<biblScope unit="page">3081</biblScope>
+							<date type="published" when="2024-09-13">13 September 2024</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">603CF5BC933A990705F7A0C5A29927CC</idno>
+					<idno type="DOI">10.3390/nu16183081</idno>
+					<note type="submission">Received: 28 August 2024 Accepted: 30 August 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>School nutrition is an important key modifier in terms of child and adolescent nutrient intake. A poor diet early in life can lead to a multitude of immediate and long-term health problems. Changes to the dietary information given in the school setting as well as changes to the food programs offered have the potential to promote adherence to a healthy diet, which can lead to lifelong health benefits.</p><p>The present Special Issue includes two multicomponent school-based nutrition interventions to increase fruit (F) and vegetable (V) intake in children <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>, an evaluation of the impact of the new Child and Adult Care Food Program meal and snack menu patterns in children attending childcare centers [3], a qualitative study assessing participation facilitators and barriers for emergency school meals and the pandemic electronic benefits (P-EBT) [4], and one cross-sectional study evaluating factors related to the use of caffeine-containing energy drinks in middle school students <ref type="bibr" target="#b4">[5]</ref>.</p><p>Both multicomponent school-based interventions in the present Special Issue used the well-known theory of planned behavior as one of their theoretical models. More specifically, attitude, subjective norms, and perceived behavioral control can predict behavioral intentions. This approach has effectively predicted and changed diet-related behaviors and intentions in youth <ref type="bibr" target="#b5">[6]</ref>. Increased awareness of the parental role in children's eating behaviors is warranted. For example, parents may not know that children need to be repeatedly exposed before they accept unfamiliar flavors or/textures. Hence, they stop offering that food <ref type="bibr" target="#b6">[7]</ref>.</p><p>The Dutch "Kokkerelli learning street" program combined the classroom with experiential learning strategies. Using this program, Hahnraths et al. also examined FV preferences, knowledge, attitudes, and intention to consume FV short term (directly after the intervention) and after 3 months [1]. The 3-week interventions showed positive results for all determinants, except intention in the short term, but no improvements after 3 months. In this study, the authors combined FV. The intervention intensity and the lack of parental involvement (e.g., there was no homework) may explain the lack of sustainability of the positive short-term effects of participating in this program. Hahnraths et al. suggested separating F from V and including the parents to participate in the intervention. Interestingly, this was addressed in the other article from this Issue. In "Nutri-skolica", the school-based 3-year intervention by Ilić et al., parents received online education and participated with their children through the assigned homework throughout the intervention <ref type="bibr" target="#b1">[2]</ref>.</p><p>Both of the school-based nutrition interventions included in the Special Issue aimed to change F and V intake in children aged approximately 7-10 years old. Preference is the main factor associated with F and V in children, whereas Vs are not an innate preferred food. However, participation in the 3-year intervention had a stronger effect on changing FV intake than change in FV preference among primary school children <ref type="bibr" target="#b1">[2]</ref>.</p><p>Overall, these intervention studies [1,2] emphasize critical points for successful future interventions, such as the length and intensity of the intervention, and the experiential nature of programs, including cooking classes and /or taste tests. Furthermore, the frequency of exposure to F and V is important, in addition to parents' involvement as positive reinforcers of eating FV in the context of the school-based interventions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>It is noteworthy that the 3-year intervention "Nutri-skolica" was not fully implemented due to the COVID-19 pandemic. On the same note, the next study in the Special Issue examines the changes due to COVID-19 regarding the implementation of emergency school meals and pandemic electronic benefits in an urban setting. <ref type="bibr">Cadenhead et al.</ref> presented qualitative data on facilitators and barriers to using the available emergency school meals and the P-EBT <ref type="bibr" target="#b3">[4]</ref>. The researchers identified key facilitating sub-themes such as clear communication, easily accessing sites, and high variety. More students may have participated in the grab-and-go if there had been greater awareness of the program and fewer barriers to accessing the meals. Parents used the P-EBT, but some expressed difficulty navigating the system. Understanding low program participation is key to improving the accessibility of available assistance, especially considering its impact on increasing food security in vulnerable populations. Even after the pandemic, addressing barriers to low summer meal participation will aid in reducing food insecurity.</p><p>Through the Hunger-Free Kids Act of 2010, the US Department of Agriculture (USDA) established policies to improve the nutritional quality of food and beverages served to US children through federal food assistance programs and it made changes in the Child and Adult Care Food Program (CAFP). In this Special Issue, Dave et al. assess what changes in children's dietary behaviors occurred as a result of the new CACFP meal pattern requirements <ref type="bibr" target="#b2">[3]</ref>. The findings suggest that providers may need more assistance meeting the standards on calories from fat and saturated fat. The authors concluded that children's dietary intake improved on only some of the domains targeted by the revised CACFP meal patterns-specifically whole grains, milk, and juice <ref type="bibr" target="#b2">[3]</ref>.</p><p>The Smart Snacks rule was part of the implementation of the 2010 Act, which allows the USDA to regulate foods and beverages sold in schools outside of the school meal programs. For example, energy drinks are not permitted in schools, and a study using data from the School Nutrition and Meal Cost Study reported 84% compliance in middle schools in the United States <ref type="bibr" target="#b7">[8]</ref>. In this Special Issue, a cross-sectional study conducted in Japan showed that boys were more likely to consume energy drinks than girls <ref type="bibr" target="#b4">[5]</ref>. Buying their own snacks, not understanding nutritional labels on foods, consuming highly caffeinated beverages, late bedtimes on weekdays, waking up at about the same time every day, and higher body weight were factors associated with the use of energy drinks in Japanese boys.</p><p>The National School Lunch Program (NSLP) and the School Breakfast Program have to follow specific nutrition requirements consistent with the Dietary Guidelines for Americans. Eating school breakfast and school lunch every day was associated with modestly healthier dietary intakes in US schoolchildren <ref type="bibr" target="#b8">[9]</ref>. This is consistent with a recent review comparing the nutritional value of lunches brought from home to those provided by the NSLP <ref type="bibr" target="#b9">[10]</ref>. The authors provided quantitative and qualitative evidence that a significant proportion of school-aged children who brought their lunch from home consumed less nutritionally balanced meals <ref type="bibr" target="#b9">[10]</ref>.</p><p>Taken together, the studies presented in this Special Issue highlight the relevance of the role of schools in children's nutrition. The school environment represents a unique opportunity to positively impact the nutrition of children considering they can consume a significant percentage of their daily intake there. Similarly, a recent systematic review concluded that FV interventions provide a promising avenue by which children's consumption can be improved. Future interventions should place more focus on vegetable intake <ref type="bibr" target="#b10">[11]</ref>.</p></div>		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Author Contributions: Writing-original draft preparation, M.C.; writing-review and editing, E.F. All authors have read and agreed to the published version of the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest:</head><p>The authors declare no conflicts of interest.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The Effects of a Multi-Component School-Based Nutrition Education Intervention on Children&apos;s Determinants of Fruit and Vegetable Intake</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hahnraths</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Winkens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Van Schayck</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu14204259</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">2022</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Three-Year School-Based Multicomponent Intervention May Change Fruit and Vegetable Preferences in Primary School Children-A Quasi-Randomized Trial</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ilić</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Rumbak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Brečić</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Colić Barić</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bituh</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu15163505</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">3505</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Dietary Intake among Children Attending Childcare Centers: Impact of the New CACFP Meal Guidelines</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dave</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Almohamad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cotto-Moreno</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu14163394</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">2022</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Qualitative Study of Participation Facilitators and Barriers for Emergency School Meals and Pandemic Electronic Benefits (P-EBT) in an Urban Setting during COVID-19</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cadenhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mccarthy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Koch</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu14163358</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">2022</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Use of Caffeine-Containing Energy Drinks by Japanese Middle School Students: A Cross-Sectional Study of Related Factors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yamasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kawasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cui</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu15051275</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<date type="published" when="1275">2023. 1275</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">A systematic literature review and meta-analysis: The Theory of Planned Behavior&apos;s application to understand and predict nutrition-related behaviors in youth</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Riebl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Estabrooks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Dunsmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Savla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Frisard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Dietrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Davy</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.eatbeh.2015.05.016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eat. Behav</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="160" to="178" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<monogr>
+		<title level="m" type="main">Optimising Repeated Exposure: Determining Optimal Exposure Frequency for Introducing a Novel Vegetable among Children</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Karagiannaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ritz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G H</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Tørsleff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Møller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hausner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Olsen</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/foods10050913</idno>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">913</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Are Nutrition Standards for Beverages in Schools Associated with Healthier Beverage Intakes among Adolescents in the US?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Chriqui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Leider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F W</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Turner</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu13010075</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Eating School Meals Daily Is Associated with Healthier Dietary Intakes: The Healthy Communities Study</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Au</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gurzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Gosliner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Webb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">B</forename><surname>Crawford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Ritchie</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jand.2018.01.010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Acad. Nutr. Diet</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="page" from="1474" to="1481" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>e1. [CrossRef</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The Quality of Lunches Brought from Home to School: A Systematic Review and Meta-Analysis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tabares</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ishdorj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Crews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dave</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.advnut.2024.100255</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in nutrition</title>
+		<meeting><address><addrLine>Bethesda, Md</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2024">2024. 100255</date>
+			<biblScope unit="volume">15</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Outcome evaluation of fruits and vegetables distribution interventions in schools: A systematic review and meta-analysis</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Ismail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Seabrook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gilliland</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S1368980021001683</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Public Health Nutr</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="4693" to="4705" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<monogr>
+		<title level="m" type="main">The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods</title>
+		<imprint>
+			<publisher>Disclaimer/Publisher&apos;s Note</publisher>
+		</imprint>
+	</monogr>
+	<note>instructions or products referred to in the content</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

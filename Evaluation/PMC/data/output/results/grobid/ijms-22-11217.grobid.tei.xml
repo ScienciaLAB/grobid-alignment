@@ -1,0 +1,1781 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Progranulin A Promotes Compensatory Hepatocyte Proliferation via HGF/c-Met Signaling after Partial Hepatectomy in Zebrafish</title>
+				<funder ref="#_PCkTCdw #_jHmnkyH">
+					<orgName type="full">Ministry of Science and Technology, Taiwan</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Academia Sinica, Taiwan</orgName>
+				</funder>
+				<funder ref="#_t7bGEHq">
+					<orgName type="full">Taiwan</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Institute of Cellular and Organismic Biology</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>MDPI AG</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-10-18">18 October 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Keng-Yu</forename><surname>Chiang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Life Science</orgName>
+								<orgName type="institution">National Taiwan University</orgName>
+								<address>
+									<postCode>10617</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cellular and Organismic Biology</orgName>
+								<orgName type="institution">Academia Sinica</orgName>
+								<address>
+									<postCode>11529</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ya-Wen</forename><surname>Li</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cellular and Organismic Biology</orgName>
+								<orgName type="institution">Academia Sinica</orgName>
+								<address>
+									<postCode>11529</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yen-Hsing</forename><surname>Li</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cellular and Organismic Biology</orgName>
+								<orgName type="institution">Academia Sinica</orgName>
+								<address>
+									<postCode>11529</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shin-Jie</forename><surname>Huang</surname></persName>
+							<email>shinjiehuang1@gmail.com</email>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cellular and Organismic Biology</orgName>
+								<orgName type="institution">Academia Sinica</orgName>
+								<address>
+									<postCode>11529</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chih-Lu</forename><surname>Wu</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Chemistry and Biochemistry</orgName>
+								<orgName type="institution">National Chung Cheng University</orgName>
+								<address>
+									<postCode>62145</postCode>
+									<settlement>Chiayi</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hong-Yi</forename><surname>Gong</surname></persName>
+							<email>hygong@mail.ntou.edu.tw</email>
+							<idno type="ORCID">0000-0002-6240-0582</idno>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Aquaculture</orgName>
+								<orgName type="institution">National Taiwan Ocean University</orgName>
+								<address>
+									<postCode>20224</postCode>
+									<settlement>Keelung</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Center of Excellence for the Oceans</orgName>
+								<orgName type="institution">National Taiwan Ocean University</orgName>
+								<address>
+									<postCode>20224</postCode>
+									<settlement>Keelung</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jen-Leih</forename><surname>Wu</surname></persName>
+							<email>jlwu@gate.sinica.edu.tw</email>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cellular and Organismic Biology</orgName>
+								<orgName type="institution">Academia Sinica</orgName>
+								<address>
+									<postCode>11529</postCode>
+									<settlement>Taipei</settlement>
+									<country>Taiwan;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">College of Life Sciences</orgName>
+								<orgName type="institution">National Taiwan Ocean University</orgName>
+								<address>
+									<postCode>20224</postCode>
+									<settlement>Keelung</settlement>
+									<country key="TW">Taiwan</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Progranulin A Promotes Compensatory Hepatocyte Proliferation via HGF/c-Met Signaling after Partial Hepatectomy in Zebrafish</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">International Journal of Molecular Sciences</title>
+						<title level="j" type="abbrev">IJMS</title>
+						<idno type="eISSN">1422-0067</idno>
+						<imprint>
+							<publisher>MDPI AG</publisher>
+							<biblScope unit="volume">22</biblScope>
+							<biblScope unit="issue">20</biblScope>
+							<biblScope unit="page">11217</biblScope>
+							<date type="published" when="2021-10-18">18 October 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">A35DDB54A06A3BEBA9A0800B36B4871E</idno>
+					<idno type="DOI">10.3390/ijms222011217</idno>
+					<note type="submission">Received: 27 September 2021 Accepted: 16 October 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>progranulin</term>
+					<term>HGF</term>
+					<term>c-met</term>
+					<term>liver regeneration</term>
+					<term>partial hepatectomy</term>
+					<term>zebrafish</term>
+					<term>intraperitoneal injection</term>
+					<term>Vivo-Morpholino</term>
+					<term>cell cycle</term>
+					<term>cell proliferation</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Compensatory hepatocyte proliferation and other liver regenerative processes are activated to sustain normal physiological function after liver injury. A major mitogen for liver regeneration is hepatocyte growth factor (HGF), and a previous study indicated that progranulin could modulate c-met, the receptor for HGF, to initiate hepatic outgrowth from hepatoblasts during embryonic development. However, a role for progranulin in compensatory hepatocyte proliferation has not been shown previously. Therefore, this study was undertaken to clarify whether progranulin plays a regulatory role during liver regeneration. To this end, we established a partial hepatectomy regeneration model in adult zebrafish that express a liver-specific fluorescent reporter. Using this model, we found that loss of progranulin A (GrnA) function by intraperitoneal-injection of a Vivo-Morpholino impaired and delayed liver regeneration after partial hepatectomy. Furthermore, transcriptome analysis and confirmatory quantitative real-time PCR suggested that cell cycle progression and cell proliferation was not as active in the morphants as controls, which may have been the result of comparative downregulation of the HGF/c-met axis by 36 h after partial hepatectomy. Finally, liver-specific overexpression of GrnA in transgenic zebrafish caused more abundant cell proliferation after partial hepatectomy compared to wild types. Thus, we conclude that GrnA positively regulates HGF/c-met signaling to promote hepatocyte proliferation during liver regeneration.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Liver is the largest internal organ in the human body and it plays a major role in maintaining physiological homeostasis by performing many functions, including glycogen storage <ref type="bibr" target="#b0">[1]</ref>, detoxification <ref type="bibr" target="#b1">[2]</ref>, and bile secretion <ref type="bibr" target="#b2">[3]</ref>. To ensure proper liver function, there are two major growth phases for the tissue; the first is during embryonic development <ref type="bibr" target="#b3">[4]</ref>, and the second is during liver regeneration <ref type="bibr" target="#b4">[5]</ref>. When the liver is injured by virus infection, toxins, autoimmune disease, partial hepatectomy, or a liver tumor, it can rapidly and effectively repair itself <ref type="bibr" target="#b5">[6]</ref>. However, uncontrollable excessive hepatic parenchymal cell proliferation leads to the liver cancer, also known as hepatocellular carcinoma, which is notorious for its high incidence and mortality rates <ref type="bibr" target="#b6">[7]</ref>. To treat liver cancer at early stages, one efficient therapy is surgical resection (also called partial hepatectomy) <ref type="bibr" target="#b7">[8]</ref>. However, in clinical practice, the regenerative capacity of individuals with chronic liver injury is insufficient, limiting the use of this therapeutic option. Chronic liver injury leads to cirrhosis, which is characterized by the replacement of functional epithelial tissue with non-functional connective tissue <ref type="bibr" target="#b8">[9]</ref>. Thus, the therapeutic options for individuals with chronic liver injury may be enhanced by a further understanding of the mechanisms controlling regenerative capacity, including those involving growth factors and cytokines <ref type="bibr" target="#b9">[10]</ref>. There are several processes that must occur for successful liver regeneration to take place, including cellular activation, proliferation, differentiation, and survival <ref type="bibr" target="#b10">[11]</ref>. These processes are regulated by a number of cytokines and growth factors that are either expressed at the site of liver injury or transmitted via the bloodstream <ref type="bibr" target="#b4">[5]</ref>. Cooperative signals from these cytokines and growth factors allow resident hepatocytes to pass through cell-cycle checkpoints, re-enter G1 phase, and further perform DNA synthesis and cellular proliferation <ref type="bibr" target="#b11">[12,</ref><ref type="bibr" target="#b12">13]</ref>.</p><p>Previous studies demonstrated that hepatocyte growth factor (HGF) is a key mitogen controlling hepatocyte proliferation <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b14">15]</ref>. HGF acts through a specific tyrosine kinase receptor called c-Met, which is also known to be necessary for liver regeneration in mammals <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref>. Overexpression of full-length HGF or a truncated variant in the liver of transgenic mice causes increased hepatocyte proliferation and accelerated liver regeneration after partial hepatectomy <ref type="bibr" target="#b18">[19]</ref>. Moreover, the level of HGF is upregulated in non-parenchymal cells of the liver, such as Kupffer cells, in addition to its upregulation in extra-hepatic organs after partial hepatectomy <ref type="bibr" target="#b19">[20]</ref>. Overall, these studies showed that HGF/c-Met signaling is vital to liver regeneration after injury, and it cannot be compensated for by other growth factors <ref type="bibr" target="#b9">[10]</ref>.</p><p>Progranulin is an epithelial tissue growth factor (also known as proepithelin, acrogranin, and PC-cell-derived growth factor) that has been implicated in development, inflammation response, wound healing, and the progression of many cancers <ref type="bibr" target="#b20">[21]</ref>. In our previous study, we showed that progranulin A (GrnA), an orthologue of mammalian PGRN, transcriptionally modulates c-met expression in embryonic zebrafish to regulate hepatic outgrowth via MAPK signaling <ref type="bibr" target="#b21">[22]</ref>. However, the embryonic liver development begins from specification of pluripotent stem cells to hepatoblasts and proceeds to proliferation, then differentiates into mature hepatocytes and bile epithelial cells <ref type="bibr" target="#b3">[4]</ref>. Liver regeneration by partial hepatectomy is the acute liver injury, the liver mass is restored majorly by rapid proliferating pre-existing hepatocytes <ref type="bibr" target="#b4">[5]</ref>. The two processes in the liver are quite distinct but not totally exclusive <ref type="bibr" target="#b22">[23]</ref>. An earlier study revealed that the transcriptional gene regulation between liver regeneration after hepatectomy and embryonic liver development was dramatically dissimilar <ref type="bibr" target="#b23">[24]</ref>. Nevertheless, the regulatory roles of progranulin in liver regeneration are still elusive. According to previous study, progranulin was shown to regulate retinal regeneration through the c-met receptor <ref type="bibr" target="#b24">[25]</ref>, and recent studies have also revealed that progranulin is upregulated by IL-6 to promote cholangiocarcinoma, a type of liver cancer with high mortality, although progranulin was previously regarded as a promising therapeutic target <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>. Cholangiocarcinoma treatment sometimes includes partial hepatectomy, after which compensatory hepatocyte regeneration will occur. On the basis of this background, we were interested in exploring whether there is a regulatory relationship between progranulin and compensatory hepatocyte regeneration.</p><p>In this study, we specifically sought to clarify whether GrnA contributes to liver regeneration after partial hepatectomy. To address is question, we selected zebrafish as a model system because a number of recent studies have used it to study regeneration of many cell types and tissues, including neurons, heart, skin, fin, and liver <ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref>. Together, our results reveal a regulatory relationship between GrnA and the HGF/c-met axis during liver regeneration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Zebrafish Progranulin A Is Involved in Liver Regeneration of Hepatectomized Zebrafish</head><p>In a previous study, the growth factor, progranulin, was reported to participate in embryonic hepatic growth and hepatic cholangiocarcinoma growth progression. To study the function of GrnA in zebrafish liver regeneration, we used a transgenic line that expresses a liver-specific green fluorescent reporter, Tg(fabp10:EGFP), and performed partial hepatectomy (PHx) to stimulate liver regeneration (Figure <ref type="figure" target="#fig_1">1A</ref>). The zebrafish liver regenerated after injury or PHx typically within 168 h (Figure <ref type="figure" target="#fig_1">1B-E</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Zebrafish Progranulin A Is Involved in Liver Regeneration of Hepatectomized Zebrafish</head><p>In a previous study, the growth factor, progranulin, was reported to participate in embryonic hepatic growth and hepatic cholangiocarcinoma growth progression. To study the function of GrnA in zebrafish liver regeneration, we used a transgenic line that expresses a liver-specific green fluorescent reporter, Tg(fabp10:EGFP), and performed partial hepatectomy (PHx) to stimulate liver regeneration (Figure <ref type="figure" target="#fig_1">1A</ref>). The zebrafish liver regenerated after injury or PHx typically within 168 h (Figure <ref type="figure" target="#fig_1">1B-E</ref>).  Using this model, we analyzed the gene expression levels in the regenerating zebrafish liver. The cell cycle-and cell proliferation-related gene expression response of Tg(fabp10:EGFP) after PHx was quantified in triplicate by collecting five tips of the remaining liver ventral lobe in each sample and comparing to uncut liver. The results showed that liver ccnd1 expression levels increased by 2.2-fold at 24 h and peaked at 4.4-fold higher at 36 h after PHx (Figure <ref type="figure" target="#fig_1">1F</ref>). Liver ccne expression level was upregulated by 5.3-fold, 2.4-fold, 0.6-fold, and 2.8-fold higher at 24 h, 36 h, 48 h, and 72 h after PHx, respectively (Figure <ref type="figure" target="#fig_1">1G</ref>). Furthermore, liver ccna2 expression level after PHx was upregulated by 14.1-fold at 36 h and eightfold at 48 h after PHx (Figure <ref type="figure" target="#fig_1">1H</ref>). Liver myc expression levels peaked at 36 h after PHx, with 8.3-fold upregulation over uncut liver (Figure <ref type="figure" target="#fig_1">1I</ref>). The expression levels of foxm1 increased by 3.3-fold, 4.4-fold, and 3.7-fold at 24 h, 48 h, and 72 h after PHx, respectively; the expression peaked at 9.4-fold upregulation at 36 h after PHx (Figure <ref type="figure" target="#fig_1">1J</ref>). Liver jun expression level was upregulated at 24 h after PHx by 1.6-fold (Figure <ref type="figure" target="#fig_1">1K</ref>). The results also indicated that c-met expression levels were upregulated at 36 h after PHx by 6.1-fold (Figure <ref type="figure" target="#fig_1">1L</ref>). Liver GrnA expression levels peaked at 36 h after PHx with 12.9-fold upregulation. In summary, the cell cycle-and cell proliferation-related genes were activated after PHx in Tg(fabp10:EGFP). Notably, the autocrine growth factor, GrnA, expression peaked at 36 h, suggesting it might participate in liver regeneration after PHx.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Knockdown of GrnA Delayed Liver Regeneration after Partial Hepatectomy</head><p>We next aimed to study the function of zebrafish GrnA in liver regeneration after PHx. A gene-specific antisense oligonucleotide, Vivo-Morpholino, was designed to knock down endogenous GrnA expression. GrnA vivo-MO was designed against the exonintron junction between exon 6 and intron 6 of the GrnA gene and had the sequence 5 -GGCTTAACTCTGCTCAATACCTTTT-3 (Supplementary Figure <ref type="figure" target="#fig_1">S1A</ref>). Three-month-old adult Tg(fabp10:EGFP) zebrafish were administered intraperitoneal injections (IP-injections) of 5 µL GrnA vivo-MO at concentrations of 0.5, 0.25, and 0.125 mM (PBS as a control) using MICROLITERTM Syringes (HAMILTON), and the fish survival rate (n = 20 per group) was assessed every 12 h after injection. At 24 h after injection, the survival rate of the 0.5 mM group was 5%, and the 0.25 mM group survival rate was 45%. Fish treated with 0.125 mM exhibited the highest survival rate of all groups at 95% at 24 h postinjection (Supplementary Figure <ref type="figure" target="#fig_1">S1B</ref>). Therefore, 0.125 mM GrnA vivo-MO was selected for knockdown of GrnA expression in Tg(fabp10:EGFP). The injections were made every 24 h because the suppressive effect (0.39-fold expression) was observed at 24 h, but the expression recovered at 48 h post-injection (Supplementary Figure <ref type="figure" target="#fig_1">S1C</ref>). GrnA vivo-MO injections every 24 h could maintain GrnA expression at levels between 0.46-fold and 0.57-fold until 96 h post-injection. Notably, two control GrnA vivo-MOs, namely, Ctrl vivo-MO (contains five base-pair mismatches for short vivo-MO) and GrnA vivo-MO sense, failed to suppress the GrnA expression (Supplementary Figure <ref type="figure" target="#fig_1">S1D</ref>).</p><p>To ensure the GrnA gene expression was decreased before PHx, we pretreated Tg(fabp10:EGFP) zebrafish with 5 µL GrnA vivo-MO (0.125 mM) by IP injection 24 h before surgery. The GrnA expression in Tg(fabp10:EGFP) controls (treated with Ctrl-MO) was activated after PHx and peaked at 6.2-fold upregulation 36 h post-injection. In contrast, GrnA expression in the GrnA morphant was blocked significantly at every time point after PHx (Figure <ref type="figure" target="#fig_3">2A</ref>). The GrnA protein expression of GrnA morphants was also significantly reduced compared with Tg(fabp10:EGFP) control, according to Western blotting at 48 h after PHx (Figure <ref type="figure" target="#fig_3">2B</ref>). For all groups, the surgical procedure (n = 80 fish in each group) had a postoperative survival rate of approximately 91.25%, and a survival rate of 86.25% after overnight recovery. The liver was marked with EGFP expression driven by a liver-specific promoter, and the area of liver ventral lobe was calculated using ImageJ. After normalizing the liver area to the area before PHx, we found the control group livers could recover to their original size (101.5% ± 23.63%) within 7 days after PHx. However, the GrnA morphant had a slower recovery, and 7 days after PHx had only partially regenerated livers (58.06% ± 5.7%) (Figure <ref type="figure" target="#fig_3">2C</ref>,<ref type="figure">D</ref>). As shown in Figure <ref type="figure" target="#fig_3">2E</ref>,F, the number of PCNA-positive hepatocytes in the control group was increased up to 7 days after PHx, peaking at 2 days after PHx. Conversely, the number of PCNA-positive hepatocytes in GrnA morphants was dramatically decreased compared to the control group at 2 and 4 days after PHx; it was slightly higher at 7 days than 2 or 4 days after PHx. Therefore, the results indicated that hepatectomized zebrafish with knockdown of GrnA expression had impaired liver regeneration with correspondingly low levels of hepatocyte proliferation.</p><p>had a postoperative survival rate of approximately 91.25%, and a survival rate of 86.25% after overnight recovery. The liver was marked with EGFP expression driven by a liverspecific promoter, and the area of liver ventral lobe was calculated using ImageJ. After normalizing the liver area to the area before PHx, we found the control group livers could recover to their original size (101.5% ± 23.63%) within 7 days after PHx. However, the GrnA morphant had a slower recovery, and 7 days after PHx had only partially regenerated livers (58.06% ± 5.7%) (Figure <ref type="figure" target="#fig_3">2C-D</ref>). As shown in Figure <ref type="figure" target="#fig_3">2E</ref>,F, the number of PCNApositive hepatocytes in the control group was increased up to 7 days after PHx, peaking at 2 days after PHx. Conversely, the number of PCNA-positive hepatocytes in GrnA morphants was dramatically decreased compared to the control group at 2 and 4 days after PHx; it was slightly higher at 7 days than 2 or 4 days after PHx. Therefore, the results indicated that hepatectomized zebrafish with knockdown of GrnA expression had impaired liver regeneration with correspondingly low levels of hepatocyte proliferation.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Transcriptome Analysis</head><p>After finding that GrnA knockdown can limit regeneration, we characterized the transcriptional alterations during liver regeneration in control fish and those with GrnA knockdown using RNA-Seq and IPA. Canonical pathway analysis was performed on Ctrl-MO-injected controls and GrnA vivo-Mo-treated fish at 24 and 36 h after PHx, compared with 0 h after PHx. The comparisons of canonical pathways revealed significantly affected pathways related to the cell cycle, including chromosome replication, cyclins, and cell cycle regulation, among others. The heatmap for canonical pathway analysis in GrnA morphants at 24 h and 36 h after PHx showed lower activation z-scores compared with the control group (Figure <ref type="figure" target="#fig_5">3A</ref>). We then used the IPA downstream effector analysis to predict increases or decreases in downstream biological activities and functions. The comparison analysis of biofunctions revealed that cell survival, cell viability, and cell progression were activated at 24 h and 36 h after PHx. However, when comparing between Ctrl-MO and GrnA vivo-MO treatments after PHx, we found that the activation z-scores of diseases and biofunctions in GrnA morphants at 24 h and 36 h after PHx were lower than the control group (Figure <ref type="figure" target="#fig_5">3B</ref>). To further predict the downstream effectors of GrnA knockdown during liver regeneration, we compared the biofunctions and gene network analysis results for GrnA morphants at 24 h after PHx with those for controls. The biofunction analyses indicated enrichments in genes related to organismal development, tissue morphology, and cell death and survival with GrnA knockdown (Figure <ref type="figure" target="#fig_5">3C</ref>). The gene network analysis suggested potentially important roles of upregulated genes, including MMP9, SAT1, PTGS2, and TOB1, as well as downregulated genes, including HGF, MAP2K7, LRAT, and CCNE1, when GrnA was knocked down during liver regeneration (Figure <ref type="figure" target="#fig_5">3D</ref>). Overall, the RNA-seq analysis results suggested that GrnA knockdown delays liver regeneration possibly by diminishing activation of cell cycle processes. Among the predicted downstream genes, downregulated HGF was predicted as a key mediator of GrnA knockdown effects on liver regeneration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">GrnA Morphants Exhibited Impaired Liver Regeneration with Suppressed Cell Cycle and Cell Proliferation</head><p>According to transcriptomic analysis results, activation of the cell cycle and cell proliferation is a major event in liver regeneration. We therefore measured the proportions of hepatocytes in different stages of the cell cycle in GrnA morphants after PHx. Hepatocytes were isolated at 0 h and 24 h after PHx and stained with propidium iodide (PI) for cell cycle analysis by flow cytometry (Figure <ref type="figure" target="#fig_7">4A</ref>). The proportions of cells at each stage of the cell cycle were not different between control and GrnA morphants at 0 h after PHx (Figure <ref type="figure" target="#fig_7">4B</ref>); however, GrnA morphants showed increased percentages of cells at G0-G1 phase (78.9%) and decreased cell proportions in the S phase (17.4%) compared to the G0-G1 phase (49.5%) and the S phase (44.6%) of controls (Figure <ref type="figure" target="#fig_7">4C</ref>). This result suggested that the G1/S transition might not occur, and cell proliferation might be suppressed in GrnA morphants. Therefore, G1/S-associated cyclin genes, including ccnd1 and ccne, were selected for examination. In addition, ccna2, which peaks in middle of S phase, was also examined. The ccnd1 expression levels in GrnA morphants were significantly decreased compared with control group at 36 and 48 h after PHx, and their expression peaked late at 72 h after PHx (Figure <ref type="figure" target="#fig_7">4D</ref>). The ccne expression levels in the control group at 24 h and 36 h after PHx were dramatically activated, with 23.5-fold and 11.5-fold upregulation compared to 0 h after PHx, respectively. However, the expression pattern in GrnA morphants was flat, and the difference was especially obvious at 24 h and 36 h after PHx (Figure <ref type="figure" target="#fig_7">4E</ref>). The ccna2 expression levels of the control group peaked at 37.7-fold higher than 0 h after PHx; however, expression levels in the GrnA morphant were not highly elevated at 24 h and 36 h after PHx (Figure <ref type="figure" target="#fig_7">4F</ref>). We also examined myc expression, a transcription factor involved in cell proliferation, and the results showed that the increasing myc expression levels ranged from 8.4-fold to 16.1-fold higher at 12 h to 72 h in comparison with 0 h after PHx. Conversely, myc expression in the GrnA morphant was not elevated as much as in the control group at 36 h after PHx (Figure <ref type="figure" target="#fig_7">4G</ref>). These results indicate that the GrnA morphant not only maintained G1/S cell cycle arrest by a lack of ccnd1, ccne, and ccna2 upregulation, but it also had low cell proliferation according to lack of myc activation.   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Knockdown of GrnA Prevented Signaling through the HGF/C-Met Axis after Partial Hepatectomy</head><p>The transcriptome analysis suggested that a regulatory relationship may exist between GrnA and HGF/c-met axis after PHx. To clarify this mechanism, we examined the expression levels of HGFa and HGFb, which are paralogous genes in zebrafish, as well as c-met. HGFa expression showed peaks at 12 h and 48 h after PHx, with 29.3-fold and 11.8- </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Knockdown of GrnA Prevented Signaling through the HGF/C-Met Axis after Partial Hepatectomy</head><p>The transcriptome analysis suggested that a regulatory relationship may exist between GrnA and HGF/c-met axis after PHx. To clarify this mechanism, we examined the expression levels of HGFa and HGFb, which are paralogous genes in zebrafish, as well as c-met. HGFa expression showed peaks at 12 h and 48 h after PHx, with 29.3-fold and 11.8-fold upregulation compared to 0 h after PHx. The peak expression levels of HGFa were much lower in GrnA morphants after PHx (Figure <ref type="figure" target="#fig_9">5A</ref>). The HGFb expression pattern differed from HGFa after PHx, as it peaked with an eightfold higher level at 12 h after PHx and gradually declined to 1.9-fold elevation at 12 h after PHx, compared to 0 h after PHx. Similar to the HGFa result in the GrnA morphant, the HGFb upregulation was significantly lower at 12 h and 24 h after PHx than controls; however, a slightly increase was observed at 48 h after PHx in comparison with controls (Figure <ref type="figure" target="#fig_9">5B</ref>). The HGF-specific receptor, c-met, also showed expression levels from 24 h to 72 h after PHx that were lower in GrnA morphants than controls (Figure <ref type="figure" target="#fig_9">5C</ref>). Next, we examined the protein levels of HGF and c-met in GrnA morphants at 48 h after PHx by Western blotting. The results showed that c-met and HGF protein expression levels were lower than the control group, at 0.25-fold and 0.86-fold compared to controls, respectively (Figure <ref type="figure" target="#fig_9">5D</ref>). We also examined the expression of c-met upstream genes, MMP2, MIF, and YBX1, and downstream genes, Sub1, Rac1, rps6bk1, and FN1, at 36 h after PHx. The results indicated all of these genes were significantly lower in GrnA morphants than controls (Figure <ref type="figure" target="#fig_9">5E</ref>). Together, the results suggest a generally lower level of signaling through the HGF/c-met axis in morphants compared to controls, which would be expected to lead to impaired liver regeneration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Liver-Specific Expression of GrnA in Transgenic Zebrafish Promoted Hepatocyte Proliferation after Partial Hepatectomy</head><p>To understand whether liver regeneration would be promoted by GrnA, we generated a transgenic fish with liver-specific overexpression of GrnA, Tg(fabp10:GrnA/HcRed). The line was established by utilizing two Tol2 transposon-mediated transgenesis vectors. The first vector contained a zebrafish liver-specific fabp10 promoter/enhancer that drives expression of a tTA. The second vector contained an HcRed reporter gene that bi-directionally expresses GrnA in zebrafish. The genes are under the control of a TRE fused with CMV promoter, which is activated in liver by the tTA transactivator expressed by the first vector (Supplementary Figure <ref type="figure" target="#fig_3">S2A</ref>). The liver-specific overexpression of GrnA was verified in 7 h post-fertilization larvae by whole-mount in situ hybridization (Supplementary Figure <ref type="figure" target="#fig_3">S2B</ref>). The expression was also probed in livers of 6-month-old adult zebrafish (n = 5), which had a GrnA expression level 73.4-fold higher that wild-type zebrafish (Supplementary Figure <ref type="figure" target="#fig_3">S2C</ref>). The red fluorescent protein that was expressed by the HcRed/GrnA bi-directional vector was distributed homogeneously throughout the liver dorsal and ventral lobes in Tg(fabp10:GrnA/HcRed) (Supplementary Figure <ref type="figure" target="#fig_3">S2D</ref>). After validation of the transgenic, it was used for one-half ventral lobe PHx (Supplementary Figure <ref type="figure" target="#fig_3">S2E</ref>).</p><p>We then probed the effects on gene expression of growth factors, cell cycle-related proteins, and cell proliferation factors after PHx. The GrnA and HGF/c-met gene expression was also examined in the transgenic zebrafish after PHx. GrnA, HGFa, HGFb, and c-met were highly upregulated compared to controls, with 23-fold, 11.9-fold, 15.1-fold, and 4.7-fold differences, respectively, at 36 h after PHx, (Figure <ref type="figure" target="#fig_11">6A</ref>). The cell cycle regulatory genes, ccnd1 and ccne, were also more highly upregulated, with sevenfold and 12.8-fold differences compared to the control group at 36 h after PHx, respectively. Interestingly, ccna2 expression was not higher in the transgenic fish compared to controls. The cell proliferation regulatory gene, myc, was upregulated, as high as 24.6-fold over control (Figure <ref type="figure" target="#fig_11">6B</ref>). The liver regeneration was reflected by the numbers of PCNA-positive hepatocytes after PHx. Proliferating hepatocytes in liver-specific GrnA-overexpressing transgenic zebrafish were strongly increased at 2.7-fold over the number in the control group at 48 h after PHx (Figure <ref type="figure" target="#fig_11">6C</ref>). On the basis of these results, we concluded that liver-specific overexpression of GrnA promotes hepatocyte proliferation after PHx, probably via upregulation of the HGF/c-met axis.</p><p>morphants than controls (Figure <ref type="figure" target="#fig_9">5C</ref>). Next, we examined the protein levels of HGF and cmet in GrnA morphants at 48 h after PHx by Western blotting. The results showed that cmet and HGF protein expression levels were lower than the control group, at 0.25-fold and 0.86-fold compared to controls, respectively (Figure <ref type="figure" target="#fig_9">5D</ref>). We also examined the expression of c-met upstream genes, MMP2, MIF, and YBX1, and downstream genes, Sub1, Rac1, rps6bk1, and FN1, at 36 h after PHx. The results indicated all of these genes were significantly lower in GrnA morphants than controls (Figure <ref type="figure" target="#fig_9">5E</ref>). Together, the results suggest a generally lower level of signaling through the HGF/c-met axis in morphants compared to controls, which would be expected to lead to impaired liver regeneration.   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Discussion</head><p>The mechanisms of liver regeneration have been well studied over the past three decades. Many growth factors, cytokines, and transcription factors are now known to participate in regenerating the liver to sustain the physiological functions <ref type="bibr" target="#b9">[10]</ref>. A few of these factors have been functionally characterized and identified as being involved in signaling crosstalk. For example, in addition to its critical role not in early embryonic hepatic development <ref type="bibr" target="#b32">[33]</ref>, the HGF/c-met axis was found to be a key factor in liver regeneration after injury <ref type="bibr" target="#b4">[5]</ref>. Notably, HGF/c-Met is necessary for liver regeneration, and its role cannot be replaced by other growth factor signaling mechanisms <ref type="bibr" target="#b9">[10]</ref>. In previous studies, it was revealed that progranulin transcriptionally regulates c-met in zebrafish during early hepatic development <ref type="bibr" target="#b21">[22]</ref> and in mice during retinal regeneration <ref type="bibr" target="#b24">[25]</ref>. However, progranulin function in hepatocellular carcinoma is mediated through the mTOR pathway <ref type="bibr" target="#b33">[34]</ref>, and in cholangiocarcinoma, it involves the IL-6/progranulin/Akt axis <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b34">35]</ref>. Cholangiocarcinoma is a type of liver cancer with high mortality, and one of the most efficient therapies for this cancer is partial hepatectomy <ref type="bibr" target="#b35">[36,</ref><ref type="bibr" target="#b36">37]</ref>. On the basis of this previous work, we wanted to assess whether progranulin is involved in liver regeneration.</p><p>Zebrafish is an animal model with several advantages, including its fast growth and ease of observing liver regeneration. In our previous study, a liver-specific transgenic </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Discussion</head><p>The mechanisms of liver regeneration have been well studied over the past three decades. Many growth factors, cytokines, and transcription factors are now known to participate in regenerating the liver to sustain the physiological functions <ref type="bibr" target="#b9">[10]</ref>. A few of these factors have been functionally characterized and identified as being involved in signaling crosstalk. For example, in addition to its critical role not in early embryonic hepatic development <ref type="bibr" target="#b32">[33]</ref>, the HGF/c-met axis was found to be a key factor in liver regeneration after injury <ref type="bibr" target="#b4">[5]</ref>. Notably, HGF/c-Met is necessary for liver regeneration, and its role cannot be replaced by other growth factor signaling mechanisms <ref type="bibr" target="#b9">[10]</ref>. In previous studies, it was revealed that progranulin transcriptionally regulates c-met in zebrafish during early hepatic development <ref type="bibr" target="#b21">[22]</ref> and in mice during retinal regeneration <ref type="bibr" target="#b24">[25]</ref>. However, progranulin function in hepatocellular carcinoma is mediated through the mTOR pathway <ref type="bibr" target="#b33">[34]</ref>, and in cholangiocarcinoma, it involves the IL-6/progranulin/Akt axis <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b34">35]</ref>. Cholangiocarcinoma is a type of liver cancer with high mortality, and one of the most efficient therapies for this cancer is partial hepatectomy <ref type="bibr" target="#b35">[36,</ref><ref type="bibr" target="#b36">37]</ref>. On the basis of this previous work, we wanted to assess whether progranulin is involved in liver regeneration.</p><p>Zebrafish is an animal model with several advantages, including its fast growth and ease of observing liver regeneration. In our previous study, a liver-specific transgenic zebrafish Tg(fabp10:EGFP) was established to study development and disease longitudinally in the same animals <ref type="bibr">[38,</ref><ref type="bibr" target="#b38">39]</ref>. Therefore, we took advantage of this powerful model and performed survival surgery on the transgenic zebrafish to study liver regeneration.</p><p>First, we ensured the initiation of liver regeneration by monitoring the activation of the cell cycle and cell proliferation after partial hepatectomy. There are two lobes in zebrafish liver, the dorsal lobe (≈55.6% of liver) and ventral lobe (≈44.4% of liver), which are named on the basis of their relative positions in the body cavity (Figure <ref type="figure" target="#fig_1">1A</ref>). We performed a one-half partial hepatectomy on the ventral lobe because whole ventral lobe resection leads to poor regeneration (data not shown). The one-half resected ventral lobe was regenerated quickly in wild-type fish, recovering its original size within 7 days. During the process, cell cycle regulatory genes, including ccne, ccnd1, and ccna2, were upregulated. The induction of hepatocyte proliferation-related genes, including myc, foxm1, and jun, was also confirmed. These results were indicative of liver regeneration in hepatectomized wild-type zebrafish <ref type="bibr" target="#b31">[32]</ref>. C-met expression was activated, and the expression pattern was synchronized with the cell cycle regulatory genes, ccnd1 and ccne <ref type="bibr" target="#b13">[14]</ref>. Notably, liver expression of GrnA was also stimulated and peaked at 36 h after PHx. Interestingly, interleukin 6 (IL-6), a pro-inflammatory cytokine known to function upstream of progranulin in cancer progression <ref type="bibr" target="#b33">[34]</ref>, plays a critical role in early initiation of liver regeneration <ref type="bibr" target="#b4">[5]</ref>. Thus, IL-6 might be an upstream stimulator of progranulin upon liver injury as well. Together, these results indicated that aside from the role GrnA plays in embryonic hepatic outgrowth <ref type="bibr" target="#b21">[22]</ref>, it is also active in compensatory hepatocyte proliferation after injury.</p><p>To clarify the regulatory role of GrnA during liver regeneration, we used a reverse genetics approach to study the molecular mechanism. The loss-of-function GrnA morphant was established by intraperitoneal injection of Vivo-Morpholino in adult zebrafish <ref type="bibr" target="#b39">[40]</ref>. The Ctrl-MO was designed based on a 5 base-pair mismatch of GrnA vivo-MO and was injected into the control group <ref type="bibr" target="#b40">[41]</ref>. The results revealed that GrnA vivo-MO could inhibit GrnA expression efficiently and specifically. When GrnA expression was suppressed, the recovery capability of liver was attenuated; however, at late experimental time points, the recovery capability was restored, according to the increased PCNA-positive hepatocytes seen at 7 days after PHx. This result suggested that impaired GrnA expression can be compensated for by other processes. For instance, IGF-1 was reported as a co-induced growth factor by growth hormones <ref type="bibr" target="#b41">[42]</ref> that modulates the downstream PI3K/AKT pathway in liver regeneration <ref type="bibr" target="#b42">[43]</ref>.</p><p>Cell cycle processes are key for hepatocyte proliferation during liver regeneration. From our canonical pathway analysis of transcriptomic data, we discovered that cyclins and cell cycle regulators, chromosomal replication factors, and cell cycle checkpoint proteins were not highly expressed after partial hepatectomy in GrnA knockdown zebrafish. Further prediction of downstream effectors revealed that cell viability, cell cycle progression, and G1/S transition were likely to be less active under GrnA knockdown. Moreover, gene network analysis showed that HGF was downregulated by GrnA knockdown, which is also an important regulator of the cell cycle during liver regeneration <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b32">33]</ref>. However, another important gene from network analysis, MMP9, is upregulated under GrnA knockdown at 24 h PHx. Since loss of MMP9 delays liver regeneration <ref type="bibr" target="#b33">[34]</ref>, we speculate that MMP9 may not act downstream of GrnA in liver regeneration.</p><p>According to the transcriptomic analysis, activation of the cell cycle and promotion of cell proliferation were attenuated in the GrnA morphants. Therefore, we assessed the proportions of cells at each stage of the cell cycle and gene expression levels of cell cycle factors in GrnA morphants. The cell cycle progression was evaluated with PI staining. The proportions of hepatocytes at various cell cycle stages did not differ between controls and GrnA morphants at 0 h after PHx. At 24 h after PHx, hepatocytes in the control group had accumulated in S phase; however, the proportions of G0-G1 and S phase cells were similar from 0 h to 24 h after PHx. In addition, the proportion of G2-M cells did not increase significantly. Combined with the results showing lower levels of ccn1, ccne, and ccna2 expression at 36 h after PHx, these data indicate GrnA morphants are defective in cell proliferation upon partial hepatectomy. Additionally, the gene and protein expression of HGF paralogues <ref type="bibr" target="#b43">[44]</ref>, hgfa and hgfb, and c-met in the GrnA morphant after partial hepatectomy were lower than in controls from 12-72 h after PHx. These data suggest that knockdown of GrnA may cause impaired liver regeneration by attenuating the HGF/c-met axis. According to previous studies, c-met plays a critical role modulating not only G1/S phase <ref type="bibr" target="#b13">[14]</ref> but also G2/M progression <ref type="bibr" target="#b14">[15]</ref> during liver regeneration. Notably, suppression of the cell cycle regulatory genes occurred mostly before 36 h after PHx in the GrnA morphants. Thereafter, the fish showed upregulation of cell cycle regulators.</p><p>The gain-of-function liver-specific overexpression of GrnA in transgenic zebrafish caused abundant hepatocyte proliferation with highly upregulated HGF/c-met axis signaling after partial hepatectomy. Interestingly, myc expression was activated dramatically in the transgenic line at 36 h after PHx. A previous study demonstrated that progranulin can stimulate phosphorylation of myc through the ERK1/2 or PI3K pathways in breast cancer cells <ref type="bibr" target="#b44">[45]</ref>. However, the direct or indirect regulatory mechanism between progranulin and HGF in the context of zebrafish liver regeneration is still unclear. Previous evidence indicates that HGF and c-met can be regulated by AP-1 or EGFR <ref type="bibr">[46,</ref><ref type="bibr" target="#b46">47]</ref>. The effects of progranulin on transcriptional upregulation of c-met were also demonstrated in previous studies <ref type="bibr" target="#b21">[22,</ref><ref type="bibr" target="#b47">48]</ref>. Therefore, direct and indirect regulatory mechanisms between progranulin and c-met may be assessed in future studies on liver regeneration. Intriguingly, the recovery period for full liver regeneration in the GrnA-overexpressing line was still not less than 7 days (data not shown). The timing may therefore be set by another regulator, such as TGFβ <ref type="bibr" target="#b4">[5]</ref>, which may temper over-abundant cell proliferation during liver regeneration to prevent uncontrolled growth and potential carcinogenesis.</p><p>Overall, in this study, we show that the autocrine growth factor, progranulin, is highly expressed in liver regeneration, and it likely upregulates the HGF/c-met axis to promote compensatory hepatocyte proliferation during liver regeneration after partial hepatectomy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Zebrafish</head><p>The wild-type (AB) zebrafish (Danio rerio), Tg(fabp10:EGFP), and Tg(fabp10:GrnA/HcRed) were used for experiments at 6 months of age. Approximately 30 fish of mixed sex were kept in recirculation systems (≈28 • C water, pH 7.5-8) in 10 L aquaria under a 14:10 h light/dark cycle; fish were fed twice daily <ref type="bibr" target="#b48">[49]</ref>. Tricaine methanesulfonate (MS-222) (0.125 mg/mL) (Sigma-Aldrich Inc., St. Louis, MO, USA) was used as a zebrafish anesthetic agent, and overdose of MS-222 (500 mg/L) was used for zebrafish euthanasia in all experiments. The animal protocols used in this study were approved by the Institutional Animal Care and Use Committee of Academia Sinica (AS IACUC), Taiwan.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Morpholino Design and Intraperitoneal Injection</head><p>Vivo-Morpholinos were synthesized by Gene Tools (Philomath, Oregon, USA) and designed to inhibit mRNA splicing by targeting the junction between exon 6 and intron 6 in the zebrafish GrnA gene (Table <ref type="table" target="#tab_0">1</ref>). Intraperitoneal injections of 6.4 µg/fish Vivo-Morpholino were made in adult zebrafish. Briefly, adult fish were anesthetized with tricaine and quickly transferred to a sponge immersed in tricaine on a microscope stage. Working quickly, a needle was carefully inserted into the midline between the pelvic fins. The needle was pointed toward the rostral end of the animal and inserted closer to the pelvic girdle than the anus. PBS, GrnA vivo-MO, Ctrl-MO, or GrnA vivo-MO sense were injected to adult fish. After injection, the needle was withdrawn, and the fish was immediately transferred back to a warm-water (≈28.5 • C) tank for recovery <ref type="bibr" target="#b49">[50]</ref>. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Partial Hepatectomy</head><p>The adult zebrafish at 6 months old were starved for 24 h before partial hepatectomy. The fish were anesthetized with tricaine and placed on a sponge immersed in tricaine. A 5 mm 1-shaped incision was made through the ventral body skin, caudal to the ventral fin and 3 mm medial to the pectoral fin. Then, forceps and fine-spring scissors were used to resect one-half of the ventral liver lobe. After the partial hepatectomy, the fish were allowed to recover in fish water at room temperature for 2 h and then maintained at 28 • C <ref type="bibr" target="#b31">[32]</ref>. The fish were monitored daily and analyzed at different times. Tissue samples were collected at the distal tip of the regenerating liver lobe.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">RNA Sequencing and Analysis</head><p>Total RNA was purified from liver tissue of five fish per group of control and GrnA morphant fish at 0, 24, and 36 h after PHx. The RNA was sequenced using Illumina NextSeq sequencing (Illumina, San Diego, CA, USA). Primary analysis was performed using the Differential Gene Expression (DGE) analysis pipeline. The data are expressed as log 2 -fold changes of gene expression. The log 2 -fold changes in gene expression were determined by comparing the FPKM values of the control and GrnA-morphant fish. Genes with p-value ≤ 0.05 and ≥1.5-fold changes were considered significantly differentially expressed. The canonical pathway, disease and biofunction analysis, and gene network analyses were performed using Ingenuity pathway analysis (IPA) software (v1.20.4, QIA-GEN IPA, Germany).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.5.">Cell Cycle Analysis by Flow Cytometry</head><p>The liver tissue was treated with 0.25% trypsin for 20 min and mixed well by pipetting every 5 min. FBS was added to stop the liver cell digestion, and samples were centrifuged at 1000 rpm for 10 min. Liver cells (1 × 106) were harvested and washed in cold PBS. The cells were resuspended in 200 µL cold PBS, and 200 µL cells were slowly added to cold 70% ethanol. Fixation was performed overnight in 70% ethanol at -20 • C. The cells were then centrifuged at 2000 rpm for 10 min at 4 • C, and the supernatant was carefully aspirated. Then, the cells were resuspended in PI master mix (40 µg/mL PI + 100 µg/mL RNase) and incubated at 37 • C for 30 min [51]. Finally, DNA contents of liver cells were measured by flow cytometry (Attune NxT, Invitrogen, Waltham, MA, USA) and analyzed by Flow-Jo software.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.6.">Quantitative Real-Time PCR</head><p>The expression levels of HGF/c-met signaling components, cell cycle regulatory genes, and cell proliferation-related genes were assessed in adult zebrafish treated with Ctrl-MO and GrnA vivo-MO at 0 to 72 h after PHx. Total RNA was extracted from each sample composed of 5 tips of remaining liver ventral lobe using TOOLSmart RNA Extractor (Biotools, New Taipei City, Taiwan), and 1 µg of total RNA was reverse transcribed using High Capacity cDNA Archive Kit (ABI). Quantitative real-time PCR analysis was performed using Power SYBR Green PCR Master Mix (ABI, Thermo Fisher Scientific, Waltham, MA, USA) according to the manufacturer's instructions. The primers were designed on Primer3 online software (v0.4.0) (Table <ref type="table">2</ref>), and EF1a mRNA was used to normalize the relative mRNA abundance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.8.">Imaging</head><p>All two-dimensional images were captured using Zeiss SV-11 APO Microscope and SPOT RT3 color digital camera (Zeiss, Jena, Germany) and analyzed with SPOT image software (v5.6). The liver size was quantified by measuring the fluorescence intensity and analyzed with ImageJ (Java 1.8.0_172).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.9.">Statistical Analysis</head><p>Fifteen fish were used per experimental group at each time point. Three independent replicates were performed. Data are presented as mean ± SD (standard deviation). Twotailed unpaired Student's t-test was used to determine the significance of differences between groups (* p ≤ 0.05, ** p ≤ 0.01, *** p ≤ 0.001).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusions</head><p>In this study, we found that knockdown of zebrafish GrnA by IP-injection of Vivo-Morpholino led to impaired liver regeneration in partially hepatectomized zebrafish. Furthermore, inactivation of the cell cycle and suppression of cell proliferation were induced in the GrnA morphant, as indicated by relative downregulation of ccnd1, ccne, ccna2, and myc. Overall, our data suggest that GrnA positively regulates the ligand and receptor of HGF/c-met signaling genes to promote compensatory hepatocyte proliferation after partial hepatectomy.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Liver regeneration was induced by one-half ventral lobe partial hepatectomy in 7 days. (A) Ventral view of Tg(fabp10:EGFP). The green fluorescent area marked by the red dotted line is the liver of Tg(fabp10:EGFP). (B) Schematic</figDesc><graphic coords="3,47.94,143.35,498.39,530.47" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Liver regeneration was induced by one-half ventral lobe partial hepatectomy in 7 days. (A) Ventral view of Tg(fabp10:EGFP). The green fluorescent area marked by the red dotted line is the liver of Tg(fabp10:EGFP). (B) Schematic diagram of one-half ventral lobe partial hepatectomy (PHx). The regenerating ventral lobe is shown at 0 h (C), 96 h (D), and 168 h (E) after PHx. Area marked by the red dotted line is the liver ventral lobe. Yellow dotted line, the site of PHx. Scale bar: 1 mm. Gene expression was examined by quantitative PCR. Cell cycle regulatory genes included (F) ccnd1, (G) ccne, and (H) ccna2. Cell proliferation-associated genes included (I) myc, (J) foxm1, and (K) jun. (L) Gene expression of c-met. (M) Gene expression of GrnA. The relative expression levels compared to control at 0 h PHx are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. GrnA morphant exhibited impaired liver regeneration after PHx. (A) GrnA gene expression was examined by quantitative PCR after PHx. The relative expression levels are presented as mean ± SD, compared to control group at 0 h PHx. (B) Protein levels of GrnA and GAPDH were examined by Western blot analysis at 2 days after PHx. GrnA protein levels were normalized to GAPDH and then fold-change was calculated compared to control group. The values are presented as mean ± SD. (C) Partial hepatectomy in control (upper) and GrnA morphant (lower) was carried out on day 0.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. GrnA morphant exhibited impaired liver regeneration after PHx. (A) GrnA gene expression was examined by quantitative PCR after PHx. The relative expression levels are presented as mean ± SD, compared to control group at 0 h PHx. (B) Protein levels of GrnA and GAPDH were examined by Western blot analysis at 2 days after PHx. GrnA protein levels were normalized to GAPDH and then fold-change was calculated compared to control group. The values are presented as mean ± SD. (C) Partial hepatectomy in control (upper) and GrnA morphant (lower) was carried out on day 0. The regenerating liver ventral lobe is shown at 2, 4, and 7 days after PHx. White dotted line indicates liver ventral lobe. Red dotted line shows the site of PHx. Scale bar: 1 mm. (D) Liver ventral lobe area after PHx is shown in (C). The area was normalized to control uncut group and presented as percentage; mean ± SD. (E) Immunohistochemical staining of PCNA in liver ventral lobe at 0, 2, 4, and 7 days after PHx. Red arrowhead indicates the PCNA-positive cells. Scale bar: 50 µm. (F) Number of PCNA-positive cells was quantified after PHx, as shown in (E). The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Canonical pathway, and functional and gene interaction network analyses of control and GrnA Mo-treated animals at 0, 24, and 36 h after PHx. (A) Heatmap shows canonical pathway analysis in comparison to control and GrnA Mo</figDesc><graphic coords="7,103.23,457.89,382.91,187.68" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Canonical pathway, and functional and gene interaction network analyses of control and GrnA Mo-treated animals at 0, 24, and 36 h after PHx. (A) Heatmap shows canonical pathway analysis in comparison to control and GrnA Mo treatments at 24 and 36 h after PHx versus 0 h after PHx. (B) The heatmap shows disease and biofunctional analyses of control and GrnA Mo treatment at 24 and 36 h after PHx versus 0 h after PHx. Activation z-score indicates activation states of upstream transcriptional regulators: "activated" (orange) or "inhibited" (blue). Significantly activated or inhibited indicates an overlap p-value ≤ 0.05 and an z-score ≥ 1.5 (or ≤-1.5). (C) The top ranked diseases and biofunctions in control Mo versus GrnA Mo treatment at 24 h PHx. The threshold line represents a p-value of 0.05. (D) The gene interaction network was predicted for liver regeneration. The lines represent direct or indirect gene-to-gene interactions, and the color represents fold change. The pathway, functional analyses, and network analyses were generated using IPA. * more than one ID linked to this gene.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Cell cycle progression and cell proliferation were suppressed in GrnA morphants after PHx. (A) Cell cycle analysis of hepatectomized control and GrnA morphant zebrafish for 0 h (upper) and 24 h (lower) after PHx. PI staining was performed, and samples were analyzed using flow cytometry. The proportion of cells at each stage at 0 h (B) and 24 h (C) after PHx was analyzed by Flow-Jo software and is presented as mean ± SD. The cell cycle regulatory genes included (D) ccnd1, (E) ccne, and (F) ccna2, and (G) myc, the cell proliferation related gene, was probed by quantitative PCR. Data are shown as relative expression of indicated genes normalized to control 0 h after PHx. EF1a served as the internal control. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy.</figDesc><graphic coords="8,36.84,107.72,520.50,507.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Cell cycle progression and cell proliferation were suppressed in GrnA morphants after PHx. (A) Cell cycle analysis of hepatectomized control and GrnA morphant zebrafish for 0 h (upper) and 24 h (lower) after PHx. PI staining was performed, and samples were analyzed using flow cytometry. The proportion of cells at each stage at 0 h (B) and 24 h (C) after PHx was analyzed by Flow-Jo software and is presented as mean ± SD. The cell cycle regulatory genes included (D) ccnd1, (E) ccne, and (F) ccna2, and (G) myc, the cell proliferation related gene, was probed by quantitative PCR. Data are shown as relative expression of indicated genes normalized to control 0 h after PHx. EF1a served as the internal control. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Knockdown of GrnA decreased the expression of HGF/c-met axis in hepatectomized zebrafish. Quantitative PCR analysis of zebrafish HGF paralogs, (A) HGFa and (B) HGFb, as well as the HGF-specific receptor, (C) c-met, in control and</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Figure 5 .</head><label>5</label><figDesc>Figure5. Knockdown of GrnA decreased the expression of HGF/c-met axis in hepatectomized zebrafish. Quantitative PCR analysis of zebrafish HGF paralogs, (A) HGFa and (B) HGFb, as well as the HGF-specific receptor, (C) c-met, in control and GrnA morphant zebrafish after PHx. The relative expression levels compared to control group at 0 h after PHx are presented as mean ± SD. EF1a served as the internal control. (D) Protein levels of p-met, HGF, and GAPDH were examined by Western blot analysis at 48 h after PHx. The levels of p-met and HGF proteins were normalized to GAPDH protein levels and then compared to control group. The fold change compared to controls is presented as mean ± SD. (E) Quantitative PCR analysis of c-met upstream signaling-related genes, including MMP2, MIF, and YBX1, and c-met downstream signaling-related genes, including Sub1, Rac1, rps6kb1, and Fn1. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy; p-met, phospho-met.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 μm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc><graphic coords="11,38.82,85.19,517.98,354.33" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 µm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Vivo-Morpholinos used in this study.</figDesc><table><row><cell>Vivo-Morpholino Name</cell><cell>Sequence 5 to 3</cell></row><row><cell>GrnA vivo-MO</cell><cell>GGCTTAACTCTGCTCAATACCTTTT</cell></row><row><cell>Ctrl-MO</cell><cell>GCCTTAAATCTCCTAAATACATTTT</cell></row><row><cell>GrnA vivo-MO sense</cell><cell>AAAAGGTATTGAGCAGAGTTAAGCC</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments:</head><p>We are grateful to all the following individuals for their kind assistance: <rs type="person">Ching-Chun Lin</rs> for help with RNA QC and <rs type="person">Shin-Yi Du</rs> for help with flow cytometry in the <rs type="institution" subtype="infrastructure">Biochemical core facility</rs>, <rs type="institution">Institute of Cellular and Organismic Biology, Academia Sinica</rs>; <rs type="person">Bo-hung Lin</rs> for help with zebrafish animal experiments in the <rs type="institution" subtype="infrastructure">Taiwan Zebrafish Core facility</rs> at <rs type="institution">Academia Sinica (TZCAS)</rs>; <rs type="institution">Taiwan Mouse Clinic, Academia Sinica</rs>, and <rs type="institution">Taiwan Animal Consortium</rs> for the technical support in paraffin embedding and paraffin section; and <rs type="person">Hung-Ling Huang</rs> for help with zebrafish maintenance in the <rs type="institution">Institute of Cellular and Organismic Biology, Academia Sinica</rs>.</p></div>
+			</div>
+			<div type="funding">
+<div><p>Funding: This research was funded by <rs type="funder">Ministry of Science and Technology, Taiwan</rs> (grant number: <rs type="grantNumber">104-2321-B-001-007</rs> and <rs type="grantNumber">104-2313-B-001-005</rs>) and <rs type="funder">Institute of Cellular and Organismic Biology</rs>, <rs type="funder">Academia Sinica, Taiwan</rs>.</p><p>Institutional Review Board Statement: All the animal protocols used in this study had been evaluated and approved by the <rs type="institution">Institutional Animal Care and Use Committee of Academia Sinica (AS IACUC)</rs>, <rs type="funder">Taiwan</rs> (Protocol ID: <rs type="grantNumber">12-01-307</rs>).</p><p>Informed Consent Statement: Not applicable.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_PCkTCdw">
+					<idno type="grant-number">104-2321-B-001-007</idno>
+				</org>
+				<org type="funding" xml:id="_jHmnkyH">
+					<idno type="grant-number">104-2313-B-001-005</idno>
+				</org>
+				<org type="funding" xml:id="_t7bGEHq">
+					<idno type="grant-number">12-01-307</idno>
+				</org>
+			</listOrg>
+
+			<listOrg type="infrastructure">
+				<org type="infrastructure">					<orgName type="extracted">Biochemical core facility</orgName>
+				</org>
+				<org type="infrastructure">					<orgName type="extracted">Taiwan Zebrafish Core facility</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Data Availability Statement: Not applicable.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Primer Name</head><p>Gene Species Sequence 5 -3</p><p>Danio rerio CTTTTCCTTTCCCATGATTGA</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.7.">Immunohistochemistry and Western Blots</head><p>For immunohistochemistry, 10% neutral buffered formalin-fixed liver tissues were sectioned and hybridized with a PCNA antibody (PC10; Abcam, Cambridge, UK). The liver samples were collected and analyzed by Western blot to assess GrnA, HGF, and c-met expression. The lysates were hybridized with the following primary antibodies: polyclonal anti-GrnA antibody (1:1000), which was produced by immunizing BALB/c mice with 4MAPS peptide EWEDHKQKKPETQRTTTRPTG (corresponding to residues 244-264 of GrnA) (LTK Biolab Incorporation, New Taipei City, Taiwan), HGF antibody (1:1000; Aviva Systems Biology, San Diego, CA, USA), c-met antibody (1:1000, sc-10; Santa Cruz Biotechnologies, Santa Cruz, CA, USA), and GAPDH antibody (1:1000; AnaSpec, Fremont, CA, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary Materials:</head><p>The following are available online at <ref type="url" target="https://www.mdpi.com/article/10.3390/ijms222011217/s1">https://www.mdpi.com/article/10  .3390/ijms222011217/s1</ref>. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest:</head><p>The authors declare no conflict of interest.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Four grams of glucose</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Wasserman</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/ajpendo.90563.2008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Physiol. Metab</title>
+		<imprint>
+			<biblScope unit="volume">296</biblScope>
+			<biblScope unit="page" from="11" to="E21" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Detoxification pathways in the liver</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Grant</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF01797915</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Inherit. Metab. Dis</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="421" to="430" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Bile Formation and Secretion</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Boyer</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cphy.c120027</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Compr. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="1035" to="1078" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Regulatory phases of early liver development: Paradigms of organogenesis</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Zaret</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrg837</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Genet</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="499" to="512" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Liver regeneration: From myth to mechanism</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Taub</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrm1489</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Mol. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="836" to="847" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<monogr>
+		<title level="m" type="main">Liver regeneration. Hepatol</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fausto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Riehle</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hep.20969</idno>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="45" to="S53" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ferlay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Soerjomataram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Torre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jemal</surname></persName>
+		</author>
+		<idno type="DOI">10.3322/caac.21492</idno>
+	</analytic>
+	<monogr>
+		<title level="j">CA Cancer J. Clin</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="394" to="424" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Treatment of Liver Cancer. Cold Spring Harb</title>
+		<author>
+			<persName><forename type="first">C.-Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K.-F</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P.-J</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/cshperspect.a021535</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Perspect. Med</title>
+		<imprint>
+			<date type="published" when="2015-05">2015, 5, a021535</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Liver cirrhosis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Schuppan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">H</forename><surname>Afdhal</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(08)60383-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">371</biblScope>
+			<biblScope unit="page" from="838" to="851" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Regulation of liver regeneration by growth factors and cytokines</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Böhm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">A</forename><surname>Köhler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Speicher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Werner</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/emmm.201000085</idno>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO Mol. Med</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="294" to="305" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Control mechanism of the circadian clock for timing of cell division in vivo</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Matsuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yamaguchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mitsui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Emi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Shimoda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Okamura</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1086271</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">302</biblScope>
+			<biblScope unit="page" from="255" to="259" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">U</forename><surname>Schibler</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1090810</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Liver Regeneration Clocks On. Sci</title>
+		<imprint>
+			<biblScope unit="volume">302</biblScope>
+			<biblScope unit="page" from="234" to="235" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Timing of hepatocyte entry into DNA synthesis after partial hepatectomy is cell autonomous</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Weglarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Sandgren</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.220430497</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl. Acad. Sci. USA 2000</title>
+		<meeting>Natl. Acad. Sci. USA 2000</meeting>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="12595" to="12600" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Met provides essential signals for liver regeneration</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Borowiak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Garratt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wüstefeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Strehle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Trautwein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Birchmeier</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0403412101</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="10608" to="10613" />
+			<date type="published" when="2004">2004</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Loss of c-Met Disrupts Gene Expression Program Required for G2/M Progression during Liver Regeneration in Mice</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Factor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Seo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ishikawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kaposi-Novak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Marquardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Conner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Thorgeirsson</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0012739</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<date type="published" when="2010">2010. 12739</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">The MET receptor tyrosine kinase in invasion and metastasis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Benvenuti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Comoglio</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcp.21183</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">213</biblScope>
+			<biblScope unit="page" from="316" to="325" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Hepatocyte growth factor/c-met signaling pathway is required for efficient liver regeneration and repair</title>
+		<author>
+			<persName><forename type="first">C.-G</forename><surname>Huh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Factor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sánchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Uchida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Conner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Thorgeirsson</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0306068101</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="4477" to="4482" />
+			<date type="published" when="2004">2004</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Growth factor signal transduction immediately after two-thirds partial hepatectomy in the rat</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Stolz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Mars</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Michalopoulos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="3954" to="3960" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">The five amino acid-deleted isoform of hepatocyte growth factor promotes carcinogenesis in transgenic mice</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Defrances</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Michalopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zarnegar</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/sj.onc.1202379</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Oncogene</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="887" to="895" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Liver regeneration</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Michalopoulos</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcp.21172</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">213</biblScope>
+			<biblScope unit="page" from="286" to="300" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Progranulin (granulin-epithelin precursor, PC-cell-derived growth factor, acrogranin) mediates tissue repair and tumorigenesis</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bateman</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00109-003-0474-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Med</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="600" to="612" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Progranulin A-mediated MET Signaling Is Essential for Liver Morphogenesis in Zebrafish</title>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">-C</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-Y</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-W</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G.-H</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-C</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename></persName>
+		</author>
+		<idno type="DOI">10.1074/jbc.M110.138743</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">285</biblScope>
+			<biblScope unit="page" from="41001" to="41009" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Liver Development, Regeneration, and Carcinogenesis</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W C</forename><surname>Kung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">S</forename><surname>Currie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Ross</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2010/984248</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Biotechnol</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2010">2010. 2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Restoration of Liver Mass after Injury Requires Proliferative and Not Embryonic Transcriptional Patterns</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Otu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Naxerova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Can</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nesbitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Libermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Karp</surname></persName>
+		</author>
+		<idno type="DOI">10.1074/jbc.M608441200</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">282</biblScope>
+			<biblScope unit="page" from="11197" to="11204" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Progranulin promotes the retinal precursor cell proliferation and the photoreceptor differentiation in the mouse retina</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kuse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tsuruma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sugitani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Izawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ohno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shimazawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hara</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep23811</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<date type="published" when="2016">2016, 6, 23811</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Interleukin-6-driven progranulin expression increases cholangiocarcinoma growth by an Akt-dependent mechanism</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Frampton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Invernizzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bernuzzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Pae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Quinn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Horvat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Galindo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mcmillin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Cooper</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/gutjnl-2011-300643</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Gut</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="268" to="277" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<monogr>
+		<title level="m" type="main">Progranulin and cholangiocarcinoma: Another bad boy on the block! Gut</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Alvaro</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/gutjnl-2011-301518</idno>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="170" to="171" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Activation of Notch signaling pathway precedes heart regeneration in zebrafish</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Koth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Buscher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kawakami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Itoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Raya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sternik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Tsai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rodríguez-Esteban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Izpisúa-Belmonte</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1834204100</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="11889" to="11895" />
+			<date type="published" when="2003">2003</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Regulation of zebrafish fin regeneration by microRNAs</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Thatcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Paydar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Patton</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0803713105</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl. Acad. Sci</title>
+		<meeting>Natl. Acad. Sci<address><addrLine>USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="18384" to="18389" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">ErbB2 and ErbB3 regulate amputation-induced proliferation and migration during vertebrate regeneration</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rojas-Muñoz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rajadhyksha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gilmour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Van Bebber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Antos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Esteban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nüsslein-Volhard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C I</forename><surname>Belmonte</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ydbio.2008.12.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Biol</title>
+		<imprint>
+			<biblScope unit="volume">327</biblScope>
+			<biblScope unit="page" from="177" to="190" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Neuronal regeneration in a zebrafish model of adult brain injury</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kishimoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Shimizu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sawamoto</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/dmm.007336</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dis. Model. Mech</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="200" to="209" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Liver growth in the embryo and during liver regeneration in zebrafish requires the cell cycle regulator, uhrf1</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Sadler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Krahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gaur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ukomadu</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0610774104</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="1570" to="1575" />
+			<date type="published" when="2007">2007</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Scatter factor/hepatocyte growth factor is essential for liver development</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bladt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goedecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Brinkmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zschiesche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sharpe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gherardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Birchmeler</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/373699a0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">373</biblScope>
+			<biblScope unit="page" from="699" to="702" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Interleukin-6-stimulated progranulin expression contributes to the malignancy of hepatocellular carcinoma cells by activating mTOR signaling</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tang</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep21260</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<date type="published" when="2016">2016. 21260</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Progranulin modulates cholangiocarcinoma cell proliferation, apoptosis, and motility via the PI3K/pAkt pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Daya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Loilome</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Techasen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thanee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sa-Ngiamwibool</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Titapun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Yongvanit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Namwat</surname></persName>
+		</author>
+		<idno type="DOI">10.2147/OTT.S155511</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Oncol. Targets Ther</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="395" to="408" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Guidelines for the diagnosis and treatment of cholangiocarcinoma: An update</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Khan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Davidson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Goldin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Heaton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Karani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pereira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Rosenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tait</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Taylor-Robinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Thillainayagam</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/gutjnl-2011-301748</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Gut</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="1657" to="1669" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Pinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Berlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Chari</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Diagnosis and Treatment of Cholangiocarcinoma. Oncogene</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="43" to="57" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">435-bp liver regulatory sequence in the liver fatty acid binding protein (L-FABP) gene is sufficient to modulate liver regional expression in transgenic zebrafish</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Her</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Yeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/dvdy.10324</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Dyn</title>
+		<imprint>
+			<biblScope unit="volume">227</biblScope>
+			<biblScope unit="page" from="347" to="356" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">In vivo studies of liver-type fatty acid binding protein (L-FABP) gene expression in liver of transgenic zebrafish (Danio rerio)</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Her</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-C</forename><surname>Chiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W.-Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0014-5793(03)00157-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">538</biblScope>
+			<biblScope unit="page" from="125" to="133" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Vivo-Morpholino knockdown of αIIb: A novel approach to inhibit thrombocyte function in adult zebrafish</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">P</forename><surname>Radhakrishnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Rajpurohit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kulkarni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jagadeeswaran</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bcmd.2009.12.004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Blood Cells Mol. Dis</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="169" to="174" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Robu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Larson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nasevicius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Beiraghi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Brenner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Farber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Ekker</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pgen.0030078</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genet</title>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note>p53 Activation by Knockdown Technologies 3, e78. [CrossRef</note>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Progranulin compensates for blocked IGF-1 signaling to promote myotube hypertrophy in C2C12 myoblasts via the PI3K/Akt/mTOR pathway</title>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-C</forename><surname>Tai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename><surname>Wu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.febslet.2012.07.077</idno>
+	</analytic>
+	<monogr>
+		<title level="j">FEBS Lett</title>
+		<imprint>
+			<biblScope unit="volume">586</biblScope>
+			<biblScope unit="page" from="3485" to="3492" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Impaired liver regeneration in Nrf2 knockout mice: Role of ROS-mediated insulin/IGF-1 resistance</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Beyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Teupser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">A D</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bugnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Hildt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Thiery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">W</forename><surname>Kan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Werner</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/sj.emboj.7601950</idno>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO J</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="212" to="223" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Growth Factor Signaling in Intrapancreatic Ductal Cells Drives Pancreatic Morphogenesis</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Delous</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Bosch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Robertson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hesselson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y R</forename><surname>Stainier</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Hepatocyte</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pgen.1003650</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genet</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<date type="published" when="2013">2013. 1003650</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Signaling Pathway of GP88 (Progranulin) in Breast Cancer Cells: Upregulation and Phosphorylation of c-myc by GP88/Progranulin in Her2-Overexpressing Breast Cancer Cells</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Yue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Serrero</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Breast Cancer Basic Clin. Res</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="71" to="77" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Transcriptional activation of the Hepatocyte Growth Factor receptor (c-met) gene by its ligand (Hepatocyte Growth Factor) is mediated through AP-1</title>
+		<author>
+			<persName><forename type="first">D.-W</forename><surname>Seol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zarnegar</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/sj.onc.1203404</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Oncogene</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1132" to="1137" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Regulation of HGF Expression by ∆EGFR-Mediated c-Met Activation in Glioblastoma Cells</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Garnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Chumbalkar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Vaillant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Gururaj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Latha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Priebe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Colman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Elferink</surname></persName>
+		</author>
+		<idno type="DOI">10.1593/neo.121536</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neoplasia</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Progranulin regulates zebrafish muscle growth and regeneration through maintaining the pool of myogenic progenitor cells</title>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W.-;</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G.-H</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-Y</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z.-K</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-Y</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-H</forename><surname>Liao</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep01176</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="page" from="3" to="01176" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Stages of embryonic development of the zebrafish</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kimmel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">W</forename><surname>Ballard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Kimmel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ullmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Schilling</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/aja.1002030302</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Dyn</title>
+		<imprint>
+			<biblScope unit="volume">203</biblScope>
+			<biblScope unit="page" from="253" to="310" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Intraperitoneal Injection into Adult Zebrafish</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Kinkel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Eames</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">H</forename><surname>Philipson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Prince</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Vis. Exp</title>
+		<imprint>
+			<biblScope unit="page">2126</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Flow Cytometric Analysis of Cells Using an Antibody to a Surface Antigen</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Ormerod</surname></persName>
+		</author>
+		<idno type="DOI">10.1385/0-89603-204-3:373</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Immunochem. Protoc</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="373" to="380" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

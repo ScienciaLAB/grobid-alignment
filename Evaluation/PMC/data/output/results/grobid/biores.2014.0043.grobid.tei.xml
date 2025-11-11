@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Aged Mice Repeatedly Injected with Plasma from Young Mice: A Survival Study</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Mary Ann Liebert Inc</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2014-10">2014-10</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Dmytro</forename><surname>Shytikov</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Olexiy</forename><surname>Balva</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Edouard</forename><surname>Debonneuil</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Pavel</forename><surname>Glukhovskiy</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Iryna</forename><surname>Pishel</surname></persName>
+						</author>
+						<title level="a" type="main">Aged Mice Repeatedly Injected with Plasma from Young Mice: A Survival Study</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">BioResearch Open Access</title>
+						<title level="j" type="abbrev">BioResearch Open Access</title>
+						<idno type="ISSN">2164-7860</idno>
+						<imprint>
+							<publisher>Mary Ann Liebert Inc</publisher>
+							<biblScope unit="volume">3</biblScope>
+							<biblScope unit="issue">5</biblScope>
+							<biblScope unit="page" from="226" to="232"/>
+							<date type="published" when="2014-10" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">DD7DC073D91B8129B81CEC8EFC28CC48</idno>
+					<idno type="DOI">10.1089/biores.2014.0043</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>aging; immunology</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>It was reported using various biological models that the administration of blood factors from young animals to old animals could rejuvenate certain functions. To assess the anti-aging effect of young blood we tested the influence of repeated injections of plasma from young mice on the lifespan of aged mice. One group of 36 CBA/Ca female mice aged 10-12 months was treated by repeated injections of plasma from 2-to 4-month-old females (averaging 75-150 lL per injection, once intravenously and once intraperitoneally per week for 16 months). Their lifespan was compared to a control group that received saline injections. The median lifespan of mice from the control group was 27 months versus 26.4 months in plasma-treated group; the repeated injections of young plasma did not significantly impact either median or maximal lifespan.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>T he deterioration of various organs and system functions with age is well documented. Numerous dysfunctions in metabolism, the cardiovascular system, and the immune system lead to the development of specific diseases associated with aging that are the main cause of death in older age groups.</p><p>Various studies have reported health improvements in old mice that were treated with blood factors from young mice, either through heterochronic parabiosis, plasma, or mesenchymal stem cell engraftment. <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2</ref> This potentially life-extending therapy could occur in humans with blood transfusions, so gathering statistics in humans and identifying the ''good'' factors in plasma could be key for improving health in an aging population. Positive effects may be seen during injections of plasma from young donors to old recipients. In particular, injections of the platelet-rich plasma (including autologous injections) seemed to have positive effects in countering cell senescence, promoting skin rejuvenation, and improving several pathologic conditions. <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> However, opposing data have also been reported. In a classical work by Carrel and Ebeling, <ref type="bibr" target="#b6">7</ref> serum from old animals was found to inhibit the growth of cell cultures. More re-cently, Villeda et al. <ref type="bibr" target="#b7">8</ref> showed that injection of plasma from older animals to young animals can cause age-related changes in the nervous system of the young recipients. Effects of contact with systemic environments between young and old animals have also been studied. <ref type="bibr" target="#b7">8</ref> This and other works suggest that transferring of plasma from old animals can induce age-related changes in different organs in young animals.</p><p>Such reports suggest that the old animals contain factors that control the rate of aging, and that transferring plasma from young animals can be beneficial for aging mice and induce some type of rejuvenation.</p><p>Here, aged mice were repeatedly injected with plasma from young mice, and we observed the effects on lifespan and on markers of aging (CD4/8 ratio in peripheral blood and plasma thyroxine level).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and Methods</head><p>Two groups of aged mice followed for survival Long-lived CBA/Ca mice were selected for the experiment to eliminate the effect of young plasma injections on the development of certain types of age-related pathologies and to assess the impact on the species life span of mice generally.</p><p>Seventy-two CBA/Ca female mice aged 10 months (n = 7), 11 months (n = 34), and 12 months (n = 31) were randomly divided into two groups of equal age distribution and size (n = 36). The treatment group was repeatedly injected with young heparinized plasma, and the control group was repeatedly injected with saline with the same heparin concentration. All manipulations were carried out in accordance with the guidelines established by the D. F. Chebotaryov State Institute of Gerontology Administrative Panel for Lab Animal Care. The mice were housed in nine cages, with each cage containing approximately the same number of treated and control mice, for better comparability. Mice received food and water ad libitum. Temperature was 21 -1°C.</p><p>Deaths were checked every 1-3 days. Necropsies of dead animals were made to assess the presence of visible pathologies, with a particular focus on the following internal organs: lungs, liver, kidneys, thymus, spleen, and intestine. Any deviation from the norm was recorded, such as the expansion of tissue, tumors, cysts, tissue atrophy, and hemorrhage. Posthumous investigations were not done in cases of great body damage or prolonged time at room temperature.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Injections of young plasma or saline</head><p>Design. The two groups were treated by injections on the same days, with the same method of administration (intravenous or intraperitoneal); the two methods were used to minimize injury to veins and to maximize the chance of delivering possible ''youth factors.'' On average, there was one intravenous (75 lL) and one intraperitoneal (150 lL) injection per mouse per week for 16 consecutive months. For each injection of plasma in the treatment group, the control group was injected with an equal volume of heparinized saline. The injection volume was 225 lL of plasma per mouse per week, or 900 lL per mouse per month in total. According to generally accepted estimates, 80%-100% of the blood plasma volume of the whole organism was injected monthly.</p><p>Plasma. Blood plasma is composed of a complex mixture of transport proteins, growth factors, and small molecule compounds as well as the transport vesicles, which have a wide range in terms of their biological effects and halflives. This makes the search for rejuvenation factors extremely difficult and requires a careful approach to selecting the method of blood sample isolation. For this purpose, we used blood plasma for injection since the process of blood coagulation leads to a sharp increase in the amount of transport vesicles with blood coagulation factors in the serum, changes the levels of some amino acids and proteins, and lowers blood serum composition stability. <ref type="bibr" target="#b8">9</ref> To obtain plasma, we used the heparin, which is suitable for use in vivo, in contrast to anticoagulant citrate dextrose and EDTA. Heparin has several side effects during chronic use, but in this experiment, we used concentrations that were 1/10 of the therapeutic dose. This approach was expected to negate the occurrence of side effects and to minimize binding with blood proteins in the mice of control group. We injected freshly isolated blood to minimize the loss of short-lived blood factors that are destroyed during dialysis and long-term storage.</p><p>Plasma was aseptically prepared on the day of injection. Blood from 2-to 4-month-old CBA/Ca female mice was collected retro-orbitally and pooled in one standard heparinized BD Vacutainer Ò (90 USP units/7 mL of blood; the final concentration of sodium heparin was 12.9 USP units/mL). Plasma was obtained via centrifugation (1500 g for 15 minutes). The control group was injected with saline (NaCl, 9 g/L) with the same concentration of heparin as in the plasma-treated group.</p><p>Injections. This experiment involved a chronic course of injections, which can be a traumatic procedure. To minimize the traumatic effect and stabilize the route of administration in case of venous thrombosis, we used a combined approach for injecting plasma: one injection intravenously and one injection intraperitoneally weekly. Intravenous and intraperitoneal injections are the two most widely used administration routes. Intraperitoneal injection has several disadvantages, including a lower rate of absorption compared with the intravenous injection. On the other hand, the intraperitoneal route is often considered to be effective for tumor therapy. <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> Some studies even concluded that this route was slightly preferable to others. <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13</ref> Prior to injection, the tail was warmed, and tail vein injections were performed with 30-gauge needles. To minimize potential bias of injury, subsequent injections were made to the alternate tail vein, and starting from the 13th month of the experiment, the mice received only intraperitoneal injections, twice a week. After the 16th month of the experiment, no further injections were given. Injections were done in parallel for control and experimental animals by a single operator at the same time of the day.</p><p>Throughout the experiment, investigators carrying out procedures and making observations were blinded with regard to whether animals belonged to the treatment or control group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CD4/CD8 measures by flow cytometry</head><p>To assess changes in peripheral T-cell composition, the CD4 + /CD8 + ratio was measured with flow cytometry. For this study we used eight animals from each group at each time point. For the first two time points, the same animals were used. However, after some animals died, we used additional animals for studies of this parameter.</p><p>Peripheral blood for analysis was taken five times during the experiment, at 3.2, 5.9, 7.7, 8.9, and 13.5 months. Twenty-five microliters of blood was taken from eight mice of each experimental group from the tail vein and placed in phosphate-buffered saline (PBS) with 1% fetal calf serum and 1.9 mM EDTA. Blood samples with EDTA were kept cold until staining with antibodies: anti-CD8a/Lyt-2 (Texas Red conjugate, clone 53-6.7) and anti-CD4/L3T4 (PE-Cy7, GK1.5) (PickCell Laboratories). Briefly, single-cell suspensions were resuspended in PBS with 2% fetal bovine serum (Sangva) at 2 • 10 7 cells/mL. Cells were incubated with antibodies for 30 min on ice in the dark. After incubation red blood cells were lysed with RBC Lysing Solutions. After lysis, cells were washed with PBS and fixed with 1% paraformaldehyde in PBS (pH 7.0). Events were analyzed using a BD FACSAria TM (BD Biosciences). Dead cells were excluded based on forward and side light scattering.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Thyroxine measures by enzyme-linked immunosorbent assay</head><p>Twenty-five microliters of blood was taken from the tail vein of eight mice from each experimental group in heparinized capillaries four times during the whole experiment, at 5.9, 7.7, 8.9, and 13.5 months. After centrifugation, 10 lL of plasma was frozen at À20°C until analyses. Total thyroxine (T 4 ) level in the plasma of experimental animals was measured by enzyme-linked immunosorbent assay (ELISA; Thyroxine ELISA kit, Diagnostic Systems) according to the manufacturer's instructions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>Comparison of changes in CD4 + /CD8 + ratio and T 4 level between saline-or plasma-treated groups were done by Mann-Whitney U-test (U). Analysis of animals' survival was done by Kaplan-Meier estimates and the logrank statistic. Analysis of pathology frequencies was done by Fisher exact test. All operations were done with the help of STATISTICA 7 software (StatSoft Inc.).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Control group survival</head><p>The median lifespan of the control group was 27 months. This is inline with a reported median lifespan of 27.5 months for CBA/Ca females (Harlan Laboratories) and suggests that the multiple injections with heparinized saline did not affect lifespan.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Treatment does not impact lifespan</head><p>The lifespans of the two experimental groups were very similar (Fig. <ref type="figure">1</ref>), including median and maximal lifespan ( p &gt; 0.05). We had hoped to observe a lifespan increase because available scientific evidence suggests that the treatment with some factors from young systemic environments may improve stem cell functioning in old animals and should have some beneficial effect in them. Therefore, we wondered if frequent injections of plasma from young animals would provide some ''youth factors'' that would increase the lifespan of aged animals. However, we did not observe such an effect.</p><p>The CD4 + /CD8 + ratio is decreased in plasma-treated group According to existing evidence (see Discussion), a positive effect of young plasma injections could be expected for some immune parameters in plasma-treated mice; in particular, the CD4 + /CD8 + ratio in the blood. It is known that T-cell immunity is subject to significant changes during aging, and the CD4 + /CD8 + blood ratio is one of the key markers of immune status assessment. <ref type="bibr" target="#b13">14</ref> This parameter is routinely used by different laboratories and is easily reproducible. Therefore, the aim of this study was to evaluate the change in the ratio relative to a control group of animals of the same age. Data are reported as percent change versus the control group. In young animals, the typical CD4 + /CD8 + ratio usually exceeds 2 and is sharply reduced with age (Fig. <ref type="figure" target="#fig_0">2B</ref>). We assessed this ratio at 3.2, 5.9, FIG. <ref type="figure">1</ref>. Survival rate of CBA/Ca female mice treated either heparinized plasma from young animals or heparinized saline. Injections were started while mice were 12.6 -0.7 months old and lasted for 16 months of the experiment. After 16 months, injections were stopped as we considered harm from the injection itself. Survival in both control and experimental groups was assessed during the whole experiment. 7.7, 8.9, and 13.5 months of treatment (Fig. <ref type="figure" target="#fig_0">2A</ref>) and did not find any significant differences in the first two measures. Conversely we observed a decrease in the blood CD4 + /CD8 + ratio in the plasma-treated mice compared with the saline-treated group at 7.7 and 8.9 months. These changes were statistically significant only at 7.7 months ( p (U) &lt; 0.001 and p (U) = 0.1, respectively). The late gradual restoration of the CD4 + /CD8 + ratio to the level of the control group appeared in peripheral blood at 8.9 and 13.5 months (Fig. <ref type="figure" target="#fig_0">2A</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Changes in the T 4 level</head><p>We wondered if the transfer of hormones or other young blood-borne factors could have explained the lower CD4 + / CD8 + ratio. T 4 is one of the factors that are the most impacted by aging. It is well documented that its concentration becomes lower with age. <ref type="bibr" target="#b14">15</ref> Clinical consequences are generally controversial. It is thought that a low T 4 level is connected to multiple age-related metabolic and immune system disorders. <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17</ref> Further, considerable evidence suggests a beneficial effect of additional thyroid hormones to the health of elderly individuals. <ref type="bibr" target="#b17">18</ref> WemeasuredthetotalT 4 level by ELISA at 5.9, 7.7, 8.9, and 13.5 months (Fig. <ref type="figure" target="#fig_1">3</ref>). As expected the T 4 level was first stable and then gradually decreased with age in the control group (the time point at 8.9 months was not significant). The plasma group appeared to have a different trajectory, despite the low statistical significance. At 5.9 months the plasma-treated group had a slightly lower total T 4 level compared to the saline-treated groups ( p (U) = 0.52). At 7.7 and 8.9 months the T 4 level was higher but did not reach statistical significance compared to the control group ( p (U) = 0.23 and p (U) = 0.14, respectively).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Necropsies</head><p>The CBA/Ca strain is well known for its longevity, which is due to a low tumor frequency in females.</p><p>We performed necropsies on undamaged mice no more than 24 h after death, which accounted for half of the animals in each group (n = 16). We limited our analysis to visible organ pathologies in the peritoneum and the thoracic chest. Each necropsy was analyzed with an anatomo-pathologist to ensure correct conclusions.</p><p>Results of necropsies are shown in Figure <ref type="figure" target="#fig_2">4</ref>. Given the relatively small number of necropsies, statistical significance was difficult to reach. We observed a tendency for a slightly higher frequency of oncologic pathologies (total number of visible tumors in organs; Fisher exact test, p = 0.067) in the plasmatreated group; differences between both groups were in the 90% confidence interval (90% CI), 0.036-0.932. There was a tendency for a slightly lower frequency of ovarian cyst (Fisher exact test, p = 0.144, differences between both groups were in 90% CI 0.54-0.041) in the plasma-treated group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Aging is for now an irreversible process that affects multiple organs and is the leading cause of age-associated mortality and morbidity. The search for an efficient way to counter agerelated changes in an organism is a task of high importance.  Recently, scientific evidence of a rejuvenating effect of young blood on different tissue and organ functions was published. Among these studies, heterochronic parabiosis was particularly interesting: the model demonstrates the possibility of constant exchanges of cellular and humoral factors through the blood between animals of different ages. <ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b19">20</ref> The coexistence of animals for 5 weeks in parabiosis was shown to lead to improved cognitive function in old heterochronic partners and positive effects on regeneration in the brain. <ref type="bibr" target="#b20">21</ref> Reverses in age-related cardiac hypertrophy were reported by Loffredo et al., <ref type="bibr" target="#b21">22</ref> Ruckh et al. <ref type="bibr" target="#b22">23</ref> as well as Villeda et al. <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b23">24</ref> Irina Conboy's laboratory found some evidence of possible positive effects on aged cells in vitro and on several organism's systems, including muscle and liver regeneration. <ref type="bibr" target="#b0">1</ref> Mesenchymal stem cell transplantation was reported to have rejuvenating effects on aged hosts, but the results of such studies of stem cell transplantation in aging are quite contradictory. <ref type="bibr" target="#b1">2</ref> Furthermore, a number of clinical studies on autologous platelet-rich plasma injection to correct some health conditions can fall in the category of introducing young factors. <ref type="bibr" target="#b24">25</ref> Still, after such mostly positive reports, the question of the overall beneficial effect becomes extremely intriguing: Instead of looking at a specific parameter or a short period of time, is maintaining a young milieu globally beneficial over time? This can be asked through a simple measure: Does it increase lifespan? In previous experiments, we looked at the survival of mice following temporary isochronic and heterochronic parabiosis (unpublished data). It was found that aged mice tended to live longer after a period of heterochronic parabiosis than isochronic parabiosis, suggesting a globally beneficial effect of the young milieu. However, the difference was not statistically significant, and lifespans were not in the range of those of untreated animals, possibly due to the traumatic condition of parabiosis. Therefore, general conclusions were very uncertain regarding ''anti-aging'' effects, and another model for long-term effects was sought, namely, plasma injections.</p><p>Injection of plasma from one animal to another animal of a different age is a particularly interesting model. Unlike heterochronic parabiosis, it is unidirectional, and it avoids the risk that arise from bidirectional partners. It is less traumatic. Further, it is realistically applicable to humans-it is happening every day with blood transfusions, making its study potentially particularly meaningful for current patients.</p><p>Continuous perfusions-modeled by parabiosis-could have much stronger effects than occasional injections-modeled by plasma injections. However, Wyss-Coray's laboratory reported that in addition to neurological findings from heterochronic parabiosis, negative results were obtained by injecting plasma from old animals to young ones. Positive results were obtained by injecting plasma from young animals to old ones, and injecting, GDF11, a specific protein present in high concentration in young plasma, also yielded positive results. <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b20">21</ref> In our study, we used a similar scheme and dosage for young plasma injection, but with some differences. To maximize preservation of the young blood composition, we used freshly isolated heparinized plasma and, accordingly, heparinized saline in the control. The control group that received saline injections had a very normal lifespan curve. Certainly, heparin has a number of side effects during chronic use.</p><p>However, we used a low concentrations of the drug, and this approach should negate the occurrence of side effects. It is disappointing that administration of young plasma to middle-aged female mice did not affect their lifespan in comparison with the control group.</p><p>While young blood may not extend lifespan, the lack of life extension in our study could be specific to factors within it. We do not suggest it could be a (nondetected) disease, as both groups (saline and plasma) were represented in every cage. We wondered if the difference in plasma collection could explain the positive short-term findings from Wyss-Coray's laboratory, while we did not find positive long-term results. Contrary to them, we collected the plasma on heparin and not on EDTA, and we injected plasma on the same day rather than after freezing it. <ref type="bibr" target="#b7">8</ref> The reason for using heparin is simply that, in contrast to EDTA, it is suitable for use in vivo. We also injected freshly isolated blood to minimize the loss of shortlived blood factors that are destroyed during dialysis and long-term storage. Of course, differences in strain, sex, and exact ages could be such that some beneficial effects are not observed. Short-term beneficial effects were reported by various teams with various models, so we would be surprised if these differences had an effect; here again, testing a shortterm effect on our commonly used model of mice would be reassuring.</p><p>Given current results, our best hypothesis is that administering young plasma simply does extend lifespan in the proposed design of the experiment. It is possible that the reported short-term beneficial effects may well happen but are insufficient to affect the lifespan. It is also possible that the administration of heparinized young plasma introduces some disequilibrium as well.</p><p>To analyze the possible changes that occur in an old organism receiving young plasma, we tested some blood parameters. One was the CD4 + /CD8 + ratio in the peripheral blood. Indeed, age-related changes in the immune system play important roles in pathogenesis of many disorders associated with age. <ref type="bibr" target="#b21">22</ref> It is well known that T cells are one of the most affected units during aging, and age-related changes in T cells have been amply documented, with an increase in the number of CD8 + cells and a decrease in number of CD4 + , causing the CD4 + /CD8 + ratio to shift with age. Further, there is a decrease in the proliferative capacity of T cells from aged persons as well as an increase in the number of T cells with memory phenotype, which have defective functional properties. <ref type="bibr" target="#b25">26,</ref><ref type="bibr" target="#b26">27</ref> All these changes are seen as negative predictive factors. However, the CD4 + /CD8 + ratio is commonly used as a marker of immune system aging and as a prognostic factor for human longevity. <ref type="bibr" target="#b13">14</ref> We found that the CD4 + /CD8 + ratio decreased in the peripheral blood of experimental mice in comparison to the control group at 8 months of plasma injection (Fig. <ref type="figure" target="#fig_0">2A</ref>). This reduction was due to an increase in the number of CD8 + cells in the blood. Such changes in the subpopulation of T lymphocytes have been found in our previous experiments on the model of heterochronic parabiosis. <ref type="bibr" target="#b27">28</ref> We suggest that these changes are due to the ability of young plasma to stimulate the homeostatic proliferation of CD8 cells in the old organism, which normally should be suppressed. However, subsequent measurements revealed no significant differences for this parameter as compared with the control group at 9 and 13 months. This fact implies the absence of a stable positive effect of young plasma injection to maintain a balance between CD4 and CD8 cell populations in the blood of aging animals in our experiment design.</p><p>The total T 4 level in plasma-treated mice was not statistically significant in comparison with the control group (Fig. <ref type="figure" target="#fig_1">3</ref>).</p><p>Analysis of pathologies occurring in experimental animals upon aging shows a double effect. On the one hand, a slightly higher, but nonsignificant prevalence of cancer pathology was identified in the plasma-treated mice, which suggests the possibility that youth factors may perturb the aged host. The development of malignancies due to the uncontrolled influence of some enrichment in ''youth stimuli'' in an aged systemic environment have been previously suggested. <ref type="bibr" target="#b28">29</ref> Such stimuli seem to exist: Conboy et al. <ref type="bibr" target="#b0">1</ref> reported an increase in the stem cell proliferation from old donors when the cells were cultured in media containing serum from younger animals; however, such stimuli may have some undesired effects for the whole body in vivo. On the other hand, we observed the opposite effect when assessing the occurrence of ovarian cysts-their frequency tended to be lower in plasma-treated mice (Fig. <ref type="figure" target="#fig_2">4</ref>). These facts suggest no effect of prolonged administration of young blood plasma on the development of age-related pathologies in female mice CBA/Ca in our study design.</p><p>In the present study, we tested the possible positive effect of humoral factors present in young plasma on middle-aged female CBA/Ca mouse lifespan. In our study design, the administration of young plasma did not affect lifespan. We did not find any significant effect of young plasma on the blood ratio, plasma T 4 level, and the development of age-related pathology of internal organs. The absence of any effect of young plasma in our study may be due to the peculiarities of the mouse strain, sex, or dose and regimen of plasma injection. Given the potential importance of the question we addressed, and of the beneficial short-term effects reported in the literature, further research is planned to investigate the question with another design.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIG. 2 .</head><label>2</label><figDesc>FIG. 2. Changes in the CD4 + /CD8 + ratio in peripheral blood of CBA/Ca female mice treated either with heparinized plasma from young animals or heparinized saline. Measurements were performed five times during the experiment. Dashed line: the CD4 + /CD8 + ratio of control animals taken as 100%. Data are reported as percent change versus the control group. Each group had eight animals. (A) Typical ratio of CD4 + /CD8 + in young (2-3 months) and aged (22-24 months) females mice CBA/Ca strain. (B) Central marker is the mean value and whiskers are the standard error from the mean value. *p (U) &lt; 0.001 comparing to saline-treated group.</figDesc><graphic coords="3,313.63,252.28,238.02,354.27" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIG. 3 .</head><label>3</label><figDesc>FIG.3. Changes in the total thyroxine level (nmol/L) in peripheral blood of CBA/Ca female mice treated either with heparinized plasma from young animals or with heparinized saline. Measurements were performed four time during the experiment. Each group had eight animals. Central marker is the mean value and whiskers are the standard error from the mean value. # p (U) &lt; 0.1 comparing to the saline-treated group.</figDesc><graphic coords="4,77.16,397.08,204.46,249.39" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIG. 4 .</head><label>4</label><figDesc>FIG. 4.Frequency of different pathologies in CBA/Ca female mice treated either heparinized plasma from young animals or heparinized saline. Dead animals were investigated only if their bodies were undamaged and they had not been dead for more than 24 h. During necropsy, visual investigations for presence of any type of pathology were made. Each group had 16 animals. # p = 0.067 (Fisher's exact test).</figDesc><graphic coords="4,311.41,59.75,238.02,237.60" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_0"><p>D.F. Chebotarev State Institute of Gerontology NAMS, Lab Pathophysiology and Immunology, Kyiv, Ukraine.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_1"><p>Heales (Healthy Life Extension Society), Paris, France.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="3" xml:id="foot_2"><p>National University, Department of Mathematics and Natural Sciences, Los Angeles, California. BioResearch Open Access Volume 3, Number 5, October 2014 ª Mary Ann Liebert, Inc. DOI: 10.1089/biores.2014.0043</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="228" xml:id="foot_3"><p>SHYTIKOV ET AL.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="230" xml:id="foot_4"><p>SHYTIKOV ET AL.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="232" xml:id="foot_5"><p>SHYTIKOV ET AL.</p></note>
+		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Disclosure Statement</head><p>No competing financial interests exist.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Rejuvenation of aged progenitor cells by exposure to a young systemic environment</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Conboy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Conboy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Wagers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">433</biblScope>
+			<biblScope unit="page" from="760" to="764" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Transplantation of mesenchymal stem cells from young donors delays aging in mice</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Tsai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Dimarco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">67</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Effects of age and platelet-rich plasma on ACL cell viability and collagen gene expression</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Murray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Orthop Res</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="79" to="85" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Can platelet-rich plasma be used for skin rejuvenation? Evaluation of effects of plateletrich plasma on human dermal fibroblast</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Je</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Dermatol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="424" to="431" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Platelet-rich plasma combined with fractional laser therapy for skin rejuvenation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dermatol Surg</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="623" to="630" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Platelet-rich plasma promotes healing of osteoporotic fractures</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Orthopedics</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="687" to="694" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Age and multiplication of fibroblasts</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carrel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Ebeling</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Med</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="599" to="623" />
+			<date type="published" when="1921">1921</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The ageing systemic milieu negatively regulates neurogenesis and cognitive function</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Villeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Mosher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">477</biblScope>
+			<biblScope unit="page" from="90" to="94" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Differences between human plasma and serum metabolite profiles</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kastenmu ¨ller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">21230</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Effects of administration route, dietary condition, and blood glucose level on kinetics and uptake of 18F-FDG in mice</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sha</forename><forename type="middle">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Nucl Med</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page">800</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Intraperitoneal injection is not always a suitable alternative to intravenous injection for radiotherapy</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Biother Radiopharmaceut</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="335" to="342" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Intraperitoneal carboplatin infusion may be a pharmacologically more reasonable route than intravenous administration as a systemic chemotherapy. A comparative pharmacokinetic analysis of platinum using a new mathematical model after intraperitoneal vs. intravenous infusion of carboplatin-A Sankai Gynecology Study Group (SGSG) study</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Miyagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fujiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kigawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Gynecol Oncol</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="591" to="596" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Dosimetric analysis of chimeric monoclonal antibody cMOv18 IgG in ovarian carcinoma patients after intraperitoneal and intravenous administration</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Buijs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Tibben</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">C</forename><surname>Boerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Nucl Med</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1552" to="1561" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Aging of the immune system as a prognostic factor for human longevity</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Larbi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Franceschi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mazzatti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiology</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="64" to="74" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Hormonal regulation of longevity in mammals</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Brown-Borg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ageing Res Rev</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="28" to="45" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Hormones and health outcomes in aging men</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B</forename><surname>Yeap</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp Gerontol</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="677" to="681" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Hypothyroidism: agerelated influence on cardiovascular nitric oxide system in rats</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Sarati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Martinez</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Arte ´s N</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Metabolism</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="1301" to="1311" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Subclinical hypothyroidism in the elderly: to treat or not to treat?</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Mooradian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Ther</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="477" to="486" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Heterochronic parabiosis: historical perspective and methodological considerations for studies of aging and longevity</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Conboy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Conboy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Rando</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aging Cell</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="525" to="530" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Cross-circulation and cell distribution kinetics in parabiotic mice</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gibney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cell Physiol</title>
+		<imprint>
+			<biblScope unit="volume">227</biblScope>
+			<biblScope unit="page" from="821" to="828" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Young blood reverses age-related impairments in cognitive function and synaptic plasticity in mice</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Villeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Plambeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Middeldorp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">477</biblScope>
+			<biblScope unit="page" from="90" to="94" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Growth differentiation factor 11 is a circulating factor that reverses age-related cardiac hypertrophy</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">S</forename><surname>Loffredo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Steinhauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Jay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">153</biblScope>
+			<biblScope unit="page" from="828" to="839" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Rejuvenation of regeneration in the aging central nervous system</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Ruckh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Shadrach</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Stem Cell</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="96" to="103" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Young blood reverses age-related impairments in cognitive function and synaptic plasticity in mice</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Villeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Plambeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Middeldorp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Med</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="659" to="663" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Platelet-rich preparations to improve healing. Part I: Workable options for every size practice</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Abukabda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Radio</surname></persName>
+		</author>
+		<idno type="DOI">10.1563/AAID-JOI-D-12-00104.1</idno>
+		<ptr target="http://dx.doi.org/10.1563/AAID-JOI-D-12-00104.1" />
+	</analytic>
+	<monogr>
+		<title level="j">J Oral Implantol</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Rejuvenation of the aging T cell compartment</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van Den Brink</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Vrm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Immunol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="454" to="459" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Ageassociated increase in lifespan of naıve CD4 T cells contributes to T-cell homeostasis but facilitates development of functional defects</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tsukamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Clise-</forename><surname>Dwyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Huston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="page" from="18333" to="18338" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Accelerated aging versus rejuvenation of the immune system in heterochronicparabiosis</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Pishel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Shytikov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Orlova</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Rej Res</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="239" to="248" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Impact of host ageing on the metastatic phenotype</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Meehan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dombrovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Address correspondence to: Iryna Pishel</title>
+		<imprint>
+			<publisher>PhD</publisher>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="118" to="129" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<monogr>
+		<title level="m" type="main">Chebotarev State Institute of Gerontology NAMS Lab Pathophysiology and Immunology 67 Vyshgorodska Street 04114 Kyiv Ukraine E-mail: ira_pishel@geront.kiev.ua, iryna.pishel@gmail.com Abbreviations Used ELISA ¼ enzyme-linked immunosorbent assay PBS ¼ phosphate</title>
+		<author>
+			<persName><forename type="first">F</forename></persName>
+		</author>
+		<imprint/>
+	</monogr>
+	<note>buffered saline T 4 ¼ thyroxine</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

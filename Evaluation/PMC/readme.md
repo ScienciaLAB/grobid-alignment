@@ -72,10 +72,14 @@ This allows for a **direct comparison** between:
 PMC/
 │
 ├── data/
-│   ├── input/
+│   ├── pmc_oa/
 │   │   ├── pdfs/                    # Original PDFs
-│   │   └── pmc_xml/                 # PMC .nxml files (ground truth)
-│   │
+│   │   └── XMLs/                 # PMC .nxml files (ground truth)
+│   │   └── tar/    
+│   │   └── extract.sh.         # file to download the tar folder from pmc_oa      
+│   │   └── download_pmc_oa.py         # file to download the tar folder from pmc_oa 
+│   │   └── match_pdf2xml.sh        # match each pdf file to its related nxml file         
+│   │ 
 │   └── output/
 │       └── grobid_txt/              # extracted text from GROBID JSON outputs
 │       └── txt_from_xml/            # Extracted text from nxml files
@@ -93,5 +97,17 @@ PMC/
 
 ---
 
+
+GT_DIR = "../data/output/txt_from_xml"     # ground truth folder (from PMC XML)
+PRED_DIR = "../data/output/grobid_txt"     # predicted text folder (from GROBID)
 ### **4. Evaluation using applied metrics by omnidocbench**
-he evaluation was inspired by the OmniDocBench methodology and applied four metrics: Normalized Edit Distance (NED), BLEU, ROUGE-L and Exact Match (EM).
+The evaluation was inspired by the OmniDocBench methodology and applied four metrics: Normalized Edit Distance (NED), BLEU, ROUGE-L and Exact Match (EM).
+
+
+
+### **4. Commands **
+
+python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml     # cmd extract text from nxml files
+
+python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt.    # cmd  to run evaluation pipeline 
+

@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A probabilistic method for identifying rare variants underlying complex traits</title>
+				<funder>
+					<orgName type="full">Ph.D. Programs Foundation of Ministry of Education of China</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Science Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2013-01-21">21 January 2013</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Jiayin</forename><surname>Wang</surname></persName>
+							<email>jywang@engr.uconn.edu</email>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Science and Engineering Department</orgName>
+								<orgName type="institution">University of Connecticut</orgName>
+								<address>
+									<postCode>06269-2155</postCode>
+									<settlement>Storrs</settlement>
+									<region>Connecticut</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhongmeng</forename><surname>Zhao</surname></persName>
+							<email>zmzhao@mail.xjtu.edu.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Computer Science and Technology</orgName>
+								<orgName type="institution">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<settlement>Vancouver Xi&apos;an</settlement>
+									<country>Canada P.R.China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhi</forename><surname>Cao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Computer Science and Technology</orgName>
+								<orgName type="institution">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<settlement>Vancouver Xi&apos;an</settlement>
+									<country>Canada P.R.China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Aiyuan</forename><surname>Yang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Computer Science and Technology</orgName>
+								<orgName type="institution">Xi&apos;an Jiaotong University</orgName>
+								<address>
+									<settlement>Vancouver Xi&apos;an</settlement>
+									<country>Canada P.R.China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jin</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Computer Science and Engineering Department</orgName>
+								<orgName type="institution">University of Connecticut</orgName>
+								<address>
+									<postCode>06269-2155</postCode>
+									<settlement>Storrs</settlement>
+									<region>Connecticut</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A probabilistic method for identifying rare variants underlying complex traits</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2013-01-21">21 January 2013</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">6239D191203FA7F5011E1F5C4F23C004</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: Identifying the genetic variants that contribute to disease susceptibilities is important both for developing methodologies and for studying complex diseases in molecular biology. It has been demonstrated that the spectrum of minor allelic frequencies (MAFs) of risk genetic variants ranges from common to rare. Although association studies are shifting to incorporate rare variants (RVs) affecting complex traits, existing approaches do not show a high degree of success, and more efforts should be considered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results:</head><p>In this article, we focus on detecting associations between multiple rare variants and traits. Similar to RareCover, a widely used approach, we assume that variants located close to each other tend to have similar impacts on traits. Therefore, we introduce elevated regions and background regions, where the elevated regions are considered to have a higher chance of harboring causal variants. We propose a hidden Markov random field (HMRF) model to select a set of rare variants that potentially underlie the phenotype, and then, a statistical test is applied. Thus, the association analysis can be achieved without pre-selection by experts. In our model, each variant has two hidden states that represent the causal/non-causal status and the region status. In addition, two Bayesian processes are used to compare and estimate the genotype, phenotype and model parameters. We compare our approach to the three current methods using different types of datasets, and though these are simulation experiments, our approach has higher statistical power than the other methods. The software package, RareProb and the simulation datasets are available at: <ref type="url" target="http://www.engr.uconn.edu/~jiw09003">http://www.engr.uconn.edu/~jiw09003</ref>.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>In most existing genetic variant association studies, "common trait, common variants", which asserts that common genetic variants contribute to most of traits (disease susceptibilities), serves as the central assumption. Researchers have successfully identified some significant associations between common single nucleotide polymorphisms (SNPs) and disease traits <ref type="bibr" target="#b0">[1]</ref>. However, despite the enormous efforts expended on association studies of complex traits, common genetic variants only show a moderate influence on different phenotypes in many reported disease associations and consequently have limited diagnostic value <ref type="bibr" target="#b1">[2,</ref><ref type="bibr" target="#b2">3]</ref>. While the identification of common variants creates a dilemma, known as "common trait, rare variants", an alternative hypothesis, which asserts that multiple rare variants with moderate to high penetrances may collectively influence disease susceptibilities, has been suggested in some literatures <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref>. Rare variants are defined as those whose minor allele frequencies (MAF) are less than or equal to 0.01 (≤ 10 -2 ). Although some rare variants associated with Mendelian diseases have been identified, more often, the allelic population attributable risk (PAR), which describes a small reduction in the incidence that would be observed in unexposed samples compared to the actual exposure pattern, is low. The odds ratio (OR), a measure of the strength of association or non-independence between two binary data values, is also low. Moreover, based on the "common trait, rare variants" hypothesis, in many cases, a set of rare variants, instead of just one variant, should be identified to fully explain the genetic influence. Both the single-variant test <ref type="bibr" target="#b5">[6]</ref> and the multiple-variant test <ref type="bibr" target="#b6">[7]</ref> have been applied to rare variant association studies. However, due to the reasons outlined above, neither of them shows satisfactory power in obtaining associations. Although more and more attention is being focused upon rare variants, there has only been limited success thus far <ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref>.</p><p>Alternatively, the collapsing strategy, also called the "burden-based test", is another approach for rare variants association studies. Most of the collapse-based approaches build on the "recessive-set" genetic model, in which the predisposing haplotype contains mutation(s) in at least one variant <ref type="bibr" target="#b10">[11]</ref>. Multiple rare variants in the same locus are collapsed, based on different standards, then statistical tests are applied. The locus here is defined as a selected region that consists of a group of candidate rare variants <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref>. However, it is argued that existing collapsebased approaches assume all rare variants implicitly influencing the phenotype in the same direction and with the same magnitude <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b14">15]</ref>. Researchers have observed that any given rare variant could have no effect, could be causal, or could be protective for the endpoints (traits) <ref type="bibr" target="#b14">[15]</ref>. For example, some low-frequency variants in African Americans PCSK9 can have a substantial effect on serum Low-Density Lipoprotein Cholesterol (LDL-C) by increasing the risk of or protecting against myocardial infarction <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref>.</p><p>Collapse-based approaches have low statistical powers when "causal", "neutral" and "protective" variants are combined <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b18">19]</ref>. To overcome this weakness, some approaches <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref> assume that the rare variants are well selected by experts, while weighting of each variant is another widely used strategy <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b13">14]</ref>. In a recent study, Bhatia and others <ref type="bibr" target="#b18">[19]</ref> suggest the development of a "model-free" approach, RareCover, that only collapses a subset of potentially causal variants from all of the given variants. Here, the "model" refers to the genetic association model that consists of the pre-selection candidate variants.</p><p>Motivated by RareCover, in this article, we focus on rare variant association analysis without any pre-selection of candidate variants. We propose a probabilistic approach, RareProb, to make selections using a Markov random field (MRF) model and identify multiple causal rare variants that influence a dichotomous phenotype using statistical tests. Our approach considers both the causal and the protective variants, which distinguishes it from the previous study RareCover, and it is therefore a robust predictor of the direction and the magnitude of the genetic effects. Moreover, inspired by the weight-sum approaches <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b13">14]</ref>, we also weight each variant; however, we not only consider the likelihood of a variant being causal but also compute the pair-wise likelihood of candidate variants being collapsed together. Note that although it is difficult to observe, relatively low interactions (e.g., linkage disequilibrium) are expected between rare variants <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b19">20]</ref>. Furthermore, in regression-based association methods, genetic similarities are often used to reduce the dimensions of the regression models. Therefore, we introduced two kinds of genetic regions, the elevated region and the background region, in our model analysis; the elevated region has a higher probability of harboring a causal variant. This assumption that the causal variants are often located close to each other is often used, e.g. slide windows in RareCover <ref type="bibr" target="#b18">[19]</ref>. However, the regions are more flexible than a preset slide window, as in RareCover.</p><p>We adopt the "dominant" and "recessive set" genetic model, which are also used in <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b18">19]</ref>. In the dominant and recessive-set model, the predisposing genotype harbors the mutation(s) in at least one variant on any of the two haplotypes. Therefore, for one genotype, there are two possible allelic values at each variant: one denotes that both haplotypes carry a wide-type allele, while the other denotes that at least one haplotype carries a mutant. In our method, each variant has two hidden states, causal/non-causal status and elevated/background region status. The MRF includes the hidden states, emission probabilities and transition probabilities. The emission probabilities bridge the hidden states and the genotypes, while the transition probabilities link the two hidden states. Following the pseudo-likelihood estimation method <ref type="bibr" target="#b20">[21]</ref>, we infer the model parameters and all of the hidden states. The simulation experiments show that our approach outperforms RareCover, RWAS <ref type="bibr" target="#b13">[14]</ref> and LRT <ref type="bibr" target="#b8">[9]</ref> on different parametric settings. In particular, RareProb obtains better results on large-scale data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Notions and model overview</head><p>Suppose we are given M rare variants (allelic sites) on a set of N genotypes. Let s i denote the allelic value of the site s on the genotype i (1 ≤ i ≤ N, 1 ≤ s ≤ M), where s i = 0 means both haplotypes of i have the wild type allele, while s i = 1 means at least one haplotype has a mutant allele. Each genotype carries a dichotomous phenotype. Let vector P denotes the phenotypes, where P i = 1 represents that i is affected by the phenotype trait (being a case), while P i = 0 represents that i is a control.</p><p>The core of our approach is a Markov random field (MRF) model. We first introduce four key components of modeling this MRF:</p><p>• The observed data of this MRF consist of all of the genotypes and phenotypes.</p><p>• There are two unknown states for each site: one is the causal or non-causal status and the other is the region location status. Here, we define them as the hidden states of this Markov random field. Let a latent vector R represent the region status, where R s = 1 denotes that the site s is located in an elevated region, while R s = 0 denotes the s is located in a background region. Additionally, let a latent vector X represent the causal/non-causal status, where X s = 1 if the site s is causal (contributes to the phenotype); otherwise, X s = 0. Probabilistic functions are designed to present the probabilities of each hidden state. The RareProb framework is able to incorporate prior information, obtained by different software tools, e.g. Align-GVGD <ref type="bibr" target="#b21">[22]</ref> and SIFT <ref type="bibr" target="#b22">[23]</ref>, etc, by updating initial X vector and R vector. • A neighborhood system is required in the MRF model to describe the interactions among hidden states. Details of the hidden states and neighborhood system are shown in the section "Estimation of the transition probabilities in HMRF".</p><p>• There are two kinds of probabilities in the MRF model: emission probabilities and transition probabilities. Emission probabilities bridge the relationships among genotypes, phenotypes and hidden states. Moreover, hidden states X and R are not independent of each other, as the relationships between the hidden states are described by the transition probabilities. The conditional probability P(X s = 1|R s = 1) denotes the probability that the site s is a causal site when it is located in an elevated region, while P(X s = 0|R s = 1) denotes the probability that the site s is non-causal when it is located in an elevated region. Similarly, another two conditional probabilities, P(X s = 1|R s = 0) and P(X s = 0|R s = 0), present the probabilities of being causal or non-causal if the site is located in a background region. Details of the emission probabilities are shown in the section "Estimation of the emission probabilities in HMRF", and the transition probabilities are shown in the section "Estimation of the transition probabilities in HMRF".</p><p>The central thesis of our approach is that causal rare variants, which should be collapsed together, are treated as one random vector variable with certain dimensions. Then, the probability of this bunch of causal rare variants becomes the probability of one variable being associated with the phenotype. Based on the Markov-Gibbs equivalence <ref type="bibr" target="#b20">[21]</ref>, the probability of this random variable can be decomposed into the sum of clique potentials. The firstorder clique potentials describe the probability of one variant being causal, while the second-order clique potentials measure the pair-wise genetic similarities, which share the idea of the kernel machine in regression frameworks <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25</ref>]. The neighborhood system in the MRF model consists of clique potentials. In our approach, we select that the neighborhood system only contains the first-order and the second-order clique potentials because there is scanty evidence supporting the biological or medical scenario of high-order potentials. For each variable, the MAFs and model parameters can be estimated by maximizing the likelihoods of the genotypes. Then, the probability of the variable and the variable itself can be updated by MAFs and model parameters. Two or three iterations can be applied if needed for the convergence of the MRF. Thus, our approach selects a subset of candidate causal variants by updating the variables and avoids the weakness of the same magnitude effect assumption because the neighborhood system is able to describe both the "causal" and "protective" variants.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Estimation of the hidden states in HMRF Neighborhood system</head><p>Assume there are N/2 cases and N/2 controls among all of the genotypes (if the number of cases is not equal to the number of controls, then all of the results still can be used by applying noncentrality parameters). At a certain variant s, let θ s denote the MAF for the cases, and let the number of genotypes in cases that carry at least one mutant allele be c + s . Let r s denote the MAF for the controls, and let the number of genotypes in controls that carry at least one mutant allele be c - s . Then, we can draw two binomial distributions for the cases and the controls <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref></p><formula xml:id="formula_0">: c + s ∼ Bin N 2 θ s and c - s ∼ Bin N 2 , ρ s , where f (c + s |θ s ) = C c + s N 2 θ c + s s (1 -θ s ) N 2 -c + s and f (c - s |ρ s ) = C c - s N 2 ρ c - s s (1 -ρ S ) N 2 -c - s .</formula><p>Thus, for a site s, the statistic of the difference between θ and r is</p><formula xml:id="formula_1">z s = 2 θs -ρs 2 N</formula><p>θs + ρs 2 -θs -ρs</p><formula xml:id="formula_2">where θs = c + s N/2</formula><p>is the estimation of θ s and ρs = c - s N/2 is the estimation of r s . Similar to the linear kernel function, which calculates genetic similarities <ref type="bibr" target="#b9">[10]</ref>, we measure the likelihood between pairwise rare variants, which denotes how likely two variants would be collapsed together. For two variants s and s', we define ω s,s' as the likelihood of collapsing as follows:</p><formula xml:id="formula_3">ω s,s = 2z s z s z 2 s + z 2 s</formula><p>The ω function has the following properties: (1) When both s and s' are causal variants, due to the PAR, ω s,s' locates in the interval (0, 1]. (2) If one variant is "causal" but the other is "protective", the likelihood takes on a negative value. <ref type="bibr" target="#b2">(3)</ref> The likelihood encourages the collapse of the variants with similar PAR. Those rare variants whose MAFs increase rapidly in some cases, as we mentioned before, could be identified by single-site tests or pair-wise tests, which are often not considered in collapsing models <ref type="bibr" target="#b7">[8]</ref>. Let ω.,. be the weight of two neighbors. The closer the statistics z s and z s' are, the larger the likelihood will be. And thus, the neighborhood system is built up.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hidden states</head><p>Rare variant s is either located in an elevated region or in a background region. Thus, we define the probability (Bayesian classifier) of s as</p><formula xml:id="formula_4">p(X s |X n(s) ) ∝ exp ⎛ ⎝ γ p(X s |R s )X s + η s ∈n(s) ω s,s p(X s |R s )X s ⎞ ⎠</formula><p>where n (s) denotes the neighbors of s. g and h are two MRF parameters. g represents how strongly the status of X s affects the probability of X s , while h represents how strongly the neighbors of s affect the probability of X s . Here, we limit h &gt;0, which encourages the pair-wise weights and prevents them from counteracting the negative weights. Thus, the joint probability of the latent vector</p><formula xml:id="formula_5">X is p(X; ) ∝ exp γ M s p(X s |R s ) + η s ∈n(s) ω s,s p(X s |R s )</formula><p>, where Φ = (g, h). As the variants in different subsets (different collapsing groups) are conditional independent, this joint probability covers all of the probabilities of the random variables (collapsing groups). Similarly, the probability of s located in an elevated region can be represented by</p><formula xml:id="formula_6">p R s |R n(s) ∝ exp ⎛ ⎝ τ R + υ s ∈n(s) ω s,s R ⎞ ⎠</formula><p>and the joint probability of latent vector R can be represented by p(R; R ) ∝ exp τ M s R + υ s,s ω s,s R s , where Φ R = (τ, υ)•τ and υ are two MRF parameters. We also limit υ &gt;0, which encourages the pair-wise weights and prevents them from counteracting the negative weights.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Estimation of the emission probabilities in HMRF</head><p>We now estimate the emission probabilities to relate X and R with the observed data. As linkage disequilibrium is rarely observed between rare variants <ref type="bibr" target="#b7">[8]</ref>, the vector consists of the allelic values from one variant that is conditionally independent from the others, when a particular X is given. Thus, the joint conditional probability of all of the genotypes is</p><formula xml:id="formula_7">p(Y|X) = exp M s=1 p(Y s |X s )</formula><p>If X s = 1, due to the PAR, θ s ≠ r s . We place a prior distribution on θ s and a prior on r s <ref type="bibr" target="#b25">[26]</ref>:</p><formula xml:id="formula_8">π (ρ s ) = ρ αρ s -1 s (1 -ρ s ) βρ s -1 B(α ρs , β ρs ) and π (ρ s ) = ρ αρ s -1 s (1 -ρ s ) βρ s -1 B(α ρs , β ρs )</formula><p>, where a(•) and b(•) are hyper-parameters in the prior distributions <ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref>. Then, the marginal distribution of c + s is</p><formula xml:id="formula_9">m(c + s ) = C c + s N 2 (α θ s , β θ s ) (α θ s ) (β θ s ) (α θ s + c + s ) N 2 -c + s + β θ s α θ s + β θ s + N 2</formula><p>The marginal distribution of c - s is similar. The probability of the observed genotypes on s is equal to the sum of</p><formula xml:id="formula_10">m c • s C c • s N 2</formula><p>Thus we have:</p><formula xml:id="formula_11">P(Ys|Xs = 1) = (αθ s , βθ s ) (αθ s ) (βθ s ) (αθ s + c + s ) ( N 2 -c + s + βθ s ) (αθ s + βθ s + N 2 ) × (αρ s , βρ s ) (αρ s ) (βρ s ) (αρ s + c - s ) ( N 2 -c - s + βρ s ) (αρ s + βρ s + N 2 )</formula><p>On the other hand, if X s = 0, then there is no PAR between θ s and r s that infers θ s = r s . Here, we simply use r s to denote the MAF of s for both the cases and controls. Thus, we have</p><formula xml:id="formula_12">P(Y s |X s = 0) = (α s , β s ) (α s ) (β s ) (α s + c s ) (N -c s + β s ) (α s + β s + N)</formula><p>where c s = c + s + c - s . We have now obtained all the three emission probabilities of this HMRF: p (Y|X), P (Y s |X s = 0) and P (Y s |X s = 1).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Estimation of the transition probabilities in HMRF</head><p>The transition probabilities link the hidden states X and R. Let c + X be the counts of the causal variants on all of the elevated regions, and let c E be the number of variants in those regions. Let c - X be the counts of the causal variants on all of the background regions, and c B be the number of variants in those regions. Then, we draw two binomial distributions: c + X ∼ Bin(c E , ξ ); c - X ∼ Bin(c B , ζ ) where ξ = P (X = 1|R = 1) and ζ = P (X = 1|R = 0). We also place the prior distributions on ξ and ζ, as follows:</p><formula xml:id="formula_13">c + X ∼ Bin(c E , ξ ); f (c + X |ξ ) = C c + X c E ξ c + X (1 -ξ ) c E -c + X and c - X ∼ Bin(c B , ζ ); f (c - X |ζ ) = C c - X c B ζ c - X (1 -ζ ) c B -c - X</formula><p>where ξ = P (X = 1|R = 1) and ζ = P (X = 1|R = 0). We also place the prior distributions on ξ and ζ, as follows:</p><formula xml:id="formula_14">π (ξ ) = ξ α ξ -1 (1 -ξ ) β ξ -1 B(α ξ , β ξ ) ; π (ζ ) = ζ α ζ -1 (1 -ζ ) β ζ -1 B(α ζ , β ζ )</formula><p>where a(•) and b(•) are also hyper-parameters.</p><p>Thus, we have the conditional probability of X given R:</p><formula xml:id="formula_15">P(X|R) = (αξ , βξ ) (αξ ) (βξ ) (αξ + c + X ) (cE -c + X + βξ ) (αξ + βξ + cE) × (αζ , βζ ) (αζ ) (βζ ) (αζ + c - X ) (cB -c - X + βζ ) (αζ + βζ + cB)</formula><p>and the posterior distribution of ξ given c + X is</p><formula xml:id="formula_16">π (ξ |c + X ) = ξ α ξ +c + X -1 (1 -ξ ) β ξ +M-c + X -1 B(α ξ + c + X , β ξ + M -c + X )</formula><p>Similarly, the posterior distribution of</p><formula xml:id="formula_17">ζ given c - X is π (ζ |c - X ) = ζ α ζ +c - X -1 (1 -ζ ) β ζ +M-c - X -1 B(α ζ + c - X , β ζ + M -c - X )</formula><p>Thus far, we have obtained all of the three transition probabilities of this HMRF: p (X|R), π (ξ |c + X ) and π (ζ |c - X ).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Estimation the model parameters</head><p>Based on the Gibbs-Markov Equivalence <ref type="bibr" target="#b20">[21]</ref>, a pseudolikelihood estimation cycle can be applied to this hidden MRF to estimate the model parameters and update the hidden states. We use the pseudo-likelihood estimation because p (X; Φ) and p (R; Φ R ) are difficult to compute directly. The algorithm involves the following four steps:</p><p>• Step 1: Estimate a θ and b r with θ and ρ by maximizing the likelihood L(Y/ X) . Update θs by maximizing the posterior distribution:</p><formula xml:id="formula_18">π (θ s |c + s ) = θ α θs +c + s -1 s (1 -θ s ) β θs +N-c + s -1 B α θ s + c + s , β θ s + N -c + s</formula><p>Similarly, Update ρs . There are several ways to exit from this iteration. We measure the Euclidean distance between the current and the updated X . If the distance is less than a preset threshold, our approach will stop the iteration. After the convergence of HMRF, we obtain the estimations of X and R, as well as the MAFs for every variant. The collapsed rare variants can be tested based on the existing statistics, e.g. in <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b13">14]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experiments and results</head><p>In this section, we apply our approach on a real dataset from <ref type="bibr" target="#b29">[30]</ref> and also compare it with three other approaches using different types of simulated datasets. The three comparison approaches are RareCover, which is based on <ref type="bibr" target="#b18">[19]</ref>, RWAS from <ref type="bibr" target="#b13">[14]</ref> and LRT from <ref type="bibr" target="#b8">[9]</ref>. Additionally, it seems that RareCover is not released online, so as in many previous works, we re-implement this algorithm and the related statistics by ourselves.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Simulation frameworks</head><p>As the simulation settings in different papers <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b18">19]</ref> are quite different, we adopt all of them and generate three types of simulated datasets. In the first one, each dataset has a fixed number of causal variants, while in the second dataset, the number of causal variants is determined by allelic population attributable risk (PAR). The last simulation method first generates elevated regions and background regions and then plants causal variants in each region. We describe the three simulation methods in the following sections.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fix number of causal variants</head><p>First, we generate the datasets with fixed numbers of causal variants, following previous approaches <ref type="bibr" target="#b13">[14]</ref> and <ref type="bibr" target="#b8">[9]</ref>. Each variant is generated independently because they believe that rare variants do not show significant linkage disequilibrium <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref>. For each variant, the probability distribution of the MAF of site s on controls, r s , satisfies the Wright's distribution under purifying selection <ref type="bibr" target="#b3">[4]</ref>,</p><formula xml:id="formula_19">f (ρ s ) ∝ (ρ s ) β s -1 (1 -ρ s ) β N -1 e σ -ρ s σ</formula><p>where s is the selection coefficient, b S is the probability that the normal allelic site mutates to the causal variant, and b N is the probability that a causal variant repairs to a normal variant. We take s = 12.0, b S = 0.001 and b N = 0.00033, which are the same settings used by <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b13">14]</ref>.</p><p>Then, the relative risk of s is: RR = δ (1-δ)ρ s + 1, where δ is the marginal PAR. The marginal PAR is equal to the group PAR (Δ) divided by the number of causal variants, while the relative risk of M variants is 1 <ref type="bibr" target="#b13">[14]</ref>. Afterwards, the MAF of s for the cases is calculated according to θ s = RR×ρ s (RR-1)ρ s +1 . In each dataset, we simulate N = 2000 genotypes with half cases and half controls. The mutations on the cases and the controls are sampled independently according to θ s and r s , respectively.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Causal variants depends on PAR</head><p>The second way generates a set, C, that contains all of the causal variants. Instead of a fixed number, the total number of causal variants depends on PAR <ref type="bibr" target="#b18">[19]</ref>, which is limited by Δ (the group PAR):</p><formula xml:id="formula_20">≥ 1 - s∈C 1 - θ s Pr P D</formula><p>where Pr represents the penetrance of the group of causal variants and P D is the disease prevalence in the population. Different settings are applied in the experiments.</p><p>We use the algorithm proposed in <ref type="bibr" target="#b18">[19]</ref> to obtain the MAF of each causal variant. The algorithm samples the MAF of a causal variant s, θ s , from the Wright's distribution with s = 30.0, b S = 0.2 and b N = 0.002 <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b18">19]</ref>, and then appends s to C. Next, the algorithm checks whether For those non-causal variants, we use Fu's model <ref type="bibr" target="#b28">[29]</ref> of allelic distributions on a coalescent, which is the same used in <ref type="bibr" target="#b18">[19]</ref>. We adopt ρ s = 5.0 N . The mutations on genotypes are sampled according to r s . The phenotype of each individual (genotype) is computed by the penetrance of the subset, Pr. Thereafter, we sample 1000 of the cases and 1000 of the controls.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Causal variants depends on regions</head><p>There are many ways to generate a dataset with regions. The simplest way is to preset the elevated regions and the background regions and to plant causal variants based on certain probabilities. An alternate way creates the regions by a Markov chain. For each site, there are two groups of states. The E state denotes that the variant is located in an elevated region, while the B state denotes that the variant is located in a background region. Both states E and B can transfer to a causal state C or a noncausal state C . If the Markov chain travels to the C state, it plants a mutant on the genotype with probability r. If the variant is considered to be causal, it may continuously transfer to the state A, which means that the genotype carries a mutant that may affect the phenotype with penetrance Pr. Otherwise it arrives in the state Ā, and the Markov chain plants a mutant or a wild-type allele on the genotype afterwards.</p><p>To generate enough genotypes, we perform the following steps for each variant: if the process drops into C , we take 50,000 iterations to yield a mutant, where r is sampled from the Wright's distribution with s = 30.0, b S = 0.2 and b N = 0.002. If it drops into A or Ā, we design an iteration to C until it reaches 50,000 iterations. The transition probability from C to A is equal to r × Pr. After we have enough genotypes, we sample 1000 cases and 1000 controls from them.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Comparisons on power</head><p>Similar to the measurements in <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref>, the power of an approach is measured by the number of significant datasets, among many datasets, using a significance threshold of 2.5 × 10 -6 based on the Bonferroni correction assuming 20000 genes, genome-wide. We test at most 1000 datasets for each comparison experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Power versus different proportions of causal variants</head><p>We compare the powers under different sizes of total variants. In the first group of experiments, we include 50 causal variants and vary the total number of variants from 100 to 5000. Thus, the proportions of causal variants decrease from 50% to 1%. In the second group of experiments, we hold the group PAR as 5% and vary the total number of variants as before. The results are compared in Table <ref type="table" target="#tab_0">1</ref>. From the results, our approach clearly shows more powerful and more robust at dealing with large-scale data. We also test our approach on different settings of the group PARs. Those results can be found in Table <ref type="table" target="#tab_0">S1</ref> in the Additional file 1.</p><p>The Type I error rate is another important measurement for estimating an approach. To compute the Type I error rate, we apply the same technique as <ref type="bibr" target="#b18">[19]</ref>. Type I error rate is defined as the probability of a non-causal variant being selected in the potential causal set. We compare our approach only with RareCover because RWAS or LRT does not select any potential causal variants. The results on different configurations can be found in supplementary documents. Based on the results, our approach always holds reasonable Type I error rates. Although on some configurations RareProb has a little higher Type I error rates, e.g. 1%-10% higher when gourp PAR is 5%, than RareCover, the absolute values are still satisfied. Moreover, when the group PAR decreases, RareProb always performs lower Type I error rates than RareCover. These results can be found in Table <ref type="table" target="#tab_1">S2</ref> in the Additional file 2. Considering both statistical power and Type I error rate, the advantage of RareProb cannot be neglected: it is able to identify most of the causal variants with an acceptable Type I error rate. In the other words, if an approach rarely identifies correct variants, a low Type I error rate becomes meaningless.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Power versus different configurations of regions</head><p>We compare the powers on different configurations of elevated regions and background regions and test the performance of our approach in identifying the regions. At each total variant number, we preset the number of regions between 2 and 8, with half elevated regions and half background regions. In these datasets, the probability of a rare variant being causal is 0.1 if the variant is located in an elevated region; otherwise, the probability is 0.001 if variant is located in a background region. In the last group of experiments, the regions are generated by the Markov chain, where the transition probability of remaining in the same regions (keeps in elevated region or background region) is 0.8, while the transition probability of transitioning between different regions (jumps from an elevated region to a background region, or jumps from a background region to an elevated region) is 0.2. The emission probabilities are the same as before.</p><p>We test the powers and record the percentages of correct identifications on the regions. The results are listed in Table <ref type="table" target="#tab_1">2</ref>. The results show that our approach successfully estimates the regions, while RareCover suffers difficulty on identifying neither candidate causal variants nor region information. We also test our approach on total variants being 3000, 4000 and 5000. These results can be found in Table <ref type="table">S3</ref> in the Additional file 3.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RareProb on real mutation screening data</head><p>Finally, we apply our approach to a real mutation screening dataset. This dataset has been previously published by <ref type="bibr" target="#b29">[30]</ref>. Authors screen for a susceptibility gene, ATM, which is thought to associate with ataxia telangiectasia. ATM is also an intermediate-risk susceptibility gene for breast cancer <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref>. The dataset (ATM_CCMSdata_-Dec2011_v1) we have consists of 121 rare variants in a set of 2506 cases and 2235 controls, which is called "bona fide case-control studies" <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b13">14]</ref>. We apply RareProb to this dataset without any prior information. RareProb identifies variant #c.4424A &gt;G as a causal variant and reports a significant association with a p-value of 8.8817 × 10 -16 . As a comparison, authors in <ref type="bibr" target="#b29">[30]</ref> reports that they did identify a significant association with the help of the prior information, but that they did not find a significant association only according to the results of CMC. Sul and others <ref type="bibr" target="#b13">[14]</ref> applied RWAS and reports a non-significant association with p-value of 0.3946 without prior information and a non-significant association with pvalue of 0.0078 and 0.0881 when prior information of variants is obtained by Align-GVGD <ref type="bibr" target="#b21">[22]</ref> and SIFT <ref type="bibr" target="#b22">[23]</ref>, respectively. Sul and others <ref type="bibr" target="#b8">[9]</ref> also applied LRT and reports that a non-significant association with p-value of 0.3934 was found without prior information, but a significant association with p-value of 0.0058 and 0.08384 were found introducing Align-GVGD scores and SIFT scores, respectively. Our approach successfully identifies an association and clearly points out the candidate causal variant, without prior information, while either RWAS or LRT cannot achieve this.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>In this article, we propose a probabilistic method, Rare-Prob, to identify multiple rare variants that contribute to dichotomous disease susceptibility. Our approach is inspired by RareCover. Both approaches select a subset of The column "Causal" represents the total number of causal variants, "Region" denotes the total number of elevated regions, "Length" indicates the total number of variants locating in elevated regions. The column "Correct R" shows the percentage of correct identification of regions.</p><p>potentially causal variants from the given variants, which means our approach does not rely on the pre-selection of candidate rare variants. Furthermore, as opposed to simply merging the variants in RareCover, our approach gains power by considering the directions and the magnitudes of the genetic effects. Both the causal and the protective variants can be described by pair-wise measurements, respectively. This method gets rid of the weakness of losing statistical power when "causal", "neutral" and "protective" variants are combined. Note that the pair-wise weight is not the linkage disequilibrium (LD). LD is quite difficult to observe, although it is expected among rare variants. The pair-wise measurements indicate the likelihood of two variants being collapsed, which is similar to the kernel functions in regression-based frameworks. This weight is then used to build up the neighborhood system of the hidden Markov random field model. The Markov random field model treats all of the variants as one vector and estimates their causal/non-causal status by globally maximizing the likelihood of genotypes instead of by local optimization. Our approach gains more power than existing group-wise collapsing approaches; RareProb filters out those variants with non-causal status. At the same time, unlike the previous selection-based approaches, RareProb controls the false positive rate by partitioning elevated regions and background regions, instead of by presetting any sliding windows. Regions are much more flexible than preset sliding windows. While existing approaches can only handle hundreds of variants, there is no doubt that the total number of variants will increase rapidly with the development of new technologies, e.g. applications of next generation sequencing. The simulation experiments show that our approach obtains significantly more power, especially when the total number of given rare variants is large. We also apply our approach to a real mutation screening dataset and a significant association is found. Our approach is able to handle thousands of variants. Moreover, our approach is easy to extend to an "additive" genetic model and multiple phenotypes by updating the Dirichlet prior distribution.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>• Step 2 :</head><label>2</label><figDesc>Estimate a ξ , b ξ and a ζ , b ζ with ξ and ζ by maximizing the transition probability L(X/ R). Update ξ and ζ by maximizing the transition probabilities π (ξ |c + X ) and π (ξ |c + X ), respectively. • Step 3: Estimate Φ and Φ R with ˆ and ˆ R by maximizing the pseudo-likelihood functions: Xs | Xn(s) ; and L R; R . • Step 4: Update X and R by P X s |Y, XS/s ∝ f Y s |X s ; θ , ρ p s X s | Xn(s) ; ˆ and P R s |X, RS/s .</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>s∈C 1 -</head><label>1</label><figDesc>θ s Pr P D &gt; 1is true. If the inequality does not hold, the algorithm terminates and outputs C. Thus, we obtain all of the causal variants and their MAFs. If the inequality holds, then the algorithm continuously samples the MAF of the next causal variant. The mutations on genotypes are sampled according to θ s .</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>The power comparisons at different proportions of causal variantsThe upper section of this table shows the results with a fixed number of causal variants. The column "Causal" shows the number of causal variants, and "*" indicates that the value is an average value."</figDesc><table><row><cell>Total</cell><cell>Causal</cell><cell>RareProb</cell><cell>RareCover</cell><cell>RWAS</cell><cell>LRT</cell></row><row><cell>100</cell><cell>50</cell><cell>100%</cell><cell>100%</cell><cell>100%</cell><cell>100%</cell></row><row><cell>200</cell><cell>50</cell><cell>100%</cell><cell>100%</cell><cell>99.6%</cell><cell>99.9%</cell></row><row><cell>400</cell><cell>50</cell><cell>100%</cell><cell>100%</cell><cell>85.3%</cell><cell>88.6%</cell></row><row><cell>600</cell><cell>50</cell><cell>100%</cell><cell>94.6%</cell><cell>54.1%</cell><cell>58.8%</cell></row><row><cell>800</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>33.0%</cell><cell>36.5%</cell></row><row><cell>1000</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>20.7%</cell><cell>22.0%</cell></row><row><cell>2000</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>2.0%</cell><cell>2.0%</cell></row><row><cell>3000</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>0.8%</cell><cell>0.0%</cell></row><row><cell>4000</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>0.4%</cell><cell>0.0%</cell></row><row><cell>5000</cell><cell>50</cell><cell>100%</cell><cell>0.0%</cell><cell>0.3%</cell><cell>0.0%</cell></row><row><cell>200</cell><cell>1*</cell><cell>51.0%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>400</cell><cell>3*</cell><cell>77.0%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>600</cell><cell>2*</cell><cell>63.6%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>800</cell><cell>3*</cell><cell>57.1%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>1000</cell><cell>3*</cell><cell>59.0%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>2000</cell><cell>1*</cell><cell>34.0%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>3000</cell><cell>2*</cell><cell>41.2%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>4000</cell><cell>3*</cell><cell>40.0%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row><row><cell>5000</cell><cell>2*</cell><cell>29.8%</cell><cell>0.0%</cell><cell>0.0%</cell><cell>0.0%</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>The power comparisons for different configurations of regions</figDesc><table><row><cell>Total</cell><cell>Causal</cell><cell>Regions</cell><cell>Length</cell><cell>RareProb</cell><cell>Correct R</cell></row><row><cell>1000</cell><cell>36*</cell><cell>1</cell><cell>50</cell><cell>100%</cell><cell>96%</cell></row><row><cell></cell><cell>37*</cell><cell>2</cell><cell>50</cell><cell>100%</cell><cell>98%</cell></row><row><cell></cell><cell>36*</cell><cell>3</cell><cell>50</cell><cell>100%</cell><cell>97%</cell></row><row><cell></cell><cell>35*</cell><cell>4</cell><cell>50</cell><cell>100%</cell><cell>98%</cell></row><row><cell>2000</cell><cell>73*</cell><cell>1</cell><cell>100</cell><cell>100%</cell><cell>97%</cell></row><row><cell></cell><cell>73*</cell><cell>2</cell><cell>100</cell><cell>100%</cell><cell>97%</cell></row><row><cell></cell><cell>70*</cell><cell>3</cell><cell>100</cell><cell>100%</cell><cell>98%</cell></row><row><cell></cell><cell>71*</cell><cell>4</cell><cell>100</cell><cell>100%</cell><cell>96%</cell></row><row><cell>Total</cell><cell>Causal</cell><cell>Regions</cell><cell>Length</cell><cell>RareCover</cell><cell>Correct R</cell></row><row><cell>1000</cell><cell>36*</cell><cell>1</cell><cell>50</cell><cell>0.0%</cell><cell>1.9%</cell></row><row><cell></cell><cell>37*</cell><cell>2</cell><cell>50</cell><cell>0.0%</cell><cell>1.4%</cell></row><row><cell></cell><cell>36*</cell><cell>3</cell><cell>50</cell><cell>0.0%</cell><cell>1.7%</cell></row><row><cell></cell><cell>35*</cell><cell>4</cell><cell>50</cell><cell>0.0%</cell><cell>1.6%</cell></row><row><cell>2000</cell><cell>73*</cell><cell>1</cell><cell>100</cell><cell>0.0%</cell><cell>0.7%</cell></row><row><cell></cell><cell>73*</cell><cell>2</cell><cell>100</cell><cell>0.0%</cell><cell>0.8%</cell></row><row><cell></cell><cell>70*</cell><cell>3</cell><cell>100</cell><cell>0.0%</cell><cell>1.3%</cell></row><row><cell></cell><cell>71*</cell><cell>4</cell><cell>100</cell><cell>0.0%</cell><cell>0.8%</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This work was supported by <rs type="funder">National Science Foundation</rs> [IIS-0803440], [CCF-1116175] and [IIS-0953563] and the <rs type="funder">Ph.D. Programs Foundation of Ministry of Education of China</rs> [20100201110063]. Authors thank <rs type="person">Professor Sean Tavtigian</rs> and <rs type="person">Professor Georgia Chenevix-Trench</rs> for sharing the ATM datasets with us. Authors thank <rs type="person">Professor Chun-Xia Yan M.D. and M.D. Feng Zhu</rs> for discussing the elevated region and the background region from a medical and clinical view.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional material</head><p>Additional file 1: Table <ref type="table">S1</ref>. The power comparisons at different levels of PAR and different numbers of causal variants.</p><p>Additional file 2: Table <ref type="table">S2</ref>. The power comparisons for different configurations of causal variants depended on PARs.</p><p>Additional file 3: Table <ref type="table">S3</ref>. The power comparisons for different configurations of regions.</p><p>Author details 1 Department of Computer Science and Technology, Xi'an Jiaotong University, Xi'an, P.R.China. 2 Computer Science and Engineering Department, University of Connecticut, Storrs, Connecticut 06269-2155, USA.</p><p>Authors' contributions JW and ZM conducted this research. JW designed algorithms and experiments. ZC, AY and JZ developed the software packages and participated in the performance analysis and the experiments on the real dataset. JW, ZM and JZ wrote this paper. All authors have read and approved the final manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declarations</head><p>The publication costs for this article were funded by Xi'an Jiaotong University. This article has been published as part of BMC Genomics Volume 14 Supplement 1, 2013: Selected articles from the Eleventh Asia Pacific Bioinformatics Conference (APBC 2013): Genomics. The full contents of the supplement are available online at <ref type="url" target="file://localhost/opt/grobid/grobid-home/tmp/Genome-wideassociationstudiesforcommondiseasesandcomplextraitsHirschhornNJoelDalyJMarkNatureReviewsGenetics200569510815716906NewperspectivesfortheelucidationofgeneticdisordersRopersHans-HilgerAmJHumGenet20078119920710.1086/520679195081817668371FindingthemissingheritabilityofcomplexdiseasesManolioATeriCollinsSFrancisCoxJNancyNature200946174775310.1038/nature08494283161319812666Arerarevariantsresponsibleforsusceptibilitytocomplexdiseases?PritchardKJonathanAmJHumGenet20016912413710.1086/321272122602711404818OntheallelicspectrumofhumandiseaseReichEDavidLanderSEricTrendsinGenetics20011750251010.1016/S0168-9525(01)02410-611525833Genomescreensusinglinkagedisequilibriumtests:optimalmarkercharacteristicsandfeasibilityChapmanHNicolaWijsmanMEllenAmJHumGenet1998631872188510.1086/30213913776589837839GeneralizedT2TestforgenomeassociationstudiesXiongMomiaoZhaoJinyingBoerwinkleEricAmJHumGenet2002701257126810.1086/34039244760011923914CommonandrarevariantsinmultifactorialsusceptibilitytocommondiseasesBodmerWalterBonillaCarolinaNatureGenetics20084069570110.1038/ng.f.136252705018509313IncreasingpowerofgroupwiseassociationtestwithlikelihoodratiotestSulHJaeHanBuhmEskinEleazarProceedingsofRECOMB201120112831Rare-variantassociationtestingforsequencingdatawiththesequencekernelassociationtestMichaelCWuSeunggeunLeeTianxiCaiAmJHumGenet201189829310.1016/j.ajhg.2011.05.029313581121737059AgroupwiseassociationtestforraremutationsusingaweightedsumstatisticMadsenEBoBrowningRSharonPLoSGenetics20095e100038410.1371/journal.pgen.1000384263304819214210Astrategytodiscovergenesthatcarrymulti-allelicormono-allelicriskforcommondiseases:acohortallelicsumstest(CAST)MorgenthalerStephanThillyGWilliamMutationResearch2007615285610.1016/j.mrfmmm.2006.09.00317101154Methodsfordetectingassociationswithrarevariantsforcommondiseases:applicationtoanalysisofsequencedataLiBingshanLealMSuzanneAmJHumGenet20088331132110.1016/j.ajhg.2008.06.024284218518691683AnoptimalweightedaggregatedassociationtestforidentificationofrarevariantsinvolvedincommondiseasesSulHJaeHanBuhmHeDanEskinEleazarGenetics201118818118810.1534/genetics.110.125070312015421368279TestingforanunusualdistributionofrarevariantsNealeMBenjaminRivasAManuelVoightFBenjaminPLoSGenetics20117e100132210.1371/journal.pgen.1001322304837521408211LowLDLcholesterolinindividualsofAfricandescentresultingfromfrequentnonsensemutationsinPCSK9CohenJonathanPertsemlidisAlexanderKotowskiKIngridNatureGenetics20053716116510.1038/ng150915654334SequencevariationsinPCSK9,lowLDL,andprotectionagainstcoronaryheartdiseaseCohenCJonathanBoerwinkleEricMosleyHThomasHobbsHHelenTheNewEnglandJournalofMedicine20063541264127210.1056/NEJMoa05401316554528PolymorphismsassociatedwithcholesterolandriskofcardiovasculareventsKathiresanSekarMelanderOlleAnevskiDragiTheNewEnglandJournalofMedicine20083581240124910.1056/NEJMoa070672818354102AcoveringmethodfordetectinggeneticassociationsbetweenrarevariantsandcommonphenotypesBhatiaGauravBansalVikasHarismendyOlivierPLoSComputationalBiology20106e100095410.1371/journal.pcbi.1000954295482320976246Theallelicarchitectureofhumandiseasegenes:commondisease-commonvariant-ornot?PritchardKJonathanCoxNJHumanMolecularGenetics2002112417242310.1093/hmg/11.20.241712351577OnthestatisticalanalysisofdirtypicturesBesagJulianJournaloftheRoyalStatisticalSocietySeriesB198648259302Comprehensivestatisticalstudyof452BRCA1missensesubstitutionswithclassificationofeightrecurrentsubstitutionsasneutralTavtigianVSeanDeffenbaughAMYinLJournalofMedicalGenetics200643295305256322216014699SIFT:predictingaminoacidchangesthataffectproteinfunctionPaulineCNgStevenHenikoffNucleicAcidsResearch2003313812381410.1093/nar/gkg50916891612824425ApowerfulandflexiblemultilocusassociationtestforquantitativetraitsKweeCoulterLydiaDaweiLiuXihongLinAmJHumGenet20088238639710.1016/j.ajhg.2007.10.010266499118252219PowerfulSNP-setanalysisforcase-controlgenome-wideassociationstudiesMichaelCWuKraftPMichaelPEpsteinAmJHumGenet20108692994210.1016/j.ajhg.2010.05.002303206120560208Incorporatingmodeluncertaintyindetectingrarevariants:theBayesianriskindexQuintanaAMelanieBersteinLJonineThomasCDuncanContiVDavidGeneticEpidemiology20113563864910.1002/gepi.2061322009789SNPs,haplotypes,andmodelselectioninacandidategeneregion:theSIMPleanalysisformultilocusdataContiVDavidJamesGaudermanWGeneticEpidemiology20042742944110.1002/gepi.2003915543635BayesianmodelsearchandmultilevelinferenceforSNPassociationstudiesMelanieAWilsonEdwinSIversenMerliseAClydeAnnalsofAppliedStatistics201041342136410.1214/09-AOAS322300429221179394StatisticalpropertiesofsegregatingsitesFuYun-XinTheoreticalPopulationBiology19954817219710.1006/tpbi.1995.10257482370Rare,evolutionarilyunlikelymissensesubstitutionsinATMconferincreasedriskofbreastcancerSeanVTavtigianPeterJOefnerDavitBabikyanAmJHumGenet20098542744610.1016/j.ajhg.2009.08.018275655519781682">http://www.biomedcentral.com/</ref> bmcgenomics/supplements/14/S1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare that they have no competing interests.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Genome-wide association studies for common diseases and complex traits</title>
+		<author>
+			<persName><forename type="first">Hirschhorn</forename><surname>Njoel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Daly</forename><surname>Jmark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Genetics</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="95" to="108" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">New perspectives for the elucidation of genetic disorders</title>
+		<author>
+			<persName><forename type="first">Ropers</forename><surname>Hans-Hilger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="199" to="207" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Finding the missing heritability of complex diseases</title>
+		<author>
+			<persName><forename type="first">Manolio</forename><surname>Ateri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Collins</forename><surname>Sfrancis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cox</forename><surname>Jnancy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">461</biblScope>
+			<biblScope unit="page" from="747" to="753" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Are rare variants responsible for susceptibility to complex diseases?</title>
+		<author>
+			<persName><surname>Pritchard Kjonathan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="124" to="137" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">On the allelic spectrum of human disease</title>
+		<author>
+			<persName><forename type="first">Reich</forename><surname>Edavid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lander</forename><surname>Seric</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in Genetics</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="502" to="510" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Genome screens using linkage disequilibrium tests: optimal marker characteristics and feasibility</title>
+		<author>
+			<persName><forename type="first">Chapman</forename><surname>Hnicola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Wijsman</forename><surname>Mellen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="1872" to="1885" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Generalized T 2 Test for genome association studies</title>
+		<author>
+			<persName><forename type="first">Xiong</forename><surname>Momiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Zhao</forename><surname>Jinying</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Boerwinkle</forename><surname>Eric</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="page" from="1257" to="1268" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Common and rare variants in multifactorial susceptibility to common diseases</title>
+		<author>
+			<persName><forename type="first">Bodmer</forename><surname>Walter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Carolina</forename><surname>Bonilla</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Genetics</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="695" to="701" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Eskin Eleazar: Increasing power of groupwise association test with likelihood ratio test</title>
+		<author>
+			<persName><forename type="first">Sul</forename><surname>Hjae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Han</forename><surname>Buhm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of RECOMB 2011</title>
+		<meeting>RECOMB 2011</meeting>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="page" from="28" to="31" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Rare-variant association testing for sequencing data with the sequence kernel association test</title>
+		<author>
+			<persName><forename type="first">Michael</forename><surname>Cwu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Seunggeun</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tianxi</forename><surname>Cai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="82" to="93" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Browning RSharon: A groupwise association test for rare mutations using a weighted sum statistic</title>
+		<author>
+			<persName><forename type="first">Madsen</forename><surname>Ebo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genetics</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<date type="published" when="2009">2009. 1000384</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A strategy to discover genes that carry multi-allelic or mono-allelic risk for common diseases: a cohort allelic sums test (CAST)</title>
+		<author>
+			<persName><forename type="first">Morgenthaler</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Thilly</forename><surname>Gwilliam</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mutation Research</title>
+		<imprint>
+			<biblScope unit="volume">615</biblScope>
+			<biblScope unit="page" from="28" to="56" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Methods for detecting associations with rare variants for common diseases: application to analysis of sequence data</title>
+		<author>
+			<persName><forename type="first">Li</forename><surname>Bingshan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Leal</forename><surname>Msuzanne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="311" to="321" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Eskin Eleazar: An optimal weighted aggregated association test for identification of rare variants involved in common diseases</title>
+		<author>
+			<persName><forename type="first">Sul</forename><surname>Hjae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Han</forename><surname>Buhm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dan</forename><surname>He</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetics</title>
+		<imprint>
+			<biblScope unit="volume">188</biblScope>
+			<biblScope unit="page" from="181" to="188" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Testing for an unusual distribution of rare variants</title>
+		<author>
+			<persName><forename type="first">Neale</forename><surname>Mbenjamin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rivas</forename><surname>Amanuel</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Voight Fbenjamin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genetics</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">1001322</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Low LDL cholesterol in individuals of African descent resulting from frequent nonsense mutations in PCSK9</title>
+		<author>
+			<persName><forename type="first">Cohen</forename><surname>Jonathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Pertsemlidis</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Kotowski</forename><surname>Kingrid</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Genetics</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="161" to="165" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Sequence variations in PCSK9, low LDL, and protection against coronary heart disease</title>
+		<author>
+			<persName><forename type="first">Boerwinkle</forename><surname>Cohen Cjonathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mosley</forename><surname>Eric</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hobbs</forename><surname>Hthomas</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Hhelen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">The New England Journal of Medicine</title>
+		<imprint>
+			<biblScope unit="volume">354</biblScope>
+			<biblScope unit="page" from="1264" to="1272" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Polymorphisms associated with cholesterol and risk of cardiovascular events</title>
+		<author>
+			<persName><forename type="first">Kathiresan</forename><surname>Sekar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Melander</forename><surname>Olle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Anevski</forename><surname>Dragi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">The New England Journal of Medicine</title>
+		<imprint>
+			<biblScope unit="volume">358</biblScope>
+			<biblScope unit="page" from="1240" to="1249" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A covering method for detecting genetic associations between rare variants and common phenotypes</title>
+		<author>
+			<persName><forename type="first">Bhatia</forename><surname>Gaurav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Bansal</forename><surname>Vikas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Harismendy</forename><surname>Olivier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Computational Biology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">1000954</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The allelic architecture of human disease genes: common disease-common variant-or not?</title>
+		<author>
+			<persName><surname>Pritchard Kjonathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Cox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Human Molecular Genetics</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="2417" to="2423" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">On the statistical analysis of dirty pictures</title>
+		<author>
+			<persName><forename type="first">Besag</forename><surname>Julian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the Royal Statistical Society Series B</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="259" to="302" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Comprehensive statistical study of 452 BRCA1 missense substitutions with classification of eight recurrent substitutions as neutral</title>
+		<author>
+			<persName><forename type="first">Tavtigian</forename><surname>Vsean</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Deffenbaugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Yin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Medical Genetics</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="295" to="305" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">SIFT: predicting amino acid changes that affect protein function</title>
+		<author>
+			<persName><forename type="first">Pauline</forename><surname>Cng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Steven</forename><surname>Henikoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nucleic Acids Research</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="3812" to="3814" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A powerful and flexible multilocus association test for quantitative traits</title>
+		<author>
+			<persName><forename type="first">Kwee</forename><surname>Coulter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lydia</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dawei</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Xihong</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="386" to="397" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Powerful SNP-set analysis for case-control genome-wide association studies</title>
+		<author>
+			<persName><forename type="first">Michael</forename><surname>Cwu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kraft</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Michael Pepstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="929" to="942" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Incorporating model uncertainty in detecting rare variants: the Bayesian risk index</title>
+		<author>
+			<persName><forename type="first">Quintana</forename><surname>Amelanie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Berstein</forename><surname>Ljonine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Thomas</forename><surname>Cduncan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Conti</forename><surname>Vdavid</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetic Epidemiology</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="638" to="649" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">James Gauderman W: SNPs, haplotypes, and model selection in a candidate gene region: the SIMPle analysis for multilocus data</title>
+		<author>
+			<persName><forename type="first">Conti</forename><surname>Vdavid</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetic Epidemiology</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="429" to="441" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Bayesian model search and multilevel inference for SNP association studies</title>
+		<author>
+			<persName><forename type="first">Melanie</forename><surname>Awilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Edwin</forename><surname>Siversen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Merlise</forename><surname>Aclyde</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Applied Statistics</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="1342" to="1364" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Statistical properties of segregating sites</title>
+		<author>
+			<persName><forename type="first">Fu</forename><surname>Yun-Xin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Theoretical Population Biology</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="172" to="197" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Rare, evolutionarily unlikely missense substitutions in ATM confer increased risk of breast cancer</title>
+		<author>
+			<persName><forename type="first">Sean</forename><surname>Vtavtigian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Peter</forename><surname>Joefner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Davit</forename><surname>Babikyan</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1471-2164-14-S1-S11</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Hum Genet</title>
+		<editor>
+			<persName><surname>Wang</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page">14</biblScope>
+			<date type="published" when="2009">2009. 2013</date>
+		</imprint>
+	</monogr>
+	<note>A probabilistic method for identifying rare variants underlying complex traits BMC Genomics Suppl 1): S11</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

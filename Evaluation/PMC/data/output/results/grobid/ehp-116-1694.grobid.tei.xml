@@ -1,0 +1,1644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Dietary Exposure to 2,2′,4,4′-Tetrabromodiphenyl Ether (PBDE-47) Alters Thyroid Status and Thyroid Hormone–Regulated Gene Transcription in the Pituitary and Brain</title>
+				<funder>
+					<orgName type="full">West Coast Center for Oceans and Human Health</orgName>
+					<orgName type="abbreviated">WCCOHH</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">NOAA Oceans and Human Health Initiative</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Northwest Fisheries Science Center</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Marine Fisheries Service</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Environmental Health Perspectives</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2008-12">2008-12</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>Biology</roleName><forename type="first">Sean</forename><forename type="middle">C</forename><surname>Lema</surname></persName>
+							<email>lemas@uncw.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Marine Biology</orgName>
+								<orgName type="institution">University of North Carolina- Wilmington</orgName>
+								<address>
+									<addrLine>601 S. College Rd.</addrLine>
+									<postCode>28403</postCode>
+									<settlement>Wilmington</settlement>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jon</forename><forename type="middle">T</forename><surname>Dickey</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Physiology Program</orgName>
+								<orgName type="department" key="dep2">Northwest Fisheries Science Center</orgName>
+								<orgName type="institution">National Oceanic and Atmospheric Administration</orgName>
+								<address>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Irvin</forename><forename type="middle">R</forename><surname>Schultz</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Aquatic and Fishery Sciences</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Penny</forename><surname>Swanson</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Marine Biology</orgName>
+								<orgName type="institution">University of North Carolina- Wilmington</orgName>
+								<address>
+									<addrLine>601 S. College Rd.</addrLine>
+									<postCode>28403</postCode>
+									<settlement>Wilmington</settlement>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="department">Marine Sciences Laboratory</orgName>
+								<orgName type="institution">Pacific Northwest National Laboratory</orgName>
+								<address>
+									<settlement>Battelle Sequim</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Dietary Exposure to 2,2′,4,4′-Tetrabromodiphenyl Ether (PBDE-47) Alters Thyroid Status and Thyroid Hormone–Regulated Gene Transcription in the Pituitary and Brain</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Environmental Health Perspectives</title>
+						<title level="j" type="abbrev">Environ Health Perspect</title>
+						<idno type="ISSN">0091-6765</idno>
+						<idno type="eISSN">1552-9924</idno>
+						<imprint>
+							<publisher>Environmental Health Perspectives</publisher>
+							<biblScope unit="volume">116</biblScope>
+							<biblScope unit="issue">12</biblScope>
+							<biblScope unit="page" from="1694" to="1699"/>
+							<date type="published" when="2008-12" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">F51B6617E7E59AAEBB44A1D9D7869B7D</idno>
+					<idno type="DOI">10.1289/ehp.11570</idno>
+					<note type="submission">Received 10 April 2008; accepted 1 August 2008.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>basic transcription element-binding protein</term>
+					<term>brain</term>
+					<term>endocrine disruption</term>
+					<term>PBDE-47</term>
+					<term>polybrominated diphenyl ethers</term>
+					<term>thyroid hormone</term>
+					<term>thyroid hormone receptor</term>
+					<term>thyroid-stimulating hormone</term>
+					<term>thyrotropin</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>BACKGROUND: Polybrominated diphenyl ether (PBDE) flame retardants have been implicated as disruptors of the hypothalamic-pituitary-thyroid axis. Animals exposed to PBDEs may show reduced plasma thyroid hormone (TH), but it is not known whether PBDEs impact TH-regulated pathways in target tissues. OBJECTIVE: We examined the effects of dietary exposure to 2,2´,4,4´-tetrabromodiphenyl ether (PBDE-47)-commonly the highest concentrated PBDE in human tissues-on plasma TH levels and on gene transcripts for glycoprotein hormone α-subunit (GPHα) and thyrotropin β-subunit (TSHβ) in the pituitary gland, the autoinduced TH receptors α and β in the brain and liver, and the TH-responsive transcription factor basic transcription element-binding protein (BTEB) in the brain. METHODS: Breeding pairs of adult fathead minnows (Pimephales promelas) were given dietary PBDE-47 at two doses (2.4 µg/pair/day or 12.3 µg/pair/day) for 21 days. RESULTS: Minnows exposed to PBDE-47 had depressed plasma thyroxine (T 4 ), but not 3,5,3´-triiodothyronine (T 3 ). This decline in T 4 was accompanied by elevated mRNA levels for TSHβ (low dose only) in the pituitary. PBDE-47 intake elevated transcript for TH receptor α in the brain of females and decreased mRNA for TH receptor β in the brain of both sexes, without altering these transcripts in the liver. In males, PBDE-47 exposure also reduced brain transcripts for BTEB. CONCLUSIONS: Our results indicate that dietary exposure to PBDE-47 alters TH signaling at multiple levels of the hypothalamic-pituitary-thyroid axis and provide evidence that TH-responsive pathways in the brain may be particularly sensitive to disruption by PBDE flame retardants.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research</head><p>Polybrominated diphenyl ethers (PBDEs) are added to plastics, polyurethane foam, paints, and synthetic fabrics as a flame retardant. Recently, concerns have arisen about possible health impacts of PBDE exposure because studies have revealed rising PBDE levels in the tissues of humans and wildlife <ref type="bibr" target="#b20">(Hites 2004;</ref><ref type="bibr" target="#b25">Law et al. 2003)</ref>. The chemical structure of PBDEs resembles that of polychlorinated biphenyls (PCBs), and PBDEs may act similarly as disruptors of the hypothalamicpituitary-thyroid axis <ref type="bibr" target="#b3">(Birnbaum and Staskal 2004;</ref><ref type="bibr" target="#b4">Boas et al. 2006;</ref><ref type="bibr" target="#b35">McDonald 2002)</ref>. In studies with rats, mice, and fish, in vivo PBDE exposure reduced plasma levels of the thyroid hormone (TH) thyroxine (T 4 ) <ref type="bibr" target="#b17">(Hallgren et al. 2001;</ref><ref type="bibr" target="#b51">Tomy et al. 2004;</ref><ref type="bibr" target="#b55">Zhou et al. 2002)</ref>. Weanling rats given the commercial PBDE mixtures DE-71 and DE-79 at doses of 100-300 mg/kg/day showed up to 80% reductions in plasma T 4 <ref type="bibr" target="#b54">(Zhou et al. 2001)</ref>, and American kestrels (Falco sparverius) administered PBDEs in ovo showed reduced T 4 proportional to their tissue burdens of PBDE-47 and PBDE-99 <ref type="bibr" target="#b11">(Fernie et al. 2005)</ref>.</p><p>PBDEs are structurally similar to THs, and it has been hypothesized that PBDEs might interfere with TH transport and metabolism <ref type="bibr" target="#b3">(Birnbaum and Staskal 2004;</ref><ref type="bibr" target="#b35">McDonald 2002)</ref>. Supporting this idea, rats with reduced T 4 after exposure to the PBDE mixture Bromkal 70-5DE also showed elevated hepatic uridine-5-diphosphoglucuronosyltransferase (UDP-GT) activity, suggesting that the decline in T 4 may result in part from increased bilary excretion of conjugated TH <ref type="bibr" target="#b48">(Skarman et al. 2005)</ref>. Alternatively, some hydroxylated PBDEs bind the TH transport protein transthyretin with sufficient affinity to displace T 4 <ref type="bibr" target="#b18">(Hamers et al. 2006;</ref><ref type="bibr" target="#b36">Meerts et al. 2000)</ref>. The mechanism by which PBDEs depress circulating T 4 remains unclear, and it is also not known whether PBDE exposure impacts TH-regulated pathways in the brain or peripheral tissues. PBDEs appear to have only weak binding affinity for TH receptors (TRs) <ref type="bibr" target="#b34">(Marsh et al. 1998</ref>), yet <ref type="bibr">Schriks and co-workers (2007)</ref> found recently that one T 3 -like hydroxylated PBDE, 4´-hydroxy-2,4,6-tribromodiphenyl ether, increases T 3induced TR α activation in reporter-gene assays, whereas PBDE 209 inhibits T 3 activation of both TRα and TRβ. These new findings suggest that PBDE exposure may affect TH-regulated pathways in target tissues.</p><p>In the vertebrate brain, THs play key roles in regulating neural development and functioning <ref type="bibr" target="#b23">(Koibuchi and Chin 2000;</ref><ref type="bibr" target="#b24">König and Neto 2002)</ref>. THs influence neurogenesis by mediating the proliferation of neural progenitor cells, influencing dendritic and synapse formation, and regulating myelination <ref type="bibr" target="#b16">(Gould and Butcher 1989;</ref><ref type="bibr" target="#b44">Porterfield and Hendrich 1993)</ref>. In rodents, neurogenesis in the brain is induced by T 3 <ref type="bibr" target="#b52">(Uchida et al. 2005)</ref>, and THs stimulate stem cell proliferation and neuronal differentiation in the olfactory system of mammals and fish <ref type="bibr" target="#b30">(Lema and Nevitt 2004;</ref><ref type="bibr" target="#b42">Paternostro and Meisami 1994)</ref>. Nevertheless, it remains unclear whether exposure to PBDEs impacts TH-mediated neural development <ref type="bibr" target="#b43">(Porterfield 2000)</ref>.</p><p>In the present study, we used teleost fish as an animal model for investigating the influence of PBDEs on neurogenesis and brain development. Teleost fish show cell proliferation and neural differentiation in the brain throughout adult life <ref type="bibr" target="#b0">(Adolf et al. 2006;</ref><ref type="bibr" target="#b29">Lema et al. 2005;</ref><ref type="bibr" target="#b56">Zupanc et al. 2005)</ref>, and the extent of neurogenesis in the adult fish brain greatly exceeds that in mammals <ref type="bibr" target="#b5">(Cayre et al. 2002)</ref>. Embryonic exposure of zebrafish (Danio rerio) to PBDE-47 has been found to lead to cardiac and morphologic defects that appear to be caused by a primary effect on neural function <ref type="bibr" target="#b31">(Lema et al. 2007</ref>). Whether such neural and behavioral impacts of PBDE exposure result from disruption of TH signaling during brain development, however, has yet to be examined.</p><p>We tested the hypothesis that dietary exposure to PBDEs affects TH-regulated gene transcripts in target tissues in the adult fathead minnow (Pimephales promelas). The fathead minnow is a teleost model for assessing the toxic and endocrine-disrupting effects of chemical pollutants <ref type="bibr" target="#b1">(Ankley and Villeneuve 2006)</ref>, and oral exposure to the PBDE congener 2,2´,4,4´-tetrabromodiphenyl ether (PBDE-47) impaired reproductive activity in this species <ref type="bibr" target="#b39">(Muirhead et al. 2006)</ref>. We exposed adult minnows to a dietary source of PBDE-47, typically the most concentrated PBDE congener in humans and wildlife <ref type="bibr" target="#b20">(Hites 2004;</ref><ref type="bibr" target="#b45">Schecter et al. 2005)</ref>. We then examined the effects of PBDE-47 exposure on plasma T 4 and T 3 status and mRNA levels for thyrotropin β-subunit (TSHβ) and glycoprotein hormone α-subunit (GPHα) in the pituitary. We also examined how PBDE-47 affected key target tissues for THs by quantifying transcripts for the autoinduced TRα and TR β genes in the brain and liver, and by quantifying brain mRNA for basic transcription element-binding protein (BTEB), a THresponsive transcription factor that regulates neural differentiation <ref type="bibr" target="#b6">(Cayrou et al. 2002;</ref><ref type="bibr" target="#b7">Denver et al. 1999)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and Methods</head><p>Animals and housing. Adult fathead minnows (Pimephales promelas) were obtained from Environmental Consulting &amp; Testing (Superior, WI). Minnows were maintained at the Battelle Pacific Northwest Division in Sequim, Washington, under a 16 hr:8 hr light:dark photoperiod with water quality parameters of 24-26°C, 6.6-7.4 mg/L dissolved oxygen, and 8.1-8.3 pH for the duration of the experiment. All animals were treated humanely and with regard for alleviation of suffering, in accordance with guidelines of the Battelle Institutional Animal Care and Use Committee.</p><p>Bioencapsulation of PBDE-47 in Artemia shrimp. We obtained PBDE-47 from ChemServices (&gt; 99% purity; West Chester, PA). A stock solution of PBDE-47 was prepared by dissolving 10.0 mg/mL in hexane. One milliliter of stock solution was added to a 1-L Erlenmeyer flask, the hexane evaporated, and approximately 15,000 adult brine shrimp (Artemia franciscana) added and incubated overnight to bioencapsulate the PBDE-47 <ref type="bibr" target="#b39">(Muirhead et al. 2006)</ref>. Before dosing minnows with the bioencapsulated brine shrimp, aliquots of the Artemia were assayed for PBDE-47 concentration using gas chromatography.</p><p>PBDE-47 exposures. We placed minnows in 38-L aquaria with one adult male and one adult female per aquarium. Each aquarium contained a 10.2-cm diameter clay pot that was split longitudinally to provide spawning substrate. Before beginning PBDE-47 exposure, the breeding pairs for all treatments (n = 9-11 pairs per treatment) were fed clean, frozen Artemia (San Francisco Bay Brand, Newark, CA) diluted 1:1 with sterile filtered seawater (~0.5 g wet weight/mL) ad libitum twice daily for 7 days, during which time we checked the spawning substrate every morning to confirm that each pair was reproductively active.</p><p>Following this 7-day period, minnows were fed PBDE-47 bioencapsulated Artemia (1 mL) twice daily for 21 days. Minnow pairs were given PBDE-47 either as a low dose (2.38 ± 0.63 µg PBDE-47/pair/day) or a high dose (12.30 ± 3.61 µg PBDE-47/pair/day). We selected these doses based on previous PBDE exposures with this species <ref type="bibr" target="#b39">(Muirhead et al. 2006)</ref>. A third, control group of minnow pairs continued to be fed Artemia not bioencapsulated with PBDE-47. We monitored spawning activity daily for the duration of PBDE-47 exposure, as described above.</p><p>After 21 days of PBDE-47 exposure, minnows were euthanized with tricaine methanesulfonate (Argent Chemical, Redmond, WA), and body mass (grams) and fork length (millimeters) were measured. Plasma was collected, and the pituitary gland, brain, and liver were dissected and frozen rapidly in liquid nitrogen, although the liver was first weighed to determine liver somatic index (LSI). We also dissected one gonad and immersed it in Bouin's fixative for histologic analysis. After removal of the digestive tract, the remaining carcass of each animal was frozen to quantify body burdens of PBDE-47. All tissues were stored at -80°C.</p><p>T 4 and T 3 radioimmunoassays. Plasma concentrations of T 4 and T 3 were measured by radioimmunoassay as described previously <ref type="bibr" target="#b9">(Dickhoff et al. 1982</ref>) using anti-L-T 4 (1:4,000) or anti-L-T 3 antiserum (1:10,000) (Accurate Chemical &amp; Scientific Corp., Westbury, NY) and 125 I-labeled T 4 or T 3 (Perkin-Elmer, Waltham, MA). The intraassay coefficient of variation was 4.1% for the T 4 assay and 5.4% for the T 3 assay. All samples were run in single assays. Given the small body size of fathead minnows, only the larger male sex provided sufficient plasma to quantify both T 4 and T 3 from the same individual. For that reason, we assayed T 3 in males only.</p><p>Cloning of cDNA for BTEB. We first identified and sequenced the cDNA for BTEB from the brain of fathead minnow using primers designed for zebrafish BTEB [GenBank accession no. AI979399 (National Center for Biotechnology Information 2008)]. First strand cDNA was amplified in a 50-µL polymerase chain reaction (PCR) containing 2 µg of total RNA from the brain under the thermal profile: 94°C for 2 min, followed by 30 cycles of 94°C for 30 sec, 50°C for 30 sec, and 72°C for 90 sec, and ending with 72°C for 10 min. The cDNA was purified and sequenced to provide a 151-bp partial sequence, which was used to design primers [see Supplemental Material, Table <ref type="table">1</ref> (available online at <ref type="url" target="http://www.ehponline.org/members/">http://www.ehponline.org/members/</ref> 2008/11570/suppl.pdf)] to obtain the full length BTEB sequence (SMART RACE cDNA Amplification Kit; BD Biosciences, Palo Alto, CA). The full-length cDNA sequence for fathead minnow BTEB is available online [GenBank accession no. EF432310 (National Center for Biotechnology Information 2008)].</p><p>Real-time quantitative reverse-transcribed PCR assays. We extracted total RNA from the pituitary gland using the MiniPrep RNeasy Kit (Qiagen, Inc., Valencia, CA) and from the brain and liver using Tri-Reagent (Molecular Research Center, Cincinnati, OH). Extracted RNA was quantified (NanoDrop Technologies, Wilmington, DE) and diluted to 15 ng/µL. Total RNA was reverse-transcribed (RT) in 15-µL reactions containing 3.0 µL 5× buffer and 1.5 µL dithiothreitol (DTT; Invitrogen, Carlsbad, CA), 0.75 µL deoxyribonucleotide triphosphate (dNTP) and 0.255 µL random hexamer (Promega, Madison, WI), 0.3 µL RNase inhibitor (20 U/µL; Applied Biosystems, Inc., Foster City, CA), 0.1875 µL Superscript II reverse transcriptase (Invitrogen), 6.0375 µL ddH 2 O (nuclease-free water; Sigma, St. Louis, MO), and 3.0 µL of total RNA template (15 ng/µL) under a profile of 25°C for 10 min, 48°C for 60 min, and 95°C for 5 min.</p><p>Primers and probes for real-time quantitative RT-PCR assays were designed for TSHβ (GenBank accession no. DQ677879) <ref type="bibr" target="#b28">(Lema et al. 2008)</ref>, GPHα (DQ256072), TR α (DQ074645), TR β (AY533142) and BTEB (EF432310) from fathead minnow using Primer Express software (ABI). All primers and probes were synthesized by Integrated DNA Technologies (Coralville, IA) [see Supplemental Material, Table <ref type="table">2</ref> (available online at <ref type="url" target="http://www.ehponline.org/members/">http://www.ehponline.org/members/</ref> 2008/11570/suppl.pdf)].</p><p>Quantitative RT-PCR reactions (25 µL) contained 12.5 µL Master Mix (ABI Universal MasterMix Reagent), 0.5 µL forward primer, 0.5 µL reverse primer, 0.5 µL probe, 8.0 µL nuclease-free H 2 O, and 3.0 µL of reversetranscribed cDNA template. Reactions were run on an ABI 7700 Sequence Detector under a profile of 50°C for 2 min, 95°C for 10 min, and then 40-45 cycles of 95°C for 15 sec and 60°C for 1 min. All samples for each gene were run on a single 96-well plate. For each gene, we tested for DNA contamination by analyzing a total RNA sample that was not reverse-transcribed, and each run included duplicate samples lacking cDNA template. We used serial dilutions of total RNA from the experiment as a standard curve. Standard curve samples were run in triplicate, but samples themselves were not duplicated. We also quantified expression for 18S (Universal 18S; ABI) as a potential normalizing gene. In the pituitary gland and liver, 18S transcript expression was affected by PBDE-47 treatment, and total RNA yield from the pituitary was insufficient to screen additional housekeeper genes. Therefore, instead of normalizing the genes of interest to 18S, pituitary and liver transcripts were expressed relative to the total yield of RNA. Relative gene transcript expression was subsequently calculated using the serially diluted standard curve, normalized to either total RNA template or 18S transcript in that tissue, and expressed as a relative level by dividing the measured values by the mean of a designated control group.</p><p>Gonad histology. Gonad samples were immersed in Bouin's fixative (24 hr) and transferred to 70% ethanol before being embedded in paraffin, sectioned longitudinally at 5 µm, and stained with hematoxylin and eosin. Stages of spermatogenesis and oogenesis as described by <ref type="bibr" target="#b27">Leino et al. (2005)</ref> were quantified by stereology in three sections from each gonad.</p><p>Quantification of PBDE-47 in body tissues. We used gas chromatography with electron capture detection (GC-ECD) to determine PBDE-47 concentrations in the carcass tissues. Carcasses were homogenized in deionized water and spiked with 20 µL of a 240 µg/mL solution of PCB 103 (wt/vol in hexane; Sigma) as an internal standard. Hexane (1 mL) was added, and the homogenate was vortexed (30 sec) and centrifuged at 3,000 × g (5 min). The hexane layer was then transferred to a GC-ECD autosampler vial and diluted 1:10 with hexane. Extraction efficiency of PBDE-47 was 90-95% in blank carcasses fortified with PBDE-47 at concentrations encompassing observed levels in experimental fish. The hexane extracts were analyzed on a Hewlett-Packard 5890 GC (Agilent Technologies, Santa Clara, CA) equipped with a DB-5 30-m, 0.25 µM capillary column and operated in split injection mode with a split ratio of 8:1. Standard curves prepared for PBDE-47 ranged from 0 to 237.6 µg.</p><p>Statistical analyses. We used two-factor analysis of variance (ANOVA) models to examine the effects of treatment and sex on plasma T 4 , mRNA levels for TSHβ and GPHα in the pituitary, TRα and TRβ in the brain and liver, and BTEB in the brain. Samples that exceeded three standard deviations were consider outliers and excluded from analysis. We used a one-factor ANOVA model to test for effects on plasma T 3 . When a significant effect of treatment was found, pairwise comparisons were made using Dunnett's tests. We used chi-square tests to compare the distribution of gonadal stages between treatments. Bonferroni-corrected pairwise t-test comparisons between the control and each treatment were then made within staging classes to identify which stages were altered by PBDE exposure. To examine how PBDE-47 affected spawning frequency, we used an analysis of covariance model with treatment, baseline spawning frequency as a covariate, and treatment × baseline spawning frequency as factors.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Plasma thyroid hormones. We observed decreased plasma T 4 levels in both sexes after dietary PBDE-47 exposure (p = 0.002; Figure <ref type="figure" target="#fig_0">1</ref>). Males had higher plasma T 4 levels than females (p = 0.0447), but this sex difference was independent of PBDE exposure. Plasma T 3 levels in males were unaffected by PBDE-47.</p><p>Pituitary gene transcripts. At the lower exposure dose, PBDE-47 elevated gene transcripts for TSHβ in the pituitary gland (Figure <ref type="figure" target="#fig_1">2</ref>; p = 0.0043). At the higher PBDE-47 dose, however, pituitary mRNAs for GPHα were reduced in both males and females (p &lt; 0.0001) without a change in transcript for TSHβ.</p><p>TR and BTEB mRNAs in the brain. Gene transcripts for TRα were elevated 37% in the brain of females (p = 0.002), but not males, exposed to the high PBDE-47 dose (Figure <ref type="figure" target="#fig_3">3A</ref>). Transcript levels for TR α also differed between males and females (p = 0.0431). In both sexes, PBDE-47 exposure depressed brain TRβ mRNA levels at both PBDE dosing levels (Figure <ref type="figure" target="#fig_3">3B</ref>; p = 0.001). There was no difference in brain TRβ transcript levels between sexes.</p><p>Dietary PBDE-47 exposure also altered mRNA abundance for the TH-regulated transcription factor BTEB, although this effect differed between sexes (Figure <ref type="figure" target="#fig_3">3C</ref>; p = 0.029). In males, BTEB transcript was reduced in both the low and high PBDE-47 exposures. Females had lower levels of BTEB transcript than males (p = 0.0008), but expression in females was not affected by PBDE exposure.</p><p>TR transcripts in the liver. LSI was greater in females than in males and was elevated 38% in males exposed to the high dose of PBDE-47 [p = 0.009; see Supplemental Material,</p><p>Table 3 (available online at <ref type="url" target="http://www.ehponline.org/">http://www.ehponline.org/</ref> members/2008/11570/suppl.pdf)]. Transcript levels for TRα and TRβ in the liver were not altered by PBDE-47 [see Supplemental Material, Figure 1 (available online at <ref type="url" target="http://www.ehponline.org/members/2008/11570/">http://  www.ehponline.org/members/2008/11570/</ref> suppl.pdf)]. Male minnows, however, had greater levels of TRβ mRNA in the liver than females (p &lt; 0.0001). TRα mRNA levels did not vary between the sexes. Gonad staging and reproductive behavior. Male minnows exposed to PBDE-47 had fewer mature spermatozoa and more primary spermatocytes and spermatids compared with control males (low dose vs. control: χ 2 = 17.78, p = 0.001; high dose vs. control: χ 2 = 57.22, p &lt; 0.001; see Supplemental Material, Table 4  5 4 3 2 1 0 Female Male Relative gene expression A B * * 1.5 1.0 0.5 0 Relative gene expression Male Female * * Control Low dose High dose</p><p>(available online at <ref type="url" target="http://www.ehponline.org/">http://www.ehponline.org/</ref> members/2008/11570/suppl.pdf)]. Although we observed fewer spermatozoa in males exposed to the high PBDE-47 dose, minnow pairs spawned at similar rates in all treatments. Tissue levels of PBDE-47. Minnows exposed to PBDE-47 had body burdens of PBDE-47 related to their dietary dose, but females had greater tissue concentrations of PBDE-47 than males. In the low-dose treatment, males had a body burden of 11.43 ± 1.24 µg PBDE-47/g carcass, whereas females had 20.07 ± 7.38 µg PBDE/g carcass. In the high-dose treatment, PBDE-47 levels were 64.62 ± 6.10 µg/g carcass in males and 107.60 ± 29.40 µg/g carcass in females. This sex difference in PBDE-47 body burdens corresponds to a previous study using similar dosing procedures with this species <ref type="bibr" target="#b39">(Muirhead et al. 2006)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Dietary PBDE-47 depressed plasma T 4 in male and female adult minnows. This reduction in T 4 was associated with elevated transcript for TSHβ (low dose only) in the pituitary gland and changes in transcript expression for TH receptors at both exposure doses. The effects of PBDE-47 on TH receptor mRNA abundance were tissue specific. Transcripts for both TRα and TRβ in the liver were unaffected by PBDE-47. In the brain, however, PBDE exposure reduced levels of mRNA for TRβ in both sexes and elevated TRα mRNA in females. PBDE-47 also reduced brain mRNA levels of the TH-regulated transcription factor BTEB in males only.</p><p>The reduction in T 4 observed in both sexes is consistent with previous studies showing that PBDE mixtures and single congeners can depress plasma T 4 <ref type="bibr" target="#b11">(Fernie et al. 2005;</ref><ref type="bibr" target="#b17">Hallgren et al. 2001)</ref>. As was observed in the current study, these effects on T 4 generally occur in the absence of any change in T 3 ; although, if PBDE exposure occurs at greatly elevated levels, plasma levels of T 3 may also be reduced <ref type="bibr" target="#b54">(Zhou et al. 2001)</ref>. The mechanism by which PBDEs depress T 4 is not clear. Some researchers have hypothesized that the decreased T 4 is caused by displacement of T 4 from transport proteins <ref type="bibr" target="#b18">(Hamers et al. 2006;</ref><ref type="bibr" target="#b36">Meerts et al. 2000)</ref>, but quantitative structuralactivity binding models indicate only weak affinity of PBDE-47 to transthyretin (TTR), although the hydroxylated form of PBDE-47, 6-OH-PBDE-47, has greater affinity <ref type="bibr" target="#b19">(Harju et al. 2007</ref>). An experimental study using recombinant sea bream TTR likewise found that PBDE-47 has lower affinity for teleost TTR than either T 3 or T 4 , whereas the affinity of 6-OH-PBDE-47 is greater than that of the endogenous hormones <ref type="bibr" target="#b38">(Morgado et al. 2007)</ref>. Hydroxylated PBDEs such as 6-OH-PBDE-47 are produced metabolically from parent compounds <ref type="bibr" target="#b37">(Mörck et al. 2003)</ref>, and metabolic conversion of PBDE-47 may have occurred in the minnows. TTR, however, is generally not the dominant TH transport protein in fish, and binding of PBDEs to thyroxin-binding protein and serum albumin has yet to be examined.</p><p>Our data show that the PBDE-induced reduction in peripheral T 4 is accompanied by changes in pituitary mRNAs for TSH. TSH is composed of an αand β-subunit with each subunit synthesized separately. The GPH α-subunit of TSH is identical to that of follicle-stimulating hormone (FSH) and luteinizing hormone (LH), so it is TSH's β-subunit that determines the hormone's functional specificity. In the present study, TSHβ mRNA was elevated in both sexes by the low PBDE-47 dose, and transcript for GPHα was depressed in both sexes at the high dose. The elevation in TSHβ mRNA at the lower dose is consistent with reduced negative feedback on the pituitary from the decline in circulating T 4 . At the higher PBDE dose, however, alternative regulatory mechanisms or toxic effects may occur. Supporting this idea, the testes of PBDE-47exposed males in the high dose had fewer spermatozoa. A similar decline in spermatozoa was observed in fathead minnows given an oral dose of 28.7 µg PBDE-47/pair/day <ref type="bibr" target="#b39">(Muirhead et al. 2006)</ref>, suggesting that PBDE exposures at high doses may impact gametogenesis and pituitary feedback from gonadal steroids.</p><p>Although the mechanism responsible for the PBDE-induced decline in circulating T 4 cannot be discerned from alterations in pituitary mRNA levels alone, the reduced pituitary GPHα transcript may cause a reduction in bioactive TSH protein production and a decline in TH biosynthesis.</p><p>To test whether PBDE-47 exposure affects TH-mediated gene transcripts in target tissues, we quantified mRNAs for TR α and TR β in the brain and liver. TRs act as ligand-activated transcription factors by inducing or repressing the transcription of genes containing thyroid response elements (TREs). The genes for TRs themselves contain TREs, so that transcripts for TRα and TRβ are autoinduced by T 3 <ref type="bibr">(Lema SC, Dickey JT, Schultz IR, Swanson P, unpublished data;</ref><ref type="bibr" target="#b33">Liu et al. 2000)</ref>. This autoinduction means that TR transcripts are markers for assessing TH-induced activation of gene transcripts in target tissues <ref type="bibr" target="#b40">(Opitz et al. 2006)</ref>. In fish and other vertebrates, distinct expression patterns of the TRα and TRβ isoforms suggest that TRs have tissue-specific and developmental state-specific functions <ref type="bibr" target="#b13">(Forrest et al. 1990;</ref><ref type="bibr" target="#b53">Yamano and Miwa 1998)</ref>. Indeed, in neural development, the α and β receptors play distinct roles <ref type="bibr" target="#b12">(Forrest et al. 2002)</ref>. Studies with in vitro cell culture have shown that TRα regulates stem cell proliferation, whereas TRβ mediates differentiation of these newly proliferated cells into neurons <ref type="bibr" target="#b22">(Jones et al. 2003;</ref><ref type="bibr" target="#b26">Lebel et al. 1994;</ref><ref type="bibr" target="#b32">Lezoualc'h et al. 1995)</ref>.</p><p>In the present study, found that dietary PBDE-47 exposure did not affect TR transcripts in the liver, but it decreased mRNA levels for TRβ by 15-22% in the brain of males and females at both doses and elevated TRα transcripts by 37% in females at the high dose. These changes in TR transcript expression may result from the PBDE-induced T 4 decline or via interactions between PBDE-47 and TRs or their corepressors. It is important to note, however, that transcripts for both TRs are similarly autoinduced by T 3 in the brain and liver in both sexes in adult fathead minnows (Lema SC, Dickey JT, Schultz IR, Swanson P, unpublished data). That PBDE-47 exposure altered 1.5 1.0 0.5 0 Female Male Relative gene expression A B * 1.5 1.0 0.5 0 Male Female Relative gene expression * * * * Male Female 1.5 1.0 0.5 0 Relative gene expression * * C Control Low dose High dose</p><p>TR transcripts in the brain only, and TRα in a sex-specific pattern, suggests that PBDE-47 or its metabolites act directly on TR gene transcription mechanisms in target tissues (see also <ref type="bibr" target="#b47">Schriks et al. 2007</ref>). Moreover, this finding exemplifies how impacts of PBDEs on gene transcripts do not conform to the expectations predicted by general hypothyroidism and demonstrates that these PBDE-induced effects cannot be generalized across tissues or sexes.</p><p>Although the mechanism for PBDE-47's impacts on TR gene transcription remains unclear, recent evidence indicates that PBDEs 47, 99, and 209 interact with the mouse pregnane X receptor (PXR) and its human counterpart, the nuclear steroid and xenobiotic receptor (SXR) <ref type="bibr" target="#b41">(Pacyniak et al. 2007</ref>). The SXR interacts with the corepressor SMRT (silencing mediator for retinoid and thyroid receptors) <ref type="bibr" target="#b49">(Takeshita et al. 2002)</ref>, and PBDEinduced impacts on SXR might contribute to changes in TR gene transcription. Even though the mechanism by which PBDE-47 alters brain TR transcripts is unresolved, our results clearly provide new evidence that dietary intake of PBDEs may impact THmediated neural development. In support of this idea, PBDE-47 exposure reduced transcript levels for the TH-regulated gene BTEB in the male minnow brain by as much as 53% but did not affect that of females. BTEB encodes a zinc-fingered transcription factor that binds GC-box domains to facilitate or inhibit TH-mediated gene transcription. In mammals, T 3 up-regulation of BTEB is specific to neurons <ref type="bibr" target="#b7">(Denver et al. 1999)</ref>, and in Xenopus, BTEB is responsive to T 3 in brain and other tissues <ref type="bibr" target="#b14">(Furlow and Kanamori 2002;</ref><ref type="bibr" target="#b21">Hoopfer et al. 2002)</ref>. Studies in which BTEB expression has been blocked or induced have revealed that BTEB mediates T 3 -induced neural differentiation and neurite branching via TH activation of TRβ <ref type="bibr" target="#b6">(Cayrou et al. 2002;</ref><ref type="bibr" target="#b7">Denver et al. 1999</ref>). The T 3 -induced BTEB protein also binds the promoter of the TR β gene to regulate its autoexpression by THs <ref type="bibr" target="#b2">(Bagamasbad et al. 2008)</ref>.</p><p>Whether the PBDE-induced change in BTEB transcript observed here translates to altered neurogenesis is not clear. Cell proliferation and neural differentiation occur throughout the adult fish brain <ref type="bibr" target="#b29">(Lema et al. 2005;</ref><ref type="bibr" target="#b56">Zupanc et al. 2005)</ref>, and BTEB transcript is regulated by T 3 in the brain of adult fathead minnows (Lema SC, Dickey JT, Schultz IR, Swanson P, unpublished data). Still, it is not known if BTEB regulates neurogenesis during this teleost life stage as it does during mammalian development. There is, however, accumulating evidence in mammals that THs regulate adult neurogenesis <ref type="bibr" target="#b8">(Desouza et al. 2005;</ref><ref type="bibr" target="#b10">Fernandez et al. 2004;</ref><ref type="bibr" target="#b50">Tekumalla et al. 2002)</ref>. In adult rats, for instance, exogenous TH increases immunoreactivity for the cell proliferation marker Ki-67 in the subventricular zone of the brain <ref type="bibr" target="#b15">(Giardino et al. 2000)</ref>. Taken together, these studies suggest that THs may influence neurogenesis in adults as they do in embryonic and neonatal life.</p><p>In summary, our results provide evidence that oral PBDE-47 exposure affects the thyroid axis at several levels by depressing peripheral levels of T 4 , altering pituitary transcripts for TSHβ and GPHα, and changing brain mRNA levels for the TH-responsive genes TRα, TRβ, and BTEB. Taken together, these results provide evidence that oral intake of the brominated flame retardant PBDE-47 can impact TH-regulated gene transcription in the pituitary gland and brain, and they illustrate how PBDE-induced changes in TH-regulated transcripts do not conform to the effects predicted by general hypothyroidism. Given these findings, it becomes crucial to ask whether these changes in TH-mediated mRNA levels translate into health consequences for humans or wildlife <ref type="bibr" target="#b3">(Birnbaum and Staskal 2004;</ref><ref type="bibr" target="#b35">McDonald 2002)</ref>. PBDEs are lipophilic and bioaccumulate, and several studies have shown rising PBDE contaminants in the tissues of invertebrates, fish, birds, and marine mammals, as well as in the breast milk, blood, and tissues of humans <ref type="bibr" target="#b20">(Hites 2004;</ref><ref type="bibr" target="#b25">Law et al. 2003;</ref><ref type="bibr" target="#b46">Schecter et al. 2003</ref><ref type="bibr" target="#b45">Schecter et al. , 2005))</ref>. The PBDE-induced changes in TH-regulated gene transcripts seen here indicate that neurogenesis and brain development may be impacted by PBDE exposure, and they highlight the need for future investigations into how PBDEs influence TH-mediated neural function.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Exposure to PBDE-47 depressed circulating concentrations of total T 4 in males and females (A), but had no effect on total T 3 in males (B).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Dietary exposure to PBDE-47 altered relative transcripts levels for TSHβ (A) and GPHα (B) in the pituitary gland. Transcript levels are expressed relative to template RNA levels. *p &lt; 0.05 compared with control.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 3 .</head><label>3</label><figDesc>Figure3. Dietary PBDE-47 exposure elevated mRNA levels for TRα in females (A), and reduced mRNA levels for TRβ in both sexes (B). PBDE-47 exposure also reduced gene transcripts for BTEB in the brain of male, but not female, minnows (C). Transcript levels are normalized to 18S. *p &lt; 0.05 compared to control.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>PBDEs disrupt thyroid-regulated gene transcription Environmental Health Perspectives • VOLUME 116 | NUMBER 12 | December 2008</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>VOLUME 116 | NUMBER 12 | December 2008 • Environmental Health Perspectives</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>pdf We thank <rs type="person">A. Skillman</rs>, <rs type="person">A. Luckenbach</rs>, <rs type="person">L. Felli</rs>, <rs type="person">K. Cooper</rs>, <rs type="person">A. Cattle</rs>, and <rs type="person">W. Dickhoff</rs> for methodologic assistance.</p><p>This study was supported by the <rs type="funder">West Coast Center for Oceans and Human Health (WCCOHH)</rs> as part of the <rs type="funder">NOAA Oceans and Human Health Initiative</rs>. The WCCOHH is part of the <rs type="funder">National Marine Fisheries Service</rs>'s <rs type="funder">Northwest Fisheries Science Center</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Conserved and acquired features of adult neurogenesis in the zebrafish telencephalon</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Adolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chapouton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Lam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Topp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Tannhäuser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Strähle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev Biol</title>
+		<imprint>
+			<biblScope unit="volume">295</biblScope>
+			<biblScope unit="page" from="278" to="293" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The fathead minnow in aquatic toxicology: past, present and future</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Ankley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Villeneuve</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aquat Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="91" to="102" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A role for basic transcription elementbinding protein 1 (BTEB 1) in the autoinduction of thyroid hormone receptor β</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bagamasbad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Howdeshell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Sachs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Demeneix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Denver</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">283</biblScope>
+			<biblScope unit="page" from="2275" to="2285" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Brominated flame retardants: cause for concern?</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Birnbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Staskal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="9" to="17" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Environmental chemicals and thyroid function</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Boas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Feldt-Rasmussen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Skakkebaek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Main</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page" from="599" to="611" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The common properties of neurogenesis in the adult brain: from invertebrates to vertebrates</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cayre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Malaterre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Scotto-Lomassese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Strambi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Strambi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comp Biochem Physiol B</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Suppression of the basic transcription element-binding protein in brain neuronal cultures inhibits thyroid hormone-induced neurite branching</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cayrou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Denver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Puymirat</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="2242" to="2249" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Basic transcription element-binding protein (BTEB) is a thyroid hormone-regulated gene in the developing central nervous system</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Denver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ouellet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Furling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fujii-Kuriyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Puymirat</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">274</biblScope>
+			<biblScope unit="page" from="23128" to="23134" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Thyroid hormone regulates hippocampal neurogenesis in the adult rat brain</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Desouza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ladiwala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daniel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Agashe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Vaidya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Vaidya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="414" to="426" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Plasma thyroid hormones during smoltification of yearling and underyearling coho salmon and yearling Chinook salmon and steelhead trout</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">W</forename><surname>Dickhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Folmar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mighell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cvw</forename><surname>Mahnken</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aquaculture</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="39" to="48" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Thyroid hormone participates in the regulation of neural stem cells and oligodendrocyte precursor cells in the central nervous system of adult rat</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fernandez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pirondi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Manservigi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Giardino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Calzà</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="2059" to="2070" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Exposure to polybrominated diphenyl ethers (PBDEs): changes in thyroid, vitamin A, glutathione homeostasis, and oxidative stress in American kestrels (Falco sparverius)</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Fernie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Shutt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mayne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hoffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Letcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Drouillard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="375" to="383" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Neurodevelopmental control by thyroid hormone receptors</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Forrest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Reh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rüsch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="49" to="56" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Contrasting developmental and tissue-specific expression of α and β thyroid hormone receptor genes</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Forrest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sjöberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Vennström</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO J</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="1519" to="1528" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The transcription factor basic transcription element-binding protein 1 is a direct thyroid hormone response gene in the frog Xenopus laevis</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Furlow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kanamori</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="3295" to="3305" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">In vivo regulation of precursor cells in the subventricular zone of adult rat brain by thyroid hormone and retinoids</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Giardino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bettelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Calzà</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Lett</title>
+		<imprint>
+			<biblScope unit="volume">295</biblScope>
+			<biblScope unit="page" from="17" to="20" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Developing cholinergic basal forebrain neurons are sensitive to thyroid hormone</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gould</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Butcher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="3347" to="3358" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Effects of polybrominated diphenyl ethers (PBDEs) and polychlorinated biphenyls (PCBs) on thyroid hormone and vitamin A levels in rats and mice</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hallgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sinjari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Håkansson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">O</forename><surname>Darnerud</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="200" to="208" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">In vitro profiling of the endocrinedisrupting potency of brominated flame retardants</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hamers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Kamstra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sonneveld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Murk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mha</forename><surname>Kester</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Andersson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="157" to="173" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Quantitative structure-activity relationship modeling on in vitro endocrine effects and metabolic stability involving 26 selected brominated flame retardants</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Harju</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hamers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Kamstra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sonneveld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Boon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tysklind</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Toxicol Chem</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="816" to="826" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Polybrominated diphenyl ethers in the environment and in people: a meta-analysis of concentrations</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Hites</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Sci Technol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="945" to="956" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Basic transcription element binding protein is a thyroid hormone-regulated transcription factor expressed during metamorphosis in Xenopus laevis</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Hoopfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Denver</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Develop Growth Differ</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="365" to="381" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The thyroid hormone receptor β gene: structure and functions in the brain and sensory systems</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Srinivas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Forrest</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Thyroid</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1057" to="1068" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Thyroid hormone action and brain development</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Koibuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">W</forename><surname>Chin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Endocrinol Metabol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="123" to="128" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Thyroid hormone actions on neural cells</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>König</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Neto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Mol Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="517" to="544" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Levels and trends of polybrominated diphenyl ethers and other brominated flame retardants in wildlife</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Law</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alaee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Allchin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Boon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lebeuf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lepom</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Int</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="757" to="770" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Overexpression of the beta 1 thyroid receptor induces differentiation in neuro-2a cells</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Lebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Dussault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Puymirat</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="2644" to="2648" />
+			<date type="published" when="1994">1994</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Gonadal histology and characteristic histopathology associated with endocrine disruption in the adult fathead minnow (Pimephales promelas)</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Leino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Ankley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Toxicol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="85" to="98" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Molecular cloning and sequence analysis of multiple cDNA variants for thyroidstimulating hormone β subunit (TSHβ) in the fathead minnow (Pimephales promelas)</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Lema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Dickey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Swanson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Gen Comp Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">155</biblScope>
+			<biblScope unit="page" from="472" to="480" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Proliferation zones in the salmon telencephalon and evidence for environmental influence on proliferation rate</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Lema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Hodges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Marchetti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Nevitt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comp Biochem Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="327" to="335" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Evidence that thyroid hormone induces olfactory cellular proliferation in salmon during a sensitive period for imprinting</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Lema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Nevitt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">207</biblScope>
+			<biblScope unit="page" from="3317" to="3327" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Neural defects and cardiac arrhythmia in fish larvae following embryonic exposure to 2,2´,4,4´-tetrabromodiphenyl ether (PBDE 47)</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Lema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Schultz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Scholz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Incardona</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Swanson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aquat Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="296" to="307" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Inhibition of neurogenic precursor PBDEs disrupt thyroid-regulated gene transcription Environmental Health Perspectives</title>
+		<author>
+			<persName><surname>Lezoualc'h F</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Seugnet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Monnier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ghysdael</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-P</forename><surname>Behr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Demeneix</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="12100" to="12108" />
+			<date type="published" when="1995-12">1995. December 2008 1699</date>
+		</imprint>
+	</monogr>
+	<note>NUMBER proliferation by antisense α thyroid hormone receptor oligonucleotides VOLUME</note>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Temporal expression and T3 induction of thyroid hormone receptors α1 and β1 during early embryonic and larval development in zebrafish, Danio rerio</title>
+		<author>
+			<persName><forename type="first">Y-W</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L-J</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W-K</forename><surname>Chan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="page" from="187" to="195" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Synthesis of Ú-hydroxybromodiphenyl ethers and binding to the thyroid receptor</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Marsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bergman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Bladh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gillner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jakobsson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Organohal Compounds</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="305" to="308" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A perspective on the potential health risks of PBDEs</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Mcdonald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chemosphere</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="745" to="755" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Potent competitive interactions of some brominated flame retardants and related compounds with human transthyretin in vitro</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Meerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Van Zanden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Luijks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Leeuwen-Bol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Marsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jakobsson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="95" to="104" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Decabromodiphenyl ether in the rat: absorption, distribution, metabolism, and excretion</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mörck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hakk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Örn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Wehler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Drug Metab Dispos</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="900" to="907" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Disruption of thyroid hormone binding to sea bream recombinant transthyretin by ioxinyl and polybrominated diphenyl ethers</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Morgado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hamers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Van Der Ven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Power</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chemosphere</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="155" to="163" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Oral exposure of PBDE-47 in fish: toxicokinetics and reproductive effects in Japanese medaka (Oryzias latipes) and fathead minnows (Pimephales promelas)</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Muirhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Skillman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Hook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Schultz</surname></persName>
+		</author>
+		<ptr target="http://www.ncbi.nlm.nih.gov/Genbank/index.html" />
+	</analytic>
+	<monogr>
+		<title level="j">Environ Sci Technol</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="523" to="528" />
+			<date type="published" when="2006">2006. 2008. November 2008</date>
+			<publisher>National Center for Biotechnology Information</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Analysis of thyroid hormone receptor βA mRNA expression in Xenopus laevis tadpoles as a means to detect agonism and antagonism of thyroid hormone action</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Opitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lutz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N-H</forename><surname>Nguyen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Scanlan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Kloas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Appl Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">212</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">The flame retardants, polybrominated diphenyl ethers, are pregnane X receptor activators</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Pacyniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Cunningham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Crofton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Klaassen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Guo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="94" to="102" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Quantitative [ 3 H] thymidine autoradiography of neurogenesis in the olfactory epithelium of developing normal, hypothyroid, and hyperthyroidrehabilitated rats</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Paternostro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Meisami</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="151" to="162" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Thyroidal dysfunction and environmental chemicals-potential impact on brain development</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Porterfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="433" to="438" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note>suppl 3</note>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">The role of thyroid hormones in prenatal and neonatal neurological development-current perspectives</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Porterfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Hendrich</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocr Rev</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="94" to="106" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Polybrominated diphenyl ether flame retardants in the U.S. population: current levels, temporal trends, and comparison with dioxins, dibenzofurans, and polychlorinated biphenyls</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schecter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Päpke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Tung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Joseph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Harris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dahlgren</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Occup Environ Med</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="199" to="211" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Polybrominated diphenyl ethers (PBDEs) in U.S. mothers&apos; milk</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schecter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pavuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Päpke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Birnbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rosen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="1723" to="1729" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Thyroid hormone receptor isoform selectivity of thyroid hormone disrupting compounds quantified with an in vitro reporter gene assay</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schriks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Roessig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Murk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Furlow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Toxicol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="302" to="307" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Reduced thyroxine levels in mice perinatally exposed to polybrominated diphenyl ethers</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Skarman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">O</forename><surname>Darnerud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ohrvik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oskarsson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Toxicol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="273" to="281" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Putative role of the orphan nuclear receptor SXR (steroid and xenobiotic receptor) in the mechanism of CYP3A4 inhibition by xenobiotics</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Takeshita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Taguchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Koibuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ozawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page" from="32453" to="32458" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Effects of excess thyroid hormone on cell death, cell proliferation, and new neuron incorporation in the adult zebra finch telencephalon</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Tekumalla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tontonoz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Hesla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Kirn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="323" to="341" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Bioaccumulation, biotransformation, and biochemicals effects of brominated diphenyl ethers in juvenile lake trout (Salvelinus namaycush)</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Tomy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">P</forename><surname>Palace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Halldorson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Braekevelt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Danell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wautier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Sci Technol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1496" to="1504" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Impaired neurogenesis in the growth-retarded mouse is reversed by T 3 treatment</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Uchida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yonezawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nakamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Machida</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroReport</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="103" to="106" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Differential gene expression of thyroid hormone receptor α and β in fish development</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yamano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Miwa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Gen Comp Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="75" to="85" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Effects of short-term in vivo exposure to polybrominated diphenyl ethers on thyroid hormones and hepatic enzyme activities in weanlings rats</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Devito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Crofton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="76" to="82" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Developmental exposure to brominated diphenyl ethers results in thyroid hormone disruption</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Devito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Crofton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Toxicol Sci</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="105" to="116" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Proliferation, migration, neuronal differentiation, and long-term survival of new cells in the adult zebrafish brain</title>
+		<author>
+			<persName><forename type="first">Gkh</forename><surname>Zupanc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hinsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">488</biblScope>
+			<biblScope unit="page" from="290" to="319" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

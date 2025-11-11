@@ -1,0 +1,4246 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Molecular Genetic and Genomic Alterations in Cushing’s Syndrome and Primary Aldosteronism",
+    "authors": [
+      "Crystal Kamilaris",
+      "Constantine Stratakis",
+      "Fady Hannah-Shmouni"
+    ],
+    "doi": "10.3389/fendo.2021.632543",
+    "hash": "5B7E6835CAB02243545B95DDFCA4FABB",
+    "publication_date": "2021-03-12",
+    "publication_year": 2021,
+    "publisher": "Frontiers Media SA",
+    "journal": "Frontiers in Endocrinology",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "The genetic alterations that cause the development of glucocorticoid and/or mineralocorticoid producing benign adrenocortical tumors and hyperplasias have largely been elucidated over the past two decades through advances in genomics. In benign aldosterone-producing adrenocortical tumors and hyperplasias, alteration of intracellular calcium signaling has been found to be significant in aldosterone hypersecretion, with causative defects including those in KCNJ5, ATP1A1, ATP2B3, CACNA1D, CACNA1H, and CLCN2. In benign cortisol-producing adrenocortical tumors and hyperplasias abnormal cyclic adenosine monophosphate-protein kinase A signaling has been found to play a central role in tumorigenesis, with pathogenic variants in GNAS, PRKAR1A, PRKACA, PRKACB, PDE11A, and PDE8B being implicated. The role of this signaling pathway in the development of Cushing's syndrome and adrenocortical tumors was initially discovered through the study of the underlying genetic defects causing the rare multiple endocrine neoplasia syndromes McCune-Albright syndrome and Carney complex with subsequent identification of defects in genes affecting the cyclic adenosine monophosphate-protein kinase A pathway in sporadic tumors. Additionally, germline pathogenic variants in ARMC5, a putative tumor suppressor, were found to be a cause of cortisol-producing primary bilateral macronodular adrenal hyperplasia. This review describes the genetic causes of benign cortisol-and aldosterone-producing adrenocortical tumors.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_fe008033",
+      "text": "The discovery of the genetic drivers of adrenocortical tumorigenesis has been facilitated by advances in genomics over recent years and has provided new insights on the molecular pathogenesis of adrenocortical disease. The identification of disease-causing germline and somatic pathogenic variants in primary aldosteronism (PA) and Cushing's syndrome (CS) is ushering in a new era of \"precision-medicine,\" though the challenge in future years is to translate these discoveries into new diagnostic and therapeutic modalities. Furthermore, these discoveries have allowed for a more specific classification of adrenocortical hyperplasias, that goes beyond pathology and is gene-based, allowing for more patient-specific genetic screening and counseling. In PA, these discoveries include the identification of the crucial role of aberrant intracellular calcium signaling in aldosterone hypersecretion, with defects in genes that encode ion channels, including KCNJ5, CLCN2, CACNA1H and CACNA1D, and ATPases, such as ATP1A1 and ATP2B3, being implicated in this pathogenesis. In CS abnormal cyclic adenosine monophosphate (cAMP)-protein kinase A (PKA) signaling has been implicated in the development of most benign cortisolproducing adrenocortical tumors and hyperplasias (1)(2)(3)(4). Aberrant cAMP-PKA signaling was first associated with the development CS due to primary bimorphic adrenocortical disease (PBAD) in the rare tumor disorder McCune-Albright syndrome (MAS), which is caused by early embryonic postzygotic somatic activating defects in GNAS, the gene that encodes the a-subunit of the stimulatory G protein (G s a) (2,4). This pathway was further implicated in the development of CS due to primary pigmented nodular adrenocortical disease (PPNAD) through the study of another rare familial tumor syndrome, Carney complex (CNC), that is predominantly due to germline inactivating defects in PRKAR1A, which encodes the regulatory subunit type 1a (R1a) of PKA (3). Subsequently aberrant cAMP-PKA signaling was identified as a significant cause of cortisolproducing adrenocortical adenomas (CPAs) through activating somatic defects in PRKACA, the gene that encodes the catalytic subunit Ca of PKA (1). In bilateral macronodular adrenal hyperplasia (PBMAH), another form of adrenocortical hyperplasia, germline defects in the tumor suppressor gene ARMC5 were found to be the most common underlying genetic defect (5).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 1267,
+          "offset_end": 1270
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(2)",
+          "offset_start": 1270,
+          "offset_end": 1273
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(3)",
+          "offset_start": 1273,
+          "offset_end": 1276
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(4)",
+          "offset_start": 1276,
+          "offset_end": 1279
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(2,",
+          "offset_start": 1624,
+          "offset_end": 1627
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4)",
+          "offset_start": 1627,
+          "offset_end": 1629
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(3)",
+          "offset_start": 1966,
+          "offset_end": 1969
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 2202,
+          "offset_end": 2205
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5)",
+          "offset_start": 2417,
+          "offset_end": 2420
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_385b1485",
+      "text": "Primary adrenocortical tumors (ACTs) are primarily comprised of benign adenomas and/or hyperplasias and less frequently carcinoma. These tumors may be sporadic or familial, unilateral or bilateral, and secreting or non-secreting. In a retrospective population-based cohort study that evaluated the standardized incidence rate of adrenal tumors in all patients with tumors who lived in Olmsted County, Minnesota, USA from 1995 to 2017, the overall mean sex-standardized and agestandardized incidence rates of adrenal tumors diagnosed from 1995 to 2017 was 47 (95% CI 45-50) per 100,000 person-years, with the incidence of adrenal tumors increasing ten times from 1995 to 2017 paralleling the increased use of abdominal imaging (6). The prevalence of adrenal tumors in 2017 was 0.53%. Of the 1287 patients identified as having adrenal tumors, 93.7% had adrenocortical adenoma and nodular hyperplasia, 8.6% had malignant masses, 6.6% had other benign masses, and 1.1% had pheochromocytoma, with 4.1% having overt adrenocortical hormone excess. This review focuses on the reported causative genomic alterations in benign cortisol-and/or aldosteroneproducing ACTs.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(6)",
+          "offset_start": 726,
+          "offset_end": 729
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_e908c80a",
+      "text": "PA is the most common cause of secondary hypertension, and is responsible for approximately 8% of cases. It is characterized by aldosterone secretion that is relatively autonomous of the major regulators of secretion and inappropriately high for sodium status, and is not suppressed by sodium loading. This results in sodium retention, suppression of plasma renin, hypertension, and increased potassium excretion (7)(8)(9). Bilateral adrenocortical hyperplasia (BAH) and aldosterone-producing adenomas (APAs) account for 65% and 35% of cases of PA, respectively, with less common causes including unilateral hyperplasia (2%), pure aldosterone-producing ACC (<1%), familial hyperaldosteronism (FH) (FH type 1 <1%), and ectopic aldosterone-producing adenoma or carcinoma (<0.1%) (9). Intravascular volume depletion and elevation in plasma potassium are the main stimuli for aldosterone synthesis. Intravascular volume depletion causes activation of the reninangiotensin system with release of angiotensin II (AT-II) which binds to a G-protein coupled receptor (GPCR) on the adrenocortical zona glomerulosa cells, while increased potassium directly raises the production of aldosterone in adrenocortical zona glomerulosa cells, whose resting potential is set by potassium channel activity (10). These physiologic stimuli exert their effects through the generation of a cytoplasmic calcium signal through membrane depolarization with activation of voltage-gated calcium channels and increased intracellular calcium. This leads to increased expression of aldosterone synthase (CYP11B2), increased aldosterone production, and glomerulosa cell proliferation. Aldosterone acts on the mineralocorticoid receptor in the renal distal convoluted tubule, connecting tubule, and cortical collecting duct, amongst other tissues, with resulting increased renal sodium reabsorption and potassium excretion.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(7)",
+          "offset_start": 413,
+          "offset_end": 416
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "(8)",
+          "offset_start": 416,
+          "offset_end": 419
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 419,
+          "offset_end": 422
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 777,
+          "offset_end": 780
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(10)",
+          "offset_start": 1286,
+          "offset_end": 1290
+        }
+      ],
+      "head_section": "ALDOSTERONE-PRODUCING ADRENOCORTICAL TUMORS"
+    },
+    {
+      "id": "p_ddb0b907",
+      "text": "FH is inherited in an autosomal dominant manner. Four major types of FH, type I through IV, have been described, with FH comprising 1% to 5% of PA cases. FH type I (FH-I) or glucocorticoid remediable hyperaldosteronism (GRA) is the result of aldosterone overproduction due to ACTH-dependent activation of aldosterone synthase and was initially described in 1966 in a single family, with identification of the causative chimeric gene 26 years later (11,12). GRA is the result of the formation of a chimeric gene from unequal crossing over between 2 highly homologous genes that encode isozymes of 11-beta-hydroxylase on chromosome 8: CYP11B1, which encodes 11b-hydroxylase (catalyzes conversion of 11-deoxycortisol to cortisol), and CYP11B2, which encodes aldosterone synthase (converts deoxycorticosterone to corticosterone and 18-hydroxycorticosterone to aldosterone). The fusion of the promoter region of CYP11B1 with CYP11B2, leads to ectopic expression of CYP11B2 in the zona fasciculata with ACTHdependent activation of the aldosterone synthase. This condition can be treated with intermediate-acting glucocorticoids administered at bedtime at the smallest effective dose, with or without mineralocorticoid antagonist therapy (13). Glucocorticoids diminish ACTH release and can reverse the hypersecretion of aldosterone. FH type II (FH-II) was first described in 1992 as familial PA due to APA and/or BAH without response to glucocorticoid administration and did not have a known genetic etiology until recently. Initially, in the year 2000, a locus for FH-II was identified on the short arm of chromosome 7 corresponding to the band 7p22 (14). Subsequently it was discovered that gain-of-function defects in the CLCN2 gene, which encodes the chloride channel ClC-2, were the causative pathogenic variants in a subset of patients (15). These CLCN2 defects cause voltage-gated calcium influx due to increased chloride permeability and depolarization (15,16). A study that included a family with FH-II and 80 additional probands with unsolved early-onset PA initially identified defects in CLCN2 as the cause of FH-II, with eight probands carrying heterozygous variants in CLCN2, including two de novo defects and all relatives with earlyonset PA harboring the CLCN2 variant found in the probands (16). FH type III (FH-III) is the result of germline defects in the KCNJ5 gene, and was first described in 2008 in a family presenting with a novel form of glucocorticoid-refractory PA (17). KCNJ5 encodes GIRK4 (G-protein-activated inward rectifier potassium channel 4), an inwardly rectifying potassium channel. Defects in this gene result in altered channel selectivity that causes increased sodium conductance and cell depolarization, ultimately leading to increased intracellular calcium and calcium signaling (17). A case of early-onset PA with BAH caused by mosaicism for a KCNJ5 defect was also recently described (18). Somatic defects in KCNJ5 are the most common genetic defect associated with APAs, with APA-causing somatic pathogenic KCNJ5 variants leading to a more severe phenotype when found in the germline, as opposed to KCNJ5 defects identified only in the germline, which tend to lead to a milder phenotype, though there are some exceptions. FH type IV is the result of germline defects in the CACNA1H gene and was first described in 2015 (19). CACNA1H encodes a T-type calcium channel, with pathogenic variants in this gene causing increased intracellular calcium through impaired channel inactivation and activation at more hyperpolarized potentials (19). Germline CACNA1H defects were initially identified in five unrelated individuals with early-onset PA with family analysis being suggestive of incomplete penetrance and showing de novo occurrence in two kindreds. Germline defects in CACNA1D, which encodes an L-type calcium channel, cause early-onset PA, seizures, and neurologic abnormalities, referred to as PA with seizures and neurological abnormalities or PASNA syndrome (20). Mutant channels are activated at less depolarized membrane potentials and show impaired inactivation, with resulting increased calcium influx. Due to the severity of the associated disease, these variants occur exclusively de novo and are not inherited (20). Germline ARMC5 pathogenic variants have also been associated with PA and germline variants in the phosphodiesterase 2A (PDE2A) and 3B (PDE3B) genes, were recently associated with PA caused by BAH, however these genetic defects have not yet been designated as causes of FH (21,22). In one study that included 56 subjects with PA, some of whom had BAH, six subjects (10.7%) harbored a germline ARMC5 variant that was predicted to be pathogenic by in silico analysis, with all six of these subjects being African American (22). However, this was not confirmed in a subsequent study of 39 primarily Caucasian patients (37 Caucasian and 2 African American subjects) with PA and BAH, where no germline pathogenic ARMC5 variants were identified (23).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(11,",
+          "offset_start": 448,
+          "offset_end": 452
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12)",
+          "offset_start": 452,
+          "offset_end": 455
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "(13)",
+          "offset_start": 1231,
+          "offset_end": 1235
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(14)",
+          "offset_start": 1644,
+          "offset_end": 1648
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "(15)",
+          "offset_start": 1835,
+          "offset_end": 1839
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "(15,",
+          "offset_start": 1954,
+          "offset_end": 1958
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16)",
+          "offset_start": 1958,
+          "offset_end": 1961
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(16)",
+          "offset_start": 2300,
+          "offset_end": 2304
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "(17)",
+          "offset_start": 2485,
+          "offset_end": 2489
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "(17)",
+          "offset_start": 2814,
+          "offset_end": 2818
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "(18)",
+          "offset_start": 2921,
+          "offset_end": 2925
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "(19)",
+          "offset_start": 3357,
+          "offset_end": 3361
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "(19)",
+          "offset_start": 3570,
+          "offset_end": 3574
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(20)",
+          "offset_start": 4001,
+          "offset_end": 4005
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(20)",
+          "offset_start": 4260,
+          "offset_end": 4264
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "(21,",
+          "offset_start": 4538,
+          "offset_end": 4542
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "22)",
+          "offset_start": 4542,
+          "offset_end": 4545
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(22)",
+          "offset_start": 4785,
+          "offset_end": 4789
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(23)",
+          "offset_start": 5004,
+          "offset_end": 5008
+        }
+      ],
+      "head_section": "Familial Hyperaldosteronism"
+    },
+    {
+      "id": "p_2ae46318",
+      "text": "Approximately 90% of APAs are caused by somatic pathogenic variants in genes encoding ion channels or transporters, such as those in KCNJ5, CACNA1D, ATP1A1 and ATP2B3 (20, 24-26) (Figure 1). Somatic variants in KCNJ5 are associated with 40% of APAs, with two hotspots, p.G151R and p.L168R, in and near the selectivity filter of KCNJ5 being responsible for the majority of KCNJ5 defects in APAs. Defects in KCNJ5 lead to more severe PA at a younger age, with larger APAs, and are more common in females than in males (53-63% vs. 22-31%), with a higher frequency in some Asian cohorts (60-70% of APAs) compared to European cohorts (26-31) (Figure 1). Somatic defects in CACNA1D account for 21% to 42% of APAs, making this the second most common defect in these tumors (32). In contrast to patients of European and Asian decent where somatic KCNJ5 defects are the most prevalent APA-causing genetic alterations, in Blacks, somatic CACNA1D defects were found to be the most prevalent genetic defect in APAs (Figure 1) (29)(30)(31)33). Defects in CACNA1D were more frequent in APAs from Black males as opposed to Black females, who unlike males still have a high rate of KCNJ5 pathogenic variants (33). Forty-two percent of APAs in Blacks harbored CACNA1D defects, followed by KCNJ5 in 34%, ATP1A1 in 8%, and ATP2B3 in 4% (33). Three to 17% of APAs result from gain of function somatic pathogenic variants in the ATPase genes ATP1A1 and ATP2B3 (25,32). Defects in these genes result in abnormal Na+ or H+ permeability and increased aldosterone production. The wingless-type (Wnt)-b-catenin pathway has also been associated with APA formation, with 2% to 5% of APAs harboring activating somatic pathogenic variants in the b-catenin gene CTNNB1 and a significant proportion of APAs demonstrating constitutive activation of the Wnt-b-catenin pathway (20,(34)(35)(36)(37). The cytoplasmic protein b-catenin is the main player in this pathway. Its stability is regulated by the Axin complex which is comprised of the scaffolding protein Axin, the tumor suppressor adenomatous polyposis coli (APC) gene product, casein kinase 1 (CK1) and glycogen synthase kinase 3 (GSK3). When Wnt is absent, b-catenin is continually degraded by the action of the Axin complex. This does not allow b-catenin to translocate to the nucleus, with resulting repression of Wnt target genes by the DNA-bound T cell factor/lymphoid enhancer factor (TCF/LEF) family of proteins. Binding of Wnt ligands to a receptor complex including a member of the frizzled family of seven-transmembrane receptors and a member of the LDL receptor family (LRP 5 or 6) activates the Wnt-b-catenin pathway, with subsequent inhibition of the Axin complex, and stabilization and accumulation of b-catenin. Beta-catenin then translocates to the nucleus where it activates TCF/LEF transcription factors thereby activating Wnt target gene expression (38). Two women with APAs that presented in pregnancy were also found to have somatic pathogenic variants in CTNNB1 and had significantly upregulated adrenocortical expression of the LH/hCG receptor and gonadotropin releasing hormone (GnRH) receptor (39). However, a subsequent study that genotyped subjects with PA and evaluated in vivo for GnRH/LH responsive aldosterone secretion, found that aberrant aldosterone regulation occurred frequently in PA, but was not often associated with CTNNB1 pathogenic variants (40). Recently somatic CACNA1H pathogenic variants were identified as a cause of APAs, however the prevalence of these pathogenic variants in APAs is low (41). Somatic pathogenic variants in CLCN2 were also recently described in APAs with a prevalence of 1.74% in one small study (42). The histologic classification of PA is a spectrum, ranging from BAH to PBMAH, as shown in Figure 2 (43).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "(32)",
+          "offset_start": 766,
+          "offset_end": 770
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "(29)",
+          "offset_start": 1014,
+          "offset_end": 1018
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(30)",
+          "offset_start": 1018,
+          "offset_end": 1022
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "(31)",
+          "offset_start": 1022,
+          "offset_end": 1026
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "33)",
+          "offset_start": 1026,
+          "offset_end": 1029
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(33)",
+          "offset_start": 1192,
+          "offset_end": 1196
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(33)",
+          "offset_start": 1317,
+          "offset_end": 1321
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "(25,",
+          "offset_start": 1439,
+          "offset_end": 1443
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32)",
+          "offset_start": 1443,
+          "offset_end": 1446
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(20,",
+          "offset_start": 1842,
+          "offset_end": 1846
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "(34)",
+          "offset_start": 1846,
+          "offset_end": 1850
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "(35)",
+          "offset_start": 1850,
+          "offset_end": 1854
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "(36)",
+          "offset_start": 1854,
+          "offset_end": 1858
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "(37)",
+          "offset_start": 1858,
+          "offset_end": 1862
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(38)",
+          "offset_start": 2892,
+          "offset_end": 2896
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "(39)",
+          "offset_start": 3142,
+          "offset_end": 3146
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(40)",
+          "offset_start": 3407,
+          "offset_end": 3411
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "(41)",
+          "offset_start": 3561,
+          "offset_end": 3565
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "(42)",
+          "offset_start": 3687,
+          "offset_end": 3691
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "(43)",
+          "offset_start": 3792,
+          "offset_end": 3796
+        }
+      ],
+      "head_section": "Aldosterone-Producing Adrenocortical Adenomas"
+    },
+    {
+      "id": "p_6f3c972d",
+      "text": "CS has an incidence of two to three cases per one million inhabitants per year, and is comprised of signs and symptoms that develop due to prolonged tissue exposure to excess glucocorticoids, with approximately 20% of cases of endogenous CS being caused by primary adrenocortical hyperfunction (10-22% CPAs, 1-2% adrenocortical hyperplasia which is mostly bilateral, and 5-7% adrenocortical carcinoma [ACC]) (44)(45)(46). Specifically, BAH is characterized by multiple adrenocortical nodules and is classified as micronodular or macronodular depending on whether the radiological size of most of the nodules is less than or greater than 1 cm in diameter, respectively. BAH is further subclassified histologically according to the histological presence of pigment (lipofuscin) inside the nodules or in the surrounding adrenal cortex and/or the presence of atrophy or hyperplasia of the internodular cortex. The bilateral nature of the ACTs in BAH suggests an underlying genetic predisposition which has been confirmed in many cases, and a gene-based subclassification was recently proposed (Table 1 and Figure 3) (47,48).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "(44)",
+          "offset_start": 408,
+          "offset_end": 412
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(45)",
+          "offset_start": 412,
+          "offset_end": 416
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "(46)",
+          "offset_start": 416,
+          "offset_end": 420
+        },
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "(47,",
+          "offset_start": 1112,
+          "offset_end": 1116
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "48)",
+          "offset_start": 1116,
+          "offset_end": 1119
+        }
+      ],
+      "head_section": "CORTISOL-PRODUCING ADRENOCORTICAL TUMORS"
+    },
+    {
+      "id": "p_bc68ea80",
+      "text": "The cAMP-PKA pathway is central to the regulation of adrenocortical cell development, proliferation, and function, with aberrant cAMP-PKA signaling playing a significant role in the development of the majority of benign cortisol-producing ACTs. The role of abnormal cAMP-PKA signaling in adrenocortical tumorigenesis was first described in 1991 when early embryonic postzygotic somatic activating defects of the GNAS gene were implicated in the pathogenesis McCune-Albright syndrome (MAS). MAS manifests as cafe-au-lait skin macules, skeletal fibrous dysplasia, and multiple endocrinopathies including precocious puberty, testicular and thyroid lesions, phosphate wasting, growth hormone excess, and, rarely, neonatal hypercortisolism primarily due to bilateral adrenocortical hyperplasia. This form of BAH develops from adrenocortical cells with fetal features and is termed PBAD (2,49). GNAS encodes the a-subunit of the stimulatory G protein (G s a). Mosaic gain-offunction pathogenic variants in GNAS cause constitutive activation of the cAMP-PKA pathway (4). PKA plays a role in the control of a variety of cellular processes including metabolism, transcription, cell cycle progression, and apoptosis. It is a ubiquitous cAMP-dependent serine-threonine kinase, with four isoforms for both its regulatory subunits (R1a, R1b, R2a, and R2b) and catalytic subunits (Ca, Cb, Cg, and PRKX), with each isoform having individual localization and specificity. The cAMP-PKA pathway is activated in the adrenocortical cell by the binding of ACTH to the ACTH receptor, a G-protein coupled receptor (GPCR) encoded by the MC2R gene. This leads to exchange of guanosine triphosphate (GTP) for guanosine diphosphate (GDP) on the a subunit of the associated heterotrimeric G protein and dissociation of the a subunit (encoded by GNAS) from the bg dimer. The a subunit then binds to adenylyl cyclase (AC) with activation of its enzymatic activity and subsequent production of cAMP from adenosine triphosphate (ATP). cAMP then binds to the regulatory subunits (R) of PKA, which allows for the release of the catalytic subunits (C) of PKA. The catalytic subunits of PKA then mediate serine-threonine phosphorylation of target molecules, including the transcription factor CREB (cAMP response element-binding protein). Phosphodiesterases (PDEs) are the only known enzymes that degrade cyclic nucleotides and regulate the cAMP-PKA pathway through the regulation of cAMP levels (50) (Figure 4).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(2,",
+          "offset_start": 881,
+          "offset_end": 884
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "49)",
+          "offset_start": 884,
+          "offset_end": 887
+        }
+      ],
+      "head_section": "CORTISOL-PRODUCING ADRENOCORTICAL TUMORS"
+    },
+    {
+      "id": "p_034e861a",
+      "text": "Micronodular BAH accounts for <2% of cases of endogenous CS and may be familial, and inherited in an autosomal dominant manner, or sporadic. It can be divided histologically into at least two subclasses: PPNAD and isolated micronodular adrenocortical disease (i-MAD). PPNAD is characterized by pigmented adrenocortical nodules with atrophic surrounding adrenocortical tissue and is more common than and more frequently familial than i-MAD, whereas i-MAD has limited or absent nodular pigment with hyperplasia in the surrounding zona fasciculata (51). Ninety percent of cases of PPNAD are associated with Carney complex (CNC) (c-PPNAD) though PPNAD may be isolated (i-PPNAD) (52,53). CNC is a rare, autosomal dominant, multiple endocrine neoplasia and lentiginosis syndrome comprised of abnormal cutaneous and mucosal pigmentation, myxomas predominantly of the heart, skin, and breast, psammomatous melanotic schwannomas, breast ductal adenomas, osteochondromyxomas, endocrine neoplasms, and other non-endocrine tumors. C-PPNAD is diagnosed in 25% to 60% of patients with CNC and is the most prevalent endocrine neoplasm in this syndrome, identified in almost all patients on autopsy. Pituitary adenomas or hyperplasia, thyroid tumors, and gonadal tumors make up the remaining endocrine tumors associated with CNC (54)(55)(56). CNC may be familial in up to 70% of cases and is predominantly caused by inactivating defects PRKAR1A (17q24.2-24.3 locus [CNC1 locus] of the long arm of chromosome 17), which encodes the regulatory subunit type 1a (R1a) of PKA. CNC was the first disease found to be the result of a genetic defect in a gene encoding a component of the PKA enzyme, with inactivating PRKAR1A defects causing loss of regulation of the catalytic subunits of PKA and constitutive activation of the cAMP-PKA pathway. Thirtyseven percent of patients with sporadic CNC and more than 70% of patients with familial CNC carry PRKAR1A pathogenic variants, with almost 100% penetrance (3,52,57). Data initially suggested that PRKAR1A functions as a \"classic\" tumor-suppressor gene, with loss of heterozygosity at the PRKAR1A locus in tumor tissue, however some data show that haploinsufficiency of PRKAR1A may be adequate for increased PKA activity and the early development of certain tumors (58,59). Most pathogenic PRKAR1A variants lead to PRKAR1A haploinsufficiency due to mRNA nonsensemediated decay of the mutant sequence, that leads to predicted absence of the mutant protein products in affected cells (52,60). A second affected locus on chromosome 2p16 (CNC2 locus) was identified by genetic linkage analysis of tumors in most of the remaining patients with CNC that do not carry a germline PRKAR1A defect, though the responsible gene at this locus has not yet been identified (61,62). In addition, copy number gains of the PRKACB gene locus, on chromosome 1, which encodes the catalytic subunit b (Cb) of PKA, were identified in a patient with CNC presenting with abnormal skin pigmentation, myxomas, and acromegaly, though defects in this gene have not been associated with c-PPNAD (63). Possibly pathogenic germline PRKACB variants were also recently reported in two of 148 patients with PPNAD and related disorders that did not have other PKA-related defects. The first subject with the PRKACB gene variant (c.858_860GAA [p.K286del]) presented with short stature, multiple skeletal developmental malformations, and severe developmental delay suggesting a role for PRKACB defects in bone pathology, with functional studies demonstrating that this variant affected PRKACB protein stability and led to increased PKA signaling. The other subject carried the c.899C>T (p.T300M or p.T347M in another isoform) PRKACB variant and presented with a PPNAD-like phenotype without any other manifestations of CNC though functional studies demonstrated that this variant did not affect protein stability or response to cAMP and its pathogenicity remains uncertain (64). PRKAR1A defects have also been implicated in i-PPNAD, where there is a genotypephenotype correlation. A study that included 353 subjects with germline PRKAR1A pathogenic variants or a diagnosis of CNC and/or PPNAD showed that among subjects with i-PPNAD and PRKAR1A defects the germline c.709-7del6 defect was more frequent whereas the remainder of these patients carried the p.Met1Val defect, and subjects less than 8 years of age rarely had PRKAR1A defects (52). Somatic defects in PRKAR1A have also been described in cortisol-producing ACTs, though less frequently, including CPAs and ACCs (65). ACC was also described in two patients with c-PPNAD due to germline PRKAR1A pathogenic variants (65,66). ACTH-dependent CS due to an ACTHproducing pituitary adenoma has rarely been described in CNC (67,68). Genetic alterations in PRKAR1B, which encodes the regulatory subunit 1b of PKA have been described in ACTs, with germline PRKAR1B variants identified in i-MAD and somatic PRKAR1B copy number gains (CNGs) found in CPAs. However, the contribution of genetic alterations in PRKAR1B to adrenocortical tumorigenesis may be different than those from defects affecting other subunits of PKA, as PRKAR1B variants and PRKAR1B CNGs led to decreased (rather than increased) overall PKA activity in vitro (69).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "(51)",
+          "offset_start": 545,
+          "offset_end": 549
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "(52,",
+          "offset_start": 674,
+          "offset_end": 678
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "53)",
+          "offset_start": 678,
+          "offset_end": 681
+        },
+        {
+          "type": "bibr",
+          "target": "#b53",
+          "text": "(54)",
+          "offset_start": 1313,
+          "offset_end": 1317
+        },
+        {
+          "type": "bibr",
+          "target": "#b54",
+          "text": "(55)",
+          "offset_start": 1317,
+          "offset_end": 1321
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "(56)",
+          "offset_start": 1321,
+          "offset_end": 1325
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(3,",
+          "offset_start": 1983,
+          "offset_end": 1986
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "52,",
+          "offset_start": 1986,
+          "offset_end": 1989
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "57)",
+          "offset_start": 1989,
+          "offset_end": 1992
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "(58,",
+          "offset_start": 2291,
+          "offset_end": 2295
+        },
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "59)",
+          "offset_start": 2295,
+          "offset_end": 2298
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "(52,",
+          "offset_start": 2508,
+          "offset_end": 2512
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "60)",
+          "offset_start": 2512,
+          "offset_end": 2515
+        },
+        {
+          "type": "bibr",
+          "target": "#b60",
+          "text": "(61,",
+          "offset_start": 2784,
+          "offset_end": 2788
+        },
+        {
+          "type": "bibr",
+          "target": "#b61",
+          "text": "62)",
+          "offset_start": 2788,
+          "offset_end": 2791
+        },
+        {
+          "type": "bibr",
+          "target": "#b62",
+          "text": "(63)",
+          "offset_start": 3091,
+          "offset_end": 3095
+        },
+        {
+          "type": "bibr",
+          "target": "#b63",
+          "text": "(64)",
+          "offset_start": 3961,
+          "offset_end": 3965
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "(52)",
+          "offset_start": 4426,
+          "offset_end": 4430
+        },
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "(65)",
+          "offset_start": 4560,
+          "offset_end": 4564
+        },
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "(65,",
+          "offset_start": 4662,
+          "offset_end": 4666
+        },
+        {
+          "type": "bibr",
+          "target": "#b65",
+          "text": "66)",
+          "offset_start": 4666,
+          "offset_end": 4669
+        },
+        {
+          "type": "bibr",
+          "target": "#b66",
+          "text": "(67,",
+          "offset_start": 4764,
+          "offset_end": 4768
+        },
+        {
+          "type": "bibr",
+          "target": "#b67",
+          "text": "68)",
+          "offset_start": 4768,
+          "offset_end": 4771
+        },
+        {
+          "type": "bibr",
+          "target": "#b68",
+          "text": "(69)",
+          "offset_start": 5266,
+          "offset_end": 5270
+        }
+      ],
+      "head_section": "Micronodoular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_315af2aa",
+      "text": "Genetic alterations in genes encoding cyclic nucleotide PDEs, that lead to aberrant cAMP-PKA signaling, have also been implicated in the development of micronodular BAH and other cortisol-producing ACTs. A single-nucleotide polymorphism-based genome-wide association study that included patients with i-MAD or i-PPNAD not caused by known genetic defects (defects in GNAS or PRKAR1A) showed that abnormalities in genetic loci harboring PDE genes were most likely to be associated with the disease. Inactivating defects PDE11A, which encodes phosphodiesterase type 11A, were the most frequently linked, followed by defects in PDE8B, which encodes phosphodiesterase type 8B (70). A higher frequency of PDE11A variants has also been found in patients with CNC, with PDE11A defects being associated with increased development of PPNAD and/or testicular large-cell calcifying Sertoli cell tumors (LCCSCT) in those with PRKAR1A defects, possibly acting as a genetic modifying factor in these patients (71). Heterozygous germline defects in PDE11A were also found to be more prevalent in patients with other ACTs, including ACC, CPAs, and PBMAH, when compared to age and/or sex-matched controls and were described in one patient with a nonsecreting adrenocortical adenoma (72). Inactivating defects in PDE11A have also been implicated in the development of other tumors including prostate cancer and testicular germ cell tumors (71,73,74). A single germline PDE8B missense substitution was first described in a pediatric patient with i-MAD and CS. The patient's father who harbored the same PDE8B defect, was not diagnosed with CS but did have elevated serum midnight cortisol (75). Subsequently in a case-control study of 216 unrelated patients with adrenocortical tumors (including PPNAD, PBMAH, CPAs, non-secreting adrenocortical tumors, and ACC) and 192 controls, nine different PDE8B sequence changes were found in the patients and controls with two variants that were identified only in the patient group demonstrating significant potential to impair protein function in vitro and in silico (76).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b69",
+          "text": "(70)",
+          "offset_start": 671,
+          "offset_end": 675
+        },
+        {
+          "type": "bibr",
+          "target": "#b70",
+          "text": "(71)",
+          "offset_start": 994,
+          "offset_end": 998
+        },
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "(72)",
+          "offset_start": 1264,
+          "offset_end": 1268
+        },
+        {
+          "type": "bibr",
+          "target": "#b70",
+          "text": "(71,",
+          "offset_start": 1420,
+          "offset_end": 1424
+        },
+        {
+          "type": "bibr",
+          "target": "#b72",
+          "text": "73,",
+          "offset_start": 1424,
+          "offset_end": 1427
+        },
+        {
+          "type": "bibr",
+          "target": "#b73",
+          "text": "74)",
+          "offset_start": 1427,
+          "offset_end": 1430
+        },
+        {
+          "type": "bibr",
+          "target": "#b74",
+          "text": "(75)",
+          "offset_start": 1669,
+          "offset_end": 1673
+        },
+        {
+          "type": "bibr",
+          "target": "#b75",
+          "text": "(76)",
+          "offset_start": 2089,
+          "offset_end": 2093
+        }
+      ],
+      "head_section": "Micronodoular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_cedcc2d5",
+      "text": "Defects in genes encoding the catalytic subunits of PKA that lead to increased PKA activity have also been found to play a role the pathogenesis of micronodular BAH. Germline copy number gains resulting in amplification of PRKACA, the gene that encodes the catalytic subunit (Ca) of PKA, have been implicated in the development of i-MAD. Three patients with sporadic i-MAD and 2 patients with familial PBMAH were the first patients found to harbor such germline copy number gains of the genomic region on chromosome 19p which includes the entire PRKACA gene (1,77).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1,",
+          "offset_start": 558,
+          "offset_end": 561
+        },
+        {
+          "type": "bibr",
+          "target": "#b76",
+          "text": "77)",
+          "offset_start": 561,
+          "offset_end": 564
+        }
+      ],
+      "head_section": "Micronodoular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_df884989",
+      "text": "Finally, micronodular BAH has also been associated with abnormalities of the Wnt-b-catenin pathway, which may act as a genetic modifier. One study identified somatic defects in CTNNB1 in 11% of patients with PPNAD (a germline PRKAR1A defect was identified in 1 of the 2 patients with somatic CTNNB1 defects). These CTNNB1 defects occurred in relatively large adrenocortical adenomas that developed in the background of PPNAD and were not found in the surrounding hyperplastic adrenocortical tissue (78). In a second study that included tissue from nine subjects with PPNAD (with eight of the nine harboring PRKAR1A defects), including five with macronodules, activating somatic CTNNB1 defects were identified in two of the five macronodules but not in the micronodules or in the contralateral adrenal gland, whereas all PPNAD tissues had b-catenin accumulation including within the macronodules, micronodules, and internodular tissue (79).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b77",
+          "text": "(78)",
+          "offset_start": 498,
+          "offset_end": 502
+        },
+        {
+          "type": "bibr",
+          "target": "#b78",
+          "text": "(79)",
+          "offset_start": 934,
+          "offset_end": 938
+        }
+      ],
+      "head_section": "Micronodoular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_e9ba243f",
+      "text": "PBMAH is a rare cause of adrenal CS, accounting for <2% of cases, and is mostly isolated or sporadic, and inherited in an autosomal dominant when hereditary. Adrenal cortisol secretion in this disease was initially considered to be ACTH-independent and thus this form of BAH was formerly called ACTH-independent macronodular adrenal hyperplasia (AIMAH); however, studies have since demonstrated that ACTH secretion from clusters of adrenocortical cells in PBMAH may in part regulate cortisol secretion by paracrine action (80). PBMAH has also previously been termed bilateral macronodular adrenal hyperplasia (BMAH), primary macronodular adrenal hyperplasia (PMAH), massive macronodular adrenocortical disease (MMAD), autonomous macronodular adrenal hyperplasia (AMAH), ACTH-independent massive bilateral adrenal disease (AIMBAD), and \"giant\" or \"huge\" macronodular adrenal disease. Histologically, PBMAH can be subclassified into type I PBMAH which is characterized by internodular atrophy, and the more common type II PBMAH, which is diffusely hyperplastic without residual normal or atrophic internodular tissue (81). Adrenocortical cells in PBMAH express aberrant (ectopic or excessive) hormone receptors in 77% to 87% of cases whereas such aberrant receptor expression has been found less frequently in adrenocortical adenomas and ACC (81). These aberrant receptors are members of the GPCR family and are linked to steroidogenesis. Such receptors include those for glucose-dependent insulinotropic peptide (GIP) (implicated in food-dependent CS), vasopressin, b-adrenergic agonists, luteinizing hormone/choriogonadotropin (LH/hCG), serotonin, angiotensin II, and glucagon (82)(83)(84)(85)(86)(87)(88)(89)(90)(91)(92). The underlying genetic changes leading to this ectopic receptor expression have not yet fully been described. Food dependent CS is a rare subtype of macronodular BAH associated with ectopic expression of the GIP receptor (GIPR). The molecular pathogenesis of ectopic GIPR expression in this disease was investigated in a study that included adrenal tissue from 15 ACTs including CPAs and macronodular BAH. This study showed that GIPR expression occurred due somatic duplications in chromosome region 19q13.32, that contains the GIPR locus, with resulting transcriptional activation of a single allele of the GIPR gene in three of the ACTs (2 CPAs and 1 macronodular BAH). In the CPAs, the duplicated 19q13.32 region was rearranged with other chromosome regions however these chromosome rearrangements did not result in gene fusion but instead placed the GIPR gene in a genomic environment near cis-acting regulatory regions favoring transcriptional activation. In the macronodular BAH sample, a duplication of 19q without chromosome rearrangement was identified (93).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b79",
+          "text": "(80)",
+          "offset_start": 522,
+          "offset_end": 526
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "(81)",
+          "offset_start": 1115,
+          "offset_end": 1119
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "(81)",
+          "offset_start": 1340,
+          "offset_end": 1344
+        },
+        {
+          "type": "bibr",
+          "target": "#b81",
+          "text": "(82)",
+          "offset_start": 1677,
+          "offset_end": 1681
+        },
+        {
+          "type": "bibr",
+          "target": "#b82",
+          "text": "(83)",
+          "offset_start": 1681,
+          "offset_end": 1685
+        },
+        {
+          "type": "bibr",
+          "target": "#b84",
+          "text": "(84)",
+          "offset_start": 1685,
+          "offset_end": 1689
+        },
+        {
+          "type": "bibr",
+          "target": "#b85",
+          "text": "(85)",
+          "offset_start": 1689,
+          "offset_end": 1693
+        },
+        {
+          "type": "bibr",
+          "target": "#b86",
+          "text": "(86)",
+          "offset_start": 1693,
+          "offset_end": 1697
+        },
+        {
+          "type": "bibr",
+          "target": "#b87",
+          "text": "(87)",
+          "offset_start": 1697,
+          "offset_end": 1701
+        },
+        {
+          "type": "bibr",
+          "target": "#b88",
+          "text": "(88)",
+          "offset_start": 1701,
+          "offset_end": 1705
+        },
+        {
+          "type": "bibr",
+          "target": "#b89",
+          "text": "(89)",
+          "offset_start": 1705,
+          "offset_end": 1709
+        },
+        {
+          "type": "bibr",
+          "target": "#b90",
+          "text": "(90)",
+          "offset_start": 1709,
+          "offset_end": 1713
+        },
+        {
+          "type": "bibr",
+          "target": "#b91",
+          "text": "(91)",
+          "offset_start": 1713,
+          "offset_end": 1717
+        },
+        {
+          "type": "bibr",
+          "target": "#b92",
+          "text": "(92)",
+          "offset_start": 1717,
+          "offset_end": 1721
+        },
+        {
+          "type": "bibr",
+          "target": "#b93",
+          "text": "(93)",
+          "offset_start": 2785,
+          "offset_end": 2789
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_c77c31f5",
+      "text": "The bilateral nature PBMAH as well as the cases of familial PBMAH and the association of PBMAH with familial tumor syndromes suggested that this disease could be caused by underlying germline genetic defect(s). In 2013, germline inactivating defects in ARMC5 were linked to this disease when genotyping of 33 patients with PBMAH showed defects in ARMC5 in 55% (18/33) of these patients (5). In subsequent studies, the prevalence of ARMC5 defects in patients with PBMAH has been estimated to be 21% to 26% (94)(95)(96) ARMC5 is a tumor suppressor gene which encodes a cytosolic protein without enzymatic activity that has an armadillo repeat domain, similar to the gene for bcatenin that also contains armadillo repeats (97,98). In this initial study of 33 patients with PBMAH, functional studies showed that inactivation of ARMC5 led to reduced expression of steroidogenic enzymes and MC2R with abnormal cortisol production. A gradual process of adrenocortical cell dedifferentiation and growth of bilateral masses was evident in these patients, with the hypercortisolemia being more likely a result of the increased adrenocortical mass than cortisol overproduction. Enlargement of the adrenal glands may be due to loss of the ability to induce apoptosis in adrenocortical cells with ARMC5 defects, as shown experimentally in human adrenocortical cell lines when compared to wild-type cell lines (5,94). Studies in Armc5 knockout mice have shown that this gene may play a significant role in in fetal development, T-cell function, and adrenal gland growth homeostasis. Armc5 haploinsufficiency in these mice manifests as CS later in life, with implication of both the cAMP-PKA and the Wnt-b-catenin pathways (97,99). ARMC5 variants may act as genetic modifiers in PPNAD due to a PRKAR1A defect, and may affect the presence and severity of hypercortisolemia in patients harboring these variants (100). In addition, in 2015 an association between ARMC5 defects and primary aldosteronism was first described (22). ARMC5 defects have also been linked to the development of meningiomas, as shown in one family with meningioma and adrenal hyperplasia with ARMC5 loss of heterozygosity in the meningioma DNA (101).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5)",
+          "offset_start": 386,
+          "offset_end": 389
+        },
+        {
+          "type": "bibr",
+          "target": "#b94",
+          "text": "(94)",
+          "offset_start": 505,
+          "offset_end": 509
+        },
+        {
+          "type": "bibr",
+          "target": "#b95",
+          "text": "(95)",
+          "offset_start": 509,
+          "offset_end": 513
+        },
+        {
+          "type": "bibr",
+          "target": "#b96",
+          "text": "(96)",
+          "offset_start": 513,
+          "offset_end": 517
+        },
+        {
+          "type": "bibr",
+          "target": "#b97",
+          "text": "(97,",
+          "offset_start": 719,
+          "offset_end": 723
+        },
+        {
+          "type": "bibr",
+          "target": "#b98",
+          "text": "98)",
+          "offset_start": 723,
+          "offset_end": 726
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5,",
+          "offset_start": 1396,
+          "offset_end": 1399
+        },
+        {
+          "type": "bibr",
+          "target": "#b94",
+          "text": "94)",
+          "offset_start": 1399,
+          "offset_end": 1402
+        },
+        {
+          "type": "bibr",
+          "target": "#b97",
+          "text": "(97,",
+          "offset_start": 1708,
+          "offset_end": 1712
+        },
+        {
+          "type": "bibr",
+          "target": "#b99",
+          "text": "99)",
+          "offset_start": 1712,
+          "offset_end": 1715
+        },
+        {
+          "type": "bibr",
+          "target": "#b100",
+          "text": "(100)",
+          "offset_start": 1894,
+          "offset_end": 1899
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(22)",
+          "offset_start": 2005,
+          "offset_end": 2009
+        },
+        {
+          "type": "bibr",
+          "target": "#b101",
+          "text": "(101)",
+          "offset_start": 2201,
+          "offset_end": 2206
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_4b292bbe",
+      "text": "Rarely, PBMAH is a component of autosomal dominant multiple tumor syndromes including familial adenomatous polyposis (FAP), multiple endocrine neoplasia type 1 (MEN1), or hereditary leiomyomatosis and renal cell carcinoma (HLRCC) (102)(103)(104). The causative genetic defects in these familial tumor syndromes were the only genetic defects associated with PBMAH until inactivating defects of ARMC5 were found to cause this disease (5). Germline inactivating defects in the tumor suppressor gene adenomatous polyposis coli (APC), which encodes the APC protein, cause FAP. The APC protein is a component of the b-catenin Axin degradation complex which negatively regulates the Wnt-b-catenin signaling pathway, with biallelic APC inactivation leading to transcriptional activation of the Wnt-signaling pathway. Classic FAP is comprised of multiple colorectal adenomas (>100) that predispose to colorectal cancer, fundic gland polyps, and duodenal adenomas that predispose to duodenal cancer. FAP may also have extraintestinal manifestations such as follicular or papillary thyroid cancer, childhood hepatoblastoma, central nervous system tumors, desmoid tumors, sebaceous or epidermoid cysts, lipomas, osteomas, fibromas, supernumerary teeth, and juvenile nasopharyngeal angiofibromas. FAP has also been associated with ACTs including PBMAH, adrenocortical adenomas, and ACC. In one cohort, 16% of patients had adrenal masses of which 97% were benign and 80% were adenomas, with 23% of the adrenal masses being bilateral. At diagnosis, the median diameter of these adrenal masses was 1.7 cm (interquartile range (IQR) 1.4-3.0) with median maximal diameter of 2.5 cm (IQR 1.7-4.1) (105).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b102",
+          "text": "(102)",
+          "offset_start": 230,
+          "offset_end": 235
+        },
+        {
+          "type": "bibr",
+          "target": "#b103",
+          "text": "(103)",
+          "offset_start": 235,
+          "offset_end": 240
+        },
+        {
+          "type": "bibr",
+          "target": "#b104",
+          "text": "(104)",
+          "offset_start": 240,
+          "offset_end": 245
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5)",
+          "offset_start": 432,
+          "offset_end": 435
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_4403c5de",
+      "text": "MEN1 is caused by inactivating defects in MEN1, a tumor suppressor gene located at the 11q13 locus (106,107). MEN1 encodes the protein menin, whose exact role in tumorigenesis is yet to be identified, though it has been implicated in the regulation of transcription, genome stability, cell division, and cell proliferation (106)(107)(108)(109). This syndrome leads to a predisposition to a multitude of endocrine neoplasms predominantly of parathyroid, enteropancreatic, and anterior pituitary origin with other endocrine tumors including foregut carcinoid tumors, ACTs, and rarely pheochromocytoma. Nonendocrine tumors associated with MEN1 include meningiomas and ependymomas, lipomas, angiofibromas, collagenomas, and leiomyomas (110). In a retrospective cohort study of 715 patients with MEN1, 20.4% had adrenal enlargement. Adrenal tumors greater than 1 centimeter were described in 58.1% of these cases with bilateral tumors being present in 12.5% of cases. 15.3% of patients had hormonal hypersecretion, which was found only in patients with ACTs. When compared to controls with adrenal incidentalomas, MEN1-related adrenal tumors exhibited more cases of primary aldosteronism and ACC (102).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b106",
+          "text": "(106,",
+          "offset_start": 99,
+          "offset_end": 104
+        },
+        {
+          "type": "bibr",
+          "target": "#b107",
+          "text": "107)",
+          "offset_start": 104,
+          "offset_end": 108
+        },
+        {
+          "type": "bibr",
+          "target": "#b106",
+          "text": "(106)",
+          "offset_start": 323,
+          "offset_end": 328
+        },
+        {
+          "type": "bibr",
+          "target": "#b107",
+          "text": "(107)",
+          "offset_start": 328,
+          "offset_end": 333
+        },
+        {
+          "type": "bibr",
+          "target": "#b108",
+          "text": "(108)",
+          "offset_start": 333,
+          "offset_end": 338
+        },
+        {
+          "type": "bibr",
+          "target": "#b109",
+          "text": "(109)",
+          "offset_start": 338,
+          "offset_end": 343
+        },
+        {
+          "type": "bibr",
+          "target": "#b110",
+          "text": "(110)",
+          "offset_start": 731,
+          "offset_end": 736
+        },
+        {
+          "type": "bibr",
+          "target": "#b102",
+          "text": "(102)",
+          "offset_start": 1191,
+          "offset_end": 1196
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_b98dea6d",
+      "text": "HLRCC is a syndrome caused by germline defects in fumarate hydratase (FH), a possible tumor suppressor gene (111). FH encodes fumarate hydratase, an enzyme that is a component of the mitochondrial Krebs or tricarboxylic acid cycle. Defects in FH may lead to HLRCC through increased cellular dependence on glycolysis and pseudohypoxia, though the molecular pathogenesis of HLRCC has not been completely elucidated (112,113). Patients with HLRCC develop cutaneous and uterine leiomyomas (rarely leiomyosarcomas) and renal cell carcinoma. Approximately 7.8% of patients with HLRCC develop ACTs including PBMAH and adrenocortical adenomas that may be cortisol-producing or non-functional (104,114). Germline FH pathogenic variants have also been implicated in the development of pheochromocytomas and paragangliomas (115,116).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b111",
+          "text": "(111)",
+          "offset_start": 108,
+          "offset_end": 113
+        },
+        {
+          "type": "bibr",
+          "target": "#b112",
+          "text": "(112,",
+          "offset_start": 413,
+          "offset_end": 418
+        },
+        {
+          "type": "bibr",
+          "target": "#b113",
+          "text": "113)",
+          "offset_start": 418,
+          "offset_end": 422
+        },
+        {
+          "type": "bibr",
+          "target": "#b104",
+          "text": "(104,",
+          "offset_start": 684,
+          "offset_end": 689
+        },
+        {
+          "type": "bibr",
+          "target": "#b114",
+          "text": "114)",
+          "offset_start": 689,
+          "offset_end": 693
+        },
+        {
+          "type": "bibr",
+          "target": "#b115",
+          "text": "(115,",
+          "offset_start": 812,
+          "offset_end": 817
+        },
+        {
+          "type": "bibr",
+          "target": "#b116",
+          "text": "116)",
+          "offset_start": 817,
+          "offset_end": 821
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_78febc2a",
+      "text": "The development of PBMAH has also been linked to genetic defects that lead to aberrant cAMP-PKA signaling. Such defects include inactivating germline PDE11A variants that are found in 24% to 28%, of cases of PBMAH, as well as inactivating germline PDE8B defects, activating somatic GNAS defects without MAS, and PRKACA copy number gains (72,76,81,117). Another subtype of macronodular BAH, PBAD, has been described in patients with MAS and CS (2,118). PRKAR1A defects have not been identified in PBMAH, however somatic losses of the 17q22-24 region in PBMAH lead to PKA subunit and enzymatic activity changes and altered PKA signaling that is similar to that of other adrenal tumors with PRKAR1A defects or 17q losses (119). A single case of PBMAH caused by two defects in the same allele of MC2R which encodes the ACTH or melanocortin 2 receptor has been described. The presence of both of these defects (p.C21R and p.S247G defects) in the same molecule led to constitutive activity of the receptor, with the co-expression of the normal MC2R allele leading to retention of a normal response to ACTH. These defects ultimately resulted in abnormal activation of the cAMP-PKA pathway and clinical hypersensitivity to ACTH, though either defect alone would have produced an inactive receptor (120). Additionally, the role of the cAMP-PKA pathway in the pathogenesis of PBMAH is demonstrated in cases of PBMAH with aberrant receptor expression as the majority of these receptors are GPCRs that stimulate AC, with resulting increased cAMP-PKA signaling.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "(72,",
+          "offset_start": 337,
+          "offset_end": 341
+        },
+        {
+          "type": "bibr",
+          "target": "#b75",
+          "text": "76,",
+          "offset_start": 341,
+          "offset_end": 344
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "81,",
+          "offset_start": 344,
+          "offset_end": 347
+        },
+        {
+          "type": "bibr",
+          "target": "#b117",
+          "text": "117)",
+          "offset_start": 347,
+          "offset_end": 351
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(2,",
+          "offset_start": 443,
+          "offset_end": 446
+        },
+        {
+          "type": "bibr",
+          "target": "#b118",
+          "text": "118)",
+          "offset_start": 446,
+          "offset_end": 450
+        },
+        {
+          "type": "bibr",
+          "target": "#b119",
+          "text": "(119)",
+          "offset_start": 718,
+          "offset_end": 723
+        },
+        {
+          "type": "bibr",
+          "target": "#b120",
+          "text": "(120)",
+          "offset_start": 1289,
+          "offset_end": 1294
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_3eeea6b0",
+      "text": "Additional possible genetic alterations including somatic defects in DOTIL, which encodes a histone H3 lysine methyltransferase, and HDAC9, which encodes a histone deacetylase, have been reported in a small number of patients with PBMAH. Both of these genes play a role in histone modification, chromatin organization and modification of gene transcription. A defect in another gene, the Endothelin receptor type A (EDNRA) gene, which encodes a G-coupled protein, was found in adrenal tissue from two siblings from a family with familial PBMAH (121), but its contribution to adrenocortical tumor development remains questionable.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b121",
+          "text": "(121)",
+          "offset_start": 544,
+          "offset_end": 549
+        }
+      ],
+      "head_section": "Macronodular Adrenocortical Hyperplasia"
+    },
+    {
+      "id": "p_b2045b5e",
+      "text": "As in BAH, the cAMP-PKA pathway also plays an important role in the development of CPAs. However in contrast to BAH where germline defects leading to aberrant cAMP-PKA signaling are most prominent, somatic genetic alterations affecting this pathway predominate in CPAs (122). In 2013, whole exome sequencing of tumor-tissue specimens from patients with unilateral CPAs identified somatic PRKACA in 8 out of 10 adenomas, with additional sequencing of another 129 adenomas demonstrating a p.Leu206Arg variant in 14 of these 129 adrenocortical adenomas. Defects in PRKACA were associated with a more severe phenotype and were found only in patients with overt CS (1). Another 3 studies from China, Japan, and the United States subsequently showed similar findings, with PRKACA defects found in 42% of patients with CPAs with overt CS (123). Activating PRKACA defects lead to constitutive activation of PKA by abolishing the interaction between the regulatory and catalytic subunits of PKA and may also modify substrate specificity with hyperphosphorylation of certain PKA substrates (124). Recently, an activating somatic defect in PRKACB was also described in a patient with a CPA, with increased sensitivity to cAMP demonstrated in in vitro studies (125). PRKACA defects have also been found in cardiac myxomas, and chromosomal PRKACA rearrangements were identified in fibrolamellar hepatocellular carcinoma and in intraductal oncocytic papillary neoplasms of the pancreas and bile duct, along with PRKACB defects (126)(127)(128). Inactivating somatic defects in PRKAR1A as well as activating somatic defects in GNAS have also been described in CPAs with a prevalence of 5%, and 4.5% to 11%, respectively (60,65). Both PRKAR1A and GNAS defects can cause increased cAMP-PKA signaling, however a whole genome expression profile study revealed that not all cAMP activation is the same. In this study, overexpression of the MAPK and p53 signaling pathways was demonstrated in adrenal lesions with both PRKAR1A or GNAS defects, however PRKAR1A-mutant tissues overexpressed genes related to the Wnt-signaling pathway (CCND1, CTNNB1, LEF1, LRP5, WISP1, and WNT3), whereas GNAS-mutant tissues showed increased expression of genes involved in extracellular matrix receptor interaction and focal adhesion pathways (NFKB, NFKBIA, and TNFRSF1A). CPAs without defects in GNAS, PRKAR1A, PDE11A, or PDE8B were also found to have abnormalities in the cAMP-signaling pathway with variantnegative CPAs having significantly decreased PDE activity (129).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b122",
+          "text": "(122)",
+          "offset_start": 269,
+          "offset_end": 274
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 660,
+          "offset_end": 663
+        },
+        {
+          "type": "bibr",
+          "target": "#b123",
+          "text": "(123)",
+          "offset_start": 831,
+          "offset_end": 836
+        },
+        {
+          "type": "bibr",
+          "target": "#b124",
+          "text": "(124)",
+          "offset_start": 1080,
+          "offset_end": 1085
+        },
+        {
+          "type": "bibr",
+          "target": "#b125",
+          "text": "(125)",
+          "offset_start": 1248,
+          "offset_end": 1253
+        },
+        {
+          "type": "bibr",
+          "target": "#b126",
+          "text": "(126)",
+          "offset_start": 1513,
+          "offset_end": 1518
+        },
+        {
+          "type": "bibr",
+          "target": "#b127",
+          "text": "(127)",
+          "offset_start": 1518,
+          "offset_end": 1523
+        },
+        {
+          "type": "bibr",
+          "target": "#b128",
+          "text": "(128)",
+          "offset_start": 1523,
+          "offset_end": 1528
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "(60,",
+          "offset_start": 1704,
+          "offset_end": 1708
+        },
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "65)",
+          "offset_start": 1708,
+          "offset_end": 1711
+        },
+        {
+          "type": "bibr",
+          "target": "#b129",
+          "text": "(129)",
+          "offset_start": 2527,
+          "offset_end": 2532
+        }
+      ],
+      "head_section": "Cortisol-Producing Adrenocortical Adenomas"
+    },
+    {
+      "id": "p_18d7cfc0",
+      "text": "Significant advances have been made in understanding the genomic underpinnings of PA and CS in recent years. The use of genomic tools and next generation sequencing have allowed for the discovery that aberrant intracellular calcium signaling plays an integral role in the development of PA and that abnormalities in the cAMP-PKA pathway and/or ARMC5 are central in the development of benign cortisol-producing tumors. The role of abnormal Wnt-b-catenin signaling in ACT development has also been highlighted. These findings have built a foundation for the discovery of more targeted diagnostic, therapeutic, and prognostic tools that may lead to less invasive diagnostic and therapeutic methods, as well as for the development of future gene-based tumor classifications that will allow improved genetic counseling and screening for familial cases, and better prognosis.",
+      "coords": [],
+      "refs": [],
+      "head_section": "CONCLUSION"
+    },
+    {
+      "id": "p_d09b03fe",
+      "text": "FUNDING This work was supported by the research project Z01-HD008920 (Principal Investigator: CS) of the Intramural Research Program of the Eunice Kennedy Shriver National Institute of Child Health & Human Development (NICHD), National Institutes of Health (NIH), Bethesda, MD, USA.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_f4a31477",
+      "text": "All authors listed have made a substantial, direct, and intellectual contribution to the work and approved it for publication.",
+      "coords": [],
+      "refs": [],
+      "head_section": "AUTHOR CONTRIBUTIONS"
+    },
+    {
+      "id": "p_ed0cedc1",
+      "text": "Conflict of Interest: CS holds patents on the PRKAR1A, PDE11A, and GPR101 genes and/or their function and has received research funding from Pfizer Inc. on the genetics and treatment of abnormalities of growth hormone secretion.",
+      "coords": [],
+      "refs": [],
+      "head_section": "AUTHOR CONTRIBUTIONS"
+    },
+    {
+      "id": "p_cd01e5f5",
+      "text": "The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "AUTHOR CONTRIBUTIONS"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "FIGURE 1 |",
+      "type": "figure",
+      "desc": "FIGURE 1 | Prevalence of somatic driver pathogenic variants in aldosterone-producing adenomas. KCNJ5, potassium channel, inwardly rectifying, subfamily J, member 5; CACNA1D, calcium channel, voltage dependent, L-type, alpha-1D subunit; ATP1A1 ATPase, NA+/K+ transporting, alpha-1 polypeptide,; ATP2B3, ATPase, Ca(2+)-transporting, plasma membrane, 3; CACNA1H, calcium channel, voltage dependent, T-type, alpha-1H subunit; CTNNBI, catenin, beta-1.",
+      "note": "",
+      "coords": [
+        {
+          "x": 3.0,
+          "y": 141.73,
+          "width": 544.42,
+          "height": 311.75
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "FIGURE 2 |",
+      "type": "figure",
+      "desc": "FIGURE 2 | Histologic Classification of Primary Aldosteronism.",
+      "note": "",
+      "coords": [
+        {
+          "x": 4.0,
+          "y": 314.65,
+          "width": 79.77,
+          "height": 226.75
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "3",
+      "head": "FIGURE 3 |",
+      "type": "figure",
+      "desc": "FIGURE 3 | Gene-based diagnostic algorithm for primary cortisol-producing adrenocortical hyperplasias. *APC, adenomatous polyposis coli gene; ARMC5, armadillo repeat-containing protein 5; c-PPNAD, CNC-associated primary pigmented nodular adrenocortical disease; CNC, Carney complex; FH, fumarate hydratase; GNAS, gene coding for the stimulatory subunit a of the G-protein (Gsa); i-MAD, isolated micronodular adrenocortical disease; i-PPNAD, isolated PPNAD; MAS, McCune-Albright syndrome; MEN1, multiple endocrine neoplasia type 1; PBAD, primary bimorphic adrenocortical disease; PBMAH, primary bilateral macronodular adrenocortical hyperplasia; PDE8B, phosphodiesterase 8B gene; PDE11A, phosphodiesterase 11A gene PPNAD, primary pigmented nodular adrenocortical disease; PRKACA, protein kinase, cAMP-dependent, catalytic, alpha; PRKAR1A, protein kinase, cAMP-dependent, regulatory, type I, a gene. *Adapted from Kamilaris CDC, Stratakis CA, Hannah-Shmouni F: Adrenocortical tumorigenesis: Lessons from genetics. Best Practice & Research Clinical Endocrinology & Metabolism 2020,34(3):101428.",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 134.65,
+          "width": 79.77,
+          "height": 326.13
+        }
+      ]
+    },
+    {
+      "id": "fig_3",
+      "label": "4",
+      "head": "FIGURE 4 |",
+      "type": "figure",
+      "desc": "FIGURE 4 | Activation of cyclic AMP pathway through various genetic defects in adrenocortical tumors and hyperplasias. GNAS, gene coding for the stimulatory subunit a of the G-protein (Gsa); PDE8B, phosphodiesterase 8B gene; PDE11A, phosphodiesterase 11A gene; PRKACA, protein kinase, cAMP-dependent, catalytic, alpha; PRKAR1A, protein kinase, cAMP-dependent, regulatory, type I, a gene.",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 127.56,
+          "width": 408.25,
+          "height": 340.29
+        }
+      ]
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "TABLE 1 |",
+      "type": "table",
+      "desc": "Classification and characteristics of primary cortisol-producing adrenocortical hyperplasia.*",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Adrenocortical",
+            "Genes (locus)",
+            "Histopathology",
+            "Characteristics"
+          ],
+          [
+            "lesions",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PBMAH",
+            "ARMC5 (16p11.2)",
+            "-Nodules or macroadenomatous, > 1 cm,",
+            "-Middle age, mild hypercortisolism and/or mineralocorticoid"
+          ],
+          [
+            "",
+            "MEN1 (11q13)",
+            "with (type 1) or without (type 2)",
+            "excess"
+          ],
+          [
+            "",
+            "FH (1q42.3-43)",
+            "internodular atrophy.",
+            "-Associated with MEN-1, FAP, MAS, HLRCC, isolated (AD)"
+          ],
+          [
+            "",
+            "APC (5q22.2)",
+            "-Hyperplasia with dominant nodule.",
+            "-Most lesions have aberrant GPCRs (vasopressin,"
+          ],
+          [
+            "",
+            "PDE11A (2q31.2)",
+            "",
+            "serotonin, catecholamines, GIP, luteinizing hormone)"
+          ],
+          [
+            "",
+            "PDE8B (5q13.3) GNAS (20q13)",
+            "",
+            "-PBMAH carry the ability of intra-adrenal production of ACTH with an autocrine/paracrine effect on glucocorticoid or mineralocorticoid production"
+          ],
+          [
+            "",
+            "PRKACA duplication (19p13.1)",
+            "",
+            ""
+          ],
+          [
+            "PBAD",
+            "GNAS (20q13; mosaic)",
+            "-Distinct adenomas (>1cm), with occasional",
+            "-Infants and very young children"
+          ],
+          [
+            "",
+            "",
+            "microadenomas and internodular atrophy",
+            "-MAS"
+          ],
+          [
+            "FDCS (GIP-dependent) GIPR gene (19q13.32)",
+            "-Large adenomas and/or macronodules",
+            "-Aberrant GPCRs (GIPR)"
+          ],
+          [
+            "",
+            "duplication",
+            "",
+            "-Low fasting cortisol, hypercortisolism post-meals"
+          ],
+          [
+            "i-PPNAD",
+            "PRKAR1A (17q22-24)",
+            "-Microadenomatous (<1cm) hyperplasia with",
+            "-Children and young adults"
+          ],
+          [
+            "",
+            "PRKACA duplications (19p13.1)",
+            "pigmentation",
+            "-Lentiginosis in few cases"
+          ],
+          [
+            "c-PPNAD",
+            "PRKAR1A (17q22-24, CNC1",
+            "-Microadenomatous (<1cm) hyperplasia with",
+            "-Children, young and middle aged adults"
+          ],
+          [
+            "",
+            "locus)",
+            "(mostly) internodular atrophy and",
+            "-Disease at a younger age and a higher frequency of"
+          ],
+          [
+            "",
+            "2p16 (CNC2 locus, unknown",
+            "pigmentation",
+            "myxomas, schwannomas, and thyroid and gonadal"
+          ],
+          [
+            "",
+            "gene)",
+            "",
+            "tumors than patients without PRKAR1A variants."
+          ],
+          [
+            "",
+            "",
+            "",
+            "-In-frame deletion of exon 3 and the c.708 +1G>T appears"
+          ],
+          [
+            "",
+            "",
+            "",
+            "to confer a more severe CNC phenotype, while the"
+          ],
+          [
+            "",
+            "",
+            "",
+            "splice variant c.709(-7-2)del6 and the initiation"
+          ],
+          [
+            "",
+            "",
+            "",
+            "alternating substitution c.1A>G/p.M1Vp has been"
+          ],
+          [
+            "",
+            "",
+            "",
+            "associated with incomplete penetrance of CNC, as"
+          ],
+          [
+            "",
+            "",
+            "",
+            "seen in i-PPNAD"
+          ],
+          [
+            "",
+            "",
+            "",
+            "-CNC1: The hot spot c.491-492delTG is most closely"
+          ],
+          [
+            "",
+            "",
+            "",
+            "associated with lentigines, cardiac myxoma, and thyroid"
+          ],
+          [
+            "",
+            "",
+            "",
+            "tumors when opposed to all other PRKAR1A variants"
+          ],
+          [
+            "",
+            "",
+            "",
+            "-Expressed RIa mutant protein present with more severe"
+          ],
+          [
+            "",
+            "",
+            "",
+            "and aggressive CNC-phenotype"
+          ],
+          [
+            "",
+            "",
+            "",
+            "-CNC2: Sporadic disease later in life with a lower frequency"
+          ],
+          [
+            "",
+            "",
+            "",
+            "of myxomas, schwannomas, thyroid tumors, and"
+          ],
+          [
+            "",
+            "",
+            "",
+            "LCCSCT"
+          ],
+          [
+            "i-MAD",
+            "PDE11A (2q31.2)",
+            "-Microadenomatous (<1cm) hyperplasia with",
+            "-Mostly children and young adults"
+          ],
+          [
+            "",
+            "PDE8B (5q13)",
+            "internodular hyperplasia and limited or",
+            "-Cyclical hypercortisolism"
+          ],
+          [
+            "",
+            "PRKACA (19p13.1) 2p16 (unknown gene)",
+            "absent pigmentation",
+            "-May be associated with a paradoxical rise of glucocorticoid excretion during the Liddle's test"
+          ],
+          [
+            "",
+            "",
+            "",
+            "-Isolated or AD"
+          ]
+        ],
+        "metadata": {
+          "row_count": 37,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "APC, adenomatous polyposis coli gene; c-PPNAD, CNC-associated primary pigmented nodular adrenocortical disease; CNC, Carney complex; FAP, familial adenomatous polyposis; FDCS, food-dependent Cushing's syndrome; GNAS, gene coding for the stimulatory subunit a of the G-protein (Gsa); GPCR, G-protein-coupled receptor; HLRCC, hereditary leiomyomatosis and renal cancer syndrome; i-MAD, isolated micronodular adrenocortical disease; i-PPNAD, isolated PPNAD; LCCSCT, large cell calcifying Sertoli cell tumor; MAS, McCune-Albright syndrome; MEN1, multiple endocrine neoplasia type 1; PBAD, primary bimorphic adrenocortical disease; PBMAH, primary bilateral macronodular adrenocortical hyperplasia; PDE8B, phosphodiesterase 8B gene; PDE11A, phosphodiesterase 11A gene; PRKAR1A, protein kinase, cAMP-dependent, regulatory, type I, a gene. *Adapted from Hannah-Shmouni F, Stratakis CA: A Gene-Based Classification of Primary Adrenocortical Hyperplasias. Hormone and Metabolic Research 2020, 52(3):133-141.",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Constitutive activation of PKA catalytic subunit in adrenal Cushing's syndrome",
+      "authors": [
+        "F Beuschlein",
+        "M Fassnacht",
+        "G Assie",
+        "D Calebiro",
+        "C Stratakis",
+        "A Osswald"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "370",
+      "issue": "11",
+      "page_start": "1019",
+      "page_end": "1028",
+      "doi": "10.1056/NEJMoa1310359"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Primary bimorphic adrenocortical disease: cause of hypercortisolism in McCune-Albright syndrome",
+      "authors": [
+        "J Carney",
+        "W Young",
+        "C Stratakis"
+      ],
+      "journal": "Am J Surg Pathol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "35",
+      "issue": "9",
+      "page_start": "1311",
+      "page_end": "1326",
+      "doi": "10.1097/PAS.0b013e31821ec4ce"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Mutations of the gene encoding the protein kinase A type I-alpha regulatory subunit in patients with the Carney complex",
+      "authors": [
+        "L Kirschner",
+        "J Carney",
+        "S Pack",
+        "S Taymans",
+        "C Giatzakis",
+        "Y Cho"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "26",
+      "issue": "1",
+      "page_start": "89",
+      "page_end": "92",
+      "doi": "10.1038/79238"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Activating mutations of the stimulatory G protein in the McCune-Albright syndrome",
+      "authors": [
+        "L Weinstein",
+        "A Shenker",
+        "P Gejman",
+        "M Merino",
+        "E Friedman",
+        "A Spiegel"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "1991",
+      "year": 1991,
+      "volume": "325",
+      "issue": "24",
+      "page_start": "1688",
+      "page_end": "1695",
+      "doi": "10.1056/NEJM199112123252403"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "ARMC5 mutations in macronodular adrenal hyperplasia with Cushing's syndrome",
+      "authors": [
+        "G Assie",
+        "R Libe",
+        "S Espiard",
+        "M Rizk-Rabin",
+        "A Guimier",
+        "W Luscap"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "369",
+      "issue": "22",
+      "page_start": "2105",
+      "page_end": "2114",
+      "doi": "10.1056/NEJMoa1304603"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Epidemiology of adrenal tumours in Olmsted County",
+      "authors": [
+        "A Ebbehoj",
+        "D Li",
+        "R Kaur",
+        "C Zhang",
+        "S Singh",
+        "T Li"
+      ],
+      "journal": "Lancet Diabetes Endocrinol",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "8",
+      "issue": "11",
+      "page_start": "894",
+      "page_end": "902",
+      "doi": "10.1016/S2213-8587(20)30314-4",
+      "notes": "USA: a population-based cohort study"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment: An Endocrine Society Clinical Practice Guideline",
+      "authors": [
+        "J Funder",
+        "R Carey",
+        "F Mantero",
+        "M Murad",
+        "M Reincke",
+        "H Shibata"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "101",
+      "issue": "5",
+      "page_start": "1889",
+      "page_end": "1916",
+      "doi": "10.1210/jc.2015-4061"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "A prospective study of the prevalence of primary aldosteronism in 1,125 hypertensive patients",
+      "authors": [
+        "G Rossi",
+        "G Bernini",
+        "C Caliumi",
+        "G Desideri",
+        "B Fabris",
+        "C Ferri"
+      ],
+      "journal": "J Am Coll Cardiol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "48",
+      "issue": "11",
+      "page_start": "2293",
+      "page_end": "2300",
+      "doi": "10.1016/j.jacc.2006.07.059"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Primary aldosteronism: renaissance of a syndrome",
+      "authors": "W Young",
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "66",
+      "issue": "5",
+      "page_start": "607",
+      "page_end": "618",
+      "doi": "10.1111/j.1365-2265.2007.02775.x"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Control of aldosterone secretion: a model for convergence in cellular signaling pathways",
+      "authors": [
+        "A Spat",
+        "L Hunyady"
+      ],
+      "journal": "Physiol Rev",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "84",
+      "issue": "2",
+      "page_start": "489",
+      "page_end": "539",
+      "doi": "10.1152/physrev.00030.2003"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Hypertension, increased aldosterone secretion and low plasma renin activity relieved by dexamethasone",
+      "authors": [
+        "D Sutherland",
+        "J Ruse",
+        "J Laidlaw"
+      ],
+      "journal": "Can Med Assoc J",
+      "publication_date": "1966",
+      "year": 1966,
+      "issue": "22",
+      "page_start": "1109",
+      "page_end": "1119"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "A chimaeric 11 beta-hydroxylase/aldosterone synthase gene causes glucocorticoid-remediable aldosteronism and human hypertension",
+      "authors": [
+        "R Lifton",
+        "R Dluhy",
+        "M Powers",
+        "G Rich",
+        "S Cook",
+        "S Ulick"
+      ],
+      "journal": "Nature",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "355",
+      "issue": "6357",
+      "page_start": "262",
+      "page_end": "265",
+      "doi": "10.1038/355262a0"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Treatment of familial hyperaldosteronism type I: only partial suppression of adrenocorticotropin required to correct hypertension",
+      "authors": [
+        "M Stowasser",
+        "A Bachmann",
+        "P Huggard",
+        "T Rossetti",
+        "R Gordon"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "85",
+      "issue": "9",
+      "page_start": "3313",
+      "page_end": "3318",
+      "doi": "10.1210/jcem.85.9.6834"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "A novel genetic locus for low renin hypertension: familial hyperaldosteronism type II maps to chromosome 7 (7p22)",
+      "authors": [
+        "A Lafferty",
+        "D Torpy",
+        "M Stowasser",
+        "S Taymans",
+        "J Lin",
+        "P Huggard"
+      ],
+      "journal": "J Med Genet",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "37",
+      "issue": "11",
+      "page_start": "831",
+      "page_end": "835",
+      "doi": "10.1136/jmg.37.11.831"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "A gain-of-function mutation in the CLCN2 chloride channel gene causes primary aldosteronism",
+      "authors": [
+        "F Fernandes-Rosa",
+        "G Daniil",
+        "I Orozco",
+        "C Goppner",
+        "R El Zein",
+        "V Jain"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "50",
+      "issue": "3",
+      "page_start": "355",
+      "page_end": "361",
+      "doi": "10.1038/s41588-018-0053-8"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "CLCN2 chloride channel mutations in familial hyperaldosteronism type II",
+      "authors": [
+        "U Scholl",
+        "G Stolting",
+        "J Schewe",
+        "A Thiel",
+        "H Tan",
+        "Nelson Williams",
+        "C"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "50",
+      "issue": "3",
+      "page_start": "349",
+      "page_end": "354",
+      "doi": "10.1038/s41588-018-0048-5"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "K+ channel mutations in adrenal aldosterone-producing adenomas and hereditary hypertension",
+      "authors": [
+        "M Choi",
+        "U Scholl",
+        "P Yue",
+        "P Bjorklund",
+        "B Zhao",
+        "C Nelson-Williams"
+      ],
+      "publication_date": "2011",
+      "year": 2011,
+      "page_start": "768",
+      "page_end": "772",
+      "doi": "10.1126/science.1198785"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Mosaicism for KCNJ5 Causing Early-Onset Primary Aldosteronism due to Bilateral Adrenocortical Hyperplasia",
+      "authors": [
+        "A Maria",
+        "M Suzuki",
+        "A Berthon",
+        "C Kamilaris",
+        "A Demidowich",
+        "J Lack"
+      ],
+      "journal": "Am J Hypertens",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "33",
+      "issue": "2",
+      "page_start": "124",
+      "page_end": "130",
+      "doi": "10.1093/ajh/hpz172"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Recurrent gain of function mutation in calcium channel CACNA1H causes early-onset hypertension with primary aldosteronism",
+      "authors": [
+        "U Scholl",
+        "G Stolting",
+        "C Nelson-Williams",
+        "A Vichot",
+        "M Choi",
+        "E Loring"
+      ],
+      "journal": "Elife",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "4",
+      "pages": "6315",
+      "doi": "10.7554/eLife.06315"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Somatic and germline CACNA1D calcium channel mutations in aldosterone-producing adenomas and primary aldosteronism",
+      "authors": [
+        "U Scholl",
+        "G Goh",
+        "G Stolting",
+        "R De Oliveira",
+        "M Choi",
+        "J Overton"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "45",
+      "issue": "9",
+      "page_start": "1050",
+      "page_end": "1054",
+      "doi": "10.1038/ng.2695"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Phosphodiesterase 2A and 3B variants are associated with primary aldosteronism",
+      "authors": [
+        "M Rassi-Cruz",
+        "A Maria",
+        "F Faucz",
+        "E London",
+        "Lap Vilela",
+        "L Santana"
+      ],
+      "journal": "Endocr Relat Cancer",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "28",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "13",
+      "doi": "10.1530/ERC-20-0384"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Primary Aldosteronism and ARMC5 Variants",
+      "authors": [
+        "M Zilbermint",
+        "P Xekouki",
+        "F Faucz",
+        "A Berthon",
+        "A Gkourogianni",
+        "M Schernthaner-Reiter"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "100",
+      "issue": "6",
+      "page_start": "900",
+      "page_end": "909",
+      "doi": "10.1210/jc.2014-4167"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "ARMC5 mutation analysis in patients with primary aldosteronism and bilateral adrenal lesions",
+      "authors": [
+        "P Mulatero",
+        "F Schiavi",
+        "T Williams",
+        "S Monticone",
+        "G Barbon",
+        "G Opocher"
+      ],
+      "journal": "J Hum Hypertens",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "30",
+      "issue": "6",
+      "page_start": "374",
+      "page_end": "378",
+      "doi": "10.1038/jhh.2015.98"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Somatic mutations in ATP1A1 and CACNA1D underlie a common subtype of adrenal hypertension",
+      "authors": [
+        "E Azizan",
+        "H Poulsen",
+        "P Tuluc",
+        "J Zhou",
+        "M Clausen",
+        "A Lieb"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "45",
+      "issue": "9",
+      "page_start": "1055",
+      "page_end": "1060",
+      "doi": "10.1038/ng.2716"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Somatic mutations in ATP1A1 and ATP2B3 lead to aldosteroneproducing adenomas and secondary hypertension",
+      "authors": [
+        "F Beuschlein",
+        "S Boulkroun",
+        "A Osswald",
+        "T Wieland",
+        "H Nielsen",
+        "U Lichtenauer"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "45",
+      "issue": "4",
+      "page_start": "444",
+      "page_end": "e441",
+      "doi": "10.1038/ng.2550"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Genetic spectrum and clinical correlates of somatic mutations in aldosterone-producing adenoma",
+      "authors": [
+        "F Fernandes-Rosa",
+        "T Williams",
+        "A Riester",
+        "O Steichen",
+        "F Beuschlein",
+        "S Boulkroun"
+      ],
+      "journal": "Hypertension",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "64",
+      "issue": "2",
+      "page_start": "354",
+      "page_end": "361",
+      "doi": "10.1161/HYPERTENSIONAHA.114.03419"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Comprehensive Re-Sequencing of Adrenal Aldosterone Producing Lesions Reveal Three Somatic Mutations near the KCNJ5 Potassium Channel Selectivity Filter",
+      "authors": [
+        "T Akerstrom",
+        "J Crona",
+        "A Verdugo",
+        "L Starker",
+        "K Cupisti",
+        "H Willenberg"
+      ],
+      "journal": "PloS One",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "7",
+      "issue": "7",
+      "pages": "41926",
+      "doi": "10.1371/journal.pone.0041926"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Prevalence, clinical, and molecular correlates of KCNJ5 mutations in primary aldosteronism",
+      "authors": [
+        "S Boulkroun",
+        "F Beuschlein",
+        "G Rossi",
+        "J Golib-Dzib",
+        "E Fischer",
+        "L Amar"
+      ],
+      "journal": "Hypertension",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "59",
+      "issue": "3",
+      "page_start": "592",
+      "page_end": "598",
+      "doi": "10.1161/HYPERTENSIONAHA.111.186478"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Genetics of Aldosterone-Producing Adenoma in Korean Patients",
+      "authors": [
+        "A Hong",
+        "J Kim",
+        "Y Song",
+        "K Lee",
+        "S Seo",
+        "M Seong"
+      ],
+      "journal": "PloS One",
+      "publication_date": "2016",
+      "year": 2016,
+      "issue": "1",
+      "pages": "11",
+      "doi": "10.1371/journal.pone.0147590"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "A Meta-Analysis of Somatic KCNJ5 K+ Channel Mutations In 1636 Patients With an Aldosterone-Producing Adenoma",
+      "authors": [
+        "L Lenzini",
+        "G Rossitto",
+        "G Maiolino",
+        "C Letizia",
+        "J Funder",
+        "G Rossi"
+      ],
+      "journal": "J Clin Endocr Metab",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "100",
+      "issue": "8",
+      "page_start": "1089",
+      "page_end": "1095",
+      "doi": "10.1210/jc.2015-2149"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Prevalence and clinical correlates of somatic mutation in aldosterone producing adenoma-Taiwanese population",
+      "authors": [
+        "V Wu",
+        "K Huang",
+        "K Peng",
+        "Y Tsai",
+        "C Wu",
+        "S Wang"
+      ],
+      "publisher": "Sci Rep-Uk",
+      "publication_date": "2015",
+      "year": 2015,
+      "pages": "5",
+      "doi": "10.1038/srep11396"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Genetic causes of primary aldosteronism",
+      "authors": [
+        "E Seidel",
+        "J Schewe",
+        "U Scholl"
+      ],
+      "journal": "Exp Mol Med",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "51",
+      "issue": "11",
+      "page_start": "1",
+      "page_end": "12",
+      "doi": "10.1038/s12276-019-0337-9"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Genetic Characteristics of Aldosterone-Producing Adenomas in Blacks",
+      "authors": [
+        "K Nanba",
+        "K Omata",
+        "C Gomez-Sanchez",
+        "C Stratakis",
+        "A Demidowich",
+        "M Suzuki"
+      ],
+      "journal": "Hypertension",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "73",
+      "issue": "4",
+      "page_start": "885",
+      "page_end": "892",
+      "doi": "10.1161/HYPERTENSIONAHA.118.12070"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Activating mutations in CTNNB1 in aldosterone producing adenomas",
+      "authors": [
+        "T Akerstrom",
+        "R Maharjan",
+        "Sven Willenberg",
+        "H Cupisti",
+        "K Ip",
+        "J Moser",
+        "A"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "6",
+      "pages": "19546",
+      "doi": "10.1038/srep19546"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "WNT/beta-catenin signalling is activated in aldosterone-producing adenomas and controls aldosterone production",
+      "authors": [
+        "A Berthon",
+        "C Drelon",
+        "B Ragazzon",
+        "S Boulkroun",
+        "F Tissier",
+        "L Amar"
+      ],
+      "journal": "Hum Mol Genet",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "23",
+      "issue": "4",
+      "page_start": "889",
+      "page_end": "905",
+      "doi": "10.1093/hmg/ddt484"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Novel somatic mutations in primary hyperaldosteronism are related to the clinical, radiological and pathological phenotype",
+      "authors": [
+        "U Scholl",
+        "J Healy",
+        "A Thiel",
+        "A Fonseca",
+        "T Brown",
+        "J Kunstman"
+      ],
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "83",
+      "issue": "6",
+      "page_start": "779",
+      "page_end": "789",
+      "doi": "10.1111/cen.12873"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Frequent mutations of betacatenin gene in sporadic secreting adrenocortical adenomas",
+      "authors": [
+        "M Tadjine",
+        "A Lampron",
+        "L Ouadi",
+        "I Bourdeau"
+      ],
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "68",
+      "issue": "2",
+      "page_start": "264",
+      "page_end": "270",
+      "doi": "10.1111/j.1365-2265.2007.03033.x"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Wnt/beta-Catenin Signaling: Components, Mechanisms, and Diseases",
+      "authors": [
+        "B Macdonald",
+        "K Tamai",
+        "X He"
+      ],
+      "journal": "Dev Cell",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "17",
+      "issue": "1",
+      "page_start": "9",
+      "page_end": "26",
+      "doi": "10.1016/j.devcel.2009.06.016"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Pregnancy, Primary Aldosteronism, and Adrenal CTNNB1 Mutations",
+      "authors": [
+        "A Teo",
+        "S Garg",
+        "L Shaikh",
+        "J Zhou",
+        "Karet Frankl",
+        "F Gurnell",
+        "M"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "373",
+      "issue": "15",
+      "page_start": "1429",
+      "page_end": "1436",
+      "doi": "10.1056/NEJMoa1504869"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Genetic Characterization of GnRH/LH-Responsive Primary Aldosteronism",
+      "authors": [
+        "N Gagnon",
+        "K Caceres-Gorriti",
+        "G Corbeil",
+        "El Ghoyareb",
+        "N Ludwig",
+        "N Latour",
+        "M"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2018",
+      "year": 2018,
+      "issue": "8",
+      "page_start": "2926",
+      "page_end": "2935",
+      "doi": "10.1210/jc.2018-00087"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Somatic CACNA1H Mutation As a Cause of Aldosterone-Producing Adenoma",
+      "authors": [
+        "K Nanba",
+        "A Blinder",
+        "J Rege",
+        "N Hattangady",
+        "Else Liu",
+        "C"
+      ],
+      "journal": "Hypertension",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "75",
+      "issue": "3",
+      "page_start": "645",
+      "page_end": "649",
+      "doi": "10.1161/HYPERTENSIONAHA.119.14349"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Identification of Somatic Mutations in CLCN2 in Aldosterone-Producing Adenomas",
+      "authors": [
+        "J Rege",
+        "K Nanba",
+        "A Blinder",
+        "S Plaska",
+        "A Udager",
+        "P Vats"
+      ],
+      "journal": "J Endocr Soc",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "4",
+      "issue": "10",
+      "pages": "123",
+      "doi": "10.1210/jendso/bvaa123"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "International histopathology consensus for unilateral primary aldosteronism",
+      "authors": [
+        "T Williams",
+        "C Gomez-Sanchez",
+        "W Rainey",
+        "T Giordano",
+        "A Lam",
+        "A Marker"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "106",
+      "issue": "1",
+      "page_start": "42",
+      "page_end": "54",
+      "doi": "10.1210/clinem/dgaa484"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Cushing's syndrome",
+      "authors": [
+        "A Lacroix",
+        "R Feelders",
+        "C Stratakis",
+        "L Nieman"
+      ],
+      "journal": "Lancet",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "386",
+      "issue": "9996",
+      "page_start": "913",
+      "page_end": "927",
+      "doi": "10.1016/S0140-6736(14)61375-1"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Morbidity and mortality in Cushing's disease: an epidemiological approach",
+      "authors": [
+        "J Etxabe",
+        "J Vazquez"
+      ],
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "40",
+      "issue": "4",
+      "page_start": "479",
+      "page_end": "484",
+      "doi": "10.1111/j.1365-2265.1994.tb02486.x"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Incidence and late prognosis of cushing's syndrome: a population-based study",
+      "authors": [
+        "J Lindholm",
+        "S Juul",
+        "J Jorgensen",
+        "J Astrup",
+        "P Bjerre",
+        "U Feldt-Rasmussen"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "86",
+      "issue": "1",
+      "page_start": "117",
+      "page_end": "123",
+      "doi": "10.1210/jcem.86.1.7093"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "A Gene-Based Classification of Primary Adrenocortical Hyperplasias",
+      "authors": [
+        "F Hannah-Shmouni",
+        "C Stratakis"
+      ],
+      "journal": "Horm Metab Res",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "52",
+      "issue": "3",
+      "page_start": "133",
+      "page_end": "141",
+      "doi": "10.1055/a-1107-2972"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Genetics of adrenal tumors associated with Cushing's syndrome: a new classification for bilateral adrenocortical hyperplasias",
+      "authors": [
+        "C Stratakis",
+        "S Boikos"
+      ],
+      "journal": "Nat Clin Pract Endocrinol Metab",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "3",
+      "issue": "11",
+      "page_start": "748",
+      "page_end": "757",
+      "doi": "10.1038/ncpendmet0648"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Fibrous Dysplasia/ McCune-Albright Syndrome",
+      "authors": [
+        "A Boyce",
+        "P Florenzano",
+        "L De Castro",
+        "Mt ; Hh Collins",
+        "Ardinger",
+        "Ra Pagon",
+        "Ljh Se Wallace",
+        "K Bean",
+        "A Stephens",
+        "Amemiya"
+      ],
+      "editors": "Mp Adam",
+      "publisher": "University of Washington",
+      "publication_date": "1993",
+      "year": 1993,
+      "notes": "Internet"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "Assembly of allosteric macromolecular switches: lessons from PKA",
+      "authors": [
+        "S Taylor",
+        "R Ilouz",
+        "P Zhang",
+        "A Kornev"
+      ],
+      "journal": "Nat Rev Mol Cell Biol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "13",
+      "issue": "10",
+      "page_start": "646",
+      "page_end": "658",
+      "doi": "10.1038/nrm3432"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Genetics of micronodular adrenal hyperplasia and Carney complex",
+      "authors": [
+        "A Tirosh",
+        "N Valdes",
+        "C Stratakis"
+      ],
+      "journal": "Presse Med",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "47",
+      "page_start": "7",
+      "page_end": "8",
+      "doi": "10.1016/j.lpm.2018.07.005",
+      "notes": "Pt 2):e127-37"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Mutations in regulatory subunit type 1A of cyclic adenosine 5'monophosphate-dependent protein kinase (PRKAR1A): phenotype analysis in 353 patients and 80 different genotypes",
+      "authors": [
+        "J Bertherat",
+        "A Horvath",
+        "L Groussin",
+        "S Grabar",
+        "S Boikos",
+        "L Cazabat"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "94",
+      "issue": "6",
+      "page_start": "2085",
+      "page_end": "2091",
+      "doi": "10.1210/jc.2008-2333"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "The complex of myxomas, spotty pigmentation, and endocrine overactivity",
+      "authors": [
+        "J Carney",
+        "H Gordon",
+        "P Carpenter",
+        "B Shenoy",
+        "V Go"
+      ],
+      "journal": "Med (Baltimore)",
+      "publication_date": "1985",
+      "year": 1985,
+      "volume": "64",
+      "issue": "4",
+      "page_start": "270",
+      "page_end": "283",
+      "doi": "10.1097/00005792-198507000-00007"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "authors": [
+        "S Espiard",
+        "J Bertherat",
+        "Complex"
+      ],
+      "journal": "Front Horm Res",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "41",
+      "page_start": "50",
+      "page_end": "62",
+      "doi": "10.1159/000345669"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "authors": [
+        "Cdc Kamilaris",
+        "F Faucz",
+        "A Voutetakis",
+        "Ca Stratakis",
+        "Complex"
+      ],
+      "journal": "Exp Clin Endocrinol Diabetes",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "127",
+      "issue": "2-03",
+      "page_start": "156",
+      "page_end": "164",
+      "doi": "10.1055/a-0753-4943"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "Clinical and molecular features of the Carney complex: diagnostic criteria and recommendations for patient evaluation",
+      "authors": [
+        "C Stratakis",
+        "L Kirschner",
+        "J Carney"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "86",
+      "issue": "9",
+      "page_start": "4041",
+      "page_end": "4046",
+      "doi": "10.1210/jcem.86.9.7903"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "PRKAR1A mutations in primary pigmented nodular adrenocortical disease",
+      "authors": [
+        "L Cazabat",
+        "B Ragazzon",
+        "L Groussin",
+        "J Bertherat"
+      ],
+      "journal": "Pituitary",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "9",
+      "issue": "3",
+      "page_start": "211",
+      "page_end": "219",
+      "doi": "10.1007/s11102-006-0266-1"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Eyelid myxoma in Carney complex without PRKAR1A allelic loss",
+      "authors": [
+        "E Tsilou",
+        "C Chan",
+        "F Sandrini",
+        "B Rubin",
+        "D Shen",
+        "J Carney"
+      ],
+      "journal": "Am J Med Genet A",
+      "publication_date": "2004",
+      "year": 2004,
+      "issue": "4",
+      "page_start": "395",
+      "page_end": "397",
+      "doi": "10.1002/ajmg.a.30279"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "Protein kinase-A activity in PRKAR1A-mutant cells, and regulation of mitogen-activated protein kinases ERK1/2",
+      "authors": [
+        "A Robinson-White",
+        "T Hundley",
+        "M Shiferaw",
+        "J Bertherat",
+        "F Sandrini",
+        "C Stratakis"
+      ],
+      "journal": "Hum Mol Genet",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "12",
+      "issue": "13",
+      "page_start": "1475",
+      "page_end": "1484",
+      "doi": "10.1093/hmg/ddg160"
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "Genetics of tumors of the adrenal cortex",
+      "authors": [
+        "F Bonnet-Serrano",
+        "J Bertherat"
+      ],
+      "journal": "Endocr Relat Cancer",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "25",
+      "issue": "3",
+      "page_start": "131",
+      "page_end": "152",
+      "doi": "10.1530/ERC-17-0361"
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "Chromosome 2 (2p16) abnormalities in Carney complex tumours",
+      "authors": [
+        "L Matyakhina",
+        "S Pack",
+        "L Kirschner",
+        "E Pak",
+        "P Mannan",
+        "J Jaikumar"
+      ],
+      "journal": "J Med Genet",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "40",
+      "issue": "4",
+      "page_start": "268",
+      "page_end": "277",
+      "doi": "10.1136/jmg.40.4.268"
+    },
+    {
+      "id": "b62",
+      "target": "b61",
+      "title": "Carney complex, a familial multiple neoplasia and lentiginosis syndrome",
+      "authors": [
+        "C Stratakis",
+        "J Carney",
+        "J Lin",
+        "D Papanicolaou",
+        "M Karl",
+        "D Kastner"
+      ],
+      "journal": "J Clin Invest",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "97",
+      "issue": "3",
+      "page_start": "699",
+      "page_end": "705",
+      "doi": "10.1172/JCI118467",
+      "notes": "Analysis of 11 kindreds and linkage to the short arm of chromosome 2"
+    },
+    {
+      "id": "b63",
+      "target": "b62",
+      "title": "PRKACB and Carney complex",
+      "authors": [
+        "A Forlino",
+        "A Vetro",
+        "L Garavelli",
+        "R Ciccone",
+        "E London",
+        "C Stratakis"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "370",
+      "issue": "11",
+      "page_start": "1065",
+      "page_end": "1067",
+      "doi": "10.1056/NEJMc1309730"
+    },
+    {
+      "id": "b64",
+      "target": "b63",
+      "title": "PRKACB variants in skeletal disease or adrenocortical hyperplasia: effects on protein kinase A",
+      "authors": [
+        "S Espiard",
+        "L Drougat",
+        "N Settas",
+        "S Haydar",
+        "K Bathon",
+        "E London"
+      ],
+      "journal": "Endocr Relat Cancer",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "27",
+      "issue": "11",
+      "page_start": "647",
+      "page_end": "656",
+      "doi": "10.1530/ERC-20-0309"
+    },
+    {
+      "id": "b65",
+      "target": "b64",
+      "title": "Molecular and functional analysis of PRKAR1A and its locus (17q22-24) in sporadic adrenocortical tumors: 17q losses, somatic mutations, and protein kinase A expression and activity",
+      "authors": [
+        "J Bertherat",
+        "L Groussin",
+        "F Sandrini",
+        "L Matyakhina",
+        "T Bei",
+        "S Stergiopoulos"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "63",
+      "issue": "17",
+      "page_start": "5308",
+      "page_end": "5319"
+    },
+    {
+      "id": "b66",
+      "target": "b65",
+      "title": "Adrenocortical cancer in Carney complex: a paradigm of endocrine tumor progression or an association of genetic predisposing factors?",
+      "authors": "J Bertherat",
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "97",
+      "issue": "2",
+      "page_start": "387",
+      "page_end": "390",
+      "doi": "10.1210/jc.2011-3327"
+    },
+    {
+      "id": "b67",
+      "target": "b66",
+      "title": "Corticotropinoma as a Component of Carney Complex",
+      "authors": [
+        "L Hernandez-Ramirez",
+        "C Tatsi",
+        "M Lodish",
+        "F Faucz",
+        "N Pankratz",
+        "P Chittiboina"
+      ],
+      "journal": "J Endocr Soc",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "1",
+      "issue": "7",
+      "page_start": "918",
+      "page_end": "925",
+      "doi": "10.1210/js.2017-00231"
+    },
+    {
+      "id": "b68",
+      "target": "b67",
+      "title": "PRKAR1A mutation causing pituitary-dependent Cushing disease in a patient with Carney complex",
+      "authors": [
+        "F Kiefer",
+        "Y Winhofer",
+        "D Iacovazzo",
+        "M Korbonits",
+        "S Wolfsberger",
+        "E Knosp"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "177",
+      "issue": "2",
+      "page_start": "7",
+      "page_end": "K12",
+      "doi": "10.1530/EJE-17-0227"
+    },
+    {
+      "id": "b69",
+      "target": "b68",
+      "title": "Genomic and sequence variants of protein kinase A regulatory subunit type 1beta (PRKAR1B) in patients with adrenocortical disease and Cushing syndrome",
+      "authors": [
+        "L Drougat",
+        "N Settas",
+        "C Ronchi",
+        "K Bathon",
+        "D Calebiro",
+        "A Maria"
+      ],
+      "journal": "Genet Med",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "23",
+      "issue": "1",
+      "page_start": "174",
+      "page_end": "182",
+      "doi": "10.1038/s41436-020-01018-4"
+    },
+    {
+      "id": "b70",
+      "target": "b69",
+      "title": "A genome-wide scan identifies mutations in the gene encoding phosphodiesterase 11A4 (PDE11A) in individuals with adrenocortical hyperplasia",
+      "authors": [
+        "A Horvath",
+        "S Boikos",
+        "C Giatzakis",
+        "A Robinson-White",
+        "L Groussin",
+        "K Griffin"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "38",
+      "issue": "7",
+      "page_start": "794",
+      "page_end": "800",
+      "doi": "10.1038/ng1809"
+    },
+    {
+      "id": "b71",
+      "target": "b70",
+      "title": "Frequent phosphodiesterase 11A gene (PDE11A) defects in patients with Carney complex (CNC) caused by PRKAR1A mutations: PDE11A may contribute to adrenal and testicular tumors in CNC as a modifier of the phenotype",
+      "authors": [
+        "R Libe",
+        "A Horvath",
+        "D Vezzosi",
+        "A Fratticci",
+        "J Coste",
+        "K Perlemoine"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "96",
+      "issue": "1",
+      "page_start": "208",
+      "page_end": "214",
+      "doi": "10.1210/jc.2010-1704"
+    },
+    {
+      "id": "b72",
+      "target": "b71",
+      "title": "Phosphodiesterase 11A (PDE11A) and genetic predisposition to adrenocortical tumors",
+      "authors": [
+        "R Libe",
+        "A Fratticci",
+        "J Coste",
+        "F Tissier",
+        "A Horvath",
+        "B Ragazzon"
+      ],
+      "journal": "Clin Cancer Res",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "14",
+      "issue": "12",
+      "page_start": "4016",
+      "page_end": "4024",
+      "doi": "10.1158/1078-0432.CCR-08-0106"
+    },
+    {
+      "id": "b73",
+      "target": "b72",
+      "title": "Phosphodiesterase 11A (PDE11A) genetic variants may increase susceptibility to prostatic cancer",
+      "authors": [
+        "F Faucz",
+        "A Horvath",
+        "A Rothenbuhler",
+        "M Almeida",
+        "R Libe",
+        "M Raffin-Sanson"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "96",
+      "issue": "1",
+      "page_start": "135",
+      "page_end": "140",
+      "doi": "10.1210/jc.2010-1655"
+    },
+    {
+      "id": "b74",
+      "target": "b73",
+      "title": "Rare inactivating PDE11A variants associated with testicular germ cell tumors",
+      "authors": [
+        "A Pathak",
+        "D Stewart",
+        "F Faucz",
+        "P Xekouki",
+        "S Bass",
+        "A Vogt"
+      ],
+      "journal": "Endocr Relat Cancer",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "22",
+      "issue": "6",
+      "page_start": "909",
+      "page_end": "917",
+      "doi": "10.1530/ERC-15-0034"
+    },
+    {
+      "id": "b75",
+      "target": "b74",
+      "title": "Mutation in PDE8B, a cyclic AMPspecific phosphodiesterase in adrenal hyperplasia",
+      "authors": [
+        "A Horvath",
+        "V Mericq",
+        "C Stratakis"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "358",
+      "issue": "7",
+      "page_start": "750",
+      "page_end": "752",
+      "doi": "10.1056/NEJMc0706182"
+    },
+    {
+      "id": "b76",
+      "target": "b75",
+      "title": "Identification of novel genetic variants in phosphodiesterase 8B (PDE8B), a cAMP-specific phosphodiesterase highly expressed in the adrenal cortex, in a cohort of patients with adrenal tumours",
+      "authors": [
+        "A Rothenbuhler",
+        "A Horvath",
+        "R Libe",
+        "F Faucz",
+        "A Fratticci",
+        "Raffin Sanson",
+        "M"
+      ],
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "77",
+      "issue": "2",
+      "page_start": "195",
+      "page_end": "199",
+      "doi": "10.1111/j.1365-2265.2012.04366.x"
+    },
+    {
+      "id": "b77",
+      "target": "b76",
+      "title": "Germline PRKACA amplification causes variable phenotypes that may depend on the extent of the genomic defect: molecular mechanisms and clinical presentations",
+      "authors": [
+        "M Lodish",
+        "B Yuan",
+        "I Levy",
+        "G Braunstein",
+        "C Lyssikatos",
+        "P Salpea"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "172",
+      "issue": "6",
+      "page_start": "803",
+      "page_end": "811",
+      "doi": "10.1530/EJE-14-1154"
+    },
+    {
+      "id": "b78",
+      "target": "b77",
+      "title": "Detection of somatic beta-catenin mutations in primary pigmented nodular adrenocortical disease (PPNAD)",
+      "authors": [
+        "M Tadjine",
+        "A Lampron",
+        "L Ouadi",
+        "A Horvath",
+        "C Stratakis",
+        "I Bourdeau"
+      ],
+      "journal": "Clin Endocrinol (Oxf)",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "69",
+      "issue": "3",
+      "page_start": "367",
+      "page_end": "373",
+      "doi": "10.1111/j.1365-2265.2008.03273.x"
+    },
+    {
+      "id": "b79",
+      "target": "b78",
+      "title": "Wnt/ beta-catenin and 3',5'-cyclic adenosine 5'-monophosphate/protein kinase A signaling pathways alterations and somatic beta-catenin gene mutations in the progression of adrenocortical tumors",
+      "authors": [
+        "S Gaujoux",
+        "F Tissier",
+        "L Groussin",
+        "R Libe",
+        "B Ragazzon",
+        "P Launay"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "93",
+      "issue": "10",
+      "page_start": "4135",
+      "page_end": "4140",
+      "doi": "10.1210/jc.2008-0631"
+    },
+    {
+      "id": "b80",
+      "target": "b79",
+      "title": "Intraadrenal corticotropin in bilateral macronodular adrenal hyperplasia",
+      "authors": [
+        "E Louiset",
+        "C Duparc",
+        "J Young",
+        "S Renouf",
+        "Tetsi Nomigni",
+        "M Boutelet",
+        "I"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "369",
+      "issue": "22",
+      "page_start": "2115",
+      "page_end": "2125",
+      "doi": "10.1056/NEJMoa1215245"
+    },
+    {
+      "id": "b81",
+      "target": "b80",
+      "title": "Clinical and genetic heterogeneity, overlap with other tumor syndromes, and atypical glucocorticoid hormone secretion in adrenocorticotropinindependent macronodular adrenal hyperplasia compared with other adrenocortical tumors",
+      "authors": [
+        "H Hsiao",
+        "L Kirschner",
+        "I Bourdeau",
+        "M Keil",
+        "S Boikos",
+        "S Verma"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "94",
+      "issue": "8",
+      "page_start": "2930",
+      "page_end": "2937",
+      "doi": "10.1210/jc.2009-0516"
+    },
+    {
+      "id": "b82",
+      "target": "b81",
+      "title": "Familial vasopressin-sensitive ACTH-independent macronodular adrenal hyperplasia (VPs-AIMAH): clinical studies of three kindreds",
+      "authors": [
+        "L Gagliardi",
+        "C Hotu",
+        "G Casey",
+        "W Braund",
+        "K Ling",
+        "T Dodd"
+      ],
+      "journal": "Clin Endocrinol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "70",
+      "issue": "6",
+      "page_start": "883",
+      "page_end": "891",
+      "doi": "10.1111/j.1365-2265.2008.03471.x"
+    },
+    {
+      "id": "b83",
+      "target": "b82",
+      "title": "ACTH-independent macronodular adrenocortical hyperplasia reveals prevalent aberrant in vivo and in vitro responses to hormonal stimuli and coupling of arginine-vasopressin type 1a receptor to 11 beta-hydroxylase",
+      "authors": [
+        "J Hofland",
+        "L Hofland",
+        "P Van Koetsveld",
+        "J Steenbergen",
+        "W De Herder",
+        "C Van Eijck"
+      ]
+    },
+    {
+      "id": "b84",
+      "target": "b83",
+      "journal": "Orphanet J Rare Dis",
+      "publication_date": "2013",
+      "year": 2013,
+      "pages": "8",
+      "doi": "10.1186/1750-1172-8-142"
+    },
+    {
+      "id": "b85",
+      "target": "b84",
+      "title": "Catecholamine-dependent hereditary Cushing's syndrome -Follow-up after unilateral adrenalectomy",
+      "authors": [
+        "M Imohl",
+        "R Koditz",
+        "A Stachon",
+        "K Muller",
+        "V Nicolas",
+        "J Pfeilschifter"
+      ],
+      "journal": "Med Klin",
+      "publication_date": "2002",
+      "year": 2002,
+      "issue": "12",
+      "page_start": "747",
+      "page_end": "753",
+      "doi": "10.1007/s00063-002-1220-2"
+    },
+    {
+      "id": "b86",
+      "target": "b85",
+      "title": "Gastric inhibitory polypeptide-dependent cortisol hypersecretion-a new cause of Cushing's syndrome",
+      "authors": [
+        "A Lacroix",
+        "E Bolte",
+        "J Tremblay",
+        "J Dupre",
+        "P Poitras",
+        "H Fournier"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "327",
+      "issue": "14",
+      "page_start": "974",
+      "page_end": "980",
+      "doi": "10.1056/NEJM199210013271402"
+    },
+    {
+      "id": "b87",
+      "target": "b86",
+      "title": "Leuprolide acetate therapy in luteinizing hormone-dependent Cushing's syndrome",
+      "authors": [
+        "A Lacroix",
+        "P Hamet",
+        "J Boutin"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "341",
+      "issue": "21",
+      "page_start": "1577",
+      "page_end": "1581",
+      "doi": "10.1056/NEJM199911183412104"
+    },
+    {
+      "id": "b88",
+      "target": "b87",
+      "title": "Ectopic expression of vasopressin V1b and V2 receptors in the adrenal glands of familial ACTHindependent macronodular adrenal hyperplasia",
+      "authors": [
+        "S Lee",
+        "R Hwang",
+        "J Lee",
+        "Y Rhee",
+        "D Kim",
+        "U Chung"
+      ],
+      "journal": "Clin Endocrinol",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "63",
+      "issue": "6",
+      "page_start": "625",
+      "page_end": "630",
+      "doi": "10.1111/j.1365-2265.2005.02387.x"
+    },
+    {
+      "id": "b89",
+      "target": "b88",
+      "title": "Aberrant cortisol regulations in bilateral macronodular adrenal hyperplasia: a frequent finding in a prospective study of 32 patients with overt or subclinical Cushing's syndrome",
+      "authors": [
+        "R Libe",
+        "J Coste",
+        "L Guignat",
+        "F Tissier",
+        "H Lefebvre",
+        "G Barrande"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "163",
+      "issue": "1",
+      "page_start": "129",
+      "page_end": "138",
+      "doi": "10.1530/EJE-10-0195"
+    },
+    {
+      "id": "b90",
+      "target": "b89",
+      "title": "Are ectopic or abnormal membrane hormone receptors frequently present in adrenal Cushing's syndrome?",
+      "authors": [
+        "H Mircescu",
+        "J Jilwan",
+        "N 'diaye",
+        "N Bourdeau",
+        "I Tremblay",
+        "J Hamet",
+        "P"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "85",
+      "issue": "10",
+      "page_start": "3531",
+      "page_end": "3536",
+      "doi": "10.1210/jc.85.10.3531"
+    },
+    {
+      "id": "b91",
+      "target": "b90",
+      "title": "Inherited adrenocorticotropin-independent macronodular adrenal hyperplasia with abnormal cortisol secretion by vasopressin and catecholamines -Detection of the aberrant hormone receptors on adrenal gland",
+      "authors": [
+        "N Miyamura",
+        "T Taguchi",
+        "Y Murata",
+        "K Taketa",
+        "S Iwashita",
+        "K Matsumoto"
+      ],
+      "journal": "Endocrine",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "19",
+      "issue": "3",
+      "page_start": "319",
+      "page_end": "325",
+      "doi": "10.1385/ENDO:19:3:319"
+    },
+    {
+      "id": "b92",
+      "target": "b91",
+      "title": "Food-dependent Cushing's syndrome mediated by aberrant adrenal sensitivity to gastric inhibitory polypeptide",
+      "authors": [
+        "Y Reznik",
+        "V Allali-Zerah",
+        "J Chayvialle",
+        "R Leroyer",
+        "P Leymarie",
+        "G Travert"
+      ],
+      "journal": "N Engl J Med",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "327",
+      "issue": "14",
+      "page_start": "981",
+      "page_end": "986",
+      "doi": "10.1056/NEJM199210013271403"
+    },
+    {
+      "id": "b93",
+      "target": "b92",
+      "title": "Familial adrenocorticotropin-independent macronodular adrenal hyperplasia with aberrant serotonin and vasopressin adrenal receptors",
+      "authors": [
+        "D Vezzosi",
+        "D Cartier",
+        "C Regnier",
+        "P Otal",
+        "A Bennet",
+        "F Parmentier"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "156",
+      "issue": "1",
+      "page_start": "21",
+      "page_end": "31",
+      "doi": "10.1530/eje.1.02324"
+    },
+    {
+      "id": "b94",
+      "target": "b93",
+      "title": "Adrenal GIPR expression and chromosome 19q13 microduplications in GIP-dependent Cushing's syndrome",
+      "authors": [
+        "A Lecoq",
+        "C Stratakis",
+        "S Viengchareun",
+        "R Chaligne",
+        "L Tosca",
+        "V Demeocq"
+      ],
+      "journal": "JCI Insight",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "2",
+      "issue": "18",
+      "pages": "92184",
+      "doi": "10.1172/jci.insight.92184"
+    },
+    {
+      "id": "b95",
+      "target": "b94",
+      "title": "ARMC5 Mutations in a Large Cohort of Primary Macronodular Adrenal Hyperplasia: Clinical and Functional Consequences",
+      "authors": [
+        "S Espiard",
+        "L Drougat",
+        "R Libe",
+        "G Assie",
+        "K Perlemoine",
+        "L Guignat"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "100",
+      "issue": "6",
+      "page_start": "926",
+      "page_end": "935",
+      "doi": "10.1210/jc.2014-4204"
+    },
+    {
+      "id": "b96",
+      "target": "b95",
+      "title": "Macronodular adrenal hyperplasia due to mutations in an armadillo repeat containing 5 (ARMC5) gene: a clinical and genetic investigation",
+      "authors": [
+        "F Faucz",
+        "M Zilbermint",
+        "M Lodish",
+        "E Szarek",
+        "G Trivellin",
+        "N Sinaii"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2014",
+      "year": 2014,
+      "issue": "6",
+      "page_start": "1113",
+      "page_end": "1119",
+      "doi": "10.1210/jc.2013-4280"
+    },
+    {
+      "id": "b97",
+      "target": "b96",
+      "title": "ARMC5 mutations are common in familial bilateral macronodular adrenal hyperplasia",
+      "authors": [
+        "L Gagliardi",
+        "A Schreiber",
+        "C Hahn",
+        "J Feng",
+        "T Cranston",
+        "H Boon"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "99",
+      "issue": "9",
+      "page_start": "1784",
+      "page_end": "1792",
+      "doi": "10.1210/jc.2014-1265"
+    },
+    {
+      "id": "b98",
+      "target": "b97",
+      "title": "Armc5 deletion causes developmental defects and compromises T-cell immune responses",
+      "authors": [
+        "Y Hu",
+        "L Lao",
+        "J Mao",
+        "Jin Luo",
+        "H Charpentier",
+        "T"
+      ],
+      "journal": "Nat Commun",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "8",
+      "pages": "13834",
+      "doi": "10.1038/ncomms13834"
+    },
+    {
+      "id": "b99",
+      "target": "b98",
+      "title": "Mutations of beta-catenin in adrenocortical tumors: activation of the Wnt signaling pathway is a frequent event in both benign and malignant adrenocortical tumors",
+      "authors": [
+        "F Tissier",
+        "C Cavard",
+        "L Groussin",
+        "K Perlemoine",
+        "G Fumey",
+        "A Hagnere"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2005",
+      "year": 2005,
+      "issue": "17",
+      "page_start": "7622",
+      "page_end": "7627",
+      "doi": "10.1158/0008-5472.CAN-05-0593"
+    },
+    {
+      "id": "b100",
+      "target": "b99",
+      "title": "Age-dependent effects of Armc5 haploinsufficiency on adrenocortical function",
+      "authors": [
+        "A Berthon",
+        "F Faucz",
+        "S Espiard",
+        "L Drougat",
+        "J Bertherat",
+        "C Stratakis"
+      ],
+      "journal": "Hum Mol Genet",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "26",
+      "issue": "18",
+      "page_start": "3495",
+      "page_end": "3507",
+      "doi": "10.1093/hmg/ddx235"
+    },
+    {
+      "id": "b101",
+      "target": "b100",
+      "title": "ARMC5 variants in PRKAR1A-mutated patients modify cortisol levels and Cushing's syndrome",
+      "authors": [
+        "A Maria",
+        "C Tatsi",
+        "A Berthon",
+        "L Drougat",
+        "N Settas",
+        "F Hannah-Shmouni"
+      ],
+      "journal": "Endocr Relat Cancer",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "27",
+      "issue": "9",
+      "page_start": "509",
+      "page_end": "517",
+      "doi": "10.1530/ERC-20-0273"
+    },
+    {
+      "id": "b102",
+      "target": "b101",
+      "title": "Molecular and clinical evidence for an ARMC5 tumor syndrome: concurrent inactivating germline and somatic mutations are associated with both primary macronodular adrenal hyperplasia and meningioma",
+      "authors": [
+        "U Elbelt",
+        "A Trovato",
+        "M Kloth",
+        "E Gentz",
+        "R Finke",
+        "J Spranger"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "100",
+      "issue": "1",
+      "page_start": "119",
+      "page_end": "128",
+      "doi": "10.1210/jc.2014-2648"
+    },
+    {
+      "id": "b103",
+      "target": "b102",
+      "title": "Adrenal involvement in MEN1. Analysis of 715 cases from the Groupe d'etude des Tumeurs Endocrines database",
+      "authors": [
+        "B Gatta-Cherifi",
+        "O Chabre",
+        "A Murat",
+        "P Niccoli",
+        "C Cardot-Bauters",
+        "V Rohmer"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "166",
+      "issue": "2",
+      "page_start": "269",
+      "page_end": "279",
+      "doi": "10.1530/EJE-11-0679"
+    },
+    {
+      "id": "b104",
+      "target": "b103",
+      "title": "Inactivation of the APC gene is constant in adrenocortical tumors from patients with familial adenomatous polyposis but not frequent in sporadic adrenocortical cancers",
+      "authors": [
+        "S Gaujoux",
+        "S Pinson",
+        "A Gimenez-Roqueplo",
+        "L Amar",
+        "B Ragazzon",
+        "P Launay"
+      ],
+      "journal": "Clin Cancer Res",
+      "publication_date": "2010",
+      "year": 2010,
+      "issue": "21",
+      "page_start": "5133",
+      "page_end": "5141",
+      "doi": "10.1158/1078-0432.CCR-10-1497"
+    },
+    {
+      "id": "b105",
+      "target": "b104",
+      "title": "Adrenal nodular hyperplasia in hereditary leiomyomatosis and renal cell cancer",
+      "authors": [
+        "B Shuch",
+        "C Ricketts",
+        "C Vocke",
+        "V Valera",
+        "C Chen",
+        "R Gautam"
+      ],
+      "journal": "J Urol",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "189",
+      "issue": "2",
+      "page_start": "430",
+      "page_end": "435",
+      "doi": "10.1016/j.juro.2012.07.139"
+    },
+    {
+      "id": "b106",
+      "target": "b105",
+      "title": "Characteristics of Adrenal Masses in Familial Adenomatous Polyposis",
+      "authors": [
+        "J Shiroky",
+        "J Lerner-Ellis",
+        "A Govindarajan",
+        "D Urbach",
+        "K Devon"
+      ],
+      "journal": "Dis Colon Rectum",
+      "publication_date": "2018",
+      "year": 2018,
+      "issue": "6",
+      "page_start": "679",
+      "page_end": "685",
+      "doi": "10.1097/DCR.0000000000001008"
+    },
+    {
+      "id": "b107",
+      "target": "b106",
+      "title": "Positional cloning of the gene for multiple endocrine neoplasia-type 1",
+      "authors": [
+        "S Chandrasekharappa",
+        "S Guru",
+        "P Manickam",
+        "S Olufemi",
+        "F Collins",
+        "M Emmert-Buck"
+      ],
+      "journal": "Sci (N Y NY)",
+      "volume": "1997",
+      "issue": "5311",
+      "page_start": "404",
+      "page_end": "407",
+      "doi": "10.1126/science.276.5311.404"
+    },
+    {
+      "id": "b108",
+      "target": "b107",
+      "title": "Identification of the multiple endocrine neoplasia type 1 (MEN1) gene",
+      "authors": [
+        "I Lemmens",
+        "Wjm Vandeven",
+        "K Kas",
+        "C Zhang",
+        "Giraud Wautot",
+        "V"
+      ],
+      "journal": "Hum Mol Genet",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "6",
+      "issue": "7",
+      "page_start": "1177",
+      "page_end": "1183",
+      "doi": "10.1093/hmg/6.7.1177"
+    },
+    {
+      "id": "b109",
+      "target": "b108",
+      "title": "Multiple endocrine neoplaslia type 1 (MEN 1): Analysis of 1336 mutations reported in the first decade following identification of the gene",
+      "authors": [
+        "M Lemos",
+        "R Thakker"
+      ],
+      "journal": "Hum Mutat",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "29",
+      "issue": "1",
+      "page_start": "22",
+      "page_end": "32",
+      "doi": "10.1002/humu.20605"
+    },
+    {
+      "id": "b110",
+      "target": "b109",
+      "title": "Menin: a scaffold protein that controls gene expression and cell signaling",
+      "authors": [
+        "S Matkar",
+        "A Thiel",
+        "X Hua"
+      ],
+      "journal": "Trends Biochem Sci",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "38",
+      "issue": "8",
+      "page_start": "394",
+      "page_end": "402",
+      "doi": "10.1016/j.tibs.2013.05.005"
+    },
+    {
+      "id": "b111",
+      "target": "b110",
+      "title": "Multiple Endocrine Neoplasia Type 1 (MEN1): An Update and the Significance of Early Genetic and Clinical Diagnosis",
+      "authors": [
+        "Cdc Kamilaris",
+        "C Stratakis"
+      ],
+      "journal": "Front Endocrinol",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "10",
+      "pages": "339",
+      "doi": "10.3389/fendo.2019.00339"
+    },
+    {
+      "id": "b112",
+      "target": "b111",
+      "title": "Localization of a gene (MCUL1) for multiple cutaneous leiomyomata and uterine fibroids to chromosome 1q42.3-q43",
+      "authors": [
+        "N Alam",
+        "S Bevan",
+        "M Churchman",
+        "E Barclay",
+        "K Barker",
+        "E Jaeger"
+      ],
+      "journal": "Am J Hum Genet",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "68",
+      "issue": "5",
+      "page_start": "1264",
+      "page_end": "1269",
+      "doi": "10.1086/320124"
+    },
+    {
+      "id": "b113",
+      "target": "b112",
+      "title": "Evidence of increased microvessel density and activation of the hypoxia pathway in tumours from the hereditary leiomyomatosis and renal cell cancer syndrome",
+      "authors": [
+        "P Pollard",
+        "N Wortham",
+        "E Barclay",
+        "A Alam",
+        "G Elia",
+        "S Manek"
+      ],
+      "journal": "J Pathol",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "205",
+      "issue": "1",
+      "page_start": "41",
+      "page_end": "49",
+      "doi": "10.1002/path.1686"
+    },
+    {
+      "id": "b114",
+      "target": "b113",
+      "title": "Mechanisms of disease: hereditary leiomyomatosis and renal cell cancer-a distinct form of hereditary kidney cancer",
+      "authors": [
+        "S Sudarshan",
+        "P Pinto",
+        "L Neckers",
+        "W Linehan"
+      ],
+      "journal": "Nat Clin Pract Urol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "4",
+      "issue": "2",
+      "page_start": "104",
+      "page_end": "110",
+      "doi": "10.1038/ncpuro0711"
+    },
+    {
+      "id": "b115",
+      "target": "b114",
+      "title": "Hereditary leiomyomatosis associated with bilateral, massive, macronodular adrenocortical disease and atypical cushing syndrome: a clinical and molecular genetic investigation",
+      "authors": [
+        "L Matyakhina",
+        "R Freedman",
+        "I Bourdeau",
+        "M Wei",
+        "S Stergiopoulos",
+        "A Chidakel"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "90",
+      "issue": "6",
+      "page_start": "3773",
+      "page_end": "3779",
+      "doi": "10.1210/jc.2004-2377"
+    },
+    {
+      "id": "b116",
+      "target": "b115",
+      "title": "Germline mutations in FH confer predisposition to malignant pheochromocytomas and paragangliomas",
+      "authors": [
+        "L Castro-Vega",
+        "A Buffet",
+        "De Cubas",
+        "A Cascon",
+        "A Menara",
+        "M Khalifa",
+        "E"
+      ],
+      "journal": "Hum Mol Genet",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "23",
+      "issue": "9",
+      "page_start": "2440",
+      "page_end": "2446",
+      "doi": "10.1093/hmg/ddt639"
+    },
+    {
+      "id": "b117",
+      "target": "b116",
+      "title": "Germline FH mutations presenting with pheochromocytoma",
+      "authors": [
+        "G Clark",
+        "M Sciacovelli",
+        "E Gaude",
+        "D Walsh",
+        "G Kirby",
+        "M Simpson"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2014",
+      "year": 2014,
+      "issue": "10",
+      "page_start": "2046",
+      "page_end": "2050",
+      "doi": "10.1210/jc.2014-1659"
+    },
+    {
+      "id": "b118",
+      "target": "b117",
+      "title": "Phosphodiesterase 11A (PDE11A) gene defects in patients with acthindependent macronodular adrenal hyperplasia (AIMAH): functional variants may contribute to genetic susceptibility of bilateral adrenal tumors",
+      "authors": [
+        "D Vezzosi",
+        "R Libe",
+        "C Baudry",
+        "M Rizk-Rabin",
+        "A Horvath",
+        "I Levy"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "97",
+      "issue": "11",
+      "page_start": "2063",
+      "page_end": "2069",
+      "doi": "10.1210/jc.2012-2275"
+    },
+    {
+      "id": "b119",
+      "target": "b118",
+      "title": "Cushing syndrome in the McCune-Albright syndrome",
+      "authors": [
+        "R Brown",
+        "M Kelly",
+        "M Collins"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "95",
+      "issue": "4",
+      "page_start": "1508",
+      "page_end": "1515",
+      "doi": "10.1210/jc.2009-2321"
+    },
+    {
+      "id": "b120",
+      "target": "b119",
+      "title": "17q22-24 chromosomal losses and alterations of protein kinase a subunit expression and activity in adrenocorticotropin-independent macronodular adrenal hyperplasia",
+      "authors": [
+        "I Bourdeau",
+        "L Matyakhina",
+        "S Stergiopoulos",
+        "F Sandrini",
+        "S Boikos",
+        "C Stratakis"
+      ],
+      "journal": "J Clin Endocrinol Metab",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "91",
+      "issue": "9",
+      "page_start": "3626",
+      "page_end": "3632",
+      "doi": "10.1210/jc.2005-2608"
+    },
+    {
+      "id": "b121",
+      "target": "b120",
+      "title": "Constitutive activation of the human ACTH receptor resulting from a synergistic interaction between two naturally occurring missense mutations in the MC2R gene",
+      "authors": [
+        "F Swords",
+        "L Noon",
+        "P King",
+        "A Clark"
+      ],
+      "journal": "Mol Cell Endocrinol",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "213",
+      "issue": "2",
+      "page_start": "149",
+      "page_end": "154",
+      "doi": "10.1016/j.mce.2003.10.052"
+    },
+    {
+      "id": "b122",
+      "target": "b121",
+      "title": "Whole exome sequencing identifies mutation of EDNRA involved in ACTH-independent macronodular adrenal hyperplasia",
+      "authors": [
+        "J Zhu",
+        "L Cui",
+        "Wang Hang",
+        "X Xu",
+        "A Yang",
+        "S"
+      ],
+      "journal": "Fam Cancer",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "12",
+      "issue": "4",
+      "page_start": "657",
+      "page_end": "667",
+      "doi": "10.1007/s10689-013-9642-y"
+    },
+    {
+      "id": "b123",
+      "target": "b122",
+      "title": "Cyclic AMP-dependent protein kinase catalytic subunit A (PRKACA): the expected, the unexpected, and what might be next",
+      "authors": "C Stratakis",
+      "journal": "J Pathol",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "244",
+      "issue": "3",
+      "page_start": "257",
+      "page_end": "259",
+      "doi": "10.1002/path.5014"
+    },
+    {
+      "id": "b124",
+      "target": "b123",
+      "title": "A genetic and molecular update on adrenocortical causes of Cushing syndrome",
+      "authors": [
+        "M Lodish",
+        "C Stratakis"
+      ],
+      "journal": "Nat Rev Endocrinol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "12",
+      "issue": "5",
+      "page_start": "255",
+      "page_end": "262",
+      "doi": "10.1038/nrendo.2016.24"
+    },
+    {
+      "id": "b125",
+      "target": "b124",
+      "title": "Alterations in Protein Kinase A Substrate Specificity as a Potential Cause of Cushing Syndrome",
+      "authors": [
+        "K Bathon",
+        "I Weigand",
+        "J Vanselow",
+        "C Ronchi",
+        "S Sbiera",
+        "A Schlosser"
+      ],
+      "journal": "Endocrinology",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "160",
+      "issue": "2",
+      "page_start": "447",
+      "page_end": "459",
+      "doi": "10.1210/en.2018-00775"
+    },
+    {
+      "id": "b126",
+      "target": "b125",
+      "title": "Activating PRKACB somatic mutation in cortisol-producing adenomas",
+      "authors": [
+        "S Espiard",
+        "M Knape",
+        "K Bathon",
+        "G Assie",
+        "M Rizk-Rabin",
+        "S Faillot"
+      ],
+      "journal": "JCI Insight",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "3",
+      "issue": "8",
+      "pages": "98296",
+      "doi": "10.1172/jci.insight.98296"
+    },
+    {
+      "id": "b127",
+      "target": "b126",
+      "title": "Detection of a recurrent DNAJB1-PRKACA chimeric transcript in fibrolamellar hepatocellular carcinoma",
+      "authors": [
+        "J Honeyman",
+        "E Simon",
+        "N Robine",
+        "R Chiaroni-Clarke",
+        "D Darcy",
+        "I Lim"
+      ],
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "343",
+      "page_start": "1010",
+      "page_end": "1014",
+      "doi": "10.1126/science.1249484"
+    },
+    {
+      "id": "b128",
+      "target": "b127",
+      "title": "Recurrent Rearrangements in PRKACA and PRKACB in Intraductal Oncocytic Papillary Neoplasms of the Pancreas and Bile Duct",
+      "authors": [
+        "A Singhi",
+        "L Wood",
+        "E Parks",
+        "M Torbenson",
+        "M Felsenstein",
+        "R Hruban"
+      ],
+      "journal": "Gastroenterology",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "158",
+      "issue": "3",
+      "pages": "572",
+      "doi": "10.1053/j.gastro.2019.10.028"
+    },
+    {
+      "id": "b129",
+      "target": "b128",
+      "title": "Microinsertions in PRKACA cause activation of the protein kinase A pathway in cardiac myxoma",
+      "authors": [
+        "I Tseng",
+        "W Huang",
+        "Y Jhuang",
+        "Y Chang",
+        "H Hsu",
+        "Y Jeng"
+      ],
+      "journal": "J Pathol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "242",
+      "issue": "2",
+      "page_start": "134",
+      "page_end": "139",
+      "doi": "10.1002/path.4899"
+    },
+    {
+      "id": "b130",
+      "target": "b129",
+      "title": "Abnormalities of cAMP signaling are present in adrenocortical lesions associated with ACTH-independent Cushing syndrome despite the absence of mutations in known genes",
+      "authors": [
+        "E Bimpaki",
+        "M Nesterova",
+        "C Stratakis"
+      ],
+      "journal": "Eur J Endocrinol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "161",
+      "issue": "1",
+      "page_start": "153",
+      "page_end": "161",
+      "doi": "10.1530/EJE-09-0027"
+    }
+  ]
+}

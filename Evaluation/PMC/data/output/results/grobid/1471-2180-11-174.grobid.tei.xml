@@ -1,0 +1,1712 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Factors influencing lysis time stochasticity in bacteriophage λ</title>
+				<funder>
+					<orgName type="full">Professional Staff Congress of the City University of New York</orgName>
+				</funder>
+				<funder ref="#_reaEGZ7">
+					<orgName type="full">National Institutes of Health</orgName>
+				</funder>
+				<funder ref="#_6NHHZBa">
+					<orgName type="full">National Science Foundation (Division of Environmental Biology</orgName>
+				</funder>
+				<funder ref="#_dqT9gMW">
+					<orgName type="full">Division of Molecular and Cellular Biosciences</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2011-08-02">2 August 2011</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">John</forename><forename type="middle">J</forename><surname>Dennehy</surname></persName>
+							<email>john.dennehy@qc.cuny.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biological Sciences</orgName>
+								<orgName type="institution">University at Albany</orgName>
+								<address>
+									<addrLine>1400 Washington Avenue</addrLine>
+									<postCode>12222</postCode>
+									<settlement>Albany</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ing-Nang</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biological Sciences</orgName>
+								<orgName type="institution">University at Albany</orgName>
+								<address>
+									<addrLine>1400 Washington Avenue</addrLine>
+									<postCode>12222</postCode>
+									<settlement>Albany</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Factors influencing lysis time stochasticity in bacteriophage λ</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2011-08-02">2 August 2011</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">89127D5E80400E5CC23F1D05B70916B4</idno>
+					<note type="submission">Received: 1 December 2010 Accepted: 2 August 2011</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: Despite identical genotypes and seemingly uniform environments, stochastic gene expression and other dynamic intracellular processes can produce considerable phenotypic diversity within clonal microbes. One trait that provides a good model to explore the molecular basis of stochastic variation is the timing of host lysis by bacteriophage (phage).</p><p>Results: Individual lysis events of thermally-inducible λ lysogens were observed using a temperature-controlled perfusion chamber mounted on an inverted microscope. Both mean lysis time (MLT) and its associated standard deviation (SD) were estimated. Using the SD as a measure of lysis time stochasticity, we showed that lysogenic cells in controlled environments varied widely in lysis times, and that the level of lysis time stochasticity depended on allelic variation in the holin sequence, late promoter (p R ') activity, and host growth rate. In general, the MLT was positively correlated with the SD. Both lower p R ' activities and lower host growth rates resulted in larger SDs. Results from premature lysis, induced by adding KCN at different time points after lysogen induction, showed a negative correlation between the timing of KCN addition and lysis time stochasticity. Conclusions: Taken together with results published by others, we conclude that a large fraction of λ lysis time stochasticity is the result of random events following the expression and diffusion of the holin protein. Consequently, factors influencing the timing of reaching critical holin concentrations in the cell membrane, such as holin production rate, strongly influence the mean lysis time and the lysis time stochasticity.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Background</head><p>Some phenotypic variation arises from randomness in cellular processes despite identical environments and genotypes <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref>. Population heterogeneity, resulting from such molecular stochasticity, has been documented in many microbial organisms including bacteriophage (phage) λ <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref>, Escherichia coli <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref>, Bacillus subtilis <ref type="bibr" target="#b16">[17,</ref><ref type="bibr" target="#b17">18]</ref> and Saccharomyces cerevisiae <ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref>. This within-population variation can have far reaching life history consequences. For example, experimentally reducing noise in the expression of ComK decreased the number of competent B. subtilis cells in one study <ref type="bibr" target="#b17">[18]</ref>. In another study, mutants of S. cerevisiae showing greater heterogeneity in survival had higher rates of occasional-cell survival during high stress conditions than did wild-type cells <ref type="bibr" target="#b24">[25]</ref>.</p><p>Because of their simplicity and ease of manipulation, phages are excellent models to explore the life history consequences of molecular stochasticity. Many phages use a "holin-endolysin" system to compromise two physical barriers, the cell membrane and the peptidoglycan layer, in order to lyse an infected host cell <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>. Although there are some variations on the theme, holin usually forms a hole(s) in the inner membrane, thus either allowing soluble endolysin into the periplasmic space <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b28">29]</ref> or activating the membrane-tethered endolysin already translocated to the periplasm <ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref>. Endolysin then digests the peptidoglycan, causing host cell lysis.</p><p>The most extensively studied lysis system is that of phage l, which consists of four genes: S (encodes holin and antiholin), R (encodes endolysin), Rz, and Rz1 (encode an integral inner membrane protein and an outer membrane lipoprotein, respectively). All genes are co-transcribed from the late promoter p R ' during the late phase of the lytic cycle <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34]</ref>. Under typical laboratory conditions, only S and R are needed for host lysis, though both Rz and Rz1 are essential in the presence of high concentrations of divalent cations <ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref><ref type="bibr" target="#b34">[35]</ref>.</p><p>The lytic pathway of phage λ is commonly divided into the early, delayed early, and late phases. Transitions between stages are triggered by well-characterized molecular actions involving gene transcription and translation <ref type="bibr" target="#b35">[36]</ref>. Consequently, the timing of when individual cells enter each phase greatly influences the length of individual lysis times. A recent study by Amir et al. <ref type="bibr" target="#b9">[10]</ref> showed that 69% of the total lysis time variance is due to variation in the time interval between the onset of the p R ' promoter and the eventual lysis (see APPENDIX A). This observation suggests that a large portion of the observed lysis time stochasticity is a de novo phenomenon, confined to the production and accumulation of holin proteins in the cell membrane, rather than a direct carryover from the various upstream stochastic events.</p><p>The formation of the λ holin hole in the membrane is hypothesized to be a multi-step process that starts with the transcription of the late mRNA and the translation of the S holin protein. The resulting holin monomers are then inserted into the cell membrane, where they dimerize, then oligomerize <ref type="bibr" target="#b36">[37]</ref>, eventually leading to the formation of higher-order holin aggregates, or rafts, in the cell membrane. At a time that is specific to the holin protein sequence, the holin rafts are transformed into a membrane lesion(s) &gt; 300 nm across <ref type="bibr" target="#b37">[38]</ref>, which is large enough for the passage of a 500 KDa protein <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b28">29]</ref>. Lysis ensues after endolysin digests the peptidoglycan. Thus, by regulating endolysin's access to the peptidoglycan, holin controls the timing of lysis <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>.</p><p>To formalize the heuristic model of holin hole formation described by Wang et al. <ref type="bibr" target="#b27">[28]</ref>, Ryan and Rutenberg <ref type="bibr" target="#b38">[39]</ref> proposed a two-stage nucleation model, in which the production rate of the holin monomers and holin self-affinity contribute to the aggregation of holin rafts. Raft aggregation is opposed by thermal Brownian motion which tends to disintegrate rafts into their holin constituents. As the rafts grow and then exceed a certain critical size (the first stage of nucleation), the probability of a second stage nucleation (triggering to hole formation) increases (Figure <ref type="figure" target="#fig_0">1</ref>). According to this model, lysis time stochasticity is the inevitable outcome of each infected cell in the population following its own time course of growth in holin raft size. However, a recent study <ref type="bibr" target="#b39">[40]</ref> using C-terminus GFP-fused λ S holin protein showed that, for most of the latent period, holin proteins are distributed uniformly in a relatively mobile state in the cell membrane. At a time that coincided with the triggering time, large immobile holin rafts suddenly appeared in the membrane. The transition from uniformly distributed holin to holin rafts occurred in less than a minute. Although it is not clear whether these large rafts correspond to the membrane holes observed by cryoelectron microscopy <ref type="bibr" target="#b37">[38]</ref>, this study nevertheless casts doubt on the previously hypothesized importance of holin raft size growth as the determining factor in lysis timing <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b38">39]</ref>. Rather, it is proposed that the lysis time is determined by when a critical holin concentration is reached in the cell membrane (Figure <ref type="figure" target="#fig_0">1</ref>). According to this model, lysis time stochasticity is mainly the result of variation in  <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b38">39]</ref> hypothesized that the growth of the holin aggregates ("rafts") to a critical size that is responsible for the collapse of the proton motive force (pmf), thus resulting in hole formation. The current model <ref type="bibr" target="#b39">[40]</ref> (filled arrows) suggests that the holin proteins are mostly in a mobile state, then quite suddenly, aggregates are formed, leading to the formation of holin holes. Addition of the energy poison KCN halts further holin production and abolishes the pmf. This figure is adapted from Wang et al. <ref type="bibr" target="#b27">[28]</ref> and White et al. <ref type="bibr" target="#b39">[40]</ref>.</p><p>the timing of reaching the critical holin concentration in the membrane.</p><p>Typically, the lysis time of a phage is estimated using a one-step growth curve <ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref>. In the case of phage λ, however, the availability of thermally-inducible E. coli λ lysogens allows a more precise determination of the lysis time by following the decline of culture turbidity <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b43">44]</ref>. Direct observation of the lysis of individual λ lysogenic cells <ref type="bibr" target="#b44">[45]</ref> confirmed that the precipitous decline of culture turbidity, commonly observed among thermallyinduced λ lysogen cultures, is a reflection of the saltatory nature of individual lysis events at the microscopic level. However, it is not clear to what extent the seemingly high synchronicity of lysis is influenced by various aspects of phage biology and host growth conditions. In this study, we used a simple experimental setup to assess how lysis time stochasticity is affected by allelic variation in the S protein, late promoter p R ' activity, host growth rate, and the timing of energy poison KCN addition. Our results establish the ranges and limits of lysis time stochasticity under various conditions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Using a microscope-mounted, temperature-controlled perfusion chamber, we observed and recorded individual lysis events of thermally-induced Escherichia coli l lysogens (Figure <ref type="figure" target="#fig_1">2A</ref>). These observations revealed a considerable amount of variation in lysis time for the wildtype (WT) λ phage (Table <ref type="table" target="#tab_0">1</ref>; Figure <ref type="figure" target="#fig_1">2B</ref>). Although the mean lysis time for the WT λ phage was 65.1 min, lysis times for individual lysogenic cells ranged from 45.4 to 74.5 min. Given that phage progeny accumulate linearly at ~7.7 phage per minute beginning ~28 min after lysis induction <ref type="bibr" target="#b45">[46]</ref>, the ~30 min range of lysis times could result in a three-fold difference in burst size between phages that lyse early and those that lyse late. This result motivated further exploration of variation in lysis time among other λ strains.  <ref type="table" target="#tab_0">1</ref> and <ref type="table" target="#tab_1">2</ref>.</p><p>Dennehy and Wang BMC Microbiology 2011, 11:174</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effect of allelic variation in holin sequence</head><p>It has long been known that different holin alleles show different lysis times <ref type="bibr" target="#b36">[37,</ref><ref type="bibr" target="#b45">46,</ref><ref type="bibr" target="#b46">47]</ref>. However, it is not clear to what extent allelic differences in holin protein would affect the lysis timing of individual cells. To gain further insight, we determined the MLTs (mean lysis times) and SDs (standard deviations) of lysis time for 14 isogenic l lysogens differing in their S holin sequences (see APPENDIX B for our rationale for using SD as the measure for lysis time stochasticity). The directly observed MLTs (Table <ref type="table" target="#tab_0">1</ref>) were longer than those reported previously <ref type="bibr" target="#b45">[46]</ref>. This discrepancy was mainly due to the fact that, in previous work, lysis time was defined by the time point when the turbidity of the lysogen culture began to decline, whereas in our current measurement, it was the mean of all individual lysis times observed for a particular phage strain.</p><p>Figure <ref type="figure" target="#fig_2">3A</ref> revealed a significant positive relationship between MLT and SD (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b11">12]</ref> = 8.42, p = 0.0133). However, we did not observe a significant relationship  <ref type="table" target="#tab_1">2</ref>). (D) Effect of lysogen growth rate on MLT, SD, and CV. The fitted solid line shows the relationship between the growth rate and SD. All data are from Tables <ref type="table" target="#tab_0">1</ref> and <ref type="table" target="#tab_1">2</ref>. Symbols: open circles, MLT; close circles, SD; closed triangles, CV. a In some cases, the sample size n is the pooled number of cells observed across several days. Detailed information can be found in Table <ref type="table" target="#tab_0">S1</ref> of additional file 1.</p><p>between MLT and another commonly used measure of stochasticity, the coefficient of variation (CV, defined as SD/MLT; <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b47">48,</ref><ref type="bibr" target="#b48">49]</ref>) (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b11">12]</ref> = 1.50, p = 0.2445), indicating a proportional increase of the SD with the MLT. Figure <ref type="figure" target="#fig_2">3A</ref> also reveals a relatively scattered relationship between the MLTs and the SDs (adjusted R 2 = 0.363), with several instances in which strains with similar MLTs are accompanied by very different SDs. For example, the mean lysis times for IN56 and IN71 were 65.1 and 68.8 min, but the SDs were 3.2 and 7.7 min, respectively. Apparently the observed positive relationship is only a general trend, not an absolute. The scattering of the plot also suggests that different missense mutations in the holin sequence can influence MLT and SD somewhat independently.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effect of late promoter p R ' activity</head><p>Transcription of the late genes, including the holin gene S, from the p R ' promoter marks the beginning of the late stage of the λ lytic development <ref type="bibr" target="#b35">[36]</ref>. Since the major determinant of lysis time is thought to be when a critical holin concentration is reached in the cell membrane <ref type="bibr" target="#b39">[40]</ref>, reduced promoter activity should not only lengthen the lysis time, as shown in a previous study <ref type="bibr" target="#b49">[50]</ref>, but should also increase the lysis time stochasticity <ref type="bibr" target="#b50">[51,</ref><ref type="bibr" target="#b51">52]</ref>. As shown in Figure <ref type="figure" target="#fig_2">3B</ref>, our data showed a negative relationship between the p R ' activity, and the MLTs, SDs, and CVs. However, the increase of the p R ' activity had a diminishing influence on both the MLTs, as has been shown previously <ref type="bibr" target="#b49">[50]</ref>, and the associated SDs and CVs (see Table <ref type="table" target="#tab_1">2</ref>). Interestingly, linear regressions (Figure <ref type="figure" target="#fig_2">3C</ref>) showed a much tighter, positive relationship between the MLTs and the SDs (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b2">3]</ref> = 81.04, p = 0.0029; adjusted R 2 = 0.952; y = -15.7 + 0.3x) and a significant positive relationship between the MLTs and CVs (F [1,3] = 14.51, p = 0.0318, result not shown in the figure). That is, for the WT S gene, every 1 minute increase in the MLT corresponds to 0.3 minute increase in lysis time stochasticity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effect of Host Growth Rates</head><p>In general, cells growing at a faster rate have higher concentrations of various biosynthesis machineries <ref type="bibr" target="#b52">[53]</ref>. Since the expression of the phage holin gene is entirely dependent on the host, we hypothesized that a lower host growth rate would lead to a lower rate of holin protein synthesis, thus resulting in a longer lysis time and increased lysis time stochasticity. In the phage T4, it was shown that lysis time was negatively correlated with host growth rate <ref type="bibr" target="#b53">[54]</ref>.</p><p>We determined the MLTs and SDs for wild-type l lysogen grown in four different growth media: standard LB (lysogeny broth <ref type="bibr" target="#b54">[55]</ref>), 20% LB, Davis minimal salts medium (DM) with 20 mM glucose, and DM with 40 mM glycerol, resulting in growth rates of 1.01 ± 0.07, 0.93 ± 0.05, 0.49 ± 0.04, and 0.35 ± 0.01 h -1 (mean ± 95% confidence limits), respectively (see Table <ref type="table" target="#tab_1">2</ref>). As shown in Figure <ref type="figure" target="#fig_2">3D</ref>, lower growth rates led to increased lysis time SDs (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref> = 24.50, p = 0.0385) and CVs (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref> = 46.24, p = 0.0209). A similar negative relationship was also apparent for the MLTs. However, because of the case of the LB medium, in which the higher growth rate actually resulted in a slightly longer MLT, the observed negative relationship was not significant (F [1,2] = 6.44, p = 0.1265). Interestingly, neither the SDs (F [1,2] = 16.11, p = 0.0568) nor the CVs (F [1,2] = 6.04, p = 0.133) was significantly associated with the MLTs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effects of KCN Addition</head><p>The energy poison potassium cyanide, KCN, has long been used in phage research to trigger premature lysis <ref type="bibr" target="#b42">[43]</ref>. Typically, after KCN addition, culture turbidity declines precipitously <ref type="bibr" target="#b43">[44]</ref>, indicating that individual lysis events are relatively synchronous. The KCNinduced premature lysis is thought to be mediated through a collapsed proton motive force (PMF) resulting from a inhibition of the bacterial respiratory chain. As has been shown with λ S holin, a 40% drop in the PMF triggers lysis <ref type="bibr" target="#b44">[45]</ref>. Without a constant supply of ATP, the production of holin protein would also be terminated. If KCN is added soon after thermal induction of the lysogen culture, few holin proteins would have been made before the termination of holin production. Consequently, it should take a longer time for the holin proteins in the membrane to transition from a diffused state to aggregated rafts. Therefore, after the cessation of holin production by KCN addition, it may take a longer time, on average, before any lysis events are observed. On the other hand, if KCN is added late, a larger proportion of the thermally-induced lysogenic cells should have accumulated enough holin proteins in the cell membrane such that they could be triggered to form holin holes quickly. That is, the addition of KCN should prompt the rapid formation of holin holes, thus resulting in an almost immediate and synchronous lysis of most of the cells in the population. Based on the aforementioned scenarios, we expected that (1) the time delay between the time of KCN addition (t KCN ) and the eventual mean lysis time (t L ) (i.e., t Lt KCN ) would be negatively correlated with the timing of KCN addition, and (2) t KCN would be negatively correlated with lysis time stochasticity.</p><p>Figure <ref type="figure" target="#fig_3">4A</ref> shows a significant negative relationship between t Lt KCN and t KCN . As KCN was added later in time (i. e., closer to the normal lysis time of 65.1 min), the time delay between addition of KCN and the MLT was reduced (a quadratic fit, F [2,4] = 12.87, p = 0.0181, adjusted R 2 = 0.798). In fact, when added 55 min after induction (i.e., 10 min before the normal MLT), the time delay was only 2.6 min, almost instantaneous when compared to the 2 min sampling rate of the sipperequipped spectrophotometer method of lysis time determination <ref type="bibr" target="#b45">[46]</ref>. Interestingly, a theoretical study of lysis time stochasticity by Ryan and Rutenberg also showed a seemingly convex relationship between t Lt KCN and t KCN [ <ref type="bibr" target="#b38">[39]</ref>, their figure five].</p><p>The effects of t KCN on lysis time SDs and CVs are shown in Figure <ref type="figure" target="#fig_3">4B</ref>. Again, we witnessed the expected pattern of a significant negative relationship between t KCN and the SDs (a quadratic fit, F [2,4] = 9.91, p = 0.0123, adjusted R 2 = 0.748) and between t KCN and the CVs (a quadratic fit, F [2,4] = 16.03, p = 0.0282, adjusted R 2 = 0.834). These results showed that the later in time KCN was added, the less variation there was in individual lysis times. In fact, the lowest SD (1.45 min) and lowest CV (2.53%) were observed when KCN was added 55 min after induction. This was a significant two-fold reduction in the SD when compared normal lysis conditions (see Table <ref type="table" target="#tab_0">1</ref> for strain IN56 with the SD = 3.24 min; Student's t = 15.45, p &lt; 0.0001, using the standard deviation for the SD in Box 7.1 of <ref type="bibr" target="#b55">[56]</ref>). This observation indicated that individual triggering for hole formation during the normal progression of cell lysis was relatively asynchronous when compared to the artificial method of acute triggering by KCN addition.</p><p>Similar to the effect of growth rate, a linear regression of the SDs (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b4">5]</ref> = 0.60, p = 0.4726) or CVs (F <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b4">5]</ref> = 0.328, p = 0.5917) against the MLTs did not yield significant result. Another interesting aspect of the relationship between t KCN and the lysis time SDs is that the SDs drop precipitously when KCN is added about 35 min after induction. This observation suggests that, approximately 35 min after thermal induction, the majority of the lysogenic cells have accumulated enough holin proteins in the cell membrane to form holes immediately if triggered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The current model of holin hole formation hypothesizes that λ phage lysis timing is mainly determined by when Dennehy and Wang BMC Microbiology 2011, 11:174 a critical concentration of holin proteins is reached in the cell membrane <ref type="bibr" target="#b39">[40]</ref> (Figure <ref type="figure" target="#fig_0">1</ref>, dark arrows). According to this model, any factor that influences the holin protein production should also affect the timing of lysis. Furthermore, the realized rate of holin production in each cell should also be subjected to stochastic influences impacting the various upstream biochemical reactions, such as gene transcription and translation, that lead to holin production. As has been shown by others, the lower the average rates of the biochemical reactions, the more prominent the cell-to-cell variation is <ref type="bibr" target="#b50">[51,</ref><ref type="bibr" target="#b51">52]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Manipulation of holin production rate</head><p>In our study, we manipulated the holin production rate by manipulating the λ p R ' activity and the lysogen growth rate. We observed that, in general, treatments expected to result in higher holin production rates (e.g., high p R ' activity or high lysogen growth rate) also resulted in shorter MLTs and smaller SDs (Figure <ref type="figure" target="#fig_2">3B</ref> and <ref type="figure" target="#fig_2">3D</ref>). Furthermore, it was surprising that the combined MLTs and SDs, despite being from two different experimental treatments, namely p R ' activity and lysogen growth rate, showed identical positive correlations, even after excluding the far-flung data point with the longest MLT and largest SD (obtained with strain SYP028, see Table <ref type="table" target="#tab_1">2</ref>) from the analysis (Figure <ref type="figure" target="#fig_2">3C</ref>). This result suggests that, irrespective of how the MLT was achieved, as long as the MLTs are the same, we should expect to observe similar SDs. For the wild-type λ S holin sequence, any factor that results in 1.0 min increase in MLT would be accompanied by a concomitant 0.3 min increase in the SD. It would be interesting to conduct a similar experiment with different holin sequences to see if the rate of SD increase is sequencespecific.</p><p>Regarding the effects of host growth rate on lysis time stochasticity, it is interesting to note the following. Amir et al. <ref type="bibr" target="#b9">[10]</ref> found that the MLTs, SDs, and CVs, following UV induction, ranged from 72 min, 9 min, and 12.5% respectively for λ lysogens alone to 99 min, 14 min, and 14.1% respectively for λ lysogens carrying pR-GFP reporter plasmid and 117 min, 19 min, and 15.8% respectively for λ lysogens carrying pR'-tR'-GFP reporter plasmid (all values are extracted from their figures six A and B). Since their λ lysogens were grown in M9 minimal salts medium plus various growth factors and 0.4% glucose at 37°C, it is similar to our Davis minimal salts medium with glucose, from which we obtained the comparable values of 70.3 min, 6.3 min, and 8.96% respectively (see Table <ref type="table" target="#tab_1">2</ref>). It is not clear whether the difference between these two SDs is the result of different methods used for lysogen induction (thermal vs. UV induction) or different growth media, but the MLTs are virtually identical. Their result also indirectly confirmed our current result that host physiology (which is presumably somewhat perturbed in their lysogen strains carrying the medium-copy reporter plasmids) would affect the overall MLTs and SDs of lysis time.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Manipulation of holin protein sequence</head><p>Barring potential post-translational modifications due to differences in holin protein sequence (e.g., differential rate in proteolysis), isogenic λ strains expressing different holin sequences would have a similar average rate of holin accumulation in the membrane and consequently the same distribution of holin proteins among the cells across different lysogen populations. That is, at any given moment, we would expect a certain proportion of cells to accumulate a certain number of holin molecules in the membrane, irrespective of the holin sequences. The observed differences in MLTs, as the result of differences in holin sequence, can be seen as a reflection of different set-points for critical concentrations in an increasingly crowded cell membrane <ref type="bibr" target="#b39">[40]</ref>. Presumably, a sequence with a lower set-point would not only result in a shorter MLT, but also a smaller SD as well. However, the existence of similar MLTs, but very different SDs, suggests that missense mutations in the holin sequence not only affect the set-point for spontaneous triggering, but also impact the robustness of the setpoint. For example, some mutations may be relatively insensitive to the critical holin concentration, thus resulting in proportionally more cells that are triggered earlier and later than expected, hence greater lysis time stochasticity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effect of energy poison KCN</head><p>It is well known that addition of the energy poison, KCN, to induced lysogen cultures will accelerate the onset of lysis <ref type="bibr" target="#b43">[44]</ref>. Our results also confirmed this observation (see Table <ref type="table" target="#tab_1">2</ref>). However, it is not clear how this accelerated lysis would affect the lysis time stochasticity. From anecdotal observations, the addition of KCN seems to synchronize lysis, thus resulting in a precipitous decline of lysogen culture turbidity. Our study showed that the timing of KCN addition was inversely related to lysis time stochasticity (see Figure <ref type="figure" target="#fig_3">4B</ref>). In fact, the smallest SD (1.45 min) was achieved by adding KCN at 55 min after thermal induction (see Table <ref type="table" target="#tab_1">2</ref>), a time where normally only about 1% of the cells have lysed. The almost synchronous lysis when KCN was added 55 min post thermal induction suggests that most cells would have already accumulated enough holin proteins in the cell membrane to form a hole.</p><p>Besides collapsing the PMF, the addition of KCN should also halt the production of holin protein, thus "fixes" the amount of holin proteins on the cell membrane at the time of addition. The progressive decline in lysis time stochasticity as KCN was added later in time (see Figure <ref type="figure" target="#fig_3">4B</ref>) strongly suggests that a larger supply of holin protein is a key factor in ensuring synchronous lysis. As more holin proteins are inserted into the cell membrane, the kinetics of raft formation gradually shifts from stochastic to deterministic and synchronous. In fact, there was a nearly five-fold decrease in lysis time stochasticity when the PMF was collapsed at 55 min after lysogen induction when compared to collapse at 25 min (see Table <ref type="table" target="#tab_1">2</ref>). It is also noted that the properties of the normally triggered and the prematurely triggered holin holes are quite distinct, with the prematurely triggered holes being much smaller than the normally triggered holes <ref type="bibr" target="#b27">[28]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evolutionary implication of lysis time stochasticity</head><p>Both theoretical and experimental studies have demonstrated the importance of lysis timing on phage fitness <ref type="bibr" target="#b45">[46,</ref><ref type="bibr" target="#b56">[57]</ref><ref type="bibr" target="#b57">[58]</ref><ref type="bibr" target="#b58">[59]</ref><ref type="bibr" target="#b59">[60]</ref><ref type="bibr" target="#b60">[61]</ref>. However, it is not clear if lysis time stochasticity would have any impact on phage fitness. All else being equal, genotypes with reduced variances in offspring number would, in the long run, have higher fitness than genotypes that have the same mean offspring number, but larger variances <ref type="bibr" target="#b61">[62,</ref><ref type="bibr" target="#b62">63]</ref>. Overall, this suggests that natural selection would tend to minimize stochasticity in phenotypes that are closely linked to Darwinian fitness. If the phage burst size is positively linked with the lysis time, as has been shown previously <ref type="bibr" target="#b45">[46]</ref>, then selection for reduced burst size stochasticity should lead to reduced lysis time stochasticity as well. Presumably, this hypothesis can be tested by competing two isogenic phage strains that have the same MLTs but very different lysis time SDs. Interestingly, inspection of Table <ref type="table" target="#tab_0">1</ref> revealed that mutations introduced into WT λ holin sequence usually result in increased stochasticity, except in one case. It is not clear if this observation implies that the WT holin sequences have already been selected for reduced stochasticity in the wild as well. Experiments with more phage holins should provide some hints in this respect.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Even in a seemingly uniform environment, the lysis time can vary greatly among individual λ lysogenic cells (lysis time stochasticity). The extent of stochasticity, as quantified by the standard deviation, depends on the quality (due to isogenic λ lysogens expressing different S protein alleles) and quantity (manipulated by having different p R ' activities and lysogen growth rates) of the holin protein, the major determinant of lysis timing in largegenome phages. There is a general positive trend between the mean lysis time and the degree of stochasticity. However, this positive relationship is much tighter when difference in mean lysis time is due to holin quantity rather than quality. The pattern of lysis time stochasticity obtained by addition of KCN at various time points after lysogen induction showed a negative relationship between the timing of KCN addition and the level of lysis time stochasticity. degree of stochasticity <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b47">48,</ref><ref type="bibr" target="#b48">49]</ref>. Since CV is a composite statistic (defined as standard deviation/mean), it is sometimes difficult to discern whether an increase in the observed stochasticity (as quantified by CV) is due to decrease in mean or increase in SD. In some cases, a different metric, such as phenotypic noise strength (defined as variance/mean) <ref type="bibr" target="#b16">[17,</ref><ref type="bibr" target="#b19">20]</ref>, or a slight variant of it (defined as variance/squared mean) <ref type="bibr" target="#b18">[19]</ref>, has been used as well. Many times, it is not clear why a particular metric is used, except in the instance where the phenotypic noise strength is used to test against an a priori expectation of a Poisson distribution, for which variance/mean = 1.</p><p>It is understandable why the CV, or a variant, is used in certain situations. For example, if the means are drastically different from each other or a comparison is made between measurements using different units [ <ref type="bibr" target="#b55">[56]</ref>, pp. <ref type="bibr">57-59.</ref>]. In our study, however, the means were not very different and the same measuring unit (i.e., min) was used. Therefore, we presented our means and SDs separately and then jointly as CVs. Except in one instance where presenting stochasticity as SD or CV makes a difference (i.e., effect of genotype on SD or CV vs. MLT), all the other results showed that SD and CV followed the same trend. Since CV can be derived from SD and mean, no information is lost by presenting them separately. Furthermore, when the stochasticity (or noise distribution) is not apparent, it may be advisable to present results as and SDs (and if necessary, higher moments like skewness and kurtosis) separately, so that the impact of various experimental treatments on the noise distribution can be fully appreciated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Bacterial strains</head><p>All bacteria and phage strains used in this study are listed in Table <ref type="table" target="#tab_2">3</ref>. The copy number of λ genome was checked by PCR following the method of Powell et al. <ref type="bibr" target="#b63">[64]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental instrumentation</head><p>E. coli cells lysogenic for λ phage were induced and observed to lyse in a temperature-controlled perfusion chamber. The experimental apparatus consisted of a 250 mL side-arm (on bottom) medium bottle clamped to an elevated support with tubing leading to an inline heater (SH-27B, Warner Instruments, New Haven, CT) that was controlled by a dual channel heater controller (TC-344B, Warner Instruments, New Haven, CT). The growth medium, flowing at a rate of ~1 mL/min (driven by gravity) and heated by the inline heater to the desired temperature, was introduced to a 358 μL perfusion chamber (RC-21B, Warner Instruments, New Haven, CT) mounted on a heating platform (PM2, Warner Instruments, New Haven, CT) that was controlled by the same dual channel heater controller to maintain the desired temperature. The internal temperature of the perfusion chamber was independently monitored by a thermistor. Waste flowed out of the perfusion chamber, pooled in a reservoir, and was siphoned into a 2 L bottle by a vacuum source. Both the perfusion chamber and the heating platform were placed on the stage of an inverted microscope (TS100, Nikon) for observation at 400× magnification. One of the microscope's ocular lenses was replaced with a 10X MiniVID™ microscope camera (LW Scientific, Norcross, GA) to record individual lysis events onto a laptop computer at the rate of 1 frame per second. All data were collected in unit of seconds, though the results were presented in minutes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample preparation and lysis time determination</head><p>Lysogens were cultured overnight in LB or minimal salts media (see below) at 30°C on a rolling drum. Stationary phase cultures were diluted 100-fold in LB or minimal salts media, then grown to A 550 ~0.2. 200 μL of exponentially growing cells were immobilized on a 22 mm square glass coverslip that has been pretreated with SYP027 MC4100 (λ cI857 p R '-M1), with p R ' mutations <ref type="bibr" target="#b49">[50]</ref> SYP028 MC4100 (λ cI857 p R '-M5), with p R ' mutations <ref type="bibr" target="#b49">[50]</ref> SYP043 MC4100 (λ cI857 p R '-M4), with p R ' mutations <ref type="bibr" target="#b49">[50]</ref> a S denotes wild-type holin gene, when expressed would produce both the S105 holin and S107 antiholin proteins. S105 signifies the mutant holin gene with its first codon altered from ATG (Met) to TTG (Leu), thus only produces the S105 holin protein.</p><p>0.01% tissue-culture tested poly-L-lysine (mol. wt. 150 K -300 K, Sigma, St. Louis, MO) at room temperature for 30 min. After assembling the perfusion chamber, the device was immediately placed on the heating platform and infused with heated medium to maintain the chamber temperature at 30°C for 30 min to stabilize the cells.</p><p>To induce lysis, the chamber temperature was raised to 42°C for 15 min, and then dropped to 37°C for the duration of the observation period (i.e., until ~95% of cells are lysed). Video recording was initiated at the time when the temperature was raised to 42°C. Under these conditions, it usually takes less than 5 min for the temperature to rise from 30°C to 42°C, a transition comparable to shifting culture flasks from a 30°C to 42°C waterbath shaker. Some experiments were performed by adding KCN to the growth medium in the sidearm feeder bottle to a final concentration of 20 mM. Videos were subsequently analyzed using Windows Media Player™ playback. The times of individual lysis events were then noted visually and recorded manually. The lysis time was defined as the time from the initiation of the first temperature shift to when the image of the cell disappeared from view. In general, it takes about a few seconds (frames) for lysing cells to fully disappear from view (Figure <ref type="figure" target="#fig_0">1A</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Determination of lysogen growth rate</head><p>Lysogen growth rate was manipulated by using different growth medium formulations: (i) full-strength LB (10 g tryptone, 5 g yeast extract, 10 g NaCl per L dH 2 O), (ii) one-fifth-strength LB (2 g tryptone, 1 g yeast extract, 10 g NaCl per L dH 2 O), (iii) 20 mM glucose in Davis minimal salts (7 g K 2 HPO 4 , 2 g KH 2 PO 4 , 1 g (NH 4 ) 2 SO 4 , 0.5 g sodium citrate•2H 2 O, and 0.2 g MgSO 4 •7H 2 O), and (iv) 40 mM glycerol in Davis minimal salts. We assessed the growth of the lysogen strain IN56 by culturing it overnight at 30°C in each growth media. The next day, 90 μL of the overnight culture was used to inoculate 25 mL growth medium and the culture was placed in a 30°C waterbath shaker at 220 rpm. Culture growth was followed with a sipper-equipped spectrophotometer at A 550 . The growth rate was calculated as the slope of the linear regression of natural-logarithm transformed A 550 values over time.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>In most cases, data collection for a given strain or treatment spanned several days. Therefore, even for the same lysogen strain or experimental treatment the means and/or variances may be significantly different among data collected from different dates. We conducted a preliminary exploration of our data set using the software package JMP version 7.0.2, as implemented in MacOS operating system. For each lysogen strain or experimental treatment, the means and standard deviations (SDs) were extracted from the data set according to the date the data were collected and were treated as replicates. Pairwise comparisons of the means (using the Tukey-Kramer HSD test) showed that, for more than half of the cases, at least one mean was significantly different from the others. Since we were mainly interested in the variation, we subsequently converted all values into their corresponding residuals (centered by their corresponding means). We also tested the homogeneity of variance from each date replicate, using O'Brien's test, Brown-Forsythe test, Levene's test, and Bartlett's test, all implemented in JMP. Not surprisingly, more than half of the cases showed that at least one replicate variance was significantly different from the others. Although we did not have an a priori expectation of lysis time distribution, we nonetheless tested to see if the lysis time in each replicate is normally distributed or not, using the Shapiro-Wilk W test. Again, in many cases, the replicates do not show a normal distribution. Despite variability in our data set, none of our conclusions were fundamentally changed. Therefore, for the presented results, the mean and standard deviation for each lysogen strain or experimental treatment were calculated based on the following criteria: (i) if the means and variances were the same among all blocks, then all the data would be pooled together to estimate the combined means and SDs, (ii) if the means were significantly different, but the variances were the same among all blocks, then the mean would be estimated by averaging the block means while the SDs would be estimated by pooled residuals, and (iii) if the means and variances were significantly different among all blocks, then the means and SDs would be estimated by averaging block means and SDs. For details of our data set, see additional file 1.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 Schematic presentation of two models of holin hole formation. Holin monomers (shaded circles) are produced in the cytoplasm, and then transported to the cell membrane (a top-down view of the cell membrane thereafter) where they dimerize. A previous model (open arrows)<ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b38">39]</ref> hypothesized that the growth of the holin aggregates ("rafts") to a critical size that is responsible for the collapse of the proton motive force (pmf), thus resulting in hole formation. The current model<ref type="bibr" target="#b39">[40]</ref> (filled arrows) suggests that the holin proteins are mostly in a mobile state, then quite suddenly, aggregates are formed, leading to the formation of holin holes. Addition of the energy poison KCN halts further holin production and abolishes the pmf. This figure is adapted from Wang et al.<ref type="bibr" target="#b27">[28]</ref> and White et al.<ref type="bibr" target="#b39">[40]</ref>.</figDesc><graphic coords="2,63.84,482.57,467.72,179.67" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2</head><label>2</label><figDesc>Figure 2 Samples of a lysis recording and frequency distributions of various experimental treatments. (A) Sample recordings from strain IN63. It takes about 5 sec for the upper left cell to disappear from view. (B) Sample frequency distributions of lysis times from strains IN56, IN67, IN68, SYP028, IN56 with KCN added at 55 min after thermal induction, and IN56 grown in glycerol minimal salts medium. The bin size was 2 min. Additional data are shown in Tables1 and 2.</figDesc><graphic coords="3,63.84,342.48,467.71,336.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3</head><label>3</label><figDesc>Figure 3 Factors influencing l lysis time stochasticity. (A) Effect of allelic variation in holin proteins on mean lysis times (MLTs) and standard deviations (SDs). (B) Effect of λ's late promoter p R ' activity [50] on MLTs, SDs and CVs (coefficients of variation). Solid curve is SD = 3.05 (72.73 + P)/P, where P was the p R ' activity. (C) Effects of p R ' activity and host growth rate on lysis time stochasticity. The regression line was obtained by fitting all data points from the late promoter activity (filled diamonds) and lysogen growth rate (open squares) treatments, except for the datum with the longest MLT and largest SD (from SYP028 in Table2). (D) Effect of lysogen growth rate on MLT, SD, and CV. The fitted solid line shows the relationship between the growth rate and SD. All data are from Tables1 and 2. Symbols: open circles, MLT; close circles, SD; closed triangles, CV.</figDesc><graphic coords="4,110.61,347.81,374.17,331.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4</head><label>4</label><figDesc>Figure 4 Effects of t KCN (timing of KCN addition). (A) On time delay t L -t KCN . The solid curve shows the quadratic fit of y = 54.52 -1.09x + 0.02(x -36.57) 2 . Error bars indicate the associated SDs. As an example, when t KCN = 45 min, the observed t L is 50.11 min, thus the time delay is t L -t KCN = 5.11 min. (B) On lysis time SD (closed circles) and CV (closed triangles). Solid curve shows the quadratic fit of SD against t KCN (y = 13.24 -0.28x + 0.01(x -36.57) 2 ).</figDesc><graphic coords="6,127.56,540.57,340.16,155.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Effects of holin allelic sequences on the stochasticity of lysis time</figDesc><table><row><cell>Strain</cell><cell>n a</cell><cell>MLT (min)</cell><cell>SD (min)</cell></row><row><cell>IN61</cell><cell>274</cell><cell>45.7</cell><cell>2.92</cell></row><row><cell>IN56 (WT)</cell><cell>230</cell><cell>65.1</cell><cell>3.24</cell></row><row><cell>IN160</cell><cell>47</cell><cell>29.5</cell><cell>3.28</cell></row><row><cell>IN62</cell><cell>136</cell><cell>54.3</cell><cell>3.42</cell></row><row><cell>IN70</cell><cell>52</cell><cell>54.5</cell><cell>3.86</cell></row><row><cell>IN57</cell><cell>53</cell><cell>47.0</cell><cell>4.25</cell></row><row><cell>IN69</cell><cell>119</cell><cell>45.0</cell><cell>4.38</cell></row><row><cell>IN63</cell><cell>209</cell><cell>41.2</cell><cell>4.55</cell></row><row><cell>IN64</cell><cell>63</cell><cell>48.4</cell><cell>4.60</cell></row><row><cell>IN68</cell><cell>153</cell><cell>54.1</cell><cell>5.14</cell></row><row><cell>IN66</cell><cell>189</cell><cell>82.2</cell><cell>5.87</cell></row><row><cell>IN67</cell><cell>212</cell><cell>57.6</cell><cell>6.71</cell></row><row><cell>IN65</cell><cell>33</cell><cell>83.8</cell><cell>6.95</cell></row><row><cell>IN71</cell><cell>49</cell><cell>68.8</cell><cell>7.67</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Effect of late promoter activity, lysogen growth rate and KCN addition on the stochasticity of lysis time.</figDesc><table><row><cell>Treatment</cell><cell>n c</cell><cell>MLT (min)</cell><cell>SD (min)</cell></row><row><cell>p R ' activity</cell><cell></cell><cell></cell><cell></cell></row><row><cell>IN56 (1) a</cell><cell>230</cell><cell>65.1</cell><cell>3.24</cell></row><row><cell>SYP026 (2) a</cell><cell>128</cell><cell>61.9</cell><cell>3.20</cell></row><row><cell>SYP027 (3) a</cell><cell>45</cell><cell>62.1</cell><cell>2.91</cell></row><row><cell>SYP043 (4) a</cell><cell>43</cell><cell>74.3</cell><cell>9.22</cell></row><row><cell>SYP028 (5) a</cell><cell>70</cell><cell>110.6</cell><cell>17.83</cell></row><row><cell>Growth rate</cell><cell></cell><cell></cell><cell></cell></row><row><cell>100% LB b</cell><cell>230</cell><cell>65.1</cell><cell>3.24</cell></row><row><cell>20% LB</cell><cell>233</cell><cell>59.5</cell><cell>3.86</cell></row><row><cell>DM+Glc b</cell><cell>125</cell><cell>70.3</cell><cell>6.30</cell></row><row><cell>DM+Gly b</cell><cell>78</cell><cell>83.8</cell><cell>9.16</cell></row><row><cell>KCN addition</cell><cell></cell><cell></cell><cell></cell></row><row><cell>at 25 min</cell><cell>72</cell><cell>52.1</cell><cell>7.12</cell></row><row><cell>at 30 min</cell><cell>67</cell><cell>56.6</cell><cell>6.85</cell></row><row><cell>at 32 min</cell><cell>61</cell><cell>54.0</cell><cell>4.74</cell></row><row><cell>at 34 min</cell><cell>46</cell><cell>55.7</cell><cell>4.33</cell></row><row><cell>at 35 min</cell><cell>161</cell><cell>45.4</cell><cell>1.86</cell></row><row><cell>at 45 min</cell><cell>151</cell><cell>50.1</cell><cell>1.83</cell></row><row><cell>at 55 min</cell><cell>158</cell><cell>57.6</cell><cell>1.45</cell></row></table><note><p>a Numbers in the brackets indicate p R ' activity ranking with 1 being the highest and 5 being the lowest<ref type="bibr" target="#b49">[50]</ref></p><p>; IN56 data is from Table2</p><p>. b 100%LB data is from Table2</p><p>, strain IN56; DM, Davis minimal salts medium; Glc, glucose; Gly, glycerol. C In some cases, the sample size n is the pooled number of cells observed across several days. Detailed information can be found in TableS2</p><p>of the addition file 1.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Bacterial strains used in this study</figDesc><table><row><cell cols="2">Strain Relevant Genotype a</cell><cell>Source</cell></row><row><cell>IN56</cell><cell>MC4100 (λ cI857 S)</cell><cell>[46]</cell></row><row><cell>IN57</cell><cell>MC4100 (λ cI857 S C51S )</cell><cell>unpublished</cell></row><row><cell></cell><cell></cell><cell>strain</cell></row><row><cell>IN61</cell><cell>MC4100 (λ cI857 S105 C51S )</cell><cell>[46]</cell></row><row><cell>IN62</cell><cell>MC4100 (λ cI857 S105)</cell><cell>[46]</cell></row><row><cell>IN63</cell><cell>MC4100 (λ cI857 S105 C51S/S76C )</cell><cell>[46]</cell></row><row><cell>IN64</cell><cell>MC4100 (λ cI857 S C51S/F94C )</cell><cell>[46]</cell></row><row><cell>IN65</cell><cell>MC4100 (λ cI857 S105 C51S/F94C )</cell><cell>unpublished</cell></row><row><cell></cell><cell></cell><cell>strain</cell></row><row><cell>IN66</cell><cell>MC4100 (λ cI857 S S68C )</cell><cell>[46]</cell></row><row><cell>IN67</cell><cell>MC4100 (λ cI857 S105 C51S/I13C )</cell><cell>[46]</cell></row><row><cell>IN68</cell><cell>MC4100 (λ cI857 S105 C51S/L14C )</cell><cell>[46]</cell></row><row><cell>IN69</cell><cell>MC4100 (λ cI857 S C51S/L14C )</cell><cell>[46]</cell></row><row><cell>IN70</cell><cell>MC4100 (λ cI857 S C51S/F78C )</cell><cell>unpublished</cell></row><row><cell></cell><cell></cell><cell>strain</cell></row><row><cell>IN71</cell><cell>MC4100 (λ cI857 S105 C51S/F78C )</cell><cell>unpublished</cell></row><row><cell></cell><cell></cell><cell>strain</cell></row><row><cell cols="2">IN160 MC4100 (λ cI857 S A52G Cam)</cell><cell>unpublished</cell></row><row><cell></cell><cell></cell><cell>strain</cell></row><row><cell cols="2">SYP026 MC4100 (λ cI857 p R '-M2), with p R '</cell><cell>[50]</cell></row><row><cell></cell><cell>mutations</cell><cell></cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Dennehy and Wang BMC Microbiology 2011, 11:174</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>The authors are grateful for insightful comments from <rs type="person">Tom Caraco</rs>, <rs type="person">Andrew Rutenberg</rs>, <rs type="person">Gillian Ryan</rs>, <rs type="person">Samuel Sheppard</rs> and several anonymous reviewers. The authors would also like to thank <rs type="person">Yongping Shao</rs> for the initial setup of the experimental apparatus and <rs type="person">Kuangnan Xiong</rs> for technical assistance. This work was supported by grant <rs type="grantNumber">GM072815</rs> from the <rs type="funder">National Institutes of Health</rs> to INW. During manuscript preparation, JJD was supported by grants from the <rs type="funder">Professional Staff Congress of the City University of New York</rs> and the <rs type="funder">National Science Foundation (Division of Environmental Biology</rs> Award #<rs type="grantNumber">0804039</rs> and <rs type="funder">Division of Molecular and Cellular Biosciences</rs> Award #<rs type="grantNumber">0918199</rs>).</p><p>Dennehy and Wang BMC Microbiology 2011, 11:174</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_reaEGZ7">
+					<idno type="grant-number">GM072815</idno>
+				</org>
+				<org type="funding" xml:id="_6NHHZBa">
+					<idno type="grant-number">0804039</idno>
+				</org>
+				<org type="funding" xml:id="_dqT9gMW">
+					<idno type="grant-number">0918199</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A</head><p>This section provides the rationale for partitioning lysis time variance found in the study by Amir et al. <ref type="bibr" target="#b9">[10]</ref>.</p><p>For each UV-induced λ lysogenic cell, the lysis time T can be divided into three time intervals: (1) t 1 , the time interval between lysogen induction and the onset of p R promoter, (2) t 2 , the time interval between the onset of the p R promoter and the onset of the p R ' promoter, and (3) t 3 , the time interval between the onset of the p R ' promoter and the eventual lysis. The following relationships describe the above time intervals and the empirically determined time intervals by Amir et al. <ref type="bibr" target="#b9">[10]</ref>: t 1 = t pR , t 1 + t 2 = t pR'-tR' , t 1 + t 2 + t 3 = t lysis , and t 3 = Δt = t ly- sist pR'-tR' .</p><p>For, T = t 1 + t 2 + t 3 , the variance for the lysis time can be expressed as VAR(T) = VAR(t 1 ) + VAR(t 2 ) + VAR(t 3 ) + 2COV (t 1 , t 2 ) + 2COV (t 2 , t 3 ) + 2COV (t 1 , t 3 ). While the authors did not provide all possible combinations of covariance, it is empirically determined that COV(t 1 + t 2 , t 3 ) = 0, as shown in their figure seven E (i. e., no correlation between t pR'-tR' and Δt). That is, COV (t 1 + t 2 , t 3 ) = COV(t 1 , t 3 ) + COV(t 2 , t 3 ) = 0. Although not empirically demonstrated, it seems unlikely that the timing of turning on either the p R or p R ' promoter would have a positive or negative effect on the assembly of lysis apparatus such that their effects would cancel each other out, resulting in the observed COV(t 1 , t 3 ) + COV(t 2 , t 3 ) = 0. Most likely, time intervals are mutually independent, i.e., COV(t 1 , t 3 ) = COV(t 2 , t 3 ) = 0.</p><p>The standard deviations ("absolute noise" in their terminology) for t pR'-tR' and t lysis can be extracted from their figure six A using data determined from cells carrying the pR'-tR'-GFP plasmid. The estimated SDs for t pR'-tR' and t lysis are ~10 min and ~18 min, respectively; therefore, VAR(t pR'-tR' ) = ~100 and VAR(t lysis ) = ~324. The SD for t pR can be estimated by extrapolating the line connecting between lysis and p R ' onset to the 20 min mean time at the x-axis (based on the result from cells carrying the pR-GFP plasmid in their figure <ref type="figure">six A</ref>). The corresponding SD for t pR is ~7 min, thus VAR(t pR ) = ~49. Taken together, VAR(t 1 ) = 49, VAR(t 2 ) = 51 (= VAR(t 1 + t 2 ) -VAR(t 1 ) = 100 -49 ), and VAR(t 3 ) = 224 (= VAR(t 1 + t 2 + t 3 ) -VAR(t 1 + t 2 ) = 324 -100). That is, VAR(t 1 ), VAR(t 2 ), and VAR(t 3 ) contributed to 15%, 16%, and 69% of total lysis time variance, respectively.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix B</head><p>Studies of molecular stochasticity typically use the coefficient of variation (CV) as the measurement for the</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional material</head><p>Additional file 1: Sample sizes and standard deviations. More detailed data sets for both Table <ref type="table">1</ref> and <ref type="table">Table 2.</ref> Author details 1 Department of Biological Sciences, University at Albany, 1400 Washington Avenue, Albany, NY 12222, USA. 2 Biology Department, Queens College, and the Graduate Center of the City University of New York, Flushing, NY 11367, USA.</p><p>Authors' contributions JJD was responsible for conducting all the relevant experiments, data analyses, and the preparation of the manuscript. INW was responsible for the supervision, data analyses, and preparation of the manuscript. Both authors read and approved the final manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare that they have no competing interests.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Microbial cell individuality and the underlying sources of heterogeneity</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Avery</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="577" to="587" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Dynamics of single-cell gene expression</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Longo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hasty</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Syst Biol</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">64</biblScope>
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Stochasticity and cell fate</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Losick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Desplan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">320</biblScope>
+			<biblScope unit="page" from="65" to="68" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Arkin AP: Control, exploitation and tolerance of intracellular noise</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Wolf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">420</biblScope>
+			<biblScope unit="page" from="231" to="237" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Noise in gene expression: origins, consequences, and control</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Raser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Shea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">309</biblScope>
+			<biblScope unit="page" from="2010" to="2013" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Individuality in bacteria</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Davidson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Surette</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Genet</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="253" to="268" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">A chance at survival: gene expression noise and phenotypic diversification strategies</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fraser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kaern</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="1333" to="1340" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">It&apos;s a noisy business! Genetic regulation at the nanomolar scale</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Mcadams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Genet</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="65" to="69" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Kuipers OP: Bistability, epigenetics, and bethedging in bacteria</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Veening</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Smits</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="193" to="210" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Noise in timing and precision of gene activities in a genetic cascade</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Amir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Kobiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rokney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Oppenheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stavans</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Syst Biol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">71</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Stochastic kinetic analysis of developmental pathway bifurcation in phage λ-infected Escherichia coli cells</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Mcadams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetics</title>
+		<imprint>
+			<biblScope unit="volume">149</biblScope>
+			<biblScope unit="page" from="1633" to="1648" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Nongenetic individuality in the host-phage interaction</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pearl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gabay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kishony</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oppenheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">Q</forename><surname>Balaban</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">120</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Determination of cell fate selection during phage lambda infection</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>St-Pierre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Endy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="20705" to="20710" />
+			<date type="published" when="2008">2008</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Stochastic protein expression in individual cells at the single molecule level</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Friedman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">S</forename><surname>Xie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">440</biblScope>
+			<biblScope unit="page" from="358" to="362" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Stochastic gene expression in a single cell</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Elowitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Levine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Siggia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Swain</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">297</biblScope>
+			<biblScope unit="page" from="1183" to="1186" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">How selection affects phenotypic fluctuation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Toyota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kaneko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yomo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Syst Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">264</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Regulation of noise in the expression of a single gene</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Ozbudak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thattai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kurtser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Grossman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Van Oudenaarden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Genet</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="69" to="73" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Noise in gene expression determines cell fate in Bacillus subtilis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Maamar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dubnau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="526" to="529" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Noise in protein expression scales with natural protein abundance</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bar-Even</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Paulsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Maheshri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carmi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Shea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pilpel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Barkai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Genet</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="636" to="643" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Noise in eukaryotic gene expression</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Blake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Cantor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Collins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">422</biblScope>
+			<biblScope unit="page" from="633" to="637" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Noise minimization in eukaryotic gene expression</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Fraser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hirsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Giaever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kumm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Eisen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">137</biblScope>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">A: Stochastic switching as a survival strategy in fluctuating environments</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Acar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Mettetal</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van Oudenaarden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Genet</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="471" to="475" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Cell-to-cell stochastic variation in gene expression is a complex genetic trait</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ansel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bottin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rodriguez-Beltran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Damon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nagarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fehrmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Francois</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yvert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genet</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">1000049</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Phenotypic consequences of promoter-mediated transcriptional noise</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Blake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Balazsi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Kohanski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Isaacs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Cantor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Walt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Collins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="853" to="865" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Phenotypic heterogeneity can enhance rare-cell survival in &apos;stress-sensitive&apos; yeast populations</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Bishop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rab</forename><forename type="middle">Fa</forename><surname>Sumner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Avery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="507" to="520" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">HOLINS: The Protein Clocks of Bacteriophage Infections</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="799" to="825" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Phages will out: strategies of host cell lysis</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Roof</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="120" to="128" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Sizing the holin lesion with an endolysin-βgalactosidase fusion</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Deaton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">185</biblScope>
+			<biblScope unit="page" from="779" to="787" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The holin of bacteriophage lambda forms rings with large diameter</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Savva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Dewey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Deaton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Struck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holzenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="784" to="793" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The pinholin of lambdoid phage 21: control of lysis by membrane depolarization</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Struck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Dankenbring</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">189</biblScope>
+			<biblScope unit="page" from="9135" to="9139" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Disulfide isomerization after membrane release of its SAR domain activates P1 lysozyme</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arulandu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Struck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Swanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Sacchettini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">307</biblScope>
+			<biblScope unit="page" from="113" to="117" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A signal-arrest-release sequence mediates export and control of the phage P1 endolysin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Struck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Deaton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="6415" to="6420" />
+			<date type="published" when="2004">2004</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Complementation and characterization of the nested Rz and Rz1 reading frames in the genome of bacteriophage lambda</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Gen Genet</title>
+		<imprint>
+			<biblScope unit="volume">262</biblScope>
+			<biblScope unit="page" from="659" to="667" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">The final step in the phage infection cycle: the Rz and Rz1 lysis proteins link the inner and outer membranes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Berry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Summer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Struck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="page" from="341" to="351" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Transposition mutagenesis of bacteriophage lambda: a new gene affecting cell lysis</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Way</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Way</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Syvanen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Mol Biol</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="307" to="322" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Lytic mode of lambda development</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Friedman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M ;</forename><surname>Gottesman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Hendrix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">W</forename><surname>Stahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Weisberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Lambda II</title>
+		<meeting><address><addrLine>Cold Spring Harbor, New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cold Spring Harbor Laboratory</publisher>
+			<date type="published" when="1983">1983</date>
+			<biblScope unit="page" from="21" to="51" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Genetic and biochemical analysis of dimer and oligomer interactions of the lambda S holin</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gründling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Bläsi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">182</biblScope>
+			<biblScope unit="page" from="6082" to="6090" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Micronscale holes terminate the phage infection cycle</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Dewey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Savva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vitha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holzenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="2219" to="2223" />
+			<date type="published" when="2010">2010</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Clocking out: modeling phage-induced lysis of Escherichia coli</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Rutenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">189</biblScope>
+			<biblScope unit="page" from="4749" to="4755" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Holin triggering in real time</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Dewey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Savva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holzenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Pogliano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="798" to="803" />
+			<date type="published" when="2010">2010</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The growth of bacteriophage</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Ellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Delbrück</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Gen Physiol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="365" to="384" />
+			<date type="published" when="1939">1939</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">The growth of bacteriophage and lysis of the host</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Delbrück</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Gen Physiol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="643" to="660" />
+			<date type="published" when="1940">1940</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">The intracellular growth of bacteriophages. I. Liberation of intracellular bacteriophage T4 by premature lysis with another phage or with cyanide</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Doermann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Gen Physiol</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="645" to="656" />
+			<date type="published" when="1952">1952</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Bacteriophage lysis: mechanism and regulation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Microbiol Rev</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="430" to="481" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Holins kill without warning</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gründling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Manson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="9348" to="9352" />
+			<date type="published" when="2001">2001</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<author>
+			<persName><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Lysis timing and bacteriophage fitness</title>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<biblScope unit="volume">172</biblScope>
+			<biblScope unit="page" from="17" to="26" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Mutational analysis of bacteriophage lambda lysis gene S</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Raab</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Neal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Garrett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Grimaila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fusselman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<biblScope unit="page" from="1035" to="1042" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Intrinsic and extrinsic contributions to stochasticity in gene expression</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Swain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Elowitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Siggia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="12795" to="12800" />
+			<date type="published" when="2002">2002</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Stochastic mRNA synthesis in mammalian cells</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Peskin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tranchina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Vargas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tyagi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="1707" to="1719" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Effect of late promoter activity on bacteriophage λ fitness</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetics</title>
+		<imprint>
+			<biblScope unit="volume">181</biblScope>
+			<biblScope unit="page" from="1467" to="1475" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Exact stochastic simulation of coupled chemical reactions</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Gillespie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Phys Chem</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="2340" to="2361" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Stochastic mechanisms in gene expression</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Mcadams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="814" to="819" />
+			<date type="published" when="1997">1997</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Modulation of chemical composition and other parameters of the cell by growth rate</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bremer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Pp ;</forename><surname>Dennis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Ingraham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">B</forename><surname>Low</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Magasanik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schaechter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">E</forename><surname>Umbarger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Escherichia coli and Salmonella typhimurium Cellular and Molecular Biology</title>
+		<meeting><address><addrLine>Washington, D.C.</addrLine></address></meeting>
+		<imprint>
+			<publisher>American Society for Microbiology</publisher>
+			<date type="published" when="1987">1987</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="1527" to="1542" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Bacteriophage T4 development depends on the physiology of its host Escherichia coli</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hadas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Einav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fishov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zaritsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Microbiology</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="179" to="185" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Lysogeny at mid-twentieth century: P1, P2, and other experimental systems</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bertani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">186</biblScope>
+			<biblScope unit="page" from="595" to="600" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Sokal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Rohlf</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1995">1995</date>
+			<publisher>W. H. Freeman and Company</publisher>
+			<biblScope unit="volume">3</biblScope>
+			<pubPlace>New York, New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Selection for bacteriophage latent period length by bacterial density: A theoretical examination</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Abedon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Microb Ecol</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="79" to="88" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Bacteriophage latent-period evolution as a response to resource availability</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Abedon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Herschler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stopar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appl Environ Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="4233" to="4241" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Testing optimality with experimental evolution: lysis time in a bacteriophage</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Heineman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Bull</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Evolution</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="1695" to="1709" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Bacteriophage adsorption rate and optimal lysis time</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetics</title>
+		<imprint>
+			<biblScope unit="volume">180</biblScope>
+			<biblScope unit="page" from="471" to="482" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<analytic>
+		<title level="a" type="main">The evolution of phage lysis timing</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">N</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Dykhuizen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">B</forename><surname>Slobodkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Evol Ecol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="545" to="558" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Nautural selection for within-generation variance in offspring number</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Gillespie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genetics</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="601" to="606" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Natural selection for variances in offspring numbers: a new evolutionary principle</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Gillespie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am Nat</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="1010" to="1014" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Rapid confirmation of single copy lambda prophage integration by PCR</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Powell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Rivas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Court</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nakamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Turnbough</surname><genName>Jr</genName></persName>
+		</author>
+		<idno type="DOI">10.1186/1471-2180-11-174</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Cite this article as: Dennehy and Wang: Factors influencing lysis time stochasticity in bacteriophage λ</title>
+		<imprint>
+			<date type="published" when="1994">1994. 2011</date>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">174</biblScope>
+		</imprint>
+	</monogr>
+	<note>BMC Microbiology</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

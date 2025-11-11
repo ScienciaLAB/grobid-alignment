@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Navigating the Landscape of Direct-to-Consumer Telehealth Services</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-02-17">02/17/2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Deesha</forename><forename type="middle">D</forename><surname>Desai</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Dermatology</orgName>
+								<orgName type="institution">University of Pittsburgh School of Medicine</orgName>
+								<address>
+									<settlement>Pittsburgh</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ya-Han (crystal)</forename><surname>Zhang</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ambika</forename><surname>Nohria</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Dermatology</orgName>
+								<orgName type="institution">University of Pittsburgh School of Medicine</orgName>
+								<address>
+									<settlement>Pittsburgh</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Vartan</forename><surname>Pahalyants</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Dermatology</orgName>
+								<orgName type="institution">University of Pittsburgh School of Medicine</orgName>
+								<address>
+									<settlement>Pittsburgh</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ata</forename><forename type="middle">S</forename><surname>Moshiri</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Dermatology</orgName>
+								<orgName type="institution">University of Pittsburgh School of Medicine</orgName>
+								<address>
+									<settlement>Pittsburgh</settlement>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kristen</forename><forename type="middle">I</forename><surname>Lo Sicco</surname></persName>
+						</author>
+						<title level="a" type="main">Navigating the Landscape of Direct-to-Consumer Telehealth Services</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Cureus</title>
+						<idno type="ISSN">2168-8184</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<date type="published" when="2025-02-17">02/17/2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E47A5DA14DB8EC1EAEC52CF487C43C58</idno>
+					<idno type="DOI">10.7759/cureus.79173</idno>
+					<note type="submission">Review ended 02/11/2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>alopecia</term>
+					<term>dermatology</term>
+					<term>direct-to-consumer</term>
+					<term>dtc</term>
+					<term>telehealth</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Direct-to-consumer (DTC) telehealth platforms have enhanced healthcare accessibility and convenience, particularly for Individuals in remote areas or those with mobility limitations. These platforms offer virtual medical consultations and prescription services, improving access to treatment for conditions such as hair loss, anxiety, depression, and sexual dysfunction. However, concerns regarding limited physician oversight, lack of transparency in provider qualifications, privacy risks, and potential financial and legal vulnerabilities highlight the need for stricter regulations. Addressing these issues is crucial to ensure patient protection and trust as the use of DTC telehealth services continues to grow.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Editorial</head><p>With the introduction of telehealth services, direct-to-consumer (DTC) companies have emerged as prominent healthcare platforms. These platforms offer accessibility and convenience for conditions, including hair loss, anxiety, depression, and sexual dysfunction. However, while these platforms expand healthcare access, they require closer regulation to ensure patient protection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Benefits of DTC platforms</head><p>DTC platforms enhance healthcare accessibility and convenience by virtually connecting patients with healthcare services, including prescription writing, potentially eliminating the need for traditional inperson visits. This is particularly beneficial for individuals in remote areas or those with mobility limitations, providing access to necessary medications and resources that might otherwise be difficult to obtain <ref type="bibr" target="#b0">[1]</ref>. Furthermore, these platforms may save time and money for select patients <ref type="bibr" target="#b0">[1]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Identifying the issue</head><p>A central concern with DTC services is liability within terms and conditions agreements. Frequently, patients consent to services without a thorough review, leaving them vulnerable to medical oversight as well as financial and legal risks <ref type="bibr" target="#b1">[2]</ref>. These vulnerabilities emphasize the necessity for greater transparency.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Medical concerns</head><p>Medically, a key issue lies in the lack of robust physician oversight <ref type="bibr" target="#b1">[2]</ref>. Patients often navigate side effects without the guidance of an involved healthcare professional. This unilateral responsibility for medical decision-making places a heavy burden on patients, who may lack the necessary healthcare literacy to fully comprehend treatment implications.</p><p>Additionally, the lack of transparency in provider qualifications raises concern. Patients are often unsure about the training of their healthcare provider, raising doubts regarding the care received. This lack of clarity is amplified by the differences in state laws regarding the independent practice guidelines for healthcare providers, raising questions about the medical providers' abilities to prescribe medications in the region where the patient resides.</p><p>Moreover, privacy concerns, particularly the absence of Health Insurance Portability and Accountability Act (HIPAA) coverage, expose patients to the risk of unauthorized disclosure of their private health information. The use of specific language, such as business associates, further obscures the nature of the relationship between patients and providers, exacerbating privacy anxieties.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Financial and legal ramifications</head><p>Financial complexities emerge as DTC companies may provide medication coverage without frequent consultations, risking unchecked usage <ref type="bibr" target="#b1">[2]</ref>. Legal strategies, like clauses preventing class-action lawsuits and capping patient compensation, weaken protections. Furthermore, legal language blurs the line between business and clinical practices, with terms like individuals instead of patients, undermining patientphysician trust.</p><p>Additionally, there is a concerning push for expanded capacity to prescribe and treat. Lobbying initiatives, such as HB546, advocate for prescribing Schedule VI controlled substances via telemedicine <ref type="bibr" target="#b2">[3]</ref>. These efforts raise concern for broadening potential avenues medications can be prescribed, possibly bypassing traditional safeguards and thorough clinical oversight.</p><p>The reach of companies like hims &amp; hers, as indicated by $872 million in revenue in 2023, underscores the urgency in addressing these issues <ref type="bibr" target="#b3">[4]</ref>. Similarly, Ro's revenue reached $300 million in 2023, indicating rapid DTC platform expansion <ref type="bibr" target="#b5">[5]</ref>. As these companies expand, it is essential to establish transparency and patient protection guidelines.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>In summary, DTC telehealth platforms enhance healthcare accessibility and convenience, especially for individuals in remote areas or those with mobility limitations. However, these benefits come with notable risks, including concerns regarding physician oversight, transparency in provider qualifications, and patient privacy. Financial and legal vulnerabilities also emerge from complex terms and conditions, potentially compromising patient protection and trust.</p><p>Given the rapid expansion of DTC platforms, it is crucial to establish robust regulations that ensure transparency and safeguard patient interests. Balancing accessibility with comprehensive oversight and clear communication is essential to maximize the benefits of DTC telehealth while minimizing associated risks.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>this article Desai D D, Zhang Y, Nohria A, et al. (February 17, 2025) Navigating the Landscape of Direct-to-Consumer Telehealth Services. Cureus 17(2): e79173. DOI 10.7759/cureus.79173</figDesc></figure>
+		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional Information Author Contributions</head><p>All authors have reviewed the final version to be published and agreed to be accountable for all aspects of the work. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Concept and design</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclosures</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest:</head><p>In compliance with the ICMJE uniform disclosure form, all authors declare the following: Payment/services info: All authors have declared that no financial support was received from any organization for the submitted work. Financial relationships: All authors have declared that they have no financial relationships at present or within the previous three years with any organizations that might have an interest in the submitted work. Other relationships: All authors have declared that there are no other relationships or activities that could appear to have influenced the submitted work.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Direct-to-consumer digital health</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Mathews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Mathews</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S2589-7500(20)30057-1?utm_medium=email&amp;utm_source=transaction</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Digit Health</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Direct to consumer telemedicine</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Elliott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shih</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11882-019-0837-7?utm_medium=email&amp;utm_source=transaction</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Allergy Asthma Rep</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<monogr>
+		<ptr target="https://www.vpap.org/lobbying/client/360114-hims-hers/" />
+		<title level="m">hims &amp; hers</title>
+		<imprint>
+			<date type="published" when="2024-04-15">2024. April 15. 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<monogr>
+		<title level="m" type="main">hims &amp; hers: Reports fourth quarter and full year 2023 financial results</title>
+		<ptr target="https://investors.hims.com/news/news-details/2024/Hims--Hers-Health-Inc.-Reports-Fourth-Quarter-and-Full-Year-2023-Fi..." />
+		<imprint>
+			<date type="published" when="2023-04-14">2023. April 14, 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title/>
+		<author>
+			<persName><surname>Desai</surname></persName>
+		</author>
+		<idno type="DOI">10.7759/cureus.79173</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cureus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">79173</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Ro</surname></persName>
+		</author>
+		<ptr target="https://sacra.com/c/ro/" />
+		<imprint>
+			<date type="published" when="2022-04-14">2022. April 14, 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title/>
+		<author>
+			<persName><surname>Desai</surname></persName>
+		</author>
+		<idno type="DOI">10.7759/cureus.791733of3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cureus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">79173</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

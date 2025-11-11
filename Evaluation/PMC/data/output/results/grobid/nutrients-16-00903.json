@@ -1,0 +1,3063 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Analysis of Fluid Balance and Urine Values in Elite Soccer Players: Impact of Different Environments, Playing Positions, Sexes, and Competitive Levels",
+    "authors": [
+      "Jaime Sebastiá-Rico",
+      "Jose Soriano",
+      "Jesús Sanchis-Chordà",
+      "Ángel García-Fernández",
+      "Pedro López-Mateu",
+      "Sandra De La Cruz Marcos",
+      "José Martínez-Sanz"
+    ],
+    "doi": "10.3390/nu16060903",
+    "hash": "333054E33CED339F3E7DA1620CEB4EE5",
+    "publication_date": "2024-03-21",
+    "publication_year": 2024,
+    "publisher": "MDPI AG",
+    "journal": "Nutrients",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Exercise can disrupt the fluid balance, hindering performance and athlete health. Limited data exist on fluid balance responses in varying climates, sexes, and ages. This study aimed to measure and compare fluid balance and urine values among elite soccer players during training at high and low temperatures, examining the differences between sexes, playing positions, and competitive levels within men's soccer. During the 2022-2023 competitive season, a descriptive observational study was conducted on 87 soccer players from an elite Spanish soccer team. The study found that none of the groups exceeded weight loss values of 1.5% of their body mass. Additionally, the soccer players studied experienced higher weight loss, fluid intake, and a higher sweat rate (SR) during summer training compared to winter training. During the summer, male U23-21 soccer players exhibited higher levels of weight loss, fluid intake, and a higher SR compared to female soccer players or the U19-17 male category. No significant differences were found between playing positions. In conclusion, differences in the fluid balance were observed based on the climatic conditions, competitive level, and sex.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_0ba10e47",
+      "text": "In soccer, players cover an average total distance of approximately 8-14 km during a complete match, including 90 min of play and added extra time [1][2][3][4], characterized by a highly variable pattern of actions, such as walking, jogging, running at high and low speeds, sprinting, moving backwards, kicking, jumping, and tackling. In addition, it has been calculated that the average oxygen consumption during a match is around 70% of the maximum oxygen consumption (VO 2 max), while the heart rate is approximately 85%, with it being rare to find values below 65% of the maximum values [4,5]. However, when soccer players are dehydrated, they experience a significantly higher heart rate, rate of perceived exertion, blood lactate level, and core body temperature [6].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 147,
+          "offset_end": 150
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 150,
+          "offset_end": 153
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 153,
+          "offset_end": 156
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 156,
+          "offset_end": 159
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 591,
+          "offset_end": 594
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5]",
+          "offset_start": 594,
+          "offset_end": 596
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6]",
+          "offset_start": 769,
+          "offset_end": 772
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_b3bf37fa",
+      "text": "Exercise can disrupt the fluid balance, which can hinder performance and athlete safety [7]. Both hyperhydration and dehydration are physiological states that should be avoided in athletes [8]. Several factors can increase the risk of dehydration or overhydration, including environmental conditions, such as humidity, altitude, and airflow; fluid availability, such as water stations and hydration breaks; exercise structure, such as the number of daily sessions, duration, and intensity of the exercise; and athlete factors, such as gender, acclimatization status, and body composition; as well as factors specific to the sport being played [7,9,10].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 88,
+          "offset_end": 91
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 189,
+          "offset_end": 192
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 643,
+          "offset_end": 646
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "9,",
+          "offset_start": 646,
+          "offset_end": 648
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10]",
+          "offset_start": 648,
+          "offset_end": 651
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_13707633",
+      "text": "Advance planning through an understanding of each player's individual sweat loss patterns, customized hydration plans, and education on hydration can help ensure that each player receives the appropriate amount of fluid to meet their needs [4]. It is important to note that the sensation of thirst may not always accurately reflect the body's fluid needs [11]. Additionally, the high-intensity nature of soccer, coupled with limited fluid availability during competitions, may increase the risk of dehydration for players [4,12].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 240,
+          "offset_end": 243
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11]",
+          "offset_start": 355,
+          "offset_end": 359
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 522,
+          "offset_end": 525
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12]",
+          "offset_start": 525,
+          "offset_end": 528
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_f7757e4a",
+      "text": "It is commonly accepted that during exercise lasting for about two hours or less, the amount of water lost through respiration in the lungs is trivial, and the associated changes in metabolic mass can be ignored [13,14]. Therefore, it is often assumed that for a soccer player, every 1 kg of body mass lost after physical exertion represents approximately 1 L of water loss. This makes it easy to calculate the amount of sweat lost by measuring the change in body mass after correcting for fluid intake [15,16]. Studies indicate that a 2% loss of body weight can negatively impact athletic performance [8], as well as increase the likelihood of heat-related illness [11] and injury [17]. Other methods of assessing hydration levels besides body weight change include thirst level, urine color, urine osmolality, sweat rate (SR), sweat analysis, and urine specific gravity (USG) [4,18,19]. Consequently, the athlete should try to reach the state of euhydration, which represents the optimal water balance in the human body, essential for metabolic function, thermoregulation, and general health, in order to achieve optimal athletic performance and minimize thermoregulatory and physiological stress [11,20].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13,",
+          "offset_start": 212,
+          "offset_end": 216
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "14]",
+          "offset_start": 216,
+          "offset_end": 219
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[15,",
+          "offset_start": 503,
+          "offset_end": 507
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16]",
+          "offset_start": 507,
+          "offset_end": 510
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 602,
+          "offset_end": 605
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11]",
+          "offset_start": 666,
+          "offset_end": 670
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "[17]",
+          "offset_start": 682,
+          "offset_end": 686
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 878,
+          "offset_end": 881
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "18,",
+          "offset_start": 881,
+          "offset_end": 884
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19]",
+          "offset_start": 884,
+          "offset_end": 887
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11,",
+          "offset_start": 1199,
+          "offset_end": 1203
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "20]",
+          "offset_start": 1203,
+          "offset_end": 1206
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_b000f2c8",
+      "text": "Female athletes typically have a lower SR than males because they have less muscle tissue to contribute to metabolic heat production during exercise, as well as lower absolute work rates, which could affect their water requirements compared to males [21,22]. In addition, different playing positions have varying anthropometric characteristics and physical demands during matches. Therefore, hydration needs may differ between matches and training [23][24][25][26]. Finally, it is important to consider that total daily fluid requirements may vary with age. Adolescents, due to their larger body surface area relative to their mass, may experience greater heat stress when exercising in hot environments compared to adults. This is because they absorb ambient heat more readily than adults [9,11].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21,",
+          "offset_start": 250,
+          "offset_end": 254
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "22]",
+          "offset_start": 254,
+          "offset_end": 257
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 448,
+          "offset_end": 452
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 452,
+          "offset_end": 456
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 456,
+          "offset_end": 460
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 460,
+          "offset_end": 464
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[9,",
+          "offset_start": 790,
+          "offset_end": 793
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11]",
+          "offset_start": 793,
+          "offset_end": 796
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_da475f15",
+      "text": "In summary, a soccer player's water requirements are influenced by various factors, such as gender, age, daily physical activity, and the environment in which they are playing. However, published studies evaluating parameters related to fluid status in soccer players have not compared all of these characteristics in the same study. Therefore, the aim of this study was to measure and compare the SR, fluid balance, and urine values in elite soccer players during training at high and low temperatures, looking for differences between sexes, playing positions, and competitive levels within men's soccer. Accordingly, it was initially hypothesized that:",
+      "coords": [],
+      "refs": [],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_2ba336c8",
+      "text": "During training, fluid intake will be insufficient according to the official recommendations and calculated SR.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Hypothesis (H1)."
+    },
+    {
+      "id": "p_0b9fc822",
+      "text": "The SR and fluid intake will be higher when training at higher temperatures.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Hypothesis (H2)."
+    },
+    {
+      "id": "p_00caf694",
+      "text": "For physiological reasons, there will be significant differences in the fluid balance, SR, and urine values between the sexes (female team and U23-21) and male competition levels (U23-21 and U19-17). However, there will be no significant differences between playing positions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Hypothesis (H3)."
+    },
+    {
+      "id": "p_7d0d662c",
+      "text": "This is a descriptive observational study on the fluid balance, SR, and urine values in elite soccer players of both sexes, who belong to the Valencia C.F. Academy. The sample size calculation was performed with the RStudio software (version 3.15.0, RStudio Inc., Boston, MA, USA). The significance level was set a priori at p = 0.05. The standard deviation (SD) was set according to the total sweat rate (L/h) data from previous studies on male elite Spanish soccer players (DE = 0.21) [27]. With an estimated error (d) of 0.057, the sample size needed was 62 soccer players. The study population was selected by non-probabilistic, non-injury, convenience sampling among elite soccer players of both sexes belonging to the Valencia C.F. Academy. In addition, the study design, as well as the development of the manuscript, followed the STROBE statement [28].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 487,
+          "offset_end": 491
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 854,
+          "offset_end": 858
+        }
+      ],
+      "head_section": "Study Design"
+    },
+    {
+      "id": "p_982b8b47",
+      "text": "The study included all soccer players from the Valencia Mestalla (U23-21), Juvenil A (U19-17), and Valencia CF Femenino teams. However, some players did not return to the club after the first trial, while others were unavailable due to sports-related injuries or promotion to the first team. Therefore, 19 players from the U23-21, 21 from the U19-17, and 22 from Valencia CF Femenino completed the warm environment training, while 12 from the U23-21, 6 from the U19-17, and 7 from Valencia CF Femenino completed the cold environment training. Thus, the sample was analyzed by dividing it into two subgroups: (1) the sample with repeated measurements (RM), and (2) the sample with non-repeated measurements (n-RM). All athletes have competed for at least nine years and perform five regular training sessions, along with two additional sessions per week, lasting approximately 90 to 120 min per day. They play one official soccer match per week. Women who were menstruating were excluded from the study, as this situation may affect urine samples. Table 1 shows the characteristics of the players, differentiating between players who took the test in both weather conditions and players who only participated in one measurement.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Participants"
+    },
+    {
+      "id": "p_91e9b55a",
+      "text": "The assessment was conducted during two training sessions in the month of January and August, during the competition season 2022-2023 in Paterna, Valencia (Spain). One session occurred in the winter (cool), while the other took place in the summer (warm) (Table 2). According to the coach's guidelines, the intensity of the training was considered to be high (MD-3) and was similar in both cases. The sessions were representative of those normally performed by the team on typical days of the week and times in the season. The training sessions consisted of a 20 min warm-up on both the field and in the gym, followed by intervals of running, ball exercises, and 100 min soccer matches. All training sessions took place between 10:00 a.m. and 12:30 p.m., and all players followed the same training protocol. The players wore standard training and match equipment, including shorts, Tshirts, sports bras (for women), socks, shin guards, and soccer boots. The coach conducted the training without any interference from the research team. The players were not required to undergo any dietary control as part of the research. However, they were asked to urinate and defecate prior to the pre-training measurements. The club's nutritionist insisted that the players follow the general hydration and nutrition protocol the day before the sample collection to ensure that all the players were well hydrated before the test. The athletes were instructed to drink only from their assigned flasks. They were informed to notify the researcher when their flask was empty and needed to be refilled. After the training, the liquid from the canisters was poured into a beaker. The amount of liquid consumed by the athlete during training was calculated by subtracting the volume of liquid poured into the beaker from the total volume of liquid in the canister. To measure the volume of urine excreted by the soccer players, we recorded the volume of urine from the start of each training session until the end. For this purpose, soccer players may urinate before the pre-training weigh-in without the need to measure the volume of urine excreted. However, after the initial weigh-in, they must use an aseptic container with a 2 L capacity for urine collection. The protocol complies with the Declaration of Helsinki for human research and is approved by the Ethics Committee at the University of Valencia (1534145).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Procedure"
+    },
+    {
+      "id": "p_e7a3b161",
+      "text": "The kinanthropometric measurements were conducted in accordance with ISO 7250-1:2017 [29] and the International Society for the Advancement of Kynanthropometry (ISAK) standard [30], by an accredited ISAK 1 anthropometrist. The body mass and height measurements were taken using a Seca 515/514 bioimpedance machine with an accuracy of 50 g and a Seca 213 transportable stadiometer with an accuracy of 1 mm, respectively. The soccer players were weighed in their underwear and barefoot before the start of training. They were instructed to urinate or defecate before the initial weigh-in. After training, the athletes wiped sweat from their faces, torso, and legs before being weighed again. To record the temperature, relative humidity, and wind speed at the research site, we utilized data from the Agencia Estatal de Meteorología (AEMET) to record the meteorological parameters. These environmental parameters were recorded from the warm-up's start until the end of the training sessions and documented on a record sheet.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 85,
+          "offset_end": 89
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "[30]",
+          "offset_start": 176,
+          "offset_end": 180
+        }
+      ],
+      "head_section": "Instruments"
+    },
+    {
+      "id": "p_9d510c12",
+      "text": "The percentage of weight lost was calculated using the equation proposed by Martins [31]: Percentage (%) Weight Lost or Dehydration = [(Weight before -Weight after)/Weight before] -100. Weight expressed in kg. The calculation of the SR was carried out using the following formula, taken from Murray [19]: SR = (Weight Lost + Fluid Ingested -Urine)/Minutes Activity. Weight expressed in kg.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 84,
+          "offset_end": 88
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19]",
+          "offset_start": 299,
+          "offset_end": 303
+        }
+      ],
+      "head_section": "Instruments"
+    },
+    {
+      "id": "p_9b43b3bc",
+      "text": "After the training session, the hydration status was estimated by the urine specific gravity (USG), measured with a digital refractometer (REC-200ATC, Gain Express Holdings Ltd., Hong Kong, China), and the urine color, using the Armstrong scale of 1 to 3 hydrated, 4 to 6 dehydrated, and 7 or 8 seriously dehydrated [32]. The hydration status using the USG was classified as follows: hydrated (USG ≤ 1.020), dehydrated (USG 1.021-1.024), and seriously dehydrated (USG > 1.024) [20]. The urine color was analyzed in all players who were able to urinate before training; all of them being in a hydrated state.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "[32]",
+          "offset_start": 316,
+          "offset_end": 320
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20]",
+          "offset_start": 477,
+          "offset_end": 481
+        }
+      ],
+      "head_section": "Instruments"
+    },
+    {
+      "id": "p_87524d8f",
+      "text": "The normal distribution of the variables was evaluated using the Kolmogorov-Smirnov and Shapiro-Wilk tests. The homogeneity of variances was analyzed with the Levene test. Categorical variables are described as absolute (n) and relative (%) frequencies, and quantitative variables as the mean (SD). Comparisons between the parametric quantitative variables of 2 independent samples (sample of subjects with one measurement) were made with Student's t-test, while the Mann-Whitney U test was employed for the non-parametric ones. Depending on the normality of the variables, comparisons of the quantitative variables of paired samples (sample of subjects with two measurements) were evaluated using Student's t-test for repeated measurements or the Wilcoxon W test. The comparison between more than 2 independent means of parametric variables was analyzed by the variance analysis (ANOVA) test; however, the Kruskal-Wallis test was employed when the variables did not follow normal distribution. The comparison between more than 2 means of parametric variables from the sample with repeated measurements were studied using the ANOVA test for repeated measures or the Friedman test if the variables were non-parametric. Differences in the categorical variables were evaluated with the chi-square test. Statistical significance was set at p < 0.05. Statistical analysis was performed with the statistical package SPSS 26.0 for Windows.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Stadistical Analysis"
+    },
+    {
+      "id": "p_f1d640f9",
+      "text": "Table 3 shows the fluid balance, SR, and USG values for the two samples analyzed by sex, and in both winter and summer training. During summer training, U23-21 players experienced higher weight loss (RM: 0.87 ± 0.59 kg; 1.17 ± 0.82%/n-RM: 0.96 ± 0.63 kg; 1.27 ± 0.8%), fluid intake (RM: 1.97 ± 0.88 L/n-RM: 2.12 ± 0.73 L), SR (RM: 1.34 ± 0.46 L/h/n-RM:1.46 ± 0.40 L/h), and USG in RM (1.03 ± 0.01) compared to winter training. However, there were no statistically significant differences in the urine output. Female players presented a significantly higher SR during summer training (RM: 0.72 ± 0.17 L/h/n-RM: 0.68 ± 0.16 L/h) in comparison with winter training (RM: 0.63 ± 0.14 L/h/n-RM: 0.55 ± 0.10 L/h). When compared by sex, males had higher weight loss (RM: 0.87 ± 0.59 kg; 1.17 ± 0.82%/n-RM: 0.96 ± 0.63 kg; 1.27 ± 0.8%), fluid intake (RM: 1.97 ± 0.88 L/n-RM: 2.12 ± 0.73 L), SR (RM: 1.34 ± 0.46 L/h/n-RM:1.46 ± 0.40 L/h), and USG (RM: 1.03 ± 0.01/n-RM: 1.02 ± 0.01) during summer training, as well as in the total sample. No statistically significant differences were observed between playing positions during summer and winter training in n-RM. However, midfielders showed higher weight loss (1.07 ± 0.68 kg/1.56 ± 0.90%), fluid intake (1.96 ± 0.82 L), and SR (1.39 ± 0.55 L/h) in the warm training session and lower USG (1.02 ± 0.01) than the other playing positions in the RM (File S1: Results according to playing position).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_d8237835",
+      "text": "Table 4 shows the hydration values and fluid balance between the competitive levels for men in both winter and summer training. U19-17 athletes had a higher SR (RM: 1.18 ± 0.31 L/h/n-RM: 1.09 ± 0.25 L/h), fluid intake (RM: 1.72 ± 0.28 L/n-RM: 1.76 ± 0.37 l), and weight loss in RM (0.82 ± 0.62 kg/1.15 ± 0.86%) during warm training, while the USG in n-RM was higher during cool training (1.03 ± 0.00). No statistically significant differences were found in the urine output. When comparing the two levels of competition, U23-21 players showed a higher weight loss (U23-21: 0.96 ± 0.63 kg/U19-17: 0.58 ± 0.53 kg), fluid intake (U23-21: 2.12 ± 0.73 L/U19-17: 1.76 ± 0.37 L), and SR (U23-21: 1.46 ± 0.40 L/h/U19-17: 1.09 ± 0.25 L/h) during summer training in n-RM. Figure 1 shows the SR values by team and by season of the year in which the evaluation was carried out. During the summer training, the female team had the lowest SR value (RM: 0.72 ± 0.17 L/h/n-RM: 0.68 ± 0.16 L/h), followed by the U19-17 (RM: 1.18 ± 0. 31 L/h/n-RM: 1.09 ± 0.25 L/h), while the U23-21 (RM: 1.34 ± 0.46 L/h/n-RM: 1.46 ± 0.40 L/h) had the highest value (RM: 1.34 ± 0.46 L/h/n-RM: 1.46 ± 0.40 L/h). In addition, the female team exhibited the lowest mean SR (n-RM: 0.65 ± 0.16 L/h), followed by the U19-17 (n-RM: 0.98 ± 0.33 L/h), and the U23-21 (n-RM: 1.14 ± 0.54 L/h).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_25c579c4",
+      "text": "L/h 1.09 (0.25) 0.56 (0.21) 0.98 (0.33) † 1.46 (0.40) 0.62 (0.21) 1.14 (0.54) † mL/min 18.24 (4.19) 9.38 (3.45) 16.27 (5.47) † 24.39 (6.73) 10.27 (3.49) 18.9 2 (8.97) † USG 1.02 (0.01) 1.03 (0.00) 1.03 (0.00) † 1.02 (0.01) 1.02 (0.01) 1.02 (0.01) W: summer measurement; C: winter measurement; SR: sweat rate; T: total; USG: urine specific gravity; variables are expressed as mean (SD). † p<0.05 warm vs. cool.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_d6fb92cd",
+      "text": "Figure 1 shows the SR values by team and by season of the year in which the evaluation was carried out. During the summer training, the female team had the lowest SR value (RM: 0.72 ± 0.17 L/h/n-RM: 0.68 ± 0.16 L/h), followed by the U19-17 (RM: 1.18 ± 0. 31 L/h/n-RM: 1.09 ± 0.25 L/h), while the U23-21 (RM: 1.34 ± 0.46 L/h/n-RM: 1.46 ± 0.40 L/h) had the highest value (RM: 1.34 ± 0.46 L/h/n-RM: 1.46 ± 0.40 L/h). In addition, the female team exhibited the lowest mean SR (n-RM: 0.65 ± 0.16 L/h), followed by the U19-17 (n-RM: 0.98 ± 0.33 L/h), and the U23-21 (n-RM: 1.14 ± 0.54 L/h).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_b713a8f3",
+      "text": "Figure 1. Sweat rate by team.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_e050ce26",
+      "text": "Table 5 shows the hydration status as a function of sex in both winter and summer training. No statistically significant differences in the urine color status and USG were observed, regardless of the type of training. No statistically significant differences were observed between the playing positions during summer and winter training (File S1: Results according to playing position).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Hydration Status"
+    },
+    {
+      "id": "p_276be838",
+      "text": "Table 6 shows the hydration status as a function of the level of competition in both winter and summer training. Statistically significant differences in the urine color were observed during winter training in n-RM, with the entire sample of the U23-21 team in the DH category. No statistically significant differences in the USG and urine color were observed during summer training. Figure 2 shows the hydration status by team and by season of the year in which the evaluation was carried out.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Hydration Status"
+    },
+    {
+      "id": "p_3d954625",
+      "text": "To our knowledge, this is the first study to analyze the fluid balance, SR, and urine values during training in different climatic conditions in elite soccer players, comparing them across playing positions, sexes, and male competitive levels. The main results were as follows: (1) neither group consumed the recommended amount of fluids based on the official recommendations and calculated SR, but they did not exceed weight loss values of 1.5% of their body mass; (2) weight loss, fluid intake, and SR were higher during summer training than winter training in all the groups of soccer players studied. Nonetheless, urine collected did not vary. (3) During summer, U23-21 players showed higher values for weight loss, fluid intake, and SR than female athletes, or the U19-17 male category; (4) no differences in the hydration status or SR were observed between playing positions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_94b1b9ff",
+      "text": "To our knowledge, this is the first study to analyze the fluid balance, SR, and urine values during training in different climatic conditions in elite soccer players, comparing them across playing positions, sexes, and male competitive levels. The main results were as follows: (1) neither group consumed the recommended amount of fluids based on the official recommendations and calculated SR, but they did not exceed weight loss values of 1.5% of their body mass; (2) weight loss, fluid intake, and SR were higher during summer training than winter training in all the groups of soccer players studied. Nonetheless, urine collected did not vary. (3) During summer, U23-21 players showed higher values for weight loss, fluid intake, and SR than female athletes, or the U19-17 male category; (4) no differences in the hydration status or SR were observed between playing positions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_1f908a00",
+      "text": "The International Olympic Committee (IOC) recommends, as a general guideline, the consumption of 6 mL of fluid per kg of body mass every 2-3 h, which amounts to 2-3 L per day. Additionally, it is recommended to consume 1-2 L of fluid per hour of exercise and 1 L for every 5 • C increase in ambient temperature above 21.5 • C [33]. However, the SR of athletes varies significantly due to factors such as environmental conditions, metabolic rate, clothing, and heat acclimatization [7,33]. The amount of fluid lost through sweating can range from less than 1 to more than 3 L per hour [33]. Therefore, it is difficult to establish an absolute recommendation for fluid intake during exercise. Additionally, limiting the rate of gastric emptying affects the amount of fluid an athlete can ingest during competition [33].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 326,
+          "offset_end": 330
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 481,
+          "offset_end": 484
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "33]",
+          "offset_start": 484,
+          "offset_end": 487
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 584,
+          "offset_end": 588
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 812,
+          "offset_end": 816
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_8dbdce0c",
+      "text": "In a recent study, data were collected from different sports modalities, where 268 soccer players were included, obtaining mean values of 0.94 ± 0.38 L/h in SR and 795 ± 441 mg/h (34.6 ± 19.2 mmol/h) in lost sodium [34]. However, it should be noted that they did not differentiate between level categories or sexes. In a second study, they included 497 soccer players (415 male and 82 female) and found a mean SR range of 0.3-2.5 L/h, although, as in the previous study, the data were not differentiated between athletes [8]. In addition, the review assessed the potential impact of hypohydration on cognitive function, sport-specific skills, sprinting ability, and high-intensity intermittent performance in soccer. The data indicate significant negative effects; however, additional research is required for more precise conclusions. The average results for the SR in the U23-21 category (1.14 ± 0.54 L/h), both in summer (RM: 1.34 ± 0.46 L/h/n-RM: 1.46 ± 0.40 L/h) and winter (RM: 0.55 ± 0.16 L/h/n-RM: 0.62 ± 0.21 L/h), are consistent with the previously mentioned reviews, thus supporting the consistency of our findings.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[34]",
+          "offset_start": 215,
+          "offset_end": 219
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 521,
+          "offset_end": 524
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_50ff700d",
+      "text": "In relation to weight lost, Shirreffs et al. evaluated fluid intake (830 ± 380 mL) and weight loss (1.5 ± 0.5%) after a 90 min training session in 67 soccer players, from three European professional teams [35]. However, the study did not find any relationship between body mass and sweat loss or volume of fluid consumed. Therefore, factors such as activity rate, heat acclimatization status, and genetic differences likely contribute to the large variability observed among soccer players. Another study collected data from 19 semi-professional soccer players on their SR (0.86 ± 0.42 L/h), fluid intake (768 ± 292 mL), body weight loss (1.07 ± 0.62 kg and 1.46 ± 0.84%), and environmental conditions (23.9 ± 2.63 • C) over an 11-week period [36]. Although most soccer players did not match fluid loss during training, the results showed that a fluid intake above ~10 mL•kg -1 body weight was associated with an increase in the total distance traveled and high-speed running distance during prolonged training sessions (>110 min) [36].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "[35]",
+          "offset_start": 205,
+          "offset_end": 209
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36]",
+          "offset_start": 743,
+          "offset_end": 747
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36]",
+          "offset_start": 1031,
+          "offset_end": 1035
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_ea9a6332",
+      "text": "The weight loss values observed in our study were lower than those reported in the literature. The mean weight loss values for U23-21 soccer players were 1.05 ± 0.76%, for U19-17 players it was 0.74 ± 0.81%, and for female players it was 0.60 ± 0.67%. Our results found that fluid intake during training was higher than previously reported. Specifically, the mean values for U23-21 (1.65 ± 0.86 L), U19-17 (1.61 ± 0.53 L), and female players (1.13 ± 0.49 L) were all higher than in previous studies. This trend was also observed in both summer and winter values across all three groups of soccer players. Possible reasons for the observed differences between players may include environmental factors such as temperature or humidity, variations in training intensity, differences in acclimatization status, body composition (including fat and muscle mass), and variations in dietary education and hydration habits.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_69342236",
+      "text": "When quantifying a player's hydration, it is important to consider training intensity. Several studies have shown that higher intensity training is associated with greater weight loss, greater loss of sodium in sweat, and a higher SR [27,37]. Therefore, the hydration needs of soccer players should be increased accordingly. Our research was conducted during MD-3 in both summer and winter to ensure that all soccer players were subjected to the same physical demands and to eliminate bias.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27,",
+          "offset_start": 234,
+          "offset_end": 238
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "37]",
+          "offset_start": 238,
+          "offset_end": 241
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_92821f14",
+      "text": "Women experience changes in fluid balance throughout the menstrual cycle due to hormonal variations. In the follicular phase, estrogen, luteinizing hormone, and folliclestimulating hormone levels increase, affecting the regulation of body fluids. During the luteal phase, there is a significant increase in body temperature of 0.3 to 0.5 • C at rest and during exercise. This could increase the risk of heat-related illness, especially if combined with dehydration [38,39]. Thus, in female elite soccer players, it was observed that sweat sodium loss and SR during exercise were related to basal testosterone concentration, but not to basal cortisol concentration or the testosterone/cortisol ratio [40]. Hormonal changes can impact fluid dynamics, body temperature, thirst, and, consequently, athletic performance and overall health [8,38]. Nevertheless, it is important to note that the specific interaction between SR, the menstrual cycle, and hydration requires further research to fully understand its impact on women's health and performance.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "[38,",
+          "offset_start": 465,
+          "offset_end": 469
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "39]",
+          "offset_start": 469,
+          "offset_end": 472
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "[40]",
+          "offset_start": 699,
+          "offset_end": 703
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 834,
+          "offset_end": 837
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "38]",
+          "offset_start": 837,
+          "offset_end": 840
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_798933d7",
+      "text": "Studies have shown that women generally have lower SR values due to their lower body mass and lower absolute work rates [12,21]. Our results are consistent with the scientific literature, indicating lower values in female soccer players (0.65 ± 0.16 L/h) compared to U23-21 male soccer players (1.14 ± 0.54 L/h), particularly during summer training in both RM (0.72 ± 0.17 L/h vs. 1.34 ± 0.46 L/h) and n-RM (0.68 ± 0.16 L/h vs. 1.46 ± 0.40 L/h).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "[12,",
+          "offset_start": 120,
+          "offset_end": 124
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "21]",
+          "offset_start": 124,
+          "offset_end": 127
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_2f61eec8",
+      "text": "A recent study assessed the fluid balance of eight female professional soccer players during a training session and a match [12]. During training, the athletes experienced a slight increase in weight (0.2 ± 0.3 kg; 0.29 ± 0.57%) and a urine output of 104 ± 257 mL, along with a SR of 0.49 ± 0.26 L/h. In contrast, during the match, the athletes experienced a decrease in weight (0.7 ± 0.5 kg; 1.12 ± 0.86%) and a urine output of 107 ± 83 mL, along with a SR of 0.85 ± 0.30 L/h [12]. Our study found that weight decreased after training (0.35 ± 0.41 kg; 0.60 ± 0.67%), while the urine output (0.20 ± 0.15 L) and SR (0.65 ± 0.16 L/h) remained similar.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "[12]",
+          "offset_start": 124,
+          "offset_end": 128
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "[12]",
+          "offset_start": 477,
+          "offset_end": 481
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_dce5d9cb",
+      "text": "Concerning young soccer players, there seems to be a tendency to underestimate their sweat losses, which can lead to inadequate hydration during training (especially in hot conditions) [41]. Food education is crucial for optimizing the nutrition and hydration of young soccer players. It can enhance their knowledge and enable them to apply it during their future careers. Effective interventions include talks, informative posters, infographics, and web or mobile applications. These interventions have been shown to improve knowledge and habits in young soccer players [42][43][44]. In our study, we found that U19-17 soccer players had lower values for SR, fluid intake, and weight loss after exercise compared to U23-21 soccer players, particularly during summer training. Physiological differences may contribute to discrepancies in these values. Factors such as a higher basal metabolic rate in adults, a higher body mass to body surface area ratio, more efficient thermoregulatory capacity in adults, physiological development, and established hydration habits may result in a greater need for thermoregulation through sweating during exercise [4,42,45].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "[41]",
+          "offset_start": 185,
+          "offset_end": 189
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[42]",
+          "offset_start": 571,
+          "offset_end": 575
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "[43]",
+          "offset_start": 575,
+          "offset_end": 579
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "[44]",
+          "offset_start": 579,
+          "offset_end": 583
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 1151,
+          "offset_end": 1154
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "42,",
+          "offset_start": 1154,
+          "offset_end": 1157
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "45]",
+          "offset_start": 1157,
+          "offset_end": 1160
+        }
+      ],
+      "head_section": "Fluid Balance and Sweat Rate"
+    },
+    {
+      "id": "p_368fe93c",
+      "text": "The prevalence of starting exercise in a hypohydrated state has been observed in soccer players. The prevalence of hypohydration was observed to be 63.3% using the USG as a measurement method, 37.4% using urine osmolarity, and 58.8% using urine color [45]. Male, elite soccer players during pre-training had a higher prevalence of hypohydration states (66.0%, 66.2%, and 79.6%, respectively) compared to female, recreational, and pre-game players (49.4%, 55.6%, and 41.3%, respectively) [45]. Furthermore, the scientific literature documents instances of young athletes arriving at training sessions and competitions already dehydrated [4].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "[45]",
+          "offset_start": 251,
+          "offset_end": 255
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "[45]",
+          "offset_start": 487,
+          "offset_end": 491
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 636,
+          "offset_end": 639
+        }
+      ],
+      "head_section": "Hydration Status and Environment"
+    },
+    {
+      "id": "p_0e4ccbad",
+      "text": "Exercise in hot conditions led to significant increases in heart rate, the rate of perceived exertion, and skin temperature, while the temperature gradient decreased [33,46]. Conversely, no significant changes in blood lactate concentration were observed during exercise in cold conditions [46]. These results suggest that the environmental temperature has a significant impact on the physiological response during exercise, which may affect perceived fatigue and performance. During prolonged exercise in hot environmental conditions, the IOC recommends consuming fluids containing diluted carbohydrates and electrolytes to improve the overall fluid intake. On the one hand, the diluted carbohydrates and electrolytes increase the palatability of fluids [33]. On the other hand, carbohydrate intake during exercise can increase the time to exhaustion and decrease the heart rate during tests [46]. None of the soccer players studied consumed carbohydrate-rich beverages during training. This may be due to personal preference or nutritional recommendations from the nutritionist based on the caloric and/or carbohydrate load of the microcycle, which focuses on carbohydrate periodization [47].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33,",
+          "offset_start": 166,
+          "offset_end": 170
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "46]",
+          "offset_start": 170,
+          "offset_end": 173
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "[46]",
+          "offset_start": 290,
+          "offset_end": 294
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 755,
+          "offset_end": 759
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "[46]",
+          "offset_start": 893,
+          "offset_end": 897
+        },
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "[47]",
+          "offset_start": 1189,
+          "offset_end": 1193
+        }
+      ],
+      "head_section": "Hydration Status and Environment"
+    },
+    {
+      "id": "p_8ca389bd",
+      "text": "Regarding low temperatures, they may lead to reduced hydration needs. However, the relationship between sweat loss and fluid intake is complex and can vary between individuals. Additionally, in these conditions, athletes may experience a decreased thirst sensation, which could increase the risk of dehydration if proper hydration habits are not maintained [14]. A study was conducted to analyze the fluid and electrolyte balance of 17 professional soccer players during a training session at 5.1 ± 0.7 • C. The players experienced a weight loss of 1.62 ± 0.55% (1.27 ± 0.47 kg), their water intake was 423 ± 215 mL, and their SR was 1.13 ± 0.30 L/h [14]. Another study assessed the fluid balance of 14 professional soccer players in response to low and high cold training intensities. The study found that the SR (0.98 ± 0.21 L/h) and fluid intake (505 ± 265 mL) were higher at a high intensity compared to a low intensity (0.55 ± 0.20 L/h and 394 ± 160 mL, respectively), while maintaining a similar USG (1.023 ± 0.004 at high intensity and 1.024 ± 0.005 at low intensity) [27].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 357,
+          "offset_end": 361
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 650,
+          "offset_end": 654
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 1075,
+          "offset_end": 1079
+        }
+      ],
+      "head_section": "Hydration Status and Environment"
+    },
+    {
+      "id": "p_fcb552a4",
+      "text": "Considering the IOC's recommendation to keep USG levels below 1.020 [33], our results showed that most of the players in all categories ended up dehydrated or severely dehydrated, especially the U19-17 in winter training (RM: 1.03 ± 0.01/n-RM: 1.03 ± 0.00). There could be several reasons for this. Firstly, it may be due to inadequate hydration or poor dietary intake prior to training, although it should be noted that the club's nutritionist provided and implemented the necessary dietary and hydration recommendations to the players the day before the test. Additionally, it could be attributed to the intensity of the training, as it was demanding for all players. However, it is important to note that these players are considered elite and have at least 9 years of competitive experience.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 68,
+          "offset_end": 72
+        }
+      ],
+      "head_section": "Hydration Status and Environment"
+    },
+    {
+      "id": "p_e0648382",
+      "text": "In addition to testing the USG, another method to assess the hydration of soccer players is through bioimpedance (BIA). BIA is a non-invasive and easy-to-apply method based on the principle that body water conductivity varies between different compartments and can be used to calculate fat mass and fat-free mass (including total body water) [48]. Determining the water status prior to training and/or competitions could enhance hydration patterns and prevent adverse effects, such as dehydration and hyperhydration, which can negatively impact sports performance or increase the risk of injury [49]. However, it is important to note that certain diseases, treatments, clinical situations, and individual conditions (such as ethnicity and extremity position), as well as the type of bioimpedance (including the number of electrodes and frequency), and rules of use, may affect the results of this instrument [50]. Therefore, it is advisable to combine methods to avoid measurement errors.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 342,
+          "offset_end": 346
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "[49]",
+          "offset_start": 595,
+          "offset_end": 599
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "[50]",
+          "offset_start": 908,
+          "offset_end": 912
+        }
+      ],
+      "head_section": "Hydration Status and Environment"
+    },
+    {
+      "id": "p_ab9c162a",
+      "text": "This research had some limitations that should be discussed. Although the study population was small, all Spanish soccer players in the selected sample were recruited, which is a significant sample size according to the statistical principles applied. In addition, the concentrations of electrolytes, such as sodium or potassium, in sweat were not analyzed due to logistical reasons, which is useful for the quality control of sweat samples. Another limitation of the present study was that fluid intake was only assessed during exercise. Assessing the first morning USG, 24 h urine volumes, and/or 24 h fluid intake before training would provide information on the influence of basal hydration on the SR and urine color. Additionally, the second evaluation was completed 5 months after the initial tests conducted in August. It is unclear whether the sweat rate and fluid intake of the players were influenced by acclimatization, food education by the club dietitian-nutritionist, or changes in their physical condition during the observed period. In addition, none of the players consumed carbohydrates during exercise, and future studies could explore how carbohydrate sources, such as gels, bars, and sports drinks, may affect players' ad libitum water intake. Lastly, although the sample incorporating n-RM is larger, it is important to consider both intra-and inter-individual variability when interpreting the results. However, we included the RM sample to enhance the sensitivity and reliability of the results.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Limitations"
+    },
+    {
+      "id": "p_7bbbf35f",
+      "text": "The following practices are recommended for soccer clubs due to the variability of fluid balance and urine values:",
+      "coords": [],
+      "refs": [],
+      "head_section": "Practical Applications"
+    },
+    {
+      "id": "p_cb203142",
+      "text": "1.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Practical Applications"
+    },
+    {
+      "id": "p_9397cbc6",
+      "text": "Food education: Implement food education programs for soccer players, especially in youth categories, to promote understanding about and the importance of adequate fluid and food intake to support sports performance and recovery. The use of info-graphics, presentations, or posters can contribute to this. In addition, it is advisable to encourage the consumption of seasonal foods that can contribute to hydration, such as vegetables like beet, cucumber, and tomato, and fruits like watermelon, orange, and melon, as well as animal milk or vegetable drinks.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Practical Applications"
+    },
+    {
+      "id": "p_12ffd769",
+      "text": "Body composition monitoring: To monitor changes in hydration and adjust nutritional and hydration strategies, body composition assessment methods, such as electrical bioimpedance, should be used.",
+      "coords": [],
+      "refs": [],
+      "head_section": "2."
+    },
+    {
+      "id": "p_c557d8e9",
+      "text": "Sex: It is important to consider sex differences when it comes to hydration. Recognize and address differences in hydration needs between males and females, including the influence of the menstrual cycle on the sweat rate and sodium loss.",
+      "coords": [],
+      "refs": [],
+      "head_section": "3."
+    },
+    {
+      "id": "p_cdaa65d2",
+      "text": "Climate adaptation: To prepare athletes for competing in high temperature conditions and minimize the risk of heat-related illnesses, climate adaptation programs should include acclimatization to different temperatures and relative humidity.",
+      "coords": [],
+      "refs": [],
+      "head_section": "4."
+    },
+    {
+      "id": "p_43bfe26c",
+      "text": "Urinary values: Urinary indices can be used as a tool to assess the hydration status of athletes before and after physical demands. This information can be used to make timely adjustments in fluid intake. 6.",
+      "coords": [],
+      "refs": [],
+      "head_section": "5."
+    },
+    {
+      "id": "p_8ca32ccf",
+      "text": "Hydration interventions during training and competitions: It is recommended to establish hydration practices and protocols during exercise sessions. This includes providing regular drinking breaks and making hypotonic, isotonic, or hypertonic beverages available, according to individual needs. 7.",
+      "coords": [],
+      "refs": [],
+      "head_section": "5."
+    },
+    {
+      "id": "p_a058557b",
+      "text": "Individualized hydration strategies: It is crucial to develop individualized hydration plans for athletes, since hydration affects cognitive, technical, and physical performance. To achieve this, it is desirable to know certain values, such as the sweat rate or sodium concentration in sweat, not only at the team level but also on an individual basis.",
+      "coords": [],
+      "refs": [],
+      "head_section": "5."
+    },
+    {
+      "id": "p_56bff1b2",
+      "text": "The main findings indicate that the soccer players did not meet the recommended fluid intake based on the official guidelines and calculated SR; however, they did not exceed a 1.5% body mass loss. Furthermore, summer training sessions consistently resulted in higher weight loss, fluid intake, and SR compared to winter sessions across all player categories. Among the U23-21 male football players, these values were higher than those of their female counterparts and the U19-17 male category. Lastly, no significant differences were observed between the various playing positions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_1a162d23",
+      "text": "Acknowledgments: Authors are grateful to the Valencia C.F. Academy (soccer players and technicalmedical staff) for their support and collaboration in the development of this study. This study is part of the doctoral thesis by Jaime Sebastiá Rico.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_a8f959b9",
+      "text": "Funding: This research received no external funding.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_d9a7b448",
+      "text": "The study was conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at University of Valencia (file no. 1534145, 15 January 2021).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Institutional Review Board Statement:"
+    },
+    {
+      "id": "p_eaeffb0a",
+      "text": "The data presented in this study are available in the tables in this article. The data presented in this study are available on request from the corresponding author.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Data Availability Statement:"
+    },
+    {
+      "id": "p_4c03436c",
+      "text": "The following supporting information can be downloaded at: https: //www.mdpi.com/article/10.3390/nu16060903/s1, File S1: Results according to playing position. Table S1. Hydration values and fluid balance of the sample as a function of playing position. Table S2. Hydration values and fluid balance of the sample as a function of playing position.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Materials:"
+    },
+    {
+      "id": "p_bfaee72f",
+      "text": "AEMET: Agencia Estatal de Meteorología; BIA: bioimpedance; n-RM: non-repeated measurements; RM: repeated measurements; SR: sweat rate; USG: urine specific gravity.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Abbreviations"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. Sweat rate by team.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_1",
+      "label": "11",
+      "head": "Figure 1 Figure 1 .",
+      "type": "figure",
+      "desc": "Figure1shows the SR values by team and by season of the year in which the evaluation was carried out. During summer training, the female team had the lowest SR value (RM: 0.72 ± 0.17 L/h/n-RM: 0.68 ± 0.16 L/h), followed by the U19-17 (RM: 1.18 ± 0. 31 L/h/n-",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_2",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Hydration status by team.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_3",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Hydration status by team.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1 .",
+      "type": "table",
+      "desc": "Characteristics of the sample.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "RM Sample",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Males",
+            "",
+            "",
+            "Females",
+            "",
+            "",
+            "Total",
+            ""
+          ],
+          [
+            "",
+            "",
+            "(n = 16)",
+            "",
+            "",
+            "(n = 11)",
+            "",
+            "",
+            "(n = 27)",
+            ""
+          ],
+          [
+            "Age (years)",
+            "",
+            "19.9 (2.4)",
+            "",
+            "",
+            "22.6 (3.5)",
+            "",
+            "",
+            "21.0 (3.15) *",
+            ""
+          ],
+          [
+            "Weight (kg)",
+            "",
+            "72.9 (4.1)",
+            "",
+            "",
+            "61.6 (8.7)",
+            "",
+            "",
+            "68.3 (8.4) *",
+            ""
+          ],
+          [
+            "Height (cm)",
+            "",
+            "181.2 (6.0)",
+            "",
+            "",
+            "165.0 (5.9)",
+            "",
+            "",
+            "173.1 (8.1) *",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "n-RM sample",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Males",
+            "",
+            "",
+            "Females",
+            "",
+            "",
+            "Total",
+            ""
+          ],
+          [
+            "",
+            "W",
+            "C",
+            "T",
+            "W",
+            "C",
+            "T",
+            "W",
+            "C",
+            "T"
+          ],
+          [
+            "",
+            "(n = 40)",
+            "(n = 18)",
+            "(n = 58)",
+            "(n = 22)",
+            "(n = 7)",
+            "(n = 29)",
+            "(n = 62)",
+            "(n = 25)",
+            "(n = 87)"
+          ],
+          [
+            "Age (years)",
+            "18.4 (2.4)",
+            "19.2 (2.9)",
+            "18.7 (2.5)",
+            "21.0 (3.7)",
+            "25.0 (4.8)",
+            "22.0 (4.3)  †",
+            "19.3 (3.1) *",
+            "20.8 (4.3) *",
+            "19.8 (3.6) *"
+          ],
+          [
+            "Weight (kg)",
+            "70.8 (6.7)",
+            "72.6 (7.3)",
+            "71.3 (6.8)",
+            "59.0 (7.8)",
+            "63.5 (4.8)",
+            "60.1 (7.4)",
+            "66.6 (9.0) *",
+            "70.0 (7.8) *",
+            "67.6 (8.8) *"
+          ],
+          [
+            "Height (cm)",
+            "181.3 (6.2)",
+            "181.7 (6.9)",
+            "181.5 (6.5)",
+            "165.4 (5.7)",
+            "165.4 (5.9)",
+            "165.4 (5.8)",
+            "173.4 (7.9) *",
+            "173.6 (8.1) *",
+            "173.5 (8.0) *"
+          ],
+          [
+            "",
+            "",
+            "W: summer measurement; C: winter measurement; T: total. Variables are expressed as mean (SD). * p < 0.05 males"
+          ],
+          [
+            "",
+            "",
+            "vs. females.  † p < 0.05 warm vs. cool.",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 15,
+          "column_count": 9,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "2",
+      "head": "Table 2 .",
+      "type": "table",
+      "desc": "Weather conditions during the three training sessions of testing.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "U23-21",
+            "",
+            "U19-17",
+            "",
+            "Female",
+            ""
+          ],
+          [
+            "C",
+            "W",
+            "C",
+            "W",
+            "C",
+            "W"
+          ]
+        ],
+        "metadata": {
+          "row_count": 2,
+          "column_count": 6,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_2",
+      "label": "3",
+      "head": "Table 3 .",
+      "type": "table",
+      "desc": "Hydration and fluid balance values of the sample, as a function of gender.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "Female",
+            "",
+            "",
+            "U23-21",
+            ""
+          ],
+          [
+            "",
+            "W",
+            "C",
+            "T",
+            "W",
+            "C",
+            "T"
+          ],
+          [
+            "",
+            "",
+            "",
+            "RM sample",
+            "",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "",
+            "11",
+            "",
+            "",
+            "10"
+          ],
+          [
+            "Weight loss:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "kg",
+            "0.40 (0.52)",
+            "0.31 (0.39)",
+            "-",
+            "0.87 (0.59) *",
+            "0.42 (0.45)",
+            "-"
+          ],
+          [
+            "%",
+            "0.61 (0.80)",
+            "0.48 (0.59)",
+            "-",
+            "1.17 (0.82)",
+            "0.53 (0.58)",
+            "-"
+          ],
+          [
+            "Fluid intake (L)",
+            "1.32 (0.57)",
+            "1.10 (0.40)",
+            "-",
+            "1.97 (0.88) *  †",
+            "0.83 (0.44)",
+            "-"
+          ],
+          [
+            "Urine output (L)",
+            "0.27 (0.17)",
+            "0.15 (0.11)",
+            "-",
+            "0.15 (0.08)",
+            "0.14 (0.08)",
+            "-"
+          ],
+          [
+            "SR:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L/h",
+            "0.72 (0.17)  †",
+            "0.63 (0.14)",
+            "-",
+            "1.34 (0.46) *  †",
+            "0.55 (0.16)",
+            "-"
+          ],
+          [
+            "mL/min",
+            "12.05 (2.81)  †",
+            "10.46 (2.37)",
+            "-",
+            "22.38 (7.67) *  †",
+            "9.24 (2.75)",
+            "-"
+          ],
+          [
+            "USG",
+            "1.02 (0.01)  †",
+            "1.02 (0.01)",
+            "-",
+            "1.03 (0.01) *  †",
+            "1.03 (0.00) *",
+            "-"
+          ],
+          [
+            "",
+            "",
+            "",
+            "n-RM sample",
+            "",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "22",
+            "7",
+            "29",
+            "19",
+            "12",
+            "31"
+          ],
+          [
+            "Weight loss:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "kg",
+            "0.38 (0.43)",
+            "0.29 (0.39)",
+            "0.35 (0.41)",
+            "0.96 (0.63)",
+            "0.52 (0.40)",
+            "0.79 (0.59)  †"
+          ],
+          [
+            "%",
+            "0.63 (0.69)",
+            "0.48 (0.66)",
+            "0.60 (0.67)",
+            "1.27 (0.8)",
+            "0.69 (0.49)",
+            "1.05 (0.76)  †"
+          ],
+          [
+            "Fluid intake (L)",
+            "1.20 (0.47)",
+            "0.92 (0.54)",
+            "1.13 (0.49)",
+            "2.12 (0.73)",
+            "0.91 (0.39)",
+            "1.65 (0.86)  †"
+          ],
+          [
+            "Urine output (L)",
+            "0.23 (0.16)",
+            "0.11 (0.05)",
+            "0.20 (0.15)",
+            "0.16 (0.08)",
+            "0.19 (0.12)",
+            "0.17 (0.09)"
+          ],
+          [
+            "SR:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L/h",
+            "0.68 (0.16)",
+            "0.55 (0.10)",
+            "0.65 (0.16)  †",
+            "1.46 (0.40)",
+            "0.62 (0.21)",
+            "1.14 (0.54)  †"
+          ],
+          [
+            "mL/min",
+            "11.28 (2.65)",
+            "9.12 (1.69)",
+            "10.77 (2.60)  †",
+            "24.39 (6.73)",
+            "10.27 (3.49)",
+            "18.9 2 (8.97)  †"
+          ],
+          [
+            "USG",
+            "1.02 (0.01)",
+            "1.02 (0.00)",
+            "1.02 (0.01)",
+            "1.02 (0.01)",
+            "1.02 (0.01)",
+            "1.02 (0.01)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 24,
+          "column_count": 7,
+          "has_headers": false
+        }
+      },
+      "note": "W: summer measurement; C: winter measurement; SR: sweat rate; T: total; USG: urine specific gravity; variables are expressed as mean (SD). * p < 0.05 males vs. females. † p < 0.05 warm vs. cool.",
+      "coords": []
+    },
+    {
+      "id": "tab_3",
+      "label": "4",
+      "head": "Table 4 .",
+      "type": "table",
+      "desc": "Hydration values and fluid balance of the sample, as a function of male competitive level.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "U19-17",
+            "",
+            "",
+            "U23-21",
+            ""
+          ],
+          [
+            "",
+            "W",
+            "C",
+            "T",
+            "W",
+            "C",
+            "T"
+          ],
+          [
+            "",
+            "",
+            "",
+            "RM sample",
+            "",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "",
+            "6",
+            "",
+            "",
+            "10"
+          ],
+          [
+            "Weight loss:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "kg",
+            "0.82 (0.62)  †",
+            "0.27 (0.21)",
+            "-",
+            "0.87 (0.59)",
+            "0.42 (0.45)",
+            "-"
+          ],
+          [
+            "%",
+            "1.15 (0.86)  †",
+            "0.37 (0.27)",
+            "-",
+            "1.17 (0.82)",
+            "0.53 (0.58)",
+            "-"
+          ],
+          [
+            "Fluid intake (L)",
+            "1.72 (0.28)  †",
+            "0.88 (0.14)",
+            "-",
+            "1.97 (0.88)  †",
+            "0.83 (0.44)",
+            "-"
+          ],
+          [
+            "Urine output (L)",
+            "0.18 (0.08)",
+            "0.14 (0.04)",
+            "-",
+            "0.15 (0.08)",
+            "0.14 (0.08)",
+            "-"
+          ],
+          [
+            "SR:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L/h",
+            "1.18 (0.31)  †",
+            "0.51 (0.05)",
+            "-",
+            "1.34 (0.46)  †",
+            "0.55 (0.16)",
+            "-"
+          ],
+          [
+            "mL/min",
+            "19.69 (19.41)  †",
+            "8.45 (0.88)",
+            "-",
+            "22.38 (7.67)  †",
+            "9.24 (2.75)",
+            "-"
+          ],
+          [
+            "USG",
+            "1.03 (0.00)",
+            "1.03 (0.01)",
+            "-",
+            "1.03 (0.01)",
+            "1.03 (0.00)",
+            "-"
+          ],
+          [
+            "",
+            "",
+            "",
+            "n-RM sample",
+            "",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "21",
+            "6",
+            "27",
+            "19",
+            "12",
+            "31"
+          ],
+          [
+            "Weight loss:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "kg",
+            "0.58 (0.53)",
+            "0.19 (0.66)",
+            "0.50 (0.57)",
+            "0.96 (0.63)",
+            "0.52 (0.40)",
+            "0.79 (0.59)  †"
+          ],
+          [
+            "%",
+            "0.87 (0.78)",
+            "1.12 (0.83)",
+            "0.74 (0.81)",
+            "1.27 (0.8)",
+            "0.69 (0.49)",
+            "1.05 (0.76)  †"
+          ],
+          [
+            "Fluid intake (l)",
+            "1.76 (0.37)",
+            "1.08 (0.68)",
+            "1.61 (0.53)  †",
+            "2.12 (0.73)",
+            "0.91 (0.39)",
+            "1.65 (0.86)  †"
+          ],
+          [
+            "Urine output (l)",
+            "0.15 (0.09)",
+            "0.15 (0.09)",
+            "0.15 (0.09)",
+            "0.16 (0.08)",
+            "0.19 (0.12)",
+            "0.17 (0.09)"
+          ],
+          [
+            "SR:",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "L/h",
+            "1.09 (0.25)",
+            "0.56 (0.21)",
+            "0.98 (0.33)  †",
+            "1.46 (0.40)",
+            "0.62 (0.21)",
+            "1.14 (0.54)  †"
+          ],
+          [
+            "mL/min",
+            "18.24 (4.19)",
+            "9.38 (3.45)",
+            "16.27 (5.47)  †",
+            "24.39 (6.73)",
+            "10.27 (3.49)",
+            "18.9 2 (8.97)  †"
+          ],
+          [
+            "USG",
+            "1.02 (0.01)",
+            "1.03 (0.00)",
+            "1.03 (0.00)  †",
+            "1.02 (0.01)",
+            "1.02 (0.01)",
+            "1.02 (0.01)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 24,
+          "column_count": 7,
+          "has_headers": false
+        }
+      },
+      "note": "W: summer measurement; C: winter measurement; SR: sweat rate; T: total; USG: urine specific gravity; variables are expressed as mean (SD). † p<0.05 warm vs. cool.",
+      "coords": []
+    },
+    {
+      "id": "tab_5",
+      "label": "5",
+      "head": "Table 5 .",
+      "type": "table",
+      "desc": "Hydration status as a function of sex.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "Female",
+            "",
+            "U23-21",
+            ""
+          ],
+          [
+            "",
+            "",
+            "CO",
+            "USG",
+            "CO",
+            "USG"
+          ],
+          [
+            "",
+            "",
+            "RM sample. (n (%))",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "11",
+            "",
+            "10",
+            ""
+          ],
+          [
+            "H:",
+            "W",
+            "3 (27.3)",
+            "6 (54.5)",
+            "0 (0.0)",
+            "2 (20.0)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "5 (45.5)",
+            "0 (0.0)",
+            "1 (10.0)"
+          ],
+          [
+            "DH:",
+            "W",
+            "5 (45.5)",
+            "2 (18.2)",
+            "9 (90.0)",
+            "3 (30.0)"
+          ],
+          [
+            "",
+            "C",
+            "11 (100.0)",
+            "1 (9.1)",
+            "10 (100.0)",
+            "2 (20.0)"
+          ],
+          [
+            "SDH:",
+            "W",
+            "3 (27.3)",
+            "3 (27.3)",
+            "1 (10.0)",
+            "5 (50.0)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "5 (45.5)",
+            "0 (0.0)",
+            "7 (70.0)"
+          ],
+          [
+            "",
+            "",
+            "n-RM sample. (n (%))",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "29",
+            "",
+            "31",
+            ""
+          ],
+          [
+            "H:",
+            "W",
+            "5 (22.7)",
+            "9 (40.1)",
+            "1 (5.3)",
+            "4 (21.1)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "2 (28.6)",
+            "0 (0.0)",
+            "4 (33.3)"
+          ],
+          [
+            "DH:",
+            "W",
+            "11 (50.0)",
+            "7 (31.8)",
+            "17 (84.5)",
+            "5 (26.3)"
+          ],
+          [
+            "",
+            "C",
+            "7 (100.0)",
+            "2 (28.6)",
+            "12 (100.0)",
+            "2 (16.7)"
+          ],
+          [
+            "SDH:",
+            "W",
+            "6 (27.3)",
+            "6 (27.3)",
+            "1 (5.3)",
+            "10 (52.6)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "3 (42.9)",
+            "0 (0.0)",
+            "6 (50.0)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 18,
+          "column_count": 6,
+          "has_headers": false
+        }
+      },
+      "note": "W: summer measurement; C: winter measurement; CO: urine color; DH: dehydrated; H: hydrated; SDH: seriously dehydrated; USG: urine specific gravity. Variables are expressed as n (%).",
+      "coords": []
+    },
+    {
+      "id": "tab_6",
+      "label": "6",
+      "head": "Table 6 .",
+      "type": "table",
+      "desc": "Hydration status as a function of the male competitive level.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "U19-17",
+            "",
+            "U23-21",
+            ""
+          ],
+          [
+            "",
+            "",
+            "CO",
+            "USG",
+            "CO",
+            "USG"
+          ],
+          [
+            "",
+            "",
+            "RM sample. (n (%))",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "6",
+            "",
+            "10",
+            ""
+          ],
+          [
+            "H:",
+            "W",
+            "0 (0.0)",
+            "0 (0.0)",
+            "0 (0.0)",
+            "2 (20.0)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "1 (16.7)",
+            "0 (0.0)",
+            "1 (10.0)"
+          ],
+          [
+            "DH:",
+            "W",
+            "4 (66.7)",
+            "2 (33.3)",
+            "9 (90.0)",
+            "3 (30.0)"
+          ],
+          [
+            "",
+            "C",
+            "6 (100.0)",
+            "2 (33.3)",
+            "10 (100.0)",
+            "2 (20.0)"
+          ],
+          [
+            "SDH:",
+            "W",
+            "2 (33.3)",
+            "4 (66.7)",
+            "1 (10.0)",
+            "5 (50.0)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "3 (50.0)",
+            "0 (0.0)",
+            "7 (70.0)"
+          ],
+          [
+            "",
+            "",
+            "n-RM sample. (n (%))",
+            "",
+            ""
+          ],
+          [
+            "n",
+            "",
+            "27",
+            "",
+            "31",
+            ""
+          ],
+          [
+            "H:",
+            "W",
+            "1 (4.8)",
+            "3 (14.3)",
+            "1 (5.3)",
+            "4 (21.1)"
+          ],
+          [
+            "",
+            "C",
+            "0 (0.0)",
+            "0 (0.0)",
+            "0 (0.0) *",
+            "4 (33.3)"
+          ],
+          [
+            "DH:",
+            "W",
+            "18 (85.7)",
+            "9 (42.9)",
+            "17 (84.5)",
+            "5 (26.3)"
+          ],
+          [
+            "",
+            "C",
+            "4 (66.7)",
+            "1 (16.7)",
+            "12 (100.0) *",
+            "2 (16.7)"
+          ],
+          [
+            "SDH:",
+            "W",
+            "2 (9.5)",
+            "9 (42.9)",
+            "1 (5.3)",
+            "10 (52.6)"
+          ],
+          [
+            "",
+            "C",
+            "2 (33.3)",
+            "5 (83.3)",
+            "0 (0.0) *",
+            "6 (50.0)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 18,
+          "column_count": 6,
+          "has_headers": false
+        }
+      },
+      "note": "W: summer measurement; C: winter measurement; CO: urine color; DH: dehydrated; H: hydrated; SDH: seriously dehydrated; USG: urine specific gravity. Variables are expressed as n (%). * p < 0.05 hydration status vs. team. W: summer measurement; C: winter measurement; CO: urine color; DH: dehydrated; H: hydrated; SDH: seriously dehydrated; USG: urine specific gravity. Variables are expressed as n (%). * p < 0.05 hydration status vs. team.",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Nutrition in Team Sports",
+      "authors": [
+        "I Mujika",
+        "L Burke"
+      ],
+      "journal": "Ann. Nutr. Metab",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "57",
+      "page_start": "26",
+      "page_end": "35",
+      "doi": "10.1159/000322700",
+      "notes": "Suppl. 2"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Characteristics of Very High Intensity Runs of Soccer Players in Relation to Their Playing Position and Playing Half in the 2013-14 Spanish La Liga Season",
+      "authors": [
+        "J Rivilla-García",
+        "L Calvo",
+        "S Jiménez-Rubio",
+        "V Paredes-Hernández",
+        "A Muñoz",
+        "R Van Den Tillaar",
+        "A Navandar"
+      ],
+      "journal": "J. Hum. Kinet",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "66",
+      "page_start": "213",
+      "page_end": "222",
+      "doi": "10.2478/hukin-2018-0058"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "authors": [
+        "F Dolci",
+        "N Hart",
+        "A Kilding",
+        "P Chivers",
+        "B Piggott",
+        "T Spiteri"
+      ],
+      "journal": "Physical and Energetic Demand of Soccer: A Brief Review. Strength Cond. J",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "42",
+      "page_start": "70",
+      "page_end": "77",
+      "doi": "10.1519/SSC.0000000000000533"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "UEFA Expert Group Statement on Nutrition in Elite Football. Current Evidence to Inform Practical Recommendations and Guide Future Research",
+      "authors": [
+        "J Collins",
+        "R Maughan",
+        "M Gleeson",
+        "J Bilsborough",
+        "A Jeukendrup",
+        "J Morton",
+        "S Phillips",
+        "L Armstrong",
+        "L Burke",
+        "G Close"
+      ],
+      "journal": "Br. J. Sports Med",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "55",
+      "pages": "416",
+      "doi": "10.1136/bjsports-2019-101961"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Metabolic Response and Fatigue in Soccer",
+      "authors": [
+        "J Bangsbo",
+        "F Iaia",
+        "P Krustrup"
+      ],
+      "journal": "Int. J. Sports Physiol. Perform",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "2",
+      "page_start": "111",
+      "page_end": "127",
+      "doi": "10.1123/ijspp.2.2.111"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Fluid Balance, Thermoregulation and Sprint and Passing Skill Performance in Female Soccer Players. Scand",
+      "authors": [
+        "A Ali",
+        "R Gardiner",
+        "A Foskett",
+        "N Gant"
+      ],
+      "journal": "J. Med. Sci. Sports",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "21",
+      "page_start": "437",
+      "page_end": "445",
+      "doi": "10.1111/j.1600-0838.2009.01055.x"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "authors": [
+        "L Belval",
+        "Y Hosokawa",
+        "D Casa",
+        "W Adams",
+        "L Armstrong",
+        "L Baker",
+        "L Burke",
+        "S Cheuvront",
+        "G Chiampas",
+        "J González-Alonso"
+      ],
+      "journal": "Practical Hydration Solutions for Sports. Nutrients",
+      "publication_date": "1550",
+      "volume": "11",
+      "doi": "10.3390/nu11071550"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Fluid Balance in Team Sport Athletes and the Effect of Hypohydration on Cognitive, Technical, and Physical Performance",
+      "authors": [
+        "R Nuccio",
+        "K Barnes",
+        "J Carter",
+        "L Baker"
+      ],
+      "journal": "Sports Med",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "47",
+      "page_start": "1951",
+      "page_end": "1982",
+      "doi": "10.1007/s40279-017-0738-7"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "From Dehydration to Hyperhidration Isotonic and Diuretic Drinks and Hyperhydratant Aids in Sport",
+      "authors": [
+        "A Urdampilleta",
+        "S Gómez-Zorita"
+      ],
+      "journal": "Nutr. Hosp",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "29",
+      "page_start": "21",
+      "page_end": "25",
+      "doi": "10.3305/nh.2014.29.1.6775"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Fluid Intake of Children, Adolescents and Adults in Indonesia: Results of the 2016 Liq",
+      "authors": [
+        "P Laksmi",
+        "C Morin",
+        "J Gandy",
+        "L Moreno",
+        "S Kavouras",
+        "H Martinez",
+        "J Salas-Salvadó",
+        "I Guelinckx"
+      ],
+      "journal": "National Cross-Sectional Survey",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "7",
+      "page_start": "89",
+      "page_end": "100",
+      "doi": "10.1007/s00394-018-1740-z",
+      "notes": "Eur. J. Nutr"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "American College of Sports Medicine Position Stand. Exertional Heat Illness during Training and Competition",
+      "authors": [
+        "L Armstrong",
+        "D Casa",
+        "M Millard-Stafford",
+        "D Moran",
+        "S Pyne",
+        "W Roberts"
+      ],
+      "journal": "Med. Sci. Sports Exerc",
+      "publisher": "American College of Sports Medicine",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "39",
+      "page_start": "556",
+      "page_end": "572",
+      "doi": "10.1249/MSS.0b013e31802fa199"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Fluid Balance and Carbohydrate Intake of Elite Female Soccer Players during Training and Competition",
+      "authors": [
+        "C Tarnowski",
+        "I Rollo",
+        "J Carter",
+        "M Lizarraga-Dallo",
+        "M Oliva",
+        "T Clifford",
+        "L James",
+        "R Randell"
+      ],
+      "journal": "Nutrients",
+      "volume": "2022",
+      "pages": "3188",
+      "doi": "10.3390/nu14153188"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Myths and Methodologies: Making Sense of Exercise Mass and Water Balance",
+      "authors": [
+        "S Cheuvront",
+        "S Montain"
+      ],
+      "journal": "Exp. Physiol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "102",
+      "page_start": "1047",
+      "page_end": "1053",
+      "doi": "10.1113/EP086284"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Fluid and Electrolyte Balance in Elite Male Football (Soccer) Players Training in a Cool Environment",
+      "authors": [
+        "R Maughan",
+        "S Shirreffs",
+        "S Merson",
+        "C Horswill"
+      ],
+      "journal": "J. Sports Sci",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "23",
+      "page_start": "73",
+      "page_end": "79",
+      "doi": "10.1080/02640410410001730115"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Water Balance and Salt Losses in Competitive Football",
+      "authors": [
+        "R Maughan",
+        "P Watson",
+        "G Evans",
+        "N Broad",
+        "S Shirreffs"
+      ],
+      "journal": "Int. J. Sport Nutr. Exerc. Metab",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "17",
+      "page_start": "583",
+      "page_end": "594",
+      "doi": "10.1123/ijsnem.17.6.583"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Errors in the Estimation of Hydration Status from Changes in Body Mass",
+      "authors": [
+        "R Maughan",
+        "S Shirreffs",
+        "J Leiper"
+      ],
+      "journal": "J. Sports Sci",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "25",
+      "page_start": "797",
+      "page_end": "804",
+      "doi": "10.1080/02640410600875143"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Influence of Dehydration on Intermittent Sprint Performance",
+      "authors": [
+        "J.-K Davis",
+        "C Laurent",
+        "K Allen",
+        "J Green",
+        "N Stolworthy",
+        "T Welch",
+        "M Nevett"
+      ],
+      "journal": "J. Strength Cond. Res",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "29",
+      "page_start": "2586",
+      "page_end": "2593",
+      "doi": "10.1519/JSC.0000000000000907"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Comparison of Regional Patch Collection vs. Whole Body Washdown for Measuring Sweat Sodium and Potassium Loss during Exercise",
+      "authors": [
+        "L Baker",
+        "J Stofan",
+        "A Hamilton",
+        "C Horswill"
+      ],
+      "journal": "J. Appl. Physiol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "107",
+      "page_start": "887",
+      "page_end": "895",
+      "doi": "10.1152/japplphysiol.00197.2009"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Hydration and Physical Performance",
+      "authors": "B Murray",
+      "journal": "J. Am. Coll. Nutr",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "26",
+      "doi": "10.1080/07315724.2007.10719656",
+      "identifiers": {
+        "analytic_identifiers_unknown": "542S-548S",
+        "biblstruct_identifiers_unknown": "542S-548S"
+      }
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "American College of Sports Medicine Joint Position Statement. Nutrition and Athletic Performance",
+      "authors": [
+        "D Thomas",
+        "K Erdman",
+        "L Burke"
+      ],
+      "journal": "Med. Sci. Sports Exerc",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "48",
+      "page_start": "543",
+      "page_end": "568",
+      "doi": "10.1249/MSS.0000000000000852"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Sweat Rate and Sweat Electrolyte Composition in International Female Soccer Players during Game Specific Training",
+      "authors": [
+        "A Kilding",
+        "H Tunstall",
+        "E Wraith",
+        "M Good",
+        "C Gammon",
+        "C Smith"
+      ],
+      "journal": "Int. J. Sports Med",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "30",
+      "page_start": "443",
+      "page_end": "447",
+      "doi": "10.1055/s-0028-1105945"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Comparison of Sweat Loss Estimates for Women during Prolonged High-Intensity Running",
+      "authors": [
+        "S Cheuvront",
+        "E Haymes",
+        "M Sawka"
+      ],
+      "journal": "Med. Sci. Sports Exerc",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "34",
+      "page_start": "1344",
+      "page_end": "1350",
+      "doi": "10.1097/00005768-200208000-00017"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Differences in Body Composition between Playing Positions in Men's Professional Soccer: A Systematic Review with",
+      "authors": [
+        "J Sebastiá-Rico",
+        "J Martínez-Sanz",
+        "N González-Gálvez",
+        "J Soriano"
+      ],
+      "journal": "Meta-Analysis. Appl. Sci",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "13",
+      "doi": "10.3390/app13084782"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Anthropometric Values in Spanish Elite Soccer: Differences between Divisions and Playing Positions",
+      "authors": [
+        "M Porta",
+        "J Sebastiá-Rico",
+        "J Martínez-Sanz",
+        "C Contreras",
+        "R Vaquero-Cristóbal",
+        "P López-Cáceres"
+      ],
+      "journal": "Appl. Sci",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "13",
+      "doi": "10.3390/app132011441"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Analysis of the Distances Covered by First Division Brazilian Soccer Players Obtained with an Automatic Tracking Method",
+      "authors": [
+        "R Barros",
+        "M Misuta",
+        "R Menezes",
+        "P Figueroa",
+        "F Moura",
+        "S Cunha",
+        "R Anido",
+        "N Leite"
+      ],
+      "journal": "J. Sports Sci. Med",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "6",
+      "page_start": "233",
+      "page_end": "242"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Performance Characteristics According to Playing Position in Elite Soccer",
+      "authors": [
+        "V Di Salvo",
+        "R Baron",
+        "H Tschan",
+        "F Calderon Montero",
+        "N Bachl",
+        "F Pigozzi"
+      ],
+      "journal": "Int. J. Sports Med",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "28",
+      "page_start": "222",
+      "page_end": "227",
+      "doi": "10.1055/s-2006-924294"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Fluid Balance, Sweat Na + Losses, and Carbohydrate Intake of Elite Male Soccer Players in Response to Low and High Training Intensities in Cool and Hot Environments",
+      "authors": [
+        "I Rollo",
+        "R Randell",
+        "L Baker",
+        "J Leyes",
+        "D Medina Leal",
+        "A Lizarraga",
+        "J Mesalles",
+        "A Jeukendrup",
+        "L James",
+        "J Carter"
+      ],
+      "journal": "Nutrients",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "13",
+      "doi": "10.3390/nu13020401"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "STROBE Initiative Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): Explanation and Elaboration",
+      "authors": [
+        "J Vandenbroucke",
+        "E Von Elm",
+        "D Altman",
+        "P Gøtzsche",
+        "C Mulrow",
+        "S Pocock",
+        "C Poole",
+        "J Schlesselman",
+        "M Egger"
+      ],
+      "journal": "Epidemiol. Camb. Mass",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "18",
+      "page_start": "805",
+      "page_end": "835",
+      "doi": "10.1097/EDE.0b013e3181577511"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Basic Human Body Measurements for Technological Design-Part 1: Body Measurement Definitions and Landmarks",
+      "publisher": "Spanish Association for Standardization",
+      "publication_date": "2017",
+      "year": 2017,
+      "identifiers": {
+        "monograph_identifiers_unknown": "ISO 7250-1:2017",
+        "biblstruct_identifiers_unknown": "ISO 7250-1:2017"
+      }
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "International Standards for Anthropometric Assessment; International Society for the Advancement of Kinanthropometry (ISAK): Glasgow, UK",
+      "authors": [
+        "F Esparza-Ros",
+        "R Vaquero-Cristóbal",
+        "M Marfell-Jones"
+      ],
+      "publication_date": "2019",
+      "year": 2019,
+      "identifiers": {
+        "monograph_identifiers_unknown": "978-84-92986-15-6",
+        "biblstruct_identifiers_unknown": "978-84-92986-15-6"
+      }
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "A desidratação corporal de atletas amadores de futsal",
+      "authors": [
+        "M Martins Nobrega",
+        "J Tumiski",
+        "K Jorge",
+        "R Worms",
+        "W Mendes Rosa",
+        "J Bohn Zanoni",
+        "Coppi",
+        "A Navarro"
+      ],
+      "journal": "Rev. Bras. Prescrição E Fisiol. Exerc",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "1",
+      "pages": "4"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Urinary Indices of Hydration Status",
+      "authors": [
+        "L Armstrong",
+        "C Maresh",
+        "J Castellani",
+        "M Bergeron",
+        "R Kenefick",
+        "K Lagasse",
+        "D Riebe"
+      ],
+      "journal": "Int. J. Sport Nutr",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "4",
+      "page_start": "265",
+      "page_end": "279",
+      "doi": "10.1123/ijsn.4.3.265"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "IOC Consensus Statement on Recommendations and Regulations for Sport Events in the Heat",
+      "authors": [
+        "S Racinais",
+        "Y Hosokawa",
+        "T Akama",
+        "S Bermon",
+        "X Bigard",
+        "D Casa",
+        "A Grundstein",
+        "O Jay",
+        "A Massey",
+        "S Migliorini"
+      ],
+      "journal": "Br. J. Sports Med. 2023",
+      "volume": "57",
+      "page_start": "8",
+      "page_end": "25"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Normative Data for Sweating Rate, Sweat Sodium Concentration, and Sweat Sodium Loss in Athletes: An Update and Analysis by Sport",
+      "authors": [
+        "K Barnes",
+        "M Anderson",
+        "J Stofan",
+        "K Dalrymple",
+        "A Reimel",
+        "T Roberts",
+        "R Randell",
+        "C Ungaro",
+        "L Baker"
+      ],
+      "journal": "J. Sports Sci",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "37",
+      "page_start": "2356",
+      "page_end": "2366",
+      "doi": "10.1080/02640414.2019.1633159"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Water and Electrolyte Needs for Football Training and Match-Play",
+      "authors": [
+        "S Shirreffs",
+        "M Sawka",
+        "M Stone"
+      ],
+      "journal": "J. Sports Sci",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "24",
+      "page_start": "699",
+      "page_end": "707",
+      "doi": "10.1080/02640410500482677"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Fluid Intake Is a Strong Predictor of Outdoor Team Sport Pre-Season Training Performance",
+      "authors": [
+        "L Badham",
+        "S Stern",
+        "F O'connor",
+        "G Wijekulasuriya",
+        "G Corcoran",
+        "G Cox",
+        "V Coffey"
+      ],
+      "journal": "J. Sports Sci",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "41",
+      "page_start": "1",
+      "page_end": "7",
+      "doi": "10.1080/02640414.2023.2191093"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Effects of Training Intensity and Environmental Condition on the Hydration Status of Elite Football Players",
+      "authors": [
+        "V Sabou",
+        "C Rush",
+        "L Mason",
+        "G Dupont",
+        "J Louis"
+      ],
+      "journal": "Sci. Med. Footb",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "4",
+      "page_start": "329",
+      "page_end": "337",
+      "doi": "10.1080/24733938.2020.1761558"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Fluid Balance and Hydration Considerations for Women: Review and Future Directions",
+      "authors": [
+        "G Giersch",
+        "N Charkoudian",
+        "R Stearns",
+        "D Casa"
+      ],
+      "journal": "Sports Med",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "50",
+      "page_start": "253",
+      "page_end": "261",
+      "doi": "10.1007/s40279-019-01206-6"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Effect of Luteal Phase Elevation in Core Temperature on Forearm Blood Flow during Exercise",
+      "authors": [
+        "M Kolka",
+        "L Stephenson"
+      ],
+      "journal": "J. Appl. Physiol",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "82",
+      "page_start": "1079",
+      "page_end": "1083",
+      "doi": "10.1152/jappl.1997.82.4.1079"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Role of Basal Hormones on Sweat Rate and Sweat Na+ Loss in Elite Women Soccer Players",
+      "authors": [
+        "M Castro-Sepulveda",
+        "J Cancino",
+        "S Jannas-Vela",
+        "F Jesam",
+        "C Lobos",
+        "J Del Coso",
+        "H Zbinden-Foncea"
+      ],
+      "journal": "Int. J. Sports Med",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "41",
+      "page_start": "646",
+      "page_end": "651",
+      "doi": "10.1055/a-1165-2072"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Collegiate Soccer Players Consistently Underestimate Practice Sweat Losses Regardless of Practice Sweat Loss Volume",
+      "authors": [
+        "B Davis",
+        "L Bowling",
+        "T Dean",
+        "S Knight",
+        "M Robinson",
+        "A Russell",
+        "E O'neal"
+      ],
+      "journal": "Montenegrin J. Sports Sci. Med",
+      "volume": "2022",
+      "page_start": "65",
+      "page_end": "70"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Feasibility Study of an Educational Intervention to Improve Water Intake in Adolescent Soccer Players: A Two-Arm, Non-Randomized Controlled Cluster Trial",
+      "authors": [
+        "R Martín-Payo",
+        "M Fernández-Álvarez",
+        "E Zabaleta-Del-Olmo",
+        "R García-García",
+        "X González-Méndez",
+        "S Carrasco-Santos"
+      ],
+      "journal": "Int. J. Environ. Res. Public Health",
+      "publication_date": "1339",
+      "volume": "18",
+      "doi": "10.3390/ijerph18031339"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Comparison of the Effects of Different Forms of Nutrition Education on Adolescent Male Soccer Players",
+      "authors": [
+        "Z Gao",
+        "S Wang",
+        "L Peng",
+        "L Sun",
+        "P Qiu",
+        "B Bai",
+        "Q Zhang",
+        "J Wu",
+        "Y Zha",
+        "F Zhu"
+      ],
+      "journal": "Int. J. Environ. Res. Public Health",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "19",
+      "doi": "10.3390/ijerph192113803"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Effects of Nutrition Education Interventions in Team Sport Players. A Systematic Review",
+      "authors": [
+        "S Sánchez-Díaz",
+        "J Yanci",
+        "D Castillo",
+        "A Scanlan",
+        "J Raya-González"
+      ],
+      "journal": "Nutrients",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "12",
+      "doi": "10.3390/nu12123664"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Pre-Exercise Hypohydration Prevalence in Soccer Players: A Quantitative Systematic Review",
+      "authors": [
+        "L Chapelle",
+        "B Tassignon",
+        "N Rommers",
+        "E Mertens",
+        "P Mullie",
+        "P Clarys"
+      ],
+      "journal": "Eur. J. Sport Sci",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "20",
+      "page_start": "744",
+      "page_end": "755",
+      "doi": "10.1080/17461391.2019.1669716"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Influence of Exogenous Factors Related to Nutritional and Hydration Strategies and Environmental Conditions on Fatigue in Endurance Sports: A Systematic Review with Meta-Analysis",
+      "authors": [
+        "R Pellicer-Caller",
+        "R Vaquero-Cristóbal",
+        "N González-Gálvez",
+        "L Abenza-Cano",
+        "J Horcajo",
+        "La De",
+        "R Vega-Marcos"
+      ],
+      "journal": "Nutrients",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "15",
+      "doi": "10.3390/nu15122700"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Energy Intake and Expenditure of Professional Soccer Players of the English Premier League: Evidence of Carbohydrate Periodization",
+      "authors": [
+        "L Anderson",
+        "P Orme",
+        "R Naughton",
+        "G Close",
+        "J Milsom",
+        "D Rydings",
+        "A O'boyle",
+        "R Di Michele",
+        "J Louis",
+        "C Hambly"
+      ],
+      "journal": "Int. J. Sport Nutr. Exerc. Metab",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "27",
+      "page_start": "228",
+      "page_end": "238",
+      "doi": "10.1123/ijsnem.2016-0259"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Métodos de evaluación de la composición corporal: Una revisión actualizada de descripción, aplicación, ventajas y desventajas",
+      "authors": [
+        "O Moreira",
+        "D Aubin",
+        "C De Oliveira",
+        "R Luján"
+      ],
+      "journal": "Arch. Med. Deporte Rev. Fed. Esp. Med. Deporte Confed. Iberoam. Med. Deporte",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "32",
+      "page_start": "387",
+      "page_end": "394"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Body Composition of Male Professional Soccer Players Using Different Measurement Methods: A Systematic Review and Meta-Analysis",
+      "authors": [
+        "J Sebastiá-Rico",
+        "J Soriano",
+        "N González-Gálvez",
+        "J Martínez-Sanz"
+      ],
+      "journal": "Nutrients",
+      "publication_date": "1160",
+      "volume": "15",
+      "doi": "10.3390/nu15051160"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "La bioimpedancia eléctrica como método de estimación de la composición corporal, normas prácticas de utilización",
+      "authors": [
+        "J Alvero-Cruz",
+        "L Correas Gómez",
+        "M Ronconi",
+        "Fernández",
+        "R Vázquez",
+        "J Porta I Manzañido"
+      ],
+      "journal": "Rev. Andal. Med. Deporte",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "4",
+      "page_start": "167",
+      "page_end": "174"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods",
+      "publisher": "Disclaimer/Publisher's Note",
+      "notes": "instructions or products referred to in the content"
+    }
+  ]
+}

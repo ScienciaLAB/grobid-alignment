@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main"></title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-03-12">12 Mar 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Shumin</forename><surname>Chermain</surname></persName>
+							<email>chermain_wong@imh.com.sg</email>
+						</author>
+						<author>
+							<persName><roleName>MPsych</roleName><forename type="first">Yee</forename><forename type="middle">Ming</forename><surname>Wong</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MMed</roleName><forename type="first">Pih</forename><surname>Mok</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Faith</forename><surname>Yng</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>BA (Hons), Hwei</roleName><forename type="first">Ming</forename><forename type="middle">Teresa</forename><surname>Wong</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MAAT</roleName><forename type="first">Boh</forename><surname>Thia</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Jessica</forename><surname>Sze</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MSc</roleName><forename type="first">Wei</forename><surname>Chan</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Jonathan</forename><surname>Li</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MA</roleName><forename type="first">Mt-Bc</forename><surname>Tang</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ms</forename><surname>Chermain</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shumin</forename><surname>Wong</surname></persName>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">753 Commentary</orgName>
+								<orgName type="department" key="dep2">Department of Mood and Anxiety</orgName>
+								<orgName type="institution">Institute of Mental Health</orgName>
+								<address>
+									<country key="SG">Singapore</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Senior Clinical Psychologist and Deputy Head</orgName>
+								<orgName type="department" key="dep2">Mood Disorders Unit</orgName>
+								<orgName type="institution">Institute of Mental Health</orgName>
+								<address>
+									<addrLine>10 Buangkok View</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department">Buangkok Green Medical Park</orgName>
+								<address>
+									<postCode>539747</postCode>
+									<country key="SG">Singapore</country>
+								</address>
+							</affiliation>
+						</author>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2021-03-12">12 Mar 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">7BDED9675E22DB7CF56925CE9DC48FB5</idno>
+					<note type="submission">Received: 16 Jun 2020 Accepted: 15 Nov 2020</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>The Mood Disorders Unit (MDU) at the Institute of Mental Health is the only specialised service that is providing tertiary psychiatric treatment for adults with depression and bipolar disorder in Singapore. One of the hallmarks of our therapeutic approach is the transdisciplinary group-based therapy programmes that are offered in both the inpatient and outpatient settings. While the inpatient therapy programme promoted stabilisation and insight, the outpatient day therapy programme was designed to provide critical ongoing interventions and support following short-term acute inpatient treatment, alongside individual follow-up. With the onset of the COVID-19 pandemic, social distancing and infection control measures implemented at the national and hospital levels disrupted access to mental health services, including the physical gathering of staff and patients for these groups. In order to preserve the urgent need for treatment continuity and to respond to the rise in COVID-19-related distress, the group therapy programme was promptly adapted for remote online delivery and access. This paper describes the chronological development of the provision of online day therapy services, including barriers, successes and strategies encountered by patients and facilitators, and concludes with our preliminary reflections.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>BACKGROUND AND EVIDENCE</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Group therapy for mood disorders</head><p>The MDU Day Therapy Programme originated from research demonstrating the efficacy of group therapies in treating individuals with mood disorders. <ref type="bibr" target="#b0">[1]</ref> Treatment delivery in a group format provides benefits through therapeutic factors unique to groups, such as universality, group cohesiveness and interpersonal learning. <ref type="bibr" target="#b1">[2]</ref> Further, group formats have been found to produce statistically equivalent outcomes to individual formats when comparing identical treatments, patients and doses. <ref type="bibr" target="#b2">[3]</ref> In major depressive disorder, psychosocial interventions delivered in a group format are efficacious in acute treatment as well as in reducing the rates of relapse and/or recurrence of depression in pharmacologically treated individuals. <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5]</ref> Specifically, group-based psychotherapy, <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b6">7]</ref> psychoeducation, <ref type="bibr" target="#b7">[8]</ref> peer support, <ref type="bibr" target="#b8">[9]</ref> music therapy <ref type="bibr" target="#b9">[10]</ref> and art psychotherapy have been shown to have positive effects on depressive symptoms, quality of life and overall mental well-being. Similarly, in bipolar disorder, adjunctive group-based psychosocial interventions have been found to be useful for acute depressive episodes as well as in maintenance treatment to prevent relapse and restore quality of life to the individual and family. <ref type="bibr" target="#b10">[11]</ref> There is positive evidence for psychoeducation, psychotherapy and peer support being delivered in a group format during the maintenance phase of bipolar disorder.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evidence for telemental health</head><p>Telemental health refers to the delivery of mental health services via digital means in a non in-person situation. Research has demonstrated that telemental health is as effective as in-person care and increases access to care for patients from a range of age groups and conditions. <ref type="bibr" target="#b11">[12]</ref> A recent systematic review has found that telepsychology delivered by video teleconferencing and phone is effective for depression, anxiety and adjustment disorder. <ref type="bibr" target="#b12">[13]</ref> Another systematic review comparing video teleconferencing or telephone-based telemental health treatments to in-person treatment delivery also found comparable levels of treatment satisfaction as well as similar ratings of therapeutic alliance. <ref type="bibr" target="#b13">[14]</ref> However, some results suggest the potential for decreased satisfaction associated with technological factors that influence video teleconferencing quality and poorer perceived alliance between individual patients and the group therapist when such delivery methods are used for group treatment. The authors concluded that deliberate onboarding and focus on the patient experience in treatment may be useful in group treatments delivered via telemental health.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MDU online therapy programme</head><p>The original in-person MDU Day Therapy Programme consisted of a range of peer support, activity, psychoeducation and therapy groups facilitated by peer support specialists, an art psychotherapist, medical social workers, clinical psychologists and case managers in the hospital setting. Some of these groups, such as the psychoeducation, peer support, activity and music therapy groups, were non-chargeable, had minimal patient selection and were on a drop-in basis, while the more structured psychotherapy groups were more selective, chargeable and required a compulsory commitment of 4-12 sessions.</p><p>To expeditiously close the treatment gap caused by social distancing measures and maximise access to treatment in the initial phase, priority was given to transitioning to an online format the non-chargeable open groups that had minimal patient selection and would be of most therapeutic value in the context of the pandemic. An exception was the art Adapting a mood disorders group therapy programme for the screen in the time of COVID-19</p><p>acceptable given the context. Group facilitators also agreed that, on balance, it was worth adapting the processes and contents of the groups to meet the demand for service.</p><p>A review of the literature yielded one result, an exploration of the benefits and challenges experienced by patient care and providers at a specialty obsessive-compulsive disorder service that transitioned to virtual programming amid the COVID-19 outbreak. <ref type="bibr" target="#b14">[15]</ref> The authors concluded that anecdotal evidence appears to suggest that virtual intensive therapy may be a more feasible and cost-effective option for some individuals. However, it was necessary to address challenges such as patient motivation to transition to online therapy, confidentiality, privacy and a diluted sense of social interaction.</p><p>Consequently, the MDU team adapted existing best practice guidelines <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> to the local context and patient population to address the ethical and clinical considerations through the following: (a) logistics management; (b) onboarding participants to take ownership of protecting the frame; and (c) adapting the tasks of the facilitators during sessions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>LOGISTICS MANAGEMENT</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secure technological platforms</head><p>Given the rapid development of stay-home measures, existing technology was creatively adapted to allow for the provision of the MDU Online Day Therapy Programme. Referrals to the group programme were made during online Zoom team meetings, via the team's TigerText instant messaging group chat or via emails. Interested participants were provided a web link via email to kickstart the onboarding process. Before the start of each week's programme, participants were required to register their attendance for their preferred sessions and acknowledge informed consent and treatment agreement forms psychotherapy group, which was selective, chargeable and required a minimal participation of four sessions. Table <ref type="table" target="#tab_0">1</ref> describes the groups that were transitioned to the online format.</p><p>Between mid-May and mid-August 2020, a total of 51 group sessions were conducted with a total attendance of 140 participants and an average adherence rate of 66% among those who self-registered for the sessions. The majority of those who registered but did not attend cited last-minute scheduling conflicts. At the same time, due to the drop-in nature of the groups, there were also 13 participants who turned up without prior registration. Group attendance ranged from one to nine participants with an average of five participants per group. Unsurprisingly, the closed and chargeable art psychotherapy group had the highest adherence rate but also the lowest attendance due to challenges with recruitment. Patients who declined to transition to the online group stated a strong preference for the in-person format. Table <ref type="table">2</ref> illustrates the number of sessions, attendance and adherence rates for the respective groups. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ETHICAL AND CLINICAL CONSIDERATIONS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Technological upskilling and support</head><p>With the rapid introduction of new processes, an immediate challenge was helping facilitators and patients gain access to the online platforms. To mitigate challenges in navigating the online shift, a facilitator's guide detailing process flows and technical instructions was created. Facilitators who were more technologically savvy were also on hand to provide assistance to those with less experience. Similarly, patients who were unfamiliar with using Zoom were given a phone tutorial. Patients who were hesitant about attending the group via video conferencing were encouraged to try it at least once before deciding. Unfortunately, the online group format did exclude patients who remained uncomfortable with the format or did not have the necessary information technology resources such as a smartphone, computer or Wi-Fi connection. For these patients, one-to-one telecommunication was offered instead.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ONBOARDING PARTICIPANTS Online treatment agreement</head><p>Moving a group from a physical to a virtual setting constitutes a loss of control over the holding environment on the part of the facilitator. <ref type="bibr" target="#b18">[19]</ref> On a video conference, patients can choose their physical environments as well as what can be seen by other participants. As such, facilitators have to guide patients on taking ownership to protect the session. Facilitators onboarded patients for the online group programme through a revised treatment agreement with an additional segment designed to safeguard privacy, confidentiality and safety as well as to maximise the therapeutic potential of the online modality. Key features of the additional online group guidelines are described in Box 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reinforce boundaries</head><p>In spite of the revised treatment agreement, there were instances where participants were late for sessions, contributed unnecessary background noise or went about their daily activities (e.g. walking around, eating, working) during a session. To overcome the disruption caused by latecomers, reminder messages were sent 15 minutes before the session, the alarm bell that signalled the arrival of a new participant on Zoom was turned off, and the first ten minutes of some groups were used for icebreaker activities instead of introductions. In fact, it was observed that having 10-15-minute ice-breakers, such as getting each participant to connect over some fun facts about each other, facilitated the forming stage of the peer support groups. While facilitators initially used the mute function to silence participants who were making background noise, they eventually found that encouraging participants to</p><p>Table 2. Sessions conducted, attendance and adherence rates. Group No. of sessions Attendance (mean±SD) Adherence rate (%) Peer support 11 40 (3.72±1.42) 68 Psychoeducation 12 46 (4.00±2.26) 63 Activity 9 30 (3.57±1.45) 75 Family-focused 4 11 (3.50±0.58) 61 Music therapy 8 13 (1.80±0.71) 59 Art psychotherapy 7 11 (1.57±0.53) 79 Total 51 140 (5.00±1.72) 66 SD: standard deviation Box 1. Mood Disorders Unit online group guidelines.</p><p>1. The agreements on limits of confidentiality and safety that apply during your regular face-to-face sessions similarly apply to online video sessions. 2. The Meeting ID, URL and room password provided to you to join the online video group are for your use only and are not to be shared. 3. Participation in the online video group should be done in a quiet and private space. It is important that there be no one within hearing or visual proximity of your digital device during the group. This honours the privacy of others in the group and allows everyone to engage fully and safely. 4. It is important to be punctual. No participants will be allowed to enter the room ten minutes after the group session has started. 5. Confidentiality of materials that arise from the group session applies. This includes, and is not limited to, personal sharing, images and music created, and discussions by all in the group. 6. There will be no unauthorised recording, screenshot/photo-taking at all times during the online group, and therefore no unauthorised dissemination of audio/visual recordings to others. 7. It is strongly encouraged that your webcam/video device remains on during the online group. This allows us to check in with each other during the process and offers each other visual cues. In the event you may need to step away from or turn off the video, please inform the facilitator using the chat function. 8. Please try to stay focused on the group interactions, ensuring that there are no interruptions, including phone calls, emails or texting, during the entire session. 9. Should you need to leave the session prematurely, please inform the facilitator via chat or video before doing so.</p><p>keep themselves unmuted allowed for spontaneous responses such as laughter, exclamations of surprise and expressions of acknowledgement through 'mm-hmm', which contributed to a more natural atmosphere of warmth within the group. Nevertheless, after being reminded to adhere to the terms of the group agreement, participants were more able to stay focused on the group interactions and minimise interruptions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Psychological safety</head><p>It is worth acknowledging that the provision of and participation in groups online required a creative and courageous spirit on the part of both facilitators and patients. This was especially apparent in the art psychotherapy and music therapy groups.</p><p>Engaging in deep and personal processes of reflection, creation and expression in a space outside of the therapy room can be foreign and friendly at once. Where patients previously had art media and a holding environment provided for them within the controlled setting of the outpatient clinic, they now used what was available in their personal spaces and sat alone physically with the images produced. <ref type="bibr" target="#b19">[20,</ref><ref type="bibr" target="#b20">21]</ref> Participants who attended these groups reported that while trying something different was frightening, they also felt safe to explore, take risks and maintain relationships during this time of social distancing. <ref type="bibr" target="#b21">[22]</ref> As for patients who lack the physical or emotional safety, personal space or privacy at home that are required to commit to engaging in a therapeutic encounter, one-to-one sessions or support through phone may be offered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ADAPTING TASKS OF GROUP FACILITATORS DURING SESSIONS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Increased facilitator presence</head><p>Apart from a shift in ownership of the physical setting of the group from the facilitator to participant, the sense of embodied presence that is so valuable in face-to-face interactions may be diluted within an online modality. <ref type="bibr" target="#b18">[19]</ref> The absence of the body and of actual body-to-body and body-to-environment communication and regulation made it challenging to create a holding environment. <ref type="bibr" target="#b22">[23,</ref><ref type="bibr" target="#b23">24]</ref> Having multiple distractions together with the screen barrier further diluted the perceived presence of the facilitator. The gaze was also missing and participants could not see that the facilitator or another member was looking at them. The focus of the camera on participants' faces at the exclusion of the rest of the body also limited the non-verbal cues available. Affect regulation through the somatic, physical and emotional presence of the facilitators and participants seemed compromised. Consequently, facilitators had to create more online presence by using deliberate self-disclosure of their experiences in the moment and be more active and creative in eliciting and bridging the experiences of participants. Similarly the facilitators had to overcome the limitations of the disembodied environment by learning to better read facial expressions and asking group members to report their bodily sensations and internal processes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Increased engagement with technological functions</head><p>In the peer support, psychoeducation and activity groups, participants were encouraged to use the Zoom in-app reactions (clap and thumbs-up) to provide validation and encouragement to each other. To engage participants at a deeper experiential level, external websites hosting activities (e.g. guided Zentangle and Skribbl.io), Zoom polls as well as screen sharing of presentation slides and YouTube videos were also employed. In social work groups, to aid participants who had difficulty accessing their internal processes, visual cues were provided in the form of pictures on the session slides using the share screen function, for participants to select from and identify with. This proved to be an effective way to not only help participants to express themselves but also promote group cohesion, especially when they identified with each other over a common picture. Group facilitators discovered that when participants kept their video turned on when interacting over the online platform, it allowed for the observation of oneself on the screen in real time, akin to looking into a mirror. This function, when tapped on, has the potential of putting participants into an observer perspective, where they can examine themselves and how they come across to others. This is especially relevant in social work groups where there is a strong emphasis on systemic ideas, requiring participants to contend with the fact that what they do can create an impact on others, and vice versa. This ability to look at oneself on the screen provided a powerful and unique opportunity for facilitators to invite participants into a process of examining their relationship with themselves, which is a systemic idea valued within the discipline of social work.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Adapting the group process</head><p>In the music therapy group, the use of facilitated song discussion, music improvisation and music composition as a group promoted group cohesion, elevated self-esteem and fostered a sense of accomplishment. In the art psychotherapy group, a single camera setup (most common for participating patients) limited the ability of the patients and therapist to observe the group and the processes of artmaking, as outward expressions of self, and concurrently gaze at the completed artworks, as they would in a physical meeting. The art therapist thus relied more heavily on the patients' awareness and mindfulness to track their personal processes, prompting patients to notice their own reactions as they made art.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Co-facilitation</head><p>It was unsurprisingly that juggling the technicalities of the online tools while mindfully attending to the new clinical aspects of working within a virtual space could be taxing for facilitators.</p><p>In groups that required more technical administration such as groups that were larger, open and that required the use of external applications, as in the psychoeducation, activity and social work groups, having a co-facilitator to share the tasks was found to be particularly helpful. Additionally, facilitators reflected that regardless of group size, as with in-person groups, it was clinically advantageous to have a co-facilitator who could exit the online group to attend to the needs of a participant who became distressed or disruptive, although there was only one such occasion in course of this pilot.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>OUTCOMES</head><p>Preliminary feedback from patients indicated an 86% average positive satisfaction rating based on the eight-question Client Satisfaction Questionnaire. <ref type="bibr" target="#b24">[25]</ref> Qualitative feedback indicated that participants felt they benefited from having a safe space to "reflect and gain new perspectives" and "share their views, feelings and experiences", and felt "supported", "encouraged" and "not alone". In terms of preference for the online or in-person group format, the response was neutral, although there were some requests for the online groups to be run during non-working hours. As outcomes were collected for the programme as a whole, we were not able to report outcomes for individual groups. Future outcomes could be segregated to account for inter-group differences.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>REFLECTIONS AND CONCLUSION</head><p>The COVID-19 pandemic has shaken our sense of physical and psychological safety on a global scale. It has also given us the opportunity to re-examine the way we way we live and work. Social distancing measures had threatened to worsen an already growing sense of social isolation. Devoid of the option to meet physically, the team at MDU was offered the chance to recreate the way we use technology to connect. Telemental health comes with its own host of ethical and clinical quandaries. However, in such an unprecedented time of crisis, we are grateful for how technology has allowed for the continued provision and participation of our therapy groups. In transitioning the day therapy programme to an online format, we had sought to attend closely to what happens behind and on screens to safeguard confidentiality, privacy and safety while maintaining quality of care.</p><p>Privacy, confidentiality and safety were protected through the use of secure licensed online platforms, a revised treatment agreement and onboarding of participants. To aid facilitators in adapting to the new processes and technicalities, the team found it helpful to provide a step-by-step facilitator's guide and have experienced facilitators on hand to provide technical assistance.</p><p>Having a co-facilitator to assist in tech administration while attending to the physical and psychological safety of the group was advantageous. Similarly, to transition participants to the online format, it was helpful to have an onboarding process: offering individual technical tutorials; talking them through a revised treatment agreement that detailed guidelines designed to safeguard privacy, confidentiality and safety; and reinforcing these guidelines through ongoing socialisation.</p><p>In particular, we found it necessary to reinforce punctuality and that participation should be done from a quiet and private space, video and audio should be turned on for the whole duration of the session as much as possible, and participants should remain focused on group interactions. For patients who did not have access to technological resources or a conducive physical environment, it was important to make available alternative means to access treatment, such as one-on-one telecommunication.</p><p>While addressing issues of diluted therapist presence and social interaction associated with being in a disembodied environment, it was crucial for facilitators to be more active in eliciting and bridging the experiences of participants.</p><p>Regardless of the type of group, inviting participants to take ownership by attending to their internal reactions as they unfolded moment by moment and reporting them offered them the opportunity to introspect on their relationship with themselves, others and the group content (i.e. art, music, family or subject). Further, creative use of technological tools such as Zoom in-app reactions, poll and chat functions as well as other online multiplayer activities served as another avenue for increasing social interaction among participants who may have more difficulty verbalising their experiences.</p><p>Anecdotally, it appeared that attendance was higher for online groups that were open, non-chargeable and inclusive, while adherence was better when it was a chargeable group with patient selection and prior agreement to commit to the course of the packaged intervention. In this case, as our primary objective in the initial phase was to promote treatment access and extend support in a timely manner to patients experiencing pandemic-exacerbated social isolation and distress, the former approach may have been more suitable. As for improving the attendance of formal packaged psychotherapy groups, more time to recruit a suitable pool of participants before beginning the group would be beneficial.</p><p>Overall user satisfaction ratings for the online group programme were high, and participants reported that they most valued having a safe space to share, relate and gain new perspectives while experiencing a sense of mutuality and universality. Facilitators also generally found the group format feasible and acceptable, with a notable preference for having a co-facilitator to share in technical and clinical administration.</p><p>An exception was the art psychotherapy group, for which, given the relatively poorer attendance, the facilitator and participants opted for individual online or in-person formats instead.</p><p>On balance, the team concluded that continuing to offer group-based telemental health services, and especially so during this pandemic, is a worthy pursuit that benefits tertiary psychiatric outpatients with mood disorders. We are currently in the midst of transitioning the programme's manualised psychotherapy groups (transdiagnostic Cognitive Behavioural Therapy <ref type="bibr" target="#b25">[26]</ref> and Interpersonal and Social Rhythm Therapy <ref type="bibr" target="#b26">[27]</ref> ) to an online format. This pilot has offered valuable insights into navigating ethical and clinical challenges related to offering online therapy groups in a local context. Other services wishing to offer group-based telemental health may benefit from these lessons learnt.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 . Description of the Mood Disorders Unit online groups. Group and description Group type Duration (hr) Facilitators Online platforms and materials Peer</head><label>1</label><figDesc>Family-focused group that explores family dynamics and relationships as contributing factors that help or hurt illness. Special attention is paid to the parenting journey, as families spend more time together at home during the pandemic.online via FormSG, a self-service form builder for public officers to create online forms that capture classified data. In the backend, group facilitators kept a Microsoft Excel database tracking all referrals and used a shared Microsoft Exchange email account and calendar for communication and scheduling.</figDesc><table><row><cell>Open</cell><cell>1.5</cell><cell>2 peer support</cell><cell>Zoom meeting</cell></row><row><cell></cell><cell></cell><cell>specialists</cell><cell></cell></row></table><note><p>Initial reservations regarding the shift to Internet-based group interventions centred around potential clinician and patient resistance, ethical issues such as privacy and confidentiality, safety, maintaining of boundaries and ensuring fair access to treatment, as well as possible dilution of the therapeutic alliance and group cohesion. At the same time, offering the opportunity for connection in a time of social isolation and delivering group content relevant to the ongoing pandemic in a time-sensitive manner seemed paramount. Informal focus group discussions among existing patients suggested that transitioning from physical to online groups was generally support: Peer-led support group with open sharing of experiences, setting of short-term goals and receiving of feedback. improvisation, and re-creative or performance, which addresses issues of self-concept, self-efficacy, and quality of life through music engagement that allows individuals to be heard, to build relationships, and to re-experience the wholeness of their own humanity.</p><p>Art psychotherapy: Visual art making involving processes of expression, creation, and reflection within an intentional and witnessed holding environment, that fosters self-awareness, increases one's sense of well-being, promotes reconciling of emotional and/or interpersonal conflicts, and offers insight and different perspectives.</p></note></figure>
+		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Access this article online</head><note type="other">Quick</note></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<monogr>
+		<title level="m" type="main">Bergin and Garfield&apos;s Handbook of Psychotherapy and Behaviour Change. 6 th ed</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Burlingame</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Strauss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Joyce</surname></persName>
+		</author>
+		<editor>Lambert JM</editor>
+		<imprint>
+			<publisher>John Wiley &amp; Sons</publisher>
+			<biblScope unit="volume">2013</biblScope>
+			<biblScope unit="page" from="640" to="689" />
+			<pubPlace>Hoboken, NJ</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Change mechanisms and effectiveness of small group treatments</note>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<monogr>
+		<title level="m" type="main">The Theory and Practice of Group Psychotherapy</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">D</forename><surname>Yalom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leszcz</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+			<publisher>Basic Books/Hachette Book Group</publisher>
+			<pubPlace>New York, NY</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Outcome differences between individual and group formats when identical and nonidentical treatments, patients, and doses are compared: A 25-year meta-analytic perspective</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Burlingame</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Seebeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Janis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Whitcomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Barkowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rosendahl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychotherapy (Chic)</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="446" to="461" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Four decades of outcome research on psychotherapies for adult depression: An overview of a series of meta-analyses</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cuijpers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can Psychol</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="7" to="19" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Efficacy of group CBT vs group information and support in relapse and recurrence of depression in adults</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Cassidy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Psychol Clin Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">305</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Group psychological therapies for depression in the community: Systematic review and meta-analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Huntley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Araya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salisbury</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Br J Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">200</biblScope>
+			<biblScope unit="page" from="184" to="190" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Efficacy and acceptability of group cognitive behavioral therapy for depression: A systematic review and meta-analysis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Okumura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ichikura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Affect Disord</title>
+		<imprint>
+			<biblScope unit="volume">164</biblScope>
+			<biblScope unit="page" from="155" to="164" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Effectiveness of psychoeducation for depression: A systematic review</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Tursi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Baes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">R</forename><surname>Camacho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Tofoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Juruena</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aust N Z J Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1019" to="1031" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Efficacy of peer support interventions for depression: A meta-analysis</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">N</forename><surname>Pfeiffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Heisler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Piette</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Valenstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Gen Hosp Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="29" to="36" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Effects of group drumming interventions on anxiety, depression, social resilience and inflammatory immune response among mental health service users</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fancourt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Perkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ascenso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Carvalho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Steptoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Williamon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">151136</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Yatham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kennedy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Parikh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schaffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Bond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Frey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bipolar Disord</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="97" to="170" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The effectiveness of telemental health: A 2013 review</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Hilty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Ferrer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Parish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Johnston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Callahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Yellowlees</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Telemed J E Health</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="444" to="454" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Efficacy of synchronous telepsychology interventions for people with anxiety, depression, posttraumatic stress disorder, and adjustment disorder: A rapid evidence assessment</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Varker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Brand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Terhaag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Phelps</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol Serv</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="621" to="635" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Patient perceptions of telemental health: Systematic review of direct comparisons to in-person psychotherapeutic treatments</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Jenkins-Guarnieri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Pruitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Luxton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Johnson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Telemed J E Health</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="652" to="660" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Transitioning to virtual programming amidst COVID-19 outbreak</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sequeira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alozie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fasteau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Lopez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Turner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Couns Psychol Q</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="538" to="553" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Joint Task Force for the Development of Telepsychology Guidelines for Psychologists. Guidelines for the practice of telepsychology</title>
+	</analytic>
+	<monogr>
+		<title level="j">Am Psychol</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="791" to="800" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Best practices in videoconferencing-based telemental health</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Shore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Yellowlees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Caudill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Johnston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Turvey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mishkind</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Telemed J E Health</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="827" to="832" />
+			<date type="published" when="2018-04">April 2018. 2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<monogr>
+		<title level="m" type="main">How to do group therapy using telehealth</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Whittingham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Martin</surname></persName>
+		</author>
+		<ptr target="https://www.apaservices.org/practice/legal/technology/group-therapy-telehealth-covid-19" />
+		<imprint>
+			<date type="published" when="2020-08-19">19 Aug 2020</date>
+			<publisher>American Psychological Association Services Inc</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">From the couch to the screen-online (group) therapy</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Weinberg</surname></persName>
+		</author>
+		<ptr target="https://www.agpa.org/docs/default-source/practice-resources--group-circle/" />
+	</analytic>
+	<monogr>
+		<title level="m">Newsletter of the American Group Psychotherapy Association</title>
+		<imprint>
+			<date type="published" when="2020-08-19">19 Aug 2020</date>
+		</imprint>
+	</monogr>
+	<note>group-circle-winter2020-final.pdf?sfvrsn= 1b0f98a9_2</note>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Looking together: Joint attention in art therapy</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Isserow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Art Ther</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="34" to="42" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">The role of art materials in the transferential relationship: Art psychotherapists&apos; perspective</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hilbuch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Snir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Regev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Orkibi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arts Psychother</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="19" to="26" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Art therapy in pandemics: Lessons for COVID-19</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Potash</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kalmanowitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Anand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Miller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Art Ther</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="105" to="107" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The challenges and experiences of psychotherapists working remotely during the coronavirus pandemic</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Mcbeath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Du Plock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bager-Charleson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Couns Psychother Res</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="394" to="405" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Koch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fuchs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Embodied arts therapies. Arts Psychother</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="276" to="280" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Assessment of client/patient satisfaction: Development of a general scale</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Larsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Attkisson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Hargreaves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Nguyen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eval Program Plann</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="197" to="207" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">The unified protocol for transdiagnostic treatment of emotional disorders compared with diagnosis-specific protocols for anxiety disorders: A randomized clinical trial</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Barlow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Farchione</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Bullis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Gallagher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Murray-Latin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sauer-Zavala</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="875" to="884" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Interpersonal and social rhythm therapy: Managing the chaos of bipolar disorder</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Swartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Kupfer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="593" to="604" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

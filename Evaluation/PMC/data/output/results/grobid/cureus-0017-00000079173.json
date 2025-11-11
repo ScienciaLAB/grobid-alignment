@@ -1,0 +1,283 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Navigating the Landscape of Direct-to-Consumer Telehealth Services",
+    "authors": [
+      "Deesha Desai",
+      "Ya-Han (crystal) Zhang",
+      "Ambika Nohria",
+      "Vartan Pahalyants",
+      "Ata Moshiri",
+      "Kristen Lo Sicco"
+    ],
+    "doi": "10.7759/cureus.79173",
+    "hash": "E47A5DA14DB8EC1EAEC52CF487C43C58",
+    "publication_date": "2025-02-17",
+    "publication_year": 2025,
+    "publisher": "Springer Science and Business Media LLC",
+    "journal": "Cureus",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Direct-to-consumer (DTC) telehealth platforms have enhanced healthcare accessibility and convenience, particularly for Individuals in remote areas or those with mobility limitations. These platforms offer virtual medical consultations and prescription services, improving access to treatment for conditions such as hair loss, anxiety, depression, and sexual dysfunction. However, concerns regarding limited physician oversight, lack of transparency in provider qualifications, privacy risks, and potential financial and legal vulnerabilities highlight the need for stricter regulations. Addressing these issues is crucial to ensure patient protection and trust as the use of DTC telehealth services continues to grow.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_4b340102",
+      "text": "With the introduction of telehealth services, direct-to-consumer (DTC) companies have emerged as prominent healthcare platforms. These platforms offer accessibility and convenience for conditions, including hair loss, anxiety, depression, and sexual dysfunction. However, while these platforms expand healthcare access, they require closer regulation to ensure patient protection.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Editorial"
+    },
+    {
+      "id": "p_6314c7c5",
+      "text": "DTC platforms enhance healthcare accessibility and convenience by virtually connecting patients with healthcare services, including prescription writing, potentially eliminating the need for traditional inperson visits. This is particularly beneficial for individuals in remote areas or those with mobility limitations, providing access to necessary medications and resources that might otherwise be difficult to obtain [1]. Furthermore, these platforms may save time and money for select patients [1].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 420,
+          "offset_end": 423
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 498,
+          "offset_end": 501
+        }
+      ],
+      "head_section": "Benefits of DTC platforms"
+    },
+    {
+      "id": "p_142f292f",
+      "text": "A central concern with DTC services is liability within terms and conditions agreements. Frequently, patients consent to services without a thorough review, leaving them vulnerable to medical oversight as well as financial and legal risks [2]. These vulnerabilities emphasize the necessity for greater transparency.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 239,
+          "offset_end": 242
+        }
+      ],
+      "head_section": "Identifying the issue"
+    },
+    {
+      "id": "p_1cdf252c",
+      "text": "Medically, a key issue lies in the lack of robust physician oversight [2]. Patients often navigate side effects without the guidance of an involved healthcare professional. This unilateral responsibility for medical decision-making places a heavy burden on patients, who may lack the necessary healthcare literacy to fully comprehend treatment implications.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 70,
+          "offset_end": 73
+        }
+      ],
+      "head_section": "Medical concerns"
+    },
+    {
+      "id": "p_7af03043",
+      "text": "Additionally, the lack of transparency in provider qualifications raises concern. Patients are often unsure about the training of their healthcare provider, raising doubts regarding the care received. This lack of clarity is amplified by the differences in state laws regarding the independent practice guidelines for healthcare providers, raising questions about the medical providers' abilities to prescribe medications in the region where the patient resides.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Medical concerns"
+    },
+    {
+      "id": "p_839b6d3d",
+      "text": "Moreover, privacy concerns, particularly the absence of Health Insurance Portability and Accountability Act (HIPAA) coverage, expose patients to the risk of unauthorized disclosure of their private health information. The use of specific language, such as business associates, further obscures the nature of the relationship between patients and providers, exacerbating privacy anxieties.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Medical concerns"
+    },
+    {
+      "id": "p_c3e5f289",
+      "text": "Financial complexities emerge as DTC companies may provide medication coverage without frequent consultations, risking unchecked usage [2]. Legal strategies, like clauses preventing class-action lawsuits and capping patient compensation, weaken protections. Furthermore, legal language blurs the line between business and clinical practices, with terms like individuals instead of patients, undermining patientphysician trust.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 135,
+          "offset_end": 138
+        }
+      ],
+      "head_section": "Financial and legal ramifications"
+    },
+    {
+      "id": "p_95412c37",
+      "text": "Additionally, there is a concerning push for expanded capacity to prescribe and treat. Lobbying initiatives, such as HB546, advocate for prescribing Schedule VI controlled substances via telemedicine [3]. These efforts raise concern for broadening potential avenues medications can be prescribed, possibly bypassing traditional safeguards and thorough clinical oversight.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 200,
+          "offset_end": 203
+        }
+      ],
+      "head_section": "Financial and legal ramifications"
+    },
+    {
+      "id": "p_58771e0b",
+      "text": "The reach of companies like hims & hers, as indicated by $872 million in revenue in 2023, underscores the urgency in addressing these issues [4]. Similarly, Ro's revenue reached $300 million in 2023, indicating rapid DTC platform expansion [5]. As these companies expand, it is essential to establish transparency and patient protection guidelines.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 141,
+          "offset_end": 144
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[5]",
+          "offset_start": 240,
+          "offset_end": 243
+        }
+      ],
+      "head_section": "Financial and legal ramifications"
+    },
+    {
+      "id": "p_c7e9b1cb",
+      "text": "In summary, DTC telehealth platforms enhance healthcare accessibility and convenience, especially for individuals in remote areas or those with mobility limitations. However, these benefits come with notable risks, including concerns regarding physician oversight, transparency in provider qualifications, and patient privacy. Financial and legal vulnerabilities also emerge from complex terms and conditions, potentially compromising patient protection and trust.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_a62f3baf",
+      "text": "Given the rapid expansion of DTC platforms, it is crucial to establish robust regulations that ensure transparency and safeguard patient interests. Balancing accessibility with comprehensive oversight and clear communication is essential to maximize the benefits of DTC telehealth while minimizing associated risks.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_e2b5891f",
+      "text": "All authors have reviewed the final version to be published and agreed to be accountable for all aspects of the work.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Additional Information Author Contributions"
+    },
+    {
+      "id": "p_c4c02b77",
+      "text": "In compliance with the ICMJE uniform disclosure form, all authors declare the following: Payment/services info: All authors have declared that no financial support was received from any organization for the submitted work. Financial relationships: All authors have declared that they have no financial relationships at present or within the previous three years with any organizations that might have an interest in the submitted work. Other relationships: All authors have declared that there are no other relationships or activities that could appear to have influenced the submitted work.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conflicts of interest:"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "this article Desai D D, Zhang Y, Nohria A, et al. (February 17, 2025) Navigating the Landscape of Direct-to-Consumer Telehealth Services. Cureus 17(2): e79173. DOI 10.7759/cureus.79173",
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Direct-to-consumer digital health",
+      "authors": [
+        "A Cohen",
+        "S Mathews",
+        "S Mathews"
+      ],
+      "journal": "Lancet Digit Health",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "2",
+      "doi": "10.1016/S2589-7500(20)30057-1?utm_medium=email&utm_source=transaction"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Direct to consumer telemedicine",
+      "authors": [
+        "T Elliott",
+        "J Shih"
+      ],
+      "journal": "Curr Allergy Asthma Rep",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "19",
+      "issue": "1",
+      "doi": "10.1007/s11882-019-0837-7?utm_medium=email&utm_source=transaction"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "hims & hers",
+      "publication_date": "2024-04-15",
+      "year": 2024,
+      "urls": [
+        "https://www.vpap.org/lobbying/client/360114-hims-hers/",
+        "https://www.vpap.org/lobbying/client/360114-hims-hers/"
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "hims & hers: Reports fourth quarter and full year 2023 financial results",
+      "publication_date": "2023-04-14",
+      "year": 2023,
+      "urls": [
+        "https://investors.hims.com/news/news-details/2024/Hims--Hers-Health-Inc.-Reports-Fourth-Quarter-and-Full-Year-2023-Fi...",
+        "https://investors.hims.com/news/news-details/2024/Hims--Hers-Health-Inc.-Reports-Fourth-Quarter-and-Full-Year-2023-Fi..."
+      ]
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "authors": "Desai",
+      "journal": "Cureus",
+      "publication_date": "2025",
+      "year": 2025,
+      "volume": "17",
+      "issue": "2",
+      "pages": "79173",
+      "doi": "10.7759/cureus.79173"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "authors": "Ro",
+      "publication_date": "2022-04-14",
+      "year": 2022,
+      "urls": [
+        "https://sacra.com/c/ro/",
+        "https://sacra.com/c/ro/"
+      ]
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "authors": "Desai",
+      "journal": "Cureus",
+      "publication_date": "2025",
+      "year": 2025,
+      "volume": "17",
+      "issue": "2",
+      "pages": "79173",
+      "doi": "10.7759/cureus.791733of3"
+    }
+  ]
+}

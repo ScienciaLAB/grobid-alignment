@@ -1,0 +1,1978 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "The reliability of maternal audit instruments to assign cause of death in maternal deaths review process: a systematic review and meta-analysis",
+    "authors": [
+      "Ratnasari Cahyanti",
+      "Widyawati Widyawati",
+      "Mohammad Hakimi"
+    ],
+    "doi": "10.1186/s12884-021-03840-3",
+    "hash": "BB4E71FBE7D3458D5787D48679BC3FC4",
+    "publication_date": "2021-05-17",
+    "publication_year": 2021,
+    "publisher": "Springer Science and Business Media LLC",
+    "journal": "BMC Pregnancy and Childbirth",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Background: Maternal Death Reviews (MDR) can assist in formulating prevention strategies to reduce maternal mortality. To support MDR, an adequate MDR instrument is required to accurately identify the underlying causes of maternal deaths. We conducted a systematic review and meta-analysis to determine the reliability of maternal death instruments for conducting the MDR process. Method: Three databases: PubMed, ProQuest and EBSCO were systematically searched to identify related research articles published between January 2004 and July 2019. The review and meta-analysis involved identification of measurement tools to conduct MDR in all or part of maternal audit. Eligibiliy and quality of studies were evaluated using the Modified Quality Appraisal of Diagnostic Reliability (QAREL) Checklist: Reliability Studies.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "Results: Overall, 242 articles were identified. Six articles examining the instrument used for MDR in 4 countries (4 articles on verbal autopsy (VA) and 2 articles on facility-based MDR) were included. None of studies identified reliability in evaluation instruments assessing maternal audit cycle as a comprehensive approach. The pooled kappa for the MDR instruments was 0.72 (95%CI:0.43-0.99; p < 0.001) with considerable heterogeneity (I 2 = 96.19%; p < 0.001). Subgroup analysis of MDR instruments showed pooled kappa in VA of 0.89 (95%CI:0.52-1.25) and facility-based MDR of 0.48 (95%CI:0.15-0.82). Meta-regression analysis tended to show the high heterogeneity was likely associated with sample sizes, regions, and year of publications. Conclusions: The MDR instruments appear feasible. Variation of the instruments suggest the need for judicious selection of MDR instruments by considering the study population and assessment during the target periods.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_6a06ee03",
+      "text": "Despite the fact that the leading causes of maternal death are preventable, reducing maternal mortality rate (MMR) worldwide to become less than 70 per 100,000 live births by 2030, Sustainable Development Goals (SDGs) target 3.1, remains a challenge [1,2]. Evidence has shown that the preventable maternal mortality events can be managed through proven health-care interventions including antenatal care, skilled care during delivery and care and support in the postnatal period [1,3]. This evidence should be considered to support more proactive policy-making to prevent maternal deaths. To translate the evidence into action, maternal audits called Maternal Death Review (MDR) are required. The goal of the review is to develop a framework to understand the underlying factors contributing to maternal deaths, in order to stimulate and guide actions to prevent avoidable deaths [4,5].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 250,
+          "offset_end": 253
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2]",
+          "offset_start": 253,
+          "offset_end": 255
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 479,
+          "offset_end": 482
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3]",
+          "offset_start": 482,
+          "offset_end": 484
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 880,
+          "offset_end": 883
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5]",
+          "offset_start": 883,
+          "offset_end": 885
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_b53a1128",
+      "text": "At the global level, preeclampsia and haemorrhage have been shown to be the leading direct causes of maternal deaths [6,7]. At national and local levels, however, the contributing factors for these two direct causes of maternal deaths can be different. Accordingly, to provide the quality evidence for appropriate policy-making in these contexts, local MDR programs and initiatives are of primary importance [3,8]. From several studies concerning MDR and other obstetrics audits conducted in Nigeria, synthesis findings reported that problems including delayed caesarean section, unavailability of magnesium sulphate and lack of safe blood transfusion service stand out as contributing factors of facility based-maternal deaths in the region. In contrast, research in Indonesia identified that poor implementation of standard operating procedures is the main problem found in root-cause analysis in the facility-based maternal deaths [9,10].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6,",
+          "offset_start": 117,
+          "offset_end": 120
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7]",
+          "offset_start": 120,
+          "offset_end": 122
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3,",
+          "offset_start": 408,
+          "offset_end": 411
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8]",
+          "offset_start": 411,
+          "offset_end": 413
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[9,",
+          "offset_start": 934,
+          "offset_end": 937
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10]",
+          "offset_start": 937,
+          "offset_end": 940
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_75f3f96f",
+      "text": "To accomplish the elimination of this specific preventable event, the United Nation Commission on the Status of Women in 2012 proposed the important concept of maternal audit. The maternal audit is an action cycle that consists of defining cases, collecting data information, reviewing and analysing data, formulating and implementing recommendations, and re-evaluating current practices [4,11]. The MDR serves as an essential component of the continuous action cycle of maternal audit. The reviews involve \"qualitative, in-depth investigation of the leading causes and the avoidable factors of maternal death.\" There are at least three common approaches to conduct MDR including verbal autopsies (at the community level), facility-based MDR (at the healthcare facility level), and the combination between the two approaches. The continuous action cycle of maternal audits must be repeated regularly for quality improvement. This action cycle is similar to that of the recent World Health Organization (WHO) Maternal Death Surveillance and Response (MDSR), in which the use of the term 'response' is intended to promote immediate action based on the findings. In the absence of appropriate responses, the maternal audit will be relatively meaningless and counterproductive [5,[11][12][13][14].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 388,
+          "offset_end": 391
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11]",
+          "offset_start": 391,
+          "offset_end": 394
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5,",
+          "offset_start": 1273,
+          "offset_end": 1276
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11]",
+          "offset_start": 1276,
+          "offset_end": 1280
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "[12]",
+          "offset_start": 1280,
+          "offset_end": 1284
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 1284,
+          "offset_end": 1288
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 1288,
+          "offset_end": 1292
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_3e495926",
+      "text": "Despite the recommendations of the WHO, it is reported that most countries with high maternal mortality rates have no fully organized and structured MDR nor MDSR. The major obstacles identified related to the lack of implementation of maternal audits were stakeholder's awareness, 'blame culture', lack of staff and training, poor data collection, poor follow-up and sustainability, and lack of financial resources. In addition, lack of knowledge and skills for conducting proper reviews can misclassify the causes of maternal deaths and lead to inappropriate recommendations and interventions. In fact, in developed countries with adequate civil registration systems, such misclassification has been shown to contribute to about 50% under-reporting of maternal deaths [5,8,12].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5,",
+          "offset_start": 769,
+          "offset_end": 772
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8,",
+          "offset_start": 772,
+          "offset_end": 774
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12]",
+          "offset_start": 774,
+          "offset_end": 777
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_6ff8fd40",
+      "text": "To accurately identify the underlying causes of maternal deaths, an adequate MDR instrument is required. The quality assessment of MDR can assist in the formulation of prevention strategies to reduce maternal mortality and morbidity. Several studies have indicated there are discrepancies in assigning the cause of death and determination of potential preventability between internal and external reviewers during the MDR process [5,11]. Even in developed countries such as in the United States, research found that the external Maternal Mortality Review Committee (MMRC) identified 69.7% (n = 53) of cases potentially preventable, compared with 40.8% (n = 31) for the regional perinatal centers. The MMRC found more provider and systems factors compared with regional perinatal centers that claimed more patient factors for potentially preventable maternal deaths [15].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5,",
+          "offset_start": 430,
+          "offset_end": 433
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11]",
+          "offset_start": 433,
+          "offset_end": 436
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[15]",
+          "offset_start": 865,
+          "offset_end": 869
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_0def6117",
+      "text": "To reduce the potentially fatal results of these discrepancies, a valid reliable guideline to conduct MDR is highly in demand. Recently, no studies have rigorously evaluated the instrument properties in conducting standardized maternal audit reviews. To address this issue, we performed a systematic review and meta-analysis of existing literature to determine the reliability of MDR instruments in assessing of maternal causes of death.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_7174075d",
+      "text": "The performance reporting of the systematic review and meta-analysis followed the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) statement [16]. The reliability of the instruments for conducting maternal death review was assessed [17]. Articles were systematically obtained from the three online databases: PubMed, ProQuest and EBSCO. The search was limited to English language articles. The article type was limited to journal articles and time of publication from January 2004 to July 2019. Backward citation tracking was performed to identify additional relevant articles. If the original publication lacked of adequate information details, electronic messages were sent to the corresponding authors. We did not attempt to extract unpublished data [18].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "[16]",
+          "offset_start": 168,
+          "offset_end": 172
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "[17]",
+          "offset_start": 259,
+          "offset_end": 263
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "[18]",
+          "offset_start": 780,
+          "offset_end": 784
+        }
+      ],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_c0f4418e",
+      "text": "The selection of search terms was the following: (1) construct of interest -maternal mortality or maternal death, review or audit or enquiry or inquiry or maternal death surveillance and response; (2) target populationmaternal mortality; (3) type of measurement instrument -(tool*) or (instrument*) and ( 4) measurement properties reliable*, valid*, or agreement.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_0f1676a0",
+      "text": "The eligible articles were those reporting validity, reliability or agreement in conducting MDR. The excluded articles were non-English publications [19], and those assessing the general probable causes of death, quality improvement in maternal or perinatal services, or near-miss or severe maternal morbidity, or score of criterion-based clinical audit (CBCA), and studies with methodological problems.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19]",
+          "offset_start": 149,
+          "offset_end": 153
+        }
+      ],
+      "head_section": "Study eligibility criteria"
+    },
+    {
+      "id": "p_0b8d4de0",
+      "text": "All titles and abstracts were independently screened by two reviewers (R.C., M.H). They scored the articles as \"relevant\" or \"not relevant\" based on the eligibility criteria. All of the potentially relevant full texts were independently assessed for eligibility by two review authors. The data from all relevant articles were extracted by both reviewers. Any disagreements or discrepancies between reviewers were resolved by discussion and if necessary by consultation to a third reviewer (W.W). There was 100% agreement in evaluation of the methodology quality between two authors. The following information was extracted from each study: author identification data, publication year, country and region of the study, sample size, study period, type of maternal death, electronic instruments, identify contributing condition of maternal death, validity of study, and standard coding of maternal death.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Study appraisal and synthesis methods"
+    },
+    {
+      "id": "p_760391cd",
+      "text": "Next, the methodological quality of the studies was assessed using the Modified Quality Appraisal of Diagnostic Reliability (QAREL) Checklist: Reliability Studies [20,21]. The instrument reliability was evaluated using kappa scores to estimate the inter-rater agreement to assign causes of maternal deaths. Kappa statistic (strength of agreement) was classified based on Landis and Koch criteria: poor (κ < 0.00), slight (κ = 0.00-0.20), fair (κ = 0.21-0.40), moderate (κ = 0.41-0.60), substantial (κ 0.61-0.80), and almost perfect (κ = 0.81-1.00) [22].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20,",
+          "offset_start": 163,
+          "offset_end": 167
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "21]",
+          "offset_start": 167,
+          "offset_end": 170
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22]",
+          "offset_start": 548,
+          "offset_end": 552
+        }
+      ],
+      "head_section": "Study appraisal and synthesis methods"
+    },
+    {
+      "id": "p_da117532",
+      "text": "The analysis held to get the value of pooled kappa which is the combined kappa value from the studies and random effect models were used to measure outcomes with heterogeneity. Risk of individual studies and assesment of publication bias were constructed through a visual inspection of forest and funnel plots. The degree of heterogeneity among the studies was assesed using the I 2 statistic with P values. Values of 25, 50 and 75% were considered as low, moderate and high heterogeneity, respectively.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Statistical analysis"
+    },
+    {
+      "id": "p_a88ddd3e",
+      "text": "We conducted subgroup analysis based on type of maternal audit to appraise any potential source of heterogeneity. The meta-regression analysis was done to assess the potential sources of heterogeneity. Studies were stratified by sub-group of regions (Asia and Africa), sample-size (< 100 and ≥ 100) and year of publication (< 2011, 2011-2012, and > 2012). The statistical significance effect and their p values were calculated using random-effects meta-regression analysis.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(< 2011, 2011-2012, and > 2012)",
+          "offset_start": 323,
+          "offset_end": 354
+        }
+      ],
+      "head_section": "Subgroup and meta-regression analysis"
+    },
+    {
+      "id": "p_f0a64fe9",
+      "text": "The selection procedure of articles is shown in Fig. 1. From the 242 identified articles, 17 full-text articles were subjected to eligibility assessment. Six eligible articles from 4 countries were included for the quality assessment [23][24][25][26][27][28].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 234,
+          "offset_end": 238
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 238,
+          "offset_end": 242
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 242,
+          "offset_end": 246
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 246,
+          "offset_end": 250
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 250,
+          "offset_end": 254
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 254,
+          "offset_end": 258
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_43b7a833",
+      "text": "As listed in Table 1, the included studies evaluated the reliability, construct, content, and criterion-related validity. Mostly, the studies provided the construct, content and criterion-related validity. Based on the classification of kappa score using the Landis and Koch criteria, the application of the the Maternal Data Extraction Tool (M-DET) in the study of VA in India conducted by Montgomery in 2011 was found to have the highest kappa score (κ = 0.85, 105 maternal deaths), however for their study conducted in 2012 with greater sample size, the value of kappa score was catagorized into substantial (κ = 0.66, 1040 maternal deaths) [25,26].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25,",
+          "offset_start": 644,
+          "offset_end": 648
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26]",
+          "offset_start": 648,
+          "offset_end": 651
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_1156bb95",
+      "text": "The study of reported M-DET was aimed to assign not only the underlying cause of maternal death but also to analysis the interrater-reliability of contributing conditions including: (i) antenatal care accesss and final pregnancy outcome; (ii) planned place of birth and care provider; and (iii) consultation, transport, hospital admission, referral and number of health care contacts. The agreement in the assignment of contributing conditions of maternal death in this M-DET VA was varied. They reported almost perfect agreement for determination of gestational age, pregnancy outcome, transport, death en route and admission to hospital as the contributing factors of maternal death. To determine of the cause of maternal mortality in the M-DET study, the ICD-10 cause of death was used to classify the obstetric cause of death [25].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 830,
+          "offset_end": 834
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_6d60c91f",
+      "text": "ICD-MM, the only tool used for facility-based MDR in this review, focused on the contributory causes of maternal mortality related to clinical aspects. The ICD-MM was developed to solve the misinterpretation in determining the underlying (primary) and contributing (secondary) factors of maternal deaths [29]. The study of Owolabi in 2014 and Mgwadere in 2016 reported there was fair agreement between the facility-based review team and an expert panel using the ICD-MM classification (κ = 0.219, 53 maternal deaths and κ = 0.37, 86 maternal deaths, respectively). Because of the diverse variability of contributing factors, the levels of agreement among the groups cannot be accurately calculated [27,28].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 304,
+          "offset_end": 308
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27,",
+          "offset_start": 698,
+          "offset_end": 702
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28]",
+          "offset_start": 702,
+          "offset_end": 705
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_01a16f63",
+      "text": "There were two studies which applied verbal autopsy (VA) using electronic instruments, known as InterVA-M and InterVA4 [23,28]. In one study, the VA electronic instrument of InterVA4 was assessed as a comparator instrument to assign cause of maternal death using ICD-MM for healthcare providers in facility-based MDR. The agreement between the expert panel using ICD-MM and probabilistic model of INTERVA-4 was substantial (κ = 0.66, 151 maternal deaths). However, InterVA4 did not identify the contributing factors of maternal mortality [28].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23,",
+          "offset_start": 119,
+          "offset_end": 123
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28]",
+          "offset_start": 123,
+          "offset_end": 126
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 538,
+          "offset_end": 542
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_69ae195d",
+      "text": "The computer-probabilistic model (computer-coded VA) adapted from the general InterVA model to interprete VA data for deaths of women of reproductive age provided a consistent and reliable interpretation. The consistency of the InterVA-M model had a substantial kappa score (κ = 0.8, 258 maternal deaths) to assign a specific cause of maternal mortality [23].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 354,
+          "offset_end": 358
+        }
+      ],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_afa2a79e",
+      "text": "Clearly established standards of the WHO coding of maternal deaths are required to classify the causes of maternal deaths. The articles on MDR conducted before 2010 used the physician review diagnosis as a main Table 1 Systematic review of included articles Table 2 represents a strong pooled of MDR instruments 0.72 (95% CI 0.43-0.99) in conducting this review. However, the agreement among the studies was considerably heterogeneous I 2 = 96.19% (p < 0.001). The graphical funnel and forest plots (Figs. 2 and 3) were asymmetrical indicating a possible publication bias.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_758ff5f9",
+      "text": "The subgroup analysis based on the type of maternal audit (Table 3) highlighted the strong pooled kappa of VA 0.89 (95%CI: 0.52-1.25). Although VA and facility based-MDR had a correlation to assign cause of maternal death, there was a significant heterogeneity present in VA, I 2 = 96.96% (p < 0.001) and facility based-MDR, I 2 = 86.58% (p < 0.001).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_0e287549",
+      "text": "The potential sources of heterogeneity (subgroups of regions, sample-size, and year of publications) were tested by meta-regression methods. There was significant association found among these variables (I 2 > 92%, p value for heterogeneity < 0.001) (Table 4).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results"
+    },
+    {
+      "id": "p_ac3fa666",
+      "text": "Reliable identification of underlying causes of maternal deaths is an essential prerequisite to determine any existing barriers in preventing maternal mortality and formulate relevant targeted interventions [30,31]. This systematic review and meta-analysis synthesized published evidence and quantified the reliability of maternal audit instruments in conducting MDR in community and facility-based settings. Our findings demonstrate that maternal audit instruments are potential tools to accurately determine the underlying cause of maternal deaths. Results of the subgroup analysis indicated that there was higher reliability of the MDR instruments in community settings than MDR in health facilities.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "[30,",
+          "offset_start": 207,
+          "offset_end": 211
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "31]",
+          "offset_start": 211,
+          "offset_end": 214
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_dacd0a4d",
+      "text": "The cause for the discrepancies in the reliability of the studies has not been established. An assessment of the instrument development for MDR found terminology and regional variation leading to a possible discrepancy in evidence interpretation. The conceptual and contextual variations included: who conducted the review and when, where and how it was conducted. This present study supports several studies showing that inconsistencies in coding and assigning of the underlying cause of maternal deaths have been found across countries [23][24][25][26][27][28]. This may lead to difficulty for planning effective interventions intended to reduce maternal mortality and morbidity [27][28][29]. This present study aimed at determining the reliability of maternal death instruments for conducting the MDR. The VA studies showed a great variety of inter-rater reliability [23][24][25][26][27][28]. The highest inter-rater reliability in VA studies was found in the application of M-DET which determines not only the underlying cause but also the contributing factors of maternal mortality [25]. The identification of these contributing factors plays a significant role in the formulation of apropraite recommendations and actions related to the commonly accepted 'three delays' model of maternal deaths [31][32][33].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 538,
+          "offset_end": 542
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 542,
+          "offset_end": 546
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 546,
+          "offset_end": 550
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 550,
+          "offset_end": 554
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 554,
+          "offset_end": 558
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 558,
+          "offset_end": 562
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 681,
+          "offset_end": 685
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 685,
+          "offset_end": 689
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 689,
+          "offset_end": 693
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "[23]",
+          "offset_start": 870,
+          "offset_end": 874
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 874,
+          "offset_end": 878
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 878,
+          "offset_end": 882
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 882,
+          "offset_end": 886
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 886,
+          "offset_end": 890
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 890,
+          "offset_end": 894
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 1087,
+          "offset_end": 1091
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 1301,
+          "offset_end": 1305
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "[32]",
+          "offset_start": 1305,
+          "offset_end": 1309
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33]",
+          "offset_start": 1309,
+          "offset_end": 1313
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_ceb81e65",
+      "text": "Clear criteria and guidance are required to accurately identify and classify the causes of maternal deaths due to the possible misinterpretation of available information. The main misclassification of maternal death occur in determining the symptoms, and diseases that must be reported and tabulated as the cause of mortality [27,29]. The WHO provided a guideline to classify the causes of maternal deaths in 2010 called ICD-10 and its revised version published in 2012 is called the ICD-MM (International Statistical Classification of Diseases and Related Health Problems (ICD-10) for deaths in pregnancy, labor and puerperium). The version includes not only a guideline to classify maternal deaths but also guidelines to facilitate the consistent collection, analysis and interpretation of information on maternal mortality rates [29]. The articles in this study used the WHO classification of maternal death according to the classification in the year of study. The ICD-10 had become a standard of classification in the years of studies in 2011-2012 and the ICD-MM was applied for the studies after 2012 [25][26][27][28]. The standard classification of maternal death is one of the MDR end-points, but the application of universal standards to clarify and highlight the gaps and deficiencies of clinical management and health systems are the core results of quality improvement efforts. To reach the goals in strengthening the health system, the process analysis of MDR needs appropriate guidance for the key reviewers to identify the larger patterns of maternal deaths. In the absence of any clinical and health system standards to reflect the scientific evidence, the reviewers of MDR could be biased to reach a consensus on the appropriateness of the care provided [4,34,35]. The evidence stated that systematic methods to conduct a quality clinical review require clear criteria from evidence-based or clinical guidelines related to important aspects of health care, which should be measurable [36,37]. Measurement of outcome can be used to identify problems in care, provided outcomes are clear, influenced by process, and occur within a short period of time. The criteria to assess the quality in healthcare and health systems can be categorized into structure (what you need); process (what you do) and outcome of care (what you expect). The benefit of categorizing the criteria is that if an outcome is not achieved and the necessary structure and processes have already been identified, then the main problems can be defined correctly [4,36,38].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27,",
+          "offset_start": 326,
+          "offset_end": 330
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "29]",
+          "offset_start": 330,
+          "offset_end": 333
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 832,
+          "offset_end": 836
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 1107,
+          "offset_end": 1111
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 1111,
+          "offset_end": 1115
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 1115,
+          "offset_end": 1119
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 1119,
+          "offset_end": 1123
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 1771,
+          "offset_end": 1774
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "34,",
+          "offset_start": 1774,
+          "offset_end": 1777
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "35]",
+          "offset_start": 1777,
+          "offset_end": 1780
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36,",
+          "offset_start": 2001,
+          "offset_end": 2005
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "37]",
+          "offset_start": 2005,
+          "offset_end": 2008
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 2547,
+          "offset_end": 2550
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "36,",
+          "offset_start": 2550,
+          "offset_end": 2553
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "38]",
+          "offset_start": 2553,
+          "offset_end": 2556
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_1b1e3dc2",
+      "text": "The study showed that to achieve the quality improvement of maternal health, a reliable MDR instrument is required. Besides the WHO standard on classification of maternal death, a standardized clinical management must be an integral part of MDR instrument to further identify the contributing factors of maternal death. This is particularly important because translating evidence from MDR will assist effective implementation of maternal health program based on local issues.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Policy implication"
+    },
+    {
+      "id": "p_8e5d73f9",
+      "text": "This study highlighted the finding that even though notable efforts have been made to improve the quality of MDR by utilizing standardized guidelines to classify the causes of maternal deaths, but the evidence used as the reference standard and the techniques to identify the contributing events and clinical causes still were not identified. The specific limitations of this study should be considered: first, the number of studies included in the present meta-analysis is relatively small. Second, the heterogeneity of this study was statistically significant.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Strength and limitation"
+    },
+    {
+      "id": "p_9d4424d4",
+      "text": "In conclusion, our findings demonstrate that the available studies have variation of agreements in assessing the underlying causes of maternal deaths. Further metaanalysis studies should be done focusing on the specific region and type of maternal audit. The results suggest the need for a development of a universal MDR instrument to clarify and highlight the gaps and deficiencies of clinical management particularly for low-and middleincome countries.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_c7f0ad03",
+      "text": "Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Acknowledgements"
+    },
+    {
+      "id": "p_6c9719cf",
+      "text": "There is no received a grant from any funding agency.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Funding"
+    },
+    {
+      "id": "p_b25bcd58",
+      "text": "All data generated or analyzed during this study included in this published article and its additional files are available from the corresponding author upon reasonable request.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Availability of data and materials"
+    },
+    {
+      "id": "p_eeec891d",
+      "text": "The online version contains supplementary material available at https://doi. org/10.1186/s12884-021-03840-3.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Information"
+    },
+    {
+      "id": "p_41a5820a",
+      "text": "Additional file 1. Search strategies and results for the PubMed (accessed on 2019/08/01).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Information"
+    },
+    {
+      "id": "p_9eb5ca66",
+      "text": "Additional file 2. Forest plot and funnel plot of the Maternal Death Review Instrument.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Information"
+    },
+    {
+      "id": "p_1d47cb67",
+      "text": "Additional file 3: Table S1. List of excluded studies along with reasons for exclusion.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Information"
+    },
+    {
+      "id": "p_385e27de",
+      "text": "Authors' contributions RC, MH and WW conceived of the original research project. RC developed the protocol and MH and WW advised on protocol design. RC, WW and MH managed the systematic search. RC selected studies for inclusion (with consultation sought from WW and MH), extracted data, and quality of the studies assessed by RC, MH, and WW. RC performed the statistical analysis and RC, MH and WW interpreted data. RC wrote the first draft of the manuscript. All authors critically revised the manuscript and approved the final version.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Information"
+    },
+    {
+      "id": "p_16449140",
+      "text": "Ethics approval and consent to participate Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Declarations"
+    },
+    {
+      "id": "p_c43a8ed1",
+      "text": "Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Consent for publication"
+    },
+    {
+      "id": "p_5c51c35d",
+      "text": "The authors declared that they have no competing interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Competing interests"
+    },
+    {
+      "id": "p_bbc698c3",
+      "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Publisher's Note"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Fig. 1",
+      "type": "figure",
+      "desc": "Fig. 1 Study selection process",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_1",
+      "label": "",
+      "head": "First",
+      "type": "figure",
+      "desc": "antenatal care accesss and final pregnancy outcome; (ii) planned place of birth and care provider; and (iii) consultation, transport, hospital admission, referral and number of health care contacts.systematic review, in the context of M-DET, showed that the articles on MDR conducted after 2010 and before 2012 explicitly mentioned the use of ICD 10. Similarly, the study on MDR conducted in and after 2012 were shown to use the ICD-MM. None of the articles mentioned the utility of clinical standards to identify gaps and highlight deficiencies in the MDR process.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_2",
+      "label": "2",
+      "head": "Fig. 2",
+      "type": "figure",
+      "desc": "Fig. 2 Forest plots of MDR instruments",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "2",
+      "head": "Table 2",
+      "type": "table",
+      "desc": "Meta-analysis of maternal death review instruments",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Meta-analysis",
+            "Pooled kappa",
+            "Random effect model",
+            "",
+            "Heterogeneity test",
+            ""
+          ],
+          [
+            "",
+            "",
+            "95% CI",
+            "",
+            "p value",
+            "I 2",
+            "p-value"
+          ],
+          [
+            "",
+            "",
+            "Lower",
+            "Upper",
+            "",
+            "",
+            ""
+          ],
+          [
+            "MDR instruments",
+            "0.72",
+            "0.43",
+            "0.99",
+            "< 0.001",
+            "96.19%",
+            "< 0.001"
+          ]
+        ],
+        "metadata": {
+          "row_count": 4,
+          "column_count": 6,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_2",
+      "label": "3",
+      "head": "Table 3",
+      "type": "table",
+      "desc": "Sub-group analysis based on type of maternal audit",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Type of maternal audit",
+            "Weight ratio",
+            "Pooled Kappa",
+            "p-value",
+            "Heterogeneity test"
+          ],
+          [
+            "",
+            "",
+            "(95% CI)",
+            "",
+            "p value",
+            "I 2 (%)"
+          ],
+          [
+            "Verbal autopsy",
+            "",
+            "0.89 (0.52-1.25)",
+            "< 0.001",
+            "< 0.001",
+            "96.96"
+          ],
+          [
+            "Fottrell et al., 2007 [23]",
+            "1.10",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Midhet et al., 2008 [24]",
+            "0.40",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Montgomery et al., 2011 [25]",
+            "1.26",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Montgomery et al., 2012 [26]",
+            "0.79",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Facility-based MDR",
+            "",
+            "0.48 (0.14-0.82)",
+            "0.005",
+            "< 0.001",
+            "86.58"
+          ],
+          [
+            "Owolabi et al., 2014 [27]",
+            "0.22",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Mgawadere et al., 2016 (1) [28]",
+            "0.39",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Mgawadere et al., 2016 (2) [28]",
+            "0.79",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 11,
+          "column_count": 5,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_3",
+      "label": "4",
+      "head": "Table 4",
+      "type": "table",
+      "desc": "Meta-regression analysis results",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Type of",
+            "Pooled Kappa",
+            "p-value",
+            "Heterogeneity test"
+          ],
+          [
+            "maternal audit",
+            "(95% CI)",
+            "",
+            "p-value",
+            "I 2 (%)"
+          ],
+          [
+            "Region",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Asia",
+            "0.82 (0.34-1.29)",
+            "< 0.001",
+            "< 0.001",
+            "96.92"
+          ],
+          [
+            "Africa",
+            "0.64 (0.25-1.03)",
+            "< 0.001",
+            "< 0.001",
+            "94.56"
+          ],
+          [
+            "Sample size",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "< 100",
+            "0.40 (0.11-0.45)",
+            "< 0.001",
+            "< 0.001",
+            "98.99"
+          ],
+          [
+            "≥ 100",
+            "0.87 (0.59-1.15)",
+            "< 0.001",
+            "< 0.001",
+            "95.79"
+          ],
+          [
+            "Year of publication",
+            "",
+            "",
+            ""
+          ],
+          [
+            "< 2011",
+            "0.75 (0.51-1.21)",
+            "< 0.001",
+            "< 0.001",
+            "94.54"
+          ],
+          [
+            "2011-2012",
+            "1.00 (0.57-1.25)",
+            "< 0.001",
+            "< 0.001",
+            "95.41"
+          ],
+          [
+            "> 2012",
+            "0.58 (0.07-1.08)",
+            "0.025",
+            "< 0.001",
+            "95.24"
+          ]
+        ],
+        "metadata": {
+          "row_count": 12,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Millennium development goals (MDGs) to sustainable development goals (SDGs): addressing unfinished agenda and strengthening sustainable development and partnership",
+      "authors": [
+        "S Kumar",
+        "N Kumar",
+        "S Vivekadhish"
+      ],
+      "journal": "Indian J Community Med",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "41",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "4",
+      "doi": "10.4103/0970-0218.170955",
+      "urls": [
+        "https://doi.org/10.4103/0970-0218.170955",
+        "https://doi.org/10.4103/0970-0218.170955"
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "The impact of the worldwide Millennium Development Goals campaign on maternal and under-five child mortality reduction",
+      "authors": "S Cha",
+      "journal": "Glob Health Action",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "10",
+      "issue": "1",
+      "pages": "1",
+      "doi": "10.1080/16549716.2017.1267961",
+      "notes": "Where did the worldwide campaign work most effectively?",
+      "urls": [
+        "https://doi.org/10.1080/16549716.2017.1267961",
+        "https://doi.org/10.1080/16549716.2017.1267961"
+      ]
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Global, regional, and national levels and trends in maternal mortality between 1990 and 2015, with scenario-based projections to 2030: a systematic analysis by the UN maternal mortality estimation inter-agency group",
+      "authors": [
+        "L Alkema",
+        "D Chou",
+        "D Hogan",
+        "S Zhang",
+        "A Moller",
+        "A Gemmill"
+      ],
+      "journal": "Lancet",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "387",
+      "page_start": "462",
+      "page_end": "474",
+      "doi": "10.1016/S0140-6736(15)00838-7",
+      "urls": [
+        "https://doi.org/10.1016/S0140-6736(15)00838-7",
+        "https://doi.org/10.1016/S0140-6736(15)00838-7"
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "authors": [
+        "V De Brouwere",
+        "V Zinnen",
+        "T Delvaux"
+      ],
+      "journal": "How to conduct Maternal Death Reviews",
+      "publication_date": "2013",
+      "year": 2013,
+      "urls": [
+        "https://www.figo.org/sites/default/files/uploads/project-publications/LOGIC/VfinalEditedMDRGuidelinesfinal2014.pdf",
+        "https://www.figo.org/sites/default/files/uploads/project-publications/LOGIC/VfinalEditedMDRGuidelinesfinal2014.pdf"
+      ]
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Implementing maternal death surveillance and response: a review of lessons from country case studies",
+      "authors": [
+        "H Smith",
+        "C Ameh",
+        "N Roos",
+        "M Mathai",
+        "N Van Den Broek"
+      ],
+      "journal": "BMC Pregnancy Childbirth",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "17",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "11"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Global causes of maternal death: a WHO systematic analysis",
+      "authors": [
+        "L Say",
+        "D Chou",
+        "A Gemmill",
+        "Ö Tunçalp",
+        "A Moller",
+        "J Daniels"
+      ],
+      "journal": "Lancet Glob Health",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "2",
+      "issue": "6",
+      "page_start": "323",
+      "page_end": "333"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Maternal mortality: direct or indirect has become irrelevant",
+      "authors": [
+        "T Van Den Akker",
+        "M Nair",
+        "M Goedhart",
+        "J Schutte",
+        "T Schaap",
+        "M Knight"
+      ],
+      "journal": "Lancet Glob Health",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "5",
+      "issue": "12",
+      "page_start": "e1181",
+      "page_end": "1182",
+      "doi": "10.1016/S2214-109X(17)30426-6",
+      "urls": [
+        "https://doi.org/10.1016/S2214-109X(17)30426-6",
+        "https://doi.org/10.1016/S2214-109X(17)30426-6"
+      ]
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "The cultural environment behind successful maternal death and morbidity reviews",
+      "authors": "G Lewis",
+      "journal": "BJOG",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "121",
+      "page_start": "24",
+      "page_end": "31",
+      "doi": "10.1111/1471-0528.12801",
+      "notes": "Suppl. 4",
+      "urls": [
+        "https://doi.org/10.1111/1471-0528.12801",
+        "https://doi.org/10.1111/1471-0528.12801"
+      ]
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Maternal death and obstetric care audits in Nigeria: a systematic review of barriers and enabling factors in the provision of emergency care",
+      "authors": [
+        "J Hussein",
+        "A Hirose",
+        "O Owolabi",
+        "M Imamura",
+        "L Kanguru",
+        "F Okonofua"
+      ],
+      "journal": "Reprod Health",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "13",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "11"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Root-cause analysis of persistently high maternal mortality in a Rural District of Indonesia: role of clinical care quality and health services organizational factors",
+      "authors": [
+        "M Mahmood",
+        "I Mufidah",
+        "S Scroggs",
+        "A Siddiqui",
+        "H Raheel",
+        "K Wibdarminto"
+      ],
+      "journal": "Biomed Res Int",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "2018",
+      "page_start": "1",
+      "page_end": "11"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Maternal Death Surveillance and Response: Technical guidance information for action to prevent maternal death",
+      "authors": "Who",
+      "publisher": "WHO",
+      "publication_date": "2013",
+      "year": 2013,
+      "page_start": "1",
+      "page_end": "128",
+      "identifiers": {
+        "monograph_identifiers_unknown": "jsessionid=D388980896CFC3023 542CF8784FB2D12?sequence=1",
+        "biblstruct_identifiers_unknown": "jsessionid=D388980896CFC3023 542CF8784FB2D12?sequence=1"
+      },
+      "urls": [
+        "http://apps.who.int/iris/bitstream/handle/10665/87340/9789241506083_eng.pdf",
+        "http://apps.who.int/iris/bitstream/handle/10665/87340/9789241506083_eng.pdf"
+      ]
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Maternal death audit as a tool reducing maternal mortality. HNPNotes",
+      "authors": "Who",
+      "publication_date": "2011",
+      "year": 2011,
+      "pages": "10",
+      "identifiers": {
+        "monograph_identifiers_unknown": "BRI0Mate0ox0377317B000PUBLIC0.pdf",
+        "biblstruct_identifiers_unknown": "BRI0Mate0ox0377317B000PUBLIC0.pdf"
+      },
+      "urls": [
+        "http://documents.worldbank.org/curated/en/561651468331777774/pdf/777990",
+        "http://documents.worldbank.org/curated/en/561651468331777774/pdf/777990"
+      ]
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Implementing recommendations arising from confidential enquiries into maternal deaths",
+      "authors": [
+        "R Pattinson",
+        "A Bergh"
+      ],
+      "journal": "Best Pract Res Clin Obstet Gynaecol",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "22",
+      "issue": "3",
+      "page_start": "477",
+      "page_end": "487",
+      "doi": "10.1016/j.bpobgyn.2007.10.003",
+      "urls": [
+        "https://doi.org/10.1016/j.bpobgyn.2007.10.003",
+        "https://doi.org/10.1016/j.bpobgyn.2007.10.003"
+      ]
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Critical incident audit and feedback to improve perinatal and maternal mortality and morbidity ( review )",
+      "authors": [
+        "R Pattinson",
+        "L Say",
+        "J Makin",
+        "M Bastos"
+      ],
+      "journal": "Cocharane Database Syst Rev Cochrane Libr",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "4",
+      "page_start": "4",
+      "page_end": "15"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Comparing two review processes for determination of preventability of maternal mortality in Illinois",
+      "authors": [
+        "S Geller",
+        "A Koch",
+        "N Martin",
+        "P Prentice",
+        "D Rosenberg"
+      ],
+      "journal": "Matern Child Health J",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "19",
+      "issue": "12",
+      "page_start": "2621",
+      "page_end": "2626",
+      "doi": "10.1007/s10995-015-1782-2",
+      "urls": [
+        "https://doi.org/10.1007/s10995-015-1782-2",
+        "https://doi.org/10.1007/s10995-015-1782-2"
+      ]
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate healthcare interventions: explanation and elaboration",
+      "authors": [
+        "A Liberati",
+        "D Altman",
+        "J Tetzlaff",
+        "C Mulrow",
+        "P Gøtzsche",
+        "Jpa Ioannidis"
+      ],
+      "journal": "BMJ",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "339",
+      "pages": "2700",
+      "doi": "10.1136/bmj.b2700",
+      "urls": [
+        "https://doi.org/10.1136/bmj.b2700",
+        "https://doi.org/10.1136/bmj.b2700"
+      ]
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Meta-analysis of Cohen's kappa",
+      "authors": "S Sun",
+      "journal": "Heal Serv Outcomes Res Methodol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "11",
+      "issue": "3-4",
+      "page_start": "145",
+      "page_end": "163",
+      "doi": "10.1007/s10742-011-0077-3",
+      "urls": [
+        "https://doi.org/10.1007/s10742-011-0077-3",
+        "https://doi.org/10.1007/s10742-011-0077-3"
+      ]
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Grey literature in systematic reviews: a cross-sectional study of the contribution of non-English reports, unpublished studies and dissertations to the results of meta-analyses in child-relevant reviews",
+      "authors": [
+        "L Hartling",
+        "R Featherstone",
+        "M Nuspl",
+        "K Shave",
+        "D Dryden",
+        "B Vandermeer"
+      ],
+      "journal": "BMC Med Res Methodol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "17",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "12"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Excluding non-English publications from evidence-syntheses did not change conclusions: a meta-epidemiological study",
+      "authors": [
+        "B Nussbaumer-Streit",
+        "I Klerings",
+        "A Dobrescu",
+        "E Persad",
+        "A Stevens",
+        "C Garritty"
+      ],
+      "journal": "J Clin Epidemiol",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "118",
+      "page_start": "42",
+      "page_end": "54",
+      "doi": "10.1016/j.jclinepi.2019.10.011",
+      "urls": [
+        "https://doi.org/10.1016/j.jclinepi.2019.10.011",
+        "https://doi.org/10.1016/j.jclinepi.2019.10.011"
+      ]
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "The development of a quality appraisal tool for studies of diagnostic reliability (QAREL)",
+      "authors": [
+        "N Lucas",
+        "P Macaskill",
+        "L Irwig",
+        "N Bogduk"
+      ],
+      "journal": "J Clin Epidemiol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "63",
+      "issue": "8",
+      "page_start": "854",
+      "page_end": "861",
+      "doi": "10.1016/j.jclinepi.2009.10.002",
+      "urls": [
+        "https://doi.org/10.1016/j.jclinepi.2009.10.002",
+        "https://doi.org/10.1016/j.jclinepi.2009.10.002"
+      ]
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "The reliability of a quality appraisal tool for studies of diagnostic reliability (QARE L)",
+      "authors": [
+        "N Lucas",
+        "P Macaskill",
+        "L Irwig",
+        "R Moran",
+        "L Rickards",
+        "R Turner"
+      ],
+      "journal": "BMC Med Res Methodol",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "13",
+      "issue": "1",
+      "pages": "1"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "The measurement of observer agreement for categorical data",
+      "authors": [
+        "J Landis",
+        "G Koch"
+      ],
+      "journal": "Biometrics",
+      "publication_date": "1977",
+      "year": 1977,
+      "volume": "33",
+      "issue": "1",
+      "page_start": "159",
+      "page_end": "174",
+      "doi": "10.2307/2529310",
+      "urls": [
+        "https://doi.org/10.2307/2529310",
+        "https://doi.org/10.2307/2529310"
+      ]
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Revealing the burden of maternal mortality: a probabilistic model for determining pregnancy-related causes of death from verbal autopsies",
+      "authors": [
+        "E Fottrell",
+        "P Byass",
+        "T Ouedraogo",
+        "C Tamini",
+        "A Gbangou",
+        "I Sombié"
+      ],
+      "journal": "Popul Health Metrics",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "5",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "9",
+      "doi": "10.1186/1478-7954-5-1",
+      "urls": [
+        "https://doi.org/10.1186/1478-7954-5-1",
+        "https://doi.org/10.1186/1478-7954-5-1"
+      ]
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Validating the verbal autopsy questionnaire for maternal mortality in Pakistan",
+      "authors": "F Midhet",
+      "journal": "Int J Health Sci (Qassim)",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "2",
+      "issue": "1",
+      "page_start": "91",
+      "page_end": "96"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Capturing the context of maternal deaths from verbal autopsies: A reliability study of the Maternal Data Extraction Tool (M-DET",
+      "authors": [
+        "A Montgomery",
+        "S Morris",
+        "R Kumar",
+        "R Jotkar",
+        "P Mony",
+        "D Bassani"
+      ],
+      "editors": "A Castro",
+      "journal": "PLoS One",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "6",
+      "issue": "2",
+      "pages": "14637"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Factors associated with physician agreement and coding choices of cause of death using verbal autopsies for 1130 maternal deaths in India",
+      "authors": [
+        "A Montgomery",
+        "S Morris",
+        "D Bassani",
+        "R Kumar",
+        "R Jotkar",
+        "P Jha"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "7",
+      "issue": "3",
+      "pages": "33075"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Establishing cause of maternal death in Malawi via facility-based review and application of the ICD-MM classification",
+      "authors": [
+        "H Owolabi",
+        "C Ameh",
+        "S Bar-Zeev",
+        "S Adaji",
+        "F Kachale",
+        "N Van Den Broek"
+      ],
+      "journal": "BJOG",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "121",
+      "page_start": "95",
+      "page_end": "101",
+      "doi": "10.1111/1471-0528.12998",
+      "urls": [
+        "https://doi.org/10.1111/1471-0528.12998",
+        "https://doi.org/10.1111/1471-0528.12998"
+      ]
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Assigning cause of maternal death: a comparison of findings by a facility-based review team, an expert panel using the new ICD-MM cause classification and a computer-based program (InterVA-4)",
+      "authors": [
+        "F Mgawadere",
+        "R Unkels",
+        "N Van Den Broek"
+      ],
+      "journal": "BJOG An Int J Obstet Gynaecol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "123",
+      "issue": "10",
+      "page_start": "1647",
+      "page_end": "1653",
+      "doi": "10.1111/1471-0528.13969",
+      "urls": [
+        "https://doi.org/10.1111/1471-0528.13969",
+        "https://doi.org/10.1111/1471-0528.13969"
+      ]
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "ICD-10 to deaths during pregnancy, childbirth and the puerperium: ICD-MM",
+      "journal": "WHO Library",
+      "publisher": "WHO",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "129",
+      "page_start": "30",
+      "page_end": "33",
+      "urls": [
+        "http://apps.who.int/iris/bitstream/10665/70929/1/9789241548458_eng.pdf",
+        "http://apps.who.int/iris/bitstream/10665/70929/1/9789241548458_eng.pdf"
+      ]
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Local problems; local solutions: an innovative approach to investigating and addressing causes of maternal deaths in Zambia's Copperbelt",
+      "authors": [
+        "M Hadley",
+        "M Tuba"
+      ],
+      "journal": "Reprod Health",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "8",
+      "issue": "1",
+      "pages": "17",
+      "doi": "10.1186/1742-4755-8-17",
+      "urls": [
+        "https://doi.org/10.1186/1742-4755-8-17",
+        "https://doi.org/10.1186/1742-4755-8-17"
+      ]
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "California pregnancy-associated mortality review: mixed methods approach for improved case identification, cause of death analyses and translation of findings",
+      "authors": [
+        "C Mitchell",
+        "Lawton Morton",
+        "C Mccain",
+        "C Holtby",
+        "S Main",
+        "E"
+      ],
+      "journal": "Matern Child Health J",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "18",
+      "issue": "3",
+      "page_start": "518",
+      "page_end": "526",
+      "doi": "10.1007/s10995-013-1267-0",
+      "urls": [
+        "https://doi.org/10.1007/s10995-013-1267-0",
+        "https://doi.org/10.1007/s10995-013-1267-0"
+      ]
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Audit-identified avoidable factors in maternal and perinatal deaths in low resource settings: a systematic review",
+      "authors": [
+        "H Merali",
+        "S Lipsitz",
+        "N Hevelone",
+        "A Gawande",
+        "A Lashoher",
+        "P Agrawal"
+      ],
+      "journal": "BMC Pregnancy Childbirth",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "14",
+      "issue": "280",
+      "page_start": "2",
+      "page_end": "12"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Factors associated with maternal mortality in Malawi: application of the three delays model",
+      "authors": [
+        "F Mgawadere",
+        "R Unkels",
+        "A Kazembe",
+        "N Van Den Broek"
+      ],
+      "journal": "BMC Pregnancy Childbirth",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "17",
+      "issue": "1",
+      "page_start": "1",
+      "page_end": "9"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Public health perspectives of preeclampsia in developing countries: implication for health system strengthening",
+      "authors": [
+        "K Osungbade",
+        "O Ige"
+      ],
+      "journal": "J Pregnancy",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "2011",
+      "page_start": "1",
+      "page_end": "6",
+      "doi": "10.1155/2011/481095",
+      "urls": [
+        "https://doi.org/10.1155/2011/481095",
+        "https://doi.org/10.1155/2011/481095"
+      ]
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "What do we know about maternal and perinatal mortality and morbidity audits in sub-Saharan Africa? A scoping literature review",
+      "authors": [
+        "A Lusambili",
+        "J Jepkosgei",
+        "J Nzinga",
+        "M English"
+      ],
+      "journal": "Int J Hum Rights Healthc",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "12",
+      "issue": "3",
+      "page_start": "192",
+      "page_end": "207",
+      "doi": "10.1108/IJHRH-07-2018-0052",
+      "urls": [
+        "https://doi.org/10.1108/IJHRH-07-2018-0052",
+        "https://doi.org/10.1108/IJHRH-07-2018-0052"
+      ]
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Clinical audit: a simple guide for NHS Boards & partners",
+      "authors": [
+        "J Bullivant",
+        "A Corbett-Nolan"
+      ],
+      "publication_date": "2010",
+      "year": 2010,
+      "page_start": "1",
+      "page_end": "31",
+      "notes": "Healthcare Quality Improvememt Partnership",
+      "urls": [
+        "https://www.hqip.org.uk/wp-content/uploads/2018/02/clinical-audit-a-guide-for-nhs-boards-and-partners.pdf",
+        "https://www.hqip.org.uk/wp-content/uploads/2018/02/clinical-audit-a-guide-for-nhs-boards-and-partners.pdf"
+      ]
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Validity and reliability of criterion based clinical audit to assess obstetrical quality of care in West Africa",
+      "authors": [
+        "Cm",
+        "A Dumont",
+        "M Traore",
+        "M-V Zunzunegui"
+      ],
+      "journal": "BMC Pregnancy Childbirth",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "12",
+      "issue": "1",
+      "page_start": "118",
+      "page_end": "129",
+      "doi": "10.1186/1471-2393-12-118",
+      "urls": [
+        "https://doi.org/10.1186/1471-2393-12-118",
+        "https://doi.org/10.1186/1471-2393-12-118"
+      ]
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Clinical Governance Research and Development Unit NI for CE. Principles for best practice in clinical audit",
+      "publisher": "Radcliffe Medical Press",
+      "publication_date": "2002",
+      "year": 2002,
+      "page_start": "13",
+      "page_end": "200",
+      "urls": [
+        "https://www.nice.org.uk/media/default/About/what-we-do/Into-practice/principles-for-best-practice-in-clinical-audit.pdf",
+        "https://www.nice.org.uk/media/default/About/what-we-do/Into-practice/principles-for-best-practice-in-clinical-audit.pdf"
+      ]
+    }
+  ]
+}

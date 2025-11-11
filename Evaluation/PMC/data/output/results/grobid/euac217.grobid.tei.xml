@@ -1,0 +1,1009 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Incidence of thyroid dysfunction following initiation of amiodarone treatment in patients with and without heart failure: a nationwide cohort study</title>
+				<funder>
+					<orgName type="full">Copenhagen University Hospital, Copenhagen, Denmark</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Department of Cardiology, Rigshospitalet</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Oxford University Press (OUP)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-12-12">12 December 2022</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Sam</forename><forename type="middle">Aiyad</forename><surname>Ali</surname></persName>
+							<idno type="ORCID">0000-0002-4596-7827</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mads</forename><surname>Ersbøll</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Naja</forename><forename type="middle">Emborg</forename><surname>Vinding</surname></persName>
+							<idno type="ORCID">0000-0002-5440-9704</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Jawad</forename><forename type="middle">Haider</forename><surname>Butt</surname></persName>
+							<idno type="ORCID">0000-0002-7380-4144</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rasmus</forename><surname>Rørth</surname></persName>
+							<idno type="ORCID">0000-0002-2242-9380</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christian</forename><surname>Selmer</surname></persName>
+							<idno type="ORCID">0000-0002-0534-3163</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Endocrinology</orgName>
+								<orgName type="institution">Bispebjerg and Frederiksberg Hospital</orgName>
+								<address>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lucas</forename><forename type="middle">Malta</forename><surname>Westergaard</surname></persName>
+							<idno type="ORCID">0000-0002-6401-8512</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ulrik</forename><forename type="middle">Madvig</forename><surname>Mogensen</surname></persName>
+							<idno type="ORCID">0000-0002-6354-6735</idno>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution">Zealand University Hospital</orgName>
+								<address>
+									<settlement>Roskilde</settlement>
+									<country key="DK">Denmark</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Peter</forename><forename type="middle">E</forename><surname>Weeke</surname></persName>
+							<idno type="ORCID">0000-0001-9854-8864</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christian</forename><surname>Jøns</surname></persName>
+							<idno type="ORCID">0000-0002-1876-2623</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Finn</forename><surname>Gustafsson</surname></persName>
+							<idno type="ORCID">0000-0003-2144-341X</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Emil</forename><surname>Fosbøl</surname></persName>
+							<idno type="ORCID">0000-0002-2048-4167</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lars</forename><surname>Køber</surname></persName>
+							<idno type="ORCID">0000-0002-6635-1466</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cardiology</orgName>
+								<orgName type="institution" key="instit1">Rigshospitalet</orgName>
+								<orgName type="institution" key="instit2">University of Copenhagen</orgName>
+								<address>
+									<addrLine>Blegdamsvej 9</addrLine>
+									<postCode>2100</postCode>
+									<settlement>Copenhagen</settlement>
+									<country>Denmark;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Søren</forename><forename type="middle">Lund</forename><surname>Kristensen</surname></persName>
+							<idno type="ORCID">0000-0002-9759-7397</idno>
+						</author>
+						<title level="a" type="main">Incidence of thyroid dysfunction following initiation of amiodarone treatment in patients with and without heart failure: a nationwide cohort study</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">EP Europace</title>
+						<idno type="ISSN">1099-5129</idno>
+						<idno type="eISSN">1532-2092</idno>
+						<imprint>
+							<publisher>Oxford University Press (OUP)</publisher>
+							<biblScope unit="volume">25</biblScope>
+							<biblScope unit="issue">2</biblScope>
+							<biblScope unit="page" from="291" to="299"/>
+							<date type="published" when="2022-12-12">12 December 2022</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">5322CA934D9FBE71B894F823113341E9</idno>
+					<idno type="DOI">10.1093/europace/euac217</idno>
+					<note type="submission">Received 25 August 2022; accepted after revision 4 November 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Thyroid dysfunction is considered the most frequent complication to amiodarone treatment, but data on its occurrence outside clinical trials are sparse. The present study aimed to examine the incidence of thyroid dysfunction following initiation of amiodarone treatment in a nationwide cohort of patients with and without heart failure (HF).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods and results</head><p>In Danish registries, we identified all patients with first-time amiodarone treatment during the period 2000-18, without prior thyroid disease or medication. The primary outcome was a composite of thyroid diagnoses and initiation of thyroid drugs. Outcomes were assessed at 1-year follow-up, and for patients free of events in the first year, in a landmark analysis for the subsequent 5 years. We included 43 724 patients with first-time amiodarone treatment, of whom 16 939 (38%) had HF. At 1-year follow-up, the cumulative incidence and adjusted hazard ratio (HR) of the primary outcome were 5.3% and 1.37 (95% confidence interval 1.25-1.50) in patients with a history of HF and 4.2% in those without HF (reference). In the 1-year landmark analysis, the subsequent 5-year cumulative incidences and adjusted HRs of the primary outcome were 5.3% (reference) in patients with 1-year accumulated dose &lt;27.38 g [corresponding to average daily dose (ADD &lt;75 mg)], 14.0% and HR 2.74 (2.46-3.05) for 27. 38-45.63 g (ADD 75-125 mg), 20.0% and HR 4.16 (3.77-4.59) for 45.64-63.88 g (ADD  126-175 mg), and 24.5% and HR 5.30 (4.82-5.90) for &gt;63.88 g (ADD &gt;175 mg).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>Among patients who initiated amiodarone treatment, around 5% had thyroid dysfunction at 1-year follow-up, with a slightly higher incidence in those with HF. A dose-response relationship was observed between the 1-year accumulated amiodarone dose and the subsequent 5-year cumulative incidence of thyroid dysfunction.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Cardiac arrhythmias are a major cause of morbidity and mortality, particularly in patients with heart failure (HF). Amiodarone is effective for short-and long-term rhythm control of supraventricular tachyarrhythmias and may also be used following an event of ventricular tachycardia or after an event of worsening HF when tachycardia-induced cardiomyopathy is suspected. <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> Amiodarone is a benzofuran, iodine-rich drug, which aside from its beneficial effects on cardiac arrhythmias, is known for its various adverse effects. <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> Hyperthyroidism and hypothyroidism are wellrecognized complications to amiodarone treatment, with reported overall risk ranging from 2 to 24%. <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref> Other complications include photosensitivity, and less frequently pulmonary fibrosis, and liver affection with elevated transaminase levels. Due to these adverse effects, amiodarone treatment requires close monitoring, and long-term treatment is often avoided in younger patients. <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b9">10</ref> While the relation between amiodarone and risk of thyroid dysfunction has been well described in clinical trials, population-based data on the short-and long-term adverse effects among all comers initiating oral amiodarone treatment are lacking. <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> In addition, little is known about how the risk of thyroid dysfunction correlates to the dose of amiodarone accumulate over time.</p><p>Therefore, we set out to utilize the Danish nationwide registries to investigate the magnitude of the thyroid dysfunction risk associated with amiodarone treatment in patients with and without HF in order to guide clinicians and improve patient information.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data sources</head><p>The Danish national administrative registries contain data on all Danish residents, and accurate linkage between multiple nationwide registries is possible using a unique and personal identification number which all Danish residents are given at date of birth or immigration. In the present study, we obtained data through linkage of the following registries: (i) the Danish Civil Registration System, which contains data on birth date, sex, vital status, and date of death, <ref type="bibr" target="#b14">15</ref> (ii) the Danish National Patient Registry, which holds information on all hospital admissions since 1977 and outpatient contacts since 1995, with diagnosis codes based on the International Classification of Diseases (ICD-8 and ICD-10 codes) and surgical procedures classified according to the Nordic Medico-Statistical Committee since 1996, <ref type="bibr" target="#b15">16</ref> and (iii) the Danish National Prescription Registry, which contains detailed information on dispensing date, strength, and quantity on all claimed drug prescriptions in Denmark. 17</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study population and exposure</head><p>The study population comprised all Danish residents aged 18-90 years, with first-time treatment with amiodarone between 2000 and 2018, and no prior history of thyroid dysfunction or thyroid drug usage. The study population was categorized according to the presence of HF at any time prior to the index date (Figure <ref type="figure">1</ref>). In patients alive and without thyroid dysfunction at 1-year follow-up, we performed a landmark analysis, examining the subsequent 5-year outcomes.</p><p>Eligible patients were grouped according to the accumulated amiodarone dose within the first year as follows: (i) &lt;27.38 g [corresponding to average daily dose (ADD &lt;75 mg)], (ii) 27.38-45.63 g (ADD 75-125 mg), 45.64-63.88 g (ADD 126-175 mg), and &gt;63.88 g (ADD &gt;175 mg). To put these groups into perspective, they may reflect a 'standard' daily dose of 200 mg for &lt;4.5, 4.5-7.5, 7.6-10.5, and &gt;10.5 months, within the first year of treatment, respectively, but may also reflect lower doses at longer duration or conversely shorter duration of higher dose treatment.</p><p>All Danish residents with first-time treatment with amiodarone between 1 January 2000 and 31 December 2018 N = 47 273 3549 patients excluded; 2570 with prior thyroid diagnosis or medication 979 with age &lt; 18 or &gt; 90 years All Danish residents with first-time treatment with amiodarone between 1 January 2000 and 31 December 2018 without prior thyroid diagnosis or mediciation N = 43 724 With HF N = 16 939 Without HF N = 26 785 Figure 1 Flow chart of the study population. HF, heart failure.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Concomitant pharmacotherapy and comorbidity</head><p>Patient medical history was obtained from the Danish National Patient Registry based on in-hospital and outpatient diagnosis codes at any time prior to the index date (see Supplementary material online, Tables <ref type="table" target="#tab_1">S1</ref> and <ref type="table" target="#tab_2">S2</ref>). Concomitant pharmacotherapy was defined from the Danish National Prescription Registry as claimed prescriptions within 180 days prior to the index date (see Supplementary material online, Table <ref type="table" target="#tab_3">S3</ref>).</p><p>Heart failure was defined using in-hospital and outpatient diagnosis codes at any time prior to the index date. Aborted cardiac arrest was defined as a diagnosis with either cardiac arrest or ventricular fibrillation. Hypothyroidism was defined as a redeemed prescription of levothyroxine or hypothyroidism diagnosis, and hyperthyroidism was defined as a redeemed prescription of antithyroid medication or either a diagnosis of hyperthyroidism or thyroiditis, as done previously. <ref type="bibr" target="#b17">18</ref> Diabetes was defined as a redeemed prescription of anti-diabetic medication or a diabetes diagnosis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Outcomes</head><p>The primary outcome was a composite of a redeemed prescription of either levothyroxine or antithyroid medication and in-hospital or outpatient contact with either of the following diagnoses: hypothyroidism, hyperthyroidism, or thyroiditis. The secondary outcomes were (i) hypothyroidism, (ii) hyperthyroidism, and (iii) all-cause death. Finally, two exploratory outcomes were observed: (i) an in-hospital and outpatient contact with a diagnosis of pulmonary fibrosis and (ii) an in-hospital and outpatient contact with a diagnosis of liver disease. For these analyses, we excluded patients who had a history of these outcomes prior to study start. In Denmark, initiation and monitoring of amiodarone treatment is restricted to outpatient cardiology departments, and measurement of thyroid-stimulating hormone (TSH) as well as liver parameters are recommended prior to initiation of amiodarone treatment and every 6 months during ongoing treatment. The primary cohort was followed from the date of treatment initiation with amiodarone (i.e. index date) for a maximum of 1 year or until the occurrence of a primary outcome, death, or end of the study period (31 December 2018). Those without events in the first year were eligible for the landmark analysis which started 1 year from the index date and followed patients for up to 5 years or until the occurrence of the primary outcome, death, or end of the study period (31 December 2018), whichever came first.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics</head><p>Baseline characteristics were reported using numbers and percentages for categorical variables and medians with 25-75th percentiles for continuous variables. Differences in baseline characteristics in those with and without HF were tested using the χ 2 test for categorical variables and the Mann-Whitney test for continuous variables. Cumulative incidence curves were drawn for the composite primary and secondary outcomes using the Aalen-Johansen estimator assessing death as a competing risk. Differences between groups were assessed with Gray's test. The cumulative incidence of all-cause death was examined using Kaplan-Meier estimates, and differences between groups were assessed using the log-rank test. <ref type="bibr" target="#b18">19</ref> A multivariable-adjusted Cox proportional hazard analysis was applied to compare risk across groups. Analysis was adjusted for the following covariates: sex, age, calendar period, prior hospital admission for any reason &lt;2 weeks, treatment with statins, and known comorbidities prior to the index date (including ischaemic heart disease, peripheral artery disease, diabetes, malignancy, chronic renal disease, chronic obstructive pulmonary disease, and stroke). In the primary analysis, patients without HF were used as the reference group, while in the landmark analysis, the group of patients with an accumulated 1-year dose &lt;27.38 g (ADD &lt;75 mg) served as the reference group. The proportional hazards assumption was examined graphically using log [-log g (survival function)] vs. time plots for the exposure variable and found valid in the adjusted Cox analysis. Relevant interactions including sex and calendar period were tested and found insignificant. All statistical analyses are performed using the SAS statistical software (version 9.4, Cary, NC, USA) and R (version 3.6.1 The R Foundation, Vienna, Austria). For all analysis, a two-tailed P-value below 0.05 was considered statistically significant.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sensitivity analyses</head><p>Four supplementary analyses were conducted. First, two consecutive matches on sex, age, and HF were conducted in a 1:1 ratio: (i) patients with first-time treatment with amiodarone (i.e. the primary cohort) matched with controls without prior thyroid diagnosis or medication and (ii) the primary cohort was matched with controls with a history of cardiac arrhythmias and without prior thyroid diagnosis or medication. Second, we repeated the 1-year outcome analyses restricting to patients with HF, stratified by HF severity as defined by daily dose of furosemide (i) furosemide (daily dose &lt;40 mg), (ii) furosemide (daily dose 40-80 mg), (iii) furosemide (daily dose 81-160 mg), and (iv) furosemide (daily dose &gt;160 mg). Third, we repeated the landmark analysis cohort restricted to patients who did not receive any further amiodarone treatment after the first year of followup. Fourth, in order to test whether short-term high-dose amiodarone was associated with higher risk of thyroid disorders, we repeated the landmark analysis with start at 3, 6, and 9 months, respectively, rather than 1 year after start of amiodarone treatment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics</head><p>In Denmark, register-based studies that are conducted for the sole purpose scientific research do not require ethical approval or informed consent by law. However, the study is approved by the data responsible institute (Capital Region of Denmark-approval number: P-2019--191) in accordance with the General Data Protection Regulation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Baseline characteristics</head><p>From 1 January 2000 to 31 December 2018, 43 724 patients with firsttime treatment with amiodarone were identified, with a median age of 71 years (25-75th percentile: 63-77), 69% men, and 16 939 (38%) with a history of HF. Compared with patients without HF, patients with a history of HF were of similar age (71 vs. 70 years), more often men (74 vs. 65%), and more likely to have a history of ventricular tachycardia (19 vs. 6.0%), ischaemic heart disease (60 vs. 43%), aborted cardiac arrest (8.0 vs. 3.0%), all P-values &lt;0.001. There was little difference in the history of atrial fibrillation which was very common in both groups (72 vs. 73%). Cardiovascular pharmacotherapy and non-cardiac comorbidities were also more frequent in patients with HF than in those without HF (Table <ref type="table" target="#tab_1">1</ref>). In the landmark analysis, 36 697 patients were included, with a median age of 70 years (25-75th percentile: 62, 76), 69% men, of whom 15 282 (42%) had HF. The baseline characteristics for patients included in the landmark analysis are listed in Supplementary material online, Table <ref type="table">S4</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Primary outcome</head><p>The crude cumulative 1-year incidence of the primary composite thyroid outcome was 5.3% in patients with a history of HF, and 4.2% in those without HF (Figure <ref type="figure">2</ref>). Compared with patients without HF, adjusted analysis yielded an increased associated rate of the primary composite thyroid outcome in patients with a history of HF hazard ratio (HR) 1.37 [95% confidence interval (CI) 1.25-1.50]. Details on occurrence of hypo-and hyperthyroidism are listed in Table <ref type="table" target="#tab_2">2</ref>. The corresponding 1-year incidence of the primary composite thyroid outcome was 0.5% in controls from the general population, matched on age, sex, and history of HF (see Supplementary material online, Tables <ref type="table">S5</ref> and <ref type="table">S6</ref>).</p><p>In the landmark analysis, the crude cumulative 5-year incidence of the primary composite thyroid outcome was 5.3, 14.0, 20.0, and 24.5% for patients with 1-year accumulated dose &lt;27.38 g (ADD &lt;75 mg), 27.38-45.63 g (ADD 75-125 mg), 45.64-63.88 g (ADD 126-175 mg), and &gt;63.88 g (ADD &gt;175 mg), respectively (Figure <ref type="figure" target="#fig_1">3</ref>). Compared with 1-year accumulated dose &lt;27.38 g (ADD &lt;75 mg), the corresponding associated rates of the primary composite thyroid outcome were HR   <ref type="table" target="#tab_3">3</ref>). The median accumulated dose of amiodarone among the 7367 patients with the primary composite thyroid outcome, at time of event, was 38.2 g (25-75th percentile: 5.8-123.6 g).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Secondary outcomes</head><p>The crude cumulative 1-year incidence of all-cause death was 18.0% among patients with a history of HF, and 10.0% among patients without HF (reference), adjusted HR 1.66 (95% CI 1.57-1.76; see Supplementary material online, Figure <ref type="figure">S1</ref>). The crude cumulative 1-year incidence of hypothyroidism was 3.0% in patients with a history of HF, and 2.0% in those without HF, and corresponding numbers for hyperthyroidism were 2.3 and 2.3%, respectively (Table <ref type="table" target="#tab_2">2</ref>).</p><p>In the landmark analysis, the crude cumulative 5-year incidence of all-cause death was 21.4, 27.2, 34.0, and 33.1% for patients with 1-year accumulated dose &lt;27.38 g (ADD &lt;75 mg), 27.38-45.63 g (ADD 75-125 mg), 45.64-63.88 g (ADD 126-175 mg), and &gt;63.88 g (ADD &gt;175 mg), respectively (see Supplementary material online, Figure <ref type="figure">S2</ref>). The crude cumulative 5-year incidences of hypothyroidism and hyperthyroidism according to accumulated dose of amiodarone are listed in Table <ref type="table" target="#tab_3">3</ref>. Each composite of the primary outcome is listed in Table <ref type="table" target="#tab_3">3</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Exploratory outcomes</head><p>The crude cumulative 1-year incidences of liver disease (0.5 vs. 0.3% in those with and without HF), and pulmonary fibrosis (0.2 vs. 0.1%) did not differ substantively according to HF (Table <ref type="table" target="#tab_2">2</ref>). In the landmark analysis, we found no relation between the accumulated amiodarone dose within the first year and risk of liver disease or pulmonary fibrosis (Table <ref type="table" target="#tab_3">3</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sensitivity analyses</head><p>First, the crude cumulative 1-year incidence of the primary composite thyroid outcome was much lower in an age-, sex-, and HF-matched sample of the general population (0.5%), and among matched control with cardiac arrhythmias not treated with amiodarone (0.6%) (see Supplementary material online, Tables <ref type="table">S5</ref> and <ref type="table">S6</ref>). Second, we restricted the analysis to only include HF patients and further stratified them by daily dose of furosemide (i) &lt;40 mg, (ii) 40-80 mg, (iii) 81-160 mg, and (iv) &gt;160 mg. The corresponding crude cumulative 1-year incidences of the composite thyroid outcome were 5.2, 5.1, 5.7, and 5.5%, and all-cause deaths were 13, 23, 25, and 33%, respectively (see Supplementary material online, Figures <ref type="figure" target="#fig_1">S3</ref> and <ref type="figure">S4</ref>). Third, we performed a modified landmark analysis where patients who were treated with amiodarone beyond the first year were censored, and the crude cumulative 5-year incidence of the primary composite thyroid outcome was 4.6, 10.2, 13.4, and 16.3% (see Supplementary material online, Figure <ref type="figure">S5</ref> and Table <ref type="table">S7</ref>). Fourth, we performed landmark analyses starting at 3, 6, and 9 months according to accumulated doses and found that patients in the groups with the highest accumulated doses (ADD &gt;175 mg) had 5-year incidence of thyroid dysfunction of 18, 21, and 23%, when compared with 24.5% in the primary landmark analysis (see Supplementary material online, Figures <ref type="figure">S6-S8</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>In this nationwide study, we found that ∼5% of patients who initiated treatment with amiodarone were diagnosed with or treated for thyroid dysfunction within 1 year of follow-up. A history of HF at time of amiodarone treatment was associated with a higher likelihood of prior ventricular arrhythmia, higher accumulated doses of amiodarone within the  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  crude cumulative 5-year incidence, %) adjusted HR (95% CI) a Accumulated 1-year dose (n = 36 697) &lt;27.38 g (ADD &lt; 75 mg), n = 15 110 (42%) 27.38-45.63 g (ADD 75-125 mg), n = 6533 (18%) 45.64-63.88 g (ADD 126-175 mg), n = 6538 (18%) &gt;63.88 g ADD &gt;175 mg), n = 8516 (23%) Primary outcome Composite thyroid outcome 636 (5.3) 1.00 (Ref.) 698 (14.0) 2.74 (2.46-3.05) P &lt; 0.0001 1078 (20.0) 4.16 (3.77-4.59) P &lt; 0.0001 1830 (24.5) 5.28 (4.82-5.90) P &lt; 0.0001 Secondary outcomes Composite hypothyroidism 309 (3.0) 1.00 (Ref.) 300 (6.1) 2.30 (1.93-2.66) P &lt; 0.0001 424 (8.0) 2.96 (2.55-3.43) P &lt; 0.0001 664 (9.0) 3.40 (2.96-3.90) P &lt; 0.0001 Composite hyperthyroidism 338 (3.0) 1.00 (Ref.) 416 (8.1) 3.10 (2.68-3.60) P &lt; 0.0001 675 (12.3) 5.10 (4.44-5.80) P &lt; 0.0001 1231 (16.4) 6.95 (6.15-7.87) P &lt; 0.0001 Any thyroid diagnosis 398 (3.3) 1.00 (Ref.) 470 (9.3) 2.90 (2.52-3.30) P &lt; 0.0001 721 (13.2) 4.50 (4.00-5.04) P &lt; 0.0001 1263 (17.0) 6.00 (5.23-6.58) P &lt; 0.0001 Hypothyroidism 186 (1.6) 1.00 (Ref.) 169 (3.5) 2.13 (1.73-2.63) P &lt; 0.0001 265 (5.0) 3.11 (2.57-3.76) P &lt; 0.0001 425 (5.8) 3.64 (3.10-4.34) P &lt; 0.0001 Hyperthyroidism 205 (1.7) 1.00 (Ref.) 275 (5.4) 3.30 (2.72-4.00) P &lt; 0.0001 413 (7.5) 5.10 (4.31-6.10) P &lt; 0.0001 788 (11.0) 7.40 (6.32-8.63) P &lt; 0.0001 Thyroiditis 7 NA 26 NA 43 NA 50 NA Any thyroid treatment 442 (3.7) 1.00 (Ref.) 486 (9.9) 2.73 (2.40-3.11) P &lt; 0.0001 775 (14.4) 4.17 (3.71-4.70) P &lt; 0.0001 1332 (18.1) 5.30 (4.74-6.00) P &lt; 0.0001 Levothyroxine 189 (1.6) 1.00 (Ref.) 193 (4.0) 2.31 (1.90-2.83) P &lt; 0.0001 258 (4.9) 2.80 (2.31-3.40) P &lt; 0.0001 374 (5.1) 3.00 (2.50-3.55) P &lt; 0.0001 Propylthiouracil ≤3 b NA 9 NA 10 NA 20 NA Methimazole 250 (2.1) 1.00 (Ref.) 284 (5.6) 3.00 (2.42-3.40) P &lt; 0.0001 507 (9.4) 5.01 (4.30-5.84) P &lt; 0.0001 938 (13.0) 6.86 (6.00-7.91) P &lt; 0.0001 All-cause death 2487 (21.4) 1.00 (Ref.) 1332 (27.2) 1.22 (1.14-1.31) P &lt; 0.0001 1798 (34.0) 1.42 (1.33-1.51) P &lt; 0.0001 2447 (33.1) 1.42 (1.34-1.50) P &lt; 0.0001 Exploratory outcomes Liver disease 130 (1.1) 63 (1.3) 68 (1.3) 92 (1.2) Pulmonary fibrosis 45 (0.3) 24 (0.5) 35 (0.6) 48 (0.6) ADD, average daily dose; CI, confidence interval; HR, hazard ratio; Ref., reference. a Fully adjusted for sex, age, ischaemic heart disease, peripheral artery disease, diabetes, malignancy, chronic obstructive pulmonary disease, chronic renal disease, stroke, and treatment with statins. b The exact number of patients is withheld to maintain confidentiality.</p><p>first year, and a significantly higher risk of thyroid dysfunction, as well as all-cause death. The long-term risk of thyroid dysfunction had a doseresponse relationship to the accumulated dose of amiodarone within the first year of treatment.</p><p>Compared with matched controls from the general population, patients treated with amiodarone had ∼10× higher incidence of thyroid dysfunction and more comorbidity and a much higher risk of all-cause death.</p><p>When we further stratified patients with HF according to daily dose of furosemide at study start (as a proxy for HF severity), we found a clear relation to 1-year risk of death but not incidence of thyroid dysfunction.</p><p>The relation between amiodarone treatment and the 1-year incidence of thyroid events has previously been evaluated in the Randomized, Double-Blind Trial to Evaluate the Efficacy and Safety of Dronedarone versus Amiodarone (DIONYSOS), where 5.9% in the amiodarone group compared with 0.8% in the dronedarone group developed thyroid events. <ref type="bibr" target="#b6">7</ref> A meta-analysis of 13 randomized trials, involving 6553 patients with a mean follow-up of 1 year, showed a higher net absolute difference in the amiodarone group compared with a placebo group for hypothyroidism of 5.9%, 0.9% for hyperthyroidism, 1.1% for lung infiltrates, and 0.6% for liver toxicity. <ref type="bibr" target="#b19">20</ref> In a post hoc analysis of the Double-blind Sotalol Amiodarone Atrial Fibrillation Efficacy Trial (SAFE-Trial), 5% of the amiodarone-treated patients developed hypothyroidism compared with 0.3% of controls (treated with either sotalol or placebo), whereas 5.3% in the amiodarone group developed hyperthyroidism compared with 2.4% in the control group. <ref type="bibr" target="#b20">21</ref> In line with these studies, we found that ∼2.2% experienced hypothyroidism, 2.3% hyperthyroidism, 0.2% pulmonary fibrosis, and 0.4% liver toxicity, within the first year of amiodarone treatment. Notably, the risk of pulmonary fibrosis and liver disease did not seem to increase with higher accumulated doses of amiodarone, albeit with the caveat that these complications were rare.</p><p>Earlier studies report inconsistent results regarding the accumulated amiodarone dose needed to cause thyroid dysfunction in a substantial fraction of patients. Notably, a meta-analysis of four randomized trials involving 1465 patients on 'low-dose' amiodarone (ADD &lt;400 mg) reported thyroid dysfunction in 3.7% in the amiodarone group vs. 0.4% in the placebo group during a mean follow-up of 1 year. <ref type="bibr" target="#b21">22</ref> A small, nested case-control study found that accumulated amiodarone dose &gt;144 g was related to a higher risk of thyroid dysfunction, particularly hyperthyroidism. <ref type="bibr" target="#b13">14</ref> The median accumulated dose of amiodarone at the time of thyroid dysfunction in our study was 38 g, and the abovementioned study is fully consistent with our finding of a clear dose-response relationship between accumulated dose of amiodarone within the first year and subsequent risk of thyroid dysfunction. Further, we evaluated whether shorter-duration high-dose amiodarone treatment was associated with even higher risk, but this was not evident.</p><p>In the landmark analysis that censored patients treated with amiodarone after the first year, the 5-year incidence of thyroid dysfunction was somewhat lower. For the group with the lowest accumulated dose &lt;27.38 g (ADD &lt;75 mg), 5-year incidence remained unchanged around 5%, thus indicating that short-term amiodarone treatment may be relatively low risk.</p><p>In the present study, there was a slightly higher 1-year incidence of the composite primary thyroid outcome in patients with HF compared with those without HF (5.3 vs. 4.2%). Patients with more severe HF (as defined by higher doses of loop diuretics) did not seem to have a higher incidence of thyroid dysfunction.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations</head><p>The Danish administrative registries are validated and of high quality with high positive predictive values (&gt;80%) for HF, cardiac arrhythmia, and other cardiovascular diseases (see Supplementary material online, Table <ref type="table">S8</ref>). <ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref> The accuracy of thyroid disorder diagnoses has not been validated in the Danish registries, although in a Canadian study, a diagnosis of hypothyroidism was shown to have a positive predictive value of 93%. <ref type="bibr" target="#b25">26</ref> Similarly, the diagnoses used for the exploratory outcomes of liver disease and pulmonary fibrosis have not been validated. We lacked information on important clinical parameters, both for HF severity such as ejection fraction, blood pressure, kidney function, and natriuretic peptides and for better characterization of the thyroid outcomes such as thyroid ultrasound and scintigraph reports, and laboratory measurements such as TSH, triiodothyronine (T3), free T3, thyroxine (T4), free T4, and thyroid antibodies were not available. Thus, a differentiation between amiodarone-induced hypothyroidism as well as amiodarone-induced thyrotoxicosis Types 1 and 2 was not possible. Detection of previously overlooked thyroid diseases due to frequent testing after initiation of amiodarone treatment cannot be fully ruled out, although thyroid testing prior to initiation of amiodarone treatment is recommended in Denmark.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 3</head><label>3</label><figDesc>Figure 3Cumulative 5-year incidence of the primary composite thyroid outcome from the landmark analysis starting at 1-year follow-up.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 1</head><label>1</label><figDesc>Baseline characteristics of the study population</figDesc><table><row><cell></cell><cell>Total</cell><cell>With HF</cell><cell>Without HF</cell><cell>P-value</cell></row><row><cell></cell><cell>(n = 43 724)</cell><cell>(n = 16 939, 38%)</cell><cell>(n = 26 785, 62%)</cell><cell></cell></row><row><cell>Sex (men)</cell><cell>29 946 (69.0)</cell><cell>12 443 (74.0)</cell><cell>17 503 (65.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Age, median 25-75th percentile, years</cell><cell>71 (63-77)</cell><cell>71 (63-78)</cell><cell>70 (62-77)</cell><cell>NA</cell></row><row><cell>Hospital admission for any reason &lt;2 weeks</cell><cell>29 627 (67.8)</cell><cell>11 932 (70.4)</cell><cell>17 695 (66.1)</cell><cell>&lt;0.0001</cell></row><row><cell>Calendar period</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>2000-05</cell><cell>11 616 (26.6)</cell><cell>4575 (27.0)</cell><cell>7041 (26.3)</cell><cell>NA</cell></row><row><cell>2006-11</cell><cell>14 000 (32.0)</cell><cell>5141 (30.35)</cell><cell>8859 (33.1)</cell><cell>NA</cell></row><row><cell>2012-18</cell><cell>18 108 (41.4)</cell><cell>7223 (42.64)</cell><cell>10 885 (40.6)</cell><cell>NA</cell></row><row><cell>Prior cardiac procedures</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Coronary angiography</cell><cell>20 935 (47.9)</cell><cell>9694 (57.2)</cell><cell>11 241 (42.0)</cell><cell>&lt;0.0001</cell></row><row><cell>PCI</cell><cell>5976 (13.7)</cell><cell>3201 (18.9)</cell><cell>2775 (10.4)</cell><cell>&lt;0.0001</cell></row><row><cell>CABG</cell><cell>7497 (17.1)</cell><cell>2692 (15.9)</cell><cell>4805 (17.9)</cell><cell>&lt;0.0001</cell></row><row><cell>Heart valve surgery</cell><cell>4185 (9.6)</cell><cell>1405 (8.3)</cell><cell>2780 (10.4)</cell><cell>&lt;0.0001</cell></row><row><cell>Radiofrequency ablation</cell><cell>3026 (6.9)</cell><cell>825 (4.9)</cell><cell>2201 (8.2)</cell><cell>&lt;0.0001</cell></row><row><cell>ICD</cell><cell>3422 (7.8)</cell><cell>2702 (16.0)</cell><cell>720 (2.7)</cell><cell>&lt;0.0001</cell></row><row><cell>CRT-P</cell><cell>305 (0.7)</cell><cell>288 (1.7)</cell><cell>17 (0.1)</cell><cell>&lt;0.0001</cell></row><row><cell>CRT-D</cell><cell>1664 (3.8)</cell><cell>687 (4.1)</cell><cell>977 (3.6)</cell><cell>0.032</cell></row><row><cell>ICD or CRT-P/D</cell><cell>5292 (12.1)</cell><cell>1326 (7.8)</cell><cell>1322 (4.9)</cell><cell>&lt;0.0001</cell></row><row><cell>Brady pacemaker</cell><cell>2648 (6.1)</cell><cell>3587 (21.2)</cell><cell>1705 (6.4)</cell><cell>&lt;0.0001</cell></row><row><cell>Medical history</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Atrial fibrillation</cell><cell>31 952 (73.1)</cell><cell>12 273 (72.5)</cell><cell>19 679 (73.5)</cell><cell>0.024</cell></row><row><cell>Unspecified supraventricular tachycardia</cell><cell>5458 (12.5)</cell><cell>1741 (10.3)</cell><cell>3717 (13.9)</cell><cell>&lt;0.0001</cell></row><row><cell>Ventricular tachycardia</cell><cell>4806 (11.0)</cell><cell>3198 (19.0)</cell><cell>1608 (6.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Aborted cardiac arrest</cell><cell>2080 (4.5)</cell><cell>1359 (8.0)</cell><cell>721 (3.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Unspecified arrhythmias</cell><cell>6518 (14.9)</cell><cell>2965 (17.5)</cell><cell>3553 (13.3)</cell><cell>&lt;0.0001</cell></row><row><cell>Ischaemic heart disease</cell><cell>21 653 (49.5)</cell><cell>10 102 (60.0)</cell><cell>11 551 (43.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Hypertension</cell><cell>19 496 (42.1)</cell><cell>7514 (42.0)</cell><cell>11 982 (42.3)</cell><cell>0.440</cell></row><row><cell>Stroke</cell><cell>5963 (13.6)</cell><cell>2644 (16.0)</cell><cell>3319 (12.4)</cell><cell>&lt;0.0001</cell></row><row><cell>Diabetes</cell><cell>7058 (16.1)</cell><cell>3585 (22.0)</cell><cell>3472 (13.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Peripheral artery disease</cell><cell>3032 (6.9)</cell><cell>1603 (9.5)</cell><cell>1429 (5.3)</cell><cell>&lt;0.0001</cell></row><row><cell>Bleeding</cell><cell>7317 (16.7)</cell><cell>3186 (18.8)</cell><cell>4131 (15.4)</cell><cell>&lt;0.0001</cell></row><row><cell>COPD</cell><cell>6527 (14.9)</cell><cell>3330 (19.7)</cell><cell>3197 (11.9)</cell><cell>&lt;0.0001</cell></row><row><cell>Malignancy</cell><cell>6670 (15.3)</cell><cell>2299 (13.6)</cell><cell>4371 (16.3)</cell><cell>&lt;0.0001</cell></row><row><cell>Chronic renal disease</cell><cell>3496 (8.0)</cell><cell>2026 (12.0)</cell><cell>1470 (5.5)</cell><cell>&lt;0.0001</cell></row><row><cell>Liver disease</cell><cell>954 (2.2)</cell><cell>449 (2.7)</cell><cell>505 (1.9)</cell><cell>&lt;0.0001</cell></row><row><cell>Pulmonary fibrosis</cell><cell>154 (0.4)</cell><cell>81 (0.5)</cell><cell>73 (0.3)</cell><cell>0.0005</cell></row><row><cell>Concomitant pharmacotherapy</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Beta-blockers</cell><cell>26 859 (61.4)</cell><cell>10 796 (63.7)</cell><cell>16 063 (60.0)</cell><cell>&lt;0.0001</cell></row><row><cell>RAS inhibitors</cell><cell>20 949 (47.9)</cell><cell>10 572 (62.4)</cell><cell>10 377 (38.7)</cell><cell>&lt;0.0001</cell></row><row><cell>Mineralocorticoid receptor antagonists</cell><cell>4805 (11.0)</cell><cell>3925 (23.2)</cell><cell>880 (3.3)</cell><cell>&lt;0.0001</cell></row><row><cell>Digoxin</cell><cell>8987 (20.6)</cell><cell>4549 (26.9)</cell><cell>4438 (16.6)</cell><cell>&lt;0.0001</cell></row><row><cell>Loop diuretics</cell><cell>14 804 (33.9)</cell><cell>9353 (55.2)</cell><cell>5451 (20.4)</cell><cell>&lt;0.0001</cell></row><row><cell>Statins</cell><cell>17 468 (40.0)</cell><cell>7128 (42.1)</cell><cell>10 340 (38.6)</cell><cell>&lt;0.0001</cell></row><row><cell>Thiazides</cell><cell>7191 (16.4)</cell><cell>2358 (13.9)</cell><cell>4833 (18.0)</cell><cell>&lt;0.0001</cell></row><row><cell>Calcium channel blockers</cell><cell>11 174 (25.6)</cell><cell>3551 (21.0)</cell><cell>7623 (28.5)</cell><cell>&lt;0.0001</cell></row><row><cell>Oral anticoagulant therapy</cell><cell>19 298 (44.1)</cell><cell>7493 (44.2)</cell><cell>11 805 (44.1)</cell><cell>0.754</cell></row><row><cell>Aspirin</cell><cell>17 774 (40.7)</cell><cell>7468 (44.1)</cell><cell>10 306 (38.5)</cell><cell>&lt;0.0001</cell></row></table><note><p>CABG, coronary artery bypass graft surgery; COPD, chronic obstructive pulmonary disease; CRT, cardiac resynchronization therapy; HF, heart failure; ICD, implantable cardioverter defibrillator; PCI, percutaneous coronary intervention; RAS, renin-angiotensin system.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 2</head><label>2</label><figDesc>Cumulative 1-year incidence of the composite primary thyroid outcome according to the presence of heart failure. HF, heart failure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .One-year clinical outcomes</figDesc><table><row><cell>Without HF</cell></row><row><cell>With HF</cell></row></table><note><p>This table shows the absolute numbers (No.), crude cumulative 1-year incidence, and adjusted HRs for the primary, secondary, and exploratory outcomes, individually and as a composite, according to HF. CI, confidence interval; HF, heart failure; HR, hazard ratio. a Fully adjusted for sex, age, calendar period, hospital admission for any reason &lt;2 weeks, ischaemic heart disease, peripheral artery disease, diabetes, malignancy, chronic obstructive pulmonary disease, chronic renal disease, stroke, and treatment with statins. b The exact number of patients is withheld to maintain confidentiality.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 3</head><label>3</label><figDesc>Long-term outcomes from the landmark analysis starting at 1-year follow-up</figDesc><table><row><cell>No. (</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>Funding</head><p>The work was supported by an internal grant from the <rs type="funder">Department of Cardiology, Rigshospitalet</rs>, <rs type="funder">Copenhagen University Hospital, Copenhagen, Denmark</rs>. The funding source had no role in the design, conduct, analysis, or reporting of the submitted work.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The study was conducted using Statistics Denmark's registers. We were authorized online access to the data sets, but we do not have authorization to share data sets.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>In this nationwide study, we found that ∼5% of patients who initiated treatment with amiodarone had thyroid dysfunction at 1-year followup. In addition, a dose-response relationship was observed between the accumulated dose of amiodarone within the first year and the subsequent 5-year incidence of thyroid dysfunction. Patients with HF who initiated amiodarone received higher accumulated doses of amiodarone and displayed significantly higher associated rates of thyroid dysfunction, as well as all-cause death.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p>Supplementary material is available at Europace online.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of interest: J.H.B. received advisory board honoraria from</head><p>Bayer, unrelated to the submitted work. E.F. received an independent research grant from Novo Nordisk Foundation, unrelated to the submitted work. L.K. received speaker's honoraria from Novo, Novartis, AstraZeneca, and Boehringer, unrelated to the submitted work. S.L.K. received a speaker's honoraria from Astra Zeneca outside of the submitted work. All remaining authors have declared no conflicts of interest.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS)</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hindricks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Potpara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Dagres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Bax</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Boriani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Dan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur Heart J</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="373" to="498" />
+			<date type="published" when="2020">2020. 2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Prescribing amiodarone</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vassallo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Trohman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">298</biblScope>
+			<biblScope unit="page">1312</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Pre-and posttreatment with amiodarone for elective electrical cardioversion of atrial fibrillation: a systematic review and meta-analysis</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Um</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Mcintyre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Healey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Mendoza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Koziarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Amit</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Europace</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="856" to="863" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">European Thyroid Association (ETA) Guidelines for the management of amiodarone-associated thyroid dysfunction</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bartalena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bogazzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chiovato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hubalewska-Dydejczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Links</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vanderpump</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur Thyroid J</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="55" to="66" />
+			<date type="published" when="2018">2018. 2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Amiodarone and the thyroid</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Basaria</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Cooper</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Med</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="page" from="706" to="714" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Amiodarone and thyroid physiology, pathophysiology, diagnosis and management</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Trohman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Sharma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Mcaninch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Bianco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cardiovasc Med</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="285" to="295" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">A short-term, randomized, double-blind, parallel-group study to evaluate the efficacy and safety of dronedarone versus amiodarone in patients with persistent atrial fibrillation: the DIONYSOS study</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Le Heuzey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>De Ferari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Radzik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Santini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Davy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cardiovasc Electrophysiol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="597" to="605" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Amiodarone-induced thyrotoxicosis late after amiodarone withdrawal</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Yagishita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hachiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kawabata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sugiyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Circ J</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="2898" to="2903" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Monitoring the use of amiodarone: compliance with guidelines</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Burgess</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blaikie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ingham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Robinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Narasimhan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Intern Med J</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="289" to="293" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Main determinants of physician-driven amiodarone discontinuation in clinical practice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mihajlovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mihajlovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Marinkovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kovacevic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Simic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mujovic</surname></persName>
+		</author>
+		<idno>116.051</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Europace</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Incidence, predictability, and pathogenesis of amiodarone-induced thyrotoxicosis and hypothyroidism</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Trip</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wiersinga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Plomp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Med</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="507" to="511" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Thyroid dysfunction during chronic amiodarone therapy</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Rose</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Coll Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="175" to="183" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Risk factors for amiodarone-induced thyroid dysfunction in Japan</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kinoshita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yamato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kuwahara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Anzai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Arrhythm</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="474" to="480" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Amiodarone-induced thyroid dysfunction associated with cumulative dose</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Bouvy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Heerdink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Hoes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hgm</forename><surname>Leufkens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacoepidemiol Drug Saf</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="601" to="606" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The Danish civil registration system</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Pedersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Scand J Public Health</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="22" to="25" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">The Danish national patient register</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lynge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Sandegaard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rebolj</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Scand J Public Health</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="30" to="33" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The Danish national prescription registry</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Kildemoes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Sørensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hallas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Scand J Public Health</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="38" to="41" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Morbidity before and after the diagnosis of hyperthyroidism: a nationwide register-based study</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Brandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thvilum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Almind</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Christensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hegedüs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">66711</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A class of K-sample tests for comparing the cumulative incidence of a competing risk</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Gray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Statist</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="1141" to="1154" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Effect of prophylactic amiodarone on mortality after acute myocardial infarction and in congestive heart failure</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Connolly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cairns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yusuf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">350</biblScope>
+			<biblScope unit="page" from="1417" to="1424" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Thyroid function abnormalities during amiodarone therapy for persistent atrial fibrillation</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Batcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">C</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">N</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Reda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Hershman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Med</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="880" to="885" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Adverse effects of low dose amiodarone: a meta-analysis</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">R</forename><surname>Vorperian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Havighurst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>January</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Coll Cardiol</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="791" to="798" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Positive predictive value of cardiovascular diagnoses in the Danish National Patient Registry: a validation study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sundbøll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Adelborg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Munch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Frøslev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Sørensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">E</forename><surname>Bøtker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ Open</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">12832</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Accuracy of a heart failure diagnosis in administrative registers</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kümler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Gislason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kirk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">W</forename><surname>Nielsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Køber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Heart Fail</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="658" to="660" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The Danish National Patient Registry: a review of content, data quality, and research potential</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Saj</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Sandegaard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ehrenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pedersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Sørensen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="449" to="490" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Assessing validity of ICD-9-CM and ICD-10 administrative data in recording clinical conditions in a unique dually coded database</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Quan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Duncan</forename><surname>Saunders</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Nilsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Alibhai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Health Serv Res</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="1424" to="1441" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,1996 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Health and Functional Literacy in Physical Rehabilitation Patients</title>
+				<funder>
+					<orgName type="full">RIC</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Rehabilitation Institute of Chicago</orgName>
+					<orgName type="abbreviated">RIC</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Institutes of Health</orgName>
+				</funder>
+				<funder ref="#_xy9GGRR">
+					<orgName type="full">National Institute on Disability, Independent Living, and Rehabilitation Research</orgName>
+					<orgName type="abbreviated">NIDILRR</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">NIDILRR</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>SLACK, Inc.</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2017-04">2017-04</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>MA</roleName><forename type="first">Elizabeth</forename><forename type="middle">A</forename><surname>Hahn</surname></persName>
+							<email>e-hahn@northwestern.edu</email>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Susan</forename><forename type="middle">R</forename><surname>Magasi</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Noelle</forename><forename type="middle">E</forename><surname>Carlozzi</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">David</forename><forename type="middle">S</forename><surname>Tulsky</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Alex</forename><surname>Wong</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Sofia</forename><forename type="middle">F</forename><surname>Garcia</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Jin-Shei</forename><surname>Lai</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Joy</forename><surname>Hammel</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MS</roleName><forename type="first">Ana</forename><surname>Miskovic</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>BS</roleName><forename type="first">Sara</forename><surname>Jerousek</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MS</roleName><forename type="first">Arielle</forename><surname>Goldsmith</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>MS</roleName><forename type="first">Kristian</forename><surname>Nitsch</surname></persName>
+						</author>
+						<author>
+							<persName><roleName>PhD</roleName><forename type="first">Allen</forename><forename type="middle">W</forename><surname>Heinemann</surname></persName>
+						</author>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medical Social Sciences and Center for Patient-Centered Outcomes</orgName>
+								<orgName type="department" key="dep2">Departments of Occupational Therapy and Disability Studies</orgName>
+								<orgName type="department" key="dep3">College of Applied Health Sciences</orgName>
+								<orgName type="department" key="dep4">Center for Clinical Outcomes Devel- opment and Application</orgName>
+								<orgName type="department" key="dep5">Department of Physical Medicine and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Northwestern University Feinberg School of Medicine</orgName>
+								<orgName type="institution" key="instit2">University of Illinois at Chicago</orgName>
+								<orgName type="institution" key="instit3">University of Michigan. David S. Tulsky</orgName>
+								<address>
+									<addrLine>PhD</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Departments of Physical Therapy and Psychological and Brain Sciences</orgName>
+								<orgName type="department" key="dep2">Center for Health Assessment Research and Translation</orgName>
+								<orgName type="department" key="dep3">Department of Neurology</orgName>
+								<orgName type="laboratory">Program in Occupational Therapy</orgName>
+								<orgName type="institution" key="instit1">University of Delaware</orgName>
+								<orgName type="institution" key="instit2">University of Delaware</orgName>
+								<orgName type="institution" key="instit3">Washington Univer- sity School of Medicine</orgName>
+								<address>
+									<country>Sofia F</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Medical Social Sciences and Center for Patient-Centered Outcomes</orgName>
+								<orgName type="department" key="dep2">Department of Medical Social Sciences and Center for Patient- Centered Outcomes</orgName>
+								<orgName type="institution" key="instit1">Northwestern University Feinberg School of Medicine</orgName>
+								<orgName type="institution" key="instit2">Jin-Shei</orgName>
+								<orgName type="institution" key="instit3">Northwestern University Feinberg School of Medicine. Joy Hammel</orgName>
+								<address>
+									<addrLine>PhD</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Departments of Occupational Therapy and Disability Studies</orgName>
+								<orgName type="department" key="dep2">College of Applied Health Sciences</orgName>
+								<orgName type="department" key="dep3">Center for Rehabilitation Outcomes Research</orgName>
+								<orgName type="department" key="dep4">Center for Rehabilitation Outcomes Research</orgName>
+								<orgName type="department" key="dep5">Center for Rehabilitation Outcomes Research</orgName>
+								<orgName type="department" key="dep6">Department of Physical Medicine and Rehabilitation</orgName>
+								<orgName type="department" key="dep7">Center for Rehabilitation Outcomes Research</orgName>
+								<orgName type="department" key="dep8">Department of Medical Social Sciences</orgName>
+								<orgName type="institution" key="instit1">University of Illinois at Chicago. Ana Miskovic, MS, is a Project Manager</orgName>
+								<orgName type="institution" key="instit2">Rehabilitation Institute of Chicago. Sara Jerousek</orgName>
+								<orgName type="institution" key="instit3">MPO, BS, is a Resident Orthotist, Ann &amp; Robert H. Lurie Children&apos;s Hospital of Chicago</orgName>
+								<orgName type="institution" key="instit4">Arielle Goldsmith, MS, is a Program Manager</orgName>
+								<orgName type="institution" key="instit5">Rehabilitation Institute of Chicago. Kristian Nitsch, MS, is a Project Manager</orgName>
+								<orgName type="institution" key="instit6">Rehabilitation Institute of Chicago</orgName>
+								<orgName type="institution" key="instit7">Northwestern University Feinberg School of Medicine</orgName>
+								<orgName type="institution" key="instit8">Rehabilitation Institute of Chicago</orgName>
+								<orgName type="institution" key="instit9">Northwestern University Feinberg School of Medicine</orgName>
+								<address>
+									<addrLine>633 N. Saint Clair Street Suite 1900</addrLine>
+									<postCode>60611</postCode>
+									<settlement>Chicago</settlement>
+									<region>IL</region>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Health and Functional Literacy in Physical Rehabilitation Patients</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">HLRP: Health Literacy Research and Practice</title>
+						<title level="j" type="abbrev">HLRP: Health Literacy Research and Practice</title>
+						<idno type="ISSN">2474-8307</idno>
+						<imprint>
+							<publisher>SLACK, Inc.</publisher>
+							<biblScope unit="volume">1</biblScope>
+							<biblScope unit="issue">2</biblScope>
+							<date type="published" when="2017-04" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">06B154706B373FF7CFDA14F20380A44F</idno>
+					<idno type="DOI">10.3928/24748307-20170427-02</idno>
+					<note type="submission">Received: December 15, 2016; Accepted: April 5, 2017</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: People with disabilities, who face multiple barriers to care, experience health disparities, yet few studies have measured health literacy in this population. Objective: This study evaluated functional literacy, health literacy, fluid cognitive function, and self-reported health in people who live in community dwellings with spinal cord injury, stroke, or traumatic brain injury. Methods: Participants with a traumatic spinal cord injury, stroke, or traumatic brain injury, one-year postinjury, and age 18 to 85 years, completed a battery of instruments at three medical centers in the Midwestern U.S.: functional literacy (word recognition, vocabulary knowledge), health literacy (comprehension of prose, document, and quantitative health information), fluid cognitive function (memory, executive function, and processing speed), and patient-reported outcomes (mobility, fatigue, sadness, anxiety, social function, and overall health). Key Results: There were strong correlations between functional literacy, health literacy, and fluid cognitive function. After adjustment for sociodemographic and clinical characteristics, higher health literacy was associated with better mobility, less anxiety, and better overall health; higher functional literacy was associated with less anxiety and better overall health; and higher fluid cognitive function was associated with better mobility, less sadness, better social function, and better overall health. Conclusions: To effectively address limited health literacy among people with spinal cord injury, stroke, and traumatic brain injury, and ensure that they are able to be informed partners in their health care, intervention is required at the level of patients, providers, and health care delivery systems. A special consideration is to ensure that health information is both well-targeted to people's health literacy levels and accessible for people with a range of physical, cognitive, and sensory limitations. The multimedia self-administered health literacy measure used in this study could be useful to rehabilitation providers and designers of health information and interfaces. [Health Literacy Research and Practice. 2017;1(2):e71-e85.] Plain Language Summary: Health literacy represents people's abilities to obtain, understand, and use health information to make informed decisions about their health and health care. People with disabilities face physical, attitudinal, economic, and structural barriers to care. Consideration of health literacy in rehabilitation practice can enhance the effectiveness of the patient-clinician relationship and help address the needs of this population.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>People with disabilities have been called an unrecognized health disparities population <ref type="bibr" target="#b34">(Krahn, Walker, &amp; Correa-De-Araujo, 2015)</ref>. Although the causes and etiology of disability are diverse, spinal cord injuries, strokes, and traumatic brain injuries accounted for more than one-third of all inpatient rehabilitation cases in 2016 (MedPAC: <ref type="bibr">Medical Payment Advisory Commission, 2016)</ref>. Although many people make significant improvements during inpatient rehabilitation, many survivors are discharged with long-term physical, functional, and cognitive disabilities. People with disabilities live with a thinner margin of health as they must manage their disabling condition, guard against the onset of secondary conditions, and manage an elevated risk for the development of chronic conditions. People with disabilities experience well-documented physical, attitudinal, and economic barriers to health care and outcomes <ref type="bibr" target="#b30">(Iezzoni, Kurtz, &amp; Rao, 2014)</ref>. Navigating the health care system requires a high level of sophistication, yet there is a paucity of research about how people with acquired disabilities like spinal cord injury, stroke, and traumatic brain injury obtain, understand, and apply health information <ref type="bibr" target="#b39">(Magasi, Durkin, Wolf, &amp; Deutsch, 2009)</ref>.</p><p>Literacy skills are critical for adults to function effectively in their daily lives <ref type="bibr" target="#b9">(Berkman et al., 2004)</ref>. The concept of "functional literacy" focuses on the ability to read, write, and speak in English, and to perform quantitative tasks (H.R. <ref type="bibr">751--102nd Congress, 1991)</ref>. As evidence accumulated about how low literacy may impair a person's ability to function in the health care environment, and even adversely affect health outcomes, the concept of "health literacy" emerged (Ad Hoc Committee on Health Literacy for the Council on Scientific Affairs &amp; American Medical Association, 1999; <ref type="bibr" target="#b9">Berkman et al., 2004;</ref><ref type="bibr" target="#b47">Parker, Baker, Williams, &amp; Nurss, 1995)</ref>. Health literacy is "the degree to which individuals can obtain, process, and understand the basic health information and services they need to make appropriate health decisions" <ref type="bibr" target="#b45">(Nielsen-Bohlman, Panzer, &amp; Kindig, 2004)</ref>. It represents a constellation of skills to perform health-related tasks, including the ability to read and write (print literacy), use quantitative information (numeracy), speak and listen effectively (oral literacy), and obtain information (navigation skills) <ref type="bibr" target="#b10">(Berkman et al., 2011;</ref><ref type="bibr" target="#b45">Nielsen-Bohlman et al., 2004)</ref>. This definition presents health literacy as a set of individual capacities that tend to be relatively stable over time, although they may improve with educational programs or decline with aging or pathologic processes that impair cognitive function <ref type="bibr" target="#b5">(Baker, 2006;</ref><ref type="bibr" target="#b6">Baker, Gazmararian, Sudano, &amp; Patterson, 2000;</ref><ref type="bibr" target="#b33">Kobayashi, Wardle, Wolf, &amp; von Wagner, 2015)</ref>. Health literacy may be significantly worse than functional literacy because of the unfamiliar context and vocabulary of the health care system (Ad Hoc Committee on Health Literacy for the Council on Scientific Affairs &amp; American Medical <ref type="bibr">Association, 1999;</ref><ref type="bibr" target="#b17">DeWalt &amp; Pignone, 2005)</ref>.</p><p>Limited health literacy is widespread <ref type="bibr" target="#b35">(Kutner, Greenberg, Jin, &amp; Paulsen, 2006)</ref> and is associated with reduced access to health information, poorer health status, limited understanding and use of preventive services, medication errors, increased health care costs and hospitalizations, increased mortality, decreased self-efficacy, and inadequate knowledge and self-care for chronic health conditions <ref type="bibr" target="#b7">(Baker et al., 2002;</ref><ref type="bibr" target="#b9">Berkman et al., 2004;</ref><ref type="bibr" target="#b10">Berkman et al., 2011;</ref><ref type="bibr">DeWalt, Berkman, Sheridan, Lohr, &amp; Pignone, 2004;</ref><ref type="bibr" target="#b38">Macabasco-O'Connell et al., 2011;</ref><ref type="bibr" target="#b45">Nielsen-Bohlman et al., 2004;</ref><ref type="bibr" target="#b48">Peterson et al., 2011;</ref><ref type="bibr" target="#b50">Rudd, Anderson, Oppenheimer, &amp; Nath, 2007)</ref>. Consideration of health literacy in rehabilitation practice can enhance the effectiveness of the client-provider relationship <ref type="bibr" target="#b36">(Levasseur &amp; Carrier, 2010)</ref>. However, few studies have measured health literacy in physical rehabilitation populations. One study of patients in the postacute rehabilitation setting and their care partners demonstrated that limited health literacy compromised the ability to understand health quality information and make appropriate decisions about the choice of rehabilitation facilities <ref type="bibr" target="#b39">(Magasi et al., 2009)</ref>. A single study with individuals with spinal cord injuries indicated that lower health literacy was associated with poorer physical morbidity, but not with mental health morbidity, physical health, or mental health status <ref type="bibr" target="#b31">(Johnston, Diab, Kim, &amp; Kirshblum, 2005)</ref>.</p><p>Some research has documented associations between cognitive abilities and health literacy or functional literacy in selected populations <ref type="bibr" target="#b4">(Baker, Wolf, Feinglass, &amp; Thompson, 2008;</ref><ref type="bibr" target="#b12">Byrd, Sanchez, &amp; Manly, 2005;</ref><ref type="bibr" target="#b14">Chin et al., 2011;</ref><ref type="bibr" target="#b20">Federman, Sano, Wolf, Siu, &amp; Halm, 2009;</ref><ref type="bibr" target="#b33">Kobayashi et al., 2015;</ref><ref type="bibr" target="#b37">Levinthal, Morrow, Tu, Wu, &amp; Murray, 2008;</ref><ref type="bibr" target="#b44">Mõttus et al., 2014;</ref><ref type="bibr" target="#b59">Wolf et al., 2012)</ref>. No research has examined directly the relationship between health literacy, cognitive abilities, and health outcomes among patients with neurological injuries due to traumatic spinal cord injury, stroke, or traumatic brain injury. Poorer fluid cognitive function (memory, attention, processing speed) <ref type="bibr" target="#b57">(Weintraub et al., 2014)</ref> has been reported for all three groups relative to normative standards and controls <ref type="bibr" target="#b11">(Bradbury et al., 2008;</ref><ref type="bibr" target="#b15">Cicerone et al., 2011;</ref><ref type="bibr" target="#b51">Sachdev et al., 2004)</ref>. Although measurement of cognitive function is part of most standardized rehabilitation programs, assessment of health literacy is not. Given the significant health literacy demands that people with disabilities face while trying to manage multiple medical needs within the complex health care delivery system, greater understanding of the intersection of health literacy, cognitive function, and health outcomes can provide important insights in how to address the needs of this population.</p><p>A measure of health literacy is likely to be more closely related to health outcomes than a measure of general (functional) literacy <ref type="bibr" target="#b5">(Baker, 2006)</ref>. As studies have continued to document associations between literacy and cognitive skills, it may be that cognitive abilities are the causal factor that affects health behaviors and outcomes for people with limited reading ability or limited health literacy <ref type="bibr" target="#b6">(Baker et al., 2000;</ref><ref type="bibr" target="#b8">Barnes, Tager, Satariano, &amp; Yaffe, 2004;</ref><ref type="bibr" target="#b20">Federman et al., 2009;</ref><ref type="bibr" target="#b37">Levinthal et al., 2008;</ref><ref type="bibr" target="#b41">Manly, Schupf, Tang, &amp; Stern, 2005;</ref><ref type="bibr" target="#b44">Mõttus et al., 2014;</ref><ref type="bibr" target="#b59">Wolf et al., 2012)</ref>. In addition, low health literacy and functional literacy are more prevalent among people with less education <ref type="bibr" target="#b45">(Nielsen-Bohlman et al., 2004)</ref>. The relationships between health literacy, cognitive ability, and education are complex, and the causal direction of the associations is difficult to tease apart <ref type="bibr" target="#b43">(Morrow et al., 2006;</ref><ref type="bibr" target="#b44">Mõttus et al., 2014;</ref><ref type="bibr" target="#b56">Von Wagner, Steptoe, Wolf, &amp; Wardle, 2009)</ref>.</p><p>The objectives of this study were to (1) describe the functional and health literacy levels of people living in communities with spinal cord injury, stroke, or traumatic brain injury; (2) evaluate associations between functional literacy, health literacy, fluid cognitive function, and education; and (3) estimate the effects of health literacy, functional literacy, and fluid cognitive function on self-reported health. The Behavioral Model for Vulnerable Populations served as the conceptual model for the analyses <ref type="bibr" target="#b2">(Andersen, 1968</ref><ref type="bibr" target="#b3">(Andersen, , 1995;;</ref><ref type="bibr" target="#b22">Gelberg, Andersen, &amp; Leake, 2000)</ref>. This model includes predisposing characteristics (age, gender), enabling resources (functional literacy, health literacy, and fluid cognitive function), and health outcomes (self-reported health).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>METHODS</head><p>Participants and data for this study were part of a larger project to improve measurement of medical rehabilitation outcomes for persons with spinal cord injury, stroke, or traumatic brain injury <ref type="bibr" target="#b27">(Hammel et al., 2015;</ref><ref type="bibr" target="#b29">Heinemann et al., 2015)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participant Recruitment and Enrollment</head><p>Participants were recruited at two academic medical centers and one free-standing rehabilitation hospital in the Midwestern part of the United States (the Rehabilitation Institution of Chicago, the University of Michigan in Ann Arbor, and Washington University in St. Louis) after approval from each Institutional Review Board. Target accrual was approximately 200 people in each injury group (spinal cord injury, stroke, and traumatic brain injury). Sites recruited people using research registries, electronic medical records, approved advertisements, within hospital outpatient clinics, and through outreach to patient advocacy organizations.</p><p>Eligibility criteria included a traumatic spinal cord injury, stroke, or traumatic brain injury, 1 year postinjury, and age 18 to 85 years. Participants signed an authorization form to release medical information that was used to confirm the participant's injury prior to enrollment. Details about documentation of the injury are available from the authors. After consent, three screening assessments were administered to assess additional eligibility criteria: the ability to see visual stimuli (Snellen score ≥20/100 on the Lighthouse Near Visual Acuity Test <ref type="bibr">[Rosenthal &amp; Lighthouse International, 2015]</ref>), the ability to read (the first 10 words on the English Wide Range Achievement Test (WRAT-4) <ref type="bibr" target="#b58">[Wilkinson &amp; Robertson, 2006]</ref>), and lack of aphasia (the ability to repeat the main ideas of three stories on the Frenchay Aphasia Screening Test <ref type="bibr" target="#b19">[Enderby, Wood, Wade, &amp; Hewer, 1986]</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participant Study Activities</head><p>Participants completed a battery of instruments (cognitive function, literacy assessments, and patient-reported outcomes) over a 2-day period. Testing was scheduled in clinical research space at the collaborating institutions, outside of patient care areas. Touchscreen computers (17" widescreen, 1,440 × 900 resolution) were used with external speakers and/or headphones and additional assistive devices such as a rollerball mouse. Accommodations were made based on individual needs (e.g., assistive devices for writing, interviewer assistance to read questions aloud if people were fatigued or to enter answers into the computer for participants with limited hand function, rest breaks as needed). Participants were free to skip any questions or withdraw from the study at any point. A total honorarium of $80 was provided. In rare instances, if a participant was unable to finish on the second day, she or he came back for a third day and received $20 for travel costs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Interviewer Training</head><p>To ensure standardized test administration and scoring, all interviewers (3-4 at each site) were trained and certified by either N.E.C. or D.S.T. who are authors of this article. This included at least five practice sessions, and expert observation of one segment of the interviewer's first participant. Each interviewer was recertified 1 year later to ensure that tests continued to be administered in a standardized manner. Interviewers also received training in working with people with disabilities in the context of standardized assessment, including the appropriate provision of reasonable accommodations and assistance. All accommodations were reviewed by an expert in accessibility and measurement (S.R.M.) and a neuropsychologist (N.E.C.).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Measures and Assessment Procedures</head><p>The specific measures that are relevant to this report are summarized here and in Table <ref type="table">A</ref>. Complete study details are reported elsewhere <ref type="bibr" target="#b29">(Heinemann et al., 2015)</ref>. For each literacy and cognitive test described below, a higher score indicates better performance.</p><p>Wide Range Achievement Test, 4th Edition (WRAT-4) <ref type="bibr" target="#b58">(Wilkinson &amp; Robertson, 2006)</ref>: The WRAT-4 Word Reading Subtest is a list of 55 words and 15 alphabetical letters, ordered by decreasing familiarity and increasing phonological complexity. As the respondent reads the word aloud, the interviewer records whether the word was pronounced correctly or not. The raw score is the total number of correct responses (maximum 70).</p><p>Health Literacy Assessment Using Talking Touchscreen Technology (Health LiTT) <ref type="bibr" target="#b25">(Hahn, Choi, Griffith, Yost, &amp; Baker, 2011;</ref><ref type="bibr" target="#b61">Yost et al., 2010)</ref>: Participants responded to three item types: prose (reading comprehension), document (identify and interpret information presented in charts, graphs or tables), and quantitative (perform arithmetic operations). Each item has a multiple-choice response format, with only one response coded as correct.</p><p>Unlike other health literacy tests that require administration by an interviewer, Health LiTT is a novel, selfadministered multimedia test that meets psychometric standards for measurement of individual respondents, especially in the low to middle range of health literacy. A 16-item short form was selected for this study. A T-score (mean = 50, standard deviation [SD] = 10) is generated for each participant.</p><p>NIH (National Institutes of Health) Toolbox Fluid Cognition Battery <ref type="bibr" target="#b57">(Weintraub et al., 2014)</ref>: This battery consists of five novel performance-based subtests to assess memory, executive function, and processing speed. An aggregate total score is generated to represent a composite fluid cognition T-score (mean = 100, SD = 15).</p><p>NIH Toolbox Oral Reading Recognition Test <ref type="bibr" target="#b55">(Slotkin et al., 2012)</ref>: This test is a list of words that are shown on a computer. As the respondent reads the word aloud, the interviewer records whether the word was pronounced correctly or not. The test is adaptive; thus, the number of words varies. A variety of adjusted and scaled scores are available; unadjusted scale scores (mean = 100, SD = 15) were used for this study.</p><p>NIH Toolbox Picture Vocabulary Test <ref type="bibr" target="#b55">(Slotkin et al., 2012)</ref>: The respondent is presented with an audio recording of a word and four photographic images on a computer screen, and is asked to select the picture that most closely matches the meaning of the word. The test is adaptive; thus, the number of words varies. A variety of adjusted and scaled scores are available; unadjusted scale scores (mean = 100, SD = 15) were used for this study.</p><p>The Rey Auditory Verbal Learning Test (RAVLT) <ref type="bibr" target="#b53">(Schmidt, 1996)</ref>: A list of words is read aloud by audio recordings on the computer, with assistance from an examiner. The respondent's task is to repeat all the words that she or he can remember, in any order. This procedure is repeated 3 times. The RAVLT is a commonly used measure of a person's ability to encode, consolidate, store, and retrieve verbal information. A variety of adjusted and scaled scores are available; unadjusted scores (mean = 100, SD = 15) were used for this study.</p><p>Peabody Picture Vocabulary Test, Fourth Edition <ref type="bibr" target="#b18">(Dunn &amp; Dunn, 2007)</ref>: The respondent is presented with four colored illustrations for each of 10 items. She or he selects the picture that best represents the meaning of a stimulus word that is presented orally by the interviewer. Scores are based on the number of correct responses (maximum 228).</p><p>Sociodemographic information and self-reported physical, mental, social, and overall health were obtained from other instruments completed by participants, including Participation Survey/Mobility (PARTS/M) <ref type="bibr" target="#b23">(Gray, Hollingsworth, Stark, &amp; Morgan, 2006)</ref>, Neuro-QoL (Quality of Life in Neurological Disorders) Mobility <ref type="bibr" target="#b13">(Cella et al., 2011)</ref>, PROMIS (Patient-Reported Outcomes Measurement Information System) Fatigue <ref type="bibr" target="#b54">(Schneider, Choi, Junghaenel, Schwartz, &amp; Stone, 2013)</ref>, NIH Toolbox Sadness and Fear Affect <ref type="bibr" target="#b52">(Salsman et al., 2013)</ref>, and PROMIS Social Function (Ability to Participate in Social Roles and Activities) <ref type="bibr" target="#b26">(Hahn et al., 2014)</ref>. For each of the self-reported health measures, a higher score represents better health for positive concepts (mobility, social function) or poorer health for negative concepts (fatigue, sadness, fear affect).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>STATISTICAL ANALYSIS</head><p>Characteristics and measures of literacy, cognition, and self-reported health were compared between the three groups of participants (spinal cord injury, stroke, traumatic brain injury) using analysis of variance, a chi-square test or a Fisher's exact test, and effect sizes <ref type="bibr" target="#b21">(Ferguson, 2009)</ref>. The Tukey-Kramer test was used to adjust for posthoc pairwise comparisons. The spinal cord injury group was expected to have better fluid cognition and health literacy, and poorer mobility, than the stroke and traumatic brain injury groups. No group differences were hypothesized for mental and social health. Because overall health incorporates physical, mental, and social health, no hypotheses were made. Associations between education, literacy, and cognition were evaluated with Pearson or Spearman correlations. Mean Health LiTT scores were compared using analysis of variance across categories of self-reported health status within injury group.</p><p>Multivariable linear <ref type="bibr" target="#b32">(Kleinbaum, Kupper, &amp; Muller, 1988)</ref> or multinominal logit regression <ref type="bibr" target="#b1">(Agresti, 2002)</ref> was used to explore the effects of health literacy, functional literacy, and fluid cognitive function on self-reported health. One measure of functional literacy and one measure of fluid cognitive function was chosen by the investigators for these analyses. Separate sets of analyses were conducted for each of the following dependent variables: mobility, fatigue, sadness, fear affect (anxiety), ability to participate in social roles and activities, and overall health (poor/fair vs. good vs. very good/excellent). All models included sociodemographic and clinical characteristics (injury group, gender, age, ethnicity/race, and benefits [none vs. any]). Because of strong correlations between functional literacy, health literacy, and fluid cognitive function, only one of these covariates was added to each model. A sample size of 600 provided 80% power to detect an r-squared as small as 0.02 with six covariates. A nominal significance level of 0.05 was used. Analyses were conducted with SPSS version 20 software.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head><p>All participants were enrolled at least 1 year postinjury; mean time since injury was 12 years for the spinal cord injury group, 3 years for stroke, and 6 years for traumatic brain injury. About half of the participants in each group had a severe injury; specifically, 49% of the spinal cord injury participants had complete paraplegia or tetraplegia, 44% of the stroke participants had a severe stroke, and 54% of the traumatic brain injury participants had a severe diagnosis.</p><p>Participants in the spinal cord injury and traumatic brain injury groups were predominantly non-Hispanic White men, with mean ages of 46 and 40 years, respectively (Table <ref type="table">1</ref>). The stroke group was slightly older, with equal numbers of women and men, and 48% non-Hispanic Blacks. About one-third in each group had a high school or lower education, and about one-third were currently married or in a committed partner relationship.</p><p>Descriptive information for health literacy, functional literacy, fluid cognitive function, and self-reported health is summarized in Table <ref type="table" target="#tab_2">2</ref>. The three injury groups differed in most of these measures. The stroke group had the lowest levels of health literacy, functional literacy, and fluid cognitive function, and the poorest overall health.</p><p>Correlations between Health LiTT and the four functional literacy measures ranged from 0.57 to 0.65 (see fourth column of Table <ref type="table">3</ref>). Correlations among the functional literacy measures were slightly higher (0.60 to 0.86). Correlations between the health/functional literacy measures and the two fluid cognitive function measures were much lower (0.26 to 0.49; see bottom two rows of Table <ref type="table">3</ref>). Correlations between literacy and education were 0.40 to 0.48 (see third column of Table <ref type="table">3</ref>). These patterns were similar within each of the three injury groups (spinal cord injury, stroke, traumatic brain injury).</p><p>After adjusting for injury group, gender, age, ethnicity/ race, and benefits, higher health literacy (Health LiTT) was</p><p>TABLE 1 Sociodemographic Characteristics of Study Participants by Injury Type Sociodemographic Characteristic Injury Type p Value a Test Statistic Effect Size b Spinal Cord Injury Stroke Traumatic Brain Injury (n = 209) (n = 211) (n = 184) Female gender 45 (22%) 106 (50%) 66 (36%) &lt; .001 χχX 2 (2,n = 604) = 37.58 0.25 Age in years, mean (SD) 46 (14) 56 (13) 40 (17) &lt; .001 F(2,601) = 65.94 0.17 Ethnicity, race Hispanic (any race) Non-Hispanic, Black Non-Hispanic, White Non-Hispanic, Other 18 (9%) 60 (29%) 125(60%) 5 (2%) 11 (5%) 100 (48%) 86 (41%) 12 (6%) 13 (7%) 29 (16%) 128 (70%) 13 (7%) &lt; .001 χX 2 (6,n = 600) = 53.85 0.21 Highest education Less than HS HS/GED Some college College degree 18 (9%) 48 (23%) 76 (36%) 67 (32%) 24 (11%) 46 (22%) 80 (38%) 61 (29%) 20 (11%) 42 (23%) 65 (35%) 57 (31%) .961 χX 2 (6,n = 604) = 1.48 0.04 Married/partner 68 (36%) 69 (35%) 54 (33%) .884 χX 2 (2,n = 552) = 0.25 0.02 Current benefits received SSI, SDI, or SS Medicare Medicaid Independent living center services None of the above 36 (19%) 47 (24%) 74 (38%) 10 (5%) 28 (14%) 55 (26%) 51 (24%) 52 (25%) 1 (1%) 49 (24%) 23 (14%) 27 (16%) 30 (18%) 3 (2%) 82 (50%) &lt;.001 Table probability &lt;0.001 0.26 Note. Entries in the table represent the number of participants (percentage), unless otherwise specified. The amount of missing data varied, and was excluded from the table. Spinal Cord Injury group: n = 1 missing ethnicity/race, n = 18 missing marital/partner status, n = 14 missing current benefits. Stroke group: n = 2 missing ethnicity, n = 13 missing marital/partner status, n = 3 missing current benefits. Traumatic Brain Injury group: n = 1 missing ethnicity/race, n = 21 missing marital/partner status, n = 19 missing current benefits. GED = General Educational Development Test (High School Equivalency Diploma); HS = high school; SD = standard deviation, SDI = state disability insurance; SS = social security, SSI = supplemental security income. a p value: unadjusted analysis of variance, chi-square test, or Fisher's exact test. b Effect size: Cramer's V for all characteristics except age, which used omega-squared.</p><p>significantly associated with better mobility, less fear affect (anxiety), and better overall health; higher functional literacy (WRAT) was significantly associated with less fear affect (anxiety) and better overall health; and higher fluid cognitive function was significantly associated with better mobility, less sadness, better ability to participate in social roles and activities, and better overall health (Table <ref type="table" target="#tab_5">4</ref>). There were no associations between health literacy, functional literacy, or fluid cognitive function and fatigue. Mean Health LiTT scores increased across levels of self-reported health, within each injury group (spinal cord injury, F(3,197) = 4.69, p = .003; stroke, F (3,205) = 4.63,</p><p>TABLE 2 Literacy, Cognition, and Self-Reported Health by Injury Type Literacy, Cognition, and Self-Reported Health Injury Type P Value a Test Statistic Effect Size b Spinal Cord Injury Stroke Traumatic Brain Injury (n = 209) (n = 211) (n = 184) Instrument/measure c Health literacy Health LiTT 58.1 (7.1) d 53.6 (9.2) 57.8 (7.5) d &lt;.001 F(2,601) = 20.24 0.06 Functional literacy WRAT-4 Word Reading Subtest 56.8 (8.6) d,e 55.2 (9.7) e 57.7 (7.1) d .018 F(2,593) = 4.07 0.01 NIH Toolbox Oral Reading Recognition Test 103.0 (9.4) 100.9 (9.5) 103.8 (8.3) .006 F(2,582) = 5.18 0.01 NIH Toolbox Picture Vocabulary Test 103.5 (12.5) 101.4 (14.0) 102.5 (10.4) .214 F(2,584) = 1.54 0.001 PPVT-4 203.6 (18.9) d 198.1 (25.1) e 202.6 (16.1) d,e .017 F(2,590) = 4.12 0.01 Fluid cognitive function NIH Toolbox Fluid Cognition Composite Score 99.4 (10.6) d 86.6 (14.2) 97.9 (14.1) d &lt;.001 F(2,497) = 48.51 0.16 RAVLT 99.4 (15.9) d 92.7 (14.8) 98.9 (17.1) d &lt;.001 F(2,556) = 10.80 0.03 Self-reported health Physical health Neuro-QoL Mobility 30.7 (9.0) 45.7 (10.2) 51.1 (10.3) &lt;.001 F(2,542) = 204.52 0.43 PROMIS Fatigue 49.2 (9.0) 49.1 (9.3) 50.1 (10.2) .608 F(2,568) = 0.50 -0.002 Mental health NIH Toolbox Sadness 104.5 (16.0) 104.1 (16.3) 105.1 (17.6) 0.829 F(2,572) = 0.19 -0.002 NIH Toolbox Fear Affect (Anxiety) 102.7 (14.8) 103.2 (17.2) 104.2 (18.2) 0.694 F(2,572) = 0.36 -0.002 Social health PROMIS Ability to Participate in Social Roles and Activities 48.9 (7.5) 49.1 (9.3) d 52.9 (9.1) d &lt;0.001 F(2,562) = 10.50 0.03 p = .004; traumatic brain injury, F (3,173) = 1.96, p = .122; Figure 1).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>This was the first study to evaluate health literacy, functional literacy, fluid cognitive function, and self-reported health in physical rehabilitation populations. Participants in three injury groups (spinal cord injury, stroke, and traumatic brain injury) differed in most sociodemographic characteristics, health literacy, most functional literacy measures, both fluid cognitive function measures, and some self-reported health outcomes. The stroke group had the lowest levels of health literacy, functional literacy, and fluid cognitive function, and the poorest overall health. After adjusting for injury group, gender, age, ethnicity/race, and current benefits, higher health literacy, functional literacy, and fluid cognitive function each was significantly associated with better overall health and with one or more measures of physical, mental, or social health. Specifically, higher health literacy was associated with better mobility and less anxiety, higher functional literacy was associated with less anxiety, and higher fluid cognitive function was associated with better mobility, less sadness, and better ability to participate in social roles and activities. There were no associations with fatigue. At increasing levels of self-reported overall health, participants had higher average health literacy than those in the next lower level, similar to national findings <ref type="bibr" target="#b35">(Kutner et al., 2006)</ref>. Health literacy was strongly correlated with fluid cognitive function (range, r = 0.463 to 0.494). Similar findings were reported in a large study of older adults (age 55 to 74 years) <ref type="bibr" target="#b59">(Wolf et al., 2012)</ref>, and in a diverse sample of primary care patients <ref type="bibr" target="#b60">(Yost, DeWalt, Lindquist, &amp; Hahn, 2013)</ref>.</p><p>There are some limitations to this study. These three samples are not diverse enough to generalize to the US population of people living with spinal cord injury, stroke, or traumatic brain injury. By selection, participants were living in the community and were at least 1 year postinjury and therefore may not reflect the experiences of people in more acute rehabilitation. This limitation is significant since the most substantial gains postinjury occur within the first 12 months for these groups. Future research may be needed to establish reliability and validity of the Health LiTT measurement system among inpatient rehabilitation. Additionally, the exclusion of people with aphasia may have limited people with left hemispheric Mean values with the same superscript were not significantly different from one another (Tukey-Kramer test).</p><p>strokes and thus limited the representativeness of the stroke sample. The demands of the 2-day testing session may have led to self-selection bias towards people with higher levels of health literacy and cognitive function. There were no measures of access to, or satisfaction with, rehabilitation decision-making. Because this was a cross-sectional study, the results cannot inform understanding of any casual associations between health literacy, fluid cognitive ability, and patient-reported outcomes.</p><p>Health literacy is important because it represents people's abilities to obtain, understand, and use health information to make informed decisions about their health</p><p>TABLE 3 Correlations Among Education, Health Literacy, Functional Literacy, and Fluid Cognitive Function Measures Education Health Literacy Functional Literacy Fluid Cognitive Function Health LiTT Wide Range Achievement Test-4 Word Reading Subtest NIH Toolbox Oral Reading Recognition Test NIH Toolbox Picture Vocabulary Test Peabody Picture Vocabulary Test NIH Toolbox Fluid Cognition Battery Health Literacy Health LiTT 0.40 (n = 604) Functional Literacy Wide Range Achievement Test-4 Word Reading Subtest 0.45 (n = 596) 0.58 (n=596) NIH Toolbox Oral Reading Recognition Test and health care <ref type="bibr" target="#b5">(Baker, 2006;</ref><ref type="bibr" target="#b45">Nielsen-Bohlman et al., 2004)</ref>. People with disabilities are increasingly recognized as an important health disparities population who face multiple physical, attitudinal, economic, and struc-tural barriers to care <ref type="bibr" target="#b34">(Krahn et al., 2015)</ref>. To effectively address limited health literacy among people with spinal cord injury, stroke, and traumatic brain injury, and ensure that they are able to be informed partners in their health</p><p>TABLE 4 Multivariable Regression Results Endpoint (dependent variable) Linear regression Health LiTT Adjusted Coefficient Model F-Statistic WRAT Adjusted Coefficient Model F-Statistic Fluid Cognitive Function Adjusted Coefficient Model F-Statistic Physical health Neuro-QoL mobility 0.169 a 56.7 a 0.058 55 a 0.266 a 51.2 a PROMIS fatigue 0.037 2 b 0.034 1.9 -0.015 1.4 Mental health NIH toolbox sadness -0.139 1.6 -0.146 1.6 -0.159 b 1.5 NIH toolbox fear affect -0.265 b 2.8 a -0.279 a 3 a -0.88 2.1 b Social health PROMIS ability to participate in social roles and activities 0.069 3.8 a 0.049 3.7 a 0.101 a 4.4 a care, intervention is required at the level of individual patients, providers, and health care delivery systems <ref type="bibr" target="#b40">(Magasi et al., 2015)</ref>. For example, rehabilitation providers can help people regain and acquire the skills, knowledge, and ability to understand and use health information. Health care providers can ensure that information is presented in ways that people with disabilities can use and understand; this is true both for individual practitioners and health care systems as they prepare and present information in a variety of in-person, online, and print formats. A special consideration when addressing the health information needs of people with disabilities is to ensure that health information is both well-targeted to people's health literacy levels and accessible for people with a range of physical, cognitive, and sensory limitations. Health literacy is rarely addressed in rehabilitation research or clinical practice. The health literacy measure used in this study could be useful to rehabilitation providers and designers of health information and interfaces. The Health LiTT measurement system uses multimedia health information technology, meets high psychometric standards for measuring health literacy in individual respondents <ref type="bibr" target="#b25">(Hahn et al., 2011)</ref>, and is publicly available (<ref type="url" target="www.healthlitt.org">www.healthlitt.org</ref>). It could be a valuable tool for identifying patients in need of interventions to address low health literacy. Additionally, self-administration enables efficient measurement of health literacy while placing limited administration burden on clinicians and helping to avoid the potential stigma patients may feel related to low literacy. Health LiTT also provides a measurement strategy to estimate the size of the population at risk from low health literacy at the clinic or health system level to inform how health information is developed and shared with patients. For example, customizable design elements could be built into health information to enable dif- ferent groups of potential users to access, understand, and effectively use the information in decision-making. Finally, the Health LiTT measurement system provides reliable and valid scores that can be used in testing interventions to help build an evidence-informed approach to address diverse health literacy skills among people with spinal cord injury, stroke, or traumatic brain injury. Better integration of health literacy, health equity, and patient-centered care initiatives <ref type="bibr" target="#b28">(Hasnain-Wynia &amp; Wolf, 2010;</ref><ref type="bibr" target="#b46">Paasche-Orlow &amp; Wolf, 2010)</ref> would help to shift the focus from the negative effects of low health literacy to a positive model of how health literacy can be used to improve health <ref type="bibr" target="#b49">(Pleasant, Cabe, Patel, Cosenza, &amp; Carmona, 2015)</ref>.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>correlation coefficients were estimated for analyses with education categories; Pearson correlation coefficients were estimated for all other analyses. All correlations were significantly different from 0 at p &lt; .05 (two-tailed). Health LiTT = Health Literacy Assessment Using Talking Touchscreen Technology; NIH = National Institutes of Health.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0"><graphic coords="12,54.50,65.31,476.00,274.37" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>TABLE 2 (continued) Literacy, Cognition, and Self-Reported Health by Injury Type Literacy, Cognition, and Self-Reported Health Injury Type</head><label>2</label><figDesc>Note. Entries in the table represent the mean (and standard deviation) or number of participants (percentage). The amount of missing data varied and was excluded from the table. Spinal Cord Injury group: n = 3 missing WRAT-4, n = 5 missing NIH Toolbox Oral Reading test, n = 4 missing NIH Toolbox Picture Vocabulary test, n = 5 missing PPVT-4, n = 52 missing NIH Toolbox Fluid Cognition composite score, n = 14 missing RAVLT, n = 5 missing Overall Health, n = 25 missing Neuro-QoL Mobility, n = 13 missing PROMIS Fatigue, n = 13 missing NIH Toolbox Sadness, n = 13 missing NIH Toolbox Fear Affect, n = 17 missing PROMIS Ability to Participate in Social Roles and Activities. Stroke group: n = 3 missing WRAT-4 test, n = 8 missing NIH Toolbox Oral Reading Recognition test, n = 6 missing NIH Toolbox Picture Vocabulary test, n = 2 missing PPVT-4, n = 32 missing NIH Toolbox Fluid Cognition composite score, n = 15 missing RAVLT, n = 34 missing Overall Health, n = 11 missing Neuro-QoL Mobility, n = 9 missing PROMIS Fatigue, n = 7 missing NIH Toolbox Sadness, n = 7 missing NIH Toolbox Fear Affect, n = 8 missing PROMIS Ability to Participate in Social Roles and Activities. Traumatic Brain Injury group: n = 2 missing WRAT-4 test, n = 6 missing NIH Toolbox Oral Reading Recognition test, n = 7 missing NIH Toolbox Picture Vocabulary test, n = 4 missing PPVT-4, n = 20 missing NIH Toolbox Fluid Cognition composite score, n = 16 missing RAVLT, n = 7 missing Overall Health, n = 23 missing Neuro-QoL Mobility, n = 11 missing PROMIS Fatigue, n = 9 missing NIH Toolbox Sadness, n = 9 missing NIH Toolbox Fear Affect, n = 14 missing PROMIS Ability to Participate in Social Roles and Activities. Neuro-QoL = Quality of Life in Neurological Disorders; NIH = National Institutes of Health; PPVT-4 = Peabody Picture Vocabulary Test; PROMIS = Patient-Reported Outcomes Measurement Information System; RAVLT = Rey Auditory Verbal Learning Test; WRAT-4 = English Wide Range Achievement Test.</figDesc><table><row><cell></cell><cell>Spinal Cord Injury</cell><cell>Stroke</cell><cell>Traumatic Brain Injury</cell><cell>p Value a</cell><cell>Test Statistic</cell><cell>Effect Size b</cell></row><row><cell>Overall health</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Poor</cell><cell>1 (1%)</cell><cell>13 (6%)</cell><cell>7 (4%)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Fair</cell><cell>33 (16%)</cell><cell>66 (31%)</cell><cell>26 (15%)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Good</cell><cell>84 (42%)</cell><cell>85 (41%)</cell><cell>77 (43%)</cell><cell>&lt;0.001</cell><cell>χX 2 (8,n = 587) = 44.90</cell><cell>0.20</cell></row><row><cell>Very Good</cell><cell>62 (31%)</cell><cell>31 (15%)</cell><cell>58 (33%)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Excellent</cell><cell>21 (10%)</cell><cell>14 (7%)</cell><cell>9 (5%)</cell><cell></cell><cell></cell><cell></cell></row></table><note><p>a p Value: unadjusted analysis of variance or chi-square test. b Effect size: Omega-squared for all measures except overall health, which utilized Cramer's V. c See text and Table A for a description of each instrument/measure. d,e</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>TABLE 4 (</head><label>4</label><figDesc>continued)Note. Entries in the table represent adjusted regression coefficients (or adjusted odds ratios) and model test statistics for each endpoint. All models included injury group, gender, age, ethnicity/race, and benefits. See text for details. Health LiTT = Health Literacy Assessment Using Talking Touchscreen Technology; NIH = National Institutes of Health; PROMIS = Patient-Reported Outcomes Measurement Information System; QoL = quality of life; WRAT = Wide Range Achievement Test.</figDesc><table><row><cell></cell><cell cols="4">Multivariable Regression Results</cell><cell></cell></row><row><cell>Endpoint (dependent vari-</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>able)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell cols="3">Multinomial logit regression</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Fluid</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Cognitive</cell></row><row><cell></cell><cell>Health LiTT</cell><cell>Likelihood</cell><cell>WRAT</cell><cell>Likelihood</cell><cell>Function</cell></row><row><cell></cell><cell>Adjusted</cell><cell>Ratio Chi-</cell><cell>Adjusted</cell><cell>Ratio Chi-</cell><cell>Adjusted</cell><cell>Likelihood Ratio Chi-</cell></row><row><cell></cell><cell>Coefficient</cell><cell>Square</cell><cell>Coefficient</cell><cell>Square</cell><cell>Coefficient</cell><cell>Square</cell></row><row><cell>Overall health</cell><cell></cell><cell>79.1 b</cell><cell></cell><cell>78.4 a</cell><cell></cell><cell>54.4 a</cell></row><row><cell>Very good/excellent vs. poor/fair</cell><cell>1.061 a</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Good vs. poor/fair</cell><cell>1.040 a</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Very good/excellent vs. poor/fair</cell><cell></cell><cell></cell><cell>1.053 a</cell><cell></cell><cell></cell></row><row><cell>Good vs. poor/fair</cell><cell></cell><cell></cell><cell>1.031 b</cell><cell></cell><cell></cell></row><row><cell>Very good/excellent vs. poor/fair</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1.031 b</cell></row><row><cell>Good vs. poor/fair</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1.017</cell></row></table><note><p>a p &lt; .01. b p &lt; .05.</p></note></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>Funding for this project was provided by grant #<rs type="grantNumber">H133B090024</rs> from the <rs type="funder">National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR)</rs>. Disclosure: <rs type="person">Elizabeth A. Hahn</rs> reports grants from the <rs type="funder">NIDILRR</rs> during the conduct of the study. <rs type="person">Susan R. Magasi</rs> reports grants the <rs type="funder">NIDILRR</rs> during the conduct of the study. <rs type="person">Noelle E. Carlozzi</rs> reports grants from the <rs type="funder">NIDILRR</rs> during the conduct of the study, and a subcontract from the <rs type="funder">Rehabilitation Institute of Chicago (RIC)</rs>. <rs type="person">Jin-Shei Lai</rs> reports grants from the <rs type="funder">National Institutes of Health</rs>. <rs type="person">Kristian Nitsch</rs> reports grants from the <rs type="funder">RIC</rs> during the conduct of the study. The remaining authors have no relevant financial relationships to disclose.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_xy9GGRR">
+					<idno type="grant-number">H133B090024</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0" />			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+	</analytic>
+	<monogr>
+		<title level="m">Health Literacy: Report of the Council on Scientific Affairs</title>
+		<imprint>
+			<publisher>on Scientific Affairs, &amp; American Medical Association</publisher>
+			<date type="published" when="1999">1999</date>
+			<biblScope unit="volume">281</biblScope>
+			<biblScope unit="page" from="552" to="557" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Agresti</surname></persName>
+		</author>
+		<title level="m">Categorical data analysis</title>
+		<meeting><address><addrLine>Hoboken, NJ</addrLine></address></meeting>
+		<imprint>
+			<publisher>John Wiley &amp; Sons, Inc</publisher>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<monogr>
+		<title level="m" type="main">A behavioral model of families&apos; use of health services. Center for Health Administration Studies, University of Chicago</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Andersen</surname></persName>
+		</author>
+		<ptr target="http://chas.uchicago.edu/sites/chas.uchi-cago.edu/files/uploads/Publications/RS/RS25.PDF" />
+		<imprint>
+			<date type="published" when="1968">1968</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Revisiting the behavioral model and access to medical care: does it matter?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Andersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Health and Social Behavior</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Health literacy, cognitive abilities, and mortality among elderly persons</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Feinglass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Thompson</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11606-008-0566-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="723" to="726" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The meaning and the measure of health literacy</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Baker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="878" to="883" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The association between age and literacy among the elderly</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gazmararian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sudano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Patterson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Gerontology: Social Sciences</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="368" to="S374" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Functional Health Literacy and the Risk of Hospital Admission among Medicare Managed Care Enrollees</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gazmararian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Peel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.2105/ajph.92.8.1278</idno>
+	</analytic>
+	<monogr>
+		<title level="j">American Journal of Public Health</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1278" to="1283" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The relationship between literacy and cognition in well-educated elders</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">B</forename><surname>Tager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Satariano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yaffe</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/gerona/59.4.M390</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biological Sciences and Medical Sciences</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="390" to="M395" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note>Journals of Gerontology. Series A</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Literacy and health outcomes</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>Berkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Pignone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Sheridan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Lohr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Bonito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename></persName>
+		</author>
+		<idno>No. 87</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Evidence report/technology assessment</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Report</note>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Health literacy interventions and outcomes: An updated systematic review, executive summary</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>Berkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Sheridan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Donahue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Halpern</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Viera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Crotty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Viswanathan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno>No. 199</idno>
+	</analytic>
+	<monogr>
+		<title level="s">evidence report/technology assessment</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Agency for Healthcare Research and Quality</publisher>
+			<pubPlace>Rockville, MD</pubPlace>
+		</imprint>
+	</monogr>
+	<note type="report_type">Report</note>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Traumatic brain injury in patients with traumatic spinal cord injury: Clinical and economic consequences. Archives of Physical Medicine and Re-Figure 1. Mean Health LiTT scores by health status and injury group</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Bradbury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Wodchis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Mikulis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Pano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Hitzig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Mcgillivray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Health LiTT = Health Literacy Assessment Using Talking Touchscreen Technology. habilitation</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="77" to="S84" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Neuropsychological test performance among Caribbean-born and US-born African American elderly: The role of age, education and reading level</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Byrd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Manly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Clinical and Experimental Neuropsychology</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1056" to="1069" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">The neurology quality-of-life measurement initiative</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nowinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Peterman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Victorson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-S</forename><surname>Lai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moy</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2011.01.025</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="28" to="36" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>Suppl</note>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The process-knowledge model of health literacy: evidence from a componential analysis of two commonly used measures</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Morrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A L</forename><surname>Stine-Morrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Conner-Garcia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Graumlich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Murray</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10810730.2011.604702</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Health Communication</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">sup3</biblScope>
+			<biblScope unit="page" from="222" to="241" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Evidence-based cognitive rehabilitation: Updated review of the literature from 2003 through 2008</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Cicerone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Langenbahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Braden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Malec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kalmar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fraas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Bergquist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2010.11.015</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="519" to="530" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Literacy and health outcomes: A systematic review of the literature</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>Berkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sheridan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Lohr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Pignone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1228" to="1239" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Reading is fundamental: the relationship between literacy and health</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Pignone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">165</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="1943" to="1944" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<monogr>
+		<title level="m" type="main">Ppvt-4: Peabody picture vocabulary test</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Dunn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Dunn</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<publisher>Pearson</publisher>
+			<pubPlace>Minneapolis, MN</pubPlace>
+		</imprint>
+	</monogr>
+	<note>th ed.</note>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The Frenchay Aphasia Screening Test: A short, simple test for aphasia appropriate for non-specialists</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Wade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Hewer</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/03790798709166209</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Disability and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="166" to="170" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Health literacy and cognitive performance in older adults</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Federman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Siu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Halm</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1532-5415.2009.02347.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the American Geriatrics Society</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1475" to="1480" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">An effect size primer: A guide for clinicians and researchers</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Ferguson</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0015808</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Professional Psychology: Research and Practice</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="532" to="538" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The behavioral model for vulnerable populations: Application to medical care use and outcomes for homeless people</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gelberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Leake</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Health Services Research</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1273" to="1302" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Participation survey/mobility: Psychometric properties of a measure of participation for people with mobility impairments and limitations</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Hollingsworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Morgan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="189" to="197" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<monogr>
+		<title level="m" type="main">National Literacy Act of</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename></persName>
+		</author>
+		<ptr target="http://www.govtrack.us/congress/bills/102/hr751" />
+		<imprint>
+			<date type="published" when="1991">1991. 1991</date>
+			<biblScope unit="page" from="751" to="102" />
+			<pubPlace>nd Congress</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Health Literacy Assessment Using Talking Touchscreen Technology (Health LiTT): A new item response theory-based measure of health literacy</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Hahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Griffith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baker</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10810730.2011.605434</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Health Communication</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">Supplement 3</biblScope>
+			<biblScope unit="page" from="150" to="162" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">New English and Spanish social health measures will facilitate evaluating health determinants</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Hahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Bode</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Garcia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Devellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Correia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cella</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/hea0000055</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Health Psychology</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="490" to="499" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Environmental barriers and supports to everyday participation: A qualitative insider perspective from people with disabilities</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hammel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Heinemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kisala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Hahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2014.12.008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="578" to="588" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Promoting health care equity: Is health literacy a missing link?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hasnain-Wynia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1475-6773.2010.01134.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Health Services Research</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="897" to="903" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Environmental factors item development for persons with stroke, traumatic brain injury and spinal cord injury</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Heinemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hammel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Carlozzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Garcia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Hahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Jerousek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="589" to="595" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Trends in us adult chronic disability rates over time</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Iezzoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Kurtz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Rao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Disability and Health Journal</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="402" to="412" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Health literacy, morbidity, and quality of life among individuals with spinal cord injury</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Johnston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Diab</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kirshblum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Spinal Cord Medicine</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="230" to="240" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<monogr>
+		<title level="m" type="main">Applied regression analysis and other multivariable methods</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Kleinbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Kupper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Muller</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1988">1988</date>
+			<publisher>Duxbury Press</publisher>
+			<pubPlace>Belmont, CA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Cognitive function and health literacy decline in a cohort of aging English adults</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wardle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wagner</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11606-015-3206-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="958" to="964" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Persons with disabilities as an unrecognized health disparity population</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Krahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Correa-De-Araujo</surname></persName>
+		</author>
+		<idno type="DOI">10.2105/AJPH.2014.302182</idno>
+	</analytic>
+	<monogr>
+		<title level="j">American Journal of Public Health</title>
+		<imprint>
+			<biblScope unit="issue">S2</biblScope>
+			<biblScope unit="page" from="198" to="S206" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<monogr>
+		<title level="m" type="main">The health literacy of America&apos;s adults: Results from the 2003 National Assessment of Adult Literacy. National Center for Education Statistics</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kutner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Greenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Paulsen</surname></persName>
+		</author>
+		<ptr target="https://nces.ed.gov/pubsearch/pubsinfo.asp?pubid=2006483" />
+		<imprint>
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Do rehabilitation professionals need to consider their clients&apos; health literacy for effective practice?</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Levasseur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carrier</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215509360752</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="756" to="765" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Cognition and health literacy in patients with hypertension</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Levinthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Morrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Murray</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11606-008-0612-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1172" to="1176" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Relationship between literacy, knowledge, self-care behaviors, and heart failurerelated quality of life among patients with heart failure</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Macabasco-O'connell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Broucksou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Hawk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Schillinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Pignone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1007/s11606-011-1668-y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Rehabilitation consumers&apos; use and understanding of quality information: a health literacy perspective</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Durkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Deutsch</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2008.07.023</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="206" to="212" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Theoretical foundations for the measurement of environmental factors and their impact on participation among people with disabilities</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hammel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Baum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C. -C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Heinemann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2014.12.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="569" to="577" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Cognitive decline and literacy among ethnically diverse elders</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Manly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Schupf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M. -X</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Stern</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0891988705281868HLRP</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Geriatric Psychiatry and Neurology</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="213" to="217" />
+			<date type="published" when="2005">2005. 2017</date>
+		</imprint>
+	</monogr>
+	<note>Health Literacy Research and Practice</note>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Medical Payment Advisory Commission</title>
+		<author>
+			<persName><surname>Medpac</surname></persName>
+		</author>
+		<ptr target="http://medpac.gov/docs/default-source/reports/march-2016-report-to-the-congress-medicare-payment-policy.pdf?sfvrsn=0" />
+	</analytic>
+	<monogr>
+		<title level="m">Report to the Congress: Medicare payment policy</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Correlates of health literacy in patients with chronic heart failure</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Morrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Weiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Steinley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Murray</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/geront/46.5.669</idno>
+	</analytic>
+	<monogr>
+		<title level="j">The Gerontologist</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="669" to="676" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Towards understanding the links between health literacy and physical health</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mõttus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Starr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">J</forename><surname>Deary</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0031439</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Health Psychology</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="164" to="173" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<monogr>
+		<title level="m" type="main">Health literacy: A prescription to end confusion</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nielsen-Bohlman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Panzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Kindig</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>National Academies Press</publisher>
+			<pubPlace>Washington, DC</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Promoting health literacy research to reduce health disparities</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Paasche-Orlow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10810730.2010.499994</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Health Communication</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="34" to="41" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The test of functional health literacy in adults: A new instrument for measuring patients&apos; literacy skills</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Nurss</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="537" to="541" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Health literacy and outcomes among patients with heart failure</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">N</forename><surname>Peterson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Masoudi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Shetterly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Magid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Bekelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1001/jama.2011.512</idno>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">305</biblScope>
+			<biblScope unit="issue">16</biblScope>
+			<biblScope unit="page" from="1695" to="1701" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Health literacy research and practice: a needed paradigm shift</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pleasant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cosenza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Carmona</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10410236.2015.1037426</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Health Communication</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1176" to="1180" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Health literacy: An update of public health and medical literature</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Rosenthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Rudd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Oppenheimer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nath</surname></persName>
+		</author>
+		<ptr target="http://li129-107.members.lin-ode.com/for-professionals/practice-management/structured-low-vision" />
+	</analytic>
+	<monogr>
+		<title level="m">Review of adult learning and literacy</title>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Comings</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">B</forename><surname>Garner</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Smith</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Mahwah, NJ</addrLine></address></meeting>
+		<imprint>
+			<publisher>Lawrence Erlbaum Associates</publisher>
+			<date type="published" when="2007">2015. 2007</date>
+			<biblScope unit="page" from="175" to="204" />
+		</imprint>
+	</monogr>
+	<note>The structured low vision exam &amp; Lighthouse International</note>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">The neuropsychological profile of vascular cognitive impairment in stroke and TIA patients</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Sachdev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Brodaty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Valenzuela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lorentz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C L</forename><surname>Looi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Zagami</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="912" to="919" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Emotion assessment using the NIH toolbox</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Salsman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Butt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Pilkonis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Cyranowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Hendrie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Cella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+		<idno type="DOI">10.1212/WNL.0b013e3182872e11</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">80</biblScope>
+			<biblScope unit="issue">Suppl 3</biblScope>
+			<biblScope unit="page" from="76" to="S86" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Rey auditory verbal learning test: A handbook</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schmidt</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+			<publisher>Western Psychological Services</publisher>
+			<pubPlace>Los Angeles, CA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Psychometric characteristics of daily diaries for the Patient-Reported Outcomes Measurement Information System (PROMIS®): A preliminary investigation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schneider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">U</forename><surname>Junghaenel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Stone</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11136-012-0323-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Quality of Life Research</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1859" to="1869" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<monogr>
+		<title level="m" type="main">NIH Toolbox scoring and interpretation guide. Northwestern University and National Institutes of Health</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Slotkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nowinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hays</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Beaumont</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Griffith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magasi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Gershon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<ptr target="http://assistly-production.s3.amazonaws.com/228622/kb_article_attachments/98102/Tool-box_Scoring_and_Interpretation_Guide_for_iPad_v1" />
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>7_original.pdf?AWSAccessKeyId=AKIAJNSFWOZ6ZS23BMKQ&amp;E xpires=1494441730&amp;Signature=m89UbrPvmJP4y1Gz5gOZ49 %2FHC%2FQ%3D&amp;response-content-disposition=filename% 3D%22Toolbox_Scoring_and_Interpretation_Guide_for_iPad_ v1.7.pdf%22&amp;response-content-type=application%2Fpdf</note>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Health literacy and health actions: A review and a framework from health psychology</title>
+		<author>
+			<persName><forename type="first">Von</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Steptoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wardle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+		<idno type="DOI">10.1177/1090198108322819</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Health Education and Behavior</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="860" to="877" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">The cognition battery of the NIH toolbox for assessment of neurological and behavioral function: validation in an adult sample</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Weintraub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Dikmen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Heaton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Tulsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Zelazo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Slotkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Gershon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<idno type="DOI">10.1017/S1355617714000320</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the International Neuropsychological Society</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="567" to="578" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<monogr>
+		<title level="m" type="main">WRAT 4: Wide range achievement test professional manual</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Wilkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Robertson</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<publisher>Psychological Assessment Resources, Inc</publisher>
+			<pubPlace>Lutz, FL</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Literacy, cognitive function, and health: Results of the Litcog study</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Curtis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Revelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Waite</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename></persName>
+		</author>
+		<idno type="DOI">10.1007/s11606-012-2079-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of General Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1300" to="1307" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<analytic>
+		<title level="a" type="main">The association between health literacy and indicators of cognitive impairment in a diverse sample of primary care patients</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dewalt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Lindquist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Hahn</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.pec.2013.07.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Patient Education and Counseling</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="319" to="326" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Acceptability of the talking touchscreen for health literacy assessment</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Webster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Hahn</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10810730.2010.500713</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Health Communication</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="80" to="92" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note>Suppl. 2</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,809 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "District-led malaria surveillance and response as an effective way to manage malaria upsurges following the withdrawal of indoor residual spraying: a case study from Nwoya District, northern Uganda",
+    "authors": [
+      "Anthony Nuwa",
+      "Janet Oola",
+      "Sam Obonyo",
+      "Mitra Feldman",
+      "Shirah Karungi",
+      "Edmound Kertho",
+      "David Odong",
+      "Isaac Kimera",
+      "Godfrey Magumba",
+      "Geofrey Beinomugisha",
+      "Alexandra Chitty",
+      "James Tibenderana",
+      "Jimmy Opigo",
+      "Francis Abwaimo"
+    ],
+    "doi": "10.1186/s12936-022-04066-0",
+    "hash": "D0654FF1F0BC78F53E5164C4AD594450",
+    "publication_date": "2022-02-19",
+    "publication_year": 2022,
+    "publisher": "Springer Science and Business Media LLC",
+    "journal": "Malaria Journal",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Background: Malaria remains the number one cause of morbidity and mortality in Uganda. In 2009, the United States President's Malaria Initiative (PMI) funded an indoor residual spraying (IRS) project in 10 mid-northern districts, resulting in marked reductions in malaria prevalence over 5 years, from 62.5 percent to 7.2 percent. When the project ended and IRS withdrawn, malaria prevalence increased exponentially to pre-IRS level of 63 percent in 2016 and was characterized by frequent life-threatening upsurges that were exacerbated by a weak national led malaria surveillance system with delayed and piece meal responses. Malaria Consortium, in collaboration with Nwoya district local government implemented a district led malaria surveillance and response system. This study was conducted to compare the impact of District led and national led surveillance and response systems on overall malaria burden in two sub-counties in Nwoya district, Northern Uganda.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "The assessment was conducted between week 41 of 2018 and week 10 of 2019 in Anaka and Alero sub counties following the shift from the national to district led malaria surveillance and response system. A district multisectoral malaria response taskforce team, known as the District Malaria Surveillance and Response Team (DMSRT), was formed by the Nwoya District Health Team (DHT). The DMSRT was trained and equipped with new surveillance tools for early detection of and response to malaria upsurges within the district, and were mandated to develop a costed district specific malaria response plan.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 2,
+        "text": "Results: All (18) targeted health facilities provided weekly malaria reports and continuously updated the malaria normal channel graphs. There was an overall reduction in weekly new malaria cases from 12.9 in week 41 of 2018 to 6.2 cases in week 10 of 2019. Malaria positivity rates (TPR) for Alero and Anaka sub-counties reduced from 76.0 percent and 69.3 percent at week 42 of 2018 to 28 percent and 30.3 percent, respectively at week 10 of 2019.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_2689f4b2",
+      "text": "Malaria remains the number one cause of morbidity and mortality in Uganda [1]. The World Health Organization (WHO) lists weak surveillance systems as one of the key challenges that prolong the fight against malaria in various countries, because they compromise the ability to track gaps in programme coverage and changes in disease burden [2]. Thus, the WHO emphasizes the use of highquality surveillance data for decision-making to drive tailored responses consistent with national and subnational malaria control goals. In 2009, the United States President's Malaria Initiative (PMI) supported the implementation of an indoor residual spraying (IRS) programme in 10 districts in northern Uganda with high levels of malaria transmission intensity, including Nwoya District [3,4]. The programme achieved coverage levels consistently above 95 percent and resulted in marked reductions in the malaria burden, and a prevalence of just seven percent [5,6] down from 62.5 percent.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 74,
+          "offset_end": 77
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 339,
+          "offset_end": 342
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3,",
+          "offset_start": 774,
+          "offset_end": 777
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4]",
+          "offset_start": 777,
+          "offset_end": 779
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5,",
+          "offset_start": 946,
+          "offset_end": 949
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "6]",
+          "offset_start": 949,
+          "offset_end": 951
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_914665e5",
+      "text": "The IRS programme was suspended in the 10 northern districts at the end of 2014, with hopes that the gains achieved would be sustained following the 2014/2015 universal coverage campaign (UCC) with long-lasting insecticidal nets (LLINs). Unfortunately, although planned to coincide with the UCC, the discontinuation of IRS began before the LLIN distribution was completed. Existing interventions were not sufficient to maintain the reduced malaria transmission intensity which was achieved with IRS. The ecosystem regained its malariogenic potential and 4-18 months after discontinuation of IRS, the TPR values among outpatients aged < 5 years increased by an average of 3.29 percent per month, returning to baseline levels of 60-80 percent [7]. During this time, malaria transmission in some districts, such as Nwoya, was characterized by frequent periodic upsurges that persisted for over 3 years [6]. These upsurges were exacerbated by a weak national led malaria surveillance and response system, which only relied on monthly malaria reports captured in the District's Health Information System (DHIS2).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[7]",
+          "offset_start": 741,
+          "offset_end": 744
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6]",
+          "offset_start": 899,
+          "offset_end": 902
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_7ba0b0a2",
+      "text": "The national led malaria surveillance and response system was passive and suffered from a lack of surveillance coverage in remote communities, lack of integration of data from other sources beyond government health facilities, such as the private sector and community health workers (known as Village Health Teams, VHTs), inadequate health information architecture to capture complete and timely routine health data, as well as reporting of aggregated district level instead of stratified sub-district malaria data. VHTs in Uganda treat many children under 5 years old through integrated community case management (iCCM), yet the malaria cases they attended to were never captured in this surveillance system as the majority of VHTs were not reporting into the DHIS 2. Any increase in malaria cases was only noticed at the end of each month, after the districts had submitted their overall monthly reports, as demonstrated in Fig. 1. Therefore, any national led response was often late, misaligned or mistimed and carried out with lack of district-level ownership. This system was contrary to the guidelines in the WHO Global Technical Strategy for Malaria 2016-2030 (GTS), which recommends the transformation of malaria surveillance into a core malaria intervention to allow for active identification, tracking, classification and response for all malaria cases to effectively support case management [2,8]. The GTS recommendation also emphasizes the provision of parasite-based diagnosis and treatment at health facility and in the community through community health workers. Uganda adopted the WHO recommendation of co-opting surveillance as a core malaria intervention in 2019.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2,",
+          "offset_start": 1402,
+          "offset_end": 1405
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "8]",
+          "offset_start": 1405,
+          "offset_end": 1407
+        }
+      ],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_93d5c047",
+      "text": "In last quarter of 2018, the UK DFID (Now the UK Foreign, Commonwealth and Development Office) funded Strengthening Uganda's Response to Malaria (SURMa) project commenced its operations in these post-IRS districts and supported the shift from the national-led monthly surveillance to a district led, weekly malaria surveillance and response system. This paradigm shift increased the focus on training district malaria programme staff on surveillance, epidemic preparedness, and response. A three-stage comprehensive response plan was developed for the affected districts, among which a key intervention was to set up District Malaria Surveillance and Response Teams (DMRTs). This study compares the impact of the national led system with the district led surveillance and response systems on overall malaria burden in Nwoya District in Northern Uganda.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_82159471",
+      "text": "Figure 2 is a demonstration of the weekly district led surveillance system. It shows the district level malaria normal channel graph, which the District Health Team Conclusions: Malaria surveillance and response, with precisely targeted multipronged activities, when led and implemented by local district health authorities is an effective, efficient, and sustainable approach to prevent malaria upsurges and associated morbidity and mortality. Keywords: Malaria surveillance and response, Malaria surveillance and response team, Indoor residual spraying, Malaria positivity rates Fig. 2 Malaria Normal Channel graph, Nwoya District 2018 (Source: DHIS2)",
+      "coords": [],
+      "refs": [],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_16b9547e",
+      "text": "upsurge, which was brought to the attention of the Ministry of Health (MoH) by the Ugandan press, the 2018 malaria upsurge was detected by the DHT, following the strengthened surveillance and response systems.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Background"
+    },
+    {
+      "id": "p_351a6b79",
+      "text": "The concept of surveillance and response evolved from the original vision of the general and open-ended-term 'surveillance' , defined as \"the continuous and systematic collection, analysis and interpretation of disease-specific data, and the use of that data in the planning, implementation, and evaluation of public health practice\" [8,9]. Timely dissemination of surveillance results can improve planning, implementation, and evaluation of interventions [8].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[8,",
+          "offset_start": 334,
+          "offset_end": 337
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "9]",
+          "offset_start": 337,
+          "offset_end": 339
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[8]",
+          "offset_start": 456,
+          "offset_end": 459
+        }
+      ],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_cbb71d2f",
+      "text": "Surveillance is, therefore, the basis of operational activities in settings of any level of transmission. Its objective is to support reduction of the burden of malaria, eliminate the disease and prevent its re-establishment [10]. In high transmission settings, malaria surveillance data is used to monitor trends in the number of cases and deaths, over time and by geography; the characteristics of people infected or dying from malaria; and the seasonality of transmission. In such settings, surveillance data can also be used to stratify geographical units by their malaria prevalence or annual parasite incidence, to better target interventions and optimize resource allocation. By strengthening capacity to assess trends and respond without delay, surveillance itself can become an intervention [10]. Surveillance is the third pillar in the WHO GTS for malaria and is earmarked as a key intervention for malaria control, including improved monitoring and evaluation as well as stratification of geographical areas by burden [2]. The Global Malaria Programme (GMP) has embarked on an intensified process of improving national surveillance systems and the use of data for programmatic decision-making [11]. Surveillance systems should be robust enough to detect and respond to malaria upsurges within 2 weeks of onset. To be truly effective, strong national surveillance systems with malaria upsurge early warning triggers, need to be linked to efficient and high quality, localized surveillance systems [12].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[10]",
+          "offset_start": 225,
+          "offset_end": 229
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[10]",
+          "offset_start": 800,
+          "offset_end": 804
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 1029,
+          "offset_end": 1032
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[11]",
+          "offset_start": 1204,
+          "offset_end": 1208
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[12]",
+          "offset_start": 1507,
+          "offset_end": 1511
+        }
+      ],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_4eb7fcf7",
+      "text": "Surveillance and response systems provide an early warning function and serve to provide data that can be used to detect and respond to outbreaks or public health threats, such as malaria upsurges, in a timely and appropriate manner [8,9,12]. The strength of such systems should be judged based on:",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[8,",
+          "offset_start": 233,
+          "offset_end": 236
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "9,",
+          "offset_start": 236,
+          "offset_end": 238
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "12]",
+          "offset_start": 238,
+          "offset_end": 241
+        }
+      ],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_a24be01c",
+      "text": "• Early detection of case load by the system. • Epidemiological investigation undertaken.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_7440d3f0",
+      "text": "• Timely initiation of response and • use of the surveillance data to guide the public health response.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_b25f85db",
+      "text": "The main objective of this study was to assess the district led and the national led, malaria surveillance and response systems in terms of effectiveness and sustainability to prevent malaria upsurges and associated morbidity and mortality.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Literature review"
+    },
+    {
+      "id": "p_a0c6f086",
+      "text": "In 2018, the SURMa project, in collaboration with the Uganda National Malaria Control Division (NMCD) and the Nwoya DHT, revised the malaria surveillance system and set up a district-led surveillance system. An independent DMSRT was created to manage and implement this surveillance system. The DMSRT was comprised of technical personnel, according to Uganda's Guidelines for Preparedness and Response for Malaria Epidemics [13] e.g., environmental health officer, clinician, laboratory technician, Nurses, biostatistician, health educator, a logistician, and public, private and community health workers.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[13]",
+          "offset_start": 424,
+          "offset_end": 428
+        }
+      ],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_d215da5b",
+      "text": "The DMSRT conducted a rapid assessment using the DHIS 2 to map out specific geographic areas most affected by malaria and as result the two sub-counties namely Alero and Anaka (Fig. 3), where this study was conducted were identified. In addition, a multi-sectoral management taskforce was also formed which includes key district sector leads from health, education, engineering, and community development, as well as implementing partners to oversee and support the DMSRT. The SURMa project supported the training of the DMSRT, equipped all health facilities (public and private) with malaria normal channel graphs and supplied reporting tools to the VHTs.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_bddc19ec",
+      "text": "Health Facility (HF) record reviews and mapping exercises were conducted and the specific villages within these sub-counties most impacted were identified for targeted interventions. The mapping exercise involved, using the HF data on malaria cases to identify the villages within the catchment area of the HFs with the highest malaria cases. This was followed by conducting micro-census to determine the total population as well as the number of vulnerable groups, such as children under 5 years and pregnant women, residing in these village; identifying the available community resources such as VHTs and local leaders to mobilize people for the test and treat campaigns. A field visit was carried out to the respective sub-counties to assess the awareness of the outbreak among the community and the availability of artemisinin-based combination therapy (ACT) and rapid diagnostic tests (RDTs) at the HFs and VHTs. The Nwoya district vector control officer did preliminary entomological surveillance, which was comprised of mosquito collection using spray catches and CDC light traps, in some villages and noted increased mosquito densities. A planning meeting was convened by the DHT to inform all relevant stakeholders of the rapid assessment findings, mobilize resources and develop a comprehensive district response plan, based on the findings and guided by policy.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_0dbffaff",
+      "text": "Key interventions, categorized as immediate, intermediate and long-term were designed, agreed on by key stakeholders and approved by the MoH. The expected outcome of the immediate intervention was to avert deaths through the testing and treatment of all cases; the intermediate objective was to bring down the upsurge, while the long-term goal was to sustain the gains achieved.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_988c3c03",
+      "text": "Using the CDC field epidemiological training manual, all, in-charges and the staff in charge of records at health facilities from the two sub-counties were (both public and private) were trained and provided with malaria surveillance tools, such as weekly malaria normal channel graphs. The remaining health workers from these facilities and VHTs were trained and provided with tools and facilitation to conduct regular targeted Test, Treat and Track outreach activities in the most affected areas as part of surveillance response system. All VHTs in Alero and Anaka sub-counties were trained on malaria epidemic response and provide with reporting tools and more mRTs to conduct testing during home visits in their villages as part of malaria surveillance response. During home visits and test and treat outreaches, VHTs and health workers would also identify pregnant women and mobilize them to attend antenatal care (ANC) and receive intermittent preventive treatment in pregnancy (IPTp) for malaria.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_9a960cbe",
+      "text": "The HFs conducted test (using RDTs), treat and track outreach activities, as per the national malaria control plan, in areas where out-patient department (OPD) records indicated high malaria cases. Of the 7634 persons tested during these outreaches, 5355 (70 percent) were positive for malaria and were given ACTs, as per the national guidelines. Malaria outreach activities were also integrated into other existing healthcare activities such as the Expanded Program of Immunization (EPI), HIV/ AIDS outreach, etc. There was no reactive case detection component to the response, however, a total of 10 test and treat outreach activities were conducted in catchment areas/villages from five health facilities with high malaria caseloads. These outreach activities were conducted by staff from the public HFs, with support from the various implementing partners operating in Nwoya District.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_78795b90",
+      "text": "To ensure and sustain adequate stock of key malaria commodities [ACT, RDTs, sulfadoxine-pyrimethamine (SP) for IPTp] at the facilities and for the VHTs in the targeted sub-counties, regular monthly stock taking were conducted by the DMSRT in case of pending stock outs, key actions were made. These actions included the redistribution of commodities from health facilities to the VHTs for iCCM as well as from the neighbouring districts that had overstocks of these commodities to replenish the HF stock. This was done as part of surveillance response to ensure no stock out of commodities and was primarily conducted in the two sub-counties (Alero and Anaka).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_ad6c47dc",
+      "text": "Social behaviour change communication (SBCC) played a key role in the response against the malaria upsurge in Nwoya district. More than 3,400 SBCC materials were distributed through places of worship, schools, health facilities, community dialogue meetings, and VHTs. These materials were comprised of 22 key family health practice talking points, on a two-page flyer. Additionally, a total of 12 weekly radio talk shows and over 200 radio announcements/jingles were conducted during the response. The messages focused on the importance of consistent use of LLINs and seeking immediate medical attention in case one felt feverish or unwell. The HFs also conducted a total of eight malaria outreach activities during community sensitizations that focused on mass testing and treatment of malaria positive cases and promotion of malaria prevention and control best practices.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methods"
+    },
+    {
+      "id": "p_8aa6dfe4",
+      "text": "This assessment was focused on electronic data in DHIS2. The investigation was determined to be nonhuman subject research according to Uganda's research guidelines [14]. Authorization of the study was obtained from the District Health Officer (DHO). The Health facility staff who participated in data use in preparation of the malaria normal channel graphs were provided with information that their participation was voluntary and the activity was meant to build their capacity in malaria epidemic detection and their refusal would not lead to any consequences.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "[14]",
+          "offset_start": 164,
+          "offset_end": 168
+        }
+      ],
+      "head_section": "Ethical considerations"
+    },
+    {
+      "id": "p_f6c0dc17",
+      "text": "Overall, Nwoya district registered a general reduction in malaria incidence reported at HFs from 12.9 cases per week in week 41 of 2018 to 6.2 cases per week in week 10 of 2019 (see Fig. 4). These two-time points were during the rainy and high malaria transmission seasons i.e., October and March. As demonstrated in Fig. 5, the Malaria Positivity Rates (TPR) for Alero and Anaka sub-counties reduced from 76.0 percent and 69.3 percent at the beginning of the intervention (week 41/2018) to 28 percent and 30.3 percent, respectively, after the intervention at week 10 of 2019. Figure 6 is a geospatial visual representation of the changes in malaria positivity rates before and after implementation of malaria upsurge response in the two sub-counties.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results and discussion"
+    },
+    {
+      "id": "p_ed420e1c",
+      "text": "The study, depicted that improvements as result of shifting from national to district led surveillance and response system enabled Nwoya district to effectively detect and respond to malaria upsurges with minimum external support. Improvements in data use by medical and non-medical staff at both the district and health facility levels, and weekly use and updating of malaria normal channel graphs using their own records, meant the district could conduct targeted outreach activities in villages identified as having high malaria incidence. In this way, the district was able to effectively raise awareness among partners and the general public, including the media, and respond in a timely manner.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results and discussion"
+    },
+    {
+      "id": "p_43891da1",
+      "text": "The routine VHT follow-up and mentorship led to improved community-based malaria reporting from 78 percent during the October-December 2018 quarter to 100 percent during the January-March 2019 quarter. The quality of malaria data greatly improved. For instance, Nwoya district used to report treatment of an average of 23% of the negative cases before the intervention. But by week 10 of 2019, this percentage had significantly reduced to less than 5% as a result of sustained mentorships on data quality improvements in all health facilities. Lastly, according to DHIS2 data, there was improved adherence to malaria RDT test results by health facilities in Nwoya District, as indicated by reduced dispensing of ACT to RDT negative patients from an average of 34.5 percent in 2017, to 23 percent in 2018 and 2.5 percent in week 10 of 2019. Nwoya Test Positive rate at week 41 of 2018 Nwoya Test Positivity rate at week 10 of 2019 Fig. 6 Geospatial maps showing Malaria situation in the study sub-counties before and after the implementation of upsurge response plan activities",
+      "coords": [],
+      "refs": [],
+      "head_section": "Results and discussion"
+    },
+    {
+      "id": "p_be496e31",
+      "text": "This study demonstrates that shifting from a nationalled to district-led malaria surveillance and response system in Nwoya District resulted in the early and timely detection and response to malaria upsurges. This study also illustrates that district-led malaria surveillance and response, coupled with targeted multipronged activities, is a feasible approach to avert high malaria morbidity and mortality in Uganda.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_a759e5c6",
+      "text": "The Ugandan MoH, through its NMCD, should support districts with high malaria endemicity and that are prone to recurrent upsurges, to take the lead in malaria surveillance and response activities. This study demonstrates that district-led surveillance and response is more feasible, impactful and sustainable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Recommendations"
+    },
+    {
+      "id": "p_419ec6f0",
+      "text": "All high malaria endemic districts that are prone to frequent life-threatening malaria upsurges should set up a task force with a technical DMSRT for the early detection and timely response to upsurges. The DMSRT should regularly and systematically review both epidemiological and entomological data to detect early malaria upsurge warnings.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Recommendations"
+    },
+    {
+      "id": "p_f9379da7",
+      "text": "The locally implemented multipronged targeted activities such as test, treat and track outreach activities in high malaria endemic villages, SBCC and use of malaria normal channel graphs at health facility levels should be prioritized and provided with enough resources.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Recommendations"
+    },
+    {
+      "id": "p_b2045f27",
+      "text": "The malaria normal channel graphs were drawn using data from health facilities and does not include data from the community level where VHTs treat children with malaria through the iCCM program. This means that the trends in the malaria normal channel graphs under-represent the occurrence of malaria in the population. Data quality at some health facilities was not always reliable: characterized with incomplete or late, and sometimes inaccurate, submissions.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Limitations of the study"
+    },
+    {
+      "id": "p_75225a08",
+      "text": "Nwoya District Local Government and the rest of the districts in the SURMa Project Regions. SURMa Project Team Members (Malaria Consortium and UNICEF). Malaria Consortium Uganda Country Office, Regional Office, and Global Team Members.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Acknowledgements"
+    },
+    {
+      "id": "p_c185535e",
+      "text": "The United Kingdom's Department for International Development.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Funding"
+    },
+    {
+      "id": "p_182633c5",
+      "text": "The datasets used and/or analysed during the current study are available from the corresponding author on reasonable request.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Availability of data and materials"
+    },
+    {
+      "id": "p_dd574364",
+      "text": "Authors' contributions MF assisted with writing and editing the paper based on information provided by co-authors and literature reviews. All authors contributed to manuscript development and proof-reading. All authors read and approved the final manuscript.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_63c9cf91",
+      "text": "Ethics approval and consent to participate Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Declarations"
+    },
+    {
+      "id": "p_4837c73e",
+      "text": "Not applicable.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Consent for publication"
+    },
+    {
+      "id": "p_a97e7c10",
+      "text": "The authors declare that they have no competing interests.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Competing interests"
+    },
+    {
+      "id": "p_22c4bf19",
+      "text": "• fast, convenient online submission • thorough peer review by experienced researchers in your field",
+      "coords": [],
+      "refs": [],
+      "head_section": "Competing interests"
+    },
+    {
+      "id": "p_7f80268d",
+      "text": "• support for research data, including large and complex data types • gold Open Access which fosters wider collaboration and increased citations maximum visibility for your research: over 100M website views per year",
+      "coords": [],
+      "refs": [],
+      "head_section": "• rapid publication on acceptance"
+    },
+    {
+      "id": "p_4a59128c",
+      "text": "At BMC, research is always in progress.",
+      "coords": [],
+      "refs": [],
+      "head_section": "•"
+    },
+    {
+      "id": "p_d11456a9",
+      "text": "Ready to submit your research Ready to submit your research ? Choose BMC and benefit from:",
+      "coords": [],
+      "refs": [],
+      "head_section": "Learn more biomedcentral.com/submissions"
+    },
+    {
+      "id": "p_ff336e68",
+      "text": "? Choose BMC and benefit from:",
+      "coords": [],
+      "refs": [],
+      "head_section": "Learn more biomedcentral.com/submissions"
+    },
+    {
+      "id": "p_d3d07245",
+      "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Publisher's Note"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "",
+      "head": "(",
+      "type": "figure",
+      "desc": "DHT) used to monitor local malaria cases. The normal channel graphs are plotted every week at both the district and health facility levels to enable the District surveillance focal persons and health facility surveillance focal persons to detect and respond in a timely way to any malaria upsurge in the district or a specific catchment area. As shown in the figure, there was a sudden increase in the number of malaria cases in week 41 of 2018, which prompted the district to conduct further analysis of sub county level malaria data. Unlike with the 2016",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_1",
+      "label": "12",
+      "head": "Fig. 1 Fig. 2",
+      "type": "figure",
+      "desc": "Fig. 1 The monthly malaria surveillance report for Nwoya district for 2015-2017 (Source DHI2 accessed on 08/03/2021)",
+      "note": "",
+      "coords": [
+        {
+          "x": 3.0,
+          "y": 106.85,
+          "width": 94.83,
+          "height": 382.08
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "3",
+      "head": "Fig. 3",
+      "type": "figure",
+      "desc": "Fig. 3 Nwoya District and most affected sub-counties",
+      "note": "",
+      "coords": [
+        {
+          "x": 5.0,
+          "y": 106.91,
+          "width": 94.83,
+          "height": 381.96
+        }
+      ]
+    },
+    {
+      "id": "fig_3",
+      "label": "4",
+      "head": "Fig. 4",
+      "type": "figure",
+      "desc": "Fig. 4 Trends of malaria report new cases for Nwoya district from week 41 of 2018 to week 10 of 2019 (Source: DHIS2)",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 106.67,
+          "width": 463.15,
+          "height": 382.68
+        }
+      ]
+    },
+    {
+      "id": "fig_4",
+      "label": "56",
+      "head": "Fig. 5 Fig. 6",
+      "type": "figure",
+      "desc": "Fig. 5 Trends of Total Malaria Positivity Rates for Alero and Anaka sub-counties from week 42 of 2018 to week 10 of 2019",
+      "note": "",
+      "coords": [
+        {
+          "x": 7.0,
+          "y": 106.67,
+          "width": 341.3,
+          "height": 382.68
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "The Uganda Malaria Reduction Strategic Plan",
+      "publisher": "Uganda Ministry of Health",
+      "publication_date": "2014",
+      "year": 2014,
+      "page_start": "1",
+      "page_end": "83",
+      "urls": [
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-reduction-strategic-plan-2014-2020-0",
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-reduction-strategic-plan-2014-2020-0"
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Global technical strategy for malaria 2016-2030. Geneva, World Health Organization [Internet]",
+      "authors": "Who",
+      "publication_date": "2015",
+      "year": 2015,
+      "page_start": "1",
+      "page_end": "35",
+      "urls": [
+        "http://apps.who.int/iris/bitstream/10665/176712/1/9789241564991_eng.pdf?ua=1",
+        "http://apps.who.int/iris/bitstream/10665/176712/1/9789241564991_eng.pdf?ua=1"
+      ]
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "President's Malaria Initiative Uganda",
+      "journal": "Malaria Operational Plan for FY",
+      "publication_date": "2008",
+      "year": 2008,
+      "pages": "4",
+      "identifiers": {
+        "analytic_identifiers_unknown": "ds/ 2021/ 03/ uganda_ mop-fy09. pdf",
+        "biblstruct_identifiers_unknown": "ds/ 2021/ 03/ uganda_ mop-fy09. pdf"
+      },
+      "urls": [
+        "https",
+        "https"
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Malaria upsurge following withdrawal of indoor residual spraying in northern Uganda",
+      "authors": [
+        "B Agaba",
+        "J Opigo",
+        "B Kassahun",
+        "G Sebikari",
+        "C Katureebe",
+        "P Mbaka"
+      ],
+      "journal": "Am J Trop Med Hyg",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "95",
+      "pages": "207",
+      "notes": "Suppl"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "journal": "Kampala",
+      "publisher": "Ministry of Health Uganda. Malaria Indicator Survey (MIS)",
+      "publication_date": "2009",
+      "year": 2009,
+      "page_start": "1",
+      "page_end": "137",
+      "urls": [
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-indicator-survey-2009",
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-indicator-survey-2009"
+      ]
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Uganda malaria indicator survey (MIS)",
+      "publisher": "Uganda Bureau of Statistics, ICF International",
+      "page_start": "2014",
+      "page_end": "2015",
+      "notes": "Internet"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "authors": [
+        "Uganda Kampala",
+        "Rockville",
+        "Md"
+      ],
+      "publisher": "UBOS and ICF International",
+      "publication_date": "2015",
+      "year": 2015,
+      "urls": [
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-indicator-survey-2014-15",
+        "http://library.health.go.ug/publications/malaria/uganda-malaria-indicator-survey-2014-15"
+      ]
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Resurgence of malaria following discontinuation of indoor residual spraying of insecticide in an area of Uganda with previously high-transmission intensity",
+      "authors": [
+        "S Raouf",
+        "A Mpimbaza",
+        "R Kigozi",
+        "A Sserwanga",
+        "D Rubahika",
+        "H Katamba"
+      ],
+      "journal": "Clin Infect Dis",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "65",
+      "page_start": "453",
+      "page_end": "460"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Communicable Disease Surveillance and Response Systems Guide to Monitoring and Evaluating [Internet]. Geneva, World Health Organization",
+      "authors": "Who",
+      "publication_date": "2006",
+      "year": 2006,
+      "urls": [
+        "https://www.who.int/csr/resources/publications/surveillance/WHO_CDS_EPR_LYO_2006_2.pdf",
+        "https://www.who.int/csr/resources/publications/surveillance/WHO_CDS_EPR_LYO_2006_2.pdf"
+      ]
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "The malERA Consultative Group on Monitoring, Evaluation and, Surveillance. A research agenda for malaria eradication: Monitoring, evaluation, and surveillance",
+      "journal": "PLoS Med",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "8",
+      "pages": "1000400"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "note_report_type": "World Malaria Report",
+      "authors": "Who",
+      "notes": "Internet"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "World Health Organization",
+      "authors": "Geneva",
+      "publication_date": "2019",
+      "year": 2019,
+      "urls": [
+        "https://www.who.int/news-room/fact-sheets/detail/malaria",
+        "https://www.who.int/news-room/fact-sheets/detail/malaria"
+      ]
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Malaria surveillance, monitoring & evaluation: a reference manual. Geneva, World Health Organization",
+      "authors": "Who",
+      "publication_date": "2018",
+      "year": 2018,
+      "urls": [
+        "https://apps.who.int/iris/bitstream/handle/10665/272284/9789241565578-eng.pdf",
+        "https://apps.who.int/iris/bitstream/handle/10665/272284/9789241565578-eng.pdf"
+      ]
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Surveillance and response systems for elimination of tropical diseases: summary of a thematic series",
+      "authors": [
+        "X Zhou",
+        "P Yap",
+        "M Tanner",
+        "R Bergquist",
+        "J Utzinger",
+        "X-N Zhou"
+      ],
+      "journal": "Infect Dis Poverty",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "5",
+      "pages": "49"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "publi catio ns/ guide lines/ natio nal-techn ical-guide lines-integ rated-disea se-surve illan ce-and-respo nse",
+      "publisher": "Ministry of Health Uganda",
+      "publication_date": "2012",
+      "year": 2012,
+      "notes": "National technical guidelines for integrated disease surveillance and response",
+      "urls": [
+        "http://library.health.go.ug/",
+        "http://library.health.go.ug/"
+      ]
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "National guidelines for research involving humans as research participants",
+      "series": "Prote ction-Guide lines",
+      "publication_date": "2014-07",
+      "year": 2014,
+      "page_start": "1",
+      "page_end": "60",
+      "urls": [
+        "https://iuea.ac.ug/sitepad-data/uploads//2021/03/Human-Subjects",
+        "https://iuea.ac.ug/sitepad-data/uploads//2021/03/Human-Subjects"
+      ]
+    }
+  ]
+}

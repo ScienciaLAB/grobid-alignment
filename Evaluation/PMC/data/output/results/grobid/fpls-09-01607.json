@@ -1,0 +1,4267 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Genome Editing for Crop Improvement – Applications in Clonally Propagated Polyploids With a Focus on Potato (Solanum tuberosum L.)",
+    "authors": [
+      "Satya Nadakuduti",
+      "C Buell",
+      "Daniel Voytas",
+      "Colby Starker",
+      "David Douches"
+    ],
+    "doi": "10.3389/fpls.2018.01607",
+    "hash": "B287528EE4E54464504B1BE832215F29",
+    "publication_date": "2018-11-13",
+    "publication_year": 2018,
+    "publisher": "Frontiers Media SA",
+    "journal": "Frontiers in Plant Science",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Genome-editing has revolutionized biology. When coupled with a recently streamlined regulatory process by the U.S. Department of Agriculture and the potential to generate transgene-free varieties, genome-editing provides a new avenue for crop improvement. For heterozygous, polyploid and vegetatively propagated crops such as cultivated potato, Solanum tuberosum Group Tuberosum L., genome-editing presents tremendous opportunities for trait improvement. In potato, traits such as improved resistance to cold-induced sweetening, processing efficiency, herbicide tolerance, modified starch quality and self-incompatibility have been targeted utilizing CRISPR/Cas9 and TALEN reagents in diploid and tetraploid clones. However, limited progress has been made in other such crops including sweetpotato, strawberry, grapes, citrus, banana etc., In this review we summarize the developments in genome-editing platforms, delivery mechanisms applicable to plants and then discuss the recent developments in regulation of genome-edited crops in the United States and The European Union. Next, we provide insight into the challenges of genome-editing in clonally propagated polyploid crops, their current status for trait improvement with future prospects focused on potato, a global food security crop.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_70672a07",
+      "text": "Genome-editing technologies such as TALENs (Transcription Activator Like Effector Nucleases), CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats/CRISPR-associated systems), CRISPR/Cas12a (Cpf1, CRISPR from Prevotella and Francisella 1), and Cas9-derived DNA base editors, provide an unprecedented advancement in genome engineering due to precise DNA manipulation. Genome-editing is being widely applied in plants and has revolutionized crop improvement. Polyploidy and vegetative reproduction are unique to plants, frequently found in a large number of important food crops including root and tuber crops, several perennial fruit crops as well as forage crops (McKey et al., 2010;Gemenet and Khan, 2017). Several cultivated polyploids have vegetative mode of reproduction (Herben et al., 2017) and with allopolyploidy combined with heterozygosity makes breeding challenging in these crops. In order to introduce genetic diversity by crossing two heterozygous parents, multiple alleles segregate at a given locus. Backcrossing techniques to add traits cannot be used because it will destroy the unique gene combination within a preferred variety.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "(McKey et al., 2010;",
+          "offset_start": 680,
+          "offset_end": 700
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "Gemenet and Khan, 2017)",
+          "offset_start": 700,
+          "offset_end": 723
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "(Herben et al., 2017)",
+          "offset_start": 792,
+          "offset_end": 813
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_e25f718a",
+      "text": "Potato, (Solanum tuberosum Group Tuberosum L.) (2n = 4x = 48) represents one such heterozygous, polyploid crop that is clonally propagated by tubers. Potato is a global food security crop and is the third most important food crop after rice and wheat (Devaux et al., 2014). While conventional breeding and genetic analysis are challenging in cultivated potato due to the above mentioned features, majority of diploid potatoes possess gametophytic self-incompatibility (SI). Historically, conventional breeding has been used to create improved potato cultivars. Yet due to its unique challenges, breeding is inefficient when a large number of agronomic, market quality and resistance traits need to be combined or if novel traits not present in the germplasm bank are wanted. Insertion and expression or silencing of economically important genes is being used to improve potato production and quality traits without impacting optimal allele combinations in current varieties (Diretto et al., 2006(Diretto et al., , 2007;;Rommens et al., 2006;Chi et al., 2014;Clasen et al., 2016;Sun et al., 2016;Andersson et al., 2017;McCue et al., 2018). Genome sequence information coupled with established genetic transformation and regeneration procedures make potato a strong candidate for genetic engineering. In 2017, the U.S. Department of Agriculture's (USDA) Animal and Plant Health Inspection Service (APHIS), the Environmental Protection Agency (EPA) and the Food and Drug Administration (FDA) approved Simplot Plant Sciences to commercially release genetically engineered potatoes with reduced bruising and acrylamide content in tubers (Innate potatoesfoot_0 ).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(Devaux et al., 2014)",
+          "offset_start": 251,
+          "offset_end": 272
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "(Diretto et al., 2006",
+          "offset_start": 974,
+          "offset_end": 995
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Diretto et al., , 2007;;",
+          "offset_start": 995,
+          "offset_end": 1020
+        },
+        {
+          "type": "bibr",
+          "target": "#b70",
+          "text": "Rommens et al., 2006;",
+          "offset_start": 1020,
+          "offset_end": 1041
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "Chi et al., 2014;",
+          "offset_start": 1041,
+          "offset_end": 1058
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "Clasen et al., 2016;",
+          "offset_start": 1058,
+          "offset_end": 1078
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "Sun et al., 2016;",
+          "offset_start": 1078,
+          "offset_end": 1095
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "Andersson et al., 2017;",
+          "offset_start": 1095,
+          "offset_end": 1118
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "McCue et al., 2018)",
+          "offset_start": 1118,
+          "offset_end": 1137
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_a40ec0d1",
+      "text": "In this review, we describe various genome-editing platforms available for plants, their delivery mechanisms and discuss the recent USDA and the European Union clarifications regarding regulatory aspects of gene-edited crops. Next, we discuss the challenges of genome-editing in clonally propagated polyploid crops and summarize the insights gained from case studies along with future prospects focused on enhancement of potato breeding using this technology.",
+      "coords": [],
+      "refs": [],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_0476ceec",
+      "text": "Genome-editing by sequence-specific nucleases (SSNs) such as CRISPR/Cas9 and TALENs facilitate targeted insertion, replacement, or disruption of genes in plants. SSNs create double stranded breaks (DSBs) at the target locus and rely on cellular repair mechanisms to correct these breaks (Figure 1A).",
+      "coords": [],
+      "refs": [],
+      "head_section": "GENOME-EDITING -EMERGING TECHNOLOGIES FOR GENETIC MANIPULATION IN PLANTS"
+    },
+    {
+      "id": "p_5614627d",
+      "text": "The CRISPR/Cas9 system has demonstrated great potential in various crop species due to simplicity of use and versatility of the reagents (Jiang W. et al., 2013;Sun et al., 2015;Svitashev et al., 2016;Zhang et al., 2016;Shimatani et al., 2017;Soyk et al., 2017). Engineered CRISPR/Cas9 nucleases target DNA adjacent to the 5 -NGG-3 , protospacer adjacent motif (PAM), in a single guide RNA (sgRNA) specific manner (Jinek et al., 2012; Figure 1A). CRISPR/Cas12a that has PAM requirement of \"TTTN\", allowing targeting of AT rich regions, is emerging as equally effective alternative, implemented in various plants (Kim et al., 2017;Tang et al., 2017). For multiplexing, to target more than one gene at a time, Cas12a requires only a single RNA PolIII promoter to drive several crRNAs, whereas Cas9 requires relatively large constructs (Zetsche et al., 2017). In TALENs, the TALE protein is engineered for sequence-specific DNA binding and is fused to a non-sequence-specific FokI nuclease to create a targeted DSB (Bogdanove and Voytas, 2011;Voytas, 2013).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "(Jiang W. et al., 2013;",
+          "offset_start": 137,
+          "offset_end": 160
+        },
+        {
+          "type": "bibr",
+          "target": "#b81",
+          "text": "Sun et al., 2015;",
+          "offset_start": 160,
+          "offset_end": 177
+        },
+        {
+          "type": "bibr",
+          "target": "#b82",
+          "text": "Svitashev et al., 2016;",
+          "offset_start": 177,
+          "offset_end": 200
+        },
+        {
+          "type": "bibr",
+          "target": "#b98",
+          "text": "Zhang et al., 2016;",
+          "offset_start": 200,
+          "offset_end": 219
+        },
+        {
+          "type": "bibr",
+          "target": "#b75",
+          "text": "Shimatani et al., 2017;",
+          "offset_start": 219,
+          "offset_end": 242
+        },
+        {
+          "type": "bibr",
+          "target": "#b79",
+          "text": "Soyk et al., 2017)",
+          "offset_start": 242,
+          "offset_end": 260
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(Jinek et al., 2012",
+          "offset_start": 413,
+          "offset_end": 432
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Kim et al., 2017;",
+          "offset_start": 611,
+          "offset_end": 629
+        },
+        {
+          "type": "bibr",
+          "target": "#b83",
+          "text": "Tang et al., 2017)",
+          "offset_start": 629,
+          "offset_end": 647
+        },
+        {
+          "type": "bibr",
+          "target": "#b96",
+          "text": "(Zetsche et al., 2017)",
+          "offset_start": 832,
+          "offset_end": 854
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(Bogdanove and Voytas, 2011;",
+          "offset_start": 1011,
+          "offset_end": 1039
+        },
+        {
+          "type": "bibr",
+          "target": "#b87",
+          "text": "Voytas, 2013)",
+          "offset_start": 1039,
+          "offset_end": 1052
+        }
+      ],
+      "head_section": "GENOME-EDITING -EMERGING TECHNOLOGIES FOR GENETIC MANIPULATION IN PLANTS"
+    },
+    {
+      "id": "p_6145ebaf",
+      "text": "Base-editing technology, based on CRISPR/Cas9 system generates base substitutions without requiring dsDNA cleavage. Cas9 is engineered to retain DNA-binding ability in a sgRNA programmed manner without the nuclease activity such as catalytically inactive Cas9 (dCas9) or a nickase (nCas9) (Jinek et al., 2012). If either dCas9 or nCas9 is fused with a cytidine deaminase that mediates the conversion of cytidine to uridine, the result is a base editor that results in a C→T (or G→A) substitution (Komor et al., 2016; Figure 1A). More recently, adenine base editors have been developed that convert A→G (or T→C) (Gaudelli et al., 2017). Base editing has been successfully applied in plants to confer both gain of function by incorporating correct mutations and loss of function by generating knock-out mutations (Chen et al., 2017;Li et al., 2017;Lu and Zhu, 2017;Shimatani et al., 2017;Zong et al., 2017;Kang et al., 2018).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(Jinek et al., 2012)",
+          "offset_start": 289,
+          "offset_end": 309
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "(Komor et al., 2016",
+          "offset_start": 496,
+          "offset_end": 515
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "(Gaudelli et al., 2017)",
+          "offset_start": 611,
+          "offset_end": 634
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(Chen et al., 2017;",
+          "offset_start": 811,
+          "offset_end": 830
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "Li et al., 2017;",
+          "offset_start": 830,
+          "offset_end": 846
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "Lu and Zhu, 2017;",
+          "offset_start": 846,
+          "offset_end": 863
+        },
+        {
+          "type": "bibr",
+          "target": "#b75",
+          "text": "Shimatani et al., 2017;",
+          "offset_start": 863,
+          "offset_end": 886
+        },
+        {
+          "type": "bibr",
+          "target": "#b101",
+          "text": "Zong et al., 2017;",
+          "offset_start": 886,
+          "offset_end": 904
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "Kang et al., 2018)",
+          "offset_start": 904,
+          "offset_end": 922
+        }
+      ],
+      "head_section": "GENOME-EDITING -EMERGING TECHNOLOGIES FOR GENETIC MANIPULATION IN PLANTS"
+    },
+    {
+      "id": "p_8a5d80d5",
+      "text": "The three major methods of genetic transformation in plants are: Agrobacterium-mediated transformation, biolistics and protoplast transfection. By far the most commonly used method to introduce genome-editing reagents in potato is by Agrobacterium-mediated transformation (Figure 1B). A binary T-DNA vector is used to deliver and express the reagents in plant cells. Once inside the nucleus, the T-DNA randomly integrates into the plant/host genome leading to stable transformation resulting in persistent activity of reagents. However, there is a possibility that it remains extra-chromosomal leading to transient gene expression.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DELIVERY OF GENOME-EDITING NUCLEASES INTO PLANT CELLS"
+    },
+    {
+      "id": "p_260004ab",
+      "text": "The other common method is polyethylene glycol (PEG)mediated protoplast transfection. Protoplasts facilitate direct delivery of DNA into cells with gene-editing reagents expressed as plasmid DNA for transient transformation. Protoplasts have greater transformation efficiency compared to other methods (Jiang F. et al., 2013;Dlugosz et al., 2016;Baltes et al., 2017). They retain their cell identity and differentiated state and, for some plant species, have the capability to regenerate into an entire plant. FIGURE 1 | Continued knock-out or by homologous recombination (HR)",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(Jiang F. et al., 2013;",
+          "offset_start": 302,
+          "offset_end": 325
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "Dlugosz et al., 2016;",
+          "offset_start": 325,
+          "offset_end": 346
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "Baltes et al., 2017)",
+          "offset_start": 346,
+          "offset_end": 366
+        }
+      ],
+      "head_section": "DELIVERY OF GENOME-EDITING NUCLEASES INTO PLANT CELLS"
+    },
+    {
+      "id": "p_00804f9a",
+      "text": ", where a donor repair template (red) can be used for targeted knock-in experiments, where a single or few nucleotides alterations, insertion of an entire transgene or suites of transgenes can be made. CRISPR/Cas9 nuclease engineered to have a Cas9 protein and a guide RNA (gRNA) that is a fusion of CRISPR RNA (crRNA) and trans-activating crRNA (tracrRNA). Cas9 and gRNA complex can recognize and cleave target dsDNA that is complementary to 5 end of target spacer sequence that is next to protospacer adjacent motif (PAM) of 5 -NGG-3 . CRISPR/Cas12a is a single CRISPR RNA guided nuclease lacking tracrRNA. Cas12a has PAM requirement of \"TTTN\" allowing targeting of AT rich regions and expanding the target range of RNA-guided genome-editing nucleases. Cas12a cleaves DNA at sites distal to PAM and introduces a staggered DSB with a 4-5-nt 5 overhang, unlike blunt DSB by Cas9.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DELIVERY OF GENOME-EDITING NUCLEASES INTO PLANT CELLS"
+    },
+    {
+      "id": "p_8e5df976",
+      "text": "Transcription activator-like effector nucleases (TALENs) bound to their target site are shown. The TALE array contains repeat variable di-residues that make sequence-specific contact with the target DNA. TALE repeats are fused to FokI, a non-specific nuclease that can cleave the dsDNA upon dimerization. Base editor constitutes fusion of nickase Cas9 (nCas9) with cytidine deaminase enabling the editing of single bases by C→T conversion of single-stranded target. To improve specificity and to reduce the duration of activity of SSNs in the cell, purified recombinant Cas9 or Cas12a protein with an in vitro transcribed or synthetically produced sgRNA resulting in a ribonucleoprotein complex (RNP) is delivered into protoplasts (Figure 1C). The Cas9 protein continues to be expressed in the cell for several days when delivered as a plasmid, whereas it is degraded within 24 h when delivered as RNPs, improving the specificity of the reagent (Zetsche et al., 2015). Preassembled CRISPR/Cas9 or Cas12a RNP complexes were successfully delivered into protoplasts of Arabidospsis, tobacco, lettuce, rice, wheat, soybean and potato and plants were regenerated with heritable targeted mutagenesis (Woo et al., 2015;Kim et al., 2017;Liang et al., 2017;Andersson et al., 2018). Using RNPs, possibility of integration of plasmid-derived DNA sequences or foreign DNA into the host genome can be eliminated. Plants regenerated from protoplast cells without the integration of any foreign DNA would likely avoid the regulatory process (Haun et al., 2014;Clasen et al., 2016).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b95",
+          "text": "(Zetsche et al., 2015)",
+          "offset_start": 945,
+          "offset_end": 967
+        },
+        {
+          "type": "bibr",
+          "target": "#b93",
+          "text": "(Woo et al., 2015;",
+          "offset_start": 1194,
+          "offset_end": 1212
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "Kim et al., 2017;",
+          "offset_start": 1212,
+          "offset_end": 1229
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "Liang et al., 2017;",
+          "offset_start": 1229,
+          "offset_end": 1248
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "Andersson et al., 2018)",
+          "offset_start": 1248,
+          "offset_end": 1271
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(Haun et al., 2014;",
+          "offset_start": 1526,
+          "offset_end": 1545
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "Clasen et al., 2016)",
+          "offset_start": 1545,
+          "offset_end": 1565
+        }
+      ],
+      "head_section": "DELIVERY OF GENOME-EDITING NUCLEASES INTO PLANT CELLS"
+    },
+    {
+      "id": "p_776d8d75",
+      "text": "Genome-editing has been successfully implemented in several plant species, and some cases, the regulatory status of the edited plants has been considered by USDA/APHIS (\"Am I Regulated?\"foot_3 (Waltz, 2018). USDA considers genome-editing as a novel breeding tool and released a definitive statement that if plant varieties developed through genome-editing do not possess any foreign genetic material and they are indistinguishable from those developed by conventional breeding or mutagenesis approaches, then they will not be regulated (USDA press releasefoot_4 ). The edits made in edited varieties can include deletions of any length, single base substitutions or genetic variation from any species or variety that is sexually compatible. In the case of Agrobacterium-mediated delivery of SSNs, any stably integrated T-DNA sequences can be segregated away by meiotic recombination. Null segregants -progeny of the transgenic, edited parent that still retain the germline edit but lack the integrated T-DNA or other foreign sequence -are excempt from regulation. In clonally propagated plants like potato, null segregants are difficult or impossible to obtain. However, transient expression in protoplasts, for example, can achieve gene edits, and regeneration of the edited protoplasts can create edited plants without any foreign DNA and hence are exempt from regulation by USDA/APHIS (Clasen et al., 2016) (\"Am I Regulated?\" 2 ). In Japan, a government panel recently recommended following a regulatory policy similar to that of USDA/APHIS, that gene edited plants in Japan should not be regulated (TheScientist newsfoot_5 ).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b90",
+          "text": "(Waltz, 2018)",
+          "offset_start": 193,
+          "offset_end": 206
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(Clasen et al., 2016)",
+          "offset_start": 1388,
+          "offset_end": 1409
+        }
+      ],
+      "head_section": "REGULATORY ASPECTS ON GENOME-EDITED CROPS -IMPACT ON ADVANCING CROP IMPROVEMENT"
+    },
+    {
+      "id": "p_9ce8d963",
+      "text": "Clarity on guidelines for regulating gene-edited crops will undoubtedly promote wider use of this technology in the United States. In contrast, the European Union recently declared that plants generated by genome-editing are not exempt from regulation; rather, they must be treated just like transgenic plant lines (Court of Justice of the European Union verdictfoot_6 ). The EU's argument is that gene editing alters the genetic material in a way that is not natural, and edited plants might have adverse effects on human health and the environment. Unlike the United States, Europe chose a \"process-based\" approach to regulation, rather than a \"product-based\" approach. Gene editing could be used to create genetic variation that is identical to that already present in crop varieties grown in Europe; however, it would nonetheless be regulated due to this process-based approach. A \"product-based\" regulatory policy allows multiple levels of checks and balances. For example, in the United States, the FDA can weigh in on health benefits or concerns of a given crop, and the EPA can weigh in on potential environmental effects of an edited plant variety. The conservative, process-based approach adopted by Europe will likely both slow the development of the technology in European",
+      "coords": [],
+      "refs": [],
+      "head_section": "REGULATORY ASPECTS ON GENOME-EDITED CROPS -IMPACT ON ADVANCING CROP IMPROVEMENT"
+    },
+    {
+      "id": "p_436cac01",
+      "text": "Genome manipulation in polyploid heterozygous crops include the task of simultaneously targeting multiple alleles and screening large number of transformants to recover multiallelic mutagenic lines. Moreover, unlike the seed producing species where Cas9 can be segregated out, it is not feasible in clonally propagated plants. Nevertheless, genome-editing using TALENs and CRISPR/Cas9 has been successfully demonstrated in a number of clonally propagated crops presented in Table 1. Potato is chosen for case studies, since it has been subjected to more genome-editing, even though it is a tetraploid, compared to other crops.",
+      "coords": [],
+      "refs": [],
+      "head_section": "GENOME-EDITING CHALLENGES IN CLONALLY PROPAGATED POLYPLOID CROPS -CASE STUDIES IN POTATO"
+    },
+    {
+      "id": "p_5ffd8690",
+      "text": "The first successful demonstration of the use of TALENs in a tetraploid potato cultivar was by knocking out all four alleles of Sterol side chain reductase 2 (StSSR2) (Sawai et al., 2014) involved in anti-nutritional sterol glycoalkaloid (SGA) synthesis (Itkin et al., 2011(Itkin et al., , 2013)). Similarly, using CRISPR/Cas9 and TALENs, geminivirus replicon-mediated gene targeting (by HR) was successfully demonstrated in diploid and tetraploid varieties. The endogenous Acetolactate synthase1 (StALS1) gene was modified to incorporate mutations using a donor repair template leading to herbicide tolerance and mutations were shown to be heritable (Butler et al., 2015(Butler et al., , 2016)). StALS1 was also targeted by TALENs via protoplast transfection and successful regeneration of StALS1 knock-out lines from transformed protoplasts was demonstrated in tetraploid potato (Nicolia et al., 2015). Initial studies in potato mainly constituted proof-of-concept demonstrations of the genome-editing technology.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b73",
+          "text": "(Sawai et al., 2014)",
+          "offset_start": 167,
+          "offset_end": 187
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(Itkin et al., 2011",
+          "offset_start": 254,
+          "offset_end": 273
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "(Itkin et al., , 2013))",
+          "offset_start": 273,
+          "offset_end": 296
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(Butler et al., 2015",
+          "offset_start": 651,
+          "offset_end": 671
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "(Butler et al., , 2016))",
+          "offset_start": 671,
+          "offset_end": 695
+        },
+        {
+          "type": "bibr",
+          "target": "#b63",
+          "text": "(Nicolia et al., 2015)",
+          "offset_start": 881,
+          "offset_end": 903
+        }
+      ],
+      "head_section": "GENOME-EDITING CHALLENGES IN CLONALLY PROPAGATED POLYPLOID CROPS -CASE STUDIES IN POTATO"
+    },
+    {
+      "id": "p_8c8a9b11",
+      "text": "However, improvement in tuber cold storage quality of a commercial tetraploid cultivar, Ranger Russet, was achieved by targeting Vacuolar invertase (StVlnv) using TALENs via protoplast transformation and regeneration (Clasen et al., 2016).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(Clasen et al., 2016)",
+          "offset_start": 217,
+          "offset_end": 238
+        }
+      ],
+      "head_section": "GENOME-EDITING CHALLENGES IN CLONALLY PROPAGATED POLYPLOID CROPS -CASE STUDIES IN POTATO"
+    },
+    {
+      "id": "p_91101cca",
+      "text": "Vlnv enzyme breaks down sucrose to the reducing sugars glucose and fructose in cold-stored potato tubers which form dark-pigmented bitter tasting products when processed at high temperatures (Sowokinos, 2001;Kumar et al., 2004;Matsuura-Endo et al., 2006). In addition, the reducing sugars react with free amino acids via the nonenzymatic Maillard reaction to form acrylamide, a carcinogen (Tareke et al., 2002). Tubers from StVlnv knock-out lines had undetectable levels of reducing sugars, low acrylamide, and made light colored chips along with no foreign DNA in their genome (Clasen et al., 2016). Recently, a waxy potato with altered tuber starch quality was developed by knocking out all four alleles of Granule-bound starch synthase (GBSS) in a tetraploid potato cultivar via CRISPR/Cas9. By transient expression of reagents as plasmid DNA or via RNPs in potato protoplasts, mutagenized lines in all four alleles were regenerated with tubers that had the desired high amylopectin starch (Andersson et al., 2017(Andersson et al., , 2018)).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b78",
+          "text": "(Sowokinos, 2001;",
+          "offset_start": 191,
+          "offset_end": 208
+        },
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "Kumar et al., 2004;",
+          "offset_start": 208,
+          "offset_end": 227
+        },
+        {
+          "type": "bibr",
+          "target": "#b53",
+          "text": "Matsuura-Endo et al., 2006)",
+          "offset_start": 227,
+          "offset_end": 254
+        },
+        {
+          "type": "bibr",
+          "target": "#b84",
+          "text": "(Tareke et al., 2002)",
+          "offset_start": 389,
+          "offset_end": 410
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(Clasen et al., 2016)",
+          "offset_start": 578,
+          "offset_end": 599
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(Andersson et al., 2017",
+          "offset_start": 993,
+          "offset_end": 1016
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(Andersson et al., , 2018))",
+          "offset_start": 1016,
+          "offset_end": 1043
+        }
+      ],
+      "head_section": "GENOME-EDITING CHALLENGES IN CLONALLY PROPAGATED POLYPLOID CROPS -CASE STUDIES IN POTATO"
+    },
+    {
+      "id": "p_9a99238e",
+      "text": "Furthermore, studies related to technological advances in genome-editing in potato have been reported such as utilizing a native StU6 promoter to drive sgRNA expression, targeted insertion of transgenes, a Gateway system for rapid assembly of TALENs, and delivery of TALENs via agroinfiltration for rapid mutagenesis detection (Wang et al., 2015;Forsyth et al., 2016;Kusano et al., 2016;Ma et al., 2017).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b91",
+          "text": "(Wang et al., 2015;",
+          "offset_start": 327,
+          "offset_end": 346
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "Forsyth et al., 2016;",
+          "offset_start": 346,
+          "offset_end": 367
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "Kusano et al., 2016;",
+          "offset_start": 367,
+          "offset_end": 387
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "Ma et al., 2017)",
+          "offset_start": 387,
+          "offset_end": 403
+        }
+      ],
+      "head_section": "GENOME-EDITING CHALLENGES IN CLONALLY PROPAGATED POLYPLOID CROPS -CASE STUDIES IN POTATO"
+    },
+    {
+      "id": "p_730bc7c7",
+      "text": "Genome-editing has tremendous potential for crop improvement, and although implemented in many crops, it has yet to be fully realized in clonally propagated polyploids like potato. Only certain cultivars of potato are amenable to transformation and others need to be tested for transformation and regeneration in tissue culture. Protoplast transformation and regeneration of plants from leaf protoplasts also can lead to somaclonal variation, which may have negative impact(s) on plant development.",
+      "coords": [],
+      "refs": [],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_71cb7a1b",
+      "text": "In potato, Late blight, caused by fungus Phytophthora infestans, is the most critical problem and threat to global potato production (Fry, 2008;Fisher et al., 2012). Two approaches currently used to combat this disease are fungicide spraying and breeding for disease resistance. Canonical disease resistance genes, R-genes, belong to nucleotide-binding, leucine-rich repeat (NLR) class of intracellular immune receptor proteins that recognize pathogen effectors to initiate defense responses in the plant (El Kasmi and Nishimura, 2016;Jones et al., 2016). Due to continued high rates of evolution of effector proteins, pathogens overcome recognition, thereby limiting the durability of resistance (Raffaele et al., 2010;Dong et al., 2014). Genomeediting by base editors could potentially be applied to engineer potato for late blight resistance by editing the codons encoding specific amino acids in R-genes essential for effector recognition.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "(Fry, 2008;",
+          "offset_start": 133,
+          "offset_end": 144
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "Fisher et al., 2012)",
+          "offset_start": 144,
+          "offset_end": 164
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(El Kasmi and Nishimura, 2016;",
+          "offset_start": 505,
+          "offset_end": 535
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "Jones et al., 2016)",
+          "offset_start": 535,
+          "offset_end": 554
+        },
+        {
+          "type": "bibr",
+          "target": "#b68",
+          "text": "(Raffaele et al., 2010;",
+          "offset_start": 697,
+          "offset_end": 720
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Dong et al., 2014)",
+          "offset_start": 720,
+          "offset_end": 738
+        }
+      ],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_eaaf6bdd",
+      "text": "Loss of susceptibility is considered as an alternative breeding strategy for durable broad spectrum resistance (Pavan et al., 2009). Silencing of multiple susceptibility genes (S-genes) by RNAi resulted in late blight resistance in potato (Sun et al., 2016). Since RNAi does not always result in a complete knockout, genome-editing could potentially be used to simultaneously knockout genes belonging to the S-locus. Recently, an extracellular surface protein called receptor-like protein ELR (elicitin response) from the wild potato species, S. microdontum, has been reported to recognize an elicitin that is highly conserved in Phytophthora species offering a broad spectrum durable resistance to this pathogen (Du et al., 2015). Introducing both extracellular and intracellular receptors in potato cultivars by genome-editing can aid in attaining durable broad-spectrum resistance for late blight.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b66",
+          "text": "(Pavan et al., 2009)",
+          "offset_start": 111,
+          "offset_end": 131
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "(Sun et al., 2016)",
+          "offset_start": 239,
+          "offset_end": 257
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "(Du et al., 2015)",
+          "offset_start": 713,
+          "offset_end": 730
+        }
+      ],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_dac61395",
+      "text": "Tuber quality traits, such as reduced SGAs or potatoes with reduced bruising, are some of the traits that could be improved using genome-editing. Previously, RNAi silencing of Polyphenol oxidase (PPO) was shown to reduce the browning in tubers due to mechanical damage (Bachem et al., 1994;Coetzer et al., 2001;Arican and Gozukirmizi, 2003). Recently, anti-browning genetically modified apples have been successfully introduced into market developed by RNAi silencing of PPO (Waltz, 2015). Anti-browning mushrooms, developed by targeting PPO using CRISPR/Cas9, are not regulated by the USDA, suggesting that traits created by knocking out genes may have an accelerated path to market (Waltz, 2016(Waltz, , 2018)).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(Bachem et al., 1994;",
+          "offset_start": 269,
+          "offset_end": 290
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "Coetzer et al., 2001;",
+          "offset_start": 290,
+          "offset_end": 311
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "Arican and Gozukirmizi, 2003)",
+          "offset_start": 311,
+          "offset_end": 340
+        },
+        {
+          "type": "bibr",
+          "target": "#b88",
+          "text": "(Waltz, 2015)",
+          "offset_start": 475,
+          "offset_end": 488
+        },
+        {
+          "type": "bibr",
+          "target": "#b89",
+          "text": "(Waltz, 2016",
+          "offset_start": 684,
+          "offset_end": 696
+        },
+        {
+          "type": "bibr",
+          "target": "#b90",
+          "text": "(Waltz, , 2018))",
+          "offset_start": 696,
+          "offset_end": 712
+        }
+      ],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_53ef1b5d",
+      "text": "Reduction of SGA levels in the tuber is another important breeding objective in potato previously achieved by targeting different genes in SGA biosynthetic pathway (Sawai et al., 2014;Cárdenas et al., 2016;Umemoto et al., 2016;McCue et al., 2018). As per industry standards, total glycoalkaloid content must be less than 20 mg/100 g tuber fresh weight to be released for commercial tuber production. However, SGAs also have positive impact as defensive allelochemicals deterring insect herbivores (Sinden et al., 1980;Sanford et al., 1990Sanford et al., , 1997)). Therefore, reduction of SGAs in aboveground tissues may deteriorate pathogen resistance (Ginzberg et al., 2009). Studies have shown differential levels of SGA accumulation among plant organs and developmental stages (Valkonen et al., 1996;Eltayeb et al., 1997;Friedman and McDonald, 1997). Although α-chaconine and α-solanine, which constitute >90% of SGAs, are the predominant SGAs found in cultivated potato (Moehs et al., 1997;McCue et al., 2005McCue et al., , 2006McCue et al., , 2007)), other novel SGAs are found in various Solanum species (Shakya and Navarre, 2008;Itkin et al., 2013;Cárdenas et al., 2016). For example, in S. chacoense, leptines and leptinines accumulate only in aerial plant organs and are correlated with plant resistance to Colarado potato beetle (Sinden et al., 1980(Sinden et al., , 1986;;Sanford et al., 1990;Mweetwa et al., 2012). Such qualitative differences in SGAs in terms of organ specificity and composition provide opportunities to select specific targets for potato improvement via genome engineering. For example, silencing exclusively tuber expressed members of the SGA biosynthetic pathway or editing specific gene targets expressed in aerial organs can be achieved. The ultimate goal would be to develop new potato cultivars with low SGA levels in tubers while still maintaining high levels in above ground tissues for crop protection.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b73",
+          "text": "(Sawai et al., 2014;",
+          "offset_start": 164,
+          "offset_end": 184
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "Cárdenas et al., 2016;",
+          "offset_start": 184,
+          "offset_end": 206
+        },
+        {
+          "type": "bibr",
+          "target": "#b85",
+          "text": "Umemoto et al., 2016;",
+          "offset_start": 206,
+          "offset_end": 227
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "McCue et al., 2018)",
+          "offset_start": 227,
+          "offset_end": 246
+        },
+        {
+          "type": "bibr",
+          "target": "#b77",
+          "text": "(Sinden et al., 1980;",
+          "offset_start": 497,
+          "offset_end": 518
+        },
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "Sanford et al., 1990",
+          "offset_start": 518,
+          "offset_end": 538
+        },
+        {
+          "type": "bibr",
+          "target": "#b72",
+          "text": "Sanford et al., , 1997))",
+          "offset_start": 538,
+          "offset_end": 562
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "(Ginzberg et al., 2009)",
+          "offset_start": 652,
+          "offset_end": 675
+        },
+        {
+          "type": "bibr",
+          "target": "#b86",
+          "text": "(Valkonen et al., 1996;",
+          "offset_start": 780,
+          "offset_end": 803
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "Eltayeb et al., 1997;",
+          "offset_start": 803,
+          "offset_end": 824
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "Friedman and McDonald, 1997)",
+          "offset_start": 824,
+          "offset_end": 852
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "(Moehs et al., 1997;",
+          "offset_start": 974,
+          "offset_end": 994
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "McCue et al., 2005",
+          "offset_start": 994,
+          "offset_end": 1012
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "McCue et al., , 2006",
+          "offset_start": 1012,
+          "offset_end": 1032
+        },
+        {
+          "type": "bibr",
+          "target": "#b54",
+          "text": "McCue et al., , 2007))",
+          "offset_start": 1032,
+          "offset_end": 1054
+        },
+        {
+          "type": "bibr",
+          "target": "#b74",
+          "text": "(Shakya and Navarre, 2008;",
+          "offset_start": 1110,
+          "offset_end": 1136
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "Itkin et al., 2013;",
+          "offset_start": 1136,
+          "offset_end": 1155
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "Cárdenas et al., 2016)",
+          "offset_start": 1155,
+          "offset_end": 1177
+        },
+        {
+          "type": "bibr",
+          "target": "#b77",
+          "text": "(Sinden et al., 1980",
+          "offset_start": 1339,
+          "offset_end": 1359
+        },
+        {
+          "type": "bibr",
+          "target": "#b76",
+          "text": "(Sinden et al., , 1986;;",
+          "offset_start": 1359,
+          "offset_end": 1383
+        },
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "Sanford et al., 1990;",
+          "offset_start": 1383,
+          "offset_end": 1404
+        },
+        {
+          "type": "bibr",
+          "target": "#b60",
+          "text": "Mweetwa et al., 2012)",
+          "offset_start": 1404,
+          "offset_end": 1425
+        }
+      ],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_af37c711",
+      "text": "Breeders are currently working toward re-inventing potato as a diploid crop in order to accelerate progress toward understanding the genetics of complex traits such as yield, quality and drought resistance (Jansky et al., 2016). Genomeediting combined with inbred diploid line development would be a monumental shift in the potential for genetic improvement and opens up possibilities for creating a better potato breeding pipeline. Moving to diploid potatoes enables us to develop hybrids based on selected inbred lines by which we can improve various agronomic traits such as disease resistance and remove compatibility barriers. Genome-editing was successfully applied in diploid potato to overcome gametophytic SI by knocking-out the Stylar ribonuclease gene (S-RNase) (Ye et al., 2018). Selfcompatibility allows fixing of gene edits and segregating out any insertions of foreign DNA from the process of transformation by selection in the progeny. Genome-editing will best be applied to potato improvement using diploid F1 hybrids. There is a need for a set of germplasm that is diploid, inbred and self-compatible forming tubers with commercial shape and appearance and high regeneration capability in plant transformation. Although, some existing diploid lines have some of the characteristics, more work is needed to produce germplasm that meets these requirements.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "(Jansky et al., 2016)",
+          "offset_start": 206,
+          "offset_end": 227
+        },
+        {
+          "type": "bibr",
+          "target": "#b94",
+          "text": "(Ye et al., 2018)",
+          "offset_start": 773,
+          "offset_end": 790
+        }
+      ],
+      "head_section": "FUTURE PROSPECTS TO ENHANCE POTATO BREEDING USING GENOME-EDITING"
+    },
+    {
+      "id": "p_fdf65a81",
+      "text": "Funding for this study was provided by the Biotechnology Risk Assessment Grant Program competitive grant no. 2013-33522-21090 from the USDA National Institute of Food and Agriculture and the Agricultural Research Service.",
+      "coords": [],
+      "refs": [],
+      "head_section": "FUNDING"
+    },
+    {
+      "id": "p_f4c20573",
+      "text": "SN and CB conceived the idea, SN wrote most of the manuscript. DV and SN wrote the regulatory aspects. CB, DD, CS, and DV contributed to part of writing and overall improvement of the manuscript. All authors read and approved the manuscript.",
+      "coords": [],
+      "refs": [],
+      "head_section": "AUTHOR CONTRIBUTIONS"
+    },
+    {
+      "id": "p_9b325d1c",
+      "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conflict of Interest Statement:"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "FIGURE 1 |",
+      "type": "figure",
+      "desc": "FIGURE 1 | Illustration of genome-editing platforms and genetic transformation procedures in potato. (A) Double stranded DNA (dsDNA) break repair in a cell occurs either by non-homologous end joining (NHEJ), where the cleaved DNA molecule is simply rejoined, often with indels in coding regions (green) that result in gene (Continued)",
+      "note": "",
+      "coords": [
+        {
+          "x": 3.0,
+          "y": 104.61,
+          "width": 69.02,
+          "height": 384.0
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "FIGURE 1 | Continued knock-out or by homologous recombination (HR), where a donor repair template (red) can be used for targeted knock-in experiments, where a single or few nucleotides alterations, insertion of an entire transgene or suites of transgenes can be made. CRISPR/Cas9 nuclease engineered to have a Cas9 protein and a guide RNA (gRNA) that is a fusion of CRISPR RNA (crRNA) and trans-activating crRNA (tracrRNA). Cas9 and gRNA complex can recognize and cleave target dsDNA that is complementary to 5 end of target spacer sequence that is next to protospacer adjacent motif (PAM) of 5 -NGG-3 . CRISPR/Cas12a is a single CRISPR RNA guided nuclease lacking tracrRNA. Cas12a has PAM requirement of \"TTTN\" allowing targeting of AT rich regions and expanding the target range of RNA-guided genome-editing nucleases. Cas12a cleaves DNA at sites distal to PAM and introduces a staggered DSB with a 4-5-nt 5 overhang, unlike blunt DSB by Cas9. Transcription activator-like effector nucleases (TALENs) bound to their target site are shown. The TALE array contains repeat variable di-residues that make sequence-specific contact with the target DNA. TALE repeats are fused to FokI, a non-specific nuclease that can cleave the dsDNA upon dimerization. Base editor constitutes fusion of nickase Cas9 (nCas9) with cytidine deaminase enabling the editing of single bases by C→T conversion of single-stranded target. (B) Agrobacterium-mediated plant transformation and regeneration in potato. 3-4-week-old in vitro propagated potato plants in a Magenta box are shown. Ex-plants are prepared from leaf and stem internodes and placed on callus induction media after Agrobacterium inoculation and co-cultivation. Callus growth observed from the ex-plants. After 6-8 weeks, shoots emerge and are grown on shoot induction media. 1-2 cm shoots are excised and transferred to root induction media. The lines that develop roots and have growth on selection media are chosen as candidates for molecular screening to confirm the gene editing events. (C) Delivery of the gene editing reagents as plasmid DNA or as preassembled Cas9 or Cas12a protein-gRNA ribonucleoproteins (RNPs) into protoplasts by polyethylene glycol (PEG) mediated transformation. The timeline from protoplast transformation to regeneration of mutagenized plants in potato is reproduced fromClasen et al. (2016) with the permission of the copyright holder (John Wiley & Sons, Inc.).",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "TABLE 1 |",
+      "type": "table",
+      "desc": "Genome editing case studies in clonally propagated crops.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Potato",
+            "Ploidy",
+            "Genome",
+            "Translormation",
+            "Target gene",
+            "Trait associated",
+            "Purpose of the study",
+            "Reference"
+          ],
+          [
+            "",
+            "",
+            "editing",
+            "method",
+            "",
+            "with the gene",
+            "",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "TALENs",
+            "Agrobacterium",
+            "Sterol side chain",
+            "Steroidal",
+            "Identify key enzyme in",
+            "Sawai et al.,"
+          ],
+          [
+            "Sassy",
+            "",
+            "",
+            "",
+            "reductase 2",
+            "glycoalkaloids",
+            "the biosynthesis of",
+            "2014"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(StSSR2)",
+            "reduction in tuber",
+            "cholesterol and related",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "steroidal glycoalkaloids",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "TALENs",
+            "Protoplasts",
+            "Acetolactate",
+            "Herbicide",
+            "Transient expression of",
+            "Nicolia et al.,"
+          ],
+          [
+            "Desiree",
+            "",
+            "",
+            "",
+            "synthase1 (StALS1)",
+            "resistance",
+            "TALENs in potato",
+            "2015"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "protoplasts for targeted",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "mutagenesis and",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "regeneration",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "TALENs",
+            "Protoplasts",
+            "Vacuolar invertase",
+            "cold induced",
+            "Tuber improvement for",
+            "Clasen et al.,"
+          ],
+          [
+            "Ranger Russet",
+            "",
+            "",
+            "",
+            "(StVlnv)",
+            "sweetening,",
+            "cold storage",
+            "2016"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "acrylamide content",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "in tubers",
+            "",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "TALENs",
+            "Agrobacterium",
+            "StALS1",
+            "Herbicide",
+            "Use of TALENs for",
+            "Forsyth et al.,"
+          ],
+          [
+            "Ranger Russet",
+            "",
+            "",
+            "",
+            "",
+            "resistance",
+            "targeted T-DNA",
+            "2016"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "integration",
+            ""
+          ],
+          [
+            "S.tuberosum cvs.",
+            "4x",
+            "TALENs",
+            "Agroinfiltration",
+            "1,4-alpha-glucan",
+            "Degree of starch",
+            "Rapid testing and",
+            "Ma et al., 2017"
+          ],
+          [
+            "Russet Burbank,",
+            "",
+            "",
+            "",
+            "branching enzyme",
+            "branching, cold",
+            "effective delivery of",
+            ""
+          ],
+          [
+            "Shepody",
+            "",
+            "",
+            "",
+            "gene (SBE1),",
+            "induced",
+            "TALENs",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "StVInv",
+            "sweetening",
+            "",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "CRISPR/Cas9",
+            "Protoplasts",
+            "Granule-bound",
+            "Tuber starch quality Transient expression of",
+            "Andersson"
+          ],
+          [
+            "Kuras",
+            "",
+            "",
+            "",
+            "starch synthase",
+            "",
+            "CRISPR/Cas9 in potato",
+            "et al., 2017"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(StGBSS)",
+            "",
+            "protoplasts for targeted",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "mutagenesis and",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "regeneration. Potato",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "tuber with altered",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "starch content",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "developed",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "CRISPR/Cas9",
+            "Protoplasts",
+            "StGBSS",
+            "Tuber starch quality Use of RNPs for",
+            "Andersson"
+          ],
+          [
+            "Kuras",
+            "",
+            "RNPs",
+            "",
+            "",
+            "",
+            "genome-editing in",
+            "et al., 2018"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "potato protoplasts and",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "regeneration of mutant",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "lines with knock-out of",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "all four alleles",
+            ""
+          ],
+          [
+            "S.tuberosum cv.",
+            "4x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "Transcription factor",
+            "Phosphate",
+            "Understand the",
+            "Zhou et al.,"
+          ],
+          [
+            "Desiree",
+            "",
+            "",
+            "",
+            "gene StMYB44",
+            "transport via roots",
+            "molecular basis of",
+            "2017"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "phosphate stress",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "responses in potato",
+            ""
+          ],
+          [
+            "MSX914-10,",
+            "2x, 4x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "StALS1",
+            "Herbicide",
+            "Targeted mutagenesis",
+            "Butler et al.,"
+          ],
+          [
+            "S. tuberosum",
+            "",
+            "",
+            "GVR",
+            "",
+            "resistance",
+            "in potato and germline",
+            "2015"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "inheritance",
+            ""
+          ],
+          [
+            "MSX914-10,",
+            "2x, 4x",
+            "CRISPR/Cas9,",
+            "Agrobacterium",
+            "StALS1",
+            "Herbicide",
+            "Gene targeting via",
+            "Butler et al.,"
+          ],
+          [
+            "S. tuberosum cv.",
+            "",
+            "TALENs",
+            "GVR",
+            "",
+            "resistance",
+            "homologous",
+            "2016"
+          ],
+          [
+            "Desiree",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "recombination using",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "donor template and",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "geminivirus replicons",
+            ""
+          ],
+          [
+            "S. tuberosum",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "StlAA2",
+            "Petiole hyponasty",
+            "Targeted mutagenesis",
+            "Wang et al.,"
+          ],
+          [
+            "Group Phureja",
+            "",
+            "",
+            "",
+            "",
+            "and shoot",
+            "using native StU6",
+            "2015"
+          ],
+          [
+            "double monoploid",
+            "",
+            "",
+            "",
+            "",
+            "morphogenesis",
+            "promoter driving the",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "sgRNA",
+            ""
+          ],
+          [
+            "S. tuberosum",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "Stylar ribonuclease",
+            "Self Incompatibility",
+            "Knock-out of",
+            "Ye et al., 2018"
+          ],
+          [
+            "Group Phureja",
+            "",
+            "",
+            "",
+            "gene (S-Rnase)",
+            "",
+            "self-incompatibility",
+            ""
+          ],
+          [
+            "S15-65",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "gene S-RNase in",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "diploid potato line",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "resulted in self",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "compatibility",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "(Continued)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 59,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "1",
+      "head": "TABLE 1 |",
+      "type": "table",
+      "desc": "Continued",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Potato",
+            "Ploidy",
+            "Genome",
+            "Translormation",
+            "Target gene",
+            "Trait associated",
+            "Purpose of the study",
+            "Reference"
+          ],
+          [
+            "",
+            "",
+            "editing",
+            "method",
+            "",
+            "with the gene",
+            "",
+            ""
+          ],
+          [
+            "No mention",
+            "N/A",
+            "TALENs",
+            "Agrobacterium",
+            "StGBSS",
+            "Tuber starch quality Development of a",
+            "Kusano et al.,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Gateway system for",
+            "2016"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "rapid assembly of",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "TALENs in a binary",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "vector",
+            ""
+          ],
+          [
+            "Cassava",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Manihot esculenta",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "Phytoene",
+            "Albino devoid of",
+            "Targeted mutagensis in",
+            "Odipio et al.,"
+          ],
+          [
+            "cvs. 60444 and",
+            "",
+            "",
+            "",
+            "desaturase",
+            "green tissue",
+            "Cassava",
+            "2017"
+          ],
+          [
+            "TME204",
+            "",
+            "",
+            "",
+            "(MePDS)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Manihot esculenta",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "novel cap-binding",
+            "Cassava brown",
+            "Delayed viral disease",
+            "Gomez et al.,"
+          ],
+          [
+            "cv. 60444",
+            "",
+            "",
+            "",
+            "proteins",
+            "streak disease",
+            "incidence and reduced",
+            "2018"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(nCBP-1.nCBP-2)",
+            "(CBSD)",
+            "severity of storage root",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "necrosis",
+            ""
+          ],
+          [
+            "Apple",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Malus domestica",
+            "2x",
+            "CRISPR/Cas9",
+            "Protoplasts",
+            "DspE-interacting",
+            "Fire blight",
+            "Use of RNPs for",
+            "Malnoy et al.,"
+          ],
+          [
+            "cv. Golden",
+            "",
+            "RNPs",
+            "",
+            "proteins of",
+            "resistance",
+            "genome-editing in",
+            "2016"
+          ],
+          [
+            "delicious",
+            "",
+            "",
+            "",
+            "Malus(DIPM 1-4)",
+            "",
+            "apple protoplasts",
+            ""
+          ],
+          [
+            "Malus domestica",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "MdPDS",
+            "Albino devoid of",
+            "Targeted mutagensis in",
+            "Nishitani et al.,"
+          ],
+          [
+            "cv. JM2",
+            "",
+            "",
+            "",
+            "",
+            "green tissue",
+            "apple",
+            "2016"
+          ],
+          [
+            "Grape",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Vitis vinifera cv.",
+            "2x",
+            "CRISPR/Cas9",
+            "Protoplasts",
+            "Mildew Locus 0",
+            "Powdery mildew",
+            "Use of RNPs for",
+            "Malnoy et al.,"
+          ],
+          [
+            "Chardonnay",
+            "",
+            "RNPs",
+            "",
+            "(VvMLO-7)",
+            "resistance",
+            "genome-editing in",
+            "2016"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "grape protoplasts",
+            ""
+          ],
+          [
+            "Vitis vinifera cv.",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "L-idonate",
+            "Biosynthesis of",
+            "Use of grape",
+            "Ren et al., 2016"
+          ],
+          [
+            "Chardonnay",
+            "",
+            "",
+            "",
+            "dehydrogenase",
+            "tartaric acid",
+            "suspension cells for",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "gene (IdnDH)",
+            "",
+            "genome-editing",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "resulting in reduced",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "tartaric acid production",
+            ""
+          ],
+          [
+            "Vitis vinifera cv.",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "VvWRKY52",
+            "Botrytis cinerea",
+            "Use of grape",
+            "Wang et al.,"
+          ],
+          [
+            "Thompson",
+            "",
+            "",
+            "",
+            "",
+            "resistance",
+            "suspension cells for",
+            "2018"
+          ],
+          [
+            "Seedless",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "genome-editing",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "resulting in Botrytis",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "resistance",
+            ""
+          ],
+          [
+            "Vitis vinifera cv. Neo",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "VvPDS",
+            "Albino devoid of",
+            "Genome-editing using",
+            "Nakajima et al.,"
+          ],
+          [
+            "Muscat",
+            "",
+            "",
+            "",
+            "",
+            "green tissue",
+            "grape embryonic callus",
+            "2017"
+          ],
+          [
+            "Banana",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Musa spp cv.",
+            "3x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "MaPDS",
+            "Albino devoid of",
+            "Genome-editing using",
+            "Kaur et al.,"
+          ],
+          [
+            "Williams (AAA",
+            "",
+            "",
+            "",
+            "",
+            "green tissue",
+            "banana embryonic",
+            "2018; Naim"
+          ],
+          [
+            "Cavendish),",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "callus achieving",
+            "et al., 2018"
+          ],
+          [
+            "Rasthali (AAB Silk)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "tri-allelic mutations",
+            ""
+          ],
+          [
+            "(AAB Silk)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Sweet orange",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Citrus sinensis",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "Lateral organ",
+            "Citru canker",
+            "Demonstrated that",
+            "Peng et al., 2017;"
+          ],
+          [
+            "Osbeck Citrus",
+            "",
+            "",
+            "",
+            "boundaries 1",
+            "(Xanthomonas citri)",
+            "editing promoter or",
+            "Jia et al., 2016,"
+          ],
+          [
+            "paradisi (Duncan",
+            "",
+            "",
+            "",
+            "(CsLOB1)",
+            "resistance",
+            "coding region of",
+            "2017"
+          ],
+          [
+            "grape fruit)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "CsLOB1 resulted in",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "canker-resistant citrus",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "cultivars",
+            ""
+          ],
+          [
+            "Citrus sinensis cv.",
+            "2x",
+            "CRISPR/Cas9",
+            "Agroinfiltration",
+            "CsPDS",
+            "Albino devoid of",
+            "Demonstrated that",
+            "Jia and Nian,"
+          ],
+          [
+            "Valencia Carrizo",
+            "",
+            "",
+            "Agrobacterium",
+            "",
+            "green tissue",
+            "Xanthomonas citri",
+            "2014; Zhou"
+          ],
+          [
+            "Citrange [Poncirus",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "pretreatent before",
+            "et al., 2018"
+          ],
+          [
+            "trifoliata L. Raf.x",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Agroinfiltration targeting",
+            ""
+          ],
+          [
+            "Citrus sinensis L",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "PDS resulted in albino",
+            ""
+          ],
+          [
+            "Osb)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "phenotype and Cas9",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "driven by A.thaliana",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "YAO promoter has",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "enhanced targeteged",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "mutagenesis compared",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "to CaMV35S promoter",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "(Continued)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 62,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_2",
+      "label": "1",
+      "head": "TABLE 1 |",
+      "type": "table",
+      "desc": "Continued",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Potato",
+            "Ploidy",
+            "Genome",
+            "Translormation",
+            "Target gene",
+            "Trait associated",
+            "Purpose of the study",
+            "Reference"
+          ],
+          [
+            "",
+            "",
+            "editing",
+            "method",
+            "",
+            "with the gene",
+            "",
+            ""
+          ],
+          [
+            "Sugarcane",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Saccharum spp cv.",
+            "10-13x",
+            "TALENs",
+            "Agrobacterium",
+            "caffeic acid O-",
+            "Reduction in lignin",
+            "Produce lignocellulosic",
+            "Jung and"
+          ],
+          [
+            "CP88-1762",
+            "",
+            "",
+            "Biolistics",
+            "methyltransferase",
+            "content",
+            "ethanol from sugacane",
+            "Altpeter, 2016"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(SoCOMT)",
+            "",
+            "by altering the cell wall",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "properties",
+            ""
+          ],
+          [
+            "Strawberry",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Fragaria vesca",
+            "2x",
+            "CRISPR/Cas9",
+            "Agrobacterium",
+            "Tryptophan",
+            "Auxin biosynthesis",
+            "Targeted mutagenesis",
+            "Zhou et al.,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "aminotransferase 1",
+            "and response",
+            "and germ-line",
+            "2018"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(TAA1), Auxin",
+            "",
+            "inheritance in",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "response factor",
+            "",
+            "strawberry as a proof of",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "(FveARFB)",
+            "",
+            "concept",
+            ""
+          ],
+          [
+            "*  RNP =",
+            "GVR = geminivirus replicon",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Ribonucleo protein",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "research labs and will also have global ramifications in terms of",
+            "",
+            "",
+            ""
+          ],
+          [
+            "trade of gene edited commodities.",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 17,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Efficient targeted multiallelic mutagenesis in tetraploid potato (Solanum tuberosum) by transient CRISPR-Cas9 expression in protoplasts",
+      "authors": [
+        "M Andersson",
+        "H Turesson",
+        "A Nicolia",
+        "A Fält",
+        "M Samuelsson",
+        "P Hofvander"
+      ],
+      "journal": "Plant Cell Rep",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "36",
+      "page_start": "117",
+      "page_end": "128",
+      "doi": "10.1007/s00299-016-2062-3"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Genome editing in potato via CRISPR-Cas9 ribonucleoprotein delivery",
+      "authors": [
+        "M Andersson",
+        "H Turesson",
+        "N Olsson",
+        "A Fält",
+        "P Olsson",
+        "M Gonzalez"
+      ],
+      "publication_date": "2018",
+      "year": 2018,
+      "doi": "10.1111/ppl.12731",
+      "notes": "Epub ahead of print"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Reduced polyphenol oxidase activity in transgenic potato plants associated with reduced wound-inducible browning phenotypes",
+      "authors": [
+        "E Arican",
+        "N Gozukirmizi"
+      ],
+      "journal": "Biotechnol. Biotechnol. Equip",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "2818",
+      "page_start": "15",
+      "page_end": "21",
+      "doi": "10.1080/13102818.2003.10817052"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Antisense expression of polyphenol oxidase genes inhibits enzymatic browning in potato tubers",
+      "authors": [
+        "C Bachem",
+        "G Speckmann",
+        "Van Der Linde",
+        "C Piet",
+        "F Verheggen",
+        "M Hunt",
+        "J Steffens"
+      ],
+      "journal": "Nat. Biotechnol",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "12",
+      "page_start": "1101",
+      "page_end": "1105",
+      "doi": "10.1038/nbt1194-1101"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Genome engineering and agriculture: opportunities and challenges",
+      "authors": [
+        "N Baltes",
+        "J Gil-Humanes",
+        "D Voytas"
+      ],
+      "editors": [
+        "D Weeks",
+        "B Yang"
+      ],
+      "publisher": "Academic Press",
+      "publication_date": "2017",
+      "year": 2017,
+      "page_start": "1",
+      "page_end": "26",
+      "doi": "10.1016/bs.pmbts.2017.03.011"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "TAL effectors: customizable proteins for DNA targeting",
+      "authors": [
+        "A Bogdanove",
+        "D Voytas"
+      ],
+      "journal": "Science",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "333",
+      "page_start": "1843",
+      "page_end": "1846",
+      "doi": "10.1126/science.1204094"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Generation and inheritance of targeted mutations in potato (Solanum tuberosum L.) using the CRISPR/Cas system",
+      "authors": [
+        "N Butler",
+        "P Atkins",
+        "D Voytas",
+        "D Douches"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "10",
+      "doi": "10.1371/journal.pone.0144591"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Geminivirus-mediated genome editing in potato (Solanum tuberosum L.) using sequence-specific nucleases",
+      "authors": [
+        "N Butler",
+        "N Baltes",
+        "D Voytas",
+        "D Douches"
+      ],
+      "journal": "Front. Plant Sci",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "pages": "1045",
+      "doi": "10.3389/fpls.2016.01045"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "GAME9 regulates the biosynthesis of steroidal alkaloids and upstream isoprenoids in the plant mevalonate pathway",
+      "authors": [
+        "P Cárdenas",
+        "P Sonawane",
+        "J Pollier",
+        "R Vanden Bossche",
+        "V Dewangan",
+        "E Weithorn"
+      ],
+      "journal": "Nat. Commun",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "pages": "10654",
+      "doi": "10.1038/ncomms10654"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "CRISPR/Cas9mediated base-editing system efficiently generates gain-of-function mutations in Arabidopsis",
+      "authors": [
+        "Y Chen",
+        "Z Wang",
+        "H Ni",
+        "Y Xu",
+        "Q Chen",
+        "L Jiang"
+      ],
+      "journal": "Sci. China Life Sci",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "60",
+      "page_start": "520",
+      "page_end": "523",
+      "doi": "10.1007/s11427-017-9021-5"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Reduced polyphenol oxidase gene expression and enzymatic browning in potato (Solanum tuberosum L.) with artificial microRNAs",
+      "authors": [
+        "M Chi",
+        "B Bhagwat",
+        "W Lane",
+        "G Tang",
+        "Y Su",
+        "R Sun"
+      ],
+      "journal": "BMC Plant Biol",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "14",
+      "pages": "62",
+      "doi": "10.1186/1471-2229-14-62"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Improving cold storage and processing traits in potato through targeted gene knockout",
+      "authors": [
+        "B Clasen",
+        "T Stoddard",
+        "S Luo",
+        "Z Demorest",
+        "J Li",
+        "F Cedrone"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "14",
+      "page_start": "169",
+      "page_end": "176",
+      "doi": "10.1111/pbi.12370"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Control of enzymatic browning in potato (solanum tuberosum L.) by sense and antisense RNA from tomato polyphenol oxidase",
+      "authors": [
+        "C Coetzer",
+        "D Corsini",
+        "S Love",
+        "J Pavek",
+        "N Turner"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "49",
+      "page_start": "652",
+      "page_end": "657",
+      "doi": "10.1021/jf001217f"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Potatoes for sustainable global food security",
+      "authors": [
+        "A Devaux",
+        "P Kromann",
+        "O Ortiz"
+      ],
+      "journal": "Potato Res",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "57",
+      "page_start": "185",
+      "page_end": "199",
+      "doi": "10.1007/s11540-014-9265-1"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Metabolic engineering of potato tuber carotenoids through tuberspecific silencing of lycopene epsilon cyclase",
+      "authors": [
+        "G Diretto",
+        "R Tavazza",
+        "R Welsch",
+        "D Pizzichini",
+        "F Mourgues",
+        "V Papacchioli"
+      ],
+      "journal": "BMC Plant Biol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "6",
+      "pages": "13",
+      "doi": "10.1186/1471-2229-6-13"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Silencing of beta-carotene hydroxylase increases total carotenoid and beta-carotene levels in potato tubers",
+      "authors": [
+        "G Diretto",
+        "R Welsch",
+        "R Tavazza",
+        "F Mourgues",
+        "D Pizzichini",
+        "P Beyer"
+      ],
+      "journal": "BMC Plant Biol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "7",
+      "pages": "11",
+      "doi": "10.1186/1471-2229-7-11"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "A robotic platform for high-throughput protoplast isolation and transformation",
+      "authors": [
+        "E Dlugosz",
+        "S Lenaghan",
+        "C Stewart"
+      ],
+      "journal": "J. Vis. Exp",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "115",
+      "pages": "54300",
+      "doi": "10.3791/54300"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Effector specialization in a lineage of the Irish potato famine pathogen",
+      "authors": [
+        "S Dong",
+        "R Stam",
+        "L Cano",
+        "J Song",
+        "J Sklenar",
+        "K Yoshida"
+      ],
+      "journal": "Science",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "343",
+      "page_start": "552",
+      "page_end": "555",
+      "doi": "10.1126/science.1246300"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Elicitin recognition confers enhanced resistance to Phytophthora infestans in potato",
+      "authors": [
+        "J Du",
+        "E Verzaux",
+        "A Chaparro-Garcia",
+        "G Bijsterbosch",
+        "L Keizer",
+        "J Zhou"
+      ],
+      "journal": "Nat. Plants",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "1",
+      "pages": "15034",
+      "doi": "10.1038/NPLANTS.2015.34"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Structural insights into plant NLR immune receptor function",
+      "authors": [
+        "F El Kasmi",
+        "M Nishimura"
+      ],
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "113",
+      "page_start": "12619",
+      "page_end": "12621",
+      "doi": "10.1073/pnas.1615933113"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Changes in the steroidal alkaloid solasodine during development of Solanum nigrum and Solanum incanum",
+      "authors": [
+        "E Eltayeb",
+        "A Al-Ansari",
+        "J Roddick"
+      ],
+      "journal": "Phytochemistry",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "46",
+      "page_start": "489",
+      "page_end": "494",
+      "doi": "10.1016/S0031-9422(97)00323-3"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Emerging fungal threats to animal, plant and ecosystem health",
+      "authors": [
+        "M Fisher",
+        "D Henk",
+        "C Briggs",
+        "J Brownstein",
+        "L Madoff",
+        "S Mccraw"
+      ],
+      "journal": "Nature",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "484",
+      "page_start": "186",
+      "page_end": "194",
+      "doi": "10.1038/nature10947"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Transcription activator-like effector nucleases (TALEN)-mediated targeted DNA insertion in potato plants",
+      "authors": [
+        "A Forsyth",
+        "T Weeks",
+        "C Richael",
+        "H Duan"
+      ],
+      "journal": "Front. Plant Sci",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "pages": "1572",
+      "doi": "10.3389/fpls.2016.01572"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Potato glycoalkaloids: chemistry, analysis, safety, and plant physiology",
+      "authors": [
+        "M Friedman",
+        "G Mcdonald"
+      ],
+      "journal": "CRC. Crit. Rev. Plant Sci",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "16",
+      "page_start": "55",
+      "page_end": "132",
+      "doi": "10.1080/07352689709701946"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Phytophthora infestans: the plant (and R gene) destroyer",
+      "authors": "W Fry",
+      "journal": "Mol. Plant Pathol",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "9",
+      "page_start": "385",
+      "page_end": "402",
+      "doi": "10.1111/j.1364-3703.2007.00465.x"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Programmable base editing of A * T to G * C in genomic DNA without DNA cleavage",
+      "authors": [
+        "N Gaudelli",
+        "A Komor",
+        "H Rees",
+        "M Packer",
+        "A Badran",
+        "D Bryson"
+      ],
+      "journal": "Nature",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "551",
+      "page_start": "464",
+      "page_end": "471",
+      "doi": "10.1038/nature24644"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Opportunities and challenges to implementing genomic selection in clonally propagated crops",
+      "authors": [
+        "D Gemenet",
+        "A Khan"
+      ],
+      "editors": [
+        "R Varshney",
+        "M Roorkiwal",
+        "M Sorrells"
+      ],
+      "publisher": "Springer International Publishing",
+      "publication_date": "2017",
+      "year": 2017,
+      "page_start": "185",
+      "page_end": "198",
+      "doi": "10.1007/978-3-319-63170-7-8"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Potato steroidal glycoalkaloids: biosynthesis and genetic manipulation",
+      "authors": [
+        "I Ginzberg",
+        "J Tokuhisa",
+        "R Veilleux"
+      ],
+      "journal": "Potato Res",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "52",
+      "page_start": "1",
+      "page_end": "15",
+      "doi": "10.1007/s11540-008-9103-4"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Simultaneous CRISPR/Cas9-mediated editing of cassava eIF4E isoforms nCBP-1 and nCBP-2 reduces cassava brown streak disease symptom severity and incidence",
+      "authors": [
+        "M Gomez",
+        "Z Lin",
+        "T Moll",
+        "R Chauhan",
+        "L Hayden",
+        "K Renninger"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2018",
+      "year": 2018,
+      "doi": "10.1111/pbi.12987",
+      "notes": "Epub ahead of print"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Improved soybean oil quality by targeted mutagenesis of the fatty acid desaturase 2 gene family",
+      "authors": [
+        "W Haun",
+        "A Coffman",
+        "B Clasen",
+        "Z Demorest",
+        "A Lowy",
+        "E Ray"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "12",
+      "page_start": "934",
+      "page_end": "940",
+      "doi": "10.1111/pbi.12201"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Polyploid species rely on vegetative reproduction more than diploids: a re-examination of the old hypothesis",
+      "authors": [
+        "T Herben",
+        "J Suda",
+        "J Klimešová"
+      ],
+      "journal": "Ann. Bot",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "120",
+      "page_start": "341",
+      "page_end": "349",
+      "doi": "10.1093/aob/mcx009"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Biosynthesis of antinutritional alkaloids in solanaceous crops is mediated by clustered genes",
+      "authors": [
+        "M Itkin",
+        "U Heinig",
+        "O Tzfadia",
+        "A Bhide",
+        "B Shinde",
+        "P Cardenas"
+      ],
+      "journal": "Science",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "341",
+      "page_start": "175",
+      "page_end": "179",
+      "doi": "10.1126/science.1240230"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "GLYCOALKALOID METABOLISM1 is required for steroidal alkaloid glycosylation and prevention of phytotoxicity in tomato",
+      "authors": [
+        "M Itkin",
+        "I Rogachev",
+        "N Alkan",
+        "T Rosenberg",
+        "S Malitsky",
+        "L Masini"
+      ],
+      "journal": "Plant Cell",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "23",
+      "page_start": "4507",
+      "page_end": "4525",
+      "doi": "10.1105/tpc.111.088732"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Reinventing potato as a diploid inbred line-based crop",
+      "authors": [
+        "S Jansky",
+        "A Charkowski",
+        "D Douches",
+        "G Gusmini",
+        "C Richael",
+        "P Bethke"
+      ],
+      "journal": "Crop Sci",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "56",
+      "page_start": "1412",
+      "page_end": "1422",
+      "doi": "10.2135/cropsci2015.12.0740"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Targeted genome editing of sweet orange using Cas9/sgRNA",
+      "authors": [
+        "H Jia",
+        "W Nian"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "9",
+      "pages": "93806",
+      "doi": "10.1371/journal.pone.0093806"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Modification of the PthA4 effector binding elements in Type I CsLOB1 promoter using Cas9/sgRNA to produce transgenic Duncan grapefruit alleviating Xcc pthA4:DCsLOB1.3 infection",
+      "authors": [
+        "H Jia",
+        "V Orbović",
+        "J Jones",
+        "N Wang"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "14",
+      "page_start": "1291",
+      "page_end": "1301",
+      "doi": "10.1111/pbi.12495"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Genome editing of the disease susceptibility gene CsLOB1 in citrus confers resistance to citrus canker",
+      "authors": [
+        "H Jia",
+        "Y Zhang",
+        "V Orbović",
+        "J Xu",
+        "F White",
+        "J Jones"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "15",
+      "page_start": "817",
+      "page_end": "823",
+      "doi": "10.1111/pbi.12677"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Protoplasts: a useful research system for plant cell biology, especially dedifferentiation",
+      "authors": [
+        "F Jiang",
+        "J Zhu",
+        "H Liu"
+      ],
+      "journal": "Protoplasma",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "250",
+      "page_start": "1231",
+      "page_end": "1238",
+      "doi": "10.1007/s00709-013-0513-z"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Demonstration of CRISPR/Cas9/sgRNA-mediated targeted gene modification in Arabidopsis, tobacco, sorghum and rice",
+      "authors": [
+        "W Jiang",
+        "H Zhou",
+        "H Bi",
+        "M Fromm",
+        "B Yang",
+        "D Weeks"
+      ],
+      "journal": "Nucleic Acids Res",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "41",
+      "page_start": "1",
+      "page_end": "12",
+      "doi": "10.1093/nar/gkt780"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity",
+      "authors": [
+        "M Jinek",
+        "K Chylinski",
+        "I Fonfara",
+        "M Hauer",
+        "J Doudna",
+        "E Charpentier"
+      ],
+      "journal": "Science",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "337",
+      "page_start": "816",
+      "page_end": "821",
+      "doi": "10.1126/science.1225829"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Intracellular innate immune surveillance devices in plants and animals",
+      "authors": [
+        "J Jones",
+        "R Vance",
+        "J Dangl"
+      ],
+      "journal": "Science",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "354",
+      "pages": "6395",
+      "doi": "10.1126/science.aaf6395"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "TALEN mediated targeted mutagenesis of the caffeic acid O-methyltransferase in highly polyploid sugarcane improves cell wall composition for production of bioethanol",
+      "authors": [
+        "J Jung",
+        "F Altpeter"
+      ],
+      "journal": "Plant Mol. Biol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "92",
+      "page_start": "131",
+      "page_end": "142",
+      "doi": "10.1007/s11103-016-0499-y"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Precision genome engineering through adenine base editing in plants",
+      "authors": [
+        "B.-C Kang",
+        "J.-Y Yun",
+        "S.-T Kim",
+        "Y Shin",
+        "J Ryu",
+        "M Choi"
+      ],
+      "journal": "Nat. Plants",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "4",
+      "page_start": "427",
+      "page_end": "431",
+      "doi": "10.1038/s41477-018-0178-x"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "CRISPR/Cas9-mediated efficient editing in phytoene desaturase (PDS) demonstrates precise manipulation in banana cv. Rasthali genome",
+      "authors": [
+        "N Kaur",
+        "A Alok",
+        "Shivani",
+        "N Kaur",
+        "P Pandey",
+        "P Awasthi"
+      ],
+      "journal": "Funct. Integr. Genomics",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "18",
+      "page_start": "89",
+      "page_end": "99",
+      "doi": "10.1007/s10142-017-0577-5"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "CRISPR/Cpf1-mediated DNA-free plant genome editing",
+      "authors": [
+        "H Kim",
+        "S Kim",
+        "J Ryu",
+        "B Kang",
+        "J Kim",
+        "S Kim"
+      ],
+      "journal": "Nat. Commun",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "8",
+      "pages": "14406",
+      "doi": "10.1038/ncomms14406"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Programmable editing of a target base in genomic DNA without doublestranded DNA cleavage",
+      "authors": [
+        "A Komor",
+        "Y Kim",
+        "M Packer",
+        "J Zuris",
+        "D Liu"
+      ],
+      "journal": "Nature",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "533",
+      "page_start": "420",
+      "page_end": "424",
+      "doi": "10.1038/nature17946"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "An overview of the factors affecting sugar content of potatoes",
+      "authors": [
+        "D Kumar",
+        "B Singh",
+        "P Kumar"
+      ],
+      "journal": "Ann. Appl. Biol",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "145",
+      "page_start": "247",
+      "page_end": "256",
+      "doi": "10.1111/j.1744-7348.2004.tb00380.x"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "A simple gateway-assisted construction system of TALEN genes for plant genome editing",
+      "authors": [
+        "H Kusano",
+        "H Onodera",
+        "M Kihira",
+        "H Aoki",
+        "H Matsuzaki",
+        "H Shimada"
+      ],
+      "journal": "Sci. Rep",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "6",
+      "pages": "30234",
+      "doi": "10.1038/srep30234"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Generation of targeted point mutations in rice by a modified CRISPR/Cas9 system",
+      "authors": [
+        "J Li",
+        "Y Sun",
+        "J Du",
+        "Y Zhao",
+        "L Xia"
+      ],
+      "journal": "Mol. Plant",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "10",
+      "page_start": "526",
+      "page_end": "529",
+      "doi": "10.1016/j.molp.2016.12.001"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "Efficient DNA-free genome editing of bread wheat using CRISPR/Cas9 ribonucleoprotein complexes",
+      "authors": [
+        "Z Liang",
+        "K Chen",
+        "T Li",
+        "Y Zhang",
+        "Y Wang",
+        "Q Zhao"
+      ],
+      "journal": "Nat. Commun",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "8",
+      "page_start": "1",
+      "page_end": "5",
+      "doi": "10.1038/ncomms14261"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Precise editing of a target base in the rice genome using a modified CRISPR/Cas9 system",
+      "authors": [
+        "Y Lu",
+        "J Zhu"
+      ],
+      "journal": "Mol. Plant",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "10",
+      "page_start": "523",
+      "page_end": "525",
+      "doi": "10.1016/j.molp.2016.11.013"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Genome editing in potato plants by agrobacterium-mediated transient expression of transcription activator-like effector nucleases",
+      "authors": [
+        "J Ma",
+        "H Xiang",
+        "D Donnelly",
+        "F Meng",
+        "H Xu",
+        "D Durnford"
+      ],
+      "journal": "Plant Biotechnol. Rep",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "11",
+      "page_start": "249",
+      "page_end": "258",
+      "doi": "10.1007/s11816-017-0448-5"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "DNA-free genetically edited grapevine and apple protoplast using CRISPR/Cas9 ribonucleoproteins",
+      "authors": [
+        "M Malnoy",
+        "R Viola",
+        "M.-H Jung",
+        "O.-J Koo",
+        "S Kim",
+        "J.-S Kim"
+      ],
+      "journal": "Front. Plant Sci",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "pages": "1904",
+      "doi": "10.3389/fpls.2016.01904"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "title": "Effects of storage temperature on the contents of sugars and free amino acids in tubers from different potato cultivars and acrylamide in chips",
+      "authors": [
+        "C Matsuura-Endo",
+        "A Ohara-Takada",
+        "Y Chuda",
+        "H Ono",
+        "H Yada",
+        "M Yoshida"
+      ],
+      "journal": "Biosci. Biotechnol. Biochem",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "70",
+      "page_start": "1173",
+      "page_end": "1180",
+      "doi": "10.1271/bbb.70.1173"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "title": "Potato glycosterol rhamnosyltransferase, the terminal step in triose side-chain biosynthesis",
+      "authors": [
+        "K Mccue",
+        "P Allen",
+        "L Shepherd",
+        "A Blake",
+        "M Malendia Maccree",
+        "D Rockhold"
+      ],
+      "journal": "Phytochemistry",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "68",
+      "page_start": "327",
+      "page_end": "334",
+      "doi": "10.1016/j.phytochem.2006.10.025"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "The primary in vivo steroidal alkaloid glucosyltransferase from potato",
+      "authors": [
+        "K Mccue",
+        "P Allen",
+        "L Shepherd",
+        "A Blake",
+        "J Whitworth",
+        "M Maccree"
+      ],
+      "journal": "Phytochemistry",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "67",
+      "page_start": "1590",
+      "page_end": "1597",
+      "doi": "10.1016/j.phytochem.2005.09.037"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "Modification of potato steroidal glycoalkaloids with silencing RNA constructs",
+      "authors": [
+        "K Mccue",
+        "A Breksa",
+        "A Vilches",
+        "W Belknap"
+      ],
+      "journal": "Am. J. Potato Res",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "95",
+      "pages": "317",
+      "doi": "10.1007/s12230-018-9658-9"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Metabolic compensation of steroidal glycoalkaloid biosynthesis in transgenic potato tubers: using reverse genetics to confirm the in vivo enzyme function of a steroidal alkaloid galactosyltransferase",
+      "authors": [
+        "K Mccue",
+        "L Shepherd",
+        "P Allen",
+        "M Maccree",
+        "D Rockhold",
+        "D Corsini"
+      ],
+      "journal": "Plant Sci",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "168",
+      "page_start": "267",
+      "page_end": "273",
+      "doi": "10.1016/j.plantsci.2004.08.006"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "The evolutionary ecology of clonally propagated domesticated plants",
+      "authors": [
+        "D Mckey",
+        "M Elias",
+        "M Pujol",
+        "A Duputié"
+      ],
+      "journal": "New Phytol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "186",
+      "page_start": "318",
+      "page_end": "332",
+      "doi": "10.1111/j.1469-8137.2010.03210.x"
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "Cloning and expression of solanidine UDP-glucose glucosyltransferase from potato",
+      "authors": [
+        "C Moehs",
+        "P Allen",
+        "M Friedman",
+        "W Belknap"
+      ],
+      "journal": "Plant J",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "11",
+      "page_start": "227",
+      "page_end": "236",
+      "doi": "10.1046/j.1365-313X.1997.11020227.x"
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "Steroidal glycoalkaloids in Solanum chacoense",
+      "authors": [
+        "A Mweetwa",
+        "D Hunter",
+        "R Poe",
+        "K Harich",
+        "I Ginzberg",
+        "R Veilleux"
+      ],
+      "journal": "Phytochemistry",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "75",
+      "page_start": "32",
+      "page_end": "40",
+      "doi": "10.1016/j.phytochem.2011.12.003"
+    },
+    {
+      "id": "b62",
+      "target": "b61",
+      "title": "Gene editing the phytoene desaturase alleles of Cavendish banana using CRISPR/Cas9",
+      "authors": [
+        "F Naim",
+        "B Dugdale",
+        "J Kleidon",
+        "A Brinin",
+        "K Shand",
+        "P Waterhouse"
+      ],
+      "journal": "Transgenic Res",
+      "publication_date": "2018",
+      "year": 2018,
+      "doi": "10.1007/s11248-018-0083-0",
+      "notes": "Epub ahead of print"
+    },
+    {
+      "id": "b63",
+      "target": "b62",
+      "title": "CRISPR/Cas9-mediated targeted mutagenesis in grape",
+      "authors": [
+        "I Nakajima",
+        "Y Ban",
+        "A Azuma",
+        "N Onoue",
+        "T Moriguchi",
+        "T Yamamoto"
+      ],
+      "journal": "PLoS One",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "12",
+      "pages": "177966",
+      "doi": "10.1371/journal.pone.0177966"
+    },
+    {
+      "id": "b64",
+      "target": "b63",
+      "title": "Targeted gene mutation in tetraploid potato through transient TALEN expression in protoplasts",
+      "authors": [
+        "A Nicolia",
+        "E Proux-Wéra",
+        "I Åhman",
+        "N Onkokesung",
+        "M Andersson",
+        "E Andreasson"
+      ],
+      "journal": "J. Biotechnol",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "204",
+      "page_start": "17",
+      "page_end": "24",
+      "doi": "10.1016/j.jbiotec.2015.03.021"
+    },
+    {
+      "id": "b65",
+      "target": "b64",
+      "title": "Efficient genome editing in apple using a CRISPR/Cas9 system",
+      "authors": [
+        "C Nishitani",
+        "N Hirai",
+        "S Komori",
+        "M Wada",
+        "K Okada",
+        "K Osakabe"
+      ],
+      "journal": "Sci. Rep",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "6",
+      "pages": "31481",
+      "doi": "10.1038/srep31481"
+    },
+    {
+      "id": "b66",
+      "target": "b65",
+      "title": "Efficient CRISPR/Cas9 genome editing of Phytoene desaturase in cassava",
+      "authors": [
+        "J Odipio",
+        "T Alicai",
+        "I Ingelbrecht",
+        "D Nusinow",
+        "R Bart",
+        "N Taylor"
+      ],
+      "journal": "Front. Plant Sci",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "8",
+      "pages": "1780",
+      "doi": "10.3389/fpls.2017.01780"
+    },
+    {
+      "id": "b67",
+      "target": "b66",
+      "title": "Loss of susceptibility as a novel breeding strategy for durable and broad-spectrum resistance",
+      "authors": [
+        "S Pavan",
+        "E Jacobsen",
+        "R Visser",
+        "Y Bai"
+      ],
+      "journal": "Mol. Breed",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "25",
+      "pages": "1",
+      "doi": "10.1007/s11032-009-9323-6"
+    },
+    {
+      "id": "b68",
+      "target": "b67",
+      "title": "Engineering cankerresistant plants through CRISPR/Cas9-targeted editing of the susceptibility gene CsLOB1 promoter in citrus",
+      "authors": [
+        "A Peng",
+        "S Chen",
+        "T Lei",
+        "L Xu",
+        "Y He",
+        "L Wu"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "15",
+      "page_start": "1509",
+      "page_end": "1519",
+      "doi": "10.1111/pbi.12733"
+    },
+    {
+      "id": "b69",
+      "target": "b68",
+      "title": "Genome evolution following host jumps in the Irish potato famine pathogen lineage",
+      "authors": [
+        "S Raffaele",
+        "R Farrer",
+        "L Cano",
+        "D Studholme",
+        "D Maclean",
+        "M Thines"
+      ],
+      "journal": "Science",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "330",
+      "page_start": "1540",
+      "page_end": "1543",
+      "doi": "10.1126/science.1193070"
+    },
+    {
+      "id": "b70",
+      "target": "b69",
+      "title": "CRISPR/Cas9mediated efficient targeted mutagenesis in Chardonnay",
+      "authors": [
+        "C Ren",
+        "X Liu",
+        "Z Zhang",
+        "Y Wang",
+        "W Duan",
+        "S Li"
+      ],
+      "journal": "Vitis vinifera L.). Sci. Rep",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "6",
+      "pages": "32289",
+      "doi": "10.1038/srep32289"
+    },
+    {
+      "id": "b71",
+      "target": "b70",
+      "title": "Improving potato storage and processing characteristics through all-native DNA transformation",
+      "authors": [
+        "C Rommens",
+        "J Ye",
+        "C Richael",
+        "K Swords"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "54",
+      "page_start": "9882",
+      "page_end": "9887",
+      "doi": "10.1021/jf062477l"
+    },
+    {
+      "id": "b72",
+      "target": "b71",
+      "title": "Foliar solanidine glycoside levels in Solanum tuberosum populations selected for potato leafhopper resistance",
+      "authors": [
+        "L Sanford",
+        "K Deahl",
+        "S Sinden",
+        "T Ladd"
+      ],
+      "journal": "Am. Potato J",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "67",
+      "page_start": "461",
+      "page_end": "466",
+      "doi": "10.1007/BF03044513"
+    },
+    {
+      "id": "b73",
+      "target": "b72",
+      "title": "Diploid and tetraploid Solanum chacoense genotypes that synthesize leptine glycoalkaloids and deter feeding by Colorado potato beetle",
+      "authors": [
+        "L Sanford",
+        "R Kobayashi",
+        "K Deahl",
+        "S Sinden"
+      ],
+      "journal": "Am. Potato J",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "74",
+      "page_start": "15",
+      "page_end": "21",
+      "doi": "10.1007/BF02849168"
+    },
+    {
+      "id": "b74",
+      "target": "b73",
+      "title": "Sterol side chain reductase 2 is a key enzyme in the biosynthesis of cholesterol, the common precursor of toxic steroidal glycoalkaloids in potato",
+      "authors": [
+        "S Sawai",
+        "K Ohyama",
+        "S Yasumoto",
+        "H Seki",
+        "T Sakuma",
+        "T Yamamoto"
+      ],
+      "journal": "Plant Cell",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "26",
+      "page_start": "3763",
+      "page_end": "3774",
+      "doi": "10.1105/tpc.114.130096"
+    },
+    {
+      "id": "b75",
+      "target": "b74",
+      "title": "LC-MS analysis of solanidane glycoalkaloid diversity among tubers of four wild potato species and three cultivars (Solanum tuberosum)",
+      "authors": [
+        "R Shakya",
+        "D Navarre"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "56",
+      "page_start": "6949",
+      "page_end": "6958",
+      "doi": "10.1021/jf8006618"
+    },
+    {
+      "id": "b76",
+      "target": "b75",
+      "title": "Targeted base editing in rice and tomato using a CRISPR-Cas9 cytidine deaminase fusion",
+      "authors": [
+        "Z Shimatani",
+        "S Kashojiya",
+        "M Takayama",
+        "R Terada",
+        "T Arazoe",
+        "H Ishii"
+      ],
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "35",
+      "page_start": "441",
+      "page_end": "443",
+      "doi": "10.1038/nbt.3833"
+    },
+    {
+      "id": "b77",
+      "target": "b76",
+      "title": "Segregation of leptine glycoalkaloids in Solanum chacoense Bitter",
+      "authors": [
+        "S Sinden",
+        "L Sanford",
+        "K Deahl"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "1986",
+      "year": 1986,
+      "volume": "34",
+      "page_start": "372",
+      "page_end": "377",
+      "doi": "10.1021/jf00068a056"
+    },
+    {
+      "id": "b78",
+      "target": "b77",
+      "title": "Glycoalkaloids and resistance to the Colorado potato beetle in Solanum chacoense Bitter",
+      "authors": [
+        "S Sinden",
+        "L Sanford",
+        "S Osman"
+      ],
+      "journal": "Am. Potato J",
+      "publication_date": "1980",
+      "year": 1980,
+      "volume": "57",
+      "page_start": "331",
+      "page_end": "343",
+      "doi": "10.1007/BF02854028"
+    },
+    {
+      "id": "b79",
+      "target": "b78",
+      "title": "Biochemical and molecular control of cold-induced sweetening in potatoes",
+      "authors": "J Sowokinos",
+      "journal": "Am. J. Potato Res",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "78",
+      "page_start": "221",
+      "page_end": "236",
+      "doi": "10.1007/BF02883548"
+    },
+    {
+      "id": "b80",
+      "target": "b79",
+      "title": "Variation in the flowering gene SELF PRUNING 5G promotes dayneutrality and early yield in tomato",
+      "authors": [
+        "S Soyk",
+        "N Müller",
+        "S Park",
+        "I Schmalenbach",
+        "K Jiang",
+        "R Hayama"
+      ],
+      "journal": "Nat. Genet",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "49",
+      "page_start": "162",
+      "page_end": "168",
+      "doi": "10.1038/ng.3733"
+    },
+    {
+      "id": "b81",
+      "target": "b80",
+      "title": "Silencing of six susceptibility genes results in potato late blight resistance",
+      "authors": [
+        "K Sun",
+        "A Wolters",
+        "J Vossen",
+        "M Rouwet",
+        "A Loonen",
+        "E Jacobsen"
+      ],
+      "journal": "Transgenic Res",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "25",
+      "page_start": "731",
+      "page_end": "742",
+      "doi": "10.1007/s11248-016-9964-2"
+    },
+    {
+      "id": "b82",
+      "target": "b81",
+      "title": "Targeted mutagenesis in soybean using the CRISPR-Cas9 system. Sci. Rep",
+      "authors": [
+        "X Sun",
+        "Z Hu",
+        "R Chen",
+        "Q Jiang",
+        "G Song",
+        "H Zhang"
+      ],
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "5",
+      "pages": "10342",
+      "doi": "10.1038/srep10342"
+    },
+    {
+      "id": "b83",
+      "target": "b82",
+      "title": "Genome editing in maize directed by CRISPR-Cas9 ribonucleoprotein complexes",
+      "authors": [
+        "S Svitashev",
+        "C Schwartz",
+        "B Lenderts",
+        "J Young",
+        "A Mark Cigan"
+      ],
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "page_start": "1",
+      "page_end": "7",
+      "doi": "10.1038/ncomms13274"
+    },
+    {
+      "id": "b84",
+      "target": "b83",
+      "title": "A CRISPR-Cpf1 system for efficient genome editing and transcriptional repression in plants",
+      "authors": [
+        "X Tang",
+        "L Lowder",
+        "T Zhang",
+        "A Malzahn",
+        "X Zheng",
+        "D Voytas"
+      ],
+      "journal": "Nat. Plants",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "3",
+      "pages": "17018",
+      "doi": "10.1038/nplants.2017.18"
+    },
+    {
+      "id": "b85",
+      "target": "b84",
+      "title": "Analysis of acrylamide, a carcinogen formed in heated foodstuffs",
+      "authors": [
+        "E Tareke",
+        "P Rydberg",
+        "P Karlsson",
+        "S Eriksson",
+        "M Törnqvist"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "50",
+      "page_start": "4998",
+      "page_end": "5006",
+      "doi": "10.1021/jf020302f"
+    },
+    {
+      "id": "b86",
+      "target": "b85",
+      "title": "Two cytochrome P450 monooxygenases catalyze early hydroxylation steps in the potato steroid glycoalkaloid biosynthetic pathway",
+      "authors": [
+        "N Umemoto",
+        "M Nakayasu",
+        "K Ohyama",
+        "M Yotsu-Yamashita",
+        "M Mizutani",
+        "H Seki"
+      ],
+      "journal": "Plant Physiol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "171",
+      "page_start": "2458",
+      "page_end": "2467",
+      "doi": "10.1104/pp.16.00137"
+    },
+    {
+      "id": "b87",
+      "target": "b86",
+      "title": "Potato glycoalkaloids: a burden or a blessing?",
+      "authors": [
+        "J Valkonen",
+        "M Keskitalo",
+        "T Vasara",
+        "L Pietilä",
+        "D Raman"
+      ],
+      "journal": "CRC. Crit. Rev. Plant Sci",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "15",
+      "page_start": "1",
+      "page_end": "20",
+      "doi": "10.1080/07352689609701934"
+    },
+    {
+      "id": "b88",
+      "target": "b87",
+      "title": "Plant genome engineering with sequence-specific nucleases",
+      "authors": "D Voytas",
+      "journal": "Annu. Rev. Plant Biol",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "64",
+      "page_start": "327",
+      "page_end": "350",
+      "doi": "10.1146/annurev-arplant-042811-105552"
+    },
+    {
+      "id": "b89",
+      "target": "b88",
+      "title": "Nonbrowning GM apple cleared for market",
+      "authors": "E Waltz",
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "33",
+      "page_start": "326",
+      "page_end": "327",
+      "doi": "10.1038/nbt0415-326c"
+    },
+    {
+      "id": "b90",
+      "target": "b89",
+      "title": "Gene-edited CRISPR mushroom escapes US regulation",
+      "authors": "E Waltz",
+      "journal": "Nature",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "532",
+      "pages": "293",
+      "doi": "10.1038/nature.2016.19754"
+    },
+    {
+      "id": "b91",
+      "target": "b90",
+      "title": "With a free pass, CRISPR-edited plants reach market in record time",
+      "authors": "E Waltz",
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "36",
+      "page_start": "2017",
+      "page_end": "2018",
+      "doi": "10.1038/nbt0118-6b"
+    },
+    {
+      "id": "b92",
+      "target": "b91",
+      "title": "Efficient targeted mutagenesis in potato by the CRISPR/Cas9 system",
+      "authors": [
+        "S Wang",
+        "S Zhang",
+        "W Wang",
+        "X Xiong",
+        "F Meng",
+        "X Cui"
+      ],
+      "journal": "Plant Cell Rep",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "34",
+      "page_start": "1473",
+      "page_end": "1476",
+      "doi": "10.1007/s00299-015-1816-7"
+    },
+    {
+      "id": "b93",
+      "target": "b92",
+      "title": "CRISPR/Cas9mediated efficient targeted mutagenesis in grape in the first generation",
+      "authors": [
+        "X Wang",
+        "M Tu",
+        "D Wang",
+        "J Liu",
+        "Y Li",
+        "Z Li"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "16",
+      "page_start": "844",
+      "page_end": "855",
+      "doi": "10.1111/pbi.12832"
+    },
+    {
+      "id": "b94",
+      "target": "b93",
+      "title": "DNA-free genome editing in plants with preassembled CRISPR-Cas9 ribonucleoproteins",
+      "authors": [
+        "J Woo",
+        "J Kim",
+        "S Kwon",
+        "C Corvalán",
+        "S Cho",
+        "H Kim"
+      ],
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "33",
+      "page_start": "1162",
+      "page_end": "1164",
+      "doi": "10.1038/nbt.3389"
+    },
+    {
+      "id": "b95",
+      "target": "b94",
+      "title": "Generation of self-compatible diploid potato by knockout of S-RNase",
+      "authors": [
+        "M Ye",
+        "Z Peng",
+        "D Tang",
+        "Z Yang",
+        "D Li",
+        "Y Xu"
+      ],
+      "journal": "Nat. Plants",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "4",
+      "page_start": "651",
+      "page_end": "654",
+      "doi": "10.1038/s41477-018-0218-6"
+    },
+    {
+      "id": "b96",
+      "target": "b95",
+      "title": "Cpf1 is a single RNA-guided endonuclease of a class 2 CRISPR-Cas system",
+      "authors": [
+        "B Zetsche",
+        "J Gootenberg",
+        "O Abudayyeh",
+        "I Slaymaker",
+        "K Makarova",
+        "P Essletzbichler"
+      ],
+      "journal": "Cell",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "163",
+      "page_start": "759",
+      "page_end": "771",
+      "doi": "10.1016/j.cell.2015.09.038"
+    },
+    {
+      "id": "b97",
+      "target": "b96",
+      "title": "Multiplex gene editing by CRISPR-Cpf1 using a single crRNA array",
+      "authors": [
+        "B Zetsche",
+        "M Heidenreich",
+        "P Mohanraju",
+        "I Fedorova",
+        "J Kneppers",
+        "E Degennaro"
+      ],
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "35",
+      "page_start": "31",
+      "page_end": "34",
+      "doi": "10.1038/nbt.3737"
+    },
+    {
+      "id": "b98",
+      "target": "b97",
+      "title": "Rapid and efficient CRISPR/Cas9 gene editing in Citrus using the YAO promoter",
+      "authors": [
+        "F Zhang",
+        "C Leblanc",
+        "V Irish",
+        "Y Jacob"
+      ],
+      "journal": "Plant Cell Rep",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "36",
+      "page_start": "1883",
+      "page_end": "1887",
+      "doi": "10.1007/s00299-017-2202-4"
+    },
+    {
+      "id": "b99",
+      "target": "b98",
+      "title": "Efficient and transgene-free genome editing in wheat through transient expression of CRISPR/Cas9 DNA or RNA",
+      "authors": [
+        "Y Zhang",
+        "Z Liang",
+        "Y Zong",
+        "Y Wang",
+        "J Liu",
+        "K Chen"
+      ],
+      "journal": "Nat. Commun",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "page_start": "1",
+      "page_end": "8",
+      "doi": "10.1038/ncomms12617"
+    },
+    {
+      "id": "b100",
+      "target": "b99",
+      "title": "Efficient genome editing of wild strawberry genes, vector development and validation",
+      "authors": [
+        "J Zhou",
+        "G Wang",
+        "Z Liu"
+      ],
+      "journal": "Plant Biotechnol. J",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "16",
+      "page_start": "1868",
+      "page_end": "1877",
+      "doi": "10.1111/pbi.12922"
+    },
+    {
+      "id": "b101",
+      "target": "b100",
+      "title": "StMYB44 negatively regulates phosphate transport by suppressing expression of PHOSPHATE1 in potato",
+      "authors": [
+        "X Zhou",
+        "M Zha",
+        "J Huang",
+        "L Li",
+        "M Imran",
+        "C Zhang"
+      ],
+      "journal": "J. Exp. Bot",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "68",
+      "page_start": "1265",
+      "page_end": "1281",
+      "doi": "10.1093/jxb/erx026"
+    },
+    {
+      "id": "b102",
+      "target": "b101",
+      "title": "Precise base editing in rice, wheat and maize with a Cas9-cytidine deaminase fusion",
+      "authors": [
+        "Y Zong",
+        "Y Wang",
+        "C Li",
+        "R Zhang",
+        "K Chen",
+        "Y Ran"
+      ],
+      "journal": "Nat. Biotechnol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "35",
+      "page_start": "438",
+      "page_end": "440",
+      "doi": "10.1038/nbt.3811"
+    }
+  ]
+}

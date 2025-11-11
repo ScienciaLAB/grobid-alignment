@@ -1,0 +1,1219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Extraovarian Brenner tumor in the uterus: a case report and review of literature</title>
+				<funder ref="#_9nYB9ha">
+					<orgName type="full">Foundation of Health and Family Planning Commission of Jiangxi Province</orgName>
+				</funder>
+				<funder ref="#_UvEe5sK">
+					<orgName type="full">Science Foundation of Jiangxi Province for Distinguished Young Scholars, China</orgName>
+				</funder>
+				<funder ref="#_ndnX8h5 #_Tk5sy5C">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-03-12">2020-03-12</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Rui-Yue</forename><surname>Hu</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Pharmacology</orgName>
+								<orgName type="institution">Renmin Hospital of Nanchang University</orgName>
+								<address>
+									<postCode>330006</postCode>
+									<settlement>Nanchang Jiangxi Province</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yan-Juan</forename><surname>Deng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hao-Hao</forename><surname>Zhu</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Department of Pathology</orgName>
+								<orgName type="department" key="dep2">908th Hospital of Chinese People&apos;s Liberation Army Joint Logistic Support Force</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jing</forename><surname>Zhou</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Gynecology and Obstetrics</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ming</forename><surname>Hu</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Xiao-Qing</forename><surname>Liang</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Gynecology and Obstetrics</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Qiu-Jin</forename><surname>Xiao</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Gynecology and Obstetrics</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Jiangxi Province</orgName>
+								<address>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lv</forename><surname>Zhou</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiao-Yu</forename><surname>Peng</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Department of Ultrasonography</orgName>
+								<orgName type="department" key="dep2">908th Hospital of Chinese People&apos;s Liberation Army Joint Logistic Support Force</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xing-Wei</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department">Medical College</orgName>
+								<orgName type="institution">Nanchang University</orgName>
+								<address>
+									<postCode>330006</postCode>
+									<settlement>Nanchang Jiangxi</settlement>
+									<country>Province, China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ning</forename><surname>Ji</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department">Medical College</orgName>
+								<orgName type="institution">Nanchang University</orgName>
+								<address>
+									<postCode>330006</postCode>
+									<settlement>Nanchang Jiangxi</settlement>
+									<country>Province, China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Huan</forename><surname>Deng</surname></persName>
+							<email>beandeng@ncu.edu.com</email>
+							<idno type="ORCID">0000-0002-1596-2013</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Pathology</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<addrLine>133 South Guangchang Road</addrLine>
+									<postCode>330003</postCode>
+									<settlement>Nanchang</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff7">
+								<orgName type="department">Department of Ultrasonography</orgName>
+								<orgName type="institution">the Fourth Affiliated Hospital of Nanchang University</orgName>
+								<address>
+									<postCode>330003</postCode>
+									<settlement>Nanchang Jiangxi Province</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Extraovarian Brenner tumor in the uterus: a case report and review of literature</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Diagnostic Pathology</title>
+						<title level="j" type="abbrev">Diagn Pathol</title>
+						<idno type="eISSN">1746-1596</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<date type="published" when="2020-03-12" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">A99D1D4821FCDD7777AAF725B780C202</idno>
+					<idno type="DOI">10.1186/s13000-019-0906-1</idno>
+					<note type="submission">Received: 6 August 2019 Accepted: 6 November 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Extraovarian</term>
+					<term>Brenner tumor</term>
+					<term>Walthard nest</term>
+					<term>Uterus</term>
+					<term>Pathogenesis</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: Extraovarian Brenner tumors (EOBTs) are extremely rare and can be observed incidentally in both female and male patients, raising concerns regarding the origin of Brenner tumors. Case presentation: A 53-year-old postmenopausal woman presented with a nodular lesion in the left side of the corpus uteri, which was found at a routine health check. Macroscopically, the lesion appeared as a solid nodule with a yellowish-gray cut surface, approximately 6 cm in greatest diameter. Microscopically, the lesion consisted of well-defined epithelial nests and spindled stromal cells. Parenchymal cells expressed CK7, GATA3, CK5/6, 34βE12, and p63. A single layer of cavity-lined cells with umbrella-like shape showed apical Uroplakin III positivity. Stromal cells were positive for SMA, ER, and PR. The final diagnosis was EOBT and the patient was followed for 2 months with no recurrence. Conclusions: We report here the third case of EOBTs in the uterus. The combination of morphologic and immunohistochemical results supported the involvement of urothelial metaplasia in the development of EOBTs. The similarities between EOBTs and Walthard nests made Müllerian epithelium an attractive candidate as the cellular origin. Changes of tissue structure or sex hormones imbalance may lead to the translocation of Müllerian remnants to distant organs, explaining the pathogenesis of EOBTs.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Background</head><p>Brenner tumors (BTs) are relatively rare and account for approximately 5% of benign ovarian epithelial tumors <ref type="bibr" target="#b0">[1]</ref>. It has been recognized that BTs are of benign nature, their most intriguing aspect lies in their histogenesis. The histological features of BTs suggest several cellular origins, including ovarian celomic epithelium, Walthard nests (WNs), mesothelium, Müllerian, and Wolffian cell.</p><p>Except for the ovary, it has been reported that BTs may also involve extraovarian tissues. Extraovarian BTs (EOBTs) are extremely rare and mainly occur around the female reproductive system such as the uterus <ref type="bibr" target="#b1">[2,</ref><ref type="bibr" target="#b2">3]</ref>, vagina <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref>, broad ligament <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref>, and omentum <ref type="bibr" target="#b12">[13]</ref>. Another intriguing clinical observation is that EOBTs were observed occasionally in the testis <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> or epididymis <ref type="bibr" target="#b17">[18]</ref>, further evoking concerns regarding their origins and pathogenesis. However, substantial evidence is limited because of the rarity of EOBTs.</p><p>In this study, we report the third case of the uterus BT found beneath the serosa of the left corpus uteri. Immunohistochemistry was used to explore the phenotype of its epithelium and stroma.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Case presentation</head><p>A 53-year-old female patient, gravida 1, para 1, with menopause at age 50, presented to the Department of Gynecology and Obstetrics with a 2-year history of a nodule in the left corpus uteri. The asymptomatic lesion was incidentally detected by ultrasound 2 years ago at a routine health check and had slowly increased in size (Fig. <ref type="figure">1a</ref>). The sonographic test showed an oval and hypoechoic mass measured 5.8 x 5.7 x 4.6 cm (Fig. <ref type="figure">1b</ref>). The clinical impression of a leiomyoma was made. Except for an oophorocystectomy of the left ovary 11 years ago for which pathological evaluation revealed a serous cystadenoma, her medical history was silent. Laboratory studies were within normal limits. Biopsy via fractional curettage and colposcope excluded endometrial or cervical-derived tumor. At laparotomy, a nodular neoplasm, protruding into the peritoneal cavity, was located beneath the serosa of the left side of the corpus and completely removed. The patient was followed up for 2 months with no recurrence.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Histopathology</head><p>On gross pathological examination, the mass measured 6 x 6 x 5 cm and exhibited a firm and fibrous texture on sectioning. The cut surface was solid and yellowish-gray in color (Fig. <ref type="figure">2a</ref>). Microscopically, tumor epithelial cells were arranged in oval or cord-like well-defined nests, most of which were surrounded by hyalinized stromal cells (Fig. <ref type="figure">2b</ref>). Central cavities containing hyaline material were seen in some nests (Fig. <ref type="figure">2c</ref>). Of note is that a minority of nests consisted of large round cavities that compressed the lining cells resembling WNs (Fig. <ref type="figure">2d</ref>). Epithelial cells displayed the morphologic continuum from short spindled shapes at the margin of the nests to the umbrella cell-like pattern at the center (Fig. <ref type="figure">2c</ref>). They contained moderate clear to eosinophilic cytoplasm and oval nuclei with longitudinal grooves (Fig. <ref type="figure">2b</ref> insert). No intercellular junctions or keratinization were seen. The leading edge of the tumor was examined carefully to explore the direct extension of mesothelium into tumor stroma. Tissue sections showed no evidence of mesothelium-derived cells in the tumor.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry</head><p>Immunohistochemistry (IHC) was performed on serial sections to further confirm the nature of the tumor and explore its pathogenesis. BTs and urothelium-derived tumors commonly show highly overlapping phenotypic Fig. <ref type="figure">1</ref> The sonographic findings of the uterine EOBTs. A hypoechoic mass measured 5.2 x 5 x 4.7 cm was detected incidentally 2 years ago (a). The lesion was indolent, approximately 5.8 cm in greatest diameter (b) Fig. <ref type="figure">2</ref> Histopathological features of EOBTs. A nodule lesion with yellowish-gray cut surface (a). The well-defined epithelial nests consisted of urothelium-like cells with clear to eosinophilic cytoplasm and longitudinal nuclear grooves (b). Cavities in epithelial islands were lined by a single layer of umbrella-like cell (c). Some cell nests resembled their counterparts in WNs (d). Original magnification x 400 features. The primary antibody panel, consisting of cytokeratin (CK) 7, CK20, GATA3, CK5/6, 34βE12, p63, PAX8, p53, p16 and cyclinD1, was used to gain more insights into its nature and whether BT involves the transitional-cells metaplasia. Consistent with previous studies, epithelial cells expressed strong to diffuse reactivity for CK7 and negativity for CK20 (Fig. <ref type="figure" target="#fig_0">3a</ref>, <ref type="figure">b</ref>). GATA3 belongs to a zinc finger transcription factor family and plays an essential role in the development of Müllerian duct <ref type="bibr" target="#b18">[19]</ref>. It always serves as an important marker to distinguish breast or urinary-derived diseases from their mimics. A strong nuclear immunoreaction was observed for GATA3 in the majority of the epithelial cells (Fig. <ref type="figure" target="#fig_0">3c</ref>).</p><p>CK5/6 are high-molecular-weight cytokeratins, which decorate basal-type cells in normal urothelium <ref type="bibr" target="#b19">[20]</ref>. In this case, epithelial cells displayed a graded intensity for CK5/6 and 34βE12 (Fig. <ref type="figure" target="#fig_0">3d</ref>, <ref type="figure">e</ref>). The proportion of 34βE12 positive cells was higher than that of CK5/6 positive cells. P63, an essential factor for the development of urothelial and squamous cells, marks basal and intermediate urothelial cells <ref type="bibr" target="#b19">[20]</ref>. Consistent with previous studies, more than 80% of epithelial cells showed nuclear positivity for p63 antibody (Fig. <ref type="figure" target="#fig_0">3f</ref>). An interesting observation is that the single layer of cavity-lined cells did not express p63 and CK5/6. However, Uroplakin III revealed a linear apical positivity in a few of these cells (Fig. <ref type="figure" target="#fig_1">4a</ref>). Mesothelium markers such as WT1 and calretinin were negative in cell nests (data not shown). The combination of morphologic features and desmin positivity confirmed that spindled stromal cells were smooth muscle cells (Fig. <ref type="figure" target="#fig_1">4b</ref>). Like normal counterparts in the corpus uteri, these tumor stromal cells, rather than epithelial cells, expressed estrogen receptor (ER) and progesterone receptor (PR) (Fig. <ref type="figure" target="#fig_1">4c</ref> and <ref type="figure">d</ref>). Both epithelial and stromal cells were negative for PAX8, p53, and p16 (Fig. <ref type="figure" target="#fig_1">4e-g</ref>). Epithelium showed weak positivity for cyclinD1 (Fig. <ref type="figure" target="#fig_1">4h</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Despite accumulating evidence, the histogenesis of EOBTs remains unsettled. We report the third case of the uterine EOBT and provide preliminary morphologic and immunophenotypic data to further support Müllerian epithelium as an attractive candidate. The clinical and immunohistochemical features of published EOBTs cases from 1947 and our present case were summarized in the Table <ref type="table" target="#tab_0">1</ref>. Studies to date have demonstrated that the fallopian tubes, corpus uteri, and cervix develop from Müllerian ducts. Diffuse activity of epithelial nests for GATA3 supports a Müllerian origin <ref type="bibr" target="#b18">[19]</ref>. However, these epithelial cells show negativity for PAX8, a transcription factor involved in the development of Müllerian organs <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b20">21]</ref>. PAX8 expression can be detected in a small percentage of epithelial cells in WNs. Although the pathogenesis of WNs is largely unknown, it has been suggested that WNs and BTs have analogous origins because of morphologic and immunophenotypic similarities <ref type="bibr" target="#b20">[21]</ref>. This view is further supported by the clinical observation that WNs were found in up to 50% of patients with BTs <ref type="bibr" target="#b21">[22]</ref>. The epithelial cells of WNs may serve as progenitors of the parenchymal cells of BTs. With regard to the fact that BTs can occur in non-Müllerian-derived tissues, we propose that EOBTs may derive directly from Müllerian remnants or from WNs through a seeding pattern. CK5/6 and p63-expressing basal-like cells located at the edge of EOBTs nests may represent immature cells. Consistent with previous studies, the positivity of Uroplakin III was restricted to the minority of cavity-lining cells, reflecting urothelial metaplasia process <ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref>. The graded intensity of CK5/6 and p63 further supports this possibility.</p><p>Accumulating evidence subdivides Brenner tumor into benign, borderline, and malignant types <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b26">27]</ref>. The nature of EOBT is largely unknown. Morphological features of published EOBT cases, including this case, qualify this tumor more as benign BT. However, this concept has been challenged by the molecular signatures. The epithelium expressed p63 and cyclinD1, rather than p53 and p16, reflecting its borderline propensity <ref type="bibr" target="#b12">[13,</ref><ref type="bibr" target="#b25">26]</ref>. Further studies will be required to elucidate the biological details of EOBT.</p><p>EOBTs also can be observed in vagina <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref>. However, the histogenesis of the vagina is under controversy. Previous morphologic evidence supports the traditional concept that the cranial part (upper third) of the vagina originates from the Müllerian duct and the caudal part (lower two-thirds) arises from urogenital sinus. This hypothesis has not yet addressed a critical issue of how the columnar Müllerian epithelium converts to the squamous cell. Genetic studies have raised an intriguing possibility that the whole vagina is derived from the Müllerian duct based on evidence obtained from transgenic models. Knockout of Wnts family members such as Wnt4, 5a, and 9b, which are essential for the formation of Müllerian ducts, resulted in the absence of both the Müllerian ducts and vagina <ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref>. Downregulation of Pax-2, a urogenital transcription factor expressed in the Wolffian and Müllerian ducts, led to the lack of mesonephric and paramesonephric systems, rather than the bladder and urethra <ref type="bibr" target="#b30">[31]</ref>. Hoxa 13, a critical gene during the development of the caudal Müllerian duct, is highly expressed in the cervix and vagina of newborn rodents <ref type="bibr" target="#b31">[32]</ref>. Hoxa 13 can activate promoter activity and upregulate the expression of bone morphogenetic protein 4 (BMP4), which, in turn, enhances p63 level and induces squamous cell conversion <ref type="bibr" target="#b32">[33]</ref>.</p><p>Müllerian remnants have also been detected in the appendix testis and loose connective tissue between the epididymis and testis <ref type="bibr" target="#b33">[34]</ref>. Most of reported BT cases in male patients were located in these sites <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref>. Thus, it is theoretically possible for EOBTs to occur directly in the whole vagina, uterus, fallopian tube, and paratestis. More substantial evidence is needed to further support this view because of the extreme rarity of EOBTs.</p><p>Previous studies have failed to reach a conclusion about the role of stromal cells in development of BTs. As the majority of BTs occur in ovary, it is of great interest to explore the link between hormones and stromal cells. Immunohistochemical results showed that the spindled cells were positive for ER and PR in the present study. Although normal smooth muscle cells of the corpus uteri express these receptors in the setting of physical status, stromal cells of vaginal EOBTs also exhibit ER and PR positivity (Table <ref type="table" target="#tab_0">1</ref>), indicating the involvement of sex hormone-related signaling pathways <ref type="bibr" target="#b6">[7]</ref>. Like their ovarian counterparts, EOBTs are usually found in postmenopausal women, who have low levels of circulating estrogen and progesterone. However, androgen production does not suffer from menopause because of sparing of the stromal compartment, suggesting that ageing and sex hormones disorder may be risk factors for BTs. Alterations of the microenvironment may trigger the pathogenesis of EOBTs or WNs.</p><p>One hypothesis emerges in elucidating how BTs occurs in non-Müllerian-derived ovary. When the fimbria keeps close to the ovary, Müllerian cells seed and implant on the surface of the ovary to form inclusion cysts, which may develop BTs <ref type="bibr" target="#b34">[35]</ref>. The mechanisms of how EOBTs happen in tissues far from Müllerian-derived organs are largely unclear. Up to 57% (4/7) EOBTs patients with available history underwent abdominal surgeries (Table <ref type="table" target="#tab_0">1</ref>). We propose that abdominal surgery or laparotomy, which leads to the alteration of tissue structure, can promote the translocation of Müllerian epithelium to distant sites. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>EOBTs are extremely rare and can found incidentally in both male and female patients. We report the third case of uterine EOBTs with morphologic and immunophenotypic analyses. The well-defined epithelium islands consisted of urothelium-like cells, which exhibited morphologic continuum from basal-to umbrella-like pattern. The reactivity for CK7, GATA3, CK5/6, 34βE12, and Uroplakin III further supported the possibility that these tumor cells were undergoing urothelial metaplasia. The combination of patient's age at diagnosis (most &gt; 50 years) and ER/PR positivity in stromal cells suggests the involvement of sex hormones imbalance. Overlapping features of WNs and EOBTs implies a common pathogenesis from Müllerian epithelium. Changes of environment such as inflammation and surgery may promote the translocation of Müllerian remnants to distant tissues. Further studies are needed to determine the underlying molecular mechanisms.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 3</head><label>3</label><figDesc>Fig. 3 Immunophenotype of EOBTs. Epithelial cells exhibited strong activity for CK7 (a), rather than CK20 (b). Nuclear positivity for GATA3 (c). The graded intensity of CK5/6 (d) and 34βE12 staining (e) in cell nests. P63 decorated the majority of the epithelium (f). Original magnification x 400</figDesc><graphic coords="3,64.12,265.95,467.22,437.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 4</head><label>4</label><figDesc>Fig. 4 The immunohistochemical results of epithelial and stromal cells. A few of cavity-lined cells exhibited Uroplakin III positivity (a). Desmin immunopositivity confirmed smooth muscle nature of stromal cells (b). Stromal cells expressed ER (c) and PR (d). Tumor cells were negative for PAX8, p53, and p16 (e-g). The epithelium showed weak positivity for cyclinD1 (h). Original magnification x 200 (b, e-h) and x 400 (a, c, d)</figDesc><graphic coords="5,63.84,94.85,467.66,592.27" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0"><graphic coords="2,127.28,476.16,340.76,216.91" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Summary of EOBTs</figDesc><table><row><cell></cell><cell cols="2">Sex Age Presentation</cell><cell>Location</cell><cell>Suggested</cell><cell>IHC</cell><cell>Surgery history</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>origin</cell><cell></cell><cell></cell></row><row><cell>Robinson,</cell><cell>F</cell><cell>64 Incidental finding</cell><cell>Left broad</cell><cell>Walthard cell</cell><cell>n.a.</cell><cell>Negative</cell></row><row><cell>1950 [11]</cell><cell></cell><cell></cell><cell>ligament</cell><cell>nest</cell><cell></cell><cell></cell></row><row><cell>Arhelger,</cell><cell>F</cell><cell>55 Incidental finding</cell><cell>Uterus</cell><cell>coelomic</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1976 [2]</cell><cell></cell><cell></cell><cell></cell><cell>epithelium</cell><cell></cell><cell></cell></row><row><cell>Wagner,</cell><cell>F</cell><cell>53 Incidental finding</cell><cell>Left broad</cell><cell>coelomic</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1980 [12]</cell><cell></cell><cell></cell><cell>ligament</cell><cell>epithelium</cell><cell></cell><cell></cell></row><row><cell>Chen,</cell><cell>F</cell><cell>67 Incidental finding</cell><cell>Vagina, mid</cell><cell>Mullerian</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1981 [4]</cell><cell></cell><cell></cell><cell>third</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Pschera,</cell><cell>F</cell><cell>30 Incidental finding</cell><cell>Right broad</cell><cell>Coelomic</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1991 [9]</cell><cell></cell><cell></cell><cell>ligament</cell><cell>epithelium</cell><cell></cell><cell></cell></row><row><cell>Hampton,</cell><cell>F</cell><cell>64 Procidentia</cell><cell>Right broad</cell><cell>Mesothelium</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1992 [10]</cell><cell></cell><cell></cell><cell>ligament</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Rashid,</cell><cell>F</cell><cell>77 Irritation and</cell><cell>Vagina, not</cell><cell>Mullerian or</cell><cell>n.a.</cell><cell>Hysterectomy and</cell></row><row><cell>1995 [5]</cell><cell></cell><cell>soreness</cell><cell>specified</cell><cell>Wolffian</cell><cell></cell><cell>bilateral salpingo</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>oophorectomy</cell></row><row><cell>Ben-Izhak,</cell><cell>F</cell><cell>68 Incidental finding</cell><cell>Vagina, upper</cell><cell>Mullerian</cell><cell>Epithelium: ki67 1.0 and 2.5%+,</cell><cell>Hysterectomy</cell></row><row><cell>1998 [6]</cell><cell></cell><cell></cell><cell>third</cell><cell></cell><cell>CK(CAM5.2 and AE1/3) + Stromal:</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>vimentin+CK-</cell><cell></cell></row><row><cell>Ben-Izhak,</cell><cell>F</cell><cell>72 Vaginal bleeding</cell><cell>Vagina, mid</cell><cell>Mullerian</cell><cell>Epithelium: ki67 1.0 and 2.5%+,</cell><cell>n.a.</cell></row><row><cell>1998 [6]</cell><cell></cell><cell></cell><cell>third</cell><cell></cell><cell>CK(CAM5.2 and AE1/3) + Stromal:</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>vimentin+CK-</cell><cell></cell></row><row><cell>Angeles-Angeles,</cell><cell>F</cell><cell>63 Postmenopausal</cell><cell>Uterus</cell><cell>Mullerian</cell><cell>Epithelium: CK7 + CEA+(weakly)</cell><cell>n.a.</cell></row><row><cell>2002 [3]</cell><cell></cell><cell>bleeding</cell><cell></cell><cell></cell><cell>vimentin-thrombomodulin-CD10-</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Stroma: vimentin+CK7-CEA-CD10-</cell><cell></cell></row><row><cell>Shaco-Levy,</cell><cell>F</cell><cell>84 Vulvar irritation and</cell><cell>Vagina, lower</cell><cell>Mullerian</cell><cell>Epithelium: CK7 + p63 + ER +</cell><cell>Cholecystectomy and</cell></row><row><cell>2013 [7]</cell><cell></cell><cell>soreness</cell><cell>third</cell><cell></cell><cell>CK20-PR-vimentin-WT1-Ki67 &lt; 1%</cell><cell>bilateral cataract</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>+ Stroma: vimentin+ER + PR+</cell><cell>extraction</cell></row><row><cell>Hwang,</cell><cell>F</cell><cell>43 Incidental finding</cell><cell>Omentum</cell><cell>Coelomic</cell><cell>Epithelium: CKpan+CK7 + GATA3 +</cell><cell>n.a.</cell></row><row><cell>2017 [13]</cell><cell></cell><cell></cell><cell></cell><cell>epithelium</cell><cell>UroplainIII+WT1 + p63 +</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>CD34-CD10-CK20-calretinin-ckit-</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Dog1-Pax8-Stroma: SMA+</cell><cell></cell></row><row><cell>Park,</cell><cell>F</cell><cell>76 Incidental finding</cell><cell>Vagina, not</cell><cell>Walthard cell</cell><cell>Epithelium:GATA3 + p63 + ER + PAX8-</cell><cell>n.a.</cell></row><row><cell>2017 [8]</cell><cell></cell><cell></cell><cell>specified</cell><cell>nest</cell><cell>Stromal: na</cell><cell></cell></row><row><cell>This study</cell><cell>F</cell><cell>53 Incidental finding</cell><cell>Uterus</cell><cell>Mullerian</cell><cell>Epithelium:CK7 + GATA3 + 34βE12 +</cell><cell>Oophorocystectomy</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>thinsp;CK5/6 + p63 + CK20-UroplakinIII-</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Stromal cell: SMA + ER + PR+</cell><cell></cell></row><row><cell>Hartz,</cell><cell cols="2">M 38 Hydrocele</cell><cell>Epididymis</cell><cell>Mesothelium</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1947 [18]</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Vechinski,</cell><cell cols="2">M 67 Swelling of the</cell><cell>Testis</cell><cell>Nongerminal</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1965 [14]</cell><cell></cell><cell>scrotum</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Ross,</cell><cell cols="2">M 61 Incidental finding</cell><cell>Right</cell><cell>Wolffian</cell><cell>n.a.</cell><cell>Negative</cell></row><row><cell>1968 [15]</cell><cell></cell><cell></cell><cell>paratesticular</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Goldman,</cell><cell cols="2">M 41 Testicular aching</cell><cell>Left testis</cell><cell>Mullerian</cell><cell>n.a.</cell><cell>Negative</cell></row><row><cell>1970 [16]</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Nogales,</cell><cell cols="2">M 37 Testicular mass</cell><cell cols="2">Tunica vaginalis Coelomic</cell><cell>n.a.</cell><cell>n.a.</cell></row><row><cell>1979 [17]</cell><cell></cell><cell></cell><cell></cell><cell>epithelium</cell><cell></cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We gratefully acknowledge <rs type="person">Dr. Jia-Chen Xiao</rs> at <rs type="affiliation">Shanghai Jiaotong University</rs> for proof-reading the discussion.</p></div>
+			</div>
+			<div type="funding">
+<div><head>Funding</head><p>This study was supported by grants from the <rs type="funder">National Natural Science Foundation of China</rs> (No. <rs type="grantNumber">81770624</rs> and <rs type="grantNumber">81860490</rs>), the <rs type="funder">Science Foundation of Jiangxi Province for Distinguished Young Scholars, China</rs> (No. <rs type="grantNumber">20192BCB23025</rs>), and <rs type="funder">Foundation of Health and Family Planning Commission of Jiangxi Province</rs> (No. <rs type="grantNumber">20171098</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_ndnX8h5">
+					<idno type="grant-number">81770624</idno>
+				</org>
+				<org type="funding" xml:id="_Tk5sy5C">
+					<idno type="grant-number">81860490</idno>
+				</org>
+				<org type="funding" xml:id="_UvEe5sK">
+					<idno type="grant-number">20192BCB23025</idno>
+				</org>
+				<org type="funding" xml:id="_9nYB9ha">
+					<idno type="grant-number">20171098</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Availability of data and materials</head><p>Data sharing is not applicable to this article as no datasets were generated or analyzed during the current study.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abbreviations</head><p>BTs: Brenner tumors; CK: Cytokeratin; EOBTs: Extraovarian BTs; ER: Estrogen receptor; PR: Progesterone receptor; WNs: Walthard nests Authors' contributions HRY, DYJ, and ZL performed immunohistochemistry and drafted the manuscript. ZHH, ZXW, JN and ZL carried pathological analyses. ZJ, HM, LXQ, XQJ, and PXY collected and analyzed clinical data. DH conceived of this study and drafted the manuscript. All authors read and approved the final manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics approval and consent to participate</head><p>Patient provided informed consent; the present report were approved by the Ethics Committee of the Fourth Affiliated Hospital of Nanchang University.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Consent for publication</head><p>Written informed consent for publication of the clinical details and/or clinical images was obtained from the patient. A copy of the consent form is available for review by the Editor of this journal.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare that they have no competing interests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Publisher's Note</head><p>Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Relative frequency of primary ovarian neoplasms: a 10-year review</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">P</forename><surname>Koonings</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Mishell</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Jr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Grimes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Obstet Gynecol</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="921" to="926" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Brenner tumor of the uterus</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Arhelger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Bocian</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1097-0142(197610)38:4&lt;1741::aid-cncr2820380448&gt;3.0.co;2-f</idno>
+		<idno>&lt;1741::aid- cncr2820380448&gt;3.0</idno>
+		<ptr target="https://doi.org/10.1002/1097-0142" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">2</biblScope>
+			<date type="published" when="1976">1976. 197610</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Polypoid Brenner tumor of the uterus</title>
+		<author>
+			<persName><forename type="first">Angeles-Angeles A</forename><surname>Gutierrez-Villalobos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lome-</forename><surname>Maldonado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jimenez-Moreno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Gynecol Pathol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="86" to="87" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Brenner tumor of the vagina</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Diagn Gynecol Obstet</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="255" to="258" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Brenner tumour of the vagina</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Rashid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fox</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jcp.48.7.678</idno>
+		<ptr target="https://doi.org/10.1136/jcp.48.7.678" />
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Pathol</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="678" to="679" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Brenner tumor of the vagina</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Ben-Izhak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Munichor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Malkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kerner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Gynecol Pathol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="79" to="82" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title/>
+		<author>
+			<persName><surname>Shaco-Levy R</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Benharroch</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Vaginal Brenner Tumor</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/PGP.0b013e3182590ae8</idno>
+		<ptr target="https://doi.org/10.1097/PGP.0b013e3182590ae8" />
+	</analytic>
+	<monogr>
+		<title level="j">Int J Gynecol Pathol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="238" to="241" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Vaginal Brenner tumor with literature review: does this tumour originate from Walthard nests?</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Cho</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Malays J Pathol</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="89" to="93" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Extraovarian Brenner tumor coexisting with serous cystadenoma</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pschera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wikstrom</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000293153</idno>
+		<ptr target="https://doi.org/10.1159/000293153" />
+	</analytic>
+	<monogr>
+		<title level="j">Gynecol Obstet Invest</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="185" to="187" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Case report</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Extraovarian Brenner tumor</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Hampton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Huffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Meeks</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Obstet Gynecol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="844" to="846" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Extra-ovarian Brenner tumour</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Robinson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Obstet Gynaecol Br Emp</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="890" to="891" />
+			<date type="published" when="1950">1950</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Extraovarian Brenner tumor. Case report and review</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Bettendorf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Gynecol</title>
+		<imprint>
+			<biblScope unit="volume">229</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="191" to="196" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A peculiar case report of extraovarian Brenner tumor arising in the omentum</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Hwang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">G</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Park</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12957-017-1135-2</idno>
+		<ptr target="https://doi.org/10.1186/s12957-017-1135-2" />
+	</analytic>
+	<monogr>
+		<title level="j">World J Surg Oncol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">72</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Testicular tumors. An analysis of 112 consecutive cases</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">O</forename><surname>Vechinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">H</forename><surname>Jaeschke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Vermund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Roentgenol Radium Therapy</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="494" to="514" />
+			<date type="published" when="1965">1965</date>
+		</imprint>
+	</monogr>
+	<note>Nucl Med</note>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Paratesticular Brenner-like tumor</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ross</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1097-0142(196804)21:4&lt;722::aid-cncr2820210425&gt;3.0.co;2-l</idno>
+		<ptr target="https://doi.org/10.1002/1097-0142(196804)21:4&lt;722::aid-cncr2820210425&gt;3.0.co;2-l" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="722" to="726" />
+			<date type="published" when="1968">1968</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A brenner tumor of the testis</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Goldman</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1097-0142(197010)26:4&lt;853::aid-cncr2820260419&gt;3.0.co;2-e</idno>
+		<idno>26:4&lt;853::aid-cncr2820260419&gt;3.0.co;2-e</idno>
+		<ptr target="https://doi.org/10.1002/1097-0142" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="853" to="856" />
+			<date type="published" when="1970">1970. 197010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Mixed Brenner and adenomatoid tumor of the testis: an ultrastructural study and histogenetic considerations</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">F</forename><surname>Nogales</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Matilla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Ortega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Alvarez</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1097-0142(197902)43:2&lt;539::aid-cncr2820430220&gt;3.0.co;2-e</idno>
+		<ptr target="https://doi.org/10.1002/1097-0142" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="539" to="543" />
+			<date type="published" when="1979">1979. 197902</date>
+		</imprint>
+	</monogr>
+	<note>2&lt;539::aid-cncr2820430220&gt;3.0.co;2-e</note>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Occurrence of Walthard cell rests or Brenner-like epithelium in the serosa of the epididymis</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Hartz</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/ajcp/17.8.654</idno>
+		<ptr target="https://doi.org/10.1093/ajcp/17.8.654" />
+	</analytic>
+	<monogr>
+		<title level="j">Am J Clin Pathol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="654" to="656" />
+			<date type="published" when="1947">1947</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Pax 2/8-regulated Gata 3 expression is necessary for morphogenesis and guidance of the nephric duct in the developing kidney</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Grote</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Souabni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Busslinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bouchard</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/dev.02184</idno>
+		<ptr target="https://doi.org/10.1242/dev.02184" />
+	</analytic>
+	<monogr>
+		<title level="j">Development</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="53" to="61" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Value of p63 and cytokeratin 5/6 as immunohistochemical markers for the differential diagnosis of poorly differentiated and undifferentiated carcinomas</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Kaufmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fietze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mengs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dietel</surname></persName>
+		</author>
+		<idno type="DOI">10.1309/21TW-2NDG-JRK4-PFJX</idno>
+		<ptr target="https://doi.org/10.1309/21TW-2NDG-JRK4-PFJX" />
+	</analytic>
+	<monogr>
+		<title level="j">Am J Clin Pathol</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="823" to="830" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Ovarian Brenner tumors and Walthard nests: a histologic and immunohistochemical study</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Roma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Masand</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.humpath.2014.08.003</idno>
+		<ptr target="https://doi.org/10.1016/j.humpath.2014.08.003" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum Pathol</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="2417" to="2422" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Exploring the histogenesis of ovarian mucinous and transitional cell (Brenner) neoplasms and their relationship with Walthard cell nests: a study of 120 tumors</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Seidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Khedmati</surname></persName>
+		</author>
+		<idno type="DOI">10.1043/1543-2165-132.11.1753</idno>
+		<ptr target="https://doi.org/10.1043/1543-2165-132.11.1753" />
+	</analytic>
+	<monogr>
+		<title level="j">Arch Pathol Lab Med</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1753" to="1760" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Immunohistochemical analysis of urothelial specific proteins, in ovarian Brenner tumors, normal tissues, and benign and neoplastic lesions of the female genital tract</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ogawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Johansson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Cohen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0002-9440(10)65206-6</idno>
+		<ptr target="https://doi.org/10.1016/S0002-9440(10)65206-6" />
+	</analytic>
+	<monogr>
+		<title level="j">Am J Pathol</title>
+		<imprint>
+			<biblScope unit="volume">155</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1047" to="1050" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Immunoprofile of ovarian tumors with putative transitional cell (urothelial) differentiation using novel urothelial markers: histogenetic and diagnostic implications</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Logani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Oliva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Amin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Folpe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Young</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000478-200311000-00005</idno>
+		<ptr target="https://doi.org/10.1097/00000478-200311000-00005" />
+	</analytic>
+	<monogr>
+		<title level="j">Am J Surg Pathol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1434" to="1441" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Brenner tumors but not transitional cell carcinomas of the ovary show urothelial differentiation: immunohistochemical staining of urothelial markers, including cytokeratins and uroplakins</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Riedel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Czernobilsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lifschitz-Mercer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Roth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">R</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s004280000315</idno>
+		<ptr target="https://doi.org/10.1007/s004280000315" />
+	</analytic>
+	<monogr>
+		<title level="j">Virchows Arch</title>
+		<imprint>
+			<biblScope unit="volume">438</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="181" to="191" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Borderline Brenner tumor: a review of the literature</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Heller</surname></persName>
+		</author>
+		<idno type="DOI">10.5858/arpa.2018-0285-RS</idno>
+		<ptr target="https://doi.org/10.5858/arpa.2018-0285-RS" />
+	</analytic>
+	<monogr>
+		<title level="j">Arch Pathol Lab Med</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1278" to="1280" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The new WHO classification of ovarian, fallopian tube, and primary peritoneal cancer and its clinical implications</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Meinhold-Heerlein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fotopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Harter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kurzeder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mustea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wimberger</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00404-016-4035-8</idno>
+		<ptr target="https://doi.org/10.1007/s00404-016-4035-8" />
+	</analytic>
+	<monogr>
+		<title level="j">Arch Gynecol Obstet</title>
+		<imprint>
+			<biblScope unit="volume">293</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="695" to="700" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Female development in mammals is regulated by Wnt-4 signalling</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vainio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Heikkila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kispert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Chin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Mcmahon</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/17068</idno>
+		<ptr target="https://doi.org/10.1038/17068" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">397</biblScope>
+			<biblScope unit="issue">6718</biblScope>
+			<biblScope unit="page" from="405" to="409" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Wnt5a is required for proper epithelialmesenchymal interactions in the uterus</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mericskay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kitajewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sassoon</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/dev.01090</idno>
+		<ptr target="https://doi.org/10.1242/dev.01090" />
+	</analytic>
+	<monogr>
+		<title level="j">Development</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="2061" to="2072" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Wnt9b plays a central role in the regulation of mesenchymal to epithelial transitions underlying organogenesis of the mammalian urogenital system</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Carroll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Majumdar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Mcmahon</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.devcel.2005.05.016</idno>
+		<ptr target="https://doi.org/10.1016/j.devcel.2005.05.016" />
+	</analytic>
+	<monogr>
+		<title level="j">Dev Cell</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="283" to="292" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Pax-2 controls multiple steps of urogenital development</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Torres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gomez-Pardo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Dressler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gruss</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Development</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="4057" to="4065" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A conserved Hox axis in the mouse and human female reproductive system: late establishment and persistent adult expression of the Hoxa cluster genes</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vanden</forename><surname>Heuvel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">B</forename><surname>Igarashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename></persName>
+		</author>
+		<idno type="DOI">10.1095/biolreprod57.6.1338</idno>
+		<ptr target="https://doi.org/10.1095/biolreprod57.6.1338" />
+	</analytic>
+	<monogr>
+		<title level="j">Biol Reprod</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1338" to="1345" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Roles of p63 in the diethylstilbestrol-induced cervicovaginal adenosis</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kurita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Mills</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Cunha</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/dev.01038</idno>
+		<ptr target="https://doi.org/10.1242/dev.01038" />
+	</analytic>
+	<monogr>
+		<title level="j">Development</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1639" to="1649" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">The Mullerian vestiges and benign epithelial tumours of the epididymis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sundarasivarao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Pathol Bacteriol</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="417" to="432" />
+			<date type="published" when="1953">1953</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Molecular pathogenesis and extraovarian origin of epithelial ovarian cancer--shifting the paradigm</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Kurman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Shih</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.humpath.2011.03.003</idno>
+		<ptr target="https://doi.org/10.1016/j.humpath.2011.03.003" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum Pathol</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="918" to="931" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

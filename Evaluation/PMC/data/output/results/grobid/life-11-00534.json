@@ -1,0 +1,5510 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Mechanisms Associated with Trypanosoma cruzi Host Target Cell Adhesion, Recognition and Internalization",
+    "authors": [
+      "Oscar Rodríguez-Bejarano",
+      "Catalina Avendaño",
+      "Manuel Patarroyo"
+    ],
+    "doi": "10.3390/life11060534",
+    "hash": "94136D299ACDAC77D03FF0784AD59CC4",
+    "publication_date": "2021-06-09",
+    "publication_year": 2021,
+    "publisher": "MDPI AG",
+    "journal": "Life",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Chagas disease is caused by the kinetoplastid parasite Trypanosoma cruzi, which is mainly transmitted by hematophagous insect bites. The parasite's lifecycle has an obligate intracellular phase (amastigotes), while metacyclic and bloodstream-trypomastigotes are its infective forms. Mammalian host cell recognition of the parasite involves the interaction of numerous parasite and host cell plasma membrane molecules and domains (known as lipid rafts), thereby ensuring internalization by activating endocytosis mechanisms triggered by various signaling cascades in both host cells and the parasite. This increases cytoplasmatic Ca 2+ and cAMP levels; cytoskeleton remodeling and endosome and lysosome intracellular system association are triggered, leading to parasitophorous vacuole formation. Its membrane becomes modified by containing the parasite's infectious form within it.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "Once it has become internalized, the parasite seeks parasitophorous vacuole lysis for continuing its intracellular lifecycle, fragmenting such a vacuole's membrane. This review covers the cellular and molecular mechanisms involved in T. cruzi adhesion to, recognition of and internalization in host target cells.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_c3a260c7",
+      "text": "Chagas disease or American trypanosomiasis is a disorder caused by Trypanosoma cruzi (a kinetoplastid flagellate parasite); it is mainly transmitted in endemic areas by triatomine hematophagous insect species (Triatoma, Panstrongylus, Rhodnius) and can affect the cardiovascular, digestive and central nervous systems [1]. The disease is a significant public health problem in Latin America since it is related to one of the most frequently occurring causes of heart failure (up to 41% of the cases in endemic areas) [2] and the loss of around 752,000 working days due to premature deaths. USD 1-2 billion productivity losses have been recorded in some South American countries where the parasite and its influence have been described [1]. The World Health Organization (WHO) has classified it as being among the 20 \"Neglected tropical diseases\" [3], estimating that 7000 deaths worldwide every year are associated with Chagas disease, that 200,000 new Chagas disease-related deaths will occur during the next five years and that 7 million people are currently suffering from it, along with 180,000 new T. cruzi infections every year [4].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 318,
+          "offset_end": 321
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 517,
+          "offset_end": 520
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 735,
+          "offset_end": 738
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 846,
+          "offset_end": 849
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 1134,
+          "offset_end": 1137
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_f8f4ea19",
+      "text": "Chagas disease has an acute phase which is characterized by high parasitemia lasting around 2 months, sometimes accompanied by systemic symptoms, such as fever, malaise, headache, anorexia, diarrhea, myalgia, lymphadenopathy, hepatomegaly, splenomegaly, generalized or local edema, skin rash, hemorrhagic manifestations, jaundice, myocarditis, tachycardia, arrythmias, atrioventricular block and meningoencephalitis [5]. Around 30% of affected patients progress to the disease's chronic phase where detectable organ damage occurs, mainly affecting the cardiovascular and digestive systems, resulting from a severe inflammatory immune response leading to irreversible cell damage. Chagas cardiomyopathy is the main cause of non-ischemic cardiomyopathy in Latin America and is characterized by diffuse myocarditis along with focal fibrosis in the heart's apex and posteroinferior walls [6].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 416,
+          "offset_end": 419
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6]",
+          "offset_start": 884,
+          "offset_end": 887
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_c3146db4",
+      "text": "The T. cruzi parasite has a complex lifecycle involving vertebrate hosts; its behavior is that of an obligate intracellular pathogen which can manipulate host cell mechanisms and processes to enable invasion [7]. A triatomine vector acquires trypomastigotes from an infected mammalian host's bloodstream by biting it; the ingested trypomastigotes then become transformed into epimastigotes in the host's midgut. The epimastigotes reach the triatomine's hindgut and become differentiated into metacyclic trypomastigotes which are excreted in the vector's feces. Metacyclic trypomastigotes enter a mammalian host through its skin or the mucosa and begin to invade different types of nucleated cells.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 208,
+          "offset_end": 211
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_59e41021",
+      "text": "Once the trypomastigotes have entered a target cell, they remain in the parasitophorous vacuole (PV) where they become lysed, thereby enabling the parasites to escape into the cytoplasm and become differentiated into intracellular amastigotes which become replicated in host cell cytoplasm for 3 to 5 days (12-h doubling time). The amastigotes then become transformed into trypomastigotes which destroy the host cell, becoming free/released to infect new cells and begin new replication cycles or hematogenous dissemination, remaining available for triatomine uptake [8,9].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 567,
+          "offset_end": 570
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "9]",
+          "offset_start": 570,
+          "offset_end": 572
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_199125d5",
+      "text": "The infectivity rate seems to vary among different triatomine species and it has been shown that wild vector species have the highest infectivity levels, although domestic species are also very important regarding parasite transmission. T. cruzi has been classified by molecular markers into seven discrete typing units (DTU): TcI, TcII, TcIII, TcIV, TcV, TcVI and Tcbat. It seems that this factor associated with parasite strain, triatomine species and environmental conditions influences the effect of T. cruzi on triatomines, modifying infectivity and Chagas disease pathogenesis [10,11].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "[10,",
+          "offset_start": 583,
+          "offset_end": 587
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11]",
+          "offset_start": 587,
+          "offset_end": 590
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_99cd5405",
+      "text": "Various infection mechanisms have been proposed (such as phagocytic invasion and lysosome-dependent or -independent invasion) and used in attempts to explain this particular mode of infection. It must be borne in mind that T. cruzi has a broad variety of strains when considering its adhesion to and invasion of host cells, it has different infecting forms during its lifecycle (amastigotes and trypomastigotes), there are trypomastigote varieties (metacyclic, bloodstream-and tissue culture-derived) and host cell types which can be invaded [12].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "[12]",
+          "offset_start": 542,
+          "offset_end": 546
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_f5f62aa0",
+      "text": "The WHO introduced a roadmap (2020) regarding neglected tropical diseases 2021-2030; its objectives related to Chagas disease were: verifying the interruption of domiciliary vectorborne transmission, verifying the interruption of transmission by transfusions, verifying the interruption of transmission by organ transplants, eliminating congenital Chagas disease and broadening anti-parasite treatment coverage by 75% regarding the population at risk [13].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 451,
+          "offset_end": 455
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_1b27b97a",
+      "text": "Only two drugs have been authorized for treating Chagas disease to date: benznidazole and nifurtimox; these have been the mainstay for anti-parasitic treatment for many decades now, even though it must be borne in mind that their safety and efficacy profiles are not ideal. Nifurtimox has been prescribed for oral use in three or four daily dose schemes over a 60-90 day period; it has had variable rates of cure during the chronic indeterminate phase, ranging from 7-8% in adults to 86% in children under 14 years of age, and adverse effects such as anorexia, weight loss, neurological alterations, nausea, vomiting, fever and exanthema (occurring variably). By comparison, benznidazole has better tolerance, tissue penetration and apparent efficacy and has been used orally at two or three doses daily over a 60-day period. Benznidazole is used as first line of pharmacological treatment in the acute and early phase of Chagas disease, having 76-99% rates of cure; however, rates of cure range from 60-93% in the chronic phase in children under 14 years of age and 2-40% in adults, having adverse effects such as exanthema, digestive intolerance, anorexia, asthenia, headaches and sleep disorders (occurring variably) [1,3].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 1220,
+          "offset_end": 1223
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3]",
+          "offset_start": 1223,
+          "offset_end": 1225
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_ff0c2bd3",
+      "text": "New therapeutic strategies must be developed for Chagas disease; studies have been carried out to such in animal models using many types of drugs already approved for other uses. Nifedipine, amlodipine, verapamil, flecainide, atenolol, procainamide, bisoprostol, pyrimethamine, defibrotide, gliclazide, enalapril, albendazole, artemisinin-piperaquine, meglumine, metformin, pentoxifylline, paromomycin, miltefosine, ivermectin, quinine, lidocaine, mebendazole, atovaquone, diltiazem, clioquinol, nicardipine, pentamidine, primaquine, artemether-lumefantrine, nadolol, sotalol and tinidazole activity has been proved against T. cruzi, but the results have been inconclusive [14,15].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14,",
+          "offset_start": 673,
+          "offset_end": 677
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "15]",
+          "offset_start": 677,
+          "offset_end": 680
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_27059287",
+      "text": "Obtaining a vaccine that can control T. cruzi transmission and Chagas disease has become an urgent and relevant challenge. Significant research efforts associated with developing experimental vaccines have been made during the last few decades, leading to some promising results in animal models. Work has been performed on the search for vaccine candidates and selecting immunogens, adjuvants, DNA-based vaccines and designing therapeutic vaccines. However, the large amount of variables to be considered and the lack of uniform criteria among research groups have been significant limitations on obtaining a vaccine [16,17].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "[16,",
+          "offset_start": 618,
+          "offset_end": 622
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17]",
+          "offset_start": 622,
+          "offset_end": 625
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_352be821",
+      "text": "Some published reviews have focused on particular topics regarding T. cruzi infection; however, progress has been made during recent years regarding the understanding of the mechanisms related to parasite internalization in host cells. Different types of endocytosis occurring during the invasion of target cells by the parasite's infectious forms have been described using experimental models and in greater molecular detail, although such mechanisms are still not entirely clear. This would include clathrin-mediated endocytosis, membrane microdomain-mediated endocytosis, macropinocytosis and phagocytosis. Some receptors associated with adhesion and parasite recognition on host cell membranes have been found for some trans-sialidase superfamily molecules from T. cruzi trypomastigotes, i.e., LAMP-2 and LDLR. This review aims at providing an update regarding the cellular and molecular mechanisms involved in T. cruzi adhesion to and invasion of host cells.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_4c028d63",
+      "text": "T. cruzi studies have shown that the parasite has tropism for almost all phagocytic and non-phagocytic nucleated cells. Many cellular and molecular events involved in mammalian host cell infection are still not fully understood, though focused research has now clarified some of them. It is thus already known that key events in T. cruzi internalization in host cells are binding and adhesion to the plasma membrane (PM), triggering a specific signaling cascade activating mechanisms for parasite internalization and PV formation.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Molecules Involved in Trypanosoma cruzi Entry into Host Cells"
+    },
+    {
+      "id": "p_d916d510",
+      "text": "T. cruzi's surface is covered by a dense glycocalyx whose composition is characteristic of each stage in the parasite's lifecycle [18]. The nature of the carbohydrates on the parasite's surface largely depends on unique changes in their composition during differentiation and lifecycle [19]. The most abundant and relevant parasite surface molecules are free glycoinositolphospholipids (GIPLs), along with the mucins which are glycoproteins bound to PM via a glycosylphosphatidylinositol (GPI) anchor [20,21].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "[18]",
+          "offset_start": 130,
+          "offset_end": 134
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19]",
+          "offset_start": 286,
+          "offset_end": 290
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20,",
+          "offset_start": 501,
+          "offset_end": 505
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "21]",
+          "offset_start": 505,
+          "offset_end": 508
+        }
+      ],
+      "head_section": "Molecules Involved in Trypanosoma cruzi Entry into Host Cells"
+    },
+    {
+      "id": "p_d3f75d26",
+      "text": "Many molecules are involved in T. cruzi adhesion to host cell PM and invasion; they have been grouped into various families (Table 1). E: epimastigote, A: amastigote, MT: metacyclic trypomastigote, BT: bloodstream trypomastigote.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Molecules Involved in Trypanosoma cruzi Entry into Host Cells"
+    },
+    {
+      "id": "p_06694f8e",
+      "text": "T. cruzi is covered by a dense layer of mucin-type glycoproteins; these have carbohydrate residues which can interact with the host cell surface. These proteins are encoded by regions accounting for around 1% of the parasite's genome and are characteristic and distributed in large amounts on the cell body, the flagellum and the flagellar pocket of different forms of parasite development [20]. These proteins consist of 50-200 amino acids, having a large amount of O-glycosylated serine and threonine residues; this makes the mucins highly hydrophilic [21]. As a large amount of these molecules are expressed in T. cruzi trypomastigotes and amastigotes, it is considered that they participate in cell adhesion and invasion; host immune responses suggest that they are also involved in the parasite's immune system evasion mechanisms due to variation in the core of mucin-type polypeptides expressed during the parasite's mammalian stages [22].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20]",
+          "offset_start": 390,
+          "offset_end": 394
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "[21]",
+          "offset_start": 554,
+          "offset_end": 558
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22]",
+          "offset_start": 940,
+          "offset_end": 944
+        }
+      ],
+      "head_section": "The Mucins"
+    },
+    {
+      "id": "p_1b14ef90",
+      "text": "Taking their sequence identity into account, the genes encoding T. cruzi mucins have been classified into two families called TcMUC and TcSMUG [22,23]. The TcMUC genes encode three groups of mucins in terms of their central domains: TcMUC I and II are distributed on bloodstream amastigote and trypomastigote forms' surface [24] and TcMUC III, which is called trypomastigote small surface antigen (TSAA) [25]. The TcSMUG gene encodes small (S) and large (L) groups of mucins, according to the size of their encoding mRNA. The S group is found in epimastigotes and metacyclic trypomastigotes and encodes N-glycosylated 35-50 kDa (Gp35/50) mucins, which are the main acceptors of the sialic acid transferred from the trans-sialidases on the parasite's surface [26][27][28]. The L group encoding mucin-type glycoconjugates are not sialic acid acceptors and are only present on the parasite's surface during epimastigote and metacyclic trypomastigote stages [29][30][31].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22,",
+          "offset_start": 143,
+          "offset_end": 147
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23]",
+          "offset_start": 147,
+          "offset_end": 150
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "[24]",
+          "offset_start": 324,
+          "offset_end": 328
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "[25]",
+          "offset_start": 404,
+          "offset_end": 408
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "[26]",
+          "offset_start": 758,
+          "offset_end": 762
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 762,
+          "offset_end": 766
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 766,
+          "offset_end": 770
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29]",
+          "offset_start": 954,
+          "offset_end": 958
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "[30]",
+          "offset_start": 958,
+          "offset_end": 962
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 962,
+          "offset_end": 966
+        }
+      ],
+      "head_section": "The Mucins"
+    },
+    {
+      "id": "p_1ea0e2f1",
+      "text": "Like the mucins, the trans-sialidases (TS) are distributed all over the body, the parasite's flagellum and flagellar pocket [57]. The TS superfamily is divided into four groups of proteins according to the identity of the sequence and such molecules' functional properties [58]. Group I consists of proteins with trans-sialidase activity (sialic acid transfer from host cell glycoconjugates to trypomastigote mucins [32]) and/or neuraminidase ac-tivity (when acceptor molecules are not suitable for receiving sialic acid, it is released to the milieu) [33,34]. T. cruzi sialylation is a key event for its viability and propagation in host cells [59,60], and neuraminidase activity is a key element for parasite internalization [35,36]. T. cruzi neuraminidase (TCNA) and shed acute phase antigen (SAPA) are the TS Group I members in the bloodstream trypomastigote stage and epimastigote transsialidase (TS-epi) [31] in the epimastigote stage. Both SAPA and TCNA are GPI-anchored to the parasite's PM, whereas TS-epi is not GPI-anchored; it has been predicted that the membrane anchoring of the latter is due to a transmembrane C-terminal domain [31,37].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "[57]",
+          "offset_start": 124,
+          "offset_end": 128
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "[58]",
+          "offset_start": 273,
+          "offset_end": 277
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "[32]",
+          "offset_start": 416,
+          "offset_end": 420
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "[33,",
+          "offset_start": 552,
+          "offset_end": 556
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "34]",
+          "offset_start": 556,
+          "offset_end": 559
+        },
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "[59,",
+          "offset_start": 645,
+          "offset_end": 649
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "60]",
+          "offset_start": 649,
+          "offset_end": 652
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "[35,",
+          "offset_start": 727,
+          "offset_end": 731
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "36]",
+          "offset_start": 731,
+          "offset_end": 734
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 910,
+          "offset_end": 914
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31,",
+          "offset_start": 1144,
+          "offset_end": 1148
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "37]",
+          "offset_start": 1148,
+          "offset_end": 1151
+        }
+      ],
+      "head_section": "The Trans-Sialidase Superfamily"
+    },
+    {
+      "id": "p_a760b8a5",
+      "text": "Group II consists of members of the GP85 surface glycoprotein family, such as ASP-1, ASP-2, TSA-1, Tc85, SA85, GP82 and GP90, which have been associated with binding to and invasion of host cells and are GPI-anchored to the parasite membrane [38,39,51,61]. Amastigote surface proteins 1 and 2 (ASP-1 and ASP-2) and trypomastigote surface antigen 1 (TSA-1) represent specific targets for specific CD8+ lymphocytes during a cytotoxic response to T. cruzi, and it has been seen that they can intensely stimulate antibody (Ab) formation in infected mice and humans [7,31,38]. Glycoprotein surface antigen 85 (SA85) is expressed in bloodstream amastigote and trypomastigote forms [40]. T. cruzi 85 (Tc85, due to its 85 kDa molecular weight) occurs abundantly in bloodstream trypomastigotes and can bind to different host receptor molecules, i.e., some extracellular matrix ones (cytokeratin 18, fibronectin and laminin) and others located on monocyte, neutrophil or fibroblast cell surface [40][41][42][43]. GP82 and GP90 are glycoproteins expressed on the metacyclic trypomastigote surface [44,45]. GP82 can activate parasite internalization following its adhesion to host cells [40, [46][47][48]. GP90 in metacyclic trypomastigote form lacks enzyme activity [48] but seems to be a negative regulator of parasite invasion, while having an antiphagocytic effect during bloodstream amastigote and trypomastigote stages; this is mediated by the elimination of the carbohydrate residues necessary for parasite internalization by possible glucosidase activity [8,49,50].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "[38,",
+          "offset_start": 242,
+          "offset_end": 246
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "39,",
+          "offset_start": 246,
+          "offset_end": 249
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "51,",
+          "offset_start": 249,
+          "offset_end": 252
+        },
+        {
+          "type": "bibr",
+          "target": "#b60",
+          "text": "61]",
+          "offset_start": 252,
+          "offset_end": 255
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 561,
+          "offset_end": 564
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "31,",
+          "offset_start": 564,
+          "offset_end": 567
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "38]",
+          "offset_start": 567,
+          "offset_end": 570
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[40]",
+          "offset_start": 675,
+          "offset_end": 679
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[40]",
+          "offset_start": 985,
+          "offset_end": 989
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "[41]",
+          "offset_start": 989,
+          "offset_end": 993
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "[42]",
+          "offset_start": 993,
+          "offset_end": 997
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "[43]",
+          "offset_start": 997,
+          "offset_end": 1001
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "[44,",
+          "offset_start": 1086,
+          "offset_end": 1090
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "45]",
+          "offset_start": 1090,
+          "offset_end": 1093
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "[46]",
+          "offset_start": 1180,
+          "offset_end": 1184
+        },
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "[47]",
+          "offset_start": 1184,
+          "offset_end": 1188
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 1188,
+          "offset_end": 1192
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 1255,
+          "offset_end": 1259
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 1551,
+          "offset_end": 1554
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "49,",
+          "offset_start": 1554,
+          "offset_end": 1557
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "50]",
+          "offset_start": 1557,
+          "offset_end": 1560
+        }
+      ],
+      "head_section": "The Trans-Sialidase Superfamily"
+    },
+    {
+      "id": "p_318612eb",
+      "text": "Group III is formed by surface proteins in bloodstream trypomastigotes, and includes CRP, FL160, CEA and TESA. These proteins can inhibit classical and alternative complement activation pathways, which could be a way of protecting the trypomastigote form against lysis by the host [8,51,52]. The trypomastigote excreted-secreted antigen (TESA) is distributed on the cell membrane, while the complement regulatory protein (CRP) provides the parasite with protection against host complement lytic activity. Flagellar 160 (FL160) and chronic exoantigen (CEA) proteins are membrane proteins associated with the trypomastigote flagellum [53][54][55]. Group IV consists of genes encoding trypomastigote surface antigens whose biological function remains unknown; a protein representative of this group would be the T. cruzi 13 protein (Tc13), which has been shown to be highly antigenic and is found in metacyclic trypomastigotes [56].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 281,
+          "offset_end": 284
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "51,",
+          "offset_start": 284,
+          "offset_end": 287
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "52]",
+          "offset_start": 287,
+          "offset_end": 290
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "[53]",
+          "offset_start": 632,
+          "offset_end": 636
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[54]",
+          "offset_start": 636,
+          "offset_end": 640
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[55]",
+          "offset_start": 640,
+          "offset_end": 644
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "[56]",
+          "offset_start": 924,
+          "offset_end": 928
+        }
+      ],
+      "head_section": "The Trans-Sialidase Superfamily"
+    },
+    {
+      "id": "p_87be3162",
+      "text": "Although all the aforementioned T. cruzi ligands have been associated with phagocytic and non-phagocytic cell adhesion and invasion, it is still not clear what happens to each specific cell group following parasite adhesion [31].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 224,
+          "offset_end": 228
+        }
+      ],
+      "head_section": "The Trans-Sialidase Superfamily"
+    },
+    {
+      "id": "p_9c26f320",
+      "text": "T. cruzi has a complex lifecycle, involving an obligate intracellular stage during which parasite replication occurs. It has been clearly established that gastric mucosa cells, cardiomyocytes, smooth myocytes and dendritic cells are the parasite's target cells; however, little is known about other specific cell types which could be invaded in different tissues during acute and chronic T. cruzi infection. The parasite can infect most nucleated cell types in culture; however, associating this with different T. cruzi strains' genetic and biological diversity and the parasite strain-host cell combinations which have been used has not resulted in a coherent universal cell model for studying parasite invasion.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Overall Steps for Trypanosoma cruzi Entry into Target"
+    },
+    {
+      "id": "p_4e46ff45",
+      "text": "Nevertheless, advances have been made regarding understanding host cell recognition mechanisms and T. cruzi trypomastigote signaling and invasion [62]. T. cruzi invasion of different host cells involves a series of complex interactions between the parasite, the extracellular matrix and target cells; these have been described as a series of steps called mobilization, adhesion, recognition and internalization (Figure 1). These steps and the cellular and molecular mechanisms involved in them have proved difficult to predict because the studies undertaken for such a purpose used different T. cruzi strains, the parasite development stage for studying the aforementioned events has varied, the trypomastigote form used has been modified (bloodstream and/or metacyclic) and the same host cell line type has not always been taken into account for the different assays [8,63]. A schematic representation of T. cruzi invasion of host target cells is shown in Figure 2, mentioning the main parasite and host cell molecules involved with each mechanism.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 868,
+          "offset_end": 871
+        },
+        {
+          "type": "bibr",
+          "target": "#b62",
+          "text": "63]",
+          "offset_start": 871,
+          "offset_end": 874
+        }
+      ],
+      "head_section": "Overall Steps for Trypanosoma cruzi Entry into Target"
+    },
+    {
+      "id": "p_b0e6f975",
+      "text": "T. cruzi trypomastigotes represent the parasite's most specialized stage; they circulate in the blood, thereby presenting the likelihood of a great variety of tissues becoming infected. The trypomastigotes can bind to extracellular matrix components (EMCs) and use them for mobilizing towards host cells, this being an important characteristic regarding how T. cruzi infection becomes established [64]. Trypomastigote molecules from the transsialidase (TS) superfamily can bind to host EMCs such as laminin, collagen, fibronectin thrombospondin and heparan sulphate proteoglycans. Some members of the TS superfamily contain the RGD motif (arginine-glycine-aspartic acid) which has been characterized as an integrin binding domain [65]. Dispersed gene family-1 (DGF-1) superfamily members also contain RGD motifs and carbohydrate binding sequences, indicating their role in binding to EMCs [66].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b63",
+          "text": "[64]",
+          "offset_start": 397,
+          "offset_end": 401
+        },
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "[65]",
+          "offset_start": 730,
+          "offset_end": 734
+        },
+        {
+          "type": "bibr",
+          "target": "#b65",
+          "text": "[66]",
+          "offset_start": 889,
+          "offset_end": 893
+        }
+      ],
+      "head_section": "Mobilization in the Extracellular Matrix"
+    },
+    {
+      "id": "p_d82b1e76",
+      "text": "The first step in parasite interaction with host cells requires the recognition of parasite surface molecules by their respective receptors on the host cell membrane. Some members of the Apicomplexa family are associated with a phenomenon mediated by molecules secreted by the parasite during this invasion phase, i.e., the cruzipain cysteine protease which is secreted in the flagellar pocket; various studies have shown that it mediates T. cruzi host cell infectivity through the cleavage of a high molecular weight kininogen, thereby producing short-lived kinins which bind to the bradykinin receptor, stimulating Ca 2+ release mediated by inositol triphosphate (IP3), a very relevant event in parasite internalization by host cells [67][68][69].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b66",
+          "text": "[67]",
+          "offset_start": 736,
+          "offset_end": 740
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[68]",
+          "offset_start": 740,
+          "offset_end": 744
+        },
+        {
+          "type": "bibr",
+          "target": "#b68",
+          "text": "[69]",
+          "offset_start": 744,
+          "offset_end": 748
+        }
+      ],
+      "head_section": "Adhesion to Host Cell Membrane"
+    },
+    {
+      "id": "p_6079cec0",
+      "text": "Adhesion has been experimentally shown to occur at low temperatures (i.e., 4 • C) and can be inhibited by molecules such as cytochalasins, thereby avoiding actin polymerization; however, parasite adhesion to the host cell PM does not necessarily mean that it will be invaded [27]. It has been suggested that surface glycoproteins' β-galactose (β-Gal) residues promote parasite binding and entry into host cells since it is thought that soluble lectin family galectins binding to glycoconjugates containing β-Gal (i.e., parasite surface glucans) can become associated with host cell membrane glucans to form a complex cell surface network for optimal receptor spacing and signaling [70][71][72].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 275,
+          "offset_end": 279
+        },
+        {
+          "type": "bibr",
+          "target": "#b69",
+          "text": "[70]",
+          "offset_start": 681,
+          "offset_end": 685
+        },
+        {
+          "type": "bibr",
+          "target": "#b70",
+          "text": "[71]",
+          "offset_start": 685,
+          "offset_end": 689
+        },
+        {
+          "type": "bibr",
+          "target": "#b71",
+          "text": "[72]",
+          "offset_start": 689,
+          "offset_end": 693
+        }
+      ],
+      "head_section": "Adhesion to Host Cell Membrane"
+    },
+    {
+      "id": "p_1c624b78",
+      "text": "The key to T. cruzi trypomastigote survival is that they can come into contact with the host cell surface once they have become mobilized in the EMC, forming stable interactions prior to entering the cytoplasm via surface glycoproteins (mucins and trans-sialidases), binding to their cell surface receptors and avoiding protease action. Such molecules have many functions since they can be adhesins, destroy EMCs, modify ligands, help in avoiding the immune system or activate signaling cascades in both the parasite and host cells [65,73,74]. A very important event in parasite recognition consists of surface mucins becoming modified by the sialic acid eliminated from the host cell membrane by transsialidase action [59,75].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "[65,",
+          "offset_start": 532,
+          "offset_end": 536
+        },
+        {
+          "type": "bibr",
+          "target": "#b72",
+          "text": "73,",
+          "offset_start": 536,
+          "offset_end": 539
+        },
+        {
+          "type": "bibr",
+          "target": "#b73",
+          "text": "74]",
+          "offset_start": 539,
+          "offset_end": 542
+        },
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "[59,",
+          "offset_start": 719,
+          "offset_end": 723
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "75]",
+          "offset_start": 723,
+          "offset_end": 726
+        }
+      ],
+      "head_section": "Recognition by Host Cell Membrane"
+    },
+    {
+      "id": "p_32e1ea66",
+      "text": "The presence of highly specialized regions or microdomains called lipid rafts is another important factor for parasite recognition as they coordinate and regulate cell signalingassociated events by temporally and spatially organizing membrane proteins for anchoring to the PM by the GPI motif (i.e., GPI-anchored proteins are highly concentrated in lipid rafts) [76]. Cell signaling triggered by coordinating events between surfaces and cholesterol eliminators via the lipid rafts affecting membrane fluidity and raft reorganization is also relevant for parasite recognition [77][78][79]. Regarding cardiovascular cells, other molecules associated with trypomastigote recognition have been described, such as endothelin 1 and bradykinin receptors [80]. The recognition of trypomastigote and amastigote parasite forms by the interaction of different surface molecules with the host cell membrane to enable invasion is discussed below.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[76]",
+          "offset_start": 362,
+          "offset_end": 366
+        },
+        {
+          "type": "bibr",
+          "target": "#b76",
+          "text": "[77]",
+          "offset_start": 575,
+          "offset_end": 579
+        },
+        {
+          "type": "bibr",
+          "target": "#b77",
+          "text": "[78]",
+          "offset_start": 579,
+          "offset_end": 583
+        },
+        {
+          "type": "bibr",
+          "target": "#b78",
+          "text": "[79]",
+          "offset_start": 583,
+          "offset_end": 587
+        },
+        {
+          "type": "bibr",
+          "target": "#b79",
+          "text": "[80]",
+          "offset_start": 747,
+          "offset_end": 751
+        }
+      ],
+      "head_section": "Recognition by Host Cell Membrane"
+    },
+    {
+      "id": "p_d72bae55",
+      "text": "Trypomastigote-expressed trans-sialidases GPI-anchored to the parasite membrane have a catalytic N-terminal region and a C-terminal region containing SAPA tandem repeats. The trans-sialidases transfer sialic acid to trypomastigote PM mucins; such sialylation provides the parasite with complement resistance, this being important in invasion [60,81]. Host cell invasion by metacyclic trypomastigotes is mediated by a specific surface glycoprotein (gp82) which can activate a signaling pathway mediating tyrosine residue phosphorylation and becomes Ca 2+ -dependent in host cells following trypomastigote adhesion; this is necessary for continuing invasion and subsequent internalization since binding to its receptor induces lysosome dissemination and the exocytosis required for PV formation [39,45,46,82,83]. Recent experiments have provided data suggesting that metacyclic trypomastigote invasion is achieved by gp82 being recognized by its receptor, i.e., lysosomal associated membrane protein-2 (LAMP-2) [84,85].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "[60,",
+          "offset_start": 342,
+          "offset_end": 346
+        },
+        {
+          "type": "bibr",
+          "target": "#b80",
+          "text": "81]",
+          "offset_start": 346,
+          "offset_end": 349
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "[39,",
+          "offset_start": 793,
+          "offset_end": 797
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "45,",
+          "offset_start": 797,
+          "offset_end": 800
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "46,",
+          "offset_start": 800,
+          "offset_end": 803
+        },
+        {
+          "type": "bibr",
+          "target": "#b81",
+          "text": "82,",
+          "offset_start": 803,
+          "offset_end": 806
+        },
+        {
+          "type": "bibr",
+          "target": "#b82",
+          "text": "83]",
+          "offset_start": 806,
+          "offset_end": 809
+        },
+        {
+          "type": "bibr",
+          "target": "#b83",
+          "text": "[84,",
+          "offset_start": 1009,
+          "offset_end": 1013
+        },
+        {
+          "type": "bibr",
+          "target": "#b84",
+          "text": "85]",
+          "offset_start": 1013,
+          "offset_end": 1016
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_1253af6f",
+      "text": "Trypomastigote gp90 (appearing to have glucosidase activity) has a regulator effect mediated by the elimination of carbohydrate residues which are necessary for parasite internalization, thereby avoiding host cell invasion. This effect has been associated with a lack of stimulation of Ca 2+ intracellular current necessary for internalization in both host cells and the parasite [27,82,86]. It has been shown that reduced gp90 expression on parasite surface conditions increased parasite invasion of host cells, suggesting that gp90 avoids gp82 being able to bind to its host cell membrane ligand, thereby negatively affecting parasite invasion [27,63,87,88].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27,",
+          "offset_start": 380,
+          "offset_end": 384
+        },
+        {
+          "type": "bibr",
+          "target": "#b81",
+          "text": "82,",
+          "offset_start": 384,
+          "offset_end": 387
+        },
+        {
+          "type": "bibr",
+          "target": "#b85",
+          "text": "86]",
+          "offset_start": 387,
+          "offset_end": 390
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27,",
+          "offset_start": 646,
+          "offset_end": 650
+        },
+        {
+          "type": "bibr",
+          "target": "#b62",
+          "text": "63,",
+          "offset_start": 650,
+          "offset_end": 653
+        },
+        {
+          "type": "bibr",
+          "target": "#b86",
+          "text": "87,",
+          "offset_start": 653,
+          "offset_end": 656
+        },
+        {
+          "type": "bibr",
+          "target": "#b87",
+          "text": "88]",
+          "offset_start": 656,
+          "offset_end": 659
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_f27a7197",
+      "text": "It has also been proposed that gp90 plays a negative regulator role in trypomastigote internalization, this being mainly associated with this molecule's ability to inhibit lysosomal dissemination within host cells [48]. gp90 has been shown to play a relevant role in T. cruzi infection by oral route and it has also been shown that the course of infection can vary depending on the gp90 isoform expressed in a determined parasite strain. Strains expressing gp90 susceptible to degradation by gastric pepsin at acid pH have been shown to have high gastric epithelial cell invasion rates, while strains expressing gp90 which are resistant to digestion by pepsin have been shown to have poor internalization [89,90]. gp90 thus plays a decisive role in modulating T. cruzi invasion of host cells.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 214,
+          "offset_end": 218
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[89,",
+          "offset_start": 705,
+          "offset_end": 709
+        },
+        {
+          "type": "bibr",
+          "target": "#b89",
+          "text": "90]",
+          "offset_start": 709,
+          "offset_end": 712
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_5a08fc31",
+      "text": "Trans-sialidase Tc85 is also abundant in the trypomastigotes and forms a group of GPI-anchored glycoproteins having similar molecular weights but different isoelectric points (pI), which can become ligated to host cell membrane receptors such as cytokeratin 18 [65]. It has been shown that using monoclonal antibodies (mAbs) targeting Tc85 has inhibited host cell invasion rate by 50-96% [65,91,92]. The GGIALAG sequence is the region involved in Tc85 adhesion to cells; it is found in the prokineticin-2 receptor (PKR2) as a ligand for T. cruzi infection. The site for Tc85 binding to PKR2 is located in the molecule's C-terminal extreme, upstream of the conserved FLY sequence which has been shown to be implicated in parasite invasion. PKR2 is a receptor which is formed by seven α-helix transmembrane segments and is mainly located in the central nervous system (CNS), the peripheral organs and mature blood cells. As PKR2 is widely distributed, it could be a suitable receptor for natural infection by trypomastigotes, contributing to parasite dissemination in mammals [93].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "[65]",
+          "offset_start": 261,
+          "offset_end": 265
+        },
+        {
+          "type": "bibr",
+          "target": "#b64",
+          "text": "[65,",
+          "offset_start": 388,
+          "offset_end": 392
+        },
+        {
+          "type": "bibr",
+          "target": "#b90",
+          "text": "91,",
+          "offset_start": 392,
+          "offset_end": 395
+        },
+        {
+          "type": "bibr",
+          "target": "#b91",
+          "text": "92]",
+          "offset_start": 395,
+          "offset_end": 398
+        },
+        {
+          "type": "bibr",
+          "target": "#b92",
+          "text": "[93]",
+          "offset_start": 1074,
+          "offset_end": 1078
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_fbf6193a",
+      "text": "Glycoproteins called surface mucins have also been involved in the parasite recognition of host cells and their subsequent invasion since they interact with protein membrane surface receptors through the participation of their carbohydrate residues in parasite recognition and invasion of the host cell membrane. The mucins could trigger Ca 2+ mobilization in host cells; this is directly related to the initial parasite invasion phase [22,24,82]. Metacyclic trypomastigote mucins have 35-50 kDa molecular weight (gp35/50) and Abs targeting their carbohydrate residues have been used to inhibit host cell invasion by the parasite [94]. gp35/50 mucins mainly found in CL strain trypomastigotes have been shown to be able to resist digestion by proteases and are responsible for protecting this parasite form during infection by oral route [90,95]. Mucins from host cell-derived trypomastigotes weigh 60-200 kDa after having completed the intracellular replication cycle; they all have the Ssp-3 epitope containing sialic acid which is crucial for cell adhesion and invasion and which could be involved in regulating the complement cascade [35]. These mucins' O-oligosaccharides differ from those of insect stage mucins (epimastigotes) since they have terminal Gal(α1,3)Gal epitopes, which are the main target of the humoral immune response system [96]. The Gp83 glycoprotein is another ligand used by trypomastigotes for binding to and entering phagocytic and non-phagocytic cells [94,97].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "[22,",
+          "offset_start": 436,
+          "offset_end": 440
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "24,",
+          "offset_start": 440,
+          "offset_end": 443
+        },
+        {
+          "type": "bibr",
+          "target": "#b81",
+          "text": "82]",
+          "offset_start": 443,
+          "offset_end": 446
+        },
+        {
+          "type": "bibr",
+          "target": "#b93",
+          "text": "[94]",
+          "offset_start": 630,
+          "offset_end": 634
+        },
+        {
+          "type": "bibr",
+          "target": "#b89",
+          "text": "[90,",
+          "offset_start": 838,
+          "offset_end": 842
+        },
+        {
+          "type": "bibr",
+          "target": "#b94",
+          "text": "95]",
+          "offset_start": 842,
+          "offset_end": 845
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "[35]",
+          "offset_start": 1138,
+          "offset_end": 1142
+        },
+        {
+          "type": "bibr",
+          "target": "#b95",
+          "text": "[96]",
+          "offset_start": 1346,
+          "offset_end": 1350
+        },
+        {
+          "type": "bibr",
+          "target": "#b93",
+          "text": "[94,",
+          "offset_start": 1480,
+          "offset_end": 1484
+        },
+        {
+          "type": "bibr",
+          "target": "#b96",
+          "text": "97]",
+          "offset_start": 1484,
+          "offset_end": 1487
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_3dd36e9b",
+      "text": "Some parasite proteases, such as cruzipain, oligopeptidase-B and Tc80, have been associated with host cell invasion. Cruzipain is a highly mannosylated cysteine protease located in epimastigotes' endosome-lysosome system and on the surface of epimastigotes and amastigote-trypomastigote transitional forms. It is secreted in the parasite's flagellar pocket and has been described as cleaving high molecular weight kininogen in host cells, creating short-lived kinins which bind to the bradykinin receptor to stimulate IP3-mediated Ca 2+ release, with such a pathway being associated with parasite internalization [67]. Oligopeptidase-B is a serine endopeptidase secreted by trypomastigotes and seems to indirectly induce a transitory increase in Ca 2+ concentration during parasite invasion [98,99]. Tc80 is a prolyl oligopeptidase which hydrolyses fibronectin and collagen type I and IV and, more than being associated with parasite adhesion to and recognition of host cells, represents an important intermediary in parasite mobilization through EMCs [100].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b66",
+          "text": "[67]",
+          "offset_start": 613,
+          "offset_end": 617
+        },
+        {
+          "type": "bibr",
+          "target": "#b97",
+          "text": "[98,",
+          "offset_start": 791,
+          "offset_end": 795
+        },
+        {
+          "type": "bibr",
+          "target": "#b98",
+          "text": "99]",
+          "offset_start": 795,
+          "offset_end": 798
+        },
+        {
+          "type": "bibr",
+          "target": "#b99",
+          "text": "[100]",
+          "offset_start": 1052,
+          "offset_end": 1057
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_0619e442",
+      "text": "Other studies have been carried out with many types of host cell; they have tried to link some molecules to parasite recognition; for example, invasion was blocked in cytochalasin B-treated macrophages and trypomastigote invasion became altered in Vero cells and muscle cells of chicken treated with concanavalin-A, phytohemagglutinin, wheat germ agglutinin, ricin, trypsin and periodate, also highlighting the participation of surface proteins and glycoproteins during invasion [8,101,102]. TLR-4 and TLR-9 are Toll-like receptors (TLRs) which recognize T. cruzi. It has been described that TLR2/CD14 acts as mucins' GPI domain receptor and that GIPLs induce trypomastigote phagocytosis [103][104][105][106].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 479,
+          "offset_end": 482
+        },
+        {
+          "type": "bibr",
+          "target": "#b100",
+          "text": "101,",
+          "offset_start": 482,
+          "offset_end": 486
+        },
+        {
+          "type": "bibr",
+          "target": "#b101",
+          "text": "102]",
+          "offset_start": 486,
+          "offset_end": 490
+        },
+        {
+          "type": "bibr",
+          "target": "#b102",
+          "text": "[103]",
+          "offset_start": 688,
+          "offset_end": 693
+        },
+        {
+          "type": "bibr",
+          "target": "#b103",
+          "text": "[104]",
+          "offset_start": 693,
+          "offset_end": 698
+        },
+        {
+          "type": "bibr",
+          "target": "#b104",
+          "text": "[105]",
+          "offset_start": 698,
+          "offset_end": 703
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[106]",
+          "offset_start": 703,
+          "offset_end": 708
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_a7132792",
+      "text": "It has also been observed that TLR-9 is activated by CpG-rich methylated DNA and T. cruzi DNA in macrophages [105]. The TGF-β receptor facilitates the recognition of T. cruzi in epithelial cells; although the trypomastigote ligand molecule remains unknown, it has been suggested that a similar factor to TGF-β having a phosphatidylserine residue could be an activator for this receptor [107,108]. Endothelin-1 receptors are also used by trypomastigotes in recognizing cardiovascular cells and tissues submitted to some type of stress or lesion and are particularly important during trypomastigote invasion of cardiomyocytes and endothelial cells, probably conditioning Chagas' cardio-vasculopathy development [80]. It has also been seen that the nerve growth factor tyrosine kinase-A (TrkA) receptor on neurons and dendritic cells participates in T. cruzi invasion through trypomastigote trans-sialidases [109], as does the tyrosine kinase C (TrkC) receptor on neurons and glial cells by the parasite-derived neurotrophic factor (PDNF) and the TS [110].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b104",
+          "text": "[105]",
+          "offset_start": 109,
+          "offset_end": 114
+        },
+        {
+          "type": "bibr",
+          "target": "#b106",
+          "text": "[107,",
+          "offset_start": 386,
+          "offset_end": 391
+        },
+        {
+          "type": "bibr",
+          "target": "#b107",
+          "text": "108]",
+          "offset_start": 391,
+          "offset_end": 395
+        },
+        {
+          "type": "bibr",
+          "target": "#b79",
+          "text": "[80]",
+          "offset_start": 709,
+          "offset_end": 713
+        },
+        {
+          "type": "bibr",
+          "target": "#b108",
+          "text": "[109]",
+          "offset_start": 905,
+          "offset_end": 910
+        },
+        {
+          "type": "bibr",
+          "target": "#b109",
+          "text": "[110]",
+          "offset_start": 1047,
+          "offset_end": 1052
+        }
+      ],
+      "head_section": "Trypomastigote"
+    },
+    {
+      "id": "p_488fedbc",
+      "text": "Regarding the amastigotes, the surface mechanisms and molecules associated with adherence to and invasion of host cells are still not clear. A carbohydrate epitope and a 21kDa protein have been identified which could be implicated in amastigote recognition since they have inhibited amastigote invasion of targeted cells by being recognized by mAbs [111,112].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b110",
+          "text": "[111,",
+          "offset_start": 349,
+          "offset_end": 354
+        },
+        {
+          "type": "bibr",
+          "target": "#b111",
+          "text": "112]",
+          "offset_start": 354,
+          "offset_end": 358
+        }
+      ],
+      "head_section": "Amastigote"
+    },
+    {
+      "id": "p_58c44ff1",
+      "text": "Following parasite adhesion to and recognition of the host cell membrane, infection continues via parasite internalization in the cytoplasm. It has been suggested that internalization could occur when the parasite's environmental temperature is higher than 18 • C [113]. Various mechanisms by which the parasite could become internalized have been postulated, such as phagocytosis and endocytosis, thereby enabling the parasite to enter host cells and become isolated in the cytoplasm within the PV, which protects it from lysosomal destruction while undergoing its intracellular replication cycle [114].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b112",
+          "text": "[113]",
+          "offset_start": 264,
+          "offset_end": 269
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[114]",
+          "offset_start": 598,
+          "offset_end": 603
+        }
+      ],
+      "head_section": "Internalization into Target Host Cells"
+    },
+    {
+      "id": "p_fcf8e39d",
+      "text": "The molecules involved in endocytic mechanisms for parasite internalization have not all been described, but a premise has been advanced that this endocytosis pathway begins with parasite recognition of surface molecules by host cell membrane receptors (some mentioned previously). Endocytosis consists of a series of mechanisms, including the clathrin-independent endocytosis pathway, clathrin-mediated endocytosis, caveola mediated-endocytosis, phagocytosis, micropinocytosis and circular dorsal ruffle formation [115,116].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b114",
+          "text": "[115,",
+          "offset_start": 515,
+          "offset_end": 520
+        },
+        {
+          "type": "bibr",
+          "target": "#b115",
+          "text": "116]",
+          "offset_start": 520,
+          "offset_end": 524
+        }
+      ],
+      "head_section": "Internalization into Target Host Cells"
+    },
+    {
+      "id": "p_e263eddc",
+      "text": "Host cells must remodel the actin cytoskeleton (AC) so that they can emit pseudopodtype cytoplasmatic prolongations to ensure successful parasite internalization. It has been seen that phagocytic cells stimulate tyrosine kinases, thereby activating phosphatidylinositol-3 kinase, in turn participating in AC remodeling to enable these pseudopods to be emitted during trypomastigote phagocytosis [117]. Phagocytosis can be activated by various types of ligands and receptors; some associated with pathogens, known as pattern recognition receptors (PRRs), are found on phagocytic cells' cellular membrane and are known as Fc receptors, complement receptors, Toll-like receptors, scavenger receptors, mannose receptors and EMC receptors [118,119].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[117]",
+          "offset_start": 395,
+          "offset_end": 400
+        },
+        {
+          "type": "bibr",
+          "target": "#b117",
+          "text": "[118,",
+          "offset_start": 734,
+          "offset_end": 739
+        },
+        {
+          "type": "bibr",
+          "target": "#b118",
+          "text": "119]",
+          "offset_start": 739,
+          "offset_end": 743
+        }
+      ],
+      "head_section": "Phagocytosis"
+    },
+    {
+      "id": "p_04a4d7bb",
+      "text": "The signaling so triggered depends on the chemical nature of the receptors used; once stimulated, they cause the phosphorylation of the tyrosine kinases responsible for activating AC remodeling. Some molecules such as Rac1, Rac2, Rho, Cdc 42 and the phosphoinositols (phosphatidylinositol-4,5-bisphosphate and phosphatidylinositol-3,4,5-triphosphate) participate following their activation in the actin remodeling during phagocytosis caused by pseudopod formation [117]. Phospholipases A and D have also been seen to be involved in phagocytosis [120]. It has been suggested that using cytochalasin-B with different cell lines (peritoneal macrophages, L929, HeLa and bovine fetal fibroblasts) can block AC remodeling and that trypomastigotes invade host cells using the phagocytosis mechanism [121].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[117]",
+          "offset_start": 464,
+          "offset_end": 469
+        },
+        {
+          "type": "bibr",
+          "target": "#b119",
+          "text": "[120]",
+          "offset_start": 545,
+          "offset_end": 550
+        },
+        {
+          "type": "bibr",
+          "target": "#b120",
+          "text": "[121]",
+          "offset_start": 792,
+          "offset_end": 797
+        }
+      ],
+      "head_section": "Phagocytosis"
+    },
+    {
+      "id": "p_46457500",
+      "text": "Regarding cardiomyocytes, it has been shown that trypomastigotes induce phagocytosis by pseudopod formation [122,123]; other mechanisms (such as micropinocytosis, clathrin-mediated endocytosis and microdomains) have been included recently as they participate in the membrane constituted by lipid rafts and in the mechanisms associated with phagocytosis [115]. Amastigotes seem to have induced phagocytosis for non-phagocytic and phagocytic cells (macrophages) in the different strains which have been studied [124]. In vitro assays have demonstrated that amastigotes can also induce phagocytosis by remodeling the AC in experiments with cytochalasin D-treated host cells [125].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b121",
+          "text": "[122,",
+          "offset_start": 108,
+          "offset_end": 113
+        },
+        {
+          "type": "bibr",
+          "target": "#b122",
+          "text": "123]",
+          "offset_start": 113,
+          "offset_end": 117
+        },
+        {
+          "type": "bibr",
+          "target": "#b114",
+          "text": "[115]",
+          "offset_start": 353,
+          "offset_end": 358
+        },
+        {
+          "type": "bibr",
+          "target": "#b123",
+          "text": "[124]",
+          "offset_start": 509,
+          "offset_end": 514
+        },
+        {
+          "type": "bibr",
+          "target": "#b124",
+          "text": "[125]",
+          "offset_start": 671,
+          "offset_end": 676
+        }
+      ],
+      "head_section": "Phagocytosis"
+    },
+    {
+      "id": "p_9a8b9d82",
+      "text": "It has been proposed that caveolar lipid rafts could participate in endocytosis via their characteristic proteins, called caveolins 1, 2 and 3; these are found in many cell types and via flat lipid rafts by caveolin-associated proteins called flotillins 1 and 2 [126][127][128]. Cholesterol is another important component in lipid rafts and promotes caveolar structural organization [129]. It has been seen that these rafts are rich in GPI-anchored proteins and that such host cell membrane microdomains are involved in T. cruzi invasion of phagocytic and non-phagocytic cells and have been associated with cholesterol, even though it is not clear whether cholesterol is the molecule acting in parasite recognition or whether the amount of cholesterol in the microdomain is involved in the changes in membrane composition, causing modifications regarding the exposure of the pertinent receptors [77,79,130].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b125",
+          "text": "[126]",
+          "offset_start": 262,
+          "offset_end": 267
+        },
+        {
+          "type": "bibr",
+          "target": "#b126",
+          "text": "[127]",
+          "offset_start": 267,
+          "offset_end": 272
+        },
+        {
+          "type": "bibr",
+          "target": "#b127",
+          "text": "[128]",
+          "offset_start": 272,
+          "offset_end": 277
+        },
+        {
+          "type": "bibr",
+          "target": "#b128",
+          "text": "[129]",
+          "offset_start": 383,
+          "offset_end": 388
+        },
+        {
+          "type": "bibr",
+          "target": "#b76",
+          "text": "[77,",
+          "offset_start": 895,
+          "offset_end": 899
+        },
+        {
+          "type": "bibr",
+          "target": "#b78",
+          "text": "79,",
+          "offset_start": 899,
+          "offset_end": 902
+        },
+        {
+          "type": "bibr",
+          "target": "#b129",
+          "text": "130]",
+          "offset_start": 902,
+          "offset_end": 906
+        }
+      ],
+      "head_section": "Lipid Raft-Mediated Endocytosis"
+    },
+    {
+      "id": "p_3b17bd14",
+      "text": "Macropinocytosis is characterized by the non-selective endocytosis of solute molecules, nutrients, antigens and some pathogens [131]. AC remodeling induces a stimulus triggering the activation of the tyrosine kinase receptors, thereby determining the emission of cell membrane ruffles. Receptor activation triggers some signaling pathways involving Rac1, Rab5, Arf6, PI3K and p21-activated Pak1 kinase [132].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b130",
+          "text": "[131]",
+          "offset_start": 127,
+          "offset_end": 132
+        },
+        {
+          "type": "bibr",
+          "target": "#b131",
+          "text": "[132]",
+          "offset_start": 402,
+          "offset_end": 407
+        }
+      ],
+      "head_section": "Macropinocytosis"
+    },
+    {
+      "id": "p_8666933e",
+      "text": "Macropinocytosis likewise triggers the remodeling of the AC underlying the host cell PM along with the subsequent formation of vesicles called macropinosomes having different forms [133]. Both T. cruzi amastigotes and epimastigotes can use PI3K, Rac and Cdc 42 signaling pathways for invading different types of phagocytic and non-phagocytic host cells. It has been observed that Na + /H + interchangers play a relevant role in macropinocytosis, since blocking them in host cells inhibits parasite internalization while stimulating them increases it [134].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b132",
+          "text": "[133]",
+          "offset_start": 181,
+          "offset_end": 186
+        },
+        {
+          "type": "bibr",
+          "target": "#b133",
+          "text": "[134]",
+          "offset_start": 550,
+          "offset_end": 555
+        }
+      ],
+      "head_section": "Macropinocytosis"
+    },
+    {
+      "id": "p_0ab5119d",
+      "text": "Clathrin-covered vesicles are formed by the self-assembly of clathrin heavy chain trimers associated with light chains. Depending on the type of vesicle content and the adaptor proteins and accessories necessary for vesicle assembly, a signaling pathway is produced using vesicle content for activating a determined cell mechanism [135]. Tyrosine kinase receptors, G protein coupled receptors, transferrin receptors, low-density lipoprotein (LDL) receptors and anthrax toxin receptors all participate in receptor-mediated endocytosis [136].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b134",
+          "text": "[135]",
+          "offset_start": 331,
+          "offset_end": 336
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[136]",
+          "offset_start": 534,
+          "offset_end": 539
+        }
+      ],
+      "head_section": "Receptor-Mediated Endocytosis (Clathrin-Mediated Endocytosis)"
+    },
+    {
+      "id": "p_4e9e8b26",
+      "text": "It has been seen that receptor-mediated endocytosis and AC remodeling are necessary for the internalization of microorganisms such as fungi, bacteria and viruses [115]. Experimental studies have led to observing that LDL lipoprotein receptors (LDLR) are very relevant for invasion and PV (containing T. cruzi) fusion with host cell lysosomes, suggesting that clathrin-mediated endocytosis is a parasite internalization mechanism via LDLR [137].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b114",
+          "text": "[115]",
+          "offset_start": 162,
+          "offset_end": 167
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[137]",
+          "offset_start": 438,
+          "offset_end": 443
+        }
+      ],
+      "head_section": "Receptor-Mediated Endocytosis (Clathrin-Mediated Endocytosis)"
+    },
+    {
+      "id": "p_1910ca21",
+      "text": "It has been shown experimentally that using clathrin-covered vesicle formation inhibitors (hypertonic medium containing saccharose, chlorpromazine hydrochloride and pitstop 2) and small interference RNA (siRNA) has significantly reduced T. cruzi trypomastigote and amastigote internalization in macrophages and epithelial cells. These recent assays have shown that clathrin is found around the parasites from the initial moment of parasite internalization and persists until PV formation, further supporting the idea that clathrin-mediated endocytosis participates in T. cruzi internalization in host cells [138].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b137",
+          "text": "[138]",
+          "offset_start": 607,
+          "offset_end": 612
+        }
+      ],
+      "head_section": "Receptor-Mediated Endocytosis (Clathrin-Mediated Endocytosis)"
+    },
+    {
+      "id": "p_0a42ae98",
+      "text": "PV assembly is produced once the parasite has been recognized by host cells followed by consequent internalization by one of the previously mentioned pathways; the parasite modulates this by regulating PV membrane composition. Rapid lysosome recruitment is required for forming the PV containing T. cruzi; the lysosomes bind to the parasite following its internalization and become mobilized towards this meeting point using the microtubule cytoskeleton and mobilization molecules such as kinesin [10,139].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "[10,",
+          "offset_start": 497,
+          "offset_end": 501
+        },
+        {
+          "type": "bibr",
+          "target": "#b138",
+          "text": "139]",
+          "offset_start": 501,
+          "offset_end": 505
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Assembly"
+    },
+    {
+      "id": "p_14de6fb2",
+      "text": "The host cell PM and lysosome membrane are required for PV formation and the regulation of membrane fusion, cytoplasmatic vesicle trafficking, microtubule reorganization, motor molecule activation, and calcium (Ca 2+ ) and cyclic adenosine monophosphate (cAMP) signaling [140,141]. It has been suggested that early and late endosomes could also be sources of membrane for the PV [142,143]. Early endosomes contain molecular markers in their membranes such as Rab5 and early endosomal antigen-1 (EEA1) as well as an aqueous medium with a pH between 6.0 and 6.5 [144]. These organelles mature and become transformed into late endosomes which modify their main molecular marker Rab5 to Rab7, as well as being characterized by the appearance of other markers such as Rab9, Cd63 and the mannose 6-phosphate receptor. They can become mobilized in the cytoplasm by perinuclear microtubules. LAMP-1 and LAMP-2 proteins protecting acid hydrolases in late endosomes are also acquired during maturation through lysosome fusion in aqueous medium at 4.5 to 5.0 pH [145].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b139",
+          "text": "[140,",
+          "offset_start": 271,
+          "offset_end": 276
+        },
+        {
+          "type": "bibr",
+          "target": "#b140",
+          "text": "141]",
+          "offset_start": 276,
+          "offset_end": 280
+        },
+        {
+          "type": "bibr",
+          "target": "#b141",
+          "text": "[142,",
+          "offset_start": 379,
+          "offset_end": 384
+        },
+        {
+          "type": "bibr",
+          "target": "#b142",
+          "text": "143]",
+          "offset_start": 384,
+          "offset_end": 388
+        },
+        {
+          "type": "bibr",
+          "target": "#b143",
+          "text": "[144]",
+          "offset_start": 560,
+          "offset_end": 565
+        },
+        {
+          "type": "bibr",
+          "target": "#b144",
+          "text": "[145]",
+          "offset_start": 1051,
+          "offset_end": 1056
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Assembly"
+    },
+    {
+      "id": "p_6d19053c",
+      "text": "Early and late endosome participation in the interaction with the PV containing T. cruzi includes the dynamin-mediated Rab5-Rab7 signaling pathway [143,146]. It has been seen experimentally that around 20% of the vacuoles containing T. cruzi in host cells have endosomal markers (EEA1 and Rab5) and close to 20% have lysosomal markers (LAMP-1) [142]. Lysosomal fusion leads to PV acidification, which is fundamental for the T. cruzi intracellular replication cycle to occur [147]. Another essential event in PV assembly concerns parasite internalization in host cells inducing a signaling cascade, causing a bidirectional increase in intracellular calcium concentration which is responsible for cytoskeleton reorganization. This in turn is enabled via selected donors' membrane movement and fusion and the appearance of the PV close to the parasite's cell membrane invagination site [139,[148][149][150].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b142",
+          "text": "[143,",
+          "offset_start": 147,
+          "offset_end": 152
+        },
+        {
+          "type": "bibr",
+          "target": "#b145",
+          "text": "146]",
+          "offset_start": 152,
+          "offset_end": 156
+        },
+        {
+          "type": "bibr",
+          "target": "#b141",
+          "text": "[142]",
+          "offset_start": 344,
+          "offset_end": 349
+        },
+        {
+          "type": "bibr",
+          "target": "#b146",
+          "text": "[147]",
+          "offset_start": 474,
+          "offset_end": 479
+        },
+        {
+          "type": "bibr",
+          "target": "#b138",
+          "text": "[139,",
+          "offset_start": 883,
+          "offset_end": 888
+        },
+        {
+          "type": "bibr",
+          "target": "#b147",
+          "text": "[148]",
+          "offset_start": 888,
+          "offset_end": 893
+        },
+        {
+          "type": "bibr",
+          "target": "#b148",
+          "text": "[149]",
+          "offset_start": 893,
+          "offset_end": 898
+        },
+        {
+          "type": "bibr",
+          "target": "#b149",
+          "text": "[150]",
+          "offset_start": 898,
+          "offset_end": 903
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Assembly"
+    },
+    {
+      "id": "p_1121c647",
+      "text": "Some assays have shown lysosomes' ability to respond rapidly to an increase in intracellular calcium for regulating fusion with the PM, being important for the endocytosis pathway and the PM repair pathway regulated by intracellular calcium levels [151,152]. It has also been observed that a 120 kDa alkaline peptidase called T. cruzi TSF could induce repetitive calcium pulses from smooth endoplasmic reticulum in host cells during PV formation, and it seems that this is associated with sarcoplasmic reticulum calcium ATPase (SERCA) regulation of cardiomyocytes [153].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b150",
+          "text": "[151,",
+          "offset_start": 248,
+          "offset_end": 253
+        },
+        {
+          "type": "bibr",
+          "target": "#b151",
+          "text": "152]",
+          "offset_start": 253,
+          "offset_end": 257
+        },
+        {
+          "type": "bibr",
+          "target": "#b152",
+          "text": "[153]",
+          "offset_start": 564,
+          "offset_end": 569
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Assembly"
+    },
+    {
+      "id": "p_a0a6aee2",
+      "text": "PV formation has also been associated with the autophagy pathway involving the recycling of degraded lysosomal organelle membranes; phagosomes can also be formed by this pathway [154,155]. Autophagy plays an important role in eliminating intracellular pathogens such as T. cruzi since the intracellular membranes envelop the organelles and cytoplasmatic residues, and these can be used for enveloping intracellular microorganisms in a phagosome (autophagosome) [156]. This involves proteins such as autophagy-related (ATG) proteins, the mechanistic target of rapamycin (mTOR) protein and the light chain of the microtubule-associated protein 3 (LC3B) [157]. Some assays have shown that autophagy is associated with T. cruzi internalization in host cells and that the PV contains LC3B as an autophagy pathway molecular marker [83,154]. Other studies have shown that the PV membrane also contains Fc receptors, β1 integrin, lysosomal membrane glycoproteins, complement receptors (CR3) and glycoconjugates [8,158,159].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b153",
+          "text": "[154,",
+          "offset_start": 178,
+          "offset_end": 183
+        },
+        {
+          "type": "bibr",
+          "target": "#b154",
+          "text": "155]",
+          "offset_start": 183,
+          "offset_end": 187
+        },
+        {
+          "type": "bibr",
+          "target": "#b155",
+          "text": "[156]",
+          "offset_start": 461,
+          "offset_end": 466
+        },
+        {
+          "type": "bibr",
+          "target": "#b156",
+          "text": "[157]",
+          "offset_start": 651,
+          "offset_end": 656
+        },
+        {
+          "type": "bibr",
+          "target": "#b82",
+          "text": "[83,",
+          "offset_start": 825,
+          "offset_end": 829
+        },
+        {
+          "type": "bibr",
+          "target": "#b153",
+          "text": "154]",
+          "offset_start": 829,
+          "offset_end": 833
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8,",
+          "offset_start": 1003,
+          "offset_end": 1006
+        },
+        {
+          "type": "bibr",
+          "target": "#b157",
+          "text": "158,",
+          "offset_start": 1006,
+          "offset_end": 1010
+        },
+        {
+          "type": "bibr",
+          "target": "#b158",
+          "text": "159]",
+          "offset_start": 1010,
+          "offset_end": 1014
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Assembly"
+    },
+    {
+      "id": "p_537bfd94",
+      "text": "T. cruzi host cell cytoskeleton components are extremely relevant for parasite invasion to be successful. The actin filaments must become reorganized during a calcium-mediated process to facilitate parasite internalization [140,142,160]. The behavior involved in reorganizing the actin filaments is not the same for all host cells and seems to depend on the parasite's infective stage, i.e., trypomastigotes do not modify the AC in the same way as the amastigotes do [125]. Some other molecular elements associated with the AC in some way or other have been seen to undergo modification or reorganization during parasite internalization in host cells, such as the intermediate filaments, the myosin-related apparatus, the integrins and EMCs [124]. GTPases Rho/Rab are key elements in cytoskeleton modification via a signaling cascade during host cell surface recognition and subsequent parasite internalization; however, these GTPases' signaling cascade is not the same, depending on the infective form (trypomastigote or amastigote), since, for example, signaling mainly depends on Rac1 during amastigote invasion [143,161].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b139",
+          "text": "[140,",
+          "offset_start": 223,
+          "offset_end": 228
+        },
+        {
+          "type": "bibr",
+          "target": "#b141",
+          "text": "142,",
+          "offset_start": 228,
+          "offset_end": 232
+        },
+        {
+          "type": "bibr",
+          "target": "#b159",
+          "text": "160]",
+          "offset_start": 232,
+          "offset_end": 236
+        },
+        {
+          "type": "bibr",
+          "target": "#b124",
+          "text": "[125]",
+          "offset_start": 467,
+          "offset_end": 472
+        },
+        {
+          "type": "bibr",
+          "target": "#b123",
+          "text": "[124]",
+          "offset_start": 741,
+          "offset_end": 746
+        },
+        {
+          "type": "bibr",
+          "target": "#b142",
+          "text": "[143,",
+          "offset_start": 1115,
+          "offset_end": 1120
+        },
+        {
+          "type": "bibr",
+          "target": "#b160",
+          "text": "161]",
+          "offset_start": 1120,
+          "offset_end": 1124
+        }
+      ],
+      "head_section": "Modifications to Host Cell Cytoskeleton"
+    },
+    {
+      "id": "p_467fb190",
+      "text": "It has been seen that pharmacologically blocking actin polymerization increases trypomastigote entry into non-professional phagocytic cells; the same does not occur with the phagocytic capture of latex beads or bacteria in the same cells. Exposing these cells to trypomastigotes triggers an increase in intracellular IP3-dependent Ca 2+ levels, along with the subsequent rapid and transitory reorganization of the AC [149,162,163]. It has been proposed (not altogether clearly) that the AC acts as a barrier to avoid lysosome coupling to and fusion with the PM and that the cytoskeleton's transitory depolymerization with increased transitory Ca 2+ concentrations leads to a greater possibility of lysosome fusion with the PM [142,149,162,163].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b148",
+          "text": "[149,",
+          "offset_start": 417,
+          "offset_end": 422
+        },
+        {
+          "type": "bibr",
+          "target": "#b161",
+          "text": "162,",
+          "offset_start": 422,
+          "offset_end": 426
+        },
+        {
+          "type": "bibr",
+          "target": "#b162",
+          "text": "163]",
+          "offset_start": 426,
+          "offset_end": 430
+        },
+        {
+          "type": "bibr",
+          "target": "#b141",
+          "text": "[142,",
+          "offset_start": 726,
+          "offset_end": 731
+        },
+        {
+          "type": "bibr",
+          "target": "#b148",
+          "text": "149,",
+          "offset_start": 731,
+          "offset_end": 735
+        },
+        {
+          "type": "bibr",
+          "target": "#b161",
+          "text": "162,",
+          "offset_start": 735,
+          "offset_end": 739
+        },
+        {
+          "type": "bibr",
+          "target": "#b162",
+          "text": "163]",
+          "offset_start": 739,
+          "offset_end": 743
+        }
+      ],
+      "head_section": "Modifications to Host Cell Cytoskeleton"
+    },
+    {
+      "id": "p_8738dbd5",
+      "text": "The microtubules also play a key role in T. cruzi invasion of target host cells [139,164]. Experiments have shown that pharmacologically blocking microtubule dynamics stability by their interaction with host cell tubulins reduces parasite invasion of non-phagocytic cells, such as fibroblasts and myocytes [139]. Microtubule modifications participating in the mobilization of endosome compartments during parasite internalization mainly depend on changes in cytoplasmatic calcium concentrations caused by the parasite entering host cells [164].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b138",
+          "text": "[139,",
+          "offset_start": 80,
+          "offset_end": 85
+        },
+        {
+          "type": "bibr",
+          "target": "#b163",
+          "text": "164]",
+          "offset_start": 85,
+          "offset_end": 89
+        },
+        {
+          "type": "bibr",
+          "target": "#b138",
+          "text": "[139]",
+          "offset_start": 306,
+          "offset_end": 311
+        },
+        {
+          "type": "bibr",
+          "target": "#b163",
+          "text": "[164]",
+          "offset_start": 538,
+          "offset_end": 543
+        }
+      ],
+      "head_section": "Modifications to Host Cell Cytoskeleton"
+    },
+    {
+      "id": "p_1cf5c0bc",
+      "text": "It is thought that an attraction of γ-tubulin units occurs during PV formation, enabling the PV to adhere to nearby microtubules in a relatively passive manner rather than an active one. It has also been proposed that alterations in host cell microtubule dynamics during parasite invasion apparently involve de novo microtubule polymerization, explaining the rapidity of lysosome transport to the trypomastigote entry site [164]. Changes in host cell cytoplasm pH cause an increase in lysosome movement towards the periphery caused by the microtubules with their motor proteins, such as kinesin, resulting in increased parasite invasion [160,165]. It has also been observed that blocking the kinesin heavy chain (KIF5B) inhibits T. cruzi internalization; KIF5B forms part of the microtubules' positive extreme motor protein complex and is associated with lysosome transport and autophagosome formation [160,166].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b163",
+          "text": "[164]",
+          "offset_start": 423,
+          "offset_end": 428
+        },
+        {
+          "type": "bibr",
+          "target": "#b159",
+          "text": "[160,",
+          "offset_start": 637,
+          "offset_end": 642
+        },
+        {
+          "type": "bibr",
+          "target": "#b164",
+          "text": "165]",
+          "offset_start": 642,
+          "offset_end": 646
+        },
+        {
+          "type": "bibr",
+          "target": "#b159",
+          "text": "[160,",
+          "offset_start": 902,
+          "offset_end": 907
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "166]",
+          "offset_start": 907,
+          "offset_end": 911
+        }
+      ],
+      "head_section": "Modifications to Host Cell Cytoskeleton"
+    },
+    {
+      "id": "p_4ad511cf",
+      "text": "No matter which mechanism is used by T. cruzi trypomastigotes for their internalization in host cells, the parasite will become introduced into the PV and will seek a way to escape to the cytoplasm, which involves the degradation, disintegration or lysis of the PV membrane. This step is a key element in the T. cruzi intracellular lifecycle; however, it has not been fully characterized in studies to date.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Parasitophorous Vacuole Degradation"
+    },
+    {
+      "id": "p_7d94b5e2",
+      "text": "The hypothesis was advanced (before any type of molecular identification) that T. cruzi could produce a pore-forming molecule capable of inserting itself into the PV membrane and begin its destruction. Initial studies showed that both T. cruzi trypomastigotes and amastigotes secreted and released a hemolysin with optimal activity at 5.5 acid pH, thereby being proposed as an excellent candidate for the PV's supposed lysis activity [167]. Such a hemolysin was called Tc-Tox and liquid column chromatography showed that it became fractionated together with a 60 to 75 kDa protein which has a crossed reaction with Abs targeting complement component C9. Abs targeting Tc-Tox have been shown to be located in the Golgi apparatus membrane, the parasite's flagellar pocket and infected cells' phagosome membrane [168].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b166",
+          "text": "[167]",
+          "offset_start": 434,
+          "offset_end": 439
+        },
+        {
+          "type": "bibr",
+          "target": "#b167",
+          "text": "[168]",
+          "offset_start": 809,
+          "offset_end": 814
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Degradation"
+    },
+    {
+      "id": "p_30984b30",
+      "text": "It has been observed that trypomastigotes release trans-sialidase/neuraminidase proteins within the PV and can eliminate sialic acid residues from the membranes; they can eliminate them from the PV membrane with subsequent sensitization regarding Tc-Tox peptide action, which is previously activated by the PV's acid pH and apparently begins PV membrane destruction by forming pores [168][169][170]. Such a hypothesis has been supported by data from some assays where host cell cytoplasmatic pH has been pharmacologically increased, thereby delaying PV membrane degradation and indicating that an optimum pH is required for this. Deficient host cells have been used in sialylation in other assays in which it has been observed that the absence of sialic acid has made the PV membrane more sensitive to degradation. This has led to the hypothesis that sialic acid residues may play a regulator and protector role in lysosome membrane lysis [171].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b167",
+          "text": "[168]",
+          "offset_start": 383,
+          "offset_end": 388
+        },
+        {
+          "type": "bibr",
+          "target": "#b168",
+          "text": "[169]",
+          "offset_start": 388,
+          "offset_end": 393
+        },
+        {
+          "type": "bibr",
+          "target": "#b169",
+          "text": "[170]",
+          "offset_start": 393,
+          "offset_end": 398
+        },
+        {
+          "type": "bibr",
+          "target": "#b170",
+          "text": "[171]",
+          "offset_start": 939,
+          "offset_end": 944
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Degradation"
+    },
+    {
+      "id": "p_b2961007",
+      "text": "It has also been suggested that Tc-Tox is active during the intracellular amastigote parasite stage, is invasive of phagocytic and non-phagocytic cells and could use the transsialidases for degrading the PV membrane more quickly than the trypomastigote form can do [114,124,172]. It has also been seen that pharmacologically increasing host cell cytoplasmatic pH has not modified the time amastigotes spend in the PV regarding base conditions [171,172]. Trypomastigotes initiate differentiation in amastigotes while still inside the PV and even during its membrane fragmentation [172].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[114,",
+          "offset_start": 265,
+          "offset_end": 270
+        },
+        {
+          "type": "bibr",
+          "target": "#b123",
+          "text": "124,",
+          "offset_start": 270,
+          "offset_end": 274
+        },
+        {
+          "type": "bibr",
+          "target": "#b171",
+          "text": "172]",
+          "offset_start": 274,
+          "offset_end": 278
+        },
+        {
+          "type": "bibr",
+          "target": "#b170",
+          "text": "[171,",
+          "offset_start": 443,
+          "offset_end": 448
+        },
+        {
+          "type": "bibr",
+          "target": "#b171",
+          "text": "172]",
+          "offset_start": 448,
+          "offset_end": 452
+        },
+        {
+          "type": "bibr",
+          "target": "#b171",
+          "text": "[172]",
+          "offset_start": 579,
+          "offset_end": 584
+        }
+      ],
+      "head_section": "Parasitophorous Vacuole Degradation"
+    },
+    {
+      "id": "p_c354bd7a",
+      "text": "Chagas disease, or American trypanosomiasis, continues being an entity affecting millions of human beings, especially those inhabiting Latin America. In spite of many efforts having been made for decades now aimed at obtaining vaccine candidates and therapeutic agents for fighting Trypanosoma cruzi, no vaccine has yet been approved for mass use on the population, nor has an innovative pharmacologic candidate been found against the etiological agent which meets the standards of quality, efficacy and safety for its clinical use.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_3c897673",
+      "text": "Mammalian host cell recognition of the parasite's infective form involves a molecular interaction between plasma membranes via the microdomains, thereby triggering some signaling cascades to enable parasite internalization by endocytosis. This is important due to the increase in Ca 2+ and cAMP cytoplasm concentration, along with subsequent cytoskeleton reordering and PV formation whose membrane components become modified by the presence of the parasite's infective form. The parasite takes advantage of PV lysis and continues its intracellular lifecycle.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_70b5ea69",
+      "text": "This review has provided a detailed description of the different cellular and molecular mechanisms involved in parasite adhesion, recognition and internalization in human host cells; however, such mechanisms are still not entirely clear, thereby further hampering the design and development of therapeutic agents and/or vaccine candidates. Although some molecular targets have been identified on the parasite's surface (such as the aforementioned trans-sialidase and mucin families and some host cell surface receptors that have been characterized), a deep understanding of their interaction with and participation in parasite adhesion and invasion is lacking; such knowledge would broaden the possibilities for discovering new therapeutic agents for combating this disease which is endemic to the Americas.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_ab23dd03",
+      "text": "The reproducibility of assays worldwide has not been constant since the different groups working on developing vaccine molecules and/or therapeutic agents try to standardize their own protocols regarding parasite culture and infection in host cells when seeking to characterize such key molecules. Furthermore, such efforts are accompanied by the limitation of not all research groups using the same parasite strains; likewise, there is variability regarding the parasite stage used in the models (amastigotes, metacyclic trypomastigotes or bloodstream trypomastigotes). However, if one takes the large amount of strains described to date into account, along with the extensive repertoire of this parasite's host cells in humans, then the difficulty of obtaining therapeutic agents against Chagas disease can be appreciated.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_c2c3e711",
+      "text": "A considered recommendation would thus be to increase knowledge regarding adhesion and related invasion mechanisms and their variation regarding the different strains and host cells used in assays, thereby enabling greater understanding of the molecules involved in such processes for continuing in the race to develop a vaccine or specific pharmacological agent contributing towards worldwide control of this parasite. The WHO's 2020 roadmap outlined objectives related to Chagas disease, i.e., interrupting vectoral transmission due to transfusions and organ transplants, eliminating congenital disease and broadening antiparasitic treatment coverage for the population at risk by 75%, posing significant challenges since ideal treatment is still not yet available.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_357cacd9",
+      "text": "Benznidazole and nifurtimox have mainly been used as drugs during the disease's acute phase since 1960 as they have had variable effectiveness against T. cruzi extracellular forms in this phase; however, their effect has not been the best against the parasite's intracellular forms found during indeterminate and chronic phases. Adverse effects and long-lasting treatment periods having variable efficacy have made their administration controversial. Scientific evidence regarding these drugs' efficacy has led to them being included in treatment during the chronic phase for adults who do not have advanced cardiomyopathy and also in treating children who have acquired the infection congenitally.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_914f88bf",
+      "text": "Alternative drugs to benznidazole and nifurtimox from various chemical families have been studied; however, only some have completed preclinical phase studies with relative success because many of them have been shown to induce resistance in the parasite. Throughout this review, it has been suggested that selectivity regarding drug action must be considered when designing ideal trypanocidal agents. This must act on intracellular and extracellular forms, based on blocking parasitic molecules from the trans-sialidase superfamily and the mucin family as these are relevant during different invasion phases, such as mobilization in the extracellular matrix, parasitic adhesion and internalization in a host.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_45c0bffb",
+      "text": "It has been shown how trans-sialidases induce signaling cascade activation, triggering the endocytosis of extracellular forms so that the intracellular replication cycle can be avoided by pharmacologically inhibiting such forms. Such a drug must act quickly to prevent the disease's evolution to the chronic phase, its pharmacodynamics must enable reaching effective concentrations in plasma and body tissues, it must not induce parasite resistance, its toxicity and adverse effects must be minimal and it must be low cost and easily available to the population. Greater in-depth knowledge regarding receptors for parasitic trans-sialidases must be acquired since characterizing them better will enable the design of drugs selectively performing a competitive blockade. The recent discovery of LAMP-2 as a receptor for GP82 (a key trans-sialidase in parasitic adhesion to host cells) opens up the possibility of designing a pharmacological agent aimed at preventing this phase of parasite invasion.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_eb3ac80a",
+      "text": "High costs are involved in new drug production; forces must thus become joined and multidisciplinary and multinational initiatives promoted to make advances regarding the future challenge of obtaining an ideal drug for Chagas disease treatment.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_918e70d3",
+      "text": "Another important challenge concerns obtaining a vaccine that can control T. cruzi transmission. Significant efforts have been made during recent decades regarding research into vaccine development, including molecular targets mentioned in this review such as trans-sialidases or parasite-secreted molecules (i.e., cruzipain) which have shown promising results in animal models. Work has been performed on various vaccine candidates and selecting immunogens, adjuvants, DNA-based vaccines and designing therapeutic vaccines. The large amount of variables that must be considered and the lack of uniform criteria among research groups are limitations to obtaining an effective vaccine because (as suggested regarding drug development) multidisciplinary and multinational efforts and initiatives are required to make advances in finding a vaccine against Chagas disease.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions and Perspectives"
+    },
+    {
+      "id": "p_aad2d4e5",
+      "text": "We would like to thank Jason Garry for translating the manuscript. The Universidad Nacional de Colombia partially covered open access publication costs.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Acknowledgments:"
+    },
+    {
+      "id": "p_f231b1b4",
+      "text": "Funding: This research received no external funding.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_edfe70e5",
+      "text": "The authors declare no conflict of interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conflicts of Interest:"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. Mobilization, adhesion, recognition and internalization during each stage of T. cruzi invasion. Host cell recognition of the parasite involves the interaction of many molecules from both the parasite and host cell plasma membrane to achieve internalization via the activation of different endocytosis mechanisms. This is triggered by various signaling cascades, including PI3K, leading to increased Ca 2+ and cAMP concentrations responsible for reordering cytoskeleton components and the association of endosomes and lysosomes to form the parasitophorous vacuole. The parasite fragments the parasitophorous vacuole's membrane and continues its intracellular lifecycle so that it can escape towards the extracellular matrix and begin a new invasion cycle. Created with BioRender.com, accessed on 8 June 2021.",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 167.27,
+          "width": 203.11,
+          "height": 314.94
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Processes and molecules associated with each mechanism involved in Trypanosoma cruzi invasion of host target cells.Figure 2. Processes and molecules associated with each mechanism involved in Trypanosoma cruzi invasion of host target cells.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_2",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Processes and molecules associated with each mechanism involved in Trypanosoma cruzi invasion of host target cells.Figure 2. Processes and molecules associated with each mechanism involved in Trypanosoma cruzi invasion of host target cells.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1 .",
+      "type": "table",
+      "desc": "Molecules associated with Trypanosoma cruzi entry into host cells.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Molecular Group",
+            "Subgroup",
+            "Parasite Stage",
+            "Members",
+            "References"
+          ],
+          [
+            "",
+            "",
+            "A and BT",
+            "TcMUC I",
+            "[22,23]"
+          ],
+          [
+            "",
+            "TcMUC",
+            "A and BT",
+            "TcMUC II",
+            "[24]"
+          ],
+          [
+            "Mucins",
+            "",
+            "BT",
+            "TcMUC III (TSAA)",
+            "[25]"
+          ],
+          [
+            "",
+            "TcSMUG",
+            "E and MT",
+            "TcSMUG S",
+            "[26-28]"
+          ],
+          [
+            "",
+            "",
+            "E",
+            "TcSMUG L",
+            "[29-31]"
+          ],
+          [
+            "",
+            "",
+            "BT",
+            "TCNA",
+            "[32-34]"
+          ],
+          [
+            "",
+            "TS I",
+            "BT",
+            "SAPA",
+            "[35,36]"
+          ],
+          [
+            "",
+            "",
+            "E",
+            "TS-epi",
+            "[31,37]"
+          ],
+          [
+            "Trans-",
+            "",
+            "A",
+            "ASP-1 and ASP-2",
+            "[7,31,38,39]"
+          ],
+          [
+            "sialidase superfamily",
+            "TS II",
+            "BT MT",
+            "TSA-1, Tc85 and SA85 GP82",
+            "[31,40-43] [40,44-48]"
+          ],
+          [
+            "",
+            "",
+            "A, BT and MT",
+            "Gp90",
+            "[44,48-50]"
+          ],
+          [
+            "",
+            "TS III",
+            "BT",
+            "CRP, FL160, CEA and TESA",
+            "[8,51-55]"
+          ],
+          [
+            "",
+            "TS IV",
+            "MT",
+            "Tc13",
+            "[56]"
+          ]
+        ],
+        "metadata": {
+          "row_count": 14,
+          "column_count": 5,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "authors": [
+        "J Pérez-Molina",
+        "I Molina",
+        "Chagas Disease"
+      ],
+      "journal": "Lancet",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "391",
+      "page_start": "82",
+      "page_end": "94",
+      "doi": "10.1016/S0140-6736(17)31612-4"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Heart Failure in South America",
+      "authors": "E Bocchi",
+      "journal": "Curr. Cardiol. Rev",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "9",
+      "page_start": "147",
+      "page_end": "156",
+      "doi": "10.2174/1573403X11309020007"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Chagas disease as example of a reemerging parasite",
+      "authors": "J Guarner",
+      "journal": "Semin. Diagn. Pathol",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "36",
+      "page_start": "164",
+      "page_end": "169",
+      "doi": "10.1053/j.semdp.2019.04.008"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Strategies to enhance access to diagnosis and treatment for Chagas disease patients in Latin America",
+      "authors": [
+        "J Alonso-Padilla",
+        "N Cortés-Serra",
+        "M Pinazo",
+        "M Bottazzi",
+        "M Abril",
+        "F Barreira",
+        "S Sosa-Estani",
+        "P Hotez",
+        "J Gascón"
+      ],
+      "journal": "Expert Rev. Anti Infect. Ther",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "17",
+      "page_start": "145",
+      "page_end": "157",
+      "doi": "10.1080/14787210.2019.1577731"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "American Trypanosomiasis (Chagas Disease)",
+      "authors": [
+        "L Echeverria",
+        "C Morillo"
+      ],
+      "journal": "Infect. Dis. Clin. N. Am",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "33",
+      "page_start": "119",
+      "page_end": "134",
+      "doi": "10.1016/j.idc.2018.10.015"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "authors": [
+        "N Echavarría",
+        "L Echeverría",
+        "M Stewart",
+        "C Gallego",
+        "C Saldarriaga",
+        "Disease"
+      ],
+      "journal": "Curr. Probl. Cardiol",
+      "publisher": "Chronic Chagas Cardiomyopathy",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "46",
+      "pages": "100507",
+      "doi": "10.1016/j.cpcardiol.2019.100507"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Amastigote Synapse: The Tricks of Trypanosoma cruzi Extracellular Amastigotes",
+      "authors": [
+        "A Bonfim-Melo",
+        "E Ferreira",
+        "P Florentino",
+        "R Mortara"
+      ],
+      "journal": "Front. Microbiol",
+      "publication_date": "1341",
+      "volume": "9",
+      "doi": "10.3389/fmicb.2018.01341"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Review on Trypanosoma cruzi: Host Cell Interaction",
+      "authors": [
+        "W De Souza",
+        "T De Carvalho",
+        "E Barrias"
+      ],
+      "journal": "Int. J. Cell Biol",
+      "publication_date": "2010",
+      "year": 2010,
+      "page_start": "1",
+      "page_end": "18",
+      "doi": "10.1155/2010/295394"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "authors": [
+        "C Bern",
+        "Chagas' Disease"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "373",
+      "page_start": "456",
+      "page_end": "466",
+      "doi": "10.1056/NEJMra1410150"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "de Parasite-Vector Interaction of Chagas Disease: A Mini-Review",
+      "authors": [
+        "A De Oliveira",
+        "K Alevi",
+        "C Imperador",
+        "F Madeira",
+        "M Azeredo-Oliveira"
+      ],
+      "journal": "Am. J. Trop. Med. Hyg",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "98",
+      "page_start": "653",
+      "page_end": "655",
+      "doi": "10.4269/ajtmh.17-0657"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Trypanosoma cruzi genetic diversity: Something new for something known about Chagas disease manifestations, serodiagnosis and drug sensitivity",
+      "authors": "B Zingales",
+      "journal": "Acta Trop",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "184",
+      "page_start": "38",
+      "page_end": "52",
+      "doi": "10.1016/j.actatropica.2017.09.017"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Molecular and cellular mechanisms involved in the Trypanosoma cruzi/host cell interplay",
+      "authors": [
+        "P Romano",
+        "J Cueto",
+        "A Casassa",
+        "M Vanrell",
+        "R Gottlieb",
+        "M Colombo"
+      ],
+      "journal": "IUBMB Life",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "64",
+      "page_start": "387",
+      "page_end": "396",
+      "doi": "10.1002/iub.1019"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Chagas Disease (American Trypanosomiasis). Available online",
+      "publication_date": "2021-05-26",
+      "year": 2021,
+      "urls": [
+        "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis",
+        "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis"
+      ]
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Identification of Trypanosoma cruzi Growth Inhibitors with Activity In Vivo within a Collection of Licensed Drugs",
+      "authors": [
+        "N Martinez-Peinado",
+        "N Cortes-Serra",
+        "J Sherman",
+        "A Rodriguez",
+        "J Bustamante",
+        "J Gascon",
+        "M.-J Pinazo",
+        "J Alonso-Padilla"
+      ],
+      "journal": "Microorganisms",
+      "volume": "2021",
+      "pages": "406",
+      "doi": "10.3390/microorganisms9020406"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Translational challenges of animal models in Chagas disease drug development: A review",
+      "authors": [
+        "E Chatelain",
+        "N Konar"
+      ],
+      "journal": "Drug Des. Dev. Ther",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "9",
+      "page_start": "4807",
+      "page_end": "4823",
+      "doi": "10.2147/DDDT.S90208"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Chagas disease vaccine design: The search for an efficient Trypanosoma cruzi immune-mediated control",
+      "authors": [
+        "A Bivona",
+        "A Alberti",
+        "N Cerny",
+        "S Trinitario",
+        "E Malchiodi"
+      ],
+      "journal": "Biochim. Biophys. Acta Mol. Basis Dis",
+      "publication_date": "1866",
+      "doi": "10.1016/j.bbadis.2019.165658"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Immunity and vaccine development efforts against Trypanosoma cruzi",
+      "authors": [
+        "L Rios",
+        "J Vázquez-Chagoyán",
+        "A Pacheco",
+        "M Zago",
+        "N Garg"
+      ],
+      "journal": "Acta Trop",
+      "publication_date": "2019",
+      "year": 2019,
+      "doi": "10.1016/j.actatropica.2019.105168"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Glycobiology of Trypanosoma cruzi",
+      "authors": [
+        "R De Lederkremer",
+        "R Agusti",
+        "Chapter"
+      ],
+      "publisher": "Academic Press",
+      "publication_date": "2009",
+      "year": 2009,
+      "page_start": "311",
+      "page_end": "366"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Glycoinositolphospholipid from Trypanosoma cruzi: Structure, Biosynthesis and Immunobiology",
+      "authors": [
+        "J Previato",
+        "R Wait",
+        "C Jones",
+        "G Dosreis",
+        "A Todeschini",
+        "N Heise",
+        "L Mendoncapreviato"
+      ],
+      "publisher": "Elsevier",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "56",
+      "page_start": "1",
+      "page_end": "41"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Structural Features Affecting Trafficking, Processing, and Secretion of Trypanosoma cruzi Mucins",
+      "authors": [
+        "G Cánepa",
+        "A Mesías",
+        "H Yu",
+        "X Chen",
+        "C Buscaglia"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "287",
+      "page_start": "26365",
+      "page_end": "26376",
+      "doi": "10.1074/jbc.M112.354696"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Trans-sialidase and mucins of Trypanosoma cruzi: An important interplay for the parasite",
+      "authors": [
+        "Eugenia Giorgi",
+        "M De Lederkremer",
+        "R"
+      ],
+      "journal": "Carbohydr. Res",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "346",
+      "page_start": "1389",
+      "page_end": "1393",
+      "doi": "10.1016/j.carres.2011.04.006"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Trypanosoma cruzi surface mucins: Host-dependent coat diversity",
+      "authors": [
+        "C Buscaglia",
+        "V Campo",
+        "A Frasch",
+        "J Di Noia"
+      ],
+      "journal": "Nat. Rev. Microbiol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "4",
+      "page_start": "229",
+      "page_end": "236",
+      "doi": "10.1038/nrmicro1351"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "AU-rich Elements in the 3 -Untranslated Region of a New Mucin-type Gene Family of Trypanosoma cruzi Confers mRNA Instability and Modulates Translation Efficiency",
+      "authors": [
+        "J Di Noia",
+        "I ; D'orso",
+        "D Sánchez",
+        "A Frasch"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "275",
+      "page_start": "10218",
+      "page_end": "10227",
+      "doi": "10.1074/jbc.275.14.10218"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Sialic Acid Glycobiology Unveils Trypanosoma cruzi Trypomastigote Membrane Physiology",
+      "authors": [
+        "A Lantos",
+        "G Carlevaro",
+        "B Araoz",
+        "P Ruiz Diaz",
+        "M Camara",
+        "C Buscaglia",
+        "M Bossi",
+        "H Yu",
+        "X Chen"
+      ],
+      "journal": "PLoS Pathog",
+      "publication_date": "2016",
+      "year": 2016,
+      "page_start": "12",
+      "page_end": "e1005559",
+      "doi": "10.1371/journal.ppat.1005559"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Structures of Glycolipids Found in Trypanosomatids: Contribution to Parasite Functions",
+      "authors": "E Barreto-Bergter",
+      "journal": "Open Parasitol. J",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "4",
+      "page_start": "84",
+      "page_end": "97",
+      "doi": "10.2174/1874421401004010084"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Mucin-like glycoproteins linked to the membrane by glycosylphosphatidylinositol anchor are the major acceptors of sialic acid in a reaction catalyzed by trans-sialidase in metacyclic forms of Trypanosoma cruzi",
+      "authors": [
+        "S Schenkman",
+        "M Ferguson",
+        "N Heise",
+        "M De Almeida",
+        "R Mortara",
+        "N Yoshida"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1993",
+      "year": 1993,
+      "volume": "59",
+      "page_start": "293",
+      "page_end": "303",
+      "doi": "10.1016/0166-6851(93)90227-O"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Molecular basis of mammalian cell invasion by Trypanosoma cruzi",
+      "authors": "N Yoshida",
+      "journal": "An. Acad. Bras. Cienc",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "78",
+      "page_start": "87",
+      "page_end": "111",
+      "doi": "10.1590/S0001-37652006000100010"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "GPIomics: Global analysis of glycosylphosphatidylinositol-anchored molecules of Trypanosoma cruzi",
+      "authors": [
+        "E Nakayasu",
+        "D Yashunsky",
+        "L Nohara",
+        "A Torrecilhas",
+        "A Nikolaev",
+        "I Almeida"
+      ],
+      "journal": "Mol. Syst. Biol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "5",
+      "pages": "261",
+      "doi": "10.1038/msb.2009.13"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Molecular diversity of the Trypanosoma cruzi TcSMUG family of mucin genes and proteins",
+      "authors": [
+        "I Urban",
+        "L Boiani Santurio",
+        "A Chidichimo",
+        "H Yu",
+        "X Chen",
+        "J Mucci",
+        "F Agüero",
+        "C Buscaglia"
+      ],
+      "journal": "Biochem. J",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "438",
+      "page_start": "303",
+      "page_end": "313",
+      "doi": "10.1042/BJ20110683"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Conserved Regions as Markers of Different Patterns of Expression and Distribution of the Mucin-Associated Surface Proteins of Trypanosoma cruzi",
+      "authors": [
+        "L De Pablos",
+        "A Osuna"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "80",
+      "page_start": "169",
+      "page_end": "174",
+      "doi": "10.1128/IAI.05859-11"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "A Brief View of the Surface Membrane Proteins from Trypanosoma cruzi",
+      "authors": [
+        "Á Pech-Canul",
+        "V Monteón",
+        "R.-L Solís-Oviedo"
+      ],
+      "journal": "J. Parasitol. Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "page_start": "1",
+      "page_end": "13",
+      "doi": "10.1155/2017/3751403"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Direct sialic acid transfer from a protein donor to glycolipids of trypomastigote forms of Trypanosoma cruzi",
+      "authors": [
+        "B Zingales",
+        "C Carniol",
+        "R De Lederkremer",
+        "W Colli"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1987",
+      "year": 1987,
+      "volume": "26",
+      "page_start": "135",
+      "page_end": "144",
+      "doi": "10.1016/0166-6851(87)90137-X"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "A novel cell surface trans-sialidase of Trypanosoma cruzi generates a stage-specific epitope required for invasion of mammalian cells",
+      "authors": [
+        "S Schenkman",
+        "M.-S Jiang",
+        "G Hart",
+        "V Nussenzweig"
+      ],
+      "journal": "Cell",
+      "publication_date": "1991",
+      "year": 1991,
+      "volume": "65",
+      "page_start": "1117",
+      "page_end": "1125",
+      "doi": "10.1016/0092-8674(91)90008-M"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "High-and low-density lipoproteins enhance infection of Trypanosoma cruzi in vitro",
+      "authors": [
+        "R Prioli",
+        "I Rosenberg",
+        "M Pereira"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "38",
+      "page_start": "191",
+      "page_end": "198",
+      "doi": "10.1016/0166-6851(90)90022-E"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Role of sialic acid in the resistance of Trypanosoma cruzi trypomastigotes to complement",
+      "authors": [
+        "S Tomlinson",
+        "L Pontes De Carvalho",
+        "F Vandekerckhove",
+        "V Nussenzweig"
+      ],
+      "journal": "J. Immunol",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "153",
+      "page_start": "3141",
+      "page_end": "3147"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Removal of sialic acid from mucin-like surface molecules of Trypanosoma cruzi metacyclic trypomastigotes enhances parasite-host cell interaction",
+      "authors": [
+        "N Yoshida",
+        "M Dorta",
+        "A Ferreira",
+        "M Oshiro",
+        "R Mortara",
+        "A Acosta-Serrano",
+        "S Favoreto"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "84",
+      "page_start": "57",
+      "page_end": "67",
+      "doi": "10.1016/S0166-6851(96)02783-1"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Trypanosoma cruzi trans-sialidase gene lacking C-terminal repeats and expressed in epimastigote forms",
+      "authors": [
+        "M Briones",
+        "C Egima",
+        "S Schenkman"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "70",
+      "page_start": "9",
+      "page_end": "17",
+      "doi": "10.1016/0166-6851(95)00004-K"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Immunologically relevant strain polymorphism in the Amastigote Surface Protein 2 of Trypanosoma cruzi",
+      "authors": [
+        "C Claser",
+        "N Espíndola",
+        "G Sasso",
+        "A Vaz",
+        "S Boscardin",
+        "M Rodrigues"
+      ],
+      "journal": "Microbes Infect",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "9",
+      "page_start": "1011",
+      "page_end": "1019",
+      "doi": "10.1016/j.micinf.2007.04.006"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Functional Diversity in the Trans-sialidase and Mucin Families in Trypanosoma cruzi",
+      "authors": "A Frasch",
+      "journal": "Parasitol. Today",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "16",
+      "page_start": "282",
+      "page_end": "286"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Infection by Trypanosoma cruzi",
+      "authors": [
+        "M Magdesian",
+        "R Giordano",
+        "H Ulrich",
+        "M Juliano",
+        "L Juliano",
+        "R Schumacher",
+        "W Colli",
+        "M Alves"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "276",
+      "page_start": "19382",
+      "page_end": "19389",
+      "doi": "10.1074/jbc.M011474200"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Cloning of a Surface Membrane Glycoprotein Specific for the Infective Form of Trypanosoma cruzi Having Adhesive Properties to Laminin",
+      "authors": [
+        "R Giordano",
+        "D Fouts",
+        "D Tewari",
+        "W Colli",
+        "J Manning",
+        "M Alves"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "274",
+      "page_start": "3461",
+      "page_end": "3468",
+      "doi": "10.1074/jbc.274.6.3461"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Role of the gp85/Trans-Sialidases in Trypanosoma cruzi Tissue Tropism: Preferential Binding of a Conserved Peptide Motif to the Vasculature In Vivo",
+      "authors": [
+        "R Tonelli",
+        "R Giordano",
+        "E Barbu",
+        "A Torrecilhas",
+        "G Kobayashi",
+        "R Langley",
+        "W Arap",
+        "R Pasqualini",
+        "W Colli",
+        "M Alves"
+      ],
+      "journal": "PLoS Negl. Trop",
+      "doi": "10.1371/journal.pntd.0000864",
+      "notes": "Dis. 2010, 4, e864. [CrossRef"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Silencing cytokeratin 18 gene inhibits intracellular replication of Trypanosoma cruzi in HeLa cells but not binding and invasion of trypanosomes",
+      "authors": [
+        "C Claser",
+        "M Curcio",
+        "S De Mello",
+        "E Silveira",
+        "H Monteiro",
+        "M Rodrigues"
+      ],
+      "journal": "BMC Cell Biol",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "9",
+      "pages": "68",
+      "doi": "10.1186/1471-2121-9-68"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Stage-specific surface antigens of metacyclic trypomastigotes of Trypanosoma cruzi identified by monoclonal antibodies",
+      "authors": [
+        "M Teixeira",
+        "N Yoshida"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1986",
+      "year": 1986,
+      "volume": "18",
+      "page_start": "271",
+      "page_end": "282",
+      "doi": "10.1016/0166-6851(86)90085-X"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Expression of GP82 and GP90 surface glycoprotein genes of Trypanosoma cruzi during in vivo metacyclogenesis in the insect vector Rhodnius prolixus",
+      "authors": [
+        "E Cordero",
+        "L Gentil",
+        "G Crisante",
+        "J Ramírez",
+        "N Yoshida",
+        "N Añez",
+        "J Da Silveira"
+      ],
+      "journal": "Acta Trop",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "105",
+      "page_start": "87",
+      "page_end": "91",
+      "doi": "10.1016/j.actatropica.2007.08.004"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Involvement of the stage-specific 82-kilodalton adhesion molecule of Trypanosoma cruzi metacyclic trypomastigotes in host cell invasion",
+      "authors": [
+        "M Ramirez",
+        "R De C Ruiz",
+        "J Araya",
+        "J Da Silveira",
+        "N Yoshida"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "1993",
+      "year": 1993,
+      "volume": "61",
+      "page_start": "3636",
+      "page_end": "3641",
+      "doi": "10.1128/iai.61.9.3636-3641.1993"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Trypanosoma cruzi 175-kDa Protein Tyrosine Phosphorylation Is Associated with Host Cell Invasion",
+      "authors": [
+        "S Favoreto",
+        "M Dorta",
+        "N Yoshida"
+      ],
+      "journal": "Exp. Parasitol",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "89",
+      "page_start": "188",
+      "page_end": "194",
+      "doi": "10.1006/expr.1998.4285"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Genetic Structure and Expression of the Surface Glycoprotein GP82, the Main Adhesin of Trypanosoma cruzi Metacyclic Trypomastigotes",
+      "authors": [
+        "P Correa",
+        "E Cordero",
+        "L Gentil",
+        "E Bayer-Santos",
+        "J Silveira",
+        "Da"
+      ],
+      "journal": "Sci. World J",
+      "publication_date": "2013",
+      "year": 2013,
+      "page_start": "1",
+      "page_end": "11",
+      "doi": "10.1155/2013/156734"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Inhibition of Host Cell Lysosome Spreading by Trypanosoma cruzi Metacyclic Stage-Specific Surface Molecule gp90 Downregulates Parasite Invasion",
+      "authors": [
+        "J Rodrigues",
+        "G Sant'ana",
+        "M Juliano",
+        "N Yoshida"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "85",
+      "doi": "10.1128/IAI.00302-17"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "Host and Parasite Factors Affecting the Invasion of Mononuclear Phagocytes by Trypanosoma cruzi",
+      "authors": "N Nogueira",
+      "publication_date": "2008",
+      "year": 2008,
+      "page_start": "52",
+      "page_end": "73"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Trans-sialidase: A unique enzyme activity discovered in the protozoan Trypanosoma cruzi",
+      "authors": "W Colli",
+      "journal": "FASEB J",
+      "publication_date": "1993",
+      "year": 1993,
+      "volume": "7",
+      "page_start": "1257",
+      "page_end": "1264",
+      "doi": "10.1096/fasebj.7.13.8405811"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Sequence Diversity of the Trypanosoma cruzi Complement Regulatory Protein Family",
+      "authors": [
+        "M Beucher",
+        "K Norris"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "76",
+      "page_start": "750",
+      "page_end": "758",
+      "doi": "10.1128/IAI.01104-07"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "Trypanosoma cruzi: Isolation of an immunodominant peptide of TESA (trypomastigote excreted-secreted antigens) by gene cloning",
+      "authors": [
+        "T Matsumoto",
+        "P Cotrim",
+        "J Da Silveira",
+        "A Stolf",
+        "E Umezawa"
+      ],
+      "journal": "Diagn. Microbiol. Infect. Dis",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "42",
+      "page_start": "187",
+      "page_end": "192"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "title": "Purified Excreted-Secreted Antigens from Trypanosoma cruzi Trypomastigotes as Tools for Diagnosis of Chagas' Disease",
+      "authors": [
+        "M Berrizbeitia",
+        "M Ndao",
+        "J Bubis",
+        "M Gottschalk",
+        "A Ache",
+        "S Lacouture",
+        "M Medina",
+        "B Ward"
+      ],
+      "journal": "J. Clin. Microbiol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "44",
+      "page_start": "291",
+      "page_end": "296"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "title": "Identification of the gene family encoding the 160-kilodalton Trypanosoma cruzi complement regulatory protein",
+      "authors": [
+        "K Norris",
+        "J Schrimpf",
+        "M Szabo"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "65",
+      "page_start": "349",
+      "page_end": "357",
+      "doi": "10.1128/iai.65.2.349-357.1997"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "Genomic Analyses, Gene Expression and Antigenic Profile of the Trans-Sialidase Superfamily of Trypanosoma cruzi Reveal an Undetected Level of Complexity",
+      "authors": [
+        "L Freitas",
+        "S Santos",
+        "G Rodrigues-Luiz",
+        "T Mendes",
+        "T Rodrigues",
+        "R Gazzinelli",
+        "S Teixeira",
+        "R Fujiwara",
+        "D Bartholomeu"
+      ],
+      "journal": "PLoS ONE",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "6",
+      "doi": "10.1371/journal.pone.0025914"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "Stage-specific expression and intracellular shedding of the cell surface trans-sialidase of Trypanosoma cruzi",
+      "authors": [
+        "U Frevert",
+        "S Schenkman",
+        "V Nussenzweig"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "60",
+      "page_start": "2349",
+      "page_end": "2360",
+      "doi": "10.1128/IAI.60.6.2349-2360.1992"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Anatomy and evolution of telomeric and subtelomeric regions in the human protozoan parasite Trypanosoma cruzi",
+      "authors": [
+        "R Moraes Barros",
+        "M Marini",
+        "C Antônio",
+        "D Cortez",
+        "A Miyake",
+        "F Lima",
+        "J Ruiz",
+        "D Bartholomeu",
+        "M Chiurillo",
+        "J Ramirez"
+      ],
+      "publisher": "BMC Genom",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "13",
+      "pages": "229",
+      "doi": "10.1186/1471-2164-13-229"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "Molecular interaction of Siglecs (sialic acid-binding Ig-like lectins) with sialylated ligands on Trypanosoma cruzi",
+      "authors": [
+        "T Jacobs",
+        "H Erdmann",
+        "B Fleischer"
+      ],
+      "journal": "Eur. J. Cell Biol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "89",
+      "page_start": "113",
+      "page_end": "116",
+      "doi": "10.1016/j.ejcb.2009.10.006"
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "Mucin-like molecules form a negatively charged coat that protects Trypanosoma cruzi trypomastigotes from killing by human anti-alpha-galactosyl antibodies",
+      "authors": [
+        "V Pereira-Chioccola",
+        "A Acosta-Serrano",
+        "I De Almeida",
+        "M Ferguson",
+        "T Souto-Padron",
+        "M Rodrigues",
+        "L Travassos",
+        "S Schenkman"
+      ],
+      "journal": "J. Cell Sci",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "113",
+      "page_start": "1299",
+      "page_end": "1307",
+      "doi": "10.1242/jcs.113.7.1299",
+      "notes": "Pt"
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "Relevant glycoconjugates on the surface of Trypanosoma cruzi",
+      "authors": [
+        "W Colli",
+        "M Alves"
+      ],
+      "journal": "Mem. Inst. Oswaldo Cruz",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "94",
+      "page_start": "37",
+      "page_end": "49"
+    },
+    {
+      "id": "b62",
+      "target": "b61",
+      "title": "The molecular epidemiology and phylogeography of Trypanosoma cruzi and parallel research on Leishmania: Looking back and to the future",
+      "authors": [
+        "M Miles",
+        "M Llewellyn",
+        "M Lewis",
+        "M Yeo",
+        "R Baleela",
+        "S Fitzpatrick",
+        "M Gaunt",
+        "I Mauricio"
+      ],
+      "journal": "Parasitology",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "136",
+      "page_start": "1509",
+      "page_end": "1528",
+      "doi": "10.1017/S0031182009990977"
+    },
+    {
+      "id": "b63",
+      "target": "b62",
+      "title": "Trypanosoma cruzi: Parasite and Host Cell Signaling during the Invasion Process",
+      "authors": [
+        "N Yoshida",
+        "M Cortez"
+      ],
+      "publisher": "Springer",
+      "publication_date": "2008",
+      "year": 2008,
+      "page_start": "82",
+      "page_end": "91"
+    },
+    {
+      "id": "b64",
+      "target": "b63",
+      "title": "Mechanisms of Host Cell Invasion by Trypanosoma cruzi",
+      "authors": [
+        "K Caradonna",
+        "B Burleigh"
+      ],
+      "publisher": "Academic Press",
+      "publication_date": "2011",
+      "year": 2011,
+      "page_start": "33",
+      "page_end": "61"
+    },
+    {
+      "id": "b65",
+      "target": "b64",
+      "title": "Role of the gp85/Trans-Sialidase Superfamily of Glycoproteins in the Interaction of Trypanosoma cruzi with Host Structures",
+      "authors": [
+        "M Alves",
+        "W Colli"
+      ],
+      "publisher": "Springer",
+      "publication_date": "2008",
+      "year": 2008,
+      "page_start": "58",
+      "page_end": "69"
+    },
+    {
+      "id": "b66",
+      "target": "b65",
+      "title": "paralogy and function of DGF-1, a highly dispersed Trypanosoma cruzi specific gene family and its implications for information entropy of its encoded proteins",
+      "authors": [
+        "S Kawashita",
+        "C Da Silva",
+        "R Mortara",
+        "B Burleigh",
+        "M Briones",
+        "Homology"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "165",
+      "page_start": "19",
+      "page_end": "31",
+      "doi": "10.1016/j.molbiopara.2008.12.010"
+    },
+    {
+      "id": "b67",
+      "target": "b66",
+      "title": "Müller-Esterl, W. Host Cell Invasion by Trypanosoma cruzi is Potentiated by Activation of Bradykinin B2 Receptors",
+      "authors": [
+        "J Scharfstein",
+        "V Schmitz",
+        "V Morandi",
+        "M Capella",
+        "A Lima",
+        "A Morrot",
+        "L Juliano"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "192",
+      "page_start": "1289",
+      "page_end": "1300"
+    },
+    {
+      "id": "b68",
+      "target": "b67",
+      "title": "Uptake of Host Cell Transforming Growth Factor-β by Trypanosoma cruzi Amastigotes in Cardiomyocytes",
+      "authors": [
+        "M Waghabi",
+        "M Keramidas",
+        "S Bailly",
+        "W Degrave",
+        "L Mendonça-Lima",
+        "M Soeiro",
+        "M Meirelles",
+        "S Paciornik",
+        "T Araújo-Jorge",
+        "J.-J Feige"
+      ],
+      "journal": "Am. J. Pathol",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "167",
+      "page_start": "993",
+      "page_end": "1003",
+      "doi": "10.1016/S0002-9440(10)61189-3"
+    },
+    {
+      "id": "b69",
+      "target": "b68",
+      "title": "Development of protease inhibitors for protozoan infections",
+      "authors": [
+        "J Mckerrow",
+        "P Rosenthal",
+        "R Swenerton",
+        "P Doyle"
+      ],
+      "journal": "Curr. Opin. Infect. Dis",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "21",
+      "page_start": "668",
+      "page_end": "672",
+      "doi": "10.1097/QCO.0b013e328315cca9"
+    },
+    {
+      "id": "b70",
+      "target": "b69",
+      "title": "Overview of the role of kinetoplastid surface carbohydrates in infection and host cell invasion: Prospects for therapeutic intervention",
+      "authors": [
+        "M Valente",
+        "V Castillo-Acosta",
+        "A Vidal",
+        "D González-Pacanowska"
+      ],
+      "journal": "Parasitology",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "146",
+      "page_start": "1743",
+      "page_end": "1754",
+      "doi": "10.1017/S0031182019001355"
+    },
+    {
+      "id": "b71",
+      "target": "b70",
+      "title": "Galectins as modulators of tumour progression",
+      "authors": [
+        "F.-T Liu",
+        "G Rabinovich"
+      ],
+      "journal": "Nat. Rev. Cancer",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "5",
+      "page_start": "29",
+      "page_end": "41",
+      "doi": "10.1038/nrc1527"
+    },
+    {
+      "id": "b72",
+      "target": "b71",
+      "title": "Visualization of Galectin-3 Oligomerization on the Surface of Neutrophils and Endothelial Cells Using Fluorescence Resonance Energy Transfer",
+      "authors": [
+        "J Nieminen",
+        "A Kuno",
+        "J Hirabayashi",
+        "S Sato"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "282",
+      "page_start": "1374",
+      "page_end": "1383",
+      "doi": "10.1074/jbc.M604506200"
+    },
+    {
+      "id": "b73",
+      "target": "b72",
+      "title": "Trypanosoma cruzi GP63 Proteins Undergo Stage-Specific Differential Posttranslational Modification and Are Important for Host Cell Infection",
+      "authors": [
+        "M Kulkarni",
+        "C Olson",
+        "D Engman",
+        "B Mcgwire"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "77",
+      "page_start": "2193",
+      "page_end": "2200",
+      "doi": "10.1128/IAI.01542-08"
+    },
+    {
+      "id": "b74",
+      "target": "b73",
+      "title": "The Genome Sequence of Trypanosoma cruzi, Etiologic Agent of Chagas Disease",
+      "authors": "N El-Sayed",
+      "journal": "Science",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "309",
+      "page_start": "409",
+      "page_end": "415"
+    },
+    {
+      "id": "b75",
+      "target": "b74",
+      "title": "Identification of glycoproteins targeted by Trypanosoma cruzi trans-sialidase, a virulence factor that disturbs lymphocyte glycosylation",
+      "authors": [
+        "R Muia",
+        "H Yu",
+        "J Prescher",
+        "U Hellman",
+        "X Chen",
+        "C Bertozzi",
+        "O Campetella"
+      ],
+      "journal": "Glycobiology",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "20",
+      "page_start": "833",
+      "page_end": "842"
+    },
+    {
+      "id": "b76",
+      "target": "b75",
+      "title": "GPI-anchored proteins and glycoconjugates segregate into lipid rafts in Kinetoplastida",
+      "authors": [
+        "P Denny",
+        "M Field",
+        "D Smith"
+      ],
+      "journal": "FEBS Lett",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "491",
+      "page_start": "148",
+      "page_end": "153",
+      "doi": "10.1016/S0014-5793(01)02172-X"
+    },
+    {
+      "id": "b77",
+      "target": "b76",
+      "title": "Novel strategy in Trypanosoma cruzi cell invasion: Implication of cholesterol and host cell microdomains",
+      "authors": [
+        "M Fernandes",
+        "M Cortez",
+        "K Geraldo Yoneyama",
+        "A Straus",
+        "N Yoshida",
+        "R Mortara"
+      ],
+      "journal": "Int. J. Parasitol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "37",
+      "page_start": "1431",
+      "page_end": "1441",
+      "doi": "10.1016/j.ijpara.2007.04.025"
+    },
+    {
+      "id": "b78",
+      "target": "b77",
+      "title": "Molecular mechanisms of host cell invasion by Trypanosoma cruzi",
+      "authors": [
+        "C Epting",
+        "B Coates",
+        "D Engman"
+      ],
+      "journal": "Exp. Parasitol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "126",
+      "page_start": "283",
+      "page_end": "291",
+      "doi": "10.1016/j.exppara.2010.06.023"
+    },
+    {
+      "id": "b79",
+      "target": "b78",
+      "title": "Participation of macrophage membrane rafts in Trypanosoma cruzi invasion process",
+      "authors": [
+        "E Barrias",
+        "J Dutra",
+        "W De Souza",
+        "T Carvalho"
+      ],
+      "journal": "Biochem. Biophys. Res. Commun",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "363",
+      "page_start": "828",
+      "page_end": "834",
+      "doi": "10.1016/j.bbrc.2007.09.068"
+    },
+    {
+      "id": "b80",
+      "target": "b79",
+      "title": "Trypanosoma cruzi invades host cells through the activation of endothelin and bradykinin receptors: A converging pathway leading to chagasic vasculopathy",
+      "authors": [
+        "D Andrade",
+        "R Serra",
+        "E Svensjö",
+        "A Lima",
+        "E Ramos Junior",
+        "F Fortes",
+        "A Morandini",
+        "V Morandi",
+        "M Soeiro",
+        "H Tanowitz"
+      ],
+      "journal": "Br. J. Pharmacol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "165",
+      "page_start": "1333",
+      "page_end": "1347",
+      "doi": "10.1111/j.1476-5381.2011.01609.x"
+    },
+    {
+      "id": "b81",
+      "target": "b80",
+      "title": "Attachment of Trypanosoma cruzi trypomastigotes to receptors at restricted cell surface domains",
+      "authors": [
+        "S Schenkman",
+        "C Diaz",
+        "V Nussenzweig"
+      ],
+      "journal": "Exp. Parasitol",
+      "publication_date": "1991",
+      "year": 1991,
+      "volume": "72",
+      "page_start": "76",
+      "page_end": "86",
+      "doi": "10.1016/0014-4894(91)90123-E"
+    },
+    {
+      "id": "b82",
+      "target": "b81",
+      "title": "Infectivity of Trypanosoma cruzi strains is associated with differential expression of surface glycoproteins with differential Ca2+ signalling activity",
+      "authors": [
+        "C Ruiz",
+        "S Favoreto",
+        "L Dorta",
+        "E Oshiro",
+        "T Ferreira",
+        "M Manque",
+        "N Yoshida"
+      ],
+      "journal": "Biochem. J",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "330",
+      "page_start": "505",
+      "page_end": "511",
+      "doi": "10.1042/bj3300505"
+    },
+    {
+      "id": "b83",
+      "target": "b82",
+      "title": "Starvation and rapamycin differentially regulate host cell lysosome exocytosis and invasion by Trypanosoma cruzi metacyclic forms",
+      "authors": [
+        "R Martins",
+        "R Alves",
+        "S Macedo",
+        "N Yoshida"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "13",
+      "page_start": "943",
+      "page_end": "954",
+      "doi": "10.1111/j.1462-5822.2011.01590.x"
+    },
+    {
+      "id": "b84",
+      "target": "b83",
+      "title": "Host cell protein LAMP-2 is the receptor for Trypanosoma cruzi surface molecule gp82 that mediates invasion",
+      "authors": [
+        "J Rodrigues",
+        "T Souza Onofre",
+        "B Barbosa",
+        "É Ferreira",
+        "A Bonfim-Melo",
+        "N Yoshida"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "21",
+      "doi": "10.1111/cmi.13003"
+    },
+    {
+      "id": "b85",
+      "target": "b84",
+      "title": "Lysosome biogenesis/scattering increases host cell susceptibility to invasion by Trypanosoma cruzi metacyclic forms and resistance to tissue culture trypomastigotes",
+      "authors": [
+        "C Cortez",
+        "F Real",
+        "N Yoshida"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "18",
+      "page_start": "748",
+      "page_end": "760",
+      "doi": "10.1111/cmi.12548"
+    },
+    {
+      "id": "b86",
+      "target": "b85",
+      "title": "Ca 2+ signal induced by Trypanosoma cruzi metacyclic trypomastigote surface molecules implicated in mammalian cell invasion",
+      "authors": [
+        "M Dorta",
+        "A Ferreira",
+        "M Oshiro",
+        "N Yoshida"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "73",
+      "page_start": "285",
+      "page_end": "289",
+      "doi": "10.1016/0166-6851(94)00123-5"
+    },
+    {
+      "id": "b87",
+      "target": "b86",
+      "title": "Targeted Reduction in Expression of Trypanosoma cruzi Surface Glycoprotein gp90 Increases Parasite Infectivity",
+      "authors": [
+        "S Málaga",
+        "N Yoshida"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "69",
+      "page_start": "353",
+      "page_end": "359",
+      "doi": "10.1128/IAI.69.1.353-359.2001"
+    },
+    {
+      "id": "b88",
+      "target": "b87",
+      "title": "Molecular mechanisms of Trypanosoma cruzi infection by oral route",
+      "authors": "N Yoshida",
+      "journal": "Mem. Inst. Oswaldo Cruz",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "104",
+      "page_start": "101",
+      "page_end": "107"
+    },
+    {
+      "id": "b89",
+      "target": "b88",
+      "title": "Trypanosoma cruzi surface molecule gp90 downregulates invasion of gastric mucosal epithelium in orally infected mice",
+      "authors": [
+        "M Cortez",
+        "M Silva",
+        "I Neira",
+        "D Ferreira",
+        "G Sasso",
+        "A Luquetti",
+        "A Rassi",
+        "N Yoshida"
+      ],
+      "journal": "Microbes Infect",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "8",
+      "page_start": "36",
+      "page_end": "44",
+      "doi": "10.1016/j.micinf.2005.05.016"
+    },
+    {
+      "id": "b90",
+      "target": "b89",
+      "title": "Interaction with host factors exacerbates Trypanosoma cruzi cell invasion capacity upon oral infection",
+      "authors": [
+        "C Covarrubias",
+        "M Cortez",
+        "D Ferreira",
+        "N Yoshida"
+      ],
+      "journal": "Int. J. Parasitol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "37",
+      "page_start": "1609",
+      "page_end": "1616",
+      "doi": "10.1016/j.ijpara.2007.05.013"
+    },
+    {
+      "id": "b91",
+      "target": "b90",
+      "title": "Partial inhibition of trypomastigote entry into cultured mammalian cells by monoclonal antibodies against a surface glycoprotein of Trypanosoma cruzi",
+      "authors": [
+        "Manso Alves",
+        "M Abuin",
+        "G Kuwajima",
+        "V Colli",
+        "W"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1986",
+      "year": 1986,
+      "volume": "21",
+      "page_start": "75",
+      "page_end": "82",
+      "doi": "10.1016/0166-6851(86)90081-2"
+    },
+    {
+      "id": "b92",
+      "target": "b91",
+      "title": "A surface antigen of Trypanosoma cruzi involved in cell invasion (Tc-85) is heterogeneous in expression and molecular constitution",
+      "authors": [
+        "G Abuin",
+        "W Colli",
+        "W De Souza",
+        "M Alves"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1989",
+      "year": 1989,
+      "volume": "35",
+      "page_start": "229",
+      "page_end": "237",
+      "doi": "10.1016/0166-6851(89)90209-0"
+    },
+    {
+      "id": "b93",
+      "target": "b92",
+      "title": "Prokineticin receptor identified by phage display is an entry receptor for Trypanosoma cruzi into mammalian cells",
+      "authors": [
+        "K Khusal",
+        "R Tonelli",
+        "E Mattos",
+        "C Soares",
+        "B Di Genova",
+        "M Juliano",
+        "U Urias",
+        "W Colli",
+        "M Alves"
+      ],
+      "journal": "Parasitol. Res",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "114",
+      "page_start": "155",
+      "page_end": "165",
+      "doi": "10.1007/s00436-014-4172-6"
+    },
+    {
+      "id": "b94",
+      "target": "b93",
+      "title": "Attachment of Trypanosoma cruzi to host cells: A monoclonal antibody recognizes a trypomastigote stage-specific epitope on the gp 83 required for parasite attachment",
+      "authors": [
+        "F Villalta",
+        "M Lima",
+        "A Ruiz-Ruano",
+        "L Zhou"
+      ],
+      "journal": "Biochem. Biophys. Res. Commun",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "182",
+      "page_start": "6",
+      "page_end": "13",
+      "doi": "10.1016/S0006-291X(05)80104-4"
+    },
+    {
+      "id": "b95",
+      "target": "b94",
+      "title": "The 35/50 kDa surface antigen of Trypanosoma cruzi metacyclic trypomastigotes, an adhesion molecule involved in host cell invasion",
+      "authors": [
+        "R Ruiz",
+        "V Rigoni",
+        "J Gonzalez",
+        "N Yoshida"
+      ],
+      "journal": "Parasite Immunol",
+      "publication_date": "1993",
+      "year": 1993,
+      "volume": "15",
+      "page_start": "121",
+      "page_end": "125",
+      "doi": "10.1111/j.1365-3024.1993.tb00591.x"
+    },
+    {
+      "id": "b96",
+      "target": "b95",
+      "title": "Lytic anti-α-galactosyl antibodies from patients with chronic Chagas' disease recognize novel O-linked oligosaccharides on mucin-like glycosyl-phosphatidylinositol-anchored glycoproteins of Trypanosoma cruzi",
+      "authors": [
+        "I Almeida",
+        "M Ferguson",
+        "S Schenkman",
+        "L Travassos"
+      ],
+      "journal": "Biochem. J",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "304",
+      "page_start": "793",
+      "page_end": "802",
+      "doi": "10.1042/bj3040793"
+    },
+    {
+      "id": "b97",
+      "target": "b96",
+      "title": "Molecular analysis of early host cell infection by Trypanosoma cruzi",
+      "authors": "F Villalta",
+      "journal": "Front. Biosci",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "13",
+      "doi": "10.2741/2961"
+    },
+    {
+      "id": "b98",
+      "target": "b97",
+      "title": "A Cytosolic Serine Endopeptidase from Trypanosoma cruzi Is Required for the Generation of Ca 2+ Signaling in Mammalian Cells",
+      "authors": [
+        "B Burleigh",
+        "E Caler",
+        "P Webster",
+        "N Andrews"
+      ],
+      "journal": "J. Cell Biol",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "136",
+      "page_start": "609",
+      "page_end": "620",
+      "doi": "10.1083/jcb.136.3.609"
+    },
+    {
+      "id": "b99",
+      "target": "b98",
+      "title": "Cell signalling and Trypanosoma cruzi invasion",
+      "authors": [
+        "B Burleigh",
+        "A Woolsey"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "4",
+      "page_start": "701",
+      "page_end": "711",
+      "doi": "10.1046/j.1462-5822.2002.00226.x"
+    },
+    {
+      "id": "b100",
+      "target": "b99",
+      "title": "Trypanosoma cruzi Prolyl Oligopeptidase Tc80 Is Involved in Nonphagocytic Mammalian Cell Invasion by Trypomastigotes",
+      "authors": [
+        "P Grellier",
+        "S Vendeville",
+        "R Joyeau",
+        "I Bastos",
+        "H Drobecq",
+        "F Frappier",
+        "A Teixeira",
+        "J Schrével",
+        "E Davioud-Charvet",
+        "C Sergheraert"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "276",
+      "page_start": "47078",
+      "page_end": "47086",
+      "doi": "10.1074/jbc.M106017200"
+    },
+    {
+      "id": "b101",
+      "target": "b100",
+      "title": "Participation of concanavalin A binding sites in the interaction between Trypanosoma cruzi and macrophages",
+      "authors": [
+        "M Meirelles",
+        "A Martinez-Palomo",
+        "T Souto-Padron",
+        "W De Souza"
+      ],
+      "journal": "J. Cell Sci",
+      "publication_date": "1983",
+      "year": 1983,
+      "volume": "62",
+      "page_start": "287",
+      "page_end": "299",
+      "doi": "10.1242/jcs.62.1.287"
+    },
+    {
+      "id": "b102",
+      "target": "b101",
+      "title": "Active entry of bloodstream forms of Trypanosoma cruzi into macrophages",
+      "authors": [
+        "T Kipnis",
+        "V Calich",
+        "W Da Silva"
+      ],
+      "journal": "Parasitology",
+      "publication_date": "1979",
+      "year": 1979,
+      "volume": "78",
+      "page_start": "89",
+      "page_end": "98",
+      "doi": "10.1017/S0031182000048617"
+    },
+    {
+      "id": "b103",
+      "target": "b102",
+      "title": "Immune system recognition of Trypanosoma cruzi",
+      "authors": "R Tarleton",
+      "journal": "Curr. Opin. Immunol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "19",
+      "page_start": "430",
+      "page_end": "434",
+      "doi": "10.1016/j.coi.2007.06.003"
+    },
+    {
+      "id": "b104",
+      "target": "b103",
+      "title": "Requirement of Mitogen-Activated Protein Kinases and IκB Phosphorylation for Induction of Proinflammatory Cytokines Synthesis by Macrophages Indicates Functional Similarity of Receptors Triggered by Glycosylphosphatidylinositol Anchors from Parasitic Prot",
+      "authors": [
+        "C Ropert",
+        "I Almeida",
+        "M Closel",
+        "L Travassos",
+        "M Ferguson",
+        "P Cohen",
+        "R Gazzinelli"
+      ],
+      "journal": "J. Immunol",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "166",
+      "page_start": "3423",
+      "page_end": "3431",
+      "doi": "10.4049/jimmunol.166.5.3423"
+    },
+    {
+      "id": "b105",
+      "target": "b104",
+      "title": "Proteolytic generation of kinins in tissues infected by Trypanosoma cruzi depends on CXC chemokine secretion by macrophages activated via Toll-like 2 receptors",
+      "authors": [
+        "V Schmitz",
+        "E Svensjö",
+        "R Serra",
+        "M Teixeira",
+        "J Scharfstein"
+      ],
+      "journal": "J. Leukoc. Biol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "85",
+      "page_start": "1005",
+      "page_end": "1014"
+    },
+    {
+      "id": "b106",
+      "target": "b105",
+      "title": "Activation of Toll-Like Receptor-2 by Glycosylphosphatidylinositol Anchors from a Protozoan Parasite",
+      "authors": [
+        "M Campos",
+        "I Almeida",
+        "O Takeuchi",
+        "S Akira",
+        "E Valente",
+        "D Procópio",
+        "L Travassos",
+        "J Smith",
+        "D Golenbock",
+        "R Gazzinelli"
+      ],
+      "journal": "J. Immunol",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "167",
+      "page_start": "416",
+      "page_end": "423",
+      "doi": "10.4049/jimmunol.167.1.416"
+    },
+    {
+      "id": "b107",
+      "target": "b106",
+      "title": "Dual Role for Transforming Growth Factor β-Dependent Signaling in Trypanosoma cruzi Infection of Mammalian Cells",
+      "authors": [
+        "B Hall",
+        "M Pereira"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "68",
+      "page_start": "2077",
+      "page_end": "2081",
+      "doi": "10.1128/IAI.68.4.2077-2081.2000"
+    },
+    {
+      "id": "b108",
+      "target": "b107",
+      "title": "Trypanosoma cruzi exposes phosphatidylserine as an evasion mechanism",
+      "authors": [
+        "R Damatta",
+        "S Seabra",
+        "P Deolindo",
+        "A Arnholdt",
+        "L Manhã£es",
+        "S Goldenberg",
+        "W De Souza"
+      ],
+      "journal": "FEMS Microbiol. Lett",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "266",
+      "page_start": "29",
+      "page_end": "33",
+      "doi": "10.1111/j.1574-6968.2006.00495.x"
+    },
+    {
+      "id": "b109",
+      "target": "b108",
+      "title": "Trypanosoma cruzi Promotes Neuronal and Glial Cell Survival through the Neurotrophic Receptor TrkC",
+      "authors": [
+        "C Weinkauf",
+        "M Pereiraperrin"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "77",
+      "page_start": "1368",
+      "page_end": "1375",
+      "doi": "10.1128/IAI.01450-08"
+    },
+    {
+      "id": "b110",
+      "target": "b109",
+      "title": "Perspectives on the Trypanosoma cruzi-host cell receptor interactions",
+      "authors": [
+        "F Villalta",
+        "J Scharfstein",
+        "A Ashton",
+        "K Tyler",
+        "F Guan",
+        "S Mukherjee",
+        "M Lima",
+        "S Alvarez",
+        "L Weiss",
+        "H Huang"
+      ],
+      "journal": "Parasitol. Res",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "104",
+      "page_start": "1251",
+      "page_end": "1260",
+      "doi": "10.1007/s00436-009-1383-3"
+    },
+    {
+      "id": "b111",
+      "target": "b110",
+      "title": "Distribution of Epitopes of Trypanosoma cruzi Amastigotes During the Intracellular Life Cycle within Mammalian Cells",
+      "authors": [
+        "H Barros",
+        "N Verbisc",
+        "S Silva",
+        "M Araguth",
+        "R Mortara"
+      ],
+      "journal": "J. Eukaryot. Microbiol",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "44",
+      "page_start": "332",
+      "page_end": "344",
+      "doi": "10.1111/j.1550-7408.1997.tb05675.x"
+    },
+    {
+      "id": "b112",
+      "target": "b111",
+      "title": "Characterization of a 21 kDa protein from Trypanosoma cruzi associated with mammalian cell invasion",
+      "authors": [
+        "C Da Silva",
+        "S Kawashita",
+        "C Probst",
+        "B Dallagiovanna",
+        "M Cruz",
+        "E Da Silva",
+        "T Souto-Padrón",
+        "M Krieger",
+        "S Goldenberg",
+        "M Briones"
+      ],
+      "journal": "Microbes Infect",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "11",
+      "page_start": "563",
+      "page_end": "570",
+      "doi": "10.1016/j.micinf.2009.03.007"
+    },
+    {
+      "id": "b113",
+      "target": "b112",
+      "title": "Interaction of Trypanosoma cruzi with macrophages in vitro: Dissociation of the attachment and internalization phases by low temperature and cytochalasin B",
+      "authors": [
+        "M Meirelles",
+        "T Araujo Jorge",
+        "W Souza"
+      ],
+      "journal": "Z. Parasitenkd. Parasitol. Res",
+      "publication_date": "1982",
+      "year": 1982,
+      "volume": "68",
+      "page_start": "7",
+      "page_end": "14"
+    },
+    {
+      "id": "b114",
+      "target": "b113",
+      "title": "Parameters affecting cellular invasion and escape from the parasitophorous vacuole by different infective forms of Trypanosoma cruzi",
+      "authors": [
+        "R Stecconi-Silva",
+        "W Andreoli",
+        "R Mortara"
+      ],
+      "journal": "Mem. Inst. Oswaldo Cruz",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "98",
+      "page_start": "953",
+      "page_end": "958",
+      "doi": "10.1590/S0074-02762003000700016"
+    },
+    {
+      "id": "b115",
+      "target": "b114",
+      "title": "Mechanisms of Endocytosis",
+      "authors": [
+        "G Doherty",
+        "H Mcmahon"
+      ],
+      "journal": "Annu. Rev. Biochem",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "78",
+      "page_start": "857",
+      "page_end": "902",
+      "doi": "10.1146/annurev.biochem.78.081307.110540"
+    },
+    {
+      "id": "b116",
+      "target": "b115",
+      "title": "Dynamic imaging of host-pathogen interactions in vivo",
+      "authors": [
+        "J Coombes",
+        "E Robey"
+      ],
+      "journal": "Nat. Rev. Immunol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "10",
+      "page_start": "353",
+      "page_end": "364"
+    },
+    {
+      "id": "b117",
+      "target": "b116",
+      "title": "Cellular signaling during the macrophage invasion by Trypanosoma cruzi",
+      "authors": [
+        "M Vieira",
+        "J Dutra",
+        "T De Carvalho",
+        "N Cunha-E-Silva",
+        "T Souto-Padrón",
+        "W De Souza"
+      ],
+      "journal": "Histochem. Cell Biol",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "118",
+      "page_start": "491",
+      "page_end": "500",
+      "doi": "10.1007/s00418-002-0477-0"
+    },
+    {
+      "id": "b118",
+      "target": "b117",
+      "title": "Pathogens and polymers: Microbe-host interactions illuminate the cytoskeleton",
+      "authors": [
+        "C Haglund",
+        "M Welch"
+      ],
+      "journal": "J. Cell Biol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "195",
+      "page_start": "7",
+      "page_end": "17",
+      "doi": "10.1083/jcb.201103148"
+    },
+    {
+      "id": "b119",
+      "target": "b118",
+      "title": "PRRs are watching you: Localization of innate sensing and signaling regulators",
+      "authors": [
+        "J Chow",
+        "K Franz",
+        "J Kagan"
+      ],
+      "journal": "Virology",
+      "publication_date": "2015",
+      "year": 2015,
+      "page_start": "104",
+      "page_end": "109",
+      "doi": "10.1016/j.virol.2015.02.051"
+    },
+    {
+      "id": "b120",
+      "target": "b119",
+      "title": "Imaging signal transduction during phagocytosis: Phospholipids, surface charge, and electrostatic interactions",
+      "authors": "S Grinstein",
+      "journal": "Am. J. Physiol. Cell Physiol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "299",
+      "doi": "10.1152/ajpcell.00342.2010",
+      "identifiers": {
+        "analytic_identifiers_unknown": "876-C881",
+        "biblstruct_identifiers_unknown": "876-C881"
+      }
+    },
+    {
+      "id": "b121",
+      "target": "b120",
+      "title": "Trypanosoma cruzi: Mechanism of entry and intracellular fate in mammalian cells",
+      "authors": [
+        "N Nogueira",
+        "Z Cohn"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "1976",
+      "year": 1976,
+      "volume": "143",
+      "page_start": "1402",
+      "page_end": "1420",
+      "doi": "10.1084/jem.143.6.1402"
+    },
+    {
+      "id": "b122",
+      "target": "b121",
+      "title": "Evidence of Participation of Cytoskeleton of Heart Muscle Cells during the Invasion of Trypanosoma cruzi",
+      "authors": [
+        "H Barbosa",
+        "M Meirelles"
+      ],
+      "journal": "Cell Struct. Funct",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "20",
+      "page_start": "275",
+      "page_end": "284",
+      "doi": "10.1247/csf.20.275"
+    },
+    {
+      "id": "b123",
+      "target": "b122",
+      "title": "Phosphoinositide conversion in endocytosis and the endolysosomal system",
+      "authors": [
+        "A Wallroth",
+        "V Haucke"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "293",
+      "page_start": "1526",
+      "page_end": "1535",
+      "doi": "10.1074/jbc.R117.000629"
+    },
+    {
+      "id": "b124",
+      "target": "b123",
+      "title": "Host cell actin remodeling in response to Trypanosoma cruzi: Trypomastigote versus amastigote entry",
+      "authors": [
+        "R Mortara",
+        "W Andreoli",
+        "M Fernandes",
+        "C Da Silva",
+        "A Fernandes",
+        "C ; L'abbate",
+        "S Da Silva"
+      ],
+      "journal": "Mol. Mech. Parasite Invasion",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "47",
+      "page_start": "101",
+      "page_end": "109",
+      "doi": "10.1007/978-0-387-78267-6_8"
+    },
+    {
+      "id": "b125",
+      "target": "b124",
+      "title": "Trypanosoma cruzi: Effect of Protein Kinase Inhibitors and Cytoskeletal Protein Organization and Expression on Host Cell Invasion by Amastigotes and Metacyclic Trypomastigotes",
+      "authors": [
+        "D Procópio",
+        "S Da Silva",
+        "C Cunningham",
+        "R Mortara"
+      ],
+      "journal": "Exp. Parasitol",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "90",
+      "page_start": "1",
+      "page_end": "13",
+      "doi": "10.1006/expr.1998.4314"
+    },
+    {
+      "id": "b126",
+      "target": "b125",
+      "title": "Exploring the caves: Cavins, caveolins and caveolae",
+      "authors": [
+        "C Hansen",
+        "B Nichols"
+      ],
+      "journal": "Trends Cell Biol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "20",
+      "page_start": "177",
+      "page_end": "186",
+      "doi": "10.1016/j.tcb.2010.01.005"
+    },
+    {
+      "id": "b127",
+      "target": "b126",
+      "title": "Flotillin-1 defines a clathrin-independent endocytic pathway in mammalian cells",
+      "authors": [
+        "O Glebov",
+        "N Bright",
+        "B Nichols"
+      ],
+      "journal": "Nat. Cell Biol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "8",
+      "page_start": "46",
+      "page_end": "54",
+      "doi": "10.1038/ncb1342"
+    },
+    {
+      "id": "b128",
+      "target": "b127",
+      "title": "Coassembly of Flotillins Induces Formation of Membrane Microdomains, Membrane Curvature, and Vesicle Budding",
+      "authors": [
+        "M Frick",
+        "N Bright",
+        "K Riento",
+        "A Bray",
+        "C Merrified",
+        "B Nichols"
+      ],
+      "journal": "Curr. Biol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "17",
+      "page_start": "1151",
+      "page_end": "1156",
+      "doi": "10.1016/j.cub.2007.05.078"
+    },
+    {
+      "id": "b129",
+      "target": "b128",
+      "title": "Belt-like localisation of caveolin in deep caveolae and its re-distribution after cholesterol depletion",
+      "authors": [
+        "M Westermann",
+        "F Steiniger",
+        "W Richter"
+      ],
+      "journal": "Histochem. Cell Biol",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "123",
+      "page_start": "613",
+      "page_end": "620",
+      "doi": "10.1007/s00418-004-0750-5"
+    },
+    {
+      "id": "b130",
+      "target": "b129",
+      "title": "Membrane Cholesterol Regulates Lysosome-Plasma Membrane Fusion Events and Modulates Trypanosoma cruzi Invasion of Host Cells",
+      "authors": [
+        "B Hissa",
+        "J Duarte",
+        "L Kelles",
+        "F Santos",
+        "H Del Puerto",
+        "P Gazzinelli-Guimarães",
+        "A De Paula",
+        "U Agero",
+        "O Mesquita",
+        "C Guatimosim"
+      ],
+      "journal": "PLoS Negl. Trop. Dis",
+      "publication_date": "1583",
+      "doi": "10.1371/journal.pntd.0001583"
+    },
+    {
+      "id": "b131",
+      "target": "b130",
+      "authors": [
+        "M Kerr",
+        "R Teasdale",
+        "Defining",
+        "Macropinocytosis"
+      ],
+      "journal": "Traffic",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "10",
+      "page_start": "364",
+      "page_end": "371",
+      "doi": "10.1111/j.1600-0854.2009.00878.x"
+    },
+    {
+      "id": "b132",
+      "target": "b131",
+      "title": "The Rab5 Effector Rabankyrin-5 Regulates and Coordinates Different Endocytic Mechanisms",
+      "authors": [
+        "C Schnatwinkel",
+        "S Christoforidis",
+        "M Lindsay",
+        "S Uttenweiler-Joseph",
+        "M Wilm",
+        "R Parton",
+        "M Zerial"
+      ],
+      "publication_date": "2004",
+      "year": 2004,
+      "doi": "10.1371/journal.pbio.0020261"
+    },
+    {
+      "id": "b133",
+      "target": "b132",
+      "title": "Macropinocytosis: An endocytic pathway for internalising large gulps",
+      "authors": [
+        "J Lim",
+        "P Gleeson"
+      ],
+      "journal": "Immunol. Cell Biol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "89",
+      "page_start": "836",
+      "page_end": "843",
+      "doi": "10.1038/icb.2011.20"
+    },
+    {
+      "id": "b134",
+      "target": "b133",
+      "title": "Trypanosoma cruzi uses macropinocytosis as an additional entry pathway into mammalian host cell",
+      "authors": [
+        "E Barrias",
+        "L Reignault",
+        "W De Souza",
+        "T Carvalho"
+      ],
+      "journal": "Microbes Infect",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "14",
+      "page_start": "1340",
+      "page_end": "1351",
+      "doi": "10.1016/j.micinf.2012.08.003"
+    },
+    {
+      "id": "b135",
+      "target": "b134",
+      "title": "Roles for Actin Assembly in Endocytosis",
+      "authors": [
+        "O Mooren",
+        "B Galletta",
+        "J Cooper"
+      ],
+      "journal": "Annu. Rev. Biochem",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "81",
+      "page_start": "661",
+      "page_end": "686"
+    },
+    {
+      "id": "b136",
+      "target": "b135",
+      "title": "The role of endocytosis in activating and regulating signal transduction",
+      "authors": "E Andersson",
+      "journal": "Cell. Mol. Life Sci",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "69",
+      "page_start": "1755",
+      "page_end": "1771"
+    },
+    {
+      "id": "b137",
+      "target": "b136",
+      "title": "Trypanosoma cruzi Utilizes the Host Low Density Lipoprotein Receptor in Invasion",
+      "authors": [
+        "F Nagajyothi",
+        "L Weiss",
+        "D Silver",
+        "M Desruisseaux",
+        "P Scherer",
+        "J Herz",
+        "H Tanowitz"
+      ],
+      "journal": "PLoS Negl. Trop. Dis",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "5",
+      "doi": "10.1371/journal.pntd.0000953"
+    },
+    {
+      "id": "b138",
+      "target": "b137",
+      "title": "Clathrin coated pit dependent pathway for Trypanosoma cruzi internalization into host cells",
+      "authors": [
+        "E Barrias",
+        "L Reignault",
+        "T De Carvalho",
+        "W De Souza"
+      ],
+      "journal": "Acta Trop",
+      "publication_date": "2019",
+      "year": 2019,
+      "doi": "10.1016/j.actatropica.2019.105057"
+    },
+    {
+      "id": "b139",
+      "target": "b138",
+      "title": "Host cell invasion by trypanosomes requires lysosomes and microtubule/kinesin-mediated transport",
+      "authors": [
+        "A Rodríguez",
+        "E Samoff",
+        "M Rioult",
+        "A Chung",
+        "N Andrews"
+      ],
+      "journal": "J. Cell Biol",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "134",
+      "page_start": "349",
+      "page_end": "362",
+      "doi": "10.1083/jcb.134.2.349"
+    },
+    {
+      "id": "b140",
+      "target": "b139",
+      "title": "Novel PI 3-kinase-dependent mechanisms of trypanosome invasion and vacuole maturation",
+      "authors": "A Woolsey",
+      "journal": "J. Cell Sci",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "116",
+      "page_start": "3611",
+      "page_end": "3622",
+      "doi": "10.1242/jcs.00666"
+    },
+    {
+      "id": "b141",
+      "target": "b140",
+      "title": "The Exocytosis-Regulatory Protein Synaptotagmin VII Mediates Cell Invasion by Trypanosoma cruzi",
+      "authors": [
+        "E Caler",
+        "S Chakrabarti",
+        "K Fowler",
+        "S Rao",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "193",
+      "page_start": "1097",
+      "page_end": "1104",
+      "doi": "10.1084/jem.193.9.1097"
+    },
+    {
+      "id": "b142",
+      "target": "b141",
+      "title": "Host cell actin polymerization is required for cellular retention of Trypanosoma cruzi and early association with endosomal/lysosomal compartments",
+      "authors": [
+        "A Woolsey",
+        "B Burleigh"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "6",
+      "page_start": "829",
+      "page_end": "838",
+      "doi": "10.1111/j.1462-5822.2004.00405.x"
+    },
+    {
+      "id": "b143",
+      "target": "b142",
+      "title": "Regulation of Trypanosoma cruzi Invasion of Nonphagocytic Cells by the Endocytically Active GTPases Dynamin, Rab5, and Rab7",
+      "authors": [
+        "S Wilkowsky",
+        "M Barbieri",
+        "P Stahl",
+        "E Isola"
+      ],
+      "journal": "Biochem. Biophys. Res. Commun",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "291",
+      "page_start": "516",
+      "page_end": "521",
+      "doi": "10.1006/bbrc.2002.6474"
+    },
+    {
+      "id": "b144",
+      "target": "b143",
+      "title": "The early endosome: A busy sorting station for proteins at the crossroads",
+      "authors": [
+        "M Jovic",
+        "M Sharma",
+        "J Rahajeng",
+        "S Caplan"
+      ],
+      "journal": "Histol. Histopathol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "25",
+      "page_start": "99",
+      "page_end": "112",
+      "doi": "10.14670/HH-25.99"
+    },
+    {
+      "id": "b145",
+      "target": "b144",
+      "title": "Endosome maturation",
+      "authors": [
+        "J Huotari",
+        "A Helenius"
+      ],
+      "journal": "EMBO J",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "30",
+      "page_start": "3481",
+      "page_end": "3500",
+      "doi": "10.1038/emboj.2011.286"
+    },
+    {
+      "id": "b146",
+      "target": "b145",
+      "title": "Dynasore, a Dynamin Inhibitor, Inhibits Trypanosoma cruzi Entry into Peritoneal Macrophages",
+      "authors": [
+        "E Barrias",
+        "L Reignault",
+        "W De Souza",
+        "T Carvalho"
+      ],
+      "journal": "PLoS ONE",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "5",
+      "doi": "10.1371/journal.pone.0007764"
+    },
+    {
+      "id": "b147",
+      "target": "b146",
+      "title": "Lysosomal Fusion Is Essential for the Retention of Trypanosoma cruzi Inside Host Cells",
+      "authors": [
+        "L Andrade",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "200",
+      "page_start": "1135",
+      "page_end": "1143",
+      "doi": "10.1084/jem.20041408"
+    },
+    {
+      "id": "b148",
+      "target": "b147",
+      "title": "Expression of the mammalian calcium signaling response to Trypanosoma cruzi in Xenopus laevis oocytes",
+      "authors": [
+        "M Leite",
+        "M Moyer",
+        "N Andrews"
+      ],
+      "journal": "Mol. Biochem. Parasitol",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "92",
+      "page_start": "1",
+      "page_end": "13",
+      "doi": "10.1016/S0166-6851(97)00211-9"
+    },
+    {
+      "id": "b149",
+      "target": "b148",
+      "title": "Role in host cell invasion of Trypanosoma cruzi-induced cytosolic-free Ca 2+ transients",
+      "authors": [
+        "I Tardieux",
+        "M Nathanson",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "179",
+      "page_start": "1017",
+      "page_end": "1022",
+      "doi": "10.1084/jem.179.3.1017"
+    },
+    {
+      "id": "b150",
+      "target": "b149",
+      "title": "A factor from Trypanosoma cruzi induces repetitive cytosolic free Ca2+ transients in isolated primary canine cardiac myocytes",
+      "authors": [
+        "S Barr",
+        "W Han",
+        "N Andrews",
+        "J Lopez",
+        "B Ball",
+        "T Pannabecker",
+        "R Gilmour"
+      ],
+      "journal": "Infect. Immun",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "64",
+      "page_start": "1770",
+      "page_end": "1777",
+      "doi": "10.1128/iai.64.5.1770-1777.1996"
+    },
+    {
+      "id": "b151",
+      "target": "b150",
+      "title": "Plasma Membrane Repair Is Mediated by Ca2+-Regulated Exocytosis of Lysosomes",
+      "authors": [
+        "A Reddy",
+        "E Caler",
+        "N Andrews"
+      ],
+      "journal": "Cell",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "106",
+      "page_start": "157",
+      "page_end": "169",
+      "doi": "10.1016/S0092-8674(01)00421-4"
+    },
+    {
+      "id": "b152",
+      "target": "b151",
+      "title": "Trypanosoma cruzi subverts the sphingomyelinase-mediated plasma membrane repair pathway for cell invasion",
+      "authors": [
+        "M Fernandes",
+        "M Cortez",
+        "A Flannery",
+        "C Tam",
+        "R Mortara",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "208",
+      "page_start": "909",
+      "page_end": "921",
+      "doi": "10.1084/jem.20102518"
+    },
+    {
+      "id": "b153",
+      "target": "b152",
+      "title": "Trypanosoma cruzi-cardiomyocytes: New contributions regarding a better understanding of this interaction",
+      "authors": [
+        "M Meirelles",
+        "M Pereira",
+        "R Singer",
+        "M Soeiro",
+        "L Garzoni",
+        "D Silva",
+        "H Barbosa",
+        "T Araujo-Jorge",
+        "M Masuda",
+        "M Capella"
+      ],
+      "journal": "Mem. Inst. Oswaldo Cruz",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "94",
+      "page_start": "149",
+      "page_end": "152",
+      "doi": "10.1590/S0074-02761999000700017"
+    },
+    {
+      "id": "b154",
+      "target": "b153",
+      "title": "The autophagic pathway is a key component in the lysosomal dependent entry of Trypanosoma cruzi into the host cell",
+      "authors": [
+        "P Romano",
+        "M Arboit",
+        "C Vázquez",
+        "M Colombo"
+      ],
+      "journal": "Autophagy",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "5",
+      "page_start": "6",
+      "page_end": "18",
+      "doi": "10.4161/auto.5.1.7160"
+    },
+    {
+      "id": "b155",
+      "target": "b154",
+      "title": "The role of calcium and other ions in sorting and delivery in the late endocytic pathway",
+      "authors": [
+        "J Luzio",
+        "N Bright",
+        "P Pryor"
+      ],
+      "journal": "Biochem. Soc. Trans",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "35",
+      "page_start": "1088",
+      "page_end": "1091",
+      "doi": "10.1042/BST0351088"
+    },
+    {
+      "id": "b156",
+      "target": "b155",
+      "title": "Autophagy: Cellular and molecular mechanisms",
+      "authors": [
+        "D Glick",
+        "S Barth",
+        "K Macleod"
+      ],
+      "journal": "J. Pathol",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "221",
+      "page_start": "3",
+      "page_end": "12",
+      "doi": "10.1002/path.2697"
+    },
+    {
+      "id": "b157",
+      "target": "b156",
+      "title": "The Role of Atg Proteins in Autophagosome Formation",
+      "authors": [
+        "N Mizushima",
+        "T Yoshimori",
+        "Y Ohsumi"
+      ],
+      "journal": "Annu. Rev. Cell Dev. Biol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "27",
+      "page_start": "107",
+      "page_end": "132",
+      "doi": "10.1146/annurev-cellbio-092910-154005"
+    },
+    {
+      "id": "b158",
+      "target": "b157",
+      "title": "Ultrastructural detection in vitro of WGA-, RCAI-, and Con A-binding sites involved in the invasion of heart muscle cells by Trypanosoma cruzi",
+      "authors": [
+        "H Barbosa",
+        "M De Nazareth",
+        "S De Meirelles"
+      ],
+      "journal": "Parasitol. Res",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "78",
+      "page_start": "404",
+      "page_end": "409",
+      "doi": "10.1007/BF00931696"
+    },
+    {
+      "id": "b159",
+      "target": "b158",
+      "title": "Characterization of host cell-derived membrane proteins of the vacuole surrounding different intracellular forms of Trypanosoma cruzi in J774 cells. Evidence for phagocyte receptor sorting during the early stages of parasite entry",
+      "authors": [
+        "B Hall",
+        "G Furtado",
+        "K Joiner"
+      ],
+      "journal": "J. Immunol",
+      "publication_date": "1991",
+      "year": 1991,
+      "volume": "147",
+      "page_start": "4313",
+      "page_end": "4321"
+    },
+    {
+      "id": "b160",
+      "target": "b159",
+      "title": "Lysosome recruitment and fusion are early events required for trypanosome invasion of mammalian cells",
+      "authors": [
+        "I Tardieux",
+        "P Webster",
+        "J Ravesloot",
+        "W Boron",
+        "J Lunn",
+        "J Heuser",
+        "N Andrews"
+      ],
+      "journal": "Cell",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "71",
+      "page_start": "1117",
+      "page_end": "1130",
+      "doi": "10.1016/S0092-8674(05)80061-3"
+    },
+    {
+      "id": "b161",
+      "target": "b160",
+      "title": "Invasion of MDCK epithelial cells with altered expression of Rho GTPases by Trypanosoma cruzi amastigotes and metacyclic trypomastigotes of strains from the two major phylogenetic lineages",
+      "authors": "A Fernandes",
+      "journal": "Microbes Infect",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "6",
+      "page_start": "460",
+      "page_end": "467",
+      "doi": "10.1016/j.micinf.2004.01.009"
+    },
+    {
+      "id": "b162",
+      "target": "b161",
+      "title": "A 120-kDa Alkaline Peptidase from Trypanosoma cruzi Is Involved in the Generation of a Novel Ca2+-signaling Factor for Mammalian Cells",
+      "authors": [
+        "B Burleigh",
+        "N Andrews"
+      ],
+      "journal": "J. Biol. Chem",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "270",
+      "page_start": "5172",
+      "page_end": "5180",
+      "doi": "10.1074/jbc.270.10.5172"
+    },
+    {
+      "id": "b163",
+      "target": "b162",
+      "title": "A trypanosome-soluble factor induces IP3 formation, intracellular Ca2+ mobilization and microfilament rearrangement in host cells",
+      "authors": [
+        "A Rodríguez",
+        "M Rioult",
+        "A Ora",
+        "N Andrews"
+      ],
+      "journal": "J. Cell Biol",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "129",
+      "page_start": "1263",
+      "page_end": "1273",
+      "doi": "10.1083/jcb.129.5.1263"
+    },
+    {
+      "id": "b164",
+      "target": "b163",
+      "title": "Responsive microtubule dynamics promote cell invasion by Trypanosoma cruzi",
+      "authors": [
+        "K Tyler",
+        "G Luxton",
+        "D Applewhite",
+        "S Murphy",
+        "D Engman"
+      ],
+      "journal": "Cell. Microbiol",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "7",
+      "page_start": "1579",
+      "page_end": "1591",
+      "doi": "10.1111/j.1462-5822.2005.00576.x"
+    },
+    {
+      "id": "b165",
+      "target": "b164",
+      "title": "Changes in lysosome shape and distribution correlated with changes in cytoplasmic pH",
+      "authors": "J Heuser",
+      "journal": "J. Cell Biol",
+      "publication_date": "1989",
+      "year": 1989,
+      "volume": "108",
+      "page_start": "855",
+      "page_end": "864"
+    },
+    {
+      "id": "b166",
+      "target": "b165",
+      "title": "Depletion of Kinesin 5B Affects Lysosomal Distribution and Stability and Induces Peri-Nuclear Accumulation of Autophagosomes in Cancer Cells",
+      "authors": [
+        "C Cardoso",
+        "L Groth-Pedersen",
+        "M Høyer-Hansen",
+        "T Kirkegaard",
+        "E Corcelle",
+        "J Andersen",
+        "M Jäättelä",
+        "J Nylandsted"
+      ],
+      "journal": "PLoS ONE",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "4",
+      "doi": "10.1371/journal.pone.0004424"
+    },
+    {
+      "id": "b167",
+      "target": "b166",
+      "title": "Secretion by Trypanosoma cruzi of a hemolysin active at low pH. Mol",
+      "authors": [
+        "N Andrews",
+        "M Whitlow"
+      ],
+      "journal": "Biochem. Parasitol",
+      "publication_date": "1989",
+      "year": 1989,
+      "volume": "33",
+      "page_start": "249",
+      "page_end": "256",
+      "doi": "10.1016/0166-6851(89)90086-8"
+    },
+    {
+      "id": "b168",
+      "target": "b167",
+      "title": "cruzi-secreted protein immunologically related to the complement component C9: Evidence for membrane pore-forming activity at low pH",
+      "authors": [
+        "N Andrews",
+        "C Abrams",
+        "S Slatin",
+        "G Griffiths"
+      ],
+      "journal": "Cell",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "61",
+      "page_start": "1277",
+      "page_end": "1287",
+      "doi": "10.1016/0092-8674(90)90692-8"
+    },
+    {
+      "id": "b169",
+      "target": "b168",
+      "title": "Early events related with the behaviour of Trypanosoma cruzi within an endocytic vacuole in mouse peritoneal macrophages",
+      "authors": [
+        "T De Carvalho",
+        "W De Souza"
+      ],
+      "journal": "Cell Struct. Funct",
+      "publication_date": "1989",
+      "year": 1989,
+      "volume": "14",
+      "page_start": "383",
+      "page_end": "392",
+      "doi": "10.1247/csf.14.383"
+    },
+    {
+      "id": "b170",
+      "target": "b169",
+      "title": "The exit of Trypanosoma cruzi from the phagosome is inhibited by raising the pH of acidic compartments",
+      "authors": [
+        "V Ley",
+        "E Robbins",
+        "V Nussenzweig",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "171",
+      "page_start": "401",
+      "page_end": "413",
+      "doi": "10.1084/jem.171.2.401"
+    },
+    {
+      "id": "b171",
+      "target": "b170",
+      "title": "Desialylation of lysosomal membrane glycoproteins by Trypanosoma cruzi: A role for the surface neuraminidase in facilitating parasite entry into the host cell cytoplasm",
+      "authors": [
+        "B Hall",
+        "P Webster",
+        "A Ma",
+        "K Joiner",
+        "N Andrews"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "176",
+      "page_start": "313",
+      "page_end": "325",
+      "doi": "10.1084/jem.176.2.313"
+    },
+    {
+      "id": "b172",
+      "target": "b171",
+      "title": "Survival of Trypanosoma cruzi metacyclic trypomastigotes within Coxiella burnetii vacuoles: Differentiation and replication within an acidic milieu",
+      "authors": [
+        "W Andreoli",
+        "N Taniwaki",
+        "R Mortara"
+      ],
+      "journal": "Microbes Infect",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "8",
+      "page_start": "172",
+      "page_end": "182",
+      "doi": "10.1016/j.micinf.2005.06.013"
+    }
+  ]
+}

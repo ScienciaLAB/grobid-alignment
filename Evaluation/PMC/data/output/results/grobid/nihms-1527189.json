@@ -1,0 +1,2310 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Pulsatile MEK Inhibition Improves Anti-tumor Immunity and T Cell Function in Murine Kras Mutant Lung Cancer",
+    "authors": [
+      "Hyejin Choi",
+      "Jiehui Deng",
+      "Shuai Li",
+      "Tarik Silk",
+      "Lauren Dong",
+      "Elliott Brea",
+      "Sean Houghton",
+      "David Redmond",
+      "Hong Zhong",
+      "Jonathan Boiarsky",
+      "Esra Akbay",
+      "Paul Smith",
+      "Taha Merghoub",
+      "Kwok-Kin Wong",
+      "Jedd Wolchok"
+    ],
+    "doi": "10.1016/j.celrep.2019.03.066",
+    "hash": "4859590C0AD824D088F5E57A624CDC2F",
+    "publication_date": "2019-09-03",
+    "publication_year": 2019,
+    "publisher": "Elsevier BV",
+    "journal": "Cell Reports",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "DECLARATION OF INTERESTS P.D.S. is an employee and shareholder of AstraZeneca. T.M. is a cofounder and holds an equity in IMVAQ Therapeutics. He is a consultant of Immunos Therapeutics and Pfizer. He has research support from Bristol-",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_f88e478f",
+      "text": "The RAS-MEK-ERK signaling pathway is hyper-activated in a variety of different cancers, including non-small-cell lung cancer (NSCLC) (Fernández-Medarde and Santos, 2011). Activating mutations of KRAS are common oncogenic drivers, responsible for 20%-30% of lung adenocarcinoma patients (Lovly and Carbone, 2011). However, currently, there are no approved targeted therapies specifically for NSCLC patients with a KRAS mutation. Targeted MEK inhibitors (MEKis), which act downstream of the RAS signaling pathway, are designed to block the hyperactive signaling cascade in KRAS mutant lung cancer patients (Ostrem et al., 2013;Zeng et al., 2017) and block the proliferation and survival program in cancer cells (Riely et al., 2009).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "(Fernández-Medarde and Santos, 2011)",
+          "offset_start": 133,
+          "offset_end": 169
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "(Lovly and Carbone, 2011)",
+          "offset_start": 286,
+          "offset_end": 311
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "(Ostrem et al., 2013;",
+          "offset_start": 604,
+          "offset_end": 625
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "Zeng et al., 2017)",
+          "offset_start": 625,
+          "offset_end": 643
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "(Riely et al., 2009)",
+          "offset_start": 709,
+          "offset_end": 729
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_bba5de11",
+      "text": "MEKis are in diverse phases of clinical development, including trametinib, which has been approved in combination with the BRAF inhibitor dabrafenib for the treatment of a subset of NSCLC with BRAF V600E mutation (Friday and Adjei, 2008;Greystoke et al., 2017;Planchard et al., 2017;Stinchcombe and Johnson, 2014). However, despite promising co-clinical studies in mouse models and clinical trials (Chen et al., 2012;Greystoke et al., 2017;Planchard et al., 2017), resistance to MEKis is often observed (Soria et al., 2017). This resistance has been attributed to the heterogeneity of the tumor (Jamal-Hanjani et al., 2017;Swanton and Govindan, 2016) and to intrinsic and acquired resistance from both cancer cells and the tumor microenvironment (Ebert et al., 2016;Manchado et al., 2016). Therefore, there is a need to further improve the efficacy of MEKis in KRAS-driven lung cancer. A theoretically promising therapeutic approach would entail simultaneously blocking KRAS signaling and activating tumor-infiltrating T cells, the latter being relevant given the recent demonstration of activity of immune checkpoint blockade of the CTLA-4 and PD-1 pathways in NSCLC and other malignancies (Borghaei et al., 2015;Brahmer et al., 2015;Garon et al., 2015;Reck et al., 2016;Wolchok et al., 2013). Despite the success of immune-based therapies, the need remains for better treatment strategies for the majority of patients with advanced NSCLC, since the response to current single-agent PD-1 pathway blockade is durable only in a subset of patients (Borghaei et al., 2015;Brahmer et al., 2015), and initial results in combination with CTLA-4 blockade showed promising efficacy for the treatment of NSCLC only in a subset of patients (Hellmann et al., 2017).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "(Friday and Adjei, 2008;",
+          "offset_start": 213,
+          "offset_end": 237
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "Greystoke et al., 2017;",
+          "offset_start": 237,
+          "offset_end": 260
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "Planchard et al., 2017;",
+          "offset_start": 260,
+          "offset_end": 283
+        },
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "Stinchcombe and Johnson, 2014)",
+          "offset_start": 283,
+          "offset_end": 313
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(Chen et al., 2012;",
+          "offset_start": 398,
+          "offset_end": 417
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "Greystoke et al., 2017;",
+          "offset_start": 417,
+          "offset_end": 440
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "Planchard et al., 2017)",
+          "offset_start": 440,
+          "offset_end": 463
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "(Soria et al., 2017)",
+          "offset_start": 503,
+          "offset_end": 523
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "(Jamal-Hanjani et al., 2017;",
+          "offset_start": 595,
+          "offset_end": 623
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "Swanton and Govindan, 2016)",
+          "offset_start": 623,
+          "offset_end": 650
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Ebert et al., 2016;",
+          "offset_start": 746,
+          "offset_end": 766
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "Manchado et al., 2016)",
+          "offset_start": 766,
+          "offset_end": 788
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(Borghaei et al., 2015;",
+          "offset_start": 1191,
+          "offset_end": 1214
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "Brahmer et al., 2015;",
+          "offset_start": 1214,
+          "offset_end": 1235
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "Garon et al., 2015;",
+          "offset_start": 1235,
+          "offset_end": 1254
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "Reck et al., 2016;",
+          "offset_start": 1254,
+          "offset_end": 1272
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "Wolchok et al., 2013)",
+          "offset_start": 1272,
+          "offset_end": 1293
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(Borghaei et al., 2015;",
+          "offset_start": 1546,
+          "offset_end": 1569
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "Brahmer et al., 2015)",
+          "offset_start": 1569,
+          "offset_end": 1590
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(Hellmann et al., 2017)",
+          "offset_start": 1730,
+          "offset_end": 1753
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_6fe869c9",
+      "text": "Based on the limitations of both immune-based therapies and targeted therapies, we sought to rationally combine these two modalities to treat KRAS mutant lung cancers. In addition to the essential role of MEKis in RAS-MEK-ERK signaling suppression during the tumorigenesis of NSCLC, the effect of MEKis on immune cells is complex and context dependent. The RAS-MEKERK signaling cascade is critical in the normal physiologic function of immune cells, especially T cells (Weiss and Littman, 1994). The sequential signaling of RAS-MEK-ERK after T cell receptor (TCR) activation is responsible for the activity of NFAT and the production of interleukin (IL)-2, which are critical for T cell clonal expansion (Kane et al., 2000;Weiss and Littman, 1994). Previous studies have shown that inhibition of MEK signaling by small molecules reduces or regulates paradoxically the proliferation of T cells in vitro (Callahan et al., 2014;Liu et al., 2015a). Nevertheless, it enhances the proliferation of tumor-infiltrating CD8+ T cells in CT26 Kras mutant colorectal cancer, resulting in the expansion of tumor-reactive T cell populations with cytotoxic activity (Ebert et al., 2016;Liu et al., 2015a). However, conventional continuous administration of MEKis achieves an inadequate inhibition of ERK activity, which induces feedback regulation of other proliferation and survival pathways and re-activates MEK-ERK signaling, leading to drug resistance (Samatar and Poulikakos, 2014;Sun et al., 2014). Moreover, prolonged blockade of TCR signaling by MEKis interferes with effector function and proliferation at the tumor site (Dushyanthen et al., 2017). The recent failure of a clinical trial with continuous MEKi (cobimetinib) and anti-PD-L1 (atozolizumab) combination treatment in colorectal cancer (phase III IMblaze370 study, NCT02788279) suggests that the scheduling of these drugs needs optimization.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "(Weiss and Littman, 1994)",
+          "offset_start": 469,
+          "offset_end": 494
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "(Kane et al., 2000;",
+          "offset_start": 704,
+          "offset_end": 723
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "Weiss and Littman, 1994)",
+          "offset_start": 723,
+          "offset_end": 747
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(Callahan et al., 2014;",
+          "offset_start": 902,
+          "offset_end": 925
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "Liu et al., 2015a)",
+          "offset_start": 925,
+          "offset_end": 943
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Ebert et al., 2016;",
+          "offset_start": 1151,
+          "offset_end": 1171
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "Liu et al., 2015a)",
+          "offset_start": 1171,
+          "offset_end": 1189
+        },
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "(Samatar and Poulikakos, 2014;",
+          "offset_start": 1441,
+          "offset_end": 1471
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "Sun et al., 2014)",
+          "offset_start": 1471,
+          "offset_end": 1488
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "(Dushyanthen et al., 2017)",
+          "offset_start": 1615,
+          "offset_end": 1641
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_801ae950",
+      "text": "Unconventional pulsatile treatment schedules using targeted drugs such as the BRAF inhibitor vemurafenib and the EGFR inhibitor gefitinib showed better suppression of tumor growth in melanoma, breast cancer, and leukemia (Das Thakur et al., 2013;Shah et al., 2008;Solit et al., 2005). In support of this pulsatile treatment regimen in the case of MEKis, transient pretreatment or lead-in treatment with MEKis in combination with anti-CTLA-4 or anti-PD-1 showed better survival and lower tumor burden in the CT26 mouse tumor model (Poon et al., 2017). Despite these encouraging observations, the status of T cell activation using these unconventional regimens has not been explored systematically. We hypothesize that through an optimized MEKi dosing schedule, we can maximize the suppression of KRAS-induced proliferation and survival of cancer cells while minimizing the detrimental effects on immune cells.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "Thakur et al., 2013;",
+          "offset_start": 226,
+          "offset_end": 246
+        },
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "Shah et al., 2008;",
+          "offset_start": 246,
+          "offset_end": 264
+        },
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "Solit et al., 2005)",
+          "offset_start": 264,
+          "offset_end": 283
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "(Poon et al., 2017)",
+          "offset_start": 530,
+          "offset_end": 549
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_aaa9da4b",
+      "text": "In this study, we have investigated how a pulsatile dosing schedule of MEKis affects T cell activation in mutant KRAS-driven lung cancer models both ex vivo and in vivo. We observed that pulsatile treatment induced improved proliferation and activation of T cells with higher expression levels of immune checkpoint regulators, including CTLA-4 and PD-1, when compared with the conventional continuous treatment with the same drug. This optimized schedule of pulsatile treatment resulted in delayed tumor growth in KRAS mutant genetically engineered mouse models (GEMMs). Furthermore, the combination of pulsatile MEKis with CTLA-4 blockade resulted in prolonged survival of mice with KRAS mutant lung cancer compared to continuous treatment with MEKis in combination with anti-CTLA-4.",
+      "coords": [],
+      "refs": [],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_46f9aee4",
+      "text": "We have treated various Kras mutant murine lung cancer cell lines (CL13, CL25, IO33, HKP1, and LLC) with selumetinib or trametinib to examine whether they are sensitive to clinically relevant MEKis. The HKP1 cell line was derived from a Kras G12D/+ Trp53 -/- mouse (Choi et al., 2015). We characterized the mutations in the IO33, CL13, CL25 and LLC cell lines and identified G12V, Q61R, Q61H, and G12C Kras mutations, respectively (Figure S1A). We observed that MEKis block phosphorylation of ERK in Kras mutant cells effectively (Figure 1A) and that tumor cells show reduced viability after treatment (Figure 1B). Furthermore, selumetinib extends the survival of HKP1 lung tumorbearing mice, suggesting cytotoxic activity on Kras mutant lung cancer in vivo (Figure 1C). When we characterized T cells, we found decreased viability and reduced pERK in CD8+ T cells and CD4+ T cells (Figures 1D and S1B). We also observed increased interferon (IFN)γ expression in lung-infiltrating CD8+ T cells, but not in CD4+ T cells after in vivo selumetinib treatment (Figure S1C), which suggests differential regulation by MEKis in distinct immune cell populations. Taken together, these data confirm that MEKis can dampen signaling in the ERK pathway in both tumor cells and T cells and that combining MEKis with immune modulation should be done carefully with respect to timing.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(Choi et al., 2015)",
+          "offset_start": 265,
+          "offset_end": 284
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(Figures 1D and S1B)",
+          "offset_start": 881,
+          "offset_end": 901
+        }
+      ],
+      "head_section": "MEK Inhibition Affects Tumor Growth in Kras Mutant Lung Cancer and MAPK Signaling in Both Tumor Cells and T Cells"
+    },
+    {
+      "id": "p_e3ca38d4",
+      "text": "To investigate how short treatment with MEKis affect T cell activation, we treated splenocytes from HKP1 lung tumor-bearing mice in vitro with selumetinib or trametinib in a long or short schedule while activating T cells using anti-CD3 and anti-CD28 (Figure 2A; Figure S2). Treatment with selumetinib or trametinib reduced expression of Ki-67, 4-1BB, CTLA-4, and PD-1 from T cells in a dose-dependent manner (Figure 2B). However, short schedule treatment maintained them (Ki-67, 4-1BB, CTLA-4, and PD-1) better in CD8+ T cells and CD4+Foxp3-effector T cells, compared to long drug exposure (Figures 2B and S2). This suggests that short treatment with MEKis maintain T cells in a more activated state than continuous treatment.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(Figures 2B and S2)",
+          "offset_start": 591,
+          "offset_end": 610
+        }
+      ],
+      "head_section": "Short (Pulsatile), but Not Long (Continuous), Treatment with MEKis Activates T Cells Ex Vivo"
+    },
+    {
+      "id": "p_53230efe",
+      "text": "Since it has been shown previously that a MEKi (cobimetinib) reduces priming of T cells in lymph nodes (Ebert et al., 2016), we tested how short treatment with MEKis affects priming of antigen-specific (Pmel-1) CD8+ T cells. Splenocytes from Pmel-1 TCR transgenic mice were pulsed with gp100 (Pmel) peptide and treated with selumetinib or trametinib (Figure 3A). We found that MEKi treatment reduced differentiation of Pmel-1 CD8+ T cells by decreasing T-bet expression in a dose-dependent manner (Figure S3A), as was previously reported (Ebert et al., 2016). However, we have not observed differences in T-bet expression between the two treatment groups (Figure S3A). Selumetinib and trametinib treatment resulted in increased CD44+CD62L effector memory CD8 T cells, as well as reduced CD44+CD62L+ central memory CD8 T cells, compared to untreated samples (Figures 3B and 3C). However, short treatment with MEKis showed more CD44+ cells, specifically CD44+CD62L CD8 T cells, compared to long treatment (Figures 3B-3D). Interestingly, CD44+CD62L+ CD8 T cells and naive cells showed decreased proliferation after selumetinib treatment in both groups, while CD44+CD62L CD8 T cells showed a more proliferative phenotype compared to other subsets, regardless of treatment conditions (Figure S3B). Further-more, analysis of the supernatant after priming showed that the short treatment group had a higher production of IFNγ, suggesting better cytolytic capability (Figure 3E).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Ebert et al., 2016)",
+          "offset_start": 103,
+          "offset_end": 123
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Ebert et al., 2016)",
+          "offset_start": 538,
+          "offset_end": 558
+        }
+      ],
+      "head_section": "Short Treatment with MEKis Increases Effector T Cell Priming"
+    },
+    {
+      "id": "p_8cb97a3b",
+      "text": "Next, we investigated whether cyclical pulsatile treatment with MEKis shows differential activation of different subtypes of T cells in vivo. We treated HKP1 lung tumor-bearing mice with selumetinib (Figure 4A). After 2 weeks of treatment, lung tumors were analyzed for the activation phenotype of tumor-infiltrating T cells. Tumors were highly infiltrated by CD8+ T cells in the pulsatile treatment groups (Figures 4B and S4C). More importantly, tumor cells and CD8+ T cells showed differential proliferation (Ki-67+) with the pulsatile treatment. While proliferation of tumor cells was reduced, CD8+ T cells showed increased or stable proliferation (Figure 4C). These observations suggest that individual T cell populations respond to MEKi treatment differently. Furthermore, pulsatile treatment with selumetinib results in the maintenance of a higher level of pERK in both CD8+ and CD4+ T cells, compared to continuous treatment (Figure S4), suggesting reduced suppression of MEK signaling pathways by pulsatile treatment in T cells. Consistent with ex vivo observations, CTLA-4 and PD-1 expression on CD8+ T cells were significantly higher with pulsatile treatment (Figure 4D). Additionally, PD-1 showed a significant increase in CD4+ T cells (CD4+Foxp3 and CD4+Foxp3+) and only a slight increase in CD8+ T cells (Figure 4D). We have observed similar results with pulsatile MEKi treatment at higher doses and a longer lag time (Figures S4B-S4D). T-bet expression is higher with pulsatile treatment in CD4+ T cells and CD8+ T cells from lung tumors (Figure S4C). Many co-stimulatory markers were increased in the regulatory T cell (Treg cell) population, but not in CD4+ T cells or CD8+ T cells, indicating differential regulation in subsets of T cells after pulsatile treatment (Figure S4D). Collectively, these observations indicate that pulsatile treatment with MEKi may establish a tumor microenvironment that suppresses tumor growth while maintaining optimal CD8+ activation and infiltration in the tumor microenvironment.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Pulsatile Treatment with MEKis Increases CTLA-4 and PD-1 Expression in Tumor Infiltrating T Cells compared to Continuous Treatment"
+    },
+    {
+      "id": "p_ea47833a",
+      "text": "We next tested whether pulsatile treatment confers better anti-tumor activity compared with continuous dosing. We used the Kras G12D mutated HKP1 transplantable tumor model.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Pulsatile MEKi Treatment Delays Tumor Growth In Vivo"
+    },
+    {
+      "id": "p_b5e87217",
+      "text": "Though there was a transient delay of tumor growth (Figure S4E), we did not observe differences in tumor progression and survival between the pulsatile and the continuous treatment groups in these settings (Figure S4F). The absence of differential effects may be due to the highly aggressive nature of these transplantable tumors.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Pulsatile MEKi Treatment Delays Tumor Growth In Vivo"
+    },
+    {
+      "id": "p_6c69142f",
+      "text": "In order to further investigate the effects of MEKi treatment regimens, we utilized the KRAS G12C GEMM, an autochthonous model that has a slower tumor progression rate and allows for a better therapeutic window. Intranasal instillation of adenovirus with CRE recombinase expression similarly induces lung tumor formation, as the endogenous Kras G12D lung cancer GEMM model previously reported (Chen et al., 2012). Given the similarity of the data between selumetinib and trametinib, we focused our experiments on one MEKi, selumetinib, in the GEMM experiments. After the mice developed lung tumors, a group of mice was treated continuously with selumetinib, with similar baseline tumor volumes (Figure 5A; Figures S5A and S5B). In the first week of the treatment, these mice responded to MEKi, and tu-mor sizes started to decrease as quantified by MRI imaging (Figure 5B). In the second week, about 50% of the mice developed resistance to treatment, and tumors regrew (Figure 5B; Figure S5B). This is consistent with prior work (Li et al., 2018) . In contrast, when we treated mice with selumetinib following a cyclical pulsatile schedule of 1 week on and 1 week off (Figure 5A), the tumors continued to respond to MEKi and had reduced tumor volume, while untreated control tumors continued to grow (Figure 5C; Figure S5B). Both the continuous and pulsatile treatment groups showed decreased levels of pERK in tumor cells compared to the control group, but the continuous group had the lowest pERK expression (Figure 5D). Supporting this pERK suppression, the MEK signaling activation gene signature (Brant et al., 2017) showed consistent suppression of the MEK signaling pathway in the majority of samples in the pulsatile and continuous groups (Figure S5C). Overall, mice treated with pulsatile selumetinib had significantly prolonged progression-free survival compared with those treated with either continuous selumetinib or vehicle control. (Figure 5E).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(Chen et al., 2012)",
+          "offset_start": 393,
+          "offset_end": 412
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "(Li et al., 2018)",
+          "offset_start": 1028,
+          "offset_end": 1045
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(Brant et al., 2017)",
+          "offset_start": 1600,
+          "offset_end": 1620
+        }
+      ],
+      "head_section": "Pulsatile MEKi Treatment Delays Tumor Growth In Vivo"
+    },
+    {
+      "id": "p_df40d364",
+      "text": "To understand the potential contribution of T cells in the observed anti-tumor effect, we analyzed the lungs from the KRAS G12C GEMMs at the end of each treatment with selumetinib (continuous or pulsatile schedule; Figure 5A). The percentage of tumor infiltrating T lymphocytes, including CD4+ T cells and CD8+ T cells, did not show significant differences within the total infiltrating CD45+ leukocytes (Figure 6A). The percentage of Treg cells was increased with either continuous or pulsatile selumetinib treatment. However, this was not correlated with tumor volume changes in the pulsatile or continuous dosing schedule (Figures 5B, 5C, and 6A), suggesting that Tregs may not play a major role in this setting, since these two treatment schedules gave different responses despite the increase of Tregs in both conditions. At the end of pulsatile selumetinib treatment, we observed increased levels of CTLA-4 on both CD4+ and CD8+ T cells (Figure 6D; Figure S6A). Although PD-1 levels are also slightly increased in the pulsatile treatment group, the difference between control and treated groups is not statistically significant (Figure 6D; Figure S6A). On the other hand, at the end of continuous treatment with selumetinib, PD-1 expression was decreased in both CD4+ and CD8+ T cells, while CTLA-4 was only found to be downregulated in CD8+ T cells, as determined by both percentage and median fluorescence intensity (MFI) (Figures 6B,6C,and S6A). The expression levels of both PD-1 and CTLA-4 are high in Treg cells. After pulsatile treatment with selumetinib, the expression levels of PD-1 and CTLA-4 remained unchanged (Figure S6B). In contrast, continuous selumetinib treatment reduced CTLA-4, but not PD-1, levels on Tregs (Figure S6B). The co-inhibitory molecules LAG3 and TIM3 did not show major expression level changes in CD4+ or CD8+ T cells with either treatment schedule (Figures 6C and 6D). Additionally, pulsatile treatment with selumetinib showed a trend toward increased CD69 and Ki-67 expression, indicating that T cells are modestly more activated after pulsatile treatment (Figure S6C). Continuous selumetinib treatment was found to decrease PD-L1 expression only in CD11b+ myeloid cells and increase its expression in CD8+ T cells. Pulsatile selumetinib treatment significantly downregulated PD-L1 levels in EpCAM+, CD11b+, and CD4+ T cells (Figure S6D). Neither pulsatile nor continuous treatment affected the infiltration of CD11b+ myeloid populations significantly (Figure S6E).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(Figures 6B,",
+          "offset_start": 1430,
+          "offset_end": 1442
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "6C,",
+          "offset_start": 1442,
+          "offset_end": 1445
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "and S6A)",
+          "offset_start": 1445,
+          "offset_end": 1453
+        }
+      ],
+      "head_section": "Pulsatile Treatment Induces Anti-tumor Immunity through T Cells"
+    },
+    {
+      "id": "p_0ce2f2c0",
+      "text": "Taken together, our data show that pulsatile MEKi treatment results in improved activation of tumor-infiltrating T cells. Inter-estingly, when we used higher doses (>10-fold) of selumetinib with a pulsatile schedule in vivo (Figure 7A), there was no evident detrimental effect on the immune system in terms of T cell frequency and PD-L1 expression (Figure 7B). T cells were activated 3 days after the treatment was stopped, as determined by Ki-67 and CTLA-4 expression on CD8+ T cells (Figures 7B and 7C). In addition, high-dose pulsatile treatment with selumetinib does not seem to restrain the proliferation of T cells (Figure 7B).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Pulsatile Treatment Induces Anti-tumor Immunity through T Cells"
+    },
+    {
+      "id": "p_7e0ca62c",
+      "text": "Based on the aforementioned observations, we combined CTLA-4 blockade with pulsatile selumetinib treatment to investigate whether the enhanced T cell activation associated with the pulsatile schedule can produce a better outcome in combination with the checkpoint blockade in tumor-bearing mice. We chose a high concentration of selumetinib for pulsatile treatment since proliferation and CTLA-4 expression were elevated, per the previous experiments (Figures 7B and 7C), and tested in a transplantable LLC model (same Kras mutation as the GEMM). We found that the combination of pulsatile high doses of selumetinib with a 3-day gap and CTLA-4 blockade provided the longest survival in mice as compared to other monotherapies or combination therapies (Figures 7D and 7E). The survival advantage was lost in Rag / mice, which are deficient in T and B cells (Figures 7F and 7G), suggesting that adaptive immunity contributes to improved survival in this treatment setting. Interestingly, MEKis combined with PD-1 targeting did not improve survival further (Figure S7A). In addition to the contribution of adaptive immune cells in MEKi treatment, we also observed a potential contribution of NK cells to survival in both MEKi treatment groups (Figures S7B and S7C). Although the survival difference in the anti-CTLA-4 combination is modest in our experimental settings, these results bring forth the possibility that the combination of CTLA-4 blockade with pulsatile MEKi might be considered for clinical trials as a treatment strategy for KRAS mutated lung cancers.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Combination Therapy with Pulsatile MEKis and CTLA-4 Blockade Enhances Survival in Mice with Kras Mutated Lung Tumors"
+    },
+    {
+      "id": "p_6ae5040c",
+      "text": "In this study, we have demonstrated that, as opposed to conventional continuous MEKi treatment used in the clinic, a pulsatile schedule of MEKi treatment is more effective at controlling tumor progression and enhancing T cell activation with increased levels of CTLA-4 and PD-1 expression. In comparison with continuous treatment, ex vivo pulsatile treatment of T cells with MEKis (selumetinib or trametinib), alongside activation by anti-CD3 and anti-CD28 antibodies, resulted in increased CTLA-4 expression and, to a lesser extent, PD-1 expression. Concurrent changes of Ki-67 and 4-1BB suggest that both CD8+ T cells and CD4+Foxp3 effector cells are more activated by pulsatile treatment with MEKis. While changes in CD4+Foxp3 effector cells and CD4+Foxp3+ T cells are subtle, CD8+ T cells showed high expression levels of immune checkpoint regulators and co-stimulatory markers. This might be due to the fact that CD8+ T cells and CD4+ T cells are regulated through distinct signaling pathways with varying dependence on the mitogen-activated protein (MAP) kinase pathway. In CD8+ T cells, MEK½-ERK½ signaling is critical for cytotoxic activity, proliferation, and survival (Rincón et al., 2001;D'Souza et al., 2008). In CD4+ T cells, MEK4/6/7-p38 and JNK are more important for their activity and development (Rincón et al., 2001). This differential dependency on distinct signaling pathways may regulate responses of CD8+ T cells and CD4+ T cells to MEKis in a different fashion.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Rincón et al., 2001;",
+          "offset_start": 1178,
+          "offset_end": 1199
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "D'Souza et al., 2008)",
+          "offset_start": 1199,
+          "offset_end": 1220
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Rincón et al., 2001)",
+          "offset_start": 1314,
+          "offset_end": 1335
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_2f2c92ba",
+      "text": "In addition to changes in T cells, MEKi increases major histo-compatibility complex class I (MHC I) expression, which is essential for cytotoxic T cell activation, in tumor cells (Brea et al., 2016). In our preliminary data, we observed an increase of H2-Kb MHC I expression in the CD45 cell population after pulsatile MEK inhibition in HKP1 lung tumors. However, after a 2-3 day ''washout'' period, MHC I expression decreased gradually to the levels of untreated tumors (data not shown). These data further underscore the importance of timing when MEKi treatment and combination approaches are designed.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(Brea et al., 2016)",
+          "offset_start": 179,
+          "offset_end": 198
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_12124495",
+      "text": "Our in vivo data with pulsatile MEKis in a transplantable Kras model are consistent with the ex vivo observations. The effects of pulsatile MEKi treatment were more pronounced on CD8+ T cells infiltrating into tumors and their expression of CTLA-4 and PD-1. In vivo, T cells that are being treated have not been pre-selected (as opposed to ex vivo, where cells come from one anatomical location); as a result, we can speculate that cells exposed to MEKis are at different stages of T cell development in vivo. It has been shown previously that the MEK/ERK pathway is fundamental to T cell lineage commitment in the thymus during development. Genetic reduction of ERK induces more CD8+ cells from CD4+ CD8+ double-positive T cells via loss of CD4+ markers in the thymus (Rincón et al., 2001). While pERK reduction is preferable for CD8 expansion in the thymus, pERK positively regulates CD8+ T cell proliferation, survival, and IL-2 cytokine expression from CD8+ cells (Rincón et al., 2001;D'Souza et al., 2008). Furthermore, activation of MEK/ERK signaling downregulates apoptosis in activated primary peripheral T cells (Holmström et al., 2000). Thus, we can speculate that, with pulsatile MEKis, more CD8+ cells will be generated in the thymus during the treatment, then following a period without MEKis treatment may allow proliferation or reduce apoptosis of differentiated CD8+ cells globally, resulting in an expansion of CD8+ populations in the tumor. Considering this intricate role of ERK in CD8+ T cells from development to activation and survival, ERK signaling may be best modulated using a rationally designed schedule in order to maximize the frequency and activation of CD8+ T cells. Our pulsatile schedule of treatment demonstrates better control of this signaling pathway by increasing the frequency of CD8+ T cells and their expression of activation markers and immunotherapy targets in Kras mutated lung tumors. MEK inhibition in tumor-bearing mice has been previously reported to interfere with the priming of T cells in lymph node yet enhance CD8+ T cell expansion in a CT26 tumor site due to reduced apoptosis (Ebert et al., 2016). To test whether pulsatile MEKi treatment can improve antigen-specific priming of T cells, we utilized antigen-specific, Pmel-1 transgenic CD8+ T cells pulsed with gp100 peptide. We showed that selumetinib and trametinib reduced antigen-specific activation (CD44+) in a dose-dependent manner in both continuous and pulsatile treatments, which suggests a critical role of pERK in CD8+ T cell priming. However, pulsatile MEKi treatment resulted in more CD44+CD62L cells than continuous treatment did. This observation is important, because it suggests that pulsatile treatment leads to maintained activation when compared to conventional MEKi treatment. To clearly understand the effects of MEKis in immune priming, future work to dynamically monitor pERK expression and T cell activation marker changes with diverse types of MEKis pulsation is needed. Additionally, in vivo studies confirming whether the pulsatile schedule of MEKis enhances priming of T cells need to be pursued further.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Rincón et al., 2001)",
+          "offset_start": 769,
+          "offset_end": 790
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(Rincón et al., 2001;",
+          "offset_start": 968,
+          "offset_end": 989
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "D'Souza et al., 2008)",
+          "offset_start": 989,
+          "offset_end": 1010
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(Holmström et al., 2000)",
+          "offset_start": 1121,
+          "offset_end": 1145
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Ebert et al., 2016)",
+          "offset_start": 2132,
+          "offset_end": 2152
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_7a5b6245",
+      "text": "Given the observations of T cell phenotypic changes ex vivo and in vivo in transplantable models, we further evaluated such changes, using a GEMM harboring the human KRAS G12C mutation, one of the most prevalent mutation detected in NSCLC patients. We found that pulsatile treatment with MEKis have a superior anti-tumor effect and delayed drug resistance in comparison with continuous treatment. Consistent with ex vivo and in vivo transplantable model studies, the tumor-infiltrating T cells showed increased CTLA-4 and a modest upregulation of PD-1 levels, with greater proliferation and activation. In contrast, when we treated KRAS G12C mutant GEMM mice with MEKis continuously, we observed reduced CTLA-4 and PD-1. Considering that the tumor cells were exposed to equal amounts of MEKis, this confirms that activated T cells resulting from pulsatile MEKi treatment could enhance anti-tumor immunity in KRAS-driven lung cancer.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_85de7b1d",
+      "text": "In all conditions (ex vivo and in vivo in GEMM and transplantable models), we have observed that pulsatile MEKi treatment increases CTLA-4 and PD-1. Although CTLA-4 is a checkpoint molecule (Hardy and Chaudhri, 1997;Thompson and Allison, 1997;Walunas et al., 1994), counterintuitively, it is also known to be induced during early T cell activation (Chambers et al., 1996). In a similar way, while PD-1 is highly expressed on exhausted T cells, it is also a marker of T cell stimulation (Jin et al., 2011;Kansy et al., 2017;Ngiow et al., 2015). Thus, increased CTLA-4 and PD-1 associated with pulsatile MEKi treatment suggests that CD8+ T cells are more activated, and this is supported by data on Ki67 expression. Moreover, considering that exhausted T cells co-express other co-inhibitory markers like TIM-3 and LAG-3 simultaneously with PD-1, the absence of these co-inhibitory markers on T cells after pulsatile MEKi treatment supports that they are activated rather than exhausted cells. Favorable changes in CTLA-4 after pulsatile MEKi treatment warrant considering how CTLA-4 expression is regulated. It is known that CTLA-4 is regulated by ERK (Tsatsanis et al., 2008), but it is not well understood how CTLA-4 expression is regulated temporally in the presence of MEKis. A future study on the mechanism of CTLA-4 expression regulation under MEKis is necessary.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "(Hardy and Chaudhri, 1997;",
+          "offset_start": 190,
+          "offset_end": 216
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "Thompson and Allison, 1997;",
+          "offset_start": 216,
+          "offset_end": 243
+        },
+        {
+          "type": "bibr",
+          "target": "#b54",
+          "text": "Walunas et al., 1994)",
+          "offset_start": 243,
+          "offset_end": 264
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(Chambers et al., 1996)",
+          "offset_start": 348,
+          "offset_end": 371
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "(Jin et al., 2011;",
+          "offset_start": 486,
+          "offset_end": 504
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "Kansy et al., 2017;",
+          "offset_start": 504,
+          "offset_end": 523
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "Ngiow et al., 2015)",
+          "offset_start": 523,
+          "offset_end": 542
+        },
+        {
+          "type": "bibr",
+          "target": "#b53",
+          "text": "(Tsatsanis et al., 2008)",
+          "offset_start": 1151,
+          "offset_end": 1175
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_39dc9b58",
+      "text": "Improved anti-tumor activity and a more favorable phenotype of CD8+ T cells with increased CTLA-4 expression in the pulsatile group inspired us to test the combination of pulsatile MEKi treatment with an anti-CTLA4 antibody in Kras mutant lung cancer. We show that the combination of pulsatile high doses of selumetinib and CTLA-4 blockade prolonged survival to the greatest extent compared to other monotherapies or combination therapies, supporting that the combination of immune checkpoint blockade with pulsatile MEKis may be a more effective approach to treat Kras lung cancer. This prolonged survival was not present in immune-deficient mice, indicating that it was mediated by the adaptive immune system. A similar pulsatile treatment regimen is also currently under evaluation in a clinic for NSCLC patients with intermittent selumetinib and antibodies targeting CTLA-4 and PD-L1 (ClinicalTrial.gov: NCT03581487). It should be noted that, since the trial did not stratify for co-mutations in addition to KRAS, MEKi alone, which targets downstream of KRAS, may not be enough to restrain tumors with a KRAS mutation together with other co-mutations, even when combined with immunotherapy.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_caa52241",
+      "text": "In this study, we have tested MEK inhibition with selumetinib and trametinib. However, other MEKis with variations in potency, target specificity, and T ½ (elimination half-life) are being used (e.g., cobimetinib and binimetinib) or are in development (Caunt et al., 2015). Based on our findings, these should also be tested using different dosing and scheduling regimens to potentially allow for more effective cancer cell growth control and durable immune microenvironment activation.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(Caunt et al., 2015)",
+          "offset_start": 252,
+          "offset_end": 272
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_448205d8",
+      "text": "In this study, we show that the pulsatile schedule alters the tumor microenvironment favorably by activating T cells and providing an advantageous anti-tumor effect in Kras driven lung cancer models. This schedule provides a therapeutic window for immune checkpoint blockade to improve MEKis for the treatment of KRAS-driven NSCLC patients.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_3b72ea51",
+      "text": "Further information and requests for resources and reagents should be directed to and will be fulfilled by the Lead Contact, Taha Merghoub (merghout@mskcc.org).",
+      "coords": [],
+      "refs": [],
+      "head_section": "STAR★METHODS CONTACT FOR REAGENT AND RESOURCE SHARING"
+    },
+    {
+      "id": "p_c547c974",
+      "text": "Cell lines and transplantable mouse model-CL13, CL25, IO33 cells lines (Jones Bolin et al., 1998) were obtained from Dr. Phillip A. Dennis (Lastwika et al., 2016). They were cultured in RPMI with 7.5% FBS and Pen/Strep. The HKP1 cell line was obtained from Dr. Vivek Mittal at Weill Cornell Medical College (Choi et al., 2015). LLC (Lewis Lung Carcinoma) was obtained from ATCC (CRL-1642). HKP1 and LLC were cultured in DMEM with 10% fetal calf serum, L-Glutamine, sodium pyruvate, and Pen/Strep. Sex of CL13, CL25, IO33, HKP1, and LLC is female based on our sequencing analysis. Kras G12D p53 f/f cell line was derived from male mouse in Dr. Kwok-Kin Wong's laboratory and cultured in RPMI with 7.5% FBS and Pen/Strep. The cell lines have been kept in culture for a limited number of passage. Cell lines are also routinely mycoplasma tested and each new cell line is mycoplasma tested by the monoclonal core facility at MSK. Cell lines are also tested for Mouse antibody production (MAP) routinely at MSK. All animal studies were reviewed and approved by the Institutional Animal Care and Use Committee (IACUC) at the Memorial Sloan Kettering Cancer Center and Dana-Farber Cancer Institute. All mice for transplantable model were 6 12 week old of age and females and tumor-bearing mice were randomized before selumetinib treatment (5 mice per group for flow cytometry analysis, 10 mice per group for survival analysis).Transplantable lung cancer was generated by intravenous injection of 1 3 10 5 HKP1 cells into C57BL/6J (Jax 00664) mice and monitored using the IVIS Spectrum in vivo imaging system (Perkin Elmer). 50ul of 30 mg/ml D-luciferine (Perkin Elmer) was injected retro-orbitally under anesthesia using isoflurane and mice were then placed supine in an imaging chamber for imaging. Another transplantable model was generated by subcutaneous injection of 500,000 -1,000,000 LLC cells in the flank of C57BL/6J (Jax 00664) mice or Rag1 / (Jax 002216) and tumor growth was measured by calipers. Mice were treated with selumetinib (Selleckchem, Houston, TX USA) from day 5 or day 7 to examine effect of MEKis on tumor growth and survival. Selumetinib was prepared in corn oil and administered by oral gavage twice a day as 25mg/kg for the continuous group daily and 25mg/kg or 300mg/kg for the cyclical pulsatile group according to a planned pulsatile schedule. Survival was analyzed based on the approved humane endpoints (distress and tumor size limit). 100 ug of anti-CTLA-4 was administered to a mouse twice a week for 2-3 weeks intraperitoneally with 9H10 clone for first three doses, then 9D9 clone for rest of doses. 250 ug of anti-PD-1 (RMP1-14) was administered to a mouse twice a week for three weeks intraperitoneally. To deplete NK cells, 200 ug of anti-NK1.1 antibody (PK-136) was injected twice a week for three weeks intraperitoneally.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "(Jones Bolin et al., 1998)",
+          "offset_start": 71,
+          "offset_end": 97
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "(Lastwika et al., 2016)",
+          "offset_start": 139,
+          "offset_end": 162
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(Choi et al., 2015)",
+          "offset_start": 307,
+          "offset_end": 326
+        }
+      ],
+      "head_section": "EXPERIMENTAL MODEL AND SUBJECT DETAILS"
+    },
+    {
+      "id": "p_21f52afe",
+      "text": "GEMM model studies-All animal studies were reviewed and approved by the Institutional Animal Care and Use Committee (IACUC) at the Dana-Farber Cancer Institute and New York University School of Medicine (NYUSoM). The genetically engineered mouse model (GEMM) harbors a conditional activating mutation of the human version of KRAS (KRAS LSL-G12C/+ ) at the collagen I locus (Li et al., 2018) . CRE recombinase was induced through intranasal inhalation of 2.5×10 6 p.f.u. adeno-Cre (University of Iowa adenoviral core). Lung adenocarcinoma appeared 6 weeks after induction. For drug treatment studies in GEMM models, age matched littermates (15 -21-week-old) were induced at the same time and tumor burden was monitored by MRI. Once the tumor size reached 500 mm 3 (at about 12 weeks after adenoviral inoculation), mice were randomly assigned to experimental groups. We did not observe gender bias response between male and female mice, in terms of tumor growth and response to drug treatment. Mice were evaluated by MRI imaging to quantify lung tumor burden before and after drug treatment. Mice were treated with either vehicle, or 25 mg/kg selumetinib twice daily by oral gavage using either continuous (every day for 3 weeks) or cyclical pulsatile (one week on, one week off) dosing schedule. PFS was analyzed based on the standard criteria in clinical trials. Briefly, PFS was the duration between treatment start and progression, which was defined by increase of tumor size compared to the previous scan of radiological CT and the appearance of new lesions.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "(Li et al., 2018)",
+          "offset_start": 373,
+          "offset_end": 390
+        }
+      ],
+      "head_section": "EXPERIMENTAL MODEL AND SUBJECT DETAILS"
+    },
+    {
+      "id": "p_524c2ce3",
+      "text": "In vitro MEKis treatment-Selumetinib or trametnib (Sellekchem) were added to tumor cells in 96-well plates. Viability was measured using the CellTiter Glo luminescent viability kit (Promega) after 72 hr using a Wallace plate reader (Molecular Probe). To determine pERK after MEKis treatment, Kras mutant lung tumor cell lines and splenocytes collected from HKP1 tumor bearing mice were treated with selumetinib or trametinib for 2 hr at 37C. Selumetinib and trametinib stock solutions were prepared in DMSO and diluted in media. Cells were stimulated with 0.1 ug/ml PMA for 2 min at 37C, then immediately fixed with 4% paraformaldehyde and permeabilized using ice cold 95% methanol. pERK was stained using anti-pERK (#9106, Cell signaling) and goat anti-mouse Ig(H+L)-FITC (SouthernBiotech) by flow cytometry. Washout experiments were done using CD5+ splenocytes from HKP1 tumor bearing mice. CD5+ cells were collected using CD5 microbeads (Miltenyi MACS cell separation system), then seeded in the presence of selumetinib or trametinib into flat bottom 96-well plates pre-coated with anti-CD3 (145-2C11, 1ug/ml) and anti-CD28 (37N, 1ug/ml). After 24hrs, media (RIPA + 7.5% FBS + 0.1% b-mercaptoethanol) was replaced with MEKis (continuous group) or DMSO diluent (wash out group) and the media was changed every day with freshly prepared MEKis. At 72hrs and 96 hr, cells were collected and analyzed by flow cytometry.",
+      "coords": [],
+      "refs": [],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_2f319f06",
+      "text": "Western blot-Trametinib was used in vitro at indicated doses in 1% DMSO. Cells were treated for 24 hours before isolating protein. Protein lysate was isolated from cultured cells using RIPA buffer with protease inhibitor (50mM Tris pH 8, 150 mM NaCl, 0.5% sodium deoxycho-late, 1% NP-40). Protein quantification was performed using DC Lowry assay. Antibodies for pERK (#4370), ERK½ (#9102) were obtained from Cell Signaling Technologies.",
+      "coords": [],
+      "refs": [],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_fab6b749",
+      "text": "Ex vivo T cell priming with MEKis treatment-Pmel-1 TCR transgenic mice (Overwijk et al., 2003) were obtained from Dr. N. Restifo (National Institutes of Health). Splenocytes from a Pmel-1 mouse were stained with 5uM of CFSE (Invitrogen), then seeded at approximately 400,000 cells per well in a U-shape bottom 96 well plate with 1ug/ml of heteroclitic human gp100 peptide (AnaSpec Inc) at day 0 in 0.1% b-mercaptoenthanol supplemented RPMI media with 7.5% FBS. At the same time, splenocytes from another Pmel-1 mouse were set for priming in T175 flask. At day 2 or 3, 20U of mouse IL-2 (eBioscience) was added to the supernatant of the T175 flask that was subsequently used to prepare following treatment groups for the plate. Supernatant with MEKis (selumetinib, trametinib) were added to continuous groups according to the experimental plan. Washout groups were treated with supernatant containing IL-2 and DMSO. At day 4 or 5, 20U/ml of mouse IL-2 supplemented fresh T cell media with or without MEKis was added to support extensive cell growth, and cells were stained and analyzed at day 5 by flow cytometry MRI quantification-Animals were anesthetized with isoflurane to perform magnetic resonance imaging (MRI) of the lung field using the BioSpec USR70/ 30 horizontal bore system (Bruker) to scan 24 consecutive sections. Overall tumor volumes within the whole lung were quantified using 3D slicer software to reconstruct MRI volumetric measurements as previously described (Chen et al., 2012). Acquisition of the MRI signal was adapted according to cardiac and respiratory cycles to minimize motion effects during imaging.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(Overwijk et al., 2003)",
+          "offset_start": 71,
+          "offset_end": 94
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(Chen et al., 2012)",
+          "offset_start": 1480,
+          "offset_end": 1499
+        }
+      ],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_20a3fe93",
+      "text": "Tumor-infiltrating immune cells isolation and analysis-Mice were sacrificed, and lungs were perfused using sterile PBS through heart perfusion from the right ventricle. The whole lung was minced into small pieces and digested in collagenase D (Sigma or GIBCO) and DNase I (Sigma) in Hank's Balanced Salt Solution (HBSS) at 37 C for 30 min. After incubation, the digested tissue was filtered through a 40 um or 70 mm cell strainer (Fisher) to obtain single-cell suspensions. Separated cells were treated with 1X RBC lysis buffer (Biolegend) to lyse red blood cells. Live cells were determined by LIVE/DEAD fixable aqua dead cell stain kit (Molecular Probes) or Fixable viability dye e506 (eBioscience). The cell pellets were re-suspended in PBS with 2% FBS for flow cytometry analysis. Cells were stained with cell surface markers as indicated followed by fixation/permeabilization using foxp3 fixation/permeabilization kit (eBioscience). Lung infiltrating immune cells were stained with different combinations of fluorochrome-coupled antibodies and analyzed by FACS analysis.",
+      "coords": [],
+      "refs": [],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_e7fcd434",
+      "text": "Transcriptome analysis-RNA was extracted from 6 -10 FFPE tissue sections using QUICK RNA FFPE kit (Zymo Research). Expression profiling was performed using Affymetrix Clariom D Pico Assay, mouse and analyzed using Transcriptome Analysis Console as previously described. (Andrzejewski et al., 2017;Nassal et al., 2017). Heatmaps were plotted in R using the Robust Multi-array Average (RMA) procedure (Bolstad et al., 2003;Carvalho and Irizarry, 2010;Irizarry et al., 2003a;Irizarry et al., 2003b). Expression values were normalized using Affymetrix mta10 annotation data and gene names were translated to MGI symbols. Heatmaps of signature gene sets were extracted from a study of Brant et al. (Brant et al., 2017).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(Andrzejewski et al., 2017;",
+          "offset_start": 270,
+          "offset_end": 297
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "Nassal et al., 2017)",
+          "offset_start": 297,
+          "offset_end": 317
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(Bolstad et al., 2003;",
+          "offset_start": 399,
+          "offset_end": 421
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "Carvalho and Irizarry, 2010;",
+          "offset_start": 421,
+          "offset_end": 449
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "Irizarry et al., 2003a;",
+          "offset_start": 449,
+          "offset_end": 472
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "Irizarry et al., 2003b)",
+          "offset_start": 472,
+          "offset_end": 495
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "Brant et al. (Brant et al., 2017)",
+          "offset_start": 680,
+          "offset_end": 713
+        }
+      ],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_cb4b61e5",
+      "text": "Flow cytometry analysis-Immune cells obtained via ex vivo treatment or in vivo were collected and processed as single-cell suspensions and stained with antibodies against mouse CD3 (145-2C11), CD62L (MEL-14), CD44 (IM7), T-bet (eBio4B10), CD45 (30-F11), PD-1 (J43), 4-1BB (17B5), CTLA4 (UC10-4B9), Ki67 (SolA15), Foxp3 (FJK-16 s), CD4 (GK1.5), CD8 (3B5), and fixable viability dye 506 (eBioscience) for ex vivo studies; and antibodies against mouse CD3 (17A2), CD4 (GK1.5), CD8 (53-6.7, 5H19), Foxp3 (FJK-16 s), CD11b (M1/70), CD11c (N418), Epcam (G8.8), CD279 (PD-1, 29F.1A12, J43), CD152 (CTLA-4, UC10-4B9), TIM-3 (RMT3-23), CD223 (Lag-3, C9B7W), ICOS (c398.4A), 4-1BB (17B5), GITR (DTA-1), OX-40 (OX-86), PD-L1 (10F.9G2) for in vivo studies.",
+      "coords": [],
+      "refs": [],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_f597fd56",
+      "text": "Staining signals were acquired on BD LSRFortessa or BD LSR II (BD Biosciences) and analyzed using FlowJo software (FlowJo, LLC).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(FlowJo, LLC)",
+          "offset_start": 114,
+          "offset_end": 127
+        }
+      ],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_5a7d4059",
+      "text": "Cytokine profiling analysis-The supernatant of primed Pmel-1 with or without selumetinib was collected at day 5 after human gp-100 peptide addition and subjected to Luminex cytokine analysis using Luminex MAGPIX system and Milliplex multiplex assays mouse panel (Millipore) and analyzed using xPOTENT software (Millipore Sigma). Mouse lung bronchoalveolar lavage (BAL) from GEMM KRAS G1C mice after the treatment was performed by intratracheal injection of 2ml of sterile PBS and collected by aspiration. Cytokines were measured using Mouse Cytokine 23-plex Assay (Bio-Rad) and measured on Bio-Plex 200 system (Bio-Rad). Concentrations [pg/ml] of each protein were derived from 5-parameter curve fitting models. Fold changes relative to the control were calculated and plotted as log 2 FC. Lower and upper limits of quantitation (LLOQ/ULOQ) were derived from standard curves for cytokines above or below detection.",
+      "coords": [],
+      "refs": [],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_460b303d",
+      "text": "Immunohistochemistry (IHC) staining and analyses-Paraffin-embedded sections were deparaffinized, followed by immunohistochemical staining with antibodies against pERK (Cell Signaling) and examined using a Leica upright microscope (Liu et al., 2015b). H&E sections were examined by a pathologist at Dana-Faber Cancer Institute. Results were independently scored by two pathologists using multiplicative quick systems (Liu et al., 2015b). Briefly, the expression score of each marker was calculated by multiplying a score indicating percentage of positively stained cells within tumor cells counted (1 = 0%-4%; 2 = 5%-19%; 3 = 20%-39%; 4 = 40%-59%; 5 = 60%-79%; 6 = 80%-100%) by the intensity grade of staining (0 = negative; 1 = weak; 2 = moderate; 3 = strong).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "(Liu et al., 2015b)",
+          "offset_start": 230,
+          "offset_end": 249
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "(Liu et al., 2015b)",
+          "offset_start": 416,
+          "offset_end": 435
+        }
+      ],
+      "head_section": "METHOD DETAILS"
+    },
+    {
+      "id": "p_34741f62",
+      "text": "Statistical Analysis-Data are presented as mean with SEM unless otherwise specified. Statistical comparisons were performed using unpaired Student's t tests for two tailed p value unless otherwise specified. *p < 0.05, **p < 0.01, ***p < 0.001. Survival was analyzed by Log-rank analysis by Graphad Prism 7. (E) Progression-free survival of KRAS G12C mice treated with vehicle control, pulsatile selumetinib, or continuous selumetinib. **p < 0.01; ***p < 0.001. Samples were biological replicates. This treatment study was performed three times, and results from all mice have been combined as presented. (D) Schema of selumetinib and anti-CTLA-4 treatment on LLC transplantable tumor model. (E) Survival curve from the selumetinib and anti-CTLA-4 treatment combination in immune-competent mice (C57BL/6J). (F) Survival curve from the selumetinib and anti-CTLA-4 treatment combination in immune-deficient mice (Rag1 / ). The color code is as same as in (F). (G) Survival of the pulsatile selumetinib and anti-CTLA-4 treatment group. Survival analysis was done by Log-rank (Mantel-Cox) test. * < 0.05; ** < 0.01. Samples were biological replicates. The experiment was performed 2-3 times, and representative results are shown here.",
+      "coords": [],
+      "refs": [],
+      "head_section": "QUANTIFICATION AND STATISTICAL ANALYSIS"
+    },
+    {
+      "id": "p_607556eb",
+      "text": "We thank Nouraiz Falik for the work on validation animal experiments. This research was funded in part through a Stand Up To Cancer-American Cancer Society Lung Cancer Dream Team Translational Research Grant (SU2C AACR-DT17-15); NIH-NCI Cancer Center Support grant P30 CA008748; the Ludwig Collaborative and Swim Across America Laboratory; Memorial Sloan Kettering Cancer Center, United States; the Parker Institute for Cancer Immunotherapy, Memorial Sloan Kettering Cancer Center; the Department of Medicine, Memorial Sloan Kettering Cancer Center; and Weill Cornell Medicine, United States.",
+      "coords": [],
+      "refs": [],
+      "head_section": "ACKNOWLEDGMENTS"
+    },
+    {
+      "id": "p_7fc368d9",
+      "text": "Data Resources-The accession number for the Affymetrix transcriptome analysis reported in this paper is GEO: GSE126202.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DATA AND SOFTWARE AVAILABILITY"
+    },
+    {
+      "id": "p_285de40f",
+      "text": "Refer to Web version on PubMed Central for supplementary material.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Supplementary Material"
+    },
+    {
+      "id": "p_2eba60c9",
+      "text": "Pulsatile treatment with MEK inhibitors maintains T cell activation",
+      "coords": [],
+      "refs": [],
+      "head_section": "•"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. MEK Inhibition Affects Murine Kras Mutant Tumor Growth and Murine T Cell Signaling (A) pERK expression in various Kras mutant lung cancer cell lines after trametinib treatment by western blot. (B) Viability of lung tumor cell lines after selumetinib treatment. Samples were biological replicates. (C) Survival of HKP1 lung-cancer-bearing mice after 3 weeks selumetinib treatment. (D) pERK expression in CD4+ and CD8+ T cells from HKP1 tumor-bearing lungs after selumetinib or trametinib treatment by flow cytometry. Samples were biological replicates. *p < 0.05; **p < 0.01; ***p < 0.001; and ****p < 0.0001, Welch's t test. NS, not significant. Error bars represent SD. The experiments were performed 2-3 times, and representative results are shown here.",
+      "note": "",
+      "coords": [
+        {
+          "x": 20.0,
+          "y": 120.0,
+          "width": 62.0,
+          "height": 432.0
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Short Schedule of MEKi Treatment Alters T Cell Activation Status Ex Vivo (A) Schema of ex vivo short versus long treatment experiment. (B) CTLA-4, PD1, Ki-67, and 4-1BB expression in CD8+ T cells and CD4+Foxp3 cells by flow cytometry after selumetinib (left) or trametinib (right) treatment for 96 hr. *p < 0.05; **p < 0.01, Welch's test. Error bars represent SD. Samples were biological replicates. The experiment was performed twice, and representative results are shown here.",
+      "note": "",
+      "coords": [
+        {
+          "x": 21.0,
+          "y": 153.48,
+          "width": 62.0,
+          "height": 365.04
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "3",
+      "head": "Figure 3 .",
+      "type": "figure",
+      "desc": "Figure 3. Short Treatment of MEKis Alters T Cell Priming Ex Vivo (A) Schema of short treatment on Pmel-1 CD8+ T cells with human gp100 peptide pulse. (B) Flow cytometry plots of CD44 and CD62L markers on CD8+ T cells after 5 days of priming. (C) Frequency of CD44 CD62L subsets from CD8+ T cells by flow cytometry analysis. Average percentage of each subset is presented. (D) Frequency of CD44+ CD62L cell population by flow cytometry. (E) IFNγ production from supernatant at day 5 by cytokine profiling. *p < 0.05; **p < 0.01; ***p < 0.001, Welch's test. Error bars represent SD. Samples were biological replicates. The experiment was performed twice, and representative results are shown here.",
+      "note": "",
+      "coords": [
+        {
+          "x": 22.0,
+          "y": 120.0,
+          "width": 62.0,
+          "height": 432.0
+        }
+      ]
+    },
+    {
+      "id": "fig_3",
+      "label": "4",
+      "head": "Figure 4 .",
+      "type": "figure",
+      "desc": "Figure 4. Pulsatile Treatment of Selumetinib Induces CTLA-4 and PD-1 Expression In Vivo HKP1 transplantable lung-tumor-bearing mice were treated with selumetinib (25 mg/kg, BID) as presented in (A). After 2 weeks of treatment, lungs were collected and analyzed by flow cytometry. (A) Schema of selumetinib treatment in HKP1 lung-tumor-bearing mice in vivo. (B) Frequency of CD3+ T cell subsets in lung tumors by flow cytometry. (C) Ki-67 of diverse cell populations in lung tumors by flow cytometry. (D) Scatterplots of PD-1 and CTLA-4 marker (left) and co-inhibitory marker expression from CD3+ T cell subsets of lung tumors by flow cytometry (right). Gating controls are samples without either PD-1 or CTLA-4 antibodies. *p < 0.05; **p < 0.01; ***p < 0.001, Mann-Whitney test. Samples were biological replicates. The experiment was performed 3 times, and representative results are shown here.",
+      "note": "",
+      "coords": [
+        {
+          "x": 23.0,
+          "y": 153.12,
+          "width": 62.0,
+          "height": 365.76
+        }
+      ]
+    },
+    {
+      "id": "fig_4",
+      "label": "5",
+      "head": "Figure 5 .",
+      "type": "figure",
+      "desc": "Figure 5. Pulsatile Schedule of MEKi Treatment Delays Tumor Growth In Vivo (A) Schema of selumetinib treatment in KRAS G12C mutant genetically engineered mouse model (GEMM) of lung cancer. Treatment schedule for continuous treatment (upper panel, 25 mg/kg, BID) and pulsatile treatment (lower panel, 25 mg/kg, BID). (B) Waterfall plot showing tumor volume change at indicated time points after the continuous treatment of selumetinib. (C) Waterfall plot showing tumor volume change at indicated time points after the treatment of pulsatile dosing of either vehicle (left panel) or selumetinib (right panel). (D) Representative images of immunohistochemistry (IHC) staining of pERK (left panels) and multiplicative quick scores for quantification of pERK½ staining with vehicle control, pulsatile selumetinib, or continuous selumetinib for tumor tissue samples at the end of the treatment (right panel). Scale bars, 100 mm. *p < 0.05; ****p < 0.0001.",
+      "note": "",
+      "coords": [
+        {
+          "x": 24.0,
+          "y": 128.64,
+          "width": 62.0,
+          "height": 414.72
+        }
+      ]
+    },
+    {
+      "id": "fig_5",
+      "label": "6",
+      "head": "Figure 6 .",
+      "type": "figure",
+      "desc": "Figure 6. Co-inhibitory Signaling Was Altered Differentially by Continuous versus Pulsatile Treatment of MEKis (A) Flow cytometry analysis of KRAS G12C mutant GEMM lung-tumor-infiltrating T cell subpopulations: CD4+, CD8+, and Tregs (CD4+Foxp3+) after continuous (left) or pulsatile (right) treatment with selumetinib as presented in Figure 5A. Lung tumors were collected at the end of treatment. *p < 0.05. NS, not significant. (B) Representative flow cytometry analysis of PD-1 levels in both CD4+ and CD8+ tumor infiltrating T cells after continuous treatment of selumetinib. (C) Quantification of inhibitory immune checkpoint molecule expression on CD4+ (upper) and CD8+ (lower) T cells after 3 weeks of continuous selumetinib treatment. *p < 0.05; **p < 0.01. (D) Quantification of inhibitory molecules within CD4+ (left) and CD8+ (right) T lymphocyte subpopulations after 3 cycles of pulsatile selumetinib treatment. **p < 0.01.",
+      "note": "",
+      "coords": [
+        {
+          "x": 26.0,
+          "y": 165.12,
+          "width": 62.0,
+          "height": 341.76
+        }
+      ]
+    },
+    {
+      "id": "fig_6",
+      "label": "7",
+      "head": "Figure 7 .",
+      "type": "figure",
+      "desc": "Figure 7. Pulsatile Treatment of Selumetinib with High Dosage Impacts Immune Microenvironment Differently and Enhances Survival in Combination with Anti-CTLA-4 Treatment (A) Schema of dosing and sample collection after either high-dose (Hi; 600 mg/kg/ day; left panel) or low-dose (Lo; 50 mg/kg/day; right panel) selumetinib treatment. Kras G12D Trp53 fl/fl murine transplantable tumors were treated with different dosages of selumetinib. Mouse lung tumors were collected at indicated time points. Samples were biological replicates. (B) Flow cytometry analysis of different tumor-infiltrating T cell subpopulations within total infiltrating CD45+ leukocytes at indicated time points (left). PD-L1 expression levels on tumor cells (EpCAM+), myeloid cells (CD11b+), and T cells (CD4+ and CD8+) (middle); and Ki-67 expression (right). (C) Quantification of inhibitory immune checkpoint molecules expressed on CD4+ (left) and CD8+ (right) T cells.",
+      "note": "",
+      "coords": [
+        {
+          "x": 28.0,
+          "y": 130.92,
+          "width": 62.0,
+          "height": 410.16
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "PGC-1a promotes breast cancer metastasis and confers bioenergetic flexibility against metabolic drugs",
+      "authors": [
+        "S Andrzejewski",
+        "E Klimcakova",
+        "R Johnson",
+        "S Tabariés",
+        "M Annis",
+        "S Mcguirk",
+        "J Northey",
+        "V Chénard",
+        "U Sriram",
+        "D Papadopoli"
+      ],
+      "journal": "Cell Metab",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "26",
+      "page_start": "778",
+      "page_end": "787",
+      "notes": "PubMed: 28988825"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "A comparison of normalization methods for high density oligonucleotide array data based on variance and bias",
+      "authors": [
+        "B Bolstad",
+        "R Irizarry",
+        "M Astrand",
+        "T Speed"
+      ],
+      "journal": "Bioinformatics",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "19",
+      "page_start": "185",
+      "page_end": "193",
+      "notes": "PubMed: 12538238"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Nivolumab versus docetaxel in advanced nonsquamous non-small-cell lung cancer",
+      "authors": [
+        "H Borghaei",
+        "L Paz-Ares",
+        "L Horn",
+        "D Spigel",
+        "M Steins",
+        "N Ready",
+        "L Chow",
+        "E Vokes",
+        "E Felip",
+        "E Holgado"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "373",
+      "page_start": "1627",
+      "page_end": "1639",
+      "notes": "PubMed: 26412456"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Nivolumab versus docetaxel in advanced squamous-cell non-small-cell lung cancer",
+      "authors": [
+        "J Brahmer",
+        "K Reckamp",
+        "P Baas",
+        "L Crinò",
+        "Wee Eberhardt",
+        "E Poddubskaya",
+        "Antonia Pluzanski",
+        "A Vokes",
+        "E Holgado",
+        "E"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "373",
+      "page_start": "123",
+      "page_end": "135",
+      "notes": "PubMed: 26028407"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Clinically viable gene expression assays with potential for predicting benefit from MEK inhibitors",
+      "authors": [
+        "R Brant",
+        "A Sharpe",
+        "T Liptrot",
+        "J Dry",
+        "E Harrington",
+        "J Barrett",
+        "N Whalley",
+        "C Womack",
+        "P Smith",
+        "Hodgson Dr"
+      ],
+      "journal": "Clin. Cancer Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "23",
+      "page_start": "1471",
+      "page_end": "1480",
+      "notes": "PubMed: 27733477"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Kinase regulation of human MHC class I molecule expression on cancer cells",
+      "authors": [
+        "E Brea",
+        "C Oh",
+        "E Manchado",
+        "S Budhu",
+        "R Gejman",
+        "G Mo",
+        "P Mondello",
+        "J Han",
+        "C Jarvis",
+        "D Ulmert"
+      ],
+      "journal": "Cancer Immunol. Res",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "4",
+      "page_start": "936",
+      "page_end": "947",
+      "notes": "PubMed: 27680026"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Paradoxical activation of T cells via augmented ERK signaling mediated by a RAF inhibitor",
+      "authors": [
+        "M Callahan",
+        "G Masters",
+        "C Pratilas",
+        "C Ariyan",
+        "J Katz",
+        "S Kitano",
+        "V Russell",
+        "R Gordon",
+        "S Vyas",
+        "J Yuan"
+      ],
+      "journal": "Cancer Im-munol. Res",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "2",
+      "page_start": "70",
+      "page_end": "79"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "A framework for oligonucleotide microarray preprocessing",
+      "authors": [
+        "B Carvalho",
+        "R Irizarry"
+      ],
+      "journal": "Bioinformatics",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "26",
+      "page_start": "2363",
+      "page_end": "2367",
+      "notes": "PubMed: 20688976"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "MEK1 and MEK2 inhibitors and cancer therapy: the long and winding road",
+      "authors": [
+        "C Caunt",
+        "M Sale",
+        "P Smith",
+        "S Cook"
+      ],
+      "journal": "Nat. Rev. Cancer",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "15",
+      "page_start": "577",
+      "page_end": "592",
+      "notes": "PubMed: 26399658"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "The role of CTLA-4 in the regulation and initiation of T-cell responses",
+      "authors": [
+        "C Chambers",
+        "M Krummel",
+        "B Boitel",
+        "A Hurwitz",
+        "T Sullivan",
+        "S Fournier",
+        "D Cassell",
+        "M Brunner",
+        "Allison Jp"
+      ],
+      "journal": "Immunol. Rev",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "153",
+      "page_start": "27",
+      "page_end": "46",
+      "notes": "PubMed: 9010718"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "A murine lung cancer co-clinical trial identifies genetic modifiers of therapeutic response",
+      "authors": [
+        "Z Chen",
+        "K Cheng",
+        "Z Walton",
+        "Y Wang",
+        "H Ebi",
+        "T Shimamura",
+        "Y Liu",
+        "T Tupper",
+        "J Ouyang",
+        "J Li"
+      ],
+      "journal": "Nature",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "483",
+      "page_start": "613",
+      "page_end": "617",
+      "notes": "PubMed: 22425996"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Transcriptome analysis of individual stromal cell populations identifies stroma-tumor crosstalk in mouse lung cancer model",
+      "authors": [
+        "H Choi",
+        "J Sheng",
+        "D Gao",
+        "F Li",
+        "A Durrans",
+        "S Ryu",
+        "S Lee",
+        "N Narula",
+        "S Rafii",
+        "O Elemento"
+      ],
+      "journal": "Cell Rep",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "10",
+      "page_start": "1187",
+      "page_end": "1201",
+      "notes": "PubMed: 25704820"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "The Erk2 MAPK regulates CD8 T cell proliferation and survival",
+      "authors": [
+        "D' Souza",
+        "W Chang",
+        "C-F Fischer",
+        "A Li",
+        "M Hedrick",
+        "S"
+      ],
+      "journal": "J. Immunol",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "181",
+      "page_start": "7617",
+      "page_end": "7629",
+      "notes": "PubMed: 19017950"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Modelling vemurafenib resistance in melanoma reveals a strategy to forestall drug resistance",
+      "authors": [
+        "Das Thakur",
+        "M Salangsang",
+        "F Landman",
+        "A Sellers",
+        "W Pryer",
+        "N Levesque",
+        "M Dummer",
+        "R Mcmahon",
+        "M Stuart",
+        "D"
+      ],
+      "journal": "Nature",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "494",
+      "page_start": "251",
+      "page_end": "255",
+      "notes": "PubMed: 23302800"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Agonist immunotherapy restores T cell function following MEK inhibition improving efficacy in breast cancer",
+      "authors": [
+        "S Dushyanthen",
+        "Z Teo",
+        "F Caramia",
+        "P Savas",
+        "C Mintoff",
+        "B Virassamy",
+        "M Henderson",
+        "S Luen",
+        "M Mansour",
+        "M Kershaw"
+      ],
+      "journal": "Nat. Commun",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "8",
+      "notes": "PubMed: 28928458"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "MAP kinase inhibition promotes T cell and anti-tumor activity in combination with PD-L1 checkpoint blockade",
+      "authors": [
+        "Pjr Ebert",
+        "J Cheung",
+        "Y Yang",
+        "E Mcnamara",
+        "R Hong",
+        "M Moskalenko",
+        "S Gould",
+        "H Maecker",
+        "B Irving",
+        "J Kim"
+      ],
+      "journal": "Immunity",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "44",
+      "page_start": "609",
+      "page_end": "621",
+      "notes": "PubMed: 26944201"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Ras in cancer and developmental diseases",
+      "authors": [
+        "A Fernández-Medarde",
+        "Santos"
+      ],
+      "journal": "Genes Cancer",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "2",
+      "page_start": "344",
+      "page_end": "358",
+      "notes": "PubMed: 21779504"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Advances in targeting the Ras/Raf/MEK/ Erk mitogen-activated protein kinase cascade with MEK inhibitors for cancer therapy",
+      "authors": [
+        "B Friday",
+        "A Adjei"
+      ],
+      "journal": "Clin. Cancer Res",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "14",
+      "pages": "18223206"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Pembrolizumab for the treatment of non-small-cell lung cancer",
+      "authors": [
+        "E Garon",
+        "N Rizvi",
+        "R Hui",
+        "N Leighl",
+        "A Balmanoukian",
+        "J Eder",
+        "A Patnaik",
+        "C Aggarwal",
+        "M Gubens",
+        "L Horn"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "372",
+      "identifiers": {
+        "analytic_identifiers_unknown": "KEYNOTE-001 Investigators",
+        "biblstruct_identifiers_unknown": "KEYNOTE-001 Investigators"
+      },
+      "notes": "PubMed: 25891174"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "SELECT-3: a phase I study of selumetinib in combination with platinum-doublet chemotherapy for advanced NSCLC in the first-line setting",
+      "authors": [
+        "A Greystoke",
+        "N Steele",
+        "H Arkenau",
+        "F Blackhall",
+        "Md Haris",
+        "N Lindsay",
+        "C Califano",
+        "R Voskoboynik",
+        "M Summers",
+        "Y So",
+        "K"
+      ],
+      "journal": "Br. J. Cancer",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "117",
+      "page_start": "938",
+      "page_end": "946",
+      "notes": "PubMed: 28950288"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Activation and signal transduction via mitogen-activated protein (MAP) kinases in T lymphocytes",
+      "authors": [
+        "K Hardy",
+        "G Chaudhri"
+      ],
+      "journal": "Immunol. Cell Biol",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "75",
+      "page_start": "528",
+      "page_end": "545",
+      "notes": "PubMed: 9492189"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Nivolumab plus ipilimumab as first-line treatment for advanced non-small-cell lung cancer (CheckMate 012): results of an open-label, phase 1, multicohort study",
+      "authors": [
+        "M Hellmann",
+        "N Rizvi",
+        "J Goldman",
+        "S Gettinger",
+        "H Borghaei",
+        "J Brahmer",
+        "N Ready",
+        "D Gerber",
+        "L Chow",
+        "R Juergens"
+      ],
+      "journal": "Lancet Oncol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "18",
+      "page_start": "31",
+      "page_end": "41",
+      "notes": "PubMed: 27932067"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "MAPK/ERK signaling in activated T cells inhibits CD95/Fas-mediated apoptosis downstream of DISC assembly",
+      "authors": [
+        "T Holmström",
+        "I Schmitz",
+        "T Söderström",
+        "M Poukkula",
+        "V Johnson",
+        "S Chow",
+        "P Krammer",
+        "J Eriksson"
+      ],
+      "journal": "EMBO J",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "19",
+      "page_start": "5418",
+      "page_end": "5428",
+      "notes": "PubMed: 11032809"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Summaries of Affymetrix GeneChip probe level data",
+      "authors": [
+        "R Irizarry",
+        "B Bolstad",
+        "Collin Cope",
+        "L Hobbs",
+        "B Speed",
+        "T"
+      ],
+      "journal": "Nucleic Acids Res",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "31",
+      "notes": "PubMed: 12582260"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Exploration, normalization, and summaries of high density oligonucleotide array probe level data",
+      "authors": [
+        "R Irizarry",
+        "B Hobbs",
+        "F Collin",
+        "Y Beazer-Barclay",
+        "K Antonellis",
+        "U Scherf",
+        "T Speed"
+      ],
+      "journal": "Biostatistics",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "4",
+      "page_start": "249",
+      "page_end": "264",
+      "notes": "PubMed: 12925520"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Tracking the evolution of non-small-cell lung cancer",
+      "authors": [
+        "M Jamal-Hanjani",
+        "G Wilson",
+        "N Mcgranahan",
+        "N Birkbak",
+        "Tbk Watkins",
+        "S Veeriah",
+        "S Shafi",
+        "D Johnson",
+        "R Mitter",
+        "R Rosenthal"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "376",
+      "page_start": "2109",
+      "page_end": "2121",
+      "notes": "PubMed: 28445112"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Role of PD-1 in regulating T-cell immunity",
+      "authors": [
+        "H Jin",
+        "R Ahmed",
+        "T Okazaki"
+      ],
+      "journal": "Curr. Top. Microbiol. Immunol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "350",
+      "page_start": "17",
+      "page_end": "37",
+      "notes": "PubMed: 21061197"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Effect of promoter and intron 2 polymorphisms on murine lung K-ras gene expression",
+      "authors": [
+        "S Jones-Bolin",
+        "E Johansson",
+        "W Palmisano",
+        "M Anderson",
+        "J Wiest",
+        "S Belinsky"
+      ],
+      "journal": "Carcinogenesis",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "19",
+      "page_start": "1503",
+      "page_end": "1508",
+      "notes": "PubMed: 9744549"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Signal transduction by the TCR for antigen",
+      "authors": [
+        "L Kane",
+        "J Lin",
+        "A Weiss"
+      ],
+      "journal": "Curr. Opin. Immunol",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "12",
+      "page_start": "242",
+      "page_end": "249",
+      "notes": "PubMed: 10781399"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "PD-1 status in CD8+ T cells associates with survival and anti-PD-1 therapeutic outcomes in head and neck cancer",
+      "authors": [
+        "B Kansy",
+        "Concha Benavente",
+        "F Srivastava",
+        "R Jie",
+        "H-B Shayan",
+        "G Lei",
+        "Y Moskovitz",
+        "J Moy",
+        "J Li",
+        "J Brandau",
+        "S"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "77",
+      "page_start": "6353",
+      "page_end": "6364",
+      "notes": "PubMed: 28904066"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Control of PD-L1 expression by oncogenic activation of the AKT-mTOR pathway in non-small cell lung cancer",
+      "authors": [
+        "K Lastwika",
+        "Wilson Li",
+        "Q Norris",
+        "J Xu",
+        "H Ghazarian",
+        "S Kitagawa",
+        "H Kawabata",
+        "S Taube",
+        "J Yao",
+        "S"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "76",
+      "page_start": "227",
+      "page_end": "238",
+      "notes": "PubMed: 26637667"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Assessing therapeutic efficacy of MEK inhibition in a KRAS<SUP>G12C</SUP>-driven mouse model of lung cancer",
+      "authors": [
+        "S Li",
+        "S Liu",
+        "J Deng",
+        "E Akbay",
+        "J Hai",
+        "C Ambrogio",
+        "L Zhang",
+        "F Zhou",
+        "R Jenkins",
+        "D Adeegbe"
+      ],
+      "journal": "Clin. cancer res",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "24",
+      "page_start": "4854",
+      "page_end": "4864",
+      "notes": "PubMed: 29945997"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "a). The BRAF and MEK inhibitors dabrafenib and trametinib: effects on immune function and in combination with immunomodulatory antibodies targeting PD-1, PD-L1, and CTLA-4",
+      "authors": [
+        "L Liu",
+        "P Mayes",
+        "S Eastman",
+        "H Shi",
+        "S Yadavilli",
+        "T Zhang",
+        "J Yang",
+        "L Seestaller-Wehr",
+        "S Zhang",
+        "C Hopson"
+      ],
+      "journal": "Clin. Cancer Res",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "21",
+      "page_start": "1639",
+      "page_end": "1651",
+      "notes": "PubMed: 25589619"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "ANGPTL2/LILRB2 signaling promotes the propagation of lung cancer cells",
+      "authors": [
+        "X Liu",
+        "X Yu",
+        "J Xie",
+        "M Zhan",
+        "Z Yu",
+        "L Xie",
+        "H Zeng",
+        "F Zhang",
+        "G Chen",
+        "X Yi",
+        "J Zheng"
+      ],
+      "journal": "Oncotarget",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "6",
+      "page_start": "21004",
+      "page_end": "21015",
+      "notes": "PubMed: 26056041"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Lung cancer in 2010: one size does not fit all",
+      "authors": [
+        "C Lovly",
+        "D Carbone"
+      ],
+      "journal": "Nat. Rev. Clin. Oncol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "8",
+      "page_start": "68",
+      "page_end": "70",
+      "notes": "PubMed: 21278771"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "A combinatorial strategy for treating KRAS mutant lung cancer",
+      "authors": [
+        "E Manchado",
+        "S Weissmueller",
+        "J Morris",
+        "C Chen",
+        "R Wullenkord",
+        "A Lujambio",
+        "E De Stanchina",
+        "J Poirier",
+        "J Gainor",
+        "R Corcoran"
+      ],
+      "journal": "Nature",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "534",
+      "page_start": "647",
+      "page_end": "651",
+      "notes": "PubMed: 27338794"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "KChIP2 is a core transcriptional regulator of cardiac excitability",
+      "authors": [
+        "D Nassal",
+        "X Wan",
+        "H Liu",
+        "D Maleski",
+        "A Ramirez-Navarro",
+        "C Moravec",
+        "E Ficker",
+        "K Laurita",
+        "I Deschênes"
+      ],
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "6",
+      "notes": "PubMed: 28263709"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "A threshold level of intratumor CD8+ T-cell PD1 expression dictates therapeutic response to anti-PD1",
+      "authors": [
+        "S Ngiow",
+        "A Young",
+        "N Jacquelot",
+        "T Yamazaki",
+        "D Enot",
+        "L Zitvogel",
+        "M Smyth"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "75",
+      "page_start": "3800",
+      "page_end": "3811",
+      "notes": "PubMed: 26208901"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "K-Ras(G12C) inhibitors allosterically control GTP affinity and effector interactions",
+      "authors": [
+        "J Ostrem",
+        "U Peters",
+        "M Sos",
+        "J Wells",
+        "K Shokat"
+      ],
+      "journal": "Nature",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "503",
+      "page_start": "548",
+      "page_end": "551",
+      "notes": "PubMed: 24256730"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Tumor regression and autoimmunity after reversal of a functionally tolerant state of self-reactive CD8+ T cells",
+      "authors": [
+        "W Overwijk",
+        "M Theoret",
+        "S Finkelstein",
+        "D Surman",
+        "L De Jong",
+        "F Vyth-Dreese",
+        "T Dellemijn",
+        "P Antony",
+        "P Spiess",
+        "D Palmer"
+      ],
+      "journal": "J. Exp. Med",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "198",
+      "page_start": "569",
+      "page_end": "580",
+      "notes": "PubMed: 12925674"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Dabrafenib plus trametinib in patients with previously untreated BRAFV600E-mutant metastatic non-small-cell lung cancer: an open-label, phase 2 trial",
+      "authors": [
+        "D Planchard",
+        "E Smit",
+        "Hjm Groen",
+        "J Mazieres",
+        "B Besse",
+        "Å Helland",
+        "V Giannone",
+        "D'amelio Am Jr",
+        "P Zhang",
+        "B Mookerjee",
+        "Johnson Be"
+      ],
+      "journal": "Lancet Oncol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "18",
+      "page_start": "1307",
+      "page_end": "1316",
+      "notes": "PubMed: 28919011"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "The MEK inhibitor selumetinib complements CTLA-4 blockade by reprogramming the tumor immune microenvironment",
+      "authors": [
+        "E Poon",
+        "S Mullins",
+        "A Watkins",
+        "G Williams",
+        "J Koopmann",
+        "Di Genova",
+        "G Cumberbatch",
+        "M",
+        "Veldman Jones",
+        "M Grosskurth",
+        "S Sah",
+        "V"
+      ],
+      "journal": "J. Immunother. Cancer",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "5",
+      "notes": "PubMed: 28807001"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Pembrolizumab versus chemotherapy for PD-L1-positive non-small-cell lung cancer",
+      "authors": [
+        "M Reck",
+        "D Rodríguez-Abreu",
+        "A Robinson",
+        "R Hui",
+        "T Csőszi",
+        "A Fülöp",
+        "M Gottfried",
+        "N Peled",
+        "A Tafreshi",
+        "S Cuffe"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publisher": "KEYNOTE-024 Investigators",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "375",
+      "page_start": "1823",
+      "page_end": "1833",
+      "notes": "PubMed: 27718847"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "KRAS mutations in non-small cell lung cancer",
+      "authors": [
+        "G Riely",
+        "J Marks",
+        "W Pao"
+      ],
+      "journal": "Proc. Am. Thorac. Soc",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "6",
+      "page_start": "201",
+      "page_end": "205",
+      "notes": "PubMed: 19349489"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Signal transduction by MAP kinases in T lymphocytes",
+      "authors": [
+        "M Rincón",
+        "R Flavell",
+        "Davis Rj"
+      ],
+      "journal": "Oncogene",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "20",
+      "page_start": "2490",
+      "page_end": "2497",
+      "notes": "PubMed: 11402343"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Targeting RAS-ERK signalling in cancer: promises and challenges",
+      "authors": [
+        "A Samatar",
+        "Poulikakos Pi"
+      ],
+      "journal": "Nat. Rev. Drug Discov",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "13",
+      "page_start": "928",
+      "page_end": "942",
+      "notes": "PubMed: 25435214"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Transient potent BCR-ABL inhibition is sufficient to commit chronic myeloid leukemia cells irreversibly to apoptosis",
+      "authors": [
+        "N Shah",
+        "C Kasap",
+        "C Weier",
+        "M Balbas",
+        "J Nicoll",
+        "E Bleickardt",
+        "C Nicaise",
+        "C Sawyers"
+      ],
+      "journal": "Cancer Cell",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "14",
+      "page_start": "485",
+      "page_end": "493",
+      "notes": "PubMed: 19061839"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Pulsatile administration of the epidermal growth factor receptor inhibitor gefitinib is significantly more effective than continuous dosing for sensitizing tumors to paclitaxel",
+      "authors": [
+        "D Solit",
+        "Y She",
+        "J Lobo",
+        "M Kris",
+        "H Scher",
+        "N Rosen",
+        "F Sirotnak"
+      ],
+      "journal": "Clin. Cancer Res",
+      "publication_date": "1983",
+      "year": 1983,
+      "volume": "11",
+      "notes": "PubMed: 15756024"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "SELECT-2: a phase II, double-blind, randomised, placebo-controlled study to assess the efficacy of selumetinib plus docetaxel as a second-line treatment for patients with advanced or metastatic non-small cell lung cancer",
+      "authors": [
+        "J Soria",
+        "A Fülop",
+        "C Maciel",
+        "J Fischer",
+        "G Girotto",
+        "S Lago",
+        "E Smit",
+        "G Ostoros",
+        "Wee Eberhardt",
+        "P Lishkovska"
+      ],
+      "journal": "Ann. Oncol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "28",
+      "page_start": "3028",
+      "page_end": "3036",
+      "notes": "PubMed: 29045535"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "MEK inhibition in non-small cell lung cancer",
+      "authors": [
+        "T Stinchcombe",
+        "Johnson Gl"
+      ],
+      "journal": "Lung Cancer",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "86",
+      "page_start": "121",
+      "page_end": "125",
+      "notes": "PubMed: 25257766"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Intrinsic resistance to MEK inhibition in KRAS mutant lung and colon cancer through transcriptional induction of ERBB3",
+      "authors": [
+        "C Sun",
+        "S Hobor",
+        "A Bertotti",
+        "D Zecchin",
+        "S Huang",
+        "F Galimi",
+        "F Cottino",
+        "A Prahallad",
+        "W Grernrum",
+        "A Tzani"
+      ],
+      "journal": "Cell Rep",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "7",
+      "page_start": "86",
+      "page_end": "93",
+      "notes": "PubMed: 24685132"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Clinical implications of genomic discoveries in lung cancer",
+      "authors": [
+        "C Swanton",
+        "Govindan"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "374",
+      "page_start": "1864",
+      "page_end": "1873",
+      "notes": "PubMed: 27168435"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "The emerging role of CTLA-4 as an immune attenuator",
+      "authors": [
+        "C Thompson",
+        "Allison Jp"
+      ],
+      "journal": "Immunity",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "7",
+      "page_start": "445",
+      "page_end": "450",
+      "notes": "PubMed: 9354465"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "title": "Tpl2 and ERK transduce antiproliferative T cell receptor signals and inhibit transformation of chronically stimulated T cells",
+      "authors": [
+        "C Tsatsanis",
+        "K Vaporidi",
+        "V Zacharioudaki",
+        "A Androulidaki",
+        "Y Sykulev",
+        "A Margioris",
+        "P Tsichlis"
+      ],
+      "journal": "Proc. Natl. Acad. Sci. USA",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "105",
+      "page_start": "2987",
+      "page_end": "2992",
+      "notes": "PubMed: 18287049"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "title": "CTLA-4 can function as a negative regulator of T cell activation",
+      "authors": [
+        "T Walunas",
+        "D Lenschow",
+        "C Bakker",
+        "P Linsley",
+        "G Freeman",
+        "J Green",
+        "C Thompson",
+        "J Bluestone"
+      ],
+      "journal": "Immunity",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "1",
+      "page_start": "405",
+      "page_end": "413",
+      "notes": "PubMed: 7882171"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "Signal transduction by lymphocyte antigen receptors",
+      "authors": [
+        "A Weiss",
+        "Littman Dr"
+      ],
+      "journal": "Cell",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "76",
+      "page_start": "263",
+      "page_end": "274",
+      "notes": "PubMed: 8293463"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "Nivolumab plus ipilimumab in advanced melanoma",
+      "authors": [
+        "J Wolchok",
+        "H Kluger",
+        "M Callahan",
+        "M Postow",
+        "N Rizvi",
+        "A Lesokhin",
+        "N Segal",
+        "C Ariyan",
+        "R Gordon",
+        "K Reed"
+      ],
+      "journal": "N. Engl. J. Med",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "369",
+      "page_start": "122",
+      "page_end": "133",
+      "notes": "PubMed: 23724867"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Potent and selective covalent quina-zoline inhibitors of KRAS G12C",
+      "authors": [
+        "M Zeng",
+        "J Lu",
+        "L Li",
+        "F Feru",
+        "C Quan",
+        "T Gero",
+        "S Ficarro",
+        "Y Xiong",
+        "C Ambrogio",
+        "R Paranal"
+      ],
+      "journal": "Cell Chem. Biol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "24",
+      "page_start": "1005",
+      "page_end": "1016",
+      "notes": "PubMed: 28781124"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "Mouse; Pmel TCR transgenic mouse Dr. Nicholas Restifo laboratory (NIH)",
+      "authors": [
+        "Gemm Dr",
+        "Kwok-Kin Wong Laboratory"
+      ],
+      "pmid": "29945997",
+      "identifiers": {
+        "monograph_identifiers_unknown": "PMID: 12925674 Mouse; Rag1-/-; B6.129S7-Rag1tm1Mom/J Jax lab Jax 002216",
+        "biblstruct_identifiers_unknown": "PMID: 12925674 Mouse; Rag1-/-; B6.129S7-Rag1tm1Mom/J Jax lab Jax 002216"
+      }
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "IVIS Living image software",
+      "volume": "4",
+      "notes": "Online download",
+      "urls": [
+        "https://www.flowjo.com/solutions/flowjo/downloads",
+        "https://www.flowjo.com/solutions/flowjo/downloads"
+      ]
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "microarray-analysis-instruments software-services/microarray-analysis-software/affymetrix transcriptome-analysis-console-software.html Robust Multi-array Average (RMA) procedure Irizarry et al",
+      "publication_date": "2003",
+      "year": 2003,
+      "notes": "Perkin Elmer",
+      "urls": [
+        "https://www.rdocumentation.org/packages/affy/versions/1.50.0/topics/rma",
+        "https://www.rdocumentation.org/packages/affy/versions/1.50.0/topics/rma"
+      ]
+    }
+  ]
+}

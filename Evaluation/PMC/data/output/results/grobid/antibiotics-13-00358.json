@@ -1,0 +1,2840 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Polyphenolic Composition and Antimicrobial, Antioxidant, Anti-Inflammatory, and Antihyperglycemic Activity of Different Extracts of Teucrium montanum from Ozren Mountain",
+    "authors": [
+      "Pero Sailović",
+      "Božana Odžaković",
+      "Darko Bodroža",
+      "Jelena Vulić",
+      "Jasna Čanadanović-Brunet",
+      "Jelena Zvezdanović",
+      "Bojana Danilović"
+    ],
+    "doi": "10.3390/antibiotics13040358",
+    "hash": "64FF00526F0BDEA25C47C28BBF41EFC8",
+    "publication_date": "2024-04-14",
+    "publication_year": 2024,
+    "publisher": "MDPI AG",
+    "journal": "Antibiotics",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Teucrium montanum has widespread use in folk medicine on the Balkan peninsula. In order to scientifically justify this use, the composition and biological activity of aqueous, ethanol, and acetone extract were investigated in this study. Moreover, acetone and ethanol extracts were obtained from the plant material previously exhausted by water extraction. A total of 27 compounds were detected in extracts by UHPLC-DAD-MS/MS analysis, with all of them present in acetone and ethanol extracts. Consequentially, the acetone and ethanol extracts showed higher contents of total phenols of 23% and 18%, respectively, compared to the water extract. The results indicated high biological potential in the investigated extracts. Among all extracts, the aqueous extract showed slightly higher antimicrobial potential, especially against Gram-positive strains, probably due to the release of components soluble in water from the dry unexhausted plant material. On the other hand, the acetone and ethanol extracts had significantly higher antioxidative (by 20%), anti-inflammatory activity (up to 3 and 4 times higher, respectively), and α-glucosidase inhibitory potential (3 times higher) than the aqueous extract. The results of this investigation reveal the great potential of the use of T. montanum in various branches of food, cosmetics, and the pharmaceutical industry. An important part of this research is a confirmation that, once exhausted by water extraction, for example by hydrodistillation, T. montanum plant material can be reused for obtaining valuable products with a wide range of biological activities.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_96449cbb",
+      "text": "The genus Teucrium (Lamiaceae) includes more than 300 species, of which 49 grow in Europe, and they are divided into six sections: Teucrium, Stachybotrys, Scorodonia, Scordium, Chamaedrys, and Polium. Species such as T. scordium L., T. chamaedrys L., T. montanum L., T. polium L. spp. Capitatum, T. micropodioides Rouy., and T. parviflorum have been used as traditional medicinal herbs and have been the subject of numerous studies that showed multiple positive health effects from these plants due to their chemical composition [1][2][3]. Literature data have shown that Teucrium species contain different phenolic acids and flavonoids with very strong biological activity, such as antimicrobial, antioxidant, and antihyperglycemic activity [4][5][6].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 529,
+          "offset_end": 532
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 532,
+          "offset_end": 535
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 535,
+          "offset_end": 538
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 742,
+          "offset_end": 745
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 745,
+          "offset_end": 748
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "[6]",
+          "offset_start": 748,
+          "offset_end": 751
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_d397734c",
+      "text": "Teucrium montanum, known as iva grass, mountain germander, and mediterranean germander, is a perennial, shrub-like plant up to 25 cm high and blooms from the beginning to the end of summer. This plant inhabits serpentine rocks and thermophilic limestone, edges of forests, and dry mountain meadows in Europe, mostly on the Balkan peninsula and Anatolia in Asia [7,8]. T. montanum is widespread in the area of Bosnia and Herzegovina, and it has been traditionally used in folk medicine as a diuretic, stomachic, analgesic, antispasmodic, choleretic, antidiabetic, antirheumatic, antiphlogistic, antiseptic, anthelmintic, carminative, and antipyretic [9][10][11]. It is mostly consumed as tea, soaked in brandy, and mixed with honey. Previous research has shown that T. montanum contains biologically active components that are responsible for its antioxidant, antimicrobial, anti-inflammatory, antiproliferative, and proapoptotic activity [4,[12][13][14][15]. Qualitative analyses of T. montanum have shown the presence of various phenolic compounds such as gallic acid, gentisic acid, chlorogenic and neochlorogenic acid, caffeic acid, protocatechuic acid, p-coumaric acid, vanillic acid, ferulic acid, rosmarinic acid, syringic acid, 3,5-dimetoxy-4-hydroxycinnamic acid, rutin, luteolin and its derivatives, quercetin and its derivatives, diosmetin and its derivatives, catechin, epicatechin, narginin, cirsiliol, cirsimaritin, verbascoside, cynaroside, echinacoside, and samioside [1,4,7]. The harvesting of T. montanum (iva grass) on Ozren mountain, Gostilj (Bosnia and Herzegovina), is inscribed (thirteenth session of the Intergovernmental Committee in Port Louis, Republic of Mauritius, 26.11.-1.12. 2018) on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. It is believed that iva grass has a special medicinal effect when harvested on 11 September, the day of the beheading of St. John the Baptist [16].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7,",
+          "offset_start": 361,
+          "offset_end": 364
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8]",
+          "offset_start": 364,
+          "offset_end": 366
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "[9]",
+          "offset_start": 649,
+          "offset_end": 652
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "[10]",
+          "offset_start": 652,
+          "offset_end": 656
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11]",
+          "offset_start": 656,
+          "offset_end": 660
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4,",
+          "offset_start": 938,
+          "offset_end": 941
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[12]",
+          "offset_start": 941,
+          "offset_end": 945
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 945,
+          "offset_end": 949
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 949,
+          "offset_end": 953
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[15]",
+          "offset_start": 953,
+          "offset_end": 957
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 1483,
+          "offset_end": 1486
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4,",
+          "offset_start": 1486,
+          "offset_end": 1488
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7]",
+          "offset_start": 1488,
+          "offset_end": 1490
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "[16]",
+          "offset_start": 1937,
+          "offset_end": 1941
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_82452934",
+      "text": "A large number of different extraction techniques and different solvents are used for the isolation and separation of bioactive compounds from Teucrium species. In addition to conventional extractions such as maceration, percolation, digestion, and the preparation of decoctions and infusions, other techniques such as microwave-assisted, subcritical water, or ultrasonic extraction have also been used lately. In this research, discontinuous water extraction and combined ultrasonic and discontinuous extraction with ethanol and acetone were performed [5,7,15,17,18]. According to our knowledge, there is no research on T. montanum from Ozren mountain, Gostilj, where the picking of this plant is under UNESCO protection. The aim of this study was to determine the content of biologically active components of water, ethanol, and acetone extracts of T. montanum. In this sense, the antioxidant, antimicrobial, anti-inflammatory, and antihyperglycemic activities of the obtained extracts were also determined.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5,",
+          "offset_start": 553,
+          "offset_end": 556
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7,",
+          "offset_start": 556,
+          "offset_end": 558
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "15,",
+          "offset_start": 558,
+          "offset_end": 561
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17,",
+          "offset_start": 561,
+          "offset_end": 564
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "18]",
+          "offset_start": 564,
+          "offset_end": 567
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_395ed7dd",
+      "text": "The results of total polyphenols and total flavonoid content in different extracts of iva grass are presented in Table 1. The acetone extract showed the highest total polyphenol content (TPC), statistically higher (p ≤ 0.05) compared to TPC in the aqueous extract. The acetone extract also showed statistically higher total flavonoid content (TFC) (p ≤ 0.05) compared to the aqueous and ethanol extracts. Acetone has the lowest dipole moment value among the solvents used, which affects the high content of flavonoids in acetone extract [19]. The aqueous extract had the lowest content of total polyphenols and total flavonoids. According to the literature data, acetone extract had the highest flavonoid content compared to the water, methanol, ethyl acetate, and petroleum ether extracts of T. montanum from the Goč mountain in Serbia [13]. The antioxidant capacity of the extracts depends on the solvent used for the extraction process. Polar solvents, such as water and acetone are widely used in extraction of polyphenols which are responsible for antioxidant activity of the plant extracts [20] The results of TPC and TFC in the aqueous extract were in line with the literature data obtained by Stanković et al. [13] for T. montanum from central Serbia and by Bektasevic et al. [8] for T. montanum from west Bosnia and Herzegovina. Lower TPC content was found in the aqueous extract of T. montanum from West Serbia [4]. In the ethanol extract, TPC was higher and TFC was lower compared to the results obtained by Vujanović et al. [17]. Also, TPC in the acetone extract was higher and TFC was lower compared to the results obtained by Stanković et al. [13,19].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "[19]",
+          "offset_start": 537,
+          "offset_end": 541
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 837,
+          "offset_end": 841
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "[20]",
+          "offset_start": 1096,
+          "offset_end": 1100
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 1218,
+          "offset_end": 1222
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 1284,
+          "offset_end": 1287
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "[4]",
+          "offset_start": 1421,
+          "offset_end": 1424
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "[17]",
+          "offset_start": 1536,
+          "offset_end": 1540
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13,",
+          "offset_start": 1657,
+          "offset_end": 1661
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19]",
+          "offset_start": 1661,
+          "offset_end": 1664
+        }
+      ],
+      "head_section": "Total Polyphenol and Flavonoid Content of T. montanum Extracts"
+    },
+    {
+      "id": "p_226b322d",
+      "text": "Representative chromatograms (from DAD and MS detectors) are shown in Figure 1. for the aqueous (a) and acetone (b) extracts. The corresponding chromatograms for the ethanol extract were similar to the ones for the acetone extract. Several classes of compounds were detected and identified in the samples of the extracts (Table 2). Three main classes, phenylethanoid glycosides (comp. no. 5,8,[10][11][12][13][14][15][16]22), phenolic acids and their derivatives (comp. no. 1, 6, 7, 9), and flavonoids (comp. no. 17-21, 23-25), were detected in the extracts. Two octadecadienoic acids (trihydroxy-and hydroxy-octadecenoic acid-comp. no. 26 and 27, respectively) and two flavonoid compounds, luteolin-7-O-glucoside and luteolin (comp. no. 18 and 24, respectively), were detected only in acetone and ethanol extracts (Table 2). 2 for the detected compounds.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5,",
+          "offset_start": 389,
+          "offset_end": 391
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8,",
+          "offset_start": 391,
+          "offset_end": 393
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "[10]",
+          "offset_start": 393,
+          "offset_end": 397
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "[11]",
+          "offset_start": 397,
+          "offset_end": 401
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[12]",
+          "offset_start": 401,
+          "offset_end": 405
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 405,
+          "offset_end": 409
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 409,
+          "offset_end": 413
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "[15]",
+          "offset_start": 413,
+          "offset_end": 417
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "[16]",
+          "offset_start": 417,
+          "offset_end": 421
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "22)",
+          "offset_start": 421,
+          "offset_end": 424
+        }
+      ],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_74d30638",
+      "text": "The main constituents of the extracts were phenylethanoid glycosides, such as compounds assigned as caerulescenoside and echinacoside (comp. no. 11 and 12, respectively) and verbascoside and isoverbascoside (comp. no. 16 and 22, respectively), clearly visible in the presented chromatograms (Figure 1). 2 for the detected compounds. The main constituents of the extracts were phenylethanoid glycosides, such as compounds assigned as caerulescenoside and echinacoside (comp. no. 11 and 12, respectively) and verbascoside and isoverbascoside (comp. no. 16 and 22, respectively), clearly visible in the presented chromatograms (Figure 1).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_405ad359",
+      "text": "Similarly, phenylethanoid glycosides were found to be the main constituents of the extracts of T. montanum and many Teucrium species from North Macedonia extracted by methanol [1]. The composition of the analyzed acetone extract was similar to the results obtained for methanol extracts reported in previous studies [1,7], which can be explained by the same polarity index of acetone and methanol [27]. Verbascoside and echinacoside were the main compounds in the heat-assisted aqueous extracts of T. montanum presented by Mandura Jarić et al. [2] and various aqueous extracts of T. montanum from Croatia [28]. Verbascoside is one of the most abundant compounds in the ethanol extracts of different Teucrium species from Turkey [3], as are caerulescenoside, echinacoside, and verbascoside in the methanol extracts of T. montanum from Serbia [7]. Phenylethanoid glycosides are a well-known class of compounds with strong biological and pharmacological activities such as antioxidant, antibacterial, and neuroprotective, as well as anti-aging effects [29,30]. Caerulescenoside is active as an antioxidant by inhibiting LDL oxidation [31]. Echinoside is known as a biomolecule with neuroprotective, anti-inflammatory, and anti-aging effects [30]. Verbascoside is also active as a neuroprotective, antioxidative, antibacterial, anti-inflammatory, and antitumoral compound [32].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1]",
+          "offset_start": 176,
+          "offset_end": 179
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 316,
+          "offset_end": 319
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7]",
+          "offset_start": 319,
+          "offset_end": 321
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "[27]",
+          "offset_start": 397,
+          "offset_end": 401
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "[2]",
+          "offset_start": 544,
+          "offset_end": 547
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 605,
+          "offset_end": 609
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "[3]",
+          "offset_start": 728,
+          "offset_end": 731
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 841,
+          "offset_end": 844
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29,",
+          "offset_start": 1049,
+          "offset_end": 1053
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30]",
+          "offset_start": 1053,
+          "offset_end": 1056
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "[31]",
+          "offset_start": 1131,
+          "offset_end": 1135
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "[30]",
+          "offset_start": 1238,
+          "offset_end": 1242
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "[32]",
+          "offset_start": 1368,
+          "offset_end": 1372
+        }
+      ],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_74e6e9fa",
+      "text": "In the extracts of commercially available dry plant material of T. montanum from Serbia obtained by subcritical water extraction, naringin and gallic acid were the principal detected compounds among phenolic acids such as protocatechuic acid, catechin, chlorogenic acid, vanillic acid, epicatechin, and ferulic acid, while in the extracts presented in this work, quinic acid, p-coumaric acid hexoside, and protocatechuic acid glycoside were detected (Table 2).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_1312ba47",
+      "text": "Flavonoid compounds such as luteolin and its glycosides, kaempferol glycosides, quercetin glycosides, and diosmetin are common compounds detected in various extracts of T. montanum of various origins [1,7,8], as well in the presented paper (Table 2).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 200,
+          "offset_end": 203
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7,",
+          "offset_start": 203,
+          "offset_end": 205
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8]",
+          "offset_start": 205,
+          "offset_end": 207
+        }
+      ],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_44889bc6",
+      "text": "For some of the major detected compounds, the corresponding UV-Vis and MS/MS spectra are shown in Figure 2A for two phenylethanoid glycosides (echinacoside and verbascoside-comp. no. 12 and 16, respectively) and two flavonoids (kaempferolrutinoside and tricin-comp. no. 21 and 25, respectively). genic acid, vanillic acid, epicatechin, and ferulic acid, while in the extracts presented in this work, quinic acid, p-coumaric acid hexoside, and protocatechuic acid glycoside were detected (Table 2).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_c618027d",
+      "text": "Flavonoid compounds such as luteolin and its glycosides, kaempferol glycosides, quercetin glycosides, and diosmetin are common compounds detected in various extracts of T. montanum of various origins [1,7,8], as well in the presented paper (Table 2).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "[1,",
+          "offset_start": 200,
+          "offset_end": 203
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7,",
+          "offset_start": 203,
+          "offset_end": 205
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8]",
+          "offset_start": 205,
+          "offset_end": 207
+        }
+      ],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_ebb5633c",
+      "text": "For some of the major detected compounds, the corresponding UV-Vis and MS/MS spectra are shown in Figure 2(a) for two phenylethanoid glycosides (echinacoside and verbascoside-comp. no. 12 and 16, respectively) and two flavonoids (kaempferol-rutinoside and tricin-comp. no. 21 and 25, respectively). The compounds are numbered as in Figure 1 and Table 2.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Composition of T. montanum Extracts Obtained by UHPLC-DAD-MS/MS Analysis"
+    },
+    {
+      "id": "p_80ef2ac0",
+      "text": "Plant-derived bioactive compounds are widely known for their high antioxidant and antimicrobial potential [33,34]. Analysis of antimicrobial activity indicated similar antimicrobial potential for all the analyzed extracts (Table 3). All extracts exhibited substantial antimicrobial activity against all analyzed microorganisms. The antibacterial activity can be considered higher than antifungal, probably due to the composition of the extracts. The observed antimicrobial activity probably relies on the presence of phenylethanoid glycosides such as caerulescenoside, echinacoside, verbascoside, and isoverbascoside, which are proven to be potent antimicrobial agents [29,30,32]. The aqueous extract had a higher antimicrobial effect against Gram-positive strains compared to Gram-negative strains. Additionally, this extract showed slightly higher antimicrobial potential compared to the ethanolic and acetone extracts. This can be explained by the contact of water with unexhausted plant material, which was not the case for the ethanol and acetone extracts. The aqueous extract had fewer compounds compared to the other two extracts, but that did not reflect its antimicrobial activity due to the fact that the synergistic effect of different bioactive compounds has much stronger antimicrobial potential compared to pure bioactive compounds [33]. Besides the presence of some specific compounds, their concentration can significantly affect the biological activity. This can explain slight differences in the antimicrobial activity of the ethanol and acetone extracts, considering the fact that the qualitative composition of the extracts was the same. Different levels of antimicrobial activity in T. montanum extracts have been reported for different solvents, regardless of the similarity of their composition [7]. Additionally, the type of solvent used for the extraction influences the distribution and amount of phenolic compounds and, consequently, the The compounds are numbered as in Figure 1 and Table 2.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[33,",
+          "offset_start": 106,
+          "offset_end": 110
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "34]",
+          "offset_start": 110,
+          "offset_end": 113
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29,",
+          "offset_start": 669,
+          "offset_end": 673
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30,",
+          "offset_start": 673,
+          "offset_end": 676
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32]",
+          "offset_start": 676,
+          "offset_end": 679
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[33]",
+          "offset_start": 1346,
+          "offset_end": 1350
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 1818,
+          "offset_end": 1821
+        }
+      ],
+      "head_section": "The Antimicrobial Activity of the T. montanum Extracts"
+    },
+    {
+      "id": "p_ce20e2d1",
+      "text": "Plant-derived bioactive compounds are widely known for their high antioxidant and antimicrobial potential [33,34]. Analysis of antimicrobial activity indicated similar antimicrobial potential for all the analyzed extracts (Table 3). All extracts exhibited substantial antimicrobial activity against all analyzed microorganisms. The antibacterial activity can be considered higher than antifungal, probably due to the composition of the extracts. The observed antimicrobial activity probably relies on the presence of phenylethanoid glycosides such as caerulescenoside, echinacoside, verbascoside, and isoverbascoside, which are proven to be potent antimicrobial agents [29,30,32]. The aqueous extract had a higher antimicrobial effect against Gram-positive strains compared to Gram-negative strains. Additionally, this extract showed slightly higher antimicrobial potential compared to the ethanolic and acetone extracts. This can be explained by the contact of water with unexhausted plant material, which was not the case for the ethanol and acetone extracts. The aqueous extract had fewer compounds compared to the other two extracts, but that did not reflect its antimicrobial activity due to the fact that the synergistic effect of different bioactive compounds has much stronger antimicrobial potential compared to pure bioactive compounds [33]. Besides the presence of some specific compounds, their concentration can significantly affect the biological activity. This can explain slight differences in the antimicrobial activity of the ethanol and acetone extracts, considering the fact that the qualitative composition of the extracts was the same. Different levels of antimicrobial activity in T. montanum extracts have been reported for different solvents, regardless of the similarity of their composition [7]. Additionally, the type of solvent used for the extraction influences the distribution and amount of phenolic compounds and, consequently, the antimicrobial activity of the extracts [35]. The obtained results of the research are quite opposite to the results of the investigation of different extracts of T. montanum reported by Djilas et al. [18], in which water extract had no antimicrobial activity against seven tested microorganisms, including E. coli, P. aeruginosa, and St. aureus. Also, extracts of T. montanum showed a broader spectrum of antimicrobial activity compared to extracts of T. polium's aerial part and root [28]. A previous examination of acetone extract of T. montanum from Serbia and Montenegro showed much lower antimicrobial activity against the same ATCC strains of E. coli and St. aureus compared to the presented results [14].",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[33,",
+          "offset_start": 106,
+          "offset_end": 110
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "34]",
+          "offset_start": 110,
+          "offset_end": 113
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "[29,",
+          "offset_start": 669,
+          "offset_end": 673
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30,",
+          "offset_start": 673,
+          "offset_end": 676
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32]",
+          "offset_start": 676,
+          "offset_end": 679
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[33]",
+          "offset_start": 1346,
+          "offset_end": 1350
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "[7]",
+          "offset_start": 1818,
+          "offset_end": 1821
+        },
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "[35]",
+          "offset_start": 2004,
+          "offset_end": 2008
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "[18]",
+          "offset_start": 2165,
+          "offset_end": 2169
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "[28]",
+          "offset_start": 2450,
+          "offset_end": 2454
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "[14]",
+          "offset_start": 2671,
+          "offset_end": 2675
+        }
+      ],
+      "head_section": "The Antimicrobial Activity of the T. montanum Extracts"
+    },
+    {
+      "id": "p_beeaf591",
+      "text": "The results of antioxidative activity, anti-inflammatory activity, and α-glucosidase inhibitory potential of T. montanum extracts are presented in Table 4. Among the analyzed extracts, the acetone extract showed the highest capacity to neutralize DPPH radicals, while the aqueous extract showed the lowest. This can be explained by the highest content of total polyphenols and total flavonoids being detected in the acetone extract and the lowest content of these components being present in the aqueous extract (Table 1). The differences between the antioxidant activities of the analyzed extracts were statistically significant (p ≤ 0.05). The results of antioxidant activity were slightly lower compared to the results of the aqueous extract, but higher compared to the results of the acetone extract, of T. montanum obtained by Stanković et al. [13]. Bektasevic et al. [8] obtained similar, and Djilas et al. [18] obtained lower, antioxidant activity for T. montanum aqueous extract compared to the results presented in this study. The antioxidant activity established for the ethanol extract in this study was higher than the results presented by Oal de et al. [5]. The results are expressed as mean value (n = 3) ± standard deviation. Mean values with different superscript letters in the same column have a statistically significant difference with 95% probability (p < 0.05).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "[13]",
+          "offset_start": 849,
+          "offset_end": 853
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 873,
+          "offset_end": 876
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "[18]",
+          "offset_start": 913,
+          "offset_end": 917
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 1166,
+          "offset_end": 1169
+        }
+      ],
+      "head_section": "Antioxidative Activity, Anti-Inflammatory Activity, and α-Glucosidase Inhibitory Potential of T. montanum Extracts"
+    },
+    {
+      "id": "p_7219053e",
+      "text": "Tissue protein denaturation occurs during the inflammatory process, which is a common risk factor for the development of diseases such as infections, arthritis, type 2 diabetes mellitus, obesity, cancer, etc. [36]. The ethanol extract had significantly higher (p ≤ 0.05) anti-inflammatory activity compared to the acetone and aqueous extracts. The results of the anti-inflammatory activity of the extracts (25 mg/mL) were higher for ethanol, equivalent for acetone, and lower for aqueous extract compared to the positive control diclofenac sodium (0.25 mg/mL). The aqueous extracts, with the lowest TPC and TFC, also had the lowest anti-inflammatory activity. Dharmadeva et al. [37] suggested that polyphenolic compounds, flavonoids, and tannins, individually or in combination, have an anti-inflammatory effect. Consistent with our results, anti-inflammatory activity has been found for different plants, such as Satureja kitaibelii Wierzb. ex Heuff. [36], Ficus racemosa L. [37], and Mikania scandens L. wild [38]. Bektasevic et al. [8] established the protective effect of T. montanum on proteins.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36]",
+          "offset_start": 209,
+          "offset_end": 213
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "[37]",
+          "offset_start": 678,
+          "offset_end": 682
+        },
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "[36]",
+          "offset_start": 952,
+          "offset_end": 956
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "[37]",
+          "offset_start": 976,
+          "offset_end": 980
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "[38]",
+          "offset_start": 1011,
+          "offset_end": 1015
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "[8]",
+          "offset_start": 1035,
+          "offset_end": 1038
+        }
+      ],
+      "head_section": "Antioxidative Activity, Anti-Inflammatory Activity, and α-Glucosidase Inhibitory Potential of T. montanum Extracts"
+    },
+    {
+      "id": "p_573d5e31",
+      "text": "Enzyme α-glycosidase is responsible for the absorption of digested glucose from starch and other polysaccharides in the small intestine, resulting in increased blood glucose levels. The inhibition of this enzyme can help to reduce postprandial glucose load in the blood by slowing down the breakdown of polysaccharides into glucose. The ethanol and acetone extracts showed significantly higher (p ≤ 0.05) α-glucosidase inhibitory potential compared to the aqueous extract (Table 4). The α-glucosidase inhibitory activity of the ethanolic and acetone extracts (25 mg/mL) was equivalent to the positive control acarbose (0.0005 mg/mL), and the inhibitory activity of the aqueous extract was significantly lower. The aqueous extract had the lowest content of total polyphenols and total flavonoids compared to the other two extracts (Table 1). Polyphenol compounds, such as flavonoids, exhibit significant antidiabetic effects by inhibiting the activity of certain enzymes [39,40]. Proenca et al. [41] found that quercetin and luteolin have a strong ability to inhibit aglucosidase due to the presence of the OH group in the C-ring in position 3. The aqueous extract of T. montanum did not contain luteolin (Table 2). The ethanol extract with lower TPC and TFC showed slightly higher (p ≥ 0.05) α-GIP inhibitory potential compared to the acetone extract. Kidane et al. [42] found that in addition to polyphenols, some other components, such as saponins and alkaloids, may have inhibitory effects against α-glucosidase. Pavlović et al. [43] found that ethanolic and aqueous extracts of T. montanum at a concentration of 0.50 mg/mL inhibited 11.24% and 11.97% of α-glucosidase enzyme, which is more comparable to the results obtained in this study. Vujanović et al. [17] found that aqueous extracts of different Teucrium species inhibited the enzymes α-glucosidase and α-amylase, whereby the extract of T. montanum showed higher inhibition values compared to T. chamaedrys.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "[39,",
+          "offset_start": 970,
+          "offset_end": 974
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "40]",
+          "offset_start": 974,
+          "offset_end": 977
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "[41]",
+          "offset_start": 994,
+          "offset_end": 998
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "[42]",
+          "offset_start": 1366,
+          "offset_end": 1370
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "[43]",
+          "offset_start": 1532,
+          "offset_end": 1536
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "[17]",
+          "offset_start": 1761,
+          "offset_end": 1765
+        }
+      ],
+      "head_section": "Antioxidative Activity, Anti-Inflammatory Activity, and α-Glucosidase Inhibitory Potential of T. montanum Extracts"
+    },
+    {
+      "id": "p_af78a726",
+      "text": "T. montanum was harvested on 11 September 2020 on Ozren mountain, Gostilj, Bosnia and Herzegovina (altitude: 700 m; latitude: 44.66074; longitude: 18.19920). Identification of the plant material was performed by professor Svjetlana Zeljković, PhD (Faculty of Agronomy, University of Banja Luka, B&H). coli ATCC 25922, Proteus vulgaris ATCC 8427, Pseudomonas aeruginosa ATCC 27853, and Klebsiella pneumoniae ATCC 700603). Antimycotic activity was determined against one yeast, Candida albicans ATCC 2091, and two mold strains, Aspergillus niger and Penicillium sp. The extracts were diluted in the range from 0.04 to 20 mg/mL and added to microtiter plates inoculated with the appropriate microbial strain. The microtiter plates were incubated at 37 • C for 24 h for bacteria and 72 h at 25 • C for fungi. The results were determined by an EZ read 400 Elisa microplate reader (Biochrom, UK). The extracts at concentrations which did not show any growth of the tested microorganisms were plated to Mueller-Hinton agar (\"Torlak\", Belgrade, Serbia) for bacteria and Sabouraud maltose agar (\"Torlak\", Belgrade, Serbia) for fungi, and incubated for 48 h at 37 • C and 5 days at 25 • C for bacterial and fungal strains, respectively. The lowest concentration which indicated no growth was recorded as the MBC value.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Plant Material"
+    },
+    {
+      "id": "p_1888205d",
+      "text": "An assessment of the antioxidant activity of the extracts was performed by evaluating the free radical scavenging effect on the 2,2-diphenyl-1-picrylhydrazyl (DPPH) radical, according to Odžaković et al. [44]. The antioxidant activity of the samples was expressed as IC50 (mg/mL).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "[44]",
+          "offset_start": 204,
+          "offset_end": 208
+        }
+      ],
+      "head_section": "Determination of Antioxidant Activity of T. montanum Extracts"
+    },
+    {
+      "id": "p_7f85441b",
+      "text": "A protein denaturation bioassay described by Ullah et al. [48] was used for the determination of anti-inflammatory activity (AIA). A total volume of 2 mL of extract with a concentration of 25 mg/mL was incubated with 0.2 mL of egg albumin and phosphatebuffered saline (pH 6.4) at a temperature of 37 • C for 15 min and at 70 • C for 5 min. The mixture was then cooled down and the absorbance at 660 nm was measured. AIA was expressed as percent of the protein denaturation inhibition. Diclofenac sodium (0.25 mg/m) was used as a positive control with an AIA 47.67%.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "[48]",
+          "offset_start": 58,
+          "offset_end": 62
+        }
+      ],
+      "head_section": "Determination of Anti-Inflammatory and α-Glucosidase Inhibitory Potential of T. montanum Extracts"
+    },
+    {
+      "id": "p_607217fa",
+      "text": "α-glucosidase inhibitory potential (α-GIP) was determined by a method described by Tumbas Šaponjac et al. [49], where each well contained 100 µL of 2 mmol/L 4-nitrophenyl α-D-glucopyranoside in 10 mmol/L potassium phosphate buffer (pH 7.0) and 20 µL of the samples (25 mg/mL) diluted in buffer. An amount of 100 µL of the enzyme solution (56.66 mU/mL) was used for the initiation of the reaction. The plates were then incubated at 37 • C for 10 min and the absorbance at 405 nm was measured. According to the results, α-GIP (%) values were calculated and were compared with the positive control acarbose (0.0005 mg/mL) with an α-GIP of 35.42%.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "[49]",
+          "offset_start": 106,
+          "offset_end": 110
+        }
+      ],
+      "head_section": "Determination of Anti-Inflammatory and α-Glucosidase Inhibitory Potential of T. montanum Extracts"
+    },
+    {
+      "id": "p_2a337e71",
+      "text": "Statistical analysis was performed by the software Statistica 12.0 (StatSoft, Inc., Tulsa, OK, USA) using one-factor analysis of variance (ANOVA). The values of the results were presented as mean values with standard deviations (SDs). The significance level of differences between mean values at p < 0.05 was determined by Duncan's test.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Statistical Analysis"
+    },
+    {
+      "id": "p_b69e6815",
+      "text": "In general, the obtained results of the investigation of aqueous, acetone, and ethanol extracts of T. montanum emphasize their great potential for use in the food, pharmaceutical, and cosmetic industries. All extracts represent a rich source of polyphenolic compounds, which are responsible for antioxidative, anti-inflammatory, and α-glucosidase inhibitory potential. Additionally, substantial antimicrobial activity against bacterial and fungal strains was noticed for all the analyzed extracts. Nevertheless, the fact that acetone and ethanol extracts exhibited a range of biological activities opens the possibility of investigating the reuse of exhausted plant material that remains after the preparation of aqueous extracts, or the isolation of essential oil not only from T. montanum but also from various plant species.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conclusions"
+    },
+    {
+      "id": "p_21937fc7",
+      "text": "Funding: This research received no external funding.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_7c83618c",
+      "text": "Institutional Review Board Statement: Not applicable.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_563cfd15",
+      "text": "Informed Consent Statement: Not applicable.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_27921957",
+      "text": "Data Availability Statement: Data are contained within the article. Acknowledgments: This research was funded by the Ministry of Science, Technological Development and Innovation of the Republic of Serbia, grant number 451-03-65/2024-03/200133.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_56edf2b2",
+      "text": "The sample was dried outdoors in the air without direct exposure to sunlight and then stored in the dark at room temperature until extract preparation.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_1613beb3",
+      "text": "Sample extractions were performed according to the method described by Oal de et al. [5] with some modifications. The aerial part of the plant was used to prepare the extracts. Dried aerial parts of T. montanum (250 g) were extracted for 3 h with 500 mL of boiling water (100 • C). The obtained extracts were evaporated to dryness in a rotary vacuum evaporator at temperatures up to 60 • C. After isolating the aqueous extract, T. montanum was dried and used to obtain ethanol and acetone extracts. A mixture of T. montanum (50 g) and 250 mL of 80% ethanol was placed in ultrasonic bath for 5 min. After that, a discontinuous extraction was performed at boiling temperature for 1 h. Subsequently, ethanol extract was filtered and dried. The same procedure was repeated with 60% acetone to obtain an acetone extract. The extracts were stored in glass vials at -20 • C until analysis.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "[5]",
+          "offset_start": 85,
+          "offset_end": 88
+        }
+      ],
+      "head_section": "Extract Preparation"
+    },
+    {
+      "id": "p_07af73ec",
+      "text": "The total polyphenol content (TPC) of T. montanum extracts was determined in accordance with Odžaković et al. [44] by the Folin-Ciocalteu method. The content of polyphenolic compounds was determined by measuring the absorbance with a UV-vis spectrophotometer (Lambda 25, PerkinElmer, Shelton, CT, USA), and the results were expressed as mg of gallic acid equivalent per gram of dry extract (mg GAE/g DW).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "[44]",
+          "offset_start": 110,
+          "offset_end": 114
+        }
+      ],
+      "head_section": "Determination of Total Polyphenol and Flavonoid Content"
+    },
+    {
+      "id": "p_71961013",
+      "text": "A method reported by Orsavová et al. [45] was used for the evaluation of total flavonoid content (TFC), and the results were expressed as mg of quercetin equivalent per gram of dry extract (mg QE/g DW).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "[45]",
+          "offset_start": 37,
+          "offset_end": 41
+        }
+      ],
+      "head_section": "Determination of Total Polyphenol and Flavonoid Content"
+    },
+    {
+      "id": "p_ccd0156c",
+      "text": "Liquid chromatography with ultra-high performance (UHPLC) analysis, in accordance with Zvezdanović [46], was used for a qualitative analysis of the extracts. A Dionex Ultimate 3000 UHPLC+ system equipped with a diode array (DAD) detector and LCQ Fleet Ion Trap Mass Spectrometer (Thermo Fisher Scientific, Waltham, MA, USA) with a Hypersil gold C18 column (50 × 2.1 mm, 1.9 µm) was used for determination. The column was tempered at 25 • C with a mobile phase composed of two solvents, 0.1% formic acid in water (A) and methanol (B) at a 0.250 mL/min flow rate. Three detection wavelengths set at 300, 330, and 350 were used for DAD signal estimation. Mass spectrometric analysis was performed using a 3D ion trap with electrospray ionization (ESI) in negative ionization mode. MS spectra were acquired by full-range acquisition at m/z 100-900, with a tandem mass spectrometry analysis performed by a data-dependent scan-the collision-induced dissociation of detected molecular ions peaks ([M-H]-) tuned at 30 eV. For instrument control, data acquisition, and data analysis, Xcalibur software (version 2.1) was used. Data were further processed with Origin 7.5 software. The assignation of the detected compounds was based on their retention times, UV-Vis spectra from the DAD detector, and MS spectra with the corresponding molecular ion peaks, as well as the characteristic ion fragmentation of selected peaks (MS/MS) from the corresponding UHPLC chromatograms. Identification of the detected compounds was performed according to reference standards for some compounds. The corresponding data were compared with the data available in the literature.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b45",
+          "text": "[46]",
+          "offset_start": 99,
+          "offset_end": 103
+        }
+      ],
+      "head_section": "UHPLC Analysis of the T. montanum Extracts"
+    },
+    {
+      "id": "p_0a04e8fe",
+      "text": "The antimicrobial activity was expressed as the values of minimal inhibitory concentration (MIC) and minimal bactericidal concentration (MBC). The determination was performed according to the method described by Balouiri et al. [47]",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b46",
+          "text": "[47]",
+          "offset_start": 228,
+          "offset_end": 232
+        }
+      ],
+      "head_section": "Determination of Antimicrobial Activity of T. montanum Extracts"
+    },
+    {
+      "id": "p_92262370",
+      "text": "The authors declare no conflicts of interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conflicts of Interest:"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. Cont.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_1",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. (a) Representative UHPLC chromatogram of aqueous extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). (b) Representative UHPLC chromatogram of acetone extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). (c) Representative UHPLC chromatogram of ethanol extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). Numbers marked under the peaks are in accordance with the same ones given in Table2for the detected compounds.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_2",
+      "label": "1",
+      "head": "Figure 1 .",
+      "type": "figure",
+      "desc": "Figure 1. (a) Representative UHPLC chromatogram of aqueous extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). (b) Representative UHPLC chromatogram of acetone extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). (c) Representative UHPLC chromatogram of ethanol extract, recorded from DAD signal at 300 nm (A); mirrored UHPLC chromatogram in range of base peak from MS detection (B). Numbers marked under the peaks are in accordance with the same ones given in Table2for the detected compounds.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_3",
+      "label": "2024",
+      "head": "Antibiotics 2024 ,",
+      "type": "figure",
+      "desc": "13, x FOR PEER REVIEW 7 of 15",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_4",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Spectra of some detected compounds eluted from aqueous extract by UHPLC-DAD and UHPLC-MS chromatography. MS/MS spectra of echinacoside (A), verbascoside (B), kaempferol-rutinoside (C), and tricin (D). The corresponding UV-Vis absorption spectra are shown in increments.The compounds are numbered as in Figure1and Table2.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_5",
+      "label": "2",
+      "head": "Figure 2 .",
+      "type": "figure",
+      "desc": "Figure 2. Spectra of some detected compounds eluted from aqueous extract by UHPLC-DAD and UHPLC-MS chromatography. MS/MS spectra of echinacoside (A), verbascoside (B), kaempferolrutinoside (C), and tricin (D). The corresponding UV-Vis absorption spectra are shown in increments.The compounds are numbered as in Figure1and Table2.",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1 .",
+      "type": "table",
+      "desc": "Content of total polyphenols (TPC) and total flavonoids (TFC) in T. montanum extracts.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Samples",
+            "TPC (mg GAE/g DW)",
+            "TFC (mg QE/g DW)"
+          ],
+          [
+            "Aqueous extract",
+            "109.11 b ± 4.41",
+            "14.37 c ± 0.45"
+          ],
+          [
+            "Acetone extract",
+            "134.81 a ± 2.31",
+            "20.76 a ± 0.51"
+          ],
+          [
+            "Ethanol extract",
+            "129.20 a ± 4.72",
+            "18.78 b ± 0.44"
+          ],
+          [
+            "The results are expressed as mean value (n = 3) ± standard deviation. Mean values with different superscript"
+          ],
+          [
+            "letters in the same column have a statistically significant difference with 95% probability (p < 0.05)."
+          ]
+        ],
+        "metadata": {
+          "row_count": 6,
+          "column_count": 3,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "2",
+      "head": "Table 2 .",
+      "type": "table",
+      "desc": "Qualitative composition of aqueous (Aq), acetone (Ac), and ethanol (Et) extracts of T. montanum obtained by UHPLC-DAD-MS/MS analysis.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "UV/Vis Data",
+            "",
+            "",
+            "",
+            "",
+            "Sample"
+          ],
+          [
+            "Peak No.",
+            "tR, Min",
+            "from UHPLC-DAD Signal Absorb.",
+            "Molecular Ion [M-H]-m/z",
+            "MS/MS Fragment Ions",
+            "Assignment (Reference)",
+            "Aq Ac Et"
+          ],
+          [
+            "",
+            "",
+            "Max., nm",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "0.79",
+            "-",
+            "191",
+            "85 (100%) 173,127,111,",
+            "[21] quinic acid",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "0.92",
+            "-",
+            "191",
+            "173,111 (100%)",
+            "(standard) citric acid",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "1.64",
+            "-",
+            "191",
+            "129,101 (100%)",
+            "(n.i.)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "1.80",
+            "-",
+            "191",
+            "129,101 (100%)",
+            "(n.i.)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "3.42",
+            "331 300 sh",
+            "623",
+            "477/478 (100%),461",
+            "[22] forsythoside A",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.30",
+            "-",
+            "535",
+            "489,327,309,179,163 (100%) n.i. phenolic acid derivative +",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.50",
+            "-",
+            "325",
+            "265,163 (100%),119",
+            "[23] p-coumaric acid hexoside",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.83",
+            "-",
+            "607",
+            "461 (100%),315",
+            "[22,24] lipedoside A",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "6.10",
+            "-",
+            "299",
+            "153 (100%)/152,109",
+            "coside n.i. protocatechuic acid-gly-",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "331",
+            "",
+            "",
+            "β-hydroxyverbascoside dia-",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "10",
+            "7.09",
+            "294 sh",
+            "639",
+            "621 (100%),529,459",
+            "stereoisomer",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "[25]",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 15,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_2",
+      "label": "2",
+      "head": "Table 2 .",
+      "type": "table",
+      "desc": "Qualitative",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Peak No.",
+            "tR, Min",
+            "UV/Vis Data from UHPLC-DAD Signal Absorb. Max., nm",
+            "Molecular Ion [M-H]-m/z",
+            "MS/MS Fragment Ions",
+            "Assignment (Reference)",
+            "Sample Aq Ac",
+            "Et"
+          ],
+          [
+            "",
+            "0.79",
+            "-",
+            "191",
+            "173,127,111, 85 (100%)",
+            "quinic acid [21]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "0.92",
+            "-",
+            "191",
+            "173,111 (100%)",
+            "citric acid (standard)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "1.64",
+            "-",
+            "191",
+            "129,101 (100%)",
+            "(n.i.)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "1.80",
+            "-",
+            "191",
+            "129,101 (100%)",
+            "(n.i.)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "3.42",
+            "331 300 sh",
+            "623",
+            "477/478 (100%), 461",
+            "forsythoside A [22]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.30",
+            "-",
+            "535",
+            "489,327,309,179,163 (100%)",
+            "n.i. phenolic acid derivative",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.50",
+            "-",
+            "325",
+            "265,163 (100%), 119",
+            "p-coumaric acid hexoside [23]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "5.83",
+            "-",
+            "607",
+            "461 (100%), 315",
+            "lipedoside A [22,24]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "6.10",
+            "-",
+            "299",
+            "153 (100%)/152,109",
+            "n.i. protocatechuic acid-glycoside",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "β-hydroxyverbascoside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "10",
+            "7.09",
+            "331",
+            "639",
+            "621 (100%), 529,459",
+            "diastereoisomer",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "294 sh",
+            "",
+            "",
+            "[25]",
+            "",
+            "",
+            ""
+          ],
+          [
+            "11",
+            "7.10",
+            "332 290 sh",
+            "785",
+            "623 (100%), 477,461,315",
+            "caerulescenoside [1]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "12",
+            "7.33",
+            "332 295 sh",
+            "785",
+            "623 (100%), 477,461,315",
+            "echinacoside [1]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "β-hydroxyverbascoside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "13",
+            "7.74",
+            "330",
+            "639",
+            "621 (100%), 529,459",
+            "diastereoisomer",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "289 sh",
+            "",
+            "",
+            "[25]",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "β-hydroxyverbascoside",
+            "",
+            "",
+            ""
+          ],
+          [
+            "14",
+            "7.91",
+            "327",
+            "639",
+            "621 (100%), 529,459",
+            "diastereoisomer",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "300 sh",
+            "",
+            "",
+            "[25]",
+            "",
+            "",
+            ""
+          ],
+          [
+            "15",
+            "8.01",
+            "332 296 sh",
+            "799",
+            "623 (100%), 605,477,305",
+            "castanoside [1]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "16",
+            "8.51",
+            "332 292 sh",
+            "623",
+            "461 (100%), 315",
+            "verbascoside [22,25]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "17",
+            "8.68",
+            "266 357",
+            "593",
+            "447,285 (100%)",
+            "luteolin-rutinoside [22]",
+            "+",
+            "+",
+            "+"
+          ]
+        ],
+        "metadata": {
+          "row_count": 24,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "composition of aqueous (Aq), acetone (Ac), and ethanol (Et) extracts of T. montanum obtained by UHPLC-DAD-MS/MS analysis.",
+      "coords": []
+    },
+    {
+      "id": "tab_3",
+      "label": "2",
+      "head": "Table 2 .",
+      "type": "table",
+      "desc": "Cont.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Peak No.",
+            "tR, Min",
+            "UV/Vis Data from UHPLC-DAD Signal Absorb. Max., nm",
+            "Molecular Ion [M-H]-m/z",
+            "MS/MS Fragment Ions",
+            "Assignment (Reference)",
+            "Sample Aq Ac",
+            "Et"
+          ],
+          [
+            "",
+            "8.70",
+            "262 354",
+            "477",
+            "-",
+            "luteolin-7-O-glucoside (standard)",
+            "-",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "8.96",
+            "-",
+            "463",
+            "300/301 (100%), 271,255,179,151",
+            "isoquercitrin (standard) (quercetin-3-O-glucoside)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "8.98",
+            "-",
+            "609",
+            "591,463,343, 300/301 (100%), 271",
+            "rutin (standard) (quercetin-3-O-rutinoside)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "9.03",
+            "257 351",
+            "593",
+            "447,327,285 (100%)",
+            "kaempferol-rutinoside [26]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "9.25",
+            "331 290 sh",
+            "623",
+            "461 (100%), 315",
+            "isoverbascoside [22,25]",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "9.91",
+            "251 340",
+            "607",
+            "299 (100%), 284",
+            "diosmin (* MB: FIO01056)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "11.46",
+            "-",
+            "285",
+            "267,243,217 (100%)",
+            "luteolin (standard)",
+            "-",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "12.14",
+            "273 348",
+            "329",
+            "314 (100%)/315/313,299/300,285",
+            "tricin (* MB: FIO00745)",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "13.39",
+            "-",
+            "329",
+            "314,293,229 (100%), 211,171",
+            "trihydroxy-octadecenoic acid [15]",
+            "-",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "hydroxy-octadecadienoic",
+            "",
+            ""
+          ],
+          [
+            "",
+            "15.40",
+            "-",
+            "295",
+            "277 (100%), 195,183,171",
+            "acid",
+            "-",
+            "+",
+            "+"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "[15]",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 13,
+          "column_count": 8,
+          "has_headers": false
+        }
+      },
+      "note": "*-https://massbank.eu/MassBank/Search, accessed on 16 January 2024; n.i.-not identified; sh-shoulder.",
+      "coords": []
+    },
+    {
+      "id": "tab_4",
+      "label": "3",
+      "head": "Table 3 .",
+      "type": "table",
+      "desc": "Antimicrobial activity of T. montanum extracts expressed as minimal inhibitory concentration (MIC) and minimal bactericidal concentration (MBC), expressed in mg/mL.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Antimicrobial Activity, mg/mL",
+            "Aqueous Extract MIC MBC",
+            "Ethanol Extract MIC MBC",
+            "Acetone Extract MIC MBC"
+          ],
+          [
+            "Gram-positive bacteria",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Staphylococcus aureus ATCC 25923",
+            "1.25",
+            "10",
+            "5",
+            "20",
+            "5",
+            "20"
+          ],
+          [
+            "Bacillus cereus ATCC 11778",
+            "5",
+            "20",
+            "2.5",
+            "20",
+            "2.5",
+            "20"
+          ],
+          [
+            "Listeria monocytogenes ATCC 15313",
+            "1.25",
+            "5",
+            "2.5",
+            "20",
+            "1.25",
+            ">20"
+          ],
+          [
+            "Bacillus subtilis ATCC 6633",
+            "5",
+            ">20",
+            "5",
+            "20",
+            "5",
+            "20"
+          ],
+          [
+            "Gram-negative bacteria",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Escherichia coli ATCC 25922",
+            "5",
+            "20",
+            "5",
+            "10",
+            "5",
+            "20"
+          ],
+          [
+            "Proteus vulgaris ATCC 8427",
+            "2.5",
+            "5",
+            "2.5",
+            "20",
+            "2.5",
+            ">20"
+          ],
+          [
+            "Pseudomonas aeruginosa ATCC 27853",
+            "2.5",
+            "20",
+            "2.5",
+            "5",
+            "2.5",
+            ">20"
+          ],
+          [
+            "Klebsiella pneumoniae ATCC 700603",
+            "1.25",
+            "20",
+            "1.25",
+            "10",
+            "1.25",
+            "20"
+          ],
+          [
+            "Fungus",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Candida albicans ATCC 2091",
+            "5",
+            "10",
+            "5",
+            "20",
+            "5",
+            "20"
+          ],
+          [
+            "Aspergillus niger",
+            "2.5",
+            "20",
+            "2.5",
+            "20",
+            "2.5",
+            "20"
+          ],
+          [
+            "Penicillium sp.",
+            "1.25",
+            "20",
+            "2.5",
+            "20",
+            "2.5",
+            "20"
+          ]
+        ],
+        "metadata": {
+          "row_count": 15,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_5",
+      "label": "4",
+      "head": "Table 4 .",
+      "type": "table",
+      "desc": "Antioxidative activity (DPPH), anti-inflammatory activity (AIA), and α-glucosidase inhibitory potential (α-GIP) of T. montanum extracts.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Samples",
+            "DPPH (IC 50 (µg/mL))",
+            "AIA (%)",
+            "α-GIP (%)"
+          ],
+          [
+            "Aqueous extract",
+            "35.70 a ± 0.02",
+            "13.12 c ± 2.12",
+            "10.97 b ± 1.04"
+          ],
+          [
+            "Acetone extract",
+            "28.13 c ± 0.01",
+            "44.82 b ± 3.23",
+            "31.52 a ± 2.37"
+          ],
+          [
+            "Ethanol extract",
+            "28.22 b ± 0.05",
+            "58.01 a ± 3.66",
+            "32.54 a ± 2.50"
+          ]
+        ],
+        "metadata": {
+          "row_count": 4,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Polyphenols in Representative Teucrium Species in the Flora of R. Macedonia: LC/DAD/ESI-MSn Profile and Content",
+      "authors": [
+        "I Mitreski",
+        "J Stanoeva",
+        "M Stefova",
+        "G Stefkov",
+        "S Kulevanova"
+      ],
+      "journal": "Nat. Prod. Commun",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "9",
+      "page_start": "175",
+      "page_end": "180",
+      "doi": "10.1177/1934578X1400900211"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "The multiple-response modeling of heat-assisted, microwave-assisted and subcritical water extraction on selected phenolicsfrom traditional plant species Teucrium montanum",
+      "authors": [
+        "A Mandura Jarić",
+        "D Šeremet",
+        "A Vojvodić Cebin",
+        "S Jokić",
+        "D Komes"
+      ],
+      "journal": "Prep. Biochem. Biotechnol",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "52",
+      "page_start": "809",
+      "page_end": "822",
+      "doi": "10.1080/10826068.2021.1998111"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Towards a better understanding of commonly used medicinal plants from Turkiye: Detailed phytochemical screening and biological activity studies of two Teucrium L. species with in vitro and in silico approach",
+      "authors": [
+        "E Ersoy",
+        "G Süvari",
+        "S Ercan",
+        "E Ero Glu Özkan",
+        "S Karahan",
+        "E Aygün Tuncay",
+        "Y Yeşil Cantürk",
+        "E Mataracı Kara",
+        "G Zengin",
+        "M"
+      ],
+      "journal": "J. Ethnopharmacol",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "312",
+      "doi": "10.1016/j.jep.2023.116482"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Antioxidant activities of different Teucrium montanum L. Extracts",
+      "authors": [
+        "J Čanadanović-Brunet",
+        "S Djilas",
+        "G Ćetković",
+        "V Tumbas",
+        "A Mandić",
+        "V Čanadanović"
+      ],
+      "journal": "Int. J. Food Sci. Technol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "41",
+      "page_start": "667",
+      "page_end": "673",
+      "doi": "10.1111/j.1365-2621.2006.01133.x"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "The impact of different extracts of six Lamiaceae species on deleterious effects of oxidative stress assessed in acellular, prokaryotic and eukaryotic models in vitro",
+      "authors": [
+        "M Oal De",
+        "M Kolarević",
+        "C Živković",
+        "S Vuković-Gačić",
+        "M Jovanović Marić",
+        "J Kračun Kolarević",
+        "Z Ðor Dević",
+        "Z Alimpić Aradski",
+        "D Marin",
+        "P Šavikin"
+      ],
+      "journal": "Saudi Pharm. J",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "28",
+      "page_start": "1592",
+      "page_end": "1604",
+      "doi": "10.1016/j.jsps.2020.10.006"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "In vitro antioxidant activity of some Teucrium species",
+      "authors": [
+        "K Panovska",
+        "S Kulevanova",
+        "M Stefova"
+      ],
+      "journal": "Acta Pharm",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "55",
+      "page_start": "207",
+      "page_end": "214"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Valorisation of Teucrium montanum as a Source of Valuable Natural Compounds: Bioactive Content, Antimicrobial and Biological Activity-A Review",
+      "authors": [
+        "D Šeremet",
+        "A Vojvodić Cebin",
+        "A Mandura",
+        "D Komes"
+      ],
+      "journal": "Pharmacogn. Rev. 2021",
+      "volume": "15",
+      "page_start": "191",
+      "page_end": "198",
+      "doi": "10.5530/phrev.2021.15.18"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Phytochemical Profile, Antioxidant Activity and Cholinesterase Inhibition Potential of Essential Oil and Extracts of Teucrium montanum from Bosnia and Herzegovina",
+      "authors": [
+        "M Bektasevic",
+        "M Juri",
+        "M Roje",
+        "O Politeo"
+      ],
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "10",
+      "pages": "421",
+      "doi": "10.3390/separations10080421"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Elemental characterisation of the medical herbs Salvia officinalis L. And Teucrium montanum L. grown in Croatia",
+      "authors": [
+        "I Juranović Cindrić",
+        "M Zeiner",
+        "E Glamuzina",
+        "G Stingeder"
+      ],
+      "journal": "Microchem. J",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "107",
+      "page_start": "185",
+      "page_end": "189",
+      "doi": "10.1016/j.microc.2012.06.013"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Comparative study of genotoxicity and antimutagenicity of methanolic extracts from Teucrium chamaedrys and Teucrium montanum in human lymphocytes using micronucleus assay",
+      "authors": [
+        "O Milošević-Djordjević",
+        "I Stošić",
+        "M Stanković",
+        "D Grujičić"
+      ],
+      "journal": "Cytotechnology",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "65",
+      "page_start": "863",
+      "page_end": "869",
+      "doi": "10.1007/s10616-012-9527-1"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "A morphological and chemotaxonomic study of Teucrium arduini L. in Croatia, and Bosnia and Herzegovina",
+      "authors": [
+        "D Kremer",
+        "E Stabentheiner",
+        "R Jurišić Grubešić",
+        "A Oberländer",
+        "S Vladimir-Knežević",
+        "I Kosalec",
+        "D Ballian"
+      ],
+      "journal": "Plant Biosyst",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "146",
+      "page_start": "402",
+      "page_end": "412"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Screening of 70 medicinal plant extracts for antioxidant capacity and total phenols",
+      "authors": [
+        "V Katalinic",
+        "M Milos",
+        "T Kulisic",
+        "M Jukic"
+      ],
+      "journal": "Food Chem",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "94",
+      "page_start": "550",
+      "page_end": "557",
+      "doi": "10.1016/j.foodchem.2004.12.004"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Total Phenolic Content, Flavonoid Concentrations and Antioxidant Activity, of The Whole Plant and Plant Parts Extracts from Teucrium montanum L",
+      "authors": [
+        "M Stankovic",
+        "N Niciforovic",
+        "M Topuzovic",
+        "S Solujic"
+      ],
+      "journal": "Var. Montanum, F. Supinum (L.) Reichenb. Biotechnol. Biotechnol. Equip",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "25",
+      "page_start": "2222",
+      "page_end": "2227",
+      "doi": "10.5504/BBEQ.2011.0020"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Secondary metabolites and metal content dynamics in Teucrium montanum L. and Teucrium chamaedrys L. from habitats with serpentine and calcareous substrate",
+      "authors": [
+        "N Zlatić",
+        "M Stanković",
+        "Z Simić"
+      ],
+      "journal": "Environ. Monit. Assess",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "189",
+      "doi": "10.1007/s10661-017-5831-8"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Subcritical water extraction of antioxidants from mountain germander (Teucrium montanum L.)",
+      "authors": [
+        "N Nastić",
+        "J Švarc-Gajić",
+        "C Delerue-Matos",
+        "S Morais",
+        "M Barroso",
+        "M Moreira"
+      ],
+      "journal": "J. Supercrit. Fluids",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "138",
+      "page_start": "200",
+      "page_end": "206",
+      "doi": "10.1016/j.supflu.2018.04.019"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Picking of Iva Grass on Ozren Mountain",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "publication_date": "2024-01-10",
+      "year": 2024,
+      "urls": [
+        "https://ich.unesco.org/en/RL/picking-of-iva-grass-on-ozren-mountain-01289",
+        "https://ich.unesco.org/en/RL/picking-of-iva-grass-on-ozren-mountain-01289"
+      ]
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Biological activity of extracts of traditional wild medicinal plants from the Balkan Peninsula",
+      "authors": [
+        "M Vujanović",
+        "G Zengin",
+        "S Ðurović",
+        "P Mašković",
+        "A Cvetanović",
+        "M Radojković"
+      ],
+      "journal": "S. Afr. J. Bot",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "120",
+      "page_start": "213",
+      "page_end": "218",
+      "doi": "10.1016/j.sajb.2018.06.012"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Antimicrobial and free radical scavenging activities of Teucrium montanum",
+      "authors": [
+        "S Djilas",
+        "S Markov",
+        "D Cvetković",
+        "J Čanadanović-Brunet",
+        "G Ćetković",
+        "V Tumbas"
+      ],
+      "journal": "Fitoterapia",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "77",
+      "page_start": "401",
+      "page_end": "403",
+      "doi": "10.1016/j.fitote.2006.05.019"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Antimicrobial activity, total phenolic content and flavonoid concentrations of Teucrium species",
+      "authors": [
+        "M Stanković",
+        "O Stefanović",
+        "L Čomić",
+        "M Topuzović",
+        "I Radojević",
+        "S Solujić"
+      ],
+      "journal": "Cent. Eur. J. Biol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "7",
+      "page_start": "664",
+      "page_end": "671",
+      "doi": "10.2478/s11535-012-0048-x"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Comparison of Techniques and Solvents on the Antimicrobial and Antioxidant Potential of Extracts from Acacia dealbata and Olea europaea",
+      "authors": [
+        "A Borges",
+        "H José",
+        "V Homem",
+        "M Simões"
+      ],
+      "journal": "Antibiotics",
+      "volume": "2020",
+      "doi": "10.3390/antibiotics9020048"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Highlighting mass spectrometric fragmentation differences and similarities between hydroxycinnamoyl-quinic acids and hydroxycinnamoyl-isocitric acids",
+      "authors": [
+        "K Masike",
+        "M Mhlongo",
+        "S Mudau",
+        "O Nobela",
+        "E Ncube",
+        "F Tugizimana",
+        "M George",
+        "N Madala"
+      ],
+      "journal": "Chem. Cent. J",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "11",
+      "doi": "10.1186/s13065-017-0262-8"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Determination of the Phenolic Profile and Antioxidant Properties of Salvia viridis L. Shoots: A Comparison of Aqueous and Hydroethanolic Extracts",
+      "authors": [
+        "I Grzegorczyk-Karolak",
+        "A Kiss"
+      ],
+      "journal": "Molecules",
+      "publication_date": "1468",
+      "volume": "23",
+      "doi": "10.3390/molecules23061468"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "LC-ESI-MS Profile, Antioxidant and Antimicrobial Activities of Citrus x limon L. Burm. f. Cultivar Variegated Pink Lemon",
+      "authors": [
+        "M El-Sayed",
+        "A Al-Gendy",
+        "D Hamdan",
+        "A El-Shazly",
+        "Phytoconstituents"
+      ],
+      "journal": "Int. J. Pharm. Sci. Res",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "9",
+      "page_start": "375",
+      "page_end": "391"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Polyphenolic Compounds Extracted and Purified from Buddleja Globosa Hope (Buddlejaceae) Leaves Using Natural Deep Eutectic Solvents and Centrifugal Partition Chromatography",
+      "authors": [
+        "J Torres-Vega",
+        "S Gómez-Alonso",
+        "J Pérez-Navarro",
+        "J Alarcón-Enos",
+        "E Pastene-Navarrete"
+      ],
+      "journal": "Molecules",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "26",
+      "doi": "10.3390/molecules26082192"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Their Derivatives Recoveredfrom Olive Mill Wastewater as Possible Food Antioxidants",
+      "authors": [
+        "A Cardinali",
+        "S Pati",
+        "F Minervini",
+        "I D'antuono",
+        "V Linsalata",
+        "V Lattanzio",
+        "Isoverbascoside Verbascoside"
+      ],
+      "journal": "J. Agric. Food Chem",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "60",
+      "page_start": "1822",
+      "page_end": "1829",
+      "doi": "10.1021/jf204001p"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Compounds identification in semen cuscutae by ultra-high-performance liquid chromatography (UPLCs) coupled to electrospray ionization mass spectrometry",
+      "authors": [
+        "Y Zhang",
+        "H Xiong",
+        "X Xu",
+        "X Xue",
+        "M Liu",
+        "S Xu",
+        "H Liu",
+        "Y Gao",
+        "H Zhang",
+        "X Li"
+      ],
+      "journal": "Molecules",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "23",
+      "pages": "1199",
+      "doi": "10.3390/molecules23051199"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Evaluation of rapamycin chemical stability in volatile-organic solvents by HPLC",
+      "authors": [
+        "M Ricciutelli",
+        "P Di Martino",
+        "L Barboni",
+        "S Martelli"
+      ],
+      "journal": "J. Pharm. Biomed. Anal",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "41",
+      "page_start": "1070",
+      "page_end": "1074",
+      "doi": "10.1016/j.jpba.2006.02.009"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Formulation and characterization of liposomal encapsulated systems of bioactive ingredients from traditional plant mountain germander (Teucrium montanum L.) for the incorporation into coffee drinks",
+      "authors": [
+        "D Šeremet",
+        "K Vugrinec",
+        "P Petrović",
+        "A Butorac",
+        "S Kuzmić",
+        "A Vojvodić Cebin",
+        "A Mandura",
+        "M Lovrić",
+        "R Pjanović",
+        "D Komes"
+      ],
+      "journal": "Food Chem",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "370",
+      "doi": "10.1016/j.foodchem.2021.131257"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Phenylethanoid Glycosides: Research Advances in Their Phytochemistry",
+      "authors": [
+        "Z Xue",
+        "B Yang"
+      ],
+      "journal": "Pharmacological Activity and Pharmacokinetics. Molecules",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "21",
+      "pages": "991",
+      "doi": "10.3390/molecules21080991"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "authors": [
+        "J Huang",
+        "D Zhao",
+        "C Cui",
+        "J Hao",
+        "Z Zhang",
+        "L Guo"
+      ],
+      "journal": "Research Progress and Trends of Phenylethanoid Glycoside Delivery Systems. Foods",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "11",
+      "pages": "769",
+      "doi": "10.3390/foods11050769"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Pharmacological Activities of Phenylpropanoids Glycosides",
+      "authors": [
+        "M Gálvez",
+        "C Martin-Cordero",
+        "M Ayuso"
+      ],
+      "editors": [
+        "Ed Rahman",
+        "A"
+      ],
+      "publisher": "Elsevier",
+      "publication_date": "2006",
+      "year": 2006,
+      "page_start": "675",
+      "page_end": "718"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Verbascoside-A Review of Its Antitumor Activities",
+      "authors": [
+        "H Khalaf",
+        "R Jasim",
+        "I Ibrahim"
+      ],
+      "journal": "Pharmacol. Pharm. 2021",
+      "volume": "12",
+      "page_start": "109",
+      "page_end": "126"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "authors": [
+        "N Vaou",
+        "E Stavropoulou",
+        "C Voidarou",
+        "Z Tsakris",
+        "G Rozos",
+        "C Tsigalou",
+        "E Bezirtzoglou"
+      ],
+      "journal": "Interactions between Medical Plant-Derived Bioactive Compounds: Focus on Antimicrobial Combination Effects. Antibiotics",
+      "publication_date": "1014",
+      "volume": "11",
+      "doi": "10.3390/antibiotics11081014"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Biocidal Activity of Bone Cements Containing Curcumin and Pegylated Quaternary Polyethylenimine",
+      "authors": [
+        "T Eren",
+        "G Baysal",
+        "F Do Gan"
+      ],
+      "journal": "J. Polym. Environ",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "28",
+      "page_start": "2469",
+      "page_end": "2480",
+      "doi": "10.1007/s10924-020-01787-8"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Antibacterial activity and chemical constitutions of Olea europaea L. leaf extracts",
+      "authors": [
+        "M Korukluoglu",
+        "Y Sahan",
+        "A Yigit",
+        "E Ozer",
+        "S Gücer"
+      ],
+      "journal": "J. Food Process. Preserv",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "34",
+      "page_start": "383",
+      "page_end": "396",
+      "doi": "10.1111/j.1745-4549.2008.00318.x"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "In vitro antioxidant, antihyperglycemic, anti-inflammatory, and antimicrobial activity of Satureja kitaibelii Wierzb. ex Heuff. subcritical water extract",
+      "authors": [
+        "M Aćimović",
+        "V Šeregelj",
+        "O Šovljanski",
+        "V Tumbas Šaponjac",
+        "J Švarc Gajić",
+        "Т Brezo-Borjan",
+        "L Pezo"
+      ],
+      "journal": "Ind. Crops Prod",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "169",
+      "doi": "10.1016/j.indcrop.2021.113672"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "In vitro anti-inflammatory activity of Ficus racemosa L. bark using albumin denaturation method",
+      "authors": [
+        "S Dharmadeva",
+        "L Sandaruwan Galgamuwa",
+        "C Prasadinie",
+        "N Kumarasinghe"
+      ],
+      "journal": "Int. J. Ayurveda Res",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "39",
+      "page_start": "239",
+      "page_end": "242",
+      "doi": "10.4103/ayu.AYU_27_18"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Evaluation of Phytochemical Screening and Anti Inflammatory Activity of Leaves and Stem of Mikania scandens (L.) Wild",
+      "authors": [
+        "S Banerjee",
+        "A Chanda",
+        "A Adhikari",
+        "A Das",
+        "S Biswas"
+      ],
+      "journal": "Ann. Med. Health Sci. Res",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "4",
+      "page_start": "532",
+      "page_end": "536",
+      "doi": "10.4103/2141-9248.139302"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "In vitro antidiabetic effects of selected fruits and vegetables against glycosidase and aldose reductase",
+      "authors": [
+        "T Wu",
+        "J Luo",
+        "B Xu"
+      ],
+      "journal": "Food Sci. Nutr",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "3",
+      "page_start": "495",
+      "page_end": "505",
+      "doi": "10.1002/fsn3.243"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Phenolic bioactives and associated antioxidant and anti-hyperglycemic functions of select species of Apiaceae family targeting for type 2 diabetes relevant nutraceuticals",
+      "authors": [
+        "F Saleem",
+        "D Sarkar",
+        "C Ankolekar",
+        "K Shetty"
+      ],
+      "journal": "Ind. Crops Prod",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "107",
+      "page_start": "518",
+      "page_end": "525"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Glucosidase inhibition by flavonoids: An in vitro and in silico structure-activity relationship study",
+      "authors": [
+        "C Proença",
+        "M Freitas",
+        "D Ribеiro",
+        "F Oliveira",
+        "L Sousa",
+        "M Tomé",
+        "J Ramos",
+        "M Silva",
+        "A Fernandes",
+        "E Fernandes"
+      ],
+      "journal": "J. Enzym. Inhib. Med. Chem",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "32",
+      "page_start": "1216",
+      "page_end": "1228",
+      "doi": "10.1080/14756366.2017.1368503"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Okoth Achila, O. In Vitro Inhibition of α-Amylase and α-Glucosidase by Extracts from Psiadia punctulata and Meriandra bengalensis",
+      "authors": [
+        "Y Kidane",
+        "T Bokrezion",
+        "J Mebrahtu",
+        "M Mehari",
+        "Y Berhane Gebreab",
+        "N Fessehaye"
+      ],
+      "journal": "Evid. Based Complement. Alternat. Med",
+      "publication_date": "2018",
+      "year": 2018,
+      "doi": "10.1155/2018/2164345"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Extracts of selected Lamiaceae species as promising antidiabetics: Chemical profiling, in vitro and in silico approach combined with dynamical modeling",
+      "authors": [
+        "M Pavlović",
+        "T Lunič",
+        "S Graovac",
+        "M Mandić",
+        "J Repac",
+        "U Gašić",
+        "B Nedeljković",
+        "B Božić"
+      ],
+      "journal": "Ind. Crops",
+      "doi": "10.1016/j.indcrop.2022.115200",
+      "notes": "Prod. 2022, 186, 115200. [CrossRef"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "Bioactive components and antioxidant, antiproliferative, and antihyperglycemic activities of wild cornelian cherry (Cornus mas L.)",
+      "authors": [
+        "B Odžaković",
+        "P Sailović",
+        "D Bodroža",
+        "V Kojić",
+        "D Jakimov",
+        "Z Kukrić"
+      ],
+      "journal": "Maced. J. Chem. Chem. Eng",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "40",
+      "page_start": "221",
+      "page_end": "230",
+      "doi": "10.20450/mjcce.2021.2417"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Contribution of phenolic compounds, ascorbic acid and vitamin E to antioxidant activity of currant (Ribes L.) and gooseberry (Ribes uva-crispa L.) fruits. Food Chem",
+      "authors": [
+        "J Orsavová",
+        "I Hlaváčová",
+        "J Mlček",
+        "L Snopek",
+        "L Mišurcová"
+      ],
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "284",
+      "page_start": "323",
+      "page_end": "333",
+      "doi": "10.1016/j.foodchem.2019.01.072"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "UHPLC-DAD-ESI-MS/MS characterization of St. John's wort infusions from Serbia origin",
+      "authors": "J Zvezdanović",
+      "journal": "Chem. Pap",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "76",
+      "page_start": "1329",
+      "page_end": "1347",
+      "doi": "10.1007/s11696-021-01940-0"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Methods for in vitro evaluating antimicrobial activity: A review",
+      "authors": [
+        "M Balouiri",
+        "M Sadiki",
+        "S Ibnsouda"
+      ],
+      "journal": "J. Pharm. Anal",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "6",
+      "page_start": "71",
+      "page_end": "79",
+      "doi": "10.1016/j.jpha.2015.11.005"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Evaluation of antinociceptive, in vivo & in vitro anti-inflammatory activity of ethanolic extract of Curcuma zedoaria rhizome",
+      "authors": [
+        "A Ullah",
+        "S Zaman",
+        "F Juhara",
+        "L Akter",
+        "S Tareq",
+        "E Masum",
+        "R Bhattacharjee"
+      ],
+      "journal": "BMC Complement. Med. Ther",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "14",
+      "page_start": "346",
+      "page_end": "358",
+      "doi": "10.1186/1472-6882-14-346"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "Anthocyanin profiles and biological properties of caneberry (Rubus spp.) press residues",
+      "authors": [
+        "V Tumbas Šaponjac",
+        "A Girones-Vilaplana",
+        "S Djilas",
+        "P Mena",
+        "G Ćetković",
+        "D Moreno",
+        ".; Čanadanović",
+        "J Brunet",
+        "J Vulić",
+        "S Stajčić",
+        "M Krunić"
+      ],
+      "journal": "J. Sci. Food Agric",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "94",
+      "page_start": "2393",
+      "page_end": "2400",
+      "doi": "10.1002/jsfa.6564"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods",
+      "publisher": "Disclaimer/Publisher's Note",
+      "notes": "instructions or products referred to in the content"
+    }
+  ]
+}

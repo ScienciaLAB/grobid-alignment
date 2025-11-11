@@ -1,0 +1,1800 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Oral contraceptives, reproductive history and risk of colorectal cancer in the European Prospective Investigation into Cancer and Nutrition",
+    "authors": [
+      "K Tsilidis",
+      "N Allen",
+      "T Key",
+      "K Bakken",
+      "E Lund",
+      "F Berrino",
+      "A Fournier",
+      "A Olsen",
+      "A Tjønneland",
+      "K Overvad",
+      "M-C Boutron-Ruault",
+      "F Clavel-Chapelon",
+      "G Byrnes",
+      "V Chajes",
+      "S Rinaldi",
+      "J Chang-Claude",
+      "R Kaaks",
+      "M Bergmann",
+      "H Boeing",
+      "Y Koumantaki",
+      "G Stasinopoulou",
+      "A Trichopoulou",
+      "D Palli",
+      "G Tagliabue",
+      "S Panico",
+      "R Tumino",
+      "P Vineis",
+      "H Bueno-De-Mesquita",
+      "Fjb Van Duijnhoven",
+      "C Van Gils",
+      "Phm Peeters",
+      "L Rodríguez",
+      "C González",
+      "M-J Sánchez",
+      "M-D Chirlaque",
+      "A Barricarte",
+      "M Dorronsoro",
+      "S Borgquist",
+      "J Manjer",
+      "B Van Guelpen",
+      "G Hallmans",
+      "S Rodwell",
+      "K-T Khaw",
+      "T Norat",
+      "D Romaguera",
+      "E Riboli"
+    ],
+    "doi": "10.1038/sj.bjc.6605965",
+    "hash": "E2FC507AFD781A1F66FB5A045D3CFD22",
+    "publication_date": "2010-11-02",
+    "publication_year": 2010,
+    "publisher": "Springer Science and Business Media LLC",
+    "journal": "British Journal of Cancer",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "BACKGROUND: Oral contraceptive use and reproductive factors may initiate long-term changes to the hormonal milieu and thereby, possibly influence colorectal cancer risk. METHODS: We examined the association of hormonal and reproductive factors with risk of colorectal cancer among 337 802 women in the European Prospective Investigation into Cancer and Nutrition, of whom 1878 developed colorectal cancer. RESULTS: After stratification for center and age, and adjustment for body mass index, smoking, diabetes mellitus, physical activity and alcohol consumption, ever use of oral contraceptives was marginally inversely associated with colorectal cancer risk (hazard ratio (HR), 0.92; 95% confidence interval (CI), 0.83 -1.02), although this association was stronger among post-menopausal women (HR, 0.84; 95% CI: 0.74 -0.95). Duration of oral contraceptive use and reproductive factors, including age at menarche, age at menopause, type of menopause, ever having an abortion, parity, age at first full-term pregnancy and breastfeeding, were not associated with colorectal cancer risk. CONCLUSION: Our findings provide limited support for a potential inverse association between oral contraceptives and colorectal cancer risk.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_4755eca7",
+      "text": "Men tend to have a slightly higher incidence of colorectal cancer than women of similar age (American Cancer Society, 2007). Oestrogen has been implicated for this decreased risk in women through mechanisms that involve reduction of secondary bile acid production (McMichael and Potter, 1980;Bayerdorffer et al, 1995), reduction of circulating insulin-like growth factor-I (Campagnoli et al, 1993;Renehan et al, 2004), and protection of the oestrogen receptor gene from methylation (Issa et al, 1994).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(American Cancer Society, 2007)",
+          "offset_start": 92,
+          "offset_end": 123
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(McMichael and Potter, 1980;",
+          "offset_start": 264,
+          "offset_end": 292
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "Bayerdorffer et al, 1995)",
+          "offset_start": 292,
+          "offset_end": 317
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(Campagnoli et al, 1993;",
+          "offset_start": 373,
+          "offset_end": 397
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "Renehan et al, 2004)",
+          "offset_start": 397,
+          "offset_end": 417
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "(Issa et al, 1994)",
+          "offset_start": 482,
+          "offset_end": 500
+        }
+      ]
+    },
+    {
+      "id": "p_54cfafe1",
+      "text": "The epidemiologic evidence for a causal link between oral contraceptives and colorectal cancer risk is equivocal. Some studies have suggested inverse associations (Potter and McMichael, 1983;Martinez et al, 1997;Fernandez et al, 1998;Nichols et al, 2005;Campbell et al, 2007;Hannaford et al, 2007;Lin et al, 2007;Kabat et al, 2008), whereas others have found no association (Weiss et al, 1981;Bostick et al, 1994;Jacobs et al, 1994;Platz et al, 1997;Troisi et al, 1997;Levi et al, 2003;Purdue et al, 2005;Dorjgochoo et al, 2009;Rosenblatt et al, 2009). A recent metaanalysis, summarising the results from 7 cohort and 11 casecontrol studies, reported a statistically significant 19% reduced risk among ever users of oral contraceptives compared with never users, although there was no clear association with increasing duration of use (Bosetti et al, 2009). No consistent association has been observed for menstrual and reproductive variables and risk of colorectal cancer (Weiss et al, 1981;Potter and McMichael, 1983;Peters et al, 1990;Wu-Williams et al, 1991;Gerhardsson de Verdier and London, 1992;Bostick et al, 1994;Jacobs et al, 1994;Kampman et al, 1997;Martinez et al, 1997;Platz et al, 1997;Talamini et al, 1998;Nichols et al, 2005;Purdue et al, 2005;Lin et al, 2007;Sakauchi, 2007;Akhter et al, 2008;Kabat et al, 2008;Rosenblatt et al, 2009), although the majority of the studies are case -control or small cohort studies with low power to study dose -response associations.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "(Potter and McMichael, 1983;",
+          "offset_start": 163,
+          "offset_end": 191
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "Martinez et al, 1997;",
+          "offset_start": 191,
+          "offset_end": 212
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "Fernandez et al, 1998;",
+          "offset_start": 212,
+          "offset_end": 234
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "Nichols et al, 2005;",
+          "offset_start": 234,
+          "offset_end": 254
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "Campbell et al, 2007;",
+          "offset_start": 254,
+          "offset_end": 275
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "Hannaford et al, 2007;",
+          "offset_start": 275,
+          "offset_end": 297
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Lin et al, 2007;",
+          "offset_start": 297,
+          "offset_end": 313
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "Kabat et al, 2008)",
+          "offset_start": 313,
+          "offset_end": 331
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(Weiss et al, 1981;",
+          "offset_start": 374,
+          "offset_end": 393
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "Bostick et al, 1994;",
+          "offset_start": 393,
+          "offset_end": 413
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "Jacobs et al, 1994;",
+          "offset_start": 413,
+          "offset_end": 432
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "Platz et al, 1997;",
+          "offset_start": 432,
+          "offset_end": 450
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "Troisi et al, 1997;",
+          "offset_start": 450,
+          "offset_end": 469
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "Levi et al, 2003;",
+          "offset_start": 469,
+          "offset_end": 486
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "Purdue et al, 2005;",
+          "offset_start": 486,
+          "offset_end": 505
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "Dorjgochoo et al, 2009;",
+          "offset_start": 505,
+          "offset_end": 528
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "Rosenblatt et al, 2009)",
+          "offset_start": 528,
+          "offset_end": 551
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(Bosetti et al, 2009)",
+          "offset_start": 835,
+          "offset_end": 856
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(Weiss et al, 1981;",
+          "offset_start": 973,
+          "offset_end": 992
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "Potter and McMichael, 1983;",
+          "offset_start": 992,
+          "offset_end": 1019
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "Peters et al, 1990;",
+          "offset_start": 1019,
+          "offset_end": 1038
+        },
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "Wu-Williams et al, 1991;",
+          "offset_start": 1038,
+          "offset_end": 1062
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "Gerhardsson de Verdier and London, 1992;",
+          "offset_start": 1062,
+          "offset_end": 1102
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "Bostick et al, 1994;",
+          "offset_start": 1102,
+          "offset_end": 1122
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "Jacobs et al, 1994;",
+          "offset_start": 1122,
+          "offset_end": 1141
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "Kampman et al, 1997;",
+          "offset_start": 1141,
+          "offset_end": 1161
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "Martinez et al, 1997;",
+          "offset_start": 1161,
+          "offset_end": 1182
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "Platz et al, 1997;",
+          "offset_start": 1182,
+          "offset_end": 1200
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "Talamini et al, 1998;",
+          "offset_start": 1200,
+          "offset_end": 1221
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "Nichols et al, 2005;",
+          "offset_start": 1221,
+          "offset_end": 1241
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "Purdue et al, 2005;",
+          "offset_start": 1241,
+          "offset_end": 1260
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Lin et al, 2007;",
+          "offset_start": 1260,
+          "offset_end": 1276
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "Sakauchi, 2007;",
+          "offset_start": 1276,
+          "offset_end": 1291
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "Akhter et al, 2008;",
+          "offset_start": 1291,
+          "offset_end": 1310
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "Kabat et al, 2008;",
+          "offset_start": 1310,
+          "offset_end": 1328
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "Rosenblatt et al, 2009)",
+          "offset_start": 1328,
+          "offset_end": 1351
+        }
+      ]
+    },
+    {
+      "id": "p_ee5dfa3a",
+      "text": "We examined the associations of oral contraceptive use and reproductive variables with colorectal cancer risk in the large European Prospective Investigation into Cancer and Nutrition (EPIC) cohort.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_61e7f660",
+      "text": "Study participants included 1878 female colorectal cancer cases (1295 colon and 583 rectal cancers) and 335 924 female non-cases recruited into EPIC, a prospective cohort that was established in the 1990s in 10 European countries with more than half a million participants, mostly aged 35 -70 years. Incident cancer cases were identified through linkage to population cancer registries in Denmark, Italy, The Netherlands, Norway, Spain, Sweden and the UK, or with a combination of methods including linkage to health insurance records, cancer and pathology registries, and active follow-up of study participants or their next of kin in France, Germany and Greece. The colorectal cancer diagnosis was confirmed by histology for 80.2% of the cases, by clinical examination for 11.6% and the remaining 8.2% by self-report, autopsy or death certificate. Women were excluded if they had prevalent cancer at recruitment, if they did not return the baseline lifestyle questionnaire, if they never menstruated or if they had missing information on all exposure variables. Details on the cohort population, the data collection procedures and the outcome and covariate assessment methods have been described in detail elsewhere (Riboli et al, 2002;Tsilidis et al, 2010).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "(Riboli et al, 2002;",
+          "offset_start": 1218,
+          "offset_end": 1238
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "Tsilidis et al, 2010)",
+          "offset_start": 1238,
+          "offset_end": 1259
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_878738a9",
+      "text": "Women were asked at the baseline questionnaire whether they had ever used oral contraceptives, their duration of use, and age they started use. Information on age at menarche and menopause, numbers of full-term pregnancies (live and still births) and induced or spontaneous abortions, age at the first full-term pregnancy, and the reason for menopause (natural vs surgical) was also collected. Information on breastfeeding was collected for the first three full-term pregnancies and the last one. Menopausal status was defined according to information on menstruation status and ovariectomy, details of which are provided elsewhere (Dossus et al., 2010).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(Dossus et al., 2010)",
+          "offset_start": 632,
+          "offset_end": 653
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_5ec1f934",
+      "text": "Hazard ratios (HR) and their 95% confidence intervals (95% CI) for colorectal cancer were estimated using Cox proportional hazards models stratified by EPIC-participating center and age at recruitment (p50, 51 -53, 54 -56, 57 -59, 60 -62, 63 -65, 465 years) and adjusted for smoking status (never, former and current), self-reported diabetes mellitus (no or yes), body mass index (BMI; o25, X25 -o30, X30 kg m À2 ), physical activity (inactive, moderately inactive, moderately active, active, and alcohol intake (quartiles: o0.58, X0.58 -o3.61, X3.61 -o11.08, X11.08 g per day). Missing values for smoking status (2.2%), diabetes (4.2%), physical activity (13.4%) and alcohol (0.8%) were included as a separate category in the models. An analysis that excluded women with missing values for these covariates provided very similar results, and these are not presented here. Further adjustment for menopausal hormone therapy, waist and hip circumference, waist to hip ratio, dietary variables (intakes of energy, saturated fat, fibre, folate, calcium and red meat) or mutual adjustment for oral contraceptive use and reproductive factors in relevant models gave virtually identical results. Analyses were also performed according to EPIC country, cancer subsite (colon vs rectum) and potentially modifying factors (age at recruitment (at the median, o51 vs X51 years), BMI (o25 vs X25 kg m À2 ), menopausal hormone therapy (ever vs never) and menopausal status (post-vs pre-/peri-menopausal)).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "(p50, 51 -53, 54 -56, 57 -59, 60 -62, 63 -65, 465 years)",
+          "offset_start": 201,
+          "offset_end": 257
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_5565704a",
+      "text": "The mean ages at recruitment and diagnosis for the colorectal cancer cases were 57 and 63 years, respectively, and the mean length of follow-up in the whole cohort was 9 years. Compared Among consumers only; 8.8% of the cases and 9.2% of the non-cases were non-consumers of alcohol. b Among ever oral contraceptive users only. c Among post-menopausal women only. d Among women with a full-term pregnancy only.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_0a485ad4",
+      "text": "Oral contraceptives, reproductive history and colorectal cancer risk The number of cases and non-cases do not add up to the total number of 1878 cases and 335 924 non-cases because of missing values. b From a Cox proportional hazards model stratified by the European Prospective Investigation into Cancer and Nutrition participating center and age at recruitment, and adjusted for smoking status (never, former, current), diabetes mellitus (never, ever), body mass index (o25, X25 -o30, X30 kg m À2 ), physical activity (inactive, moderately inactive, moderately active, active), and alcohol use (o0.58, X0.58 -o3.61, X3.61 -o11.08, X11.08 g per day). c Among ever oral contraceptive users only. d Among post-menopausal women only. e Among women with a full-term pregnancy.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_17be4279",
+      "text": "Oral contraceptives, reproductive history and colorectal cancer risk with women without colorectal cancer, cases were on average older, had slightly higher BMI, drank more alcohol, exercised less and were less likely to have ever taken oral contraceptives (Table 1). Overall, there were no statistically significant associations between oral contraceptives, reproductive factors and colorectal cancer risk (Table 2). Ever use of oral contraceptives was marginally inversely associated with risk (HR, 0.92; 95% CI: 0.83 -1.02), but neither duration of use (P-trend, 0.41) nor age at start of use (P-trend, 0.32) were associated with risk. However, the association of oral contraceptive use on risk varied by menopausal status (P-interaction, o0.01); ever use of oral contraceptives was associated with a significantly reduced risk in post-menopausal women (HR, 0.84; 95% CI: 0.74 -0.95), but no significant association was observed among pre-or peri-menopausal women (HR, 1.19; 95% CI: 0.96 -1.48). There was no evidence of an interaction for duration or age at start of oral contraceptive use by menopausal status (data not shown).",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_234c7202",
+      "text": "Reproductive factors, including age at menarche, age at menopause, type of menopause, ever having an abortion, parity, age at first full-term pregnancy and breastfeeding, were not associated with colorectal cancer risk (Table 2). The associations between oral contraceptive use, reproductive factors and colorectal cancer risk did not differ according to country, colorectal cancer subsite and baseline characteristics (age, BMI, menopausal hormone therapy and menopausal status).",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_9bbcf1ee",
+      "text": "In this large prospective study, ever use of oral contraceptives was associated with a small reduction in colorectal cancer risk, which was stronger among post-menopausal women compared with pre-/peri-menopausal women. Although our finding of an inverse association with use of oral contraceptives is consistent with the prior literature (Bosetti et al, 2009), most studies have not reported a reduction in colorectal cancer risk with increasing duration of oral contraceptive use (Bosetti et al, 2009). This may, in part, be because of relatively small study sizes to detect a significant association, although the present study, with over 1800 cases, also found no association with duration of oral contraceptive use. Our stronger inverse finding for oral contraceptive use and colorectal cancer risk in post-menopausal women did not change after adjustment for menopausal hormone therapy and reproductive variables, and is not explained by a longer duration of oral contraceptive use among older women as there was no association between duration of use and risk overall or in subgroups by menopausal status. In addition, post-menopausal women had only a slightly longer mean duration of oral contraceptive use compared with pre-/peri-menopausal women (9.1 vs 8.5 years), despite being older at recruitment (58 vs 44 years). However, post-menopausal women were more likely to have started using oral contraceptives during the 1960 s when high-dose formulations were much more common (McMichael and Potter, 1980), which may partly explain the apparent higher risk in these women. Earlier studies have not reported significant interactions between oral contraceptive use and colorectal cancer risk by age or menopausal status (Kampman et al, 1997;Lin et al, 2007); however, one case -control study observed a non-significant reduced risk of colon cancer for ever use of oral contraceptives among women older than 62 years at recruitment, and no association among younger women (Kampman et al, 1997). Future studies with detailed information on the dose and hormonal constituent of the oral contraceptives are needed to clarify this association. No significant associations were found for reproductive factors, which is consistent with most of the literature (Gerhardsson de Verdier and London, 1992;Kampman et al, 1997;Troisi et al, 1997;Nichols et al, 2005;Lin et al, 2007;Sakauchi, 2007;Akhter et al, 2008;Kabat et al, 2008).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(Bosetti et al, 2009)",
+          "offset_start": 338,
+          "offset_end": 359
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(Bosetti et al, 2009)",
+          "offset_start": 481,
+          "offset_end": 502
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(McMichael and Potter, 1980)",
+          "offset_start": 1486,
+          "offset_end": 1514
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Kampman et al, 1997;",
+          "offset_start": 1727,
+          "offset_end": 1748
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Lin et al, 2007)",
+          "offset_start": 1748,
+          "offset_end": 1764
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(Kampman et al, 1997)",
+          "offset_start": 1978,
+          "offset_end": 1999
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "Verdier and London, 1992;",
+          "offset_start": 2275,
+          "offset_end": 2300
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "Kampman et al, 1997;",
+          "offset_start": 2300,
+          "offset_end": 2320
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "Troisi et al, 1997;",
+          "offset_start": 2320,
+          "offset_end": 2339
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "Nichols et al, 2005;",
+          "offset_start": 2339,
+          "offset_end": 2359
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "Lin et al, 2007;",
+          "offset_start": 2359,
+          "offset_end": 2375
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "Sakauchi, 2007;",
+          "offset_start": 2375,
+          "offset_end": 2390
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "Akhter et al, 2008;",
+          "offset_start": 2390,
+          "offset_end": 2409
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "Kabat et al, 2008)",
+          "offset_start": 2409,
+          "offset_end": 2427
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_fbbf0987",
+      "text": "The major strength of this study is its size and power to study dose-response associations, and its detailed and standardised assessment of reproductive factors across Europe. In conclusion, oral contraceptive use was associated with a reduced risk of colorectal cancer among post-menopausal women. Duration of oral contraceptive use and reproductive factors were not associated with risk. Our findings provide limited support for a potential inverse association between oral contraceptives and colorectal cancer risk.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_d09a9cf7",
+      "text": "The coordination of EPIC is financially supported by the European Commission (DG-SANCO) and the International Agency for Research on Cancer. The national cohorts are supported by Danish Cancer Society (Denmark); Ligue contre le Cancer, Socie ´te 3M, Mutuelle Ge ´ne ´rale de l'Education Nationale, Institut National de la Sante ´et de la Recherche Medicale (France); Deutsche Krebshilfe, Deutsches Krebsforschungszentrum and Federal Ministry of Education and Research (Germany); Ministry of Health and Social Solidarity, Stavros Niarchos Foundation and Hellenic Health Foundation (Greece); Italian Association for Research on Cancer (AIRC) and National Research Council (Italy); Dutch Ministry of Public Health, Welfare and Sports (VWS), Netherlands Cancer Registry (NKR), LK Research Funds, Dutch Prevention Funds, Dutch ZON (Zorg Onderzoek Nederland), World Cancer Research Fund (WCRF); Statistics Netherlands(The Netherlands); Norwegian Cancer Society (Norway); Health Research Fund (FIS), Regional Governments of Andalucı ´a, Asturias, Basque Country, Murcia and Navarra, ISCIII RETIC (RD06/0020) (Spain); Swedish Cancer Society, Swedish Scientific Council and Regional Government of Ska ˚ne and Va ¨sterbotten (Sweden); Cancer Research UK, Medical Research Council, Stroke Association, British Heart Foundation, Department of Health, Food Standards Agency, and Wellcome Trust (United Kingdom).",
+      "coords": [],
+      "refs": [],
+      "head_section": "ACKNOWLEDGEMENTS"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "Table 1",
+      "type": "table",
+      "desc": "Participant characteristics at recruitment among women in the European Prospective Investigation into Cancer and Nutrition cohort",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Colorectal cancer",
+            "Non-cases"
+          ],
+          [
+            "Characteristic",
+            "cases (n ¼ 1878)",
+            "(n ¼ 335 924)"
+          ],
+          [
+            "Mean (s.d.) age at recruitment (years)",
+            "57.4 (8.0)",
+            "50.5 (9.7)"
+          ],
+          [
+            "Mean (s.d.) body mass index (kg m À2 )",
+            "25.5 (4.5)",
+            "25.0 (4.5)"
+          ],
+          [
+            "Mean (s.d.) alcohol intake",
+            "10 (13.7)",
+            "9.0 (12.2)"
+          ],
+          [
+            "(g per day) a",
+            "",
+            ""
+          ],
+          [
+            "Moderately active/active (%)",
+            "31.7",
+            "34.2"
+          ],
+          [
+            "Current smokers (%)",
+            "18.5",
+            "19.6"
+          ],
+          [
+            "Self-reported diabetes mellitus (%)",
+            "3.0",
+            "2.3"
+          ],
+          [
+            "Menopausal status (%)",
+            "",
+            ""
+          ],
+          [
+            "Pre-menopausal",
+            "11.2",
+            "34.2"
+          ],
+          [
+            "Peri-menopausal/unknown",
+            "14.7",
+            "18.8"
+          ],
+          [
+            "Post-menopausal (natural/surgical)",
+            "74.1",
+            "47.0"
+          ],
+          [
+            "Ever oral contraceptive use (%)",
+            "43.8",
+            "58.4"
+          ],
+          [
+            "Mean (s.d.) duration of oral",
+            "9.2 (9.8)",
+            "8.7 (9.3)"
+          ],
+          [
+            "contraceptive use (years) b",
+            "",
+            ""
+          ],
+          [
+            "Mean (s.d.) age at menarche (years)",
+            "13.2 (1.6)",
+            "13.1 (1.5)"
+          ],
+          [
+            "Mean (s.d.) age at menopause (years) c",
+            "49.1 (4.9)",
+            "48.6 (5.1)"
+          ],
+          [
+            "Ever had a full-term pregnancy (%)",
+            "83.5",
+            "79.6"
+          ],
+          [
+            "Mean (s.d.) number of full-term",
+            "2.4 (1.1)",
+            "2.3 (1.0)"
+          ],
+          [
+            "pregnancies d",
+            "",
+            ""
+          ],
+          [
+            "Mean (s.d.) age at first full-term",
+            "25.0 (4.4)",
+            "24.8 (4.4)"
+          ],
+          [
+            "pregnancy, years d",
+            "",
+            ""
+          ],
+          [
+            "Ever breastfed (%) d",
+            "81.2",
+            "81.8"
+          ],
+          [
+            "a",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 25,
+          "column_count": 3,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "2",
+      "head": "Table 2",
+      "type": "table",
+      "desc": "Hazard ratio (HR) and 95% confidence interval (CI) for oral contraceptive use, reproductive variables and colorectal cancer among women in the European Prospective Investigation into Cancer and Nutrition cohort",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Variable",
+            "Number of cases/non-cases a",
+            "Age and center-stratified, HR (95% CI)",
+            "Multivariable adjusted, HR (95% CI) b"
+          ],
+          [
+            "Oral contraceptive use",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "1040/138 359",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "822/196 040",
+            "0.93 (0.84 -1.03)",
+            "0.92 (0.83 -1.02)"
+          ],
+          [
+            "Oral contraceptive use (among post-menopausal women)",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "908/89 064",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "469/67 757",
+            "0.85 (0.75 -0.96)",
+            "0.84 (0.74 -0.95)"
+          ],
+          [
+            "Oral contraceptive use (among pre-/peri-menopausal women)",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "132/49 295",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "353/128 283",
+            "1.22 (0.99 -1.51)",
+            "1.19 (0.96 -1.48)"
+          ],
+          [
+            "P-interaction",
+            "",
+            "o0.01",
+            "o0.01"
+          ],
+          [
+            "Duration of oral contraceptive use (years) c",
+            "",
+            ""
+          ],
+          [
+            "p1",
+            "161/36 175",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "2 -4",
+            "167/42 208",
+            "0.99 (0.80 -1.24)",
+            "0.99 (0.80 -1.23)"
+          ],
+          [
+            "5 -9",
+            "150/42 409",
+            "0.94 (0.75 -1.18)",
+            "0.93 (0.74 -1.17)"
+          ],
+          [
+            "X10",
+            "264/58 041",
+            "1.10 (0.90 -1.36)",
+            "1.09 (0.89 -1.35)"
+          ],
+          [
+            "P-trend",
+            "",
+            "0.37",
+            "0.41"
+          ],
+          [
+            "Age at menarche",
+            "",
+            "",
+            ""
+          ],
+          [
+            "o12",
+            "258/49 935",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "12",
+            "358/70 982",
+            "0.95 (0.81 -1.11)",
+            "0.95 (0.81 -1.12)"
+          ],
+          [
+            "13",
+            "457/85 998",
+            "0.96 (0.83 -1.12)",
+            "0.97 (0.84 -1.14)"
+          ],
+          [
+            "14",
+            "424/71 912",
+            "0.95 (0.82 -1.12)",
+            "0.97 (0.83 -1.14)"
+          ],
+          [
+            "X15",
+            "352/52 954",
+            "0.95 (0.80 -1.12)",
+            "0.96 (0.82 -1.14)"
+          ],
+          [
+            "P-trend",
+            "",
+            "0.64",
+            "0.80"
+          ],
+          [
+            "Age at menopause d",
+            "",
+            "",
+            ""
+          ],
+          [
+            "p50",
+            "654/77 482",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "51 -52",
+            "200/20 489",
+            "1.06 (0.90 -1.25)",
+            "1.07 (0.91 -1.25)"
+          ],
+          [
+            "53 -55",
+            "196/18 391",
+            "1.06 (0.90 -1.25)",
+            "1.07 (0.91 -1.26)"
+          ],
+          [
+            "455",
+            "59/5084",
+            "0.99 (0.76 -1.30)",
+            "1.00 (0.76 -1.31)"
+          ],
+          [
+            "P-trend",
+            "",
+            "0.58",
+            "0.54"
+          ],
+          [
+            "Type of menopause d",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Natural",
+            "1303/147 920",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Surgical",
+            "88/9 875",
+            "1.14 (0.91 -1.42)",
+            "1.13 (0.91 -1.41)"
+          ],
+          [
+            "Induced or spontaneous abortion",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "1129/180 995",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "221/45 509",
+            "1.01 (0.87 -1.18)",
+            "1.00 (0.86 -1.17)"
+          ],
+          [
+            "Full-term pregnancy",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "231/49 342",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "1568/267 467",
+            "0.96 (0.83 -1.10)",
+            "0.96 (0.83 -1.10)"
+          ],
+          [
+            "Number of full-term pregnancies e",
+            "",
+            ""
+          ],
+          [
+            "1",
+            "250/49 177",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "2",
+            "721/129 409",
+            "1.16 (1.00 -1.34))",
+            "1.16 (1.01 -1.35)"
+          ],
+          [
+            "3",
+            "384/61 490",
+            "1.15 (0.98 -1.36)",
+            "1.16 (0.98 -1.36)"
+          ],
+          [
+            "X4",
+            "213/27 391",
+            "1.17 (0.97 -1.41)",
+            "1.17 (0.97 -1.42)"
+          ],
+          [
+            "P-trend",
+            "",
+            "0.15",
+            "0.15"
+          ],
+          [
+            "Age at first full-term pregnancy e",
+            "",
+            ""
+          ],
+          [
+            "p20",
+            "210/40 007",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "21 -23",
+            "433/71 912",
+            "1.01 (0.86 -1.19)",
+            "1.02 (0.86 -1.21)"
+          ],
+          [
+            "24 -25",
+            "320/52 140",
+            "0.97 (0.81 -1.16)",
+            "0.98 (0.82 -1.18)"
+          ],
+          [
+            "26 -30",
+            "439/75 488",
+            "0.90 (0.76 -1.07)",
+            "0.92 (0.77 -1.09)"
+          ],
+          [
+            "430",
+            "163/26 886",
+            "0.98 (0.79 -1.20)",
+            "0.99 (0.80 -1.22)"
+          ],
+          [
+            "P-trend",
+            "",
+            "0.22",
+            "0.30"
+          ],
+          [
+            "Breastfeeding e",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Never",
+            "211/39 471",
+            "1.00 (reference)",
+            "1.00 (reference)"
+          ],
+          [
+            "Ever",
+            "1273/218 695",
+            "1.12 (0.97 -1.31)",
+            "1.13 (0.97 -1.32)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 55,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "a",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Reproductive factors, exogenous female hormone use and colorectal cancer risk: the Japan Public Health Center-based Prospective Study",
+      "authors": [
+        "M Akhter",
+        "M Inoue",
+        "N Kurahashi",
+        "M Iwasaki",
+        "S Sasazuki",
+        "S Tsugane"
+      ],
+      "journal": "Eur J Cancer Prev",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "17",
+      "page_start": "515",
+      "page_end": "524"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Global Cancer Facts and Figures",
+      "publisher": "Atlanta",
+      "publication_date": "2007",
+      "year": 2007
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Unconjugated secondary bile acids in the serum of patients with colorectal adenomas",
+      "authors": [
+        "E Bayerdorffer",
+        "G Mannes",
+        "T Ochsenkuhn",
+        "P Dirschedl",
+        "B Wiebecke",
+        "G Paumgartner"
+      ],
+      "journal": "Gut",
+      "publication_date": "1995",
+      "year": 1995,
+      "volume": "36",
+      "page_start": "268",
+      "page_end": "273"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Oral contraceptives and colorectal cancer risk: a systematic review and meta-analysis",
+      "authors": [
+        "C Bosetti",
+        "F Bravi",
+        "E Negri",
+        "La Vecchia",
+        "C"
+      ],
+      "journal": "Hum Reprod Update",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "15",
+      "page_start": "489",
+      "page_end": "498"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Sugar, meat, and fat intake, and nondietary risk factors for colon cancer incidence in Iowa women (United States)",
+      "authors": [
+        "R Bostick",
+        "J Potter",
+        "L Kushi",
+        "T Sellers",
+        "K Steinmetz",
+        "D Mckenzie",
+        "S Gapstur",
+        "A Folsom"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "5",
+      "page_start": "38",
+      "page_end": "52"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Differential effects of oral conjugated estrogens and transdermal estradiol on insulin-like growth factor 1, growth hormone and sex hormone binding globulin serum levels",
+      "authors": [
+        "C Campagnoli",
+        "N Biglia",
+        "F Altare",
+        "M Lanza",
+        "L Lesca",
+        "C Cantamessa",
+        "C Peris",
+        "G Fiorucci",
+        "P Sismondi"
+      ],
+      "journal": "Gynecol Endocrinol",
+      "publication_date": "1993",
+      "year": 1993,
+      "volume": "7",
+      "page_start": "251",
+      "page_end": "258"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Exogenous hormones and colorectal cancer risk in Canada: associations stratified by clinically defined familial risk of cancer",
+      "authors": [
+        "P Campbell",
+        "P Newcomb",
+        "S Gallinger",
+        "M Cotterchio",
+        "J Mclaughlin"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "18",
+      "page_start": "723",
+      "page_end": "733"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Use of oral contraceptives, intrauterine devices and tubal sterilization and cancer risk in a large prospective study",
+      "authors": [
+        "T Dorjgochoo",
+        "X Shu",
+        "H Li",
+        "H Qian",
+        "G Yang",
+        "H Cai",
+        "Y Gao",
+        "W Zheng"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "1996",
+      "year": 1996,
+      "volume": "124",
+      "page_start": "2442",
+      "page_end": "2449"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Reproductive risk factors and endometrial cancer: the European Prospective Investigation into Cancer and Nutrition",
+      "authors": [
+        "L Dossus",
+        "N Allen",
+        "R Kaaks",
+        "K Bakken",
+        "E Lund",
+        "A Tjonneland",
+        "A Olsen",
+        "K Overvad",
+        "F Clavel-Chapelon",
+        "A Fournier",
+        "N Chabbert-Buffet",
+        "H Boeing",
+        "M Schutze",
+        "A Trichopoulou",
+        "D Trichopoulos",
+        "P Lagiou",
+        "D Palli",
+        "V Krogh",
+        "R Tumino",
+        "P Vineis",
+        "A Mattiello",
+        "H Bueno-De-Mesquita",
+        "N Onland-Moret",
+        "P Peeters",
+        "V Dumeaux",
+        "M Redondo",
+        "E Duell",
+        "E Sanchez-Cantalejo",
+        "L Arriola",
+        "M Chirlaque",
+        "E Ardanaz",
+        "J Manjer",
+        "S Borgquist",
+        "A Lukanova",
+        "E Lundin",
+        "K Khaw",
+        "N Wareham",
+        "T Key",
+        "V Chajes",
+        "S Rinaldi",
+        "N Slimani",
+        "T Mouw",
+        "V Gallo",
+        "E Riboli"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "127",
+      "page_start": "442",
+      "page_end": "451"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Oral contraceptive use and risk of colorectal cancer",
+      "authors": [
+        "E Fernandez",
+        "La Vecchia",
+        "C Franceschi",
+        "S Braga",
+        "C Talamini",
+        "R Negri",
+        "E Parazzini",
+        "F"
+      ],
+      "journal": "Epidemiology",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "9",
+      "page_start": "295",
+      "page_end": "300"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Reproductive factors, exogenous hormones, and colorectal cancer by subsite",
+      "authors": [
+        "Gerhardsson De Verdier",
+        "M London",
+        "S"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "1992",
+      "year": 1992,
+      "volume": "3",
+      "page_start": "355",
+      "page_end": "360"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Cancer risk among users of oral contraceptives: cohort data from the Royal College of General Practitioner's oral contraception study",
+      "authors": [
+        "P Hannaford",
+        "S Selvaraj",
+        "A Elliott",
+        "V Angus",
+        "L Iversen",
+        "A Lee"
+      ],
+      "journal": "BMJ",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "335",
+      "pages": "651"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Methylation of the oestrogen receptor CpG island links ageing and neoplasia in human colon",
+      "authors": [
+        "J Issa",
+        "Y Ottaviano",
+        "P Celano",
+        "S Hamilton",
+        "N Davidson",
+        "S Baylin"
+      ],
+      "journal": "Nat Genet",
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "7",
+      "page_start": "536",
+      "page_end": "540"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Exogenous hormones, reproductive history, and colon cancer",
+      "authors": [
+        "E Jacobs",
+        "E White",
+        "N Weiss"
+      ],
+      "publication_date": "1994",
+      "year": 1994,
+      "volume": "5",
+      "page_start": "359",
+      "page_end": "366"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Oral contraceptive use, hormone replacement therapy, reproductive history and risk of colorectal cancer in women",
+      "authors": [
+        "G Kabat",
+        "A Miller",
+        "T Rohan"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "122",
+      "page_start": "643",
+      "page_end": "646"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Hormone replacement therapy, reproductive history, and colon cancer: a multicenter, case-control study in the United States",
+      "authors": [
+        "E Kampman",
+        "J Potter",
+        "M Slattery",
+        "B Caan",
+        "S Edwards"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "8",
+      "page_start": "146",
+      "page_end": "158"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Oral contraceptives and colorectal cancer",
+      "authors": [
+        "F Levi",
+        "C Pasche",
+        "F Lucchini",
+        "La Vecchia",
+        "C"
+      ],
+      "journal": "Dig Liver Dis",
+      "publication_date": "2003",
+      "year": 2003,
+      "volume": "35",
+      "page_start": "85",
+      "page_end": "87"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Oral contraceptives, reproductive factors, and risk of colorectal cancer among women in a prospective cohort study",
+      "authors": [
+        "J Lin",
+        "S Zhang",
+        "N Cook",
+        "J Manson",
+        "J Buring",
+        "I Lee"
+      ],
+      "journal": "Am J Epidemiol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "165",
+      "page_start": "794",
+      "page_end": "801"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "A prospective study of reproductive factors, oral contraceptive use, and risk of colorectal cancer",
+      "authors": [
+        "M Martinez",
+        "F Grodstein",
+        "E Giovannucci",
+        "G Colditz",
+        "F Speizer",
+        "C Hennekens",
+        "B Rosner",
+        "W Willett",
+        "M Stampfer"
+      ],
+      "journal": "Cancer Epidemiol Biomarkers Prev",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "6",
+      "page_start": "1",
+      "page_end": "5"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Reproduction, endogenous and exogenous sex hormones, and colon cancer: a review and hypothesis",
+      "authors": [
+        "A Mcmichael",
+        "J Potter"
+      ],
+      "journal": "J Natl Cancer Inst",
+      "publication_date": "1980",
+      "year": 1980,
+      "volume": "65",
+      "page_start": "1201",
+      "page_end": "1207"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Oral contraceptive use, reproductive factors, and colorectal cancer risk: findings from Wisconsin",
+      "authors": [
+        "H Nichols",
+        "A Trentham-Dietz",
+        "J Hampton",
+        "P Newcomb"
+      ],
+      "journal": "Cancer Epidemiol Biomarkers Prev",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "14",
+      "page_start": "1212",
+      "page_end": "1218"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Reproductive factors and colon cancers",
+      "authors": [
+        "R Peters",
+        "M Pike",
+        "W Chang",
+        "T Mack"
+      ],
+      "journal": "Br J Cancer",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "61",
+      "page_start": "741",
+      "page_end": "748"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Parity and other reproductive factors and risk of adenomatous polyps of the distal colorectum (United States)",
+      "authors": [
+        "E Platz",
+        "M Martinez",
+        "F Grodstein",
+        "C Fuchs",
+        "G Colditz",
+        "M Stampfer",
+        "E Giovannucci"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "8",
+      "page_start": "894",
+      "page_end": "903"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Large bowel cancer in women in relation to reproductive and hormonal factors: a case-control study",
+      "authors": [
+        "J Potter",
+        "A Mcmichael"
+      ],
+      "journal": "J Natl Cancer Inst",
+      "publication_date": "1983",
+      "year": 1983,
+      "volume": "71",
+      "page_start": "703",
+      "page_end": "709"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Hormone replacement therapy, reproductive history, and colorectal adenomas: data from the prostate, lung, colorectal and ovarian (PLCO) cancer screening trial (United States)",
+      "authors": [
+        "M Purdue",
+        "P Mink",
+        "P Hartge",
+        "W Huang",
+        "S Buys",
+        "R Hayes"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "16",
+      "page_start": "965",
+      "page_end": "973"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Insulin-like growth factor (IGF)-I, IGF binding protein-3, and cancer risk: systematic review and meta-regression analysis",
+      "authors": [
+        "A Renehan",
+        "M Zwahlen",
+        "C Minder",
+        "O Dwyer",
+        "S Shalet",
+        "S Egger",
+        "M"
+      ],
+      "journal": "Lancet",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "363",
+      "page_start": "1346",
+      "page_end": "1353"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "European Prospective Investigation into Cancer and Nutrition (EPIC): study populations and data collection",
+      "authors": [
+        "E Riboli",
+        "K Hunt",
+        "N Slimani",
+        "P Ferrari",
+        "T Norat",
+        "M Fahey",
+        "U Charrondiere",
+        "B Hemon",
+        "C Casagrande",
+        "J Vignat",
+        "K Overvad",
+        "A Tjonneland",
+        "F Clavel-Chapelon",
+        "A Thiebaut",
+        "J Wahrendorf",
+        "H Boeing",
+        "D Trichopoulos",
+        "A Trichopoulou",
+        "P Vineis",
+        "D Palli",
+        "H Bueno-De-Mesquita",
+        "P Peeters",
+        "E Lund",
+        "D Engeset",
+        "C Gonzalez",
+        "A Barricarte",
+        "G Berglund",
+        "G Hallmans",
+        "N Day",
+        "T Key",
+        "R Kaaks",
+        "R Saracci"
+      ],
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "5",
+      "page_start": "1113",
+      "page_end": "1124"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Oral contraceptives and the risk of all cancers combined and site-specific cancers in Shanghai",
+      "authors": [
+        "K Rosenblatt",
+        "D Gao",
+        "R Ray",
+        "Z Nelson",
+        "K Wernli",
+        "W Li",
+        "D Thomas"
+      ],
+      "journal": "Cancer Causes Control",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "20",
+      "page_start": "27",
+      "page_end": "34"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Reproductive history and health screening for women and mortality in the Japan Collaborative Cohort Study for Evaluation of Cancer (JACC)",
+      "authors": "F Sakauchi",
+      "journal": "Asian Pac J Cancer Prev",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "8",
+      "page_start": "129",
+      "page_end": "134",
+      "notes": "Suppl"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "The influence of reproductive and hormonal factors on the risk of colon and rectal cancer in women",
+      "authors": [
+        "R Talamini",
+        "S Franceschi",
+        "Dal Maso",
+        "L Negri",
+        "E Conti",
+        "E Filiberti",
+        "R Montella",
+        "M",
+        "Nanni",
+        "La Vecchia",
+        "C"
+      ],
+      "journal": "Eur J Cancer",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "34",
+      "page_start": "1070",
+      "page_end": "1076"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Reproductive factors, oral contraceptive use, and risk of colorectal cancer",
+      "authors": [
+        "R Troisi",
+        "C Schairer",
+        "W Chow",
+        "A Schatzkin",
+        "L Brinton",
+        "Fraumeni Jr",
+        "J"
+      ],
+      "journal": "Epidemiology",
+      "publication_date": "1997",
+      "year": 1997,
+      "volume": "8",
+      "page_start": "75",
+      "page_end": "79"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Menopausal hormone therapy and risk of colorectal cancer in the European Prospective Investigation into Cancer and Nutrition",
+      "authors": [
+        "K Tsilidis",
+        "N Allen",
+        "T Key",
+        "M Sanjoaquin",
+        "K Bakken",
+        "F Berrino",
+        "A Fournier",
+        "E Lund",
+        "K Overvad",
+        "A Olsen",
+        "A Tjønneland",
+        "G Byrnes",
+        "V Chajes",
+        "S Rinaldi",
+        "M-C Boutron-Ruault",
+        "F Clavel-Chapelon",
+        "J Chang-Claude",
+        "R Kaaks",
+        "M Bergmann",
+        "H Boeing",
+        "Y Koumantaki",
+        "D Palli",
+        "V Pala",
+        "S Panico",
+        "R Tumino",
+        "P Vineis",
+        "H Bueno-De-Mesquita",
+        "Fjb Van Duijnhoven",
+        "C Van Gils",
+        "Phm Peeters",
+        "L Rodrı ´guez",
+        "Sa Gonza ´lez Ca",
+        "M-J Chirlaque",
+        "M-D Barricarte",
+        "A Dorronsoro",
+        "M Khaw",
+        "K-T Rodwell",
+        "S Norat",
+        "T Romaguera",
+        "D Riboli",
+        "E"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2010",
+      "year": 2010,
+      "notes": "accepted"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Incidence of cancer of the large bowel in women in relation to reproductive and hormonal factors",
+      "authors": [
+        "N Weiss",
+        "J Daling",
+        "W Chow"
+      ],
+      "journal": "J Natl Cancer Inst",
+      "publication_date": "1981",
+      "year": 1981,
+      "volume": "67",
+      "page_start": "57",
+      "page_end": "60"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Reproductive factors and colorectal cancer risk among Chinese females",
+      "authors": [
+        "A Wu-Williams",
+        "M Lee",
+        "A Whittemore",
+        "R Gallagher",
+        "D Jiao",
+        "S Zheng",
+        "L Zhou",
+        "X Wang",
+        "K Chen",
+        "D Jung",
+        "C-Z Teh",
+        "L Chengde",
+        "X Yao",
+        "R Paffenbarger",
+        "B Henderson"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "1991",
+      "year": 1991,
+      "volume": "51",
+      "page_start": "2307",
+      "page_end": "2311"
+    }
+  ]
+}

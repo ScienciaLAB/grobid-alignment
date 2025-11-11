@@ -1,0 +1,473 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Echocardiographic diagnosis of cardiac amyloidosis: Does the masquerader require only a \"cherry on top\"?",
+    "authors": [
+      "Anatoli Kiotsekoglou",
+      "Samir Saha",
+      "Navin Nanda",
+      "Per Lindqvist"
+    ],
+    "doi": "10.1111/echo.14952",
+    "hash": "634DCC0E92C39882C04ECBA9FCF0A98C",
+    "publication_date": "2020-11",
+    "publication_year": 2020,
+    "publisher": "Wiley",
+    "journal": "Echocardiography",
+    "abstract": []
+  },
+  "body_text": [
+    {
+      "id": "p_00255543",
+      "text": "Cardiac involvement of amyloidosis can be challenging to diagnose because of the varying clinical and imaging manifestations. When present, the disease may mimic a variety of other cardiac illnesses, such as hypertrophic cardiomyopathy, left ventricular hypertrophy of any cause, heart failure with preserved ejection fraction, or hypertensive heart disease. Cardiac amyloidosis may even coexist with aortic stenosis 1 and other patients with new-onset atrial fibrillation. 2 In this editorial, we discuss the role of left ventricular speckle-tracking echocardiography in the assessment of cardiac amyloidosis (CA) in reference to the original work published in this issue of the journal. 3 Two-dimensional strain imaging of cardiac chambers has further advanced the field of echocardiography in terms of reproducible assessment of cardiac mechanical function different from the traditional estimation of left ventricular ejection fraction. One of the most intriguing discoveries in CA is the unraveling of the existence of a \"cherry-like\" strain preservation pattern in the left ventricular apex (compared with other segments) with an extraordinarily high degree of spatial resolution. By taking the ratio of apical longitudinal strain versus basal and mid-longitudinal strain, a value of over 1.3 predicted the existence of CA. 4 With the presence of the \"cherry-like\" apical sparing strain associated with other echo features such as increased left and right ventricular (LV, RV) thickness, atrial enlargement, restrictive LV filling pattern, and pericardial effusion, suspicion and a \"red flag\" for CA can be raised. Such a high degree of suspicion would motivate further investigation using other more accurate diagnostic modalities such as bone tracer scintigraphy, cardiac magnetic resonance imaging (CMR), and screening for monoclonal gammopathy (AL amyloidosis).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "1",
+          "offset_start": 417,
+          "offset_end": 418
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2",
+          "offset_start": 474,
+          "offset_end": 475
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3",
+          "offset_start": 689,
+          "offset_end": 690
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4",
+          "offset_start": 1330,
+          "offset_end": 1331
+        }
+      ]
+    },
+    {
+      "id": "p_991549a5",
+      "text": "The basis of the study 3 the editorial is focusing on is the data previously obtained from a group of 181 consecutive patients with the mixed disease and clinical suspicion of CA aged ≥ 70 years, who underwent 99 mTc-PYP scintigraphy at the Kumamoto University Hospital, Kumamoto, Japan, between January 2012 and December 2018. 5 A logistic regression analysis of all clinical and echocardiographic parameters revealed that high-sensitivity cardiac troponin T (hs-cTnT) ≥ 0.0308 ng/mL, left ventricular posterior wall thickness ≥ 13.6 mm, and a wide QRS complex (QRS ≥ 120 ms) were strongly associated with 99 mTc-PYP positivity. The investigators of the latter study representing the Kumamoto University Hospital, Japan, proposed a new index (the Kumamoto criteria) for predicting 99 mTc-PYP positivity by adding 1 point for each of the 3 variables. The 99 mTc-PYP-positive rates increased by a factor of 4.57 for each 1-point increase (P < .001). Zero points corresponded to a negative predictive value of 87%, and three points corresponded to a positive predictive value of 96% for 99 mTc-PYP positivity. The authors have convincingly shown that as many as 96% of the patients with all the three variables present (a score of three) had positive scan results using the tracer. In contrast, only 13% of the subjects with a score of zero had a positive scan. In the latter group of subjects, other factors such as TTR mutations and carpal tunnel syndrome could help diagnose CA.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5",
+          "offset_start": 328,
+          "offset_end": 329
+        }
+      ]
+    },
+    {
+      "id": "p_4418b700",
+      "text": "In the study published in this journal, 3 the authors (also from the Kumamoto University, Japan) wanted to explore whether additional examinations, including echocardiographic assessment of myocardial strain using two-dimensional speckle-tracking echocardiography, could increase the pretest probability of 99mTc-PYP scintigraphy for these patients, particularly in subjects with low scores (zero to one) on the basis of the Kumamoto criteria. 5 They quantified left ventricular segmental strain in the basal, mid-, and apical regions in order to calculate an index which represents a ratio of the apical versus a combination of basal and mid-ventricular strain, using the classic Bull's eye pattern of strain distribution (the so-called \"cherry-shaped\" apical strain pattern), along the entire 17 left ventricular segments. The index was termed RapLSI (relative apical sparing longitudinal index).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3",
+          "offset_start": 40,
+          "offset_end": 41
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5",
+          "offset_start": 444,
+          "offset_end": 445
+        }
+      ]
+    },
+    {
+      "id": "p_2eb3c014",
+      "text": "The data of their study showed that in the finally included 109 subjects, 90 had negative scan results, and 19 subjects had positive scan results. However, only a handful of measures differed between the two groups: The prevalence of carpal tunnel syndrome was higher in the positive scan group, LV wall thicknesses were greater, and the RapLSI ratio was also greater in the same group with a positive scan.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_8ab0ab8c",
+      "text": "The authors concluded that the apex-to-mid-basal LV longitudinal strain ratio might increase the pretest probability of 99m Tc-PYP scintigraphy in patients suspected to have CA.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_e717e934",
+      "text": "The pathophysiological basis of the apical sparing is not fully understood. Late gadolinium enhancement by CMR 6 and SPECT imaging using technetium 99m pyrophosphate have shown evidence of preferential deposition of amyloid in the basal and mid-LV segments, which would explain the phenomenon of \"cherry on the top\" observed by speckle-tracking echocardiography in Bull's eye configuration. 7 However, Bravo et al, 8 in a contradictory study, demonstrated no significant base-to-apex gradient in the tissue concentration or proportion of amyloid infiltration. Rather, the authors argued that the segmental distribution (not the gradient) of the total amyloid burden explained the phenomenon of apical sparing. They used 18F-florbetapir PET imaging to arrive at this conclusion in a small series of subjects with lightchain CA. Whatever may be the reason, the cherry-like apical sparing by itself is insufficient to make a definitive diagnosis of CA.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "6",
+          "offset_start": 111,
+          "offset_end": 112
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7",
+          "offset_start": 391,
+          "offset_end": 392
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8",
+          "offset_start": 415,
+          "offset_end": 416
+        }
+      ]
+    },
+    {
+      "id": "p_60579c79",
+      "text": "It is undeniable that advanced imaging using SPECT, PET, and CMR, along with cardiac biopsies, is needed to make an accurate final diagnosis of CA. However, bedside echocardiography, using a combination of standard and speckle-tracking imaging, may provide a reasonable, noninvasive method aiming to raise suspicion for CA.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_17893bd3",
+      "text": "Table 1 underscores TA B L E 1 Echocardiographic measures raising suspicion for cardiac amyloidosis Measures Values Authors (references) Apex-to-base left ventricular strain ratio >2,5 Senapati, et al 4 Diastolic dysfunction At least grade 2 Fazlinezhad and Naqvi 15 RV apical sparing with RV apical free wall strain >27% Arvidsson, et al 11 Right atrial reservoir strain (3D speckle-tracking echo strain) >24% Nemes, et al 16 Left atrial reservoir strain <29% Henein, et al 12 E/E´ ratio >14 Left ventricular posterior wall thickness > 13.6 mm Marume, et al 5 Left ventricular septal wall thickness >16 mm Arvidsson, et al 11 EDITORIAL each, and TAPSE was graded for two points, while E/e' ratio and LS % were given one point each. For the systemic AL amyloidosis, a score of > 3 yielded an optimal sensitivity and specificity (83% and 85%, respectively). For the increased wall thickness group, a score of > 5 had corresponding sensitivity and specificity values of 82% and 72%, respectively. 9 Two additional measures used were the left atrial area and the LV ejection fraction/global strain ratio that were useful to quantify the disease burden based on extracellular volume estimation by MRI.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_0043fdae",
+      "text": "It is quite intriguing to mention here that a much simpler form of a scoring system may also yield excellent sensitivity and specificity to distinguish AL from hypertrophic cardiomyopathy. Indeed, Gustavsson and colleagues have shown that an interventricular septal/posterior wall thickness ratio of < 1.6 in combination with a summed QRS voltage of < 30 mm could detect ATTR with a sensitivity of 94% and a specificity of 83%, while using these thresholds as diagnostic cutoffs. 10 The same research group has also shown an exaggerated right ventricular apical strain in ATTR amyloidosis in contrast to those with hypertrophic cardiomyopathy. 11 We may designate this as the Umea criteria. Per Lindqvist PhD 1",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10",
+          "offset_start": 480,
+          "offset_end": 482
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11",
+          "offset_start": 644,
+          "offset_end": 646
+        }
+      ]
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "the importance of multiparametric echo data to arrive at a possible diagnosis of CA sufficient to refer for additional imaging, such as a bone scan. In a large registry-based study involving patients from the United Kingdom and Italy, two different sets of echocardiographic scorings were used: One is the amyloid, AL score, and the other one is the increased wall thickness, IWT score. The echo measures included relative wall thickness (RWT), tricuspid annular plane systolic excursion (TAPSE), E-wave/e'-wave (E/e') ratio, and longitudinal strain (LS %) for the AL score. RWT, TAPSE, E/e', LS %, and septal longitudinal systolic apex-to-base ratio (SAB) were chosen for the IWT score. For the AL score, RWT and E/e' ratio were assigned two points, while TAPSE and LS % were given one point each. For the IWT score, RWT and SAB were given three points",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_1",
+      "label": "",
+      "head": "Note:",
+      "type": "figure",
+      "desc": "Abbreviations: 3D = three-dimensional; E/E' = mitral pulsed-Doppler early inflow wave velocity/tissue Doppler early inflow wave velocity; RV = right ventricular. F I G U R E 1 Four-chamber strain imaging using speckle-tracking echocardiography in a patient with biopsy-verified light-chain amyloidosis. Upper left: atrial (LA) strain showing reservoir and booster components. Upper right: similar phasic strain graphs of the right atrium (RA). Lower left: right ventricular (RV) peak systolic strain. Lower right: left ventricular (LV) global longitudinal strain with a \"cherry-on-top\" strain disposition on Bull's eye pattern of distribution of LV segmental strain and mitral E/A ratio showing pseudonormal LV filling pattern in the same patient Peak RV strain | 1715",
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "fig_2",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "Like a host of cardiac illnesses, left atrial (LA) deformation may also be diminished in ATTR amyloidosis. Henein et al12 have shown that LA reservoir strain during ventricular systole is reduced in AL even in the absence of LA enlargement. As shown in Figure1, bi-atrial and right ventricular strain may provide useful diagnostic measures complementing the standard echo-Doppler data. All the suggested cardiac comorbidities associated with CA, such as aortic stenosis, 1 atrial fibrillation, 2 and heart failure with preserved ejection fraction, have been shown to have diagnostic values using bi-atrial and right ventricular strain.13 To conclude, we are pleased that Usuku and colleagues have explored the utility of Kumamoto criteria in CA. The authors of this editorial would like to propose that larger multicenter studies are probably necessary to form a universal consensus, based on all the available published data, including the Umea and Kumamoto criteria. This would make clinical assessment and management of cardiac amyloidosis simpler and cost-effective and avoid misdiagnosis of this life-threatening disease.14 Anatoli Kiotsekoglou MD, PhD 1 Samir K. Saha MD, PhD, FACC, FESC1 Navin C. Nanda MD, DSc(Hon)2 ",
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Prognostic significance of cardiac amyloidosis in patients with aortic stenosis a systematic review and meta-analysis",
+      "authors": [
+        "F Ricci",
+        "L Ceriello",
+        "M Khanji"
+      ],
+      "journal": "Jacc Cardiovasc Imaging",
+      "publication_date": "2020",
+      "year": 2020,
+      "doi": "10.1016/j.jcmg.2020.07.011",
+      "urls": [
+        "https://doi.org/10.1016/j.jcmg.2020.07.011",
+        "https://doi.org/10.1016/j.jcmg.2020.07.011"
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Atrial fibrillation in transthyretin cardiac amyloidosis predictors, prevalence, and efficacy of rhythm control strategies",
+      "authors": [
+        "E Donnellan",
+        "O Wazni",
+        "M Hanna"
+      ],
+      "journal": "Jacc Clin Electrophysiol",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "6",
+      "page_start": "1118",
+      "page_end": "1127"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Usefulness of relative apical longitudinal strain index to predict positive 99mTc-Labeled pyrophosphate scintigraphy findings in advanced-age patients with suspected transthyretin amyloid cardiomyopathy",
+      "authors": [
+        "H Usuku",
+        "S Takashio",
+        "E Yamamoto"
+      ],
+      "journal": "Echocardiography",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "37",
+      "issue": "11",
+      "page_start": "1774",
+      "page_end": "1783"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Prognostic implication of relative regional strain ratio in cardiac amyloidosis",
+      "authors": [
+        "A Senapati",
+        "B Sperry",
+        "J Grodin"
+      ],
+      "journal": "Heart",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "102",
+      "issue": "10",
+      "page_start": "748",
+      "page_end": "754"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Combination of commonly examined parameters is a useful predictor of positive 99 mtc-labeled pyrophosphate scintigraphy findings in elderly patients with suspected transthyretin cardiac amyloidosis",
+      "authors": [
+        "K Marume",
+        "S Takashio",
+        "M Nishi"
+      ],
+      "journal": "Circ J",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "83",
+      "issue": "8",
+      "page_start": "1698",
+      "page_end": "1708"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Causes and consequences of longitudinal LV dysfunction assessed by 2D strain echocardiography in cardiac amyloidosis",
+      "authors": [
+        "J Ternacle",
+        "D Bodez",
+        "A Guellich"
+      ],
+      "journal": "J Am Coll Cardiol Img",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "9",
+      "page_start": "126",
+      "page_end": "138"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Regional variation in technetium pyrophosphate uptake in transthyretin cardiac amyloidosis and impact on mortality",
+      "authors": [
+        "B Sperry",
+        "M Vranian",
+        "A Tower-Rader"
+      ],
+      "journal": "J Am Coll Cadiol Img",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "11",
+      "page_start": "234",
+      "page_end": "242"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Relative apical sparing of myocardial longitudinal strain is explained by regional differences in total amyloid mass rather than the proportion of amyloid deposits",
+      "authors": [
+        "P Bravo",
+        "K Fujikura",
+        "M Kijewski"
+      ],
+      "journal": "JACC Cardiovasc Imaging",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "12",
+      "issue": "7",
+      "page_start": "1165",
+      "page_end": "1173"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Multiparametric echocardiography scores for the diagnosis of cardiac amyloidosis",
+      "authors": [
+        "M Boldrini",
+        "F Cappelli",
+        "L Chacko"
+      ],
+      "journal": "JACC Cardiovasc Imaging",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "13",
+      "issue": "4",
+      "page_start": "909",
+      "page_end": "920"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Can echocardiography and ECG discriminate hereditary transthyretin V30M amyloidosis from hypertrophic cardiomyopathy?",
+      "authors": [
+        "S Gustavsson",
+        "G Granåsen",
+        "C Grönlund"
+      ],
+      "journal": "Amyloid",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "22",
+      "issue": "3",
+      "page_start": "163",
+      "page_end": "170"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Right ventricular involvement in transthyretin amyloidosis",
+      "authors": [
+        "S Arvidsson",
+        "M Henein",
+        "G Wikström",
+        "O Suhr",
+        "P Lindqvist"
+      ],
+      "journal": "Amyloid",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "25",
+      "issue": "3",
+      "page_start": "160",
+      "page_end": "166"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Reduced left atrial myocardial deformation irrespective of cavity size: a potential cause for atrial arrhythmia in hereditary transthyretin amyloidosis",
+      "authors": [
+        "M Henein",
+        "O Suhr",
+        "S Arvidsson"
+      ],
+      "journal": "Amyloid",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "25",
+      "issue": "1",
+      "page_start": "46",
+      "page_end": "53"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Biatrial and right ventricular deformation imaging: implications of the recent EACVI consensus document in the clinics and beyond",
+      "authors": [
+        "S Saha",
+        "A Kiotsekoglou",
+        "A Gopal",
+        "P Lindqvist"
+      ],
+      "journal": "Echocardiography",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "36",
+      "issue": "10",
+      "page_start": "1910",
+      "page_end": "1918"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Avoiding misdiagnosis: expert consensus recommendations for the suspicion and diagnosis of transthyretin amyloidosis for the general practitioner",
+      "authors": [
+        "M Gertz",
+        "D Adams",
+        "Y Ando"
+      ],
+      "journal": "BMC Family Practice",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "21",
+      "issue": "1",
+      "doi": "10.1186/s12875-020-01252-4",
+      "identifiers": {
+        "analytic_identifiers_unknown": "1287 5-020-01252 -4",
+        "biblstruct_identifiers_unknown": "1287 5-020-01252 -4"
+      },
+      "urls": [
+        "https://doi.org/10.1186/s",
+        "https://doi.org/10.1186/s"
+      ]
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Cardiac amyloidosis mimics, multimodality imaging diagnosis, and treatment",
+      "authors": [
+        "A Fazlinezhad",
+        "T Naqvi"
+      ],
+      "journal": "Jacc Cardiovasc Imaging",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "13",
+      "issue": "6",
+      "page_start": "1384",
+      "page_end": "1391"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Right atrial deformation analysis in cardiac amyloidosis-results from the three-dimensional speckle-tracking echocardiographic MAGYAR-Path Study",
+      "authors": [
+        "A Nemes",
+        "D Földeák",
+        "P Domsik"
+      ],
+      "journal": "Arq Bras Cardiol",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "111",
+      "page_start": "384",
+      "page_end": "391"
+    }
+  ]
+}

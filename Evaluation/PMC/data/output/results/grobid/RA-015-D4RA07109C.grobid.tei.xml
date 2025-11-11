@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">BT-DNBS: a novel cyanine-based turn-on fluorescent probe with large Stokes shift for sensitive and selective detection of biothiols in live-cell imaging</title>
+				<funder ref="#_wgB4UZf">
+					<orgName type="full">unknown</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Royal Society of Chemistry (RSC)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025">2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Shuai</forename><surname>Zhang</surname></persName>
+							<idno type="ORCID">0009-0009-0898-9152</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Graduate School of Environmental Science</orgName>
+								<orgName type="institution">Hokkaido University</orgName>
+								<address>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yoichiro</forename><surname>Fujioka</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Cell Physiology</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine and Graduate School of Medicine</orgName>
+								<orgName type="institution">Hokkaido University</orgName>
+								<address>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yusuke</forename><surname>Ohba</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Cell Physiology</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine and Graduate School of Medicine</orgName>
+								<orgName type="institution">Hokkaido University</orgName>
+								<address>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Koji</forename><surname>Yamada</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Division of Materials Science</orgName>
+								<orgName type="department" key="dep2">Faculty of Environmental Earth Science</orgName>
+								<orgName type="institution">Hokkaido University</orgName>
+								<address>
+									<country key="JP">Japan</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">BT-DNBS: a novel cyanine-based turn-on fluorescent probe with large Stokes shift for sensitive and selective detection of biothiols in live-cell imaging</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">RSC Advances</title>
+						<title level="j" type="abbrev">RSC Adv.</title>
+						<idno type="eISSN">2046-2069</idno>
+						<imprint>
+							<publisher>Royal Society of Chemistry (RSC)</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<biblScope unit="page" from="135" to="141"/>
+							<date type="published" when="2025" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">022E840131B62120A3D5F83076B54959</idno>
+					<idno type="DOI">10.1039/d4ra07109c</idno>
+					<note type="submission">Received 3rd October 2024 Accepted 18th December 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:35+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Detecting biothiols like glutathione (GSH), homocysteine (Hcy), and cysteine (Cys) is key to understanding their roles in health and disease. We developed BT-DNBS, a cyanine-based turn-on fluorescent probe with a dinitrobenzenesulfonyl (DNBS) quencher group. Upon biothiol interaction, the quencher is cleaved, restoring fluorescence. The resulting probe BT-NH shows a maximum emission wavelength at 630 nm and a large Stokes shift (z200 nm), enhancing detection accuracy. Low cytotoxicity and high time resolution make BT-DNBS suitable for live-cell imaging. Imaging of A431 cells confirmed intracellular biothiol detection, with NEM pre-treatment reducing fluorescence, verifying specificity. BT-DNBS holds promise for biomedical research, particularly in disease diagnostics.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>GSH (glutathione), Hcy (homocysteine), and Cys (cysteine) play pivotal roles in human health. GSH (1-10 mM) acts as a potent antioxidant, protecting cells from oxidative stress and maintaining immune function. <ref type="bibr" target="#b0">1</ref> Elevated Hcy (12-15 mM) levels are linked to cardiovascular diseases, <ref type="bibr" target="#b1">2</ref> while Cys (30-200 mM) is crucial for protein synthesis and detoxication. <ref type="bibr" target="#b2">3</ref> Early detection of these biomarkers is crucial for preventing and treating related illnesses. <ref type="bibr" target="#b3">4</ref> Their assessment aids in identifying individuals at risk of cardiovascular diseases, neurodegenerative disorders, and other conditions, facilitating timely interventions. <ref type="bibr" target="#b4">5</ref> Thus, their evaluation holds signicant promise for proactive healthcare management.</p><p>Traditional methods for biothiol detection oen lack sensitivity, specicity, or compatibility with live-cell imaging. <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref> To address these challenges, uorogenic techniques have emerged as powerful tools for biothiol detection, offering distinct advantages over conventional methods. <ref type="bibr" target="#b8">9</ref> These advantages include tunable optical properties, fast response times, high sensitivity (even at micromolar concentrations), costeffectiveness and straightforward operational procedures. <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> Fluorogenic techniques capitalize on the unique reactivity of biothiols with specic uorogenic probes, resulting in enhanced uorescence signals that enable sensitive and selective detection. <ref type="bibr" target="#b12">13</ref> Recent advancements in uorogenic probe design and synthesis have further expanded the utility of these techniques for biothiol analysis in complex biological samples. <ref type="bibr">[14]</ref><ref type="bibr" target="#b13">[15]</ref><ref type="bibr">[16]</ref> However, most of those probes have small Stokes shi, typically less than 100 nm, resulting in overlapping excitation and emission spectra, which can hinder accurate detection. <ref type="bibr" target="#b15">17</ref> Additionally, many probes exhibit short emission wavelengths, limiting their utility for deep tissue imaging and in vivo applications. <ref type="bibr" target="#b16">18</ref> These challenges underscore the critical need for the development of new biothiol-targeting probes that can meet the rigorous demands of modern bioanalytical applications.</p><p>In response to the limitations of existing biothiol-targeting probes, a novel cyanine-based turn-on uorescent probe, BT-DNBS, has been developed and applied in living cells, demonstrating signicant advancements in biothiol detection. The simplied synthetic scheme is depicted in Fig. <ref type="figure" target="#fig_4">1</ref>. The probe features a D-p-A framework (Fig. <ref type="figure">2</ref>) with pyridinium as the electron-withdrawing group and piperazine as the electrondonating group. Additionally, the pyridinium moiety introduced by BCF [tris(pentauorophenyl) borane, (B(C 6 F 5 ) 3 )] enhances electron deciency. <ref type="bibr" target="#b17">19</ref> DNBS serves as a commonly used uorescence quenching moiety and reaction site for biotiols. <ref type="bibr" target="#b18">[20]</ref><ref type="bibr" target="#b19">[21]</ref><ref type="bibr" target="#b20">[22]</ref><ref type="bibr" target="#b21">[23]</ref><ref type="bibr" target="#b22">[24]</ref> Aer reacting with biothiols, the activated probe exhibits a maximum emission at 630 nm, resulting in a notably large Stokes shi of z200 nm. This substantial shi effectively minimizes spectral overlap and enhances detection accuracy. It also shows good selectivity over other analytes and linear relationship in concentration titration tests, along with lower cytotoxicity and stability in physiological pH conditions. Furthermore, we successfully applied this probe in living cells and identied its signicant potential for broader applications in the eld of biochemistry.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Results and discussion</head><p>The specic synthesis scheme for BT-DNBS is provided in the ESI. † All obtained compounds were characterized using 1 H NMR spectroscopy. BT-Boc and BT-DNBS were characterized by 1 H/ <ref type="bibr" target="#b12">13</ref> C NMR spectroscopy and ESI-MS spectrometry (ESI †).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1">Spectroscopic analysis of BT-DNBS towards biothiols</head><p>To optimize the experimental conditions for biothiol detection, the uorescence intensity of BT-DNBS (10 mM) was evaluated in varying DMSO/PBS ratios (Fig. <ref type="figure" target="#fig_5">S7</ref>, † right). The results revealed a signicant inuence of the solvent composition on the uorescence properties of the probe. Notably, the highest uorescence intensity was achieved at a DMSO/PBS ratio of 9 : 1 (v/v). This ratio provides an optimal environment for both the solubility of the dye in the organic phase and the biological relevance of the aqueous phase, thus enhancing the uorescence response upon biothiol interaction. As a result, all subsequent experiments involving biothiol detection were performed under this optimized solvent condition.</p><p>Additionally, to assess the interaction of the uorescent dye BT-DNBS with biothiols, absorption and emission spectra were recorded for BT-DNBS (10 mM) in the presence and absence of biothiols (100 mM). As shown in Fig. <ref type="figure" target="#fig_1">3</ref>, the absorption spectra revealed minimal differences with and without biothiols, suggesting consistent dye behavior irrespective of biothiol presence. However, signicant differences were observed in the emission spectra. In the absence of biothiols, only weak uorescence was detected, implying effective uorescence quenching by the DNBS motif. In contrast, the introduction of biothiols resulted in a pronounced turn-on uorescence response, highlighting a notably strong and observable orange uorescence signal. Moreover, the uorescence intensity increased by up to 40-fold for Cys/Hcy (100 mM), 80-fold for GSH (100 mM), and notably, up to 140-fold for 1 mM GSH, demonstrating a highly sensitive response to biothiols, especially for GSH. A plausible mechanism for the stronger uorescence response of GSH compared to Cys and Hcy may involve the formation of an intermediate through an S-C bond between GSH and the DNBS group. The larger, exible structure of GSH allows for effective intramolecular hydrogen bonding, facilitating hydrogen transfer and promoting the cleavage of the sulfonate group, which releases the uorescent moiety more readily. Additionally, concentration titration experiments ranging from pure BT-DNBS to varying concentrations of biothiols (0-1000 mM) revealed a good linear relationship (ESI †). Furthermore, ranging from 0-30 mM of biothiols, the limit of detection (LOD) was calculated as 83 nM for GSH, 49 nM for Cys, and 80 nM for Hcy, highlighting the probe's potential for sensitive biothiol detection and quantication. Aer reacting with biothiols, the activated probe BT-NH demonstrated Fig. 2 Proposed sensing mechanism of BT-DNBS for biothiol detection. a maximum emission wavelength at 630 nm, resulting in a substantial Stokes shi (z200 nm) that effectively minimizes spectral overlap and enhances detection accuracy. To better contextualize the advantages of our probe, we have provided a comparison table (Table <ref type="table">S2</ref>, ESI †) summarizing reported uorescent probes containing the DNBS group as a receptor unit. Our probe demonstrates a signicantly larger bathochromic shi and a lower LOD (83 nm for GSH, 49 nm for Cys and 80 nm for Hcy) relative to the reported probes. These properties contribute to the probe's enhanced performance in live-cell imaging applications, making it a valuable tool for sensitive selective detection of biothiols.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2">Selectivity analysis of BT-DNBS towards analytes</head><p>To validate the sensitivity and specicity of BT-DNBS in identifying biothiols, a range of analytes were employed and analyzed. As illustrated in Fig. <ref type="figure" target="#fig_2">4</ref>, the uorescence intensity of BT-DNBS remained relatively unchanged upon the addition of various analysts (including Arg, Gly, His, Leu, Met, Phe, Pro, Ser, Thr, Cl -, Br -, NO 2</p><formula xml:id="formula_0">- , HCO 3 - , SO 3 2-, SO 4 2-</formula><p>, Ca 2+ , Fe 2+ , Mg 2+ , Na + , Vc) compared to the BT-DNBS alone (Fig. <ref type="figure" target="#fig_2">4</ref>). However, notable uorescence responses were observed in the presence of biothiols, suggesting that BT-DNBS exhibited strong sensing capabilities toward biothiols compared to other analytes. The high selectivity of BT-DNBS for biothiols can be attributed to the specic interaction between the DNBS moiety and thiol groups. Interestingly, the probe also responded to H 2 S, with a uorescence intensity similar to that observed for Cys and Hcy. This could also be attributed to the nucleophilic properties of H 2 S, which allows it to interact with the DNBS moiety of BT-DNBS, leading to uorescence activation. The negligible interference from other common biological and chemical analytes highlight the probe's potential for accurate biothiol detection in complex biological environments. These ndings conrm that BT-DNBS is a highly selective and sensitive probe for biothiol detection, making it suitable for applications in bioanalytical chemistry and medical diagnostics.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3">Time &amp; pH-dependent spectroscopic analysis towards biothiols</head><p>To evaluate the temporal and pH response of BT-DNBS towards biothiols, we conducted a time-and pH-dependent uorescence intensity analysis. This analysis aimed to determine the kinetics, sensitivity, and pH stability of BT-DNBS when exposed to different biothiols over time and across various pH levels. The uorescence intensity was monitored at regular intervals to observe the dynamic interaction between BT-DNBS and the target biothiols (GSH, Cys, and Hcy). As depicted in Fig. <ref type="figure" target="#fig_3">5</ref>(a), the uorescence intensity exhibited a rapid increase within the initial 500 s, reaching near-maximum intensity at approximately 1200 s. Subsequently, the uorescence intensity stabilized for the remaining 1 hour observation period. This swi and consistent response suggests that BT-DNBS possesses high efficiency in detecting biothiols, rendering it advantageous for real-time monitoring applications. Furthermore, it is noteworthy that the response time of BT-DNBS is shorter compared to many biothiol-targeted uorogenic probes. <ref type="bibr" target="#b23">[25]</ref><ref type="bibr" target="#b24">[26]</ref><ref type="bibr" target="#b25">[27]</ref> The uorescence intensity changes of BT-DNBS in response to pH variation were investigated across a range from pH 4 to pH 12, as shown in Fig. <ref type="figure" target="#fig_3">5(b)</ref>. Notably, when BT-DNBS was tested without biothiols, it exhibited stable weak uorescence intensity between pH 6 and 8. This stability suggests that BT-DNBS remained in  a uorescence-off state under these pH conditions. However, in the presence of GSH, a signicant uorescence-on state was observed within the same pH range of 6 to 8. This indicates that the addition of GSH induced a notable increase in uorescence intensity, demonstrating the effective response of BT-DNBS to biothiols under physiological pH conditions. However, as the pH increases beyond 8, the uorescence intensity further increases, probably due to the deprotonation of the DNBS group, which reduces the non-radiative decay pathways and promotes more efficient uorescence emission. These ndings underscore the pH-responsive behavior of BT-DNBS and its ability to detect biothiols under specic pH environments, making it a promising candidate for applications in physiological and biological systems.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4">Sensing mechanism</head><p>Previous studies have demonstrated that probes incorporating DNBS group as a recognition site undergo nucleophilic aromatic substitution reactions with biothiols. <ref type="bibr" target="#b26">28,</ref><ref type="bibr" target="#b27">29</ref> This reaction mechanism involves the removal of the DNBS group, which suppresses the photo-induced electron transfer (PET), restoring the inherent uorescence of BT-NH. In the context of BT-DNBS, upon interaction with biothiols such as GSH, Cys, and Hcy, the DNBS group, initially acting as a uorescence quencher by the intramolecular PET, is cleaved, thereby resulting in a pronounced uorescence enhancement. To validate the sensing mechanism, BT-DNBS and isolated product BT-NH were analyzed using 1 H NMR and ESI-mass spectrometry, as depicted in Fig. <ref type="figure">6</ref>. The 1 H NMR spectra of the isolated reaction product BT-NH showed the disappearance of peaks corresponding to the cleaved DNBS group. Additionally, ESI-mass spectrometry conrmed the presence of a new peak corresponding to BT-NH. These ndings provide compelling evidence for the nucleophilic substitution reaction and the subsequent formation of the uorescent BT-NH product, corroborating the proposed mechanism.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5">Density functional theory (DFT) calculation</head><p>To better understand the uorescence turn-on mechanism of BT-DNBS from the perspective of frontier molecular orbitals, DFT calculations and structure optimizations were performed for Cl-DNBS, BT-NH, and BT-DNBS using the B3LYP functional and the 6-311G(d,p) basis set, as implemented in the Gaussian 09 program. As shown in Fig. <ref type="figure" target="#fig_5">7</ref>, the results indicate that the LUMO (Lowest Unoccupied Molecular Orbital) energy level of Cl-DNBS (-4.21 eV) is positioned between the HOMO (-5.86 eV) (Highest Occupied Molecular Orbital) and LUMO (-2.99 eV) of BT-NH. This suggests that the PET (photoinduced electron transfer) process from excited BT-NH to Cl-DNBS is thermodynamically favorable. Upon reaction of BT-DNBS with biothiols, the N-S bond between the piperazine and DNBS is cleaved, which interrupts the PET process, resulting in the restoration of uorescence. Moreover, the p-electrons of BT-NH are primarily distributed in both the HOMO and LUMO orbitals, whereas for BT-DNBS, the p-electrons in the HOMO are mainly localized on the dye moiety, and the p-electrons in the LUMO are  predominantly distributed on the DNBS moiety. This distribution further supports that the PET process from BT-NH to Cl-DNBS effectively quenches the dye's uorescence.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6">Live-cell imaging</head><p>Before evaluating the imaging capabilities of BT-DNBS, a cell viability assay was performed to assess its cytotoxicity using CCK-8. A431 cells were treated with varying concentrations of BT-DNBS (0, 1, 10, 100 mM) for 24 hours. The results, depicted in Fig. <ref type="figure" target="#fig_6">S8 (ESI †</ref>), conrmed the low cytotoxicity of BT-DNBS at an applied concentration of 10 mM for cell imaging applications. Following this, we conducted uorescence imaging experiments using A431 cells to evaluate the practical of BT-DNBS for live-cell imaging. The cells were incubated with BT-DNBS (10 mM) for different time periods (60, 120, and 240 minutes) at 37 °C. Confocal images were acquired using a spinning disk confocal microscopy. As depicted in Fig. <ref type="figure" target="#fig_6">8(a)</ref>, the untreated cells (control group) exhibited negligible uorescence, indicating lower inherent autouorescence. In contrast, the BT-DNBS-treated cells showed a time-dependent increase in uorescence intensity: weak uorescence aer 60 minutes (Fig. <ref type="figure" target="#fig_6">8(b</ref>)), stronger uorescence aer 120 minutes (Fig. <ref type="figure" target="#fig_6">8(c</ref>)), and even stronger uorescence aer 240 minutes (Fig. <ref type="figure" target="#fig_6">8(d)</ref>).</p><p>To conrm that the uorescence observed upon BT-DNBS treatment is due to its specic reaction with intracellular biothiols, we conducted NEM (N-ethylmaleimide) inhibition experiments. NEM is a known thiol-blocking agent, <ref type="bibr" target="#b28">30</ref> and pretreatment with NEM could weaken uorescence if BT-DNBS specically reacts with biothiols. A431 cells were incubated with BT-DNBS (10 mM) for 120 minutes under two conditions: in the absence of NEM (Fig. <ref type="figure" target="#fig_7">9(a)</ref>) and in the presence of NEM (50 mM pre-treatment for 60 minutes) (Fig. <ref type="figure" target="#fig_7">9</ref>(b)). As expected, cells treated with BT-DNBS alone showed visible uorescence. In contrast, cells pre-treated with NEM showed weaker uorescence aer BT-DNBS incubation. These results demonstrate that the uorescence activation of BT-DNBS is specically triggered by its interaction with biothiols.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Conclusion</head><p>In this study, we developed and assessed a novel cyanine-based uorescent probe, BT-DNBS, for biothiol detection. BT-DNBS showed signicant uorescence enhancement upon reacting with biothiols due to a nucleophilic aromatic substitution reaction, conrmed by 1 H NMR and ESI-mass spectrometry. The probe exhibited high sensitivity with detection limits of 83 nM for GSH, 49 nM for Cys, and 80 nM for Hcy. Upon activation by biothiols, the resulting probe BT-NH exhibited a maximum emission wavelength of 630 nm, with a signicant Stokes shi of z200 nm. Selectivity tests conrmed its speci-city for biothiols over other analytes. Time-and pH-dependent studies demonstrated its stability and rapid response in physiological conditions. Cytotoxicity assay indicated low toxicity of BT-DNBS at relevant concentrations, supporting its suitability for live-cell applications. Live-cell imaging showed that BT-DNBS could detect biothiols within cells, primarily localizing in the cytoplasm. Additionally, NEM inhibition experiments conrmed the biothiol-specic activation of uorescence, further supporting the selectivity of the probe. These results suggest that BT-DNBS may serve as a valuable tool for imaging biothiol uctuations in live cells, with potential applications in disease diagnostics and studies of cellular redox biology.  However, it is essential to note that further investigation is required to assess its viability for time-lapse imaging, particularly in determining whether the dye remains stable under continuous excitation light.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Experimental</head><p>The detailed information of materials, reagents, instruments, synthesis, spectroscopic analysis, cell culture, cytotoxicity assay, uorescence imaging experiments are provided in the 4.1 Synthesis of BT-DNBS BT-Boc (100 mg, 0.11 mmol) was dissolved in dichloromethane (3 mL) in a dried ask. Triuoroacetic acid (0.6 mL) was subsequently added dropwise to the ask, and the resulting mixture was sonicated for 1 hour at room temperature. The solvent was then evaporated, and the residue underwent vacuum drying for 15 hours. Following this, the resultant material was dissolved in dichloromethane (3 mL), and N,Ndiisopropylethylamine (57 mL, 0.33 mmol) was added, maintaining the reaction at 0 °C. A mixture of dinitrobenzenesulfonyl chloride (59 mg, 0.22 mmol) and dichloromethane (2 mL) was then slowly added to the reaction system and stirred for 30 minutes. The reaction mixture was subsequently allowed to return to room temperature and stirred for an additional 16 hours. Upon completion of the reaction, as monitored by TLC (hexane : ethyl acetate = 1 : 1), the mixture was subjected to purication via silica gel chromatography (hexane : ethyl acetate = 2 : 1) resulting in the isolation of compound BT-DNBS as a brown solid. (104 mg, 89%). 13 C NMR (CDCl 3 , 125 MHz, r.t.): d = 152.24, 151.56, 150.49, 148.94, 147.54, 146.84, 137.57, 135.22, 133.16, 131.46, 127.79, 126.59, 125.32, 124.55, 120.19, 117.01, 48.66, 45.77. ESI-MS (m/z): [M] + calcd for C 43 H 21 BF 15 N 5 O 6 S 2 + : 1063.0787; Found: 1063.0808.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 Fig. 2</head><label>12</label><figDesc>Fig. 1 Simplified synthesis scheme for the fluorescent probe BT-DNBS.</figDesc><graphic coords="2,50.85,50.57,232.99,54.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 3</head><label>3</label><figDesc>Fig. 3 Spectral analysis of BT-DNBS towards biothiols. (a): Absorption spectra, (b): emission spectra of BT-DNBS (10 mM) in DMSO/PBS (9 : 1, v/v, pH 7.4) in the presence of biothiols (100 mM). Incubated for 20 min, l ex = 434 nm, l em = 630 nm.</figDesc><graphic coords="2,119.57,565.23,356.10,135.44" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 4</head><label>4</label><figDesc>Fig. 4 Analysis of fluorescence intensity response of BT-DNBS to different analytes. BT-DNBS (10 mM) in DMSO/PBS (9 : 1, v/v, pH 7.4) in the presence of various analytes (100 mM). Incubated for 20 min, l ex = 434 nm, l em = 630 nm. (1): BT-DNBS (control); analytes included (2-21): Arg, Gly, His, Leu, Lys, Met, Phe, Pro, Ser, Thr, Cl -, Br -, NO 2 -, HCO 3 -, SO 3 2-, SO 4 2-, Ca 2+ , Fe 2+ , Mg 2+ , Vc; (22-25), GSH, Cys, Hcy, H 2 S. Orange bar: fluorescence response measured by first adding interfering species (2-21), followed by the addition of GSH.</figDesc><graphic coords="3,88.04,523.62,158.62,117.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 5</head><label>5</label><figDesc>Fig. 5 Analysis of response time and pH stability of BT-DNBS towards biothiols. (a): Time-dependent fluorescence intensity response of BT-DNBS (10 mM, DMSO/PBS = 9 : 1, v/v, pH 7.4) in the presence of biothiols (100 mM), GSH (blue), Cys (red), and Hcy (green). l ex = 434 nm, l em = 630 nm. (b): pH-dependent fluorescence intensity response of BT-DNBS (10 mM, DMSO/PBS = 9 : 1, v/v) from pH 4 to 12 without analytes (black) and in the presence of GSH (100 mM, blue). Incubated for 20 min, l ex = 434 nm, l em = 630 nm.</figDesc><graphic coords="3,341.12,375.19,173.95,265.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 6 1 H</head><label>1</label><figDesc>Fig. 6 1 H NMR and ESI-mass spectra confirming the proposed sensing mechanism of BT-DNBS. (a): ESI-mass spectrum of BT-DNBS. [M] + calculated: 1063.0787; found: 1063.0808. (b): ESI-mass spectrum of isolated BT-NH after BT-DNBS reacted with GSH. [M + H] + calculated: 834.1220; found: 834.1217. (c): 1 H NMR spectrum of BT-DNBS. (d): 1 H NMR spectrum of isolated BT-NH after BT-DNBS reacted with GSH.</figDesc><graphic coords="4,50.12,309.20,234.41,125.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 7</head><label>7</label><figDesc>Fig. 7 Density Functional Theory (DFT) optimized structures and frontier molecular orbitals (MOs) of Cl-DNBS, BT-NH, and BT-DNBS. Calculations were performed based on ground state geometries using the B3LYP functional and the 6-311G(d,p) basis set with the Gaussian 09W program.</figDesc><graphic coords="4,87.53,530.99,420.17,159.70" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 8</head><label>8</label><figDesc>Fig. 8 Fluorescent images. (a): Control group, untreated A431 cells. (b-d): Cells incubated with BT-DNBS (10 mM) for 60 minutes (b), 120 minutes (c), 240 minutes (d). l ex = 434 nm, l em = 630 nm.</figDesc><graphic coords="5,81.92,50.57,431.43,127.73" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 9</head><label>9</label><figDesc>Fig. 9 Specificity analysis of biothiols. (a): Cells incubated with BT-DNBS (10 mM) for 120 minutes without NEM pre-treatment. (b): Cells were pre-treated with NEM (50 mM) for 60 minutes, followed by incubation with BT-DNBS (10 mM) for 120 minutes. l ex = 434 nm, l em = 630 nm.</figDesc><graphic coords="5,58.34,536.54,217.87,134.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>1 H</head><label>1</label><figDesc>NMR (500 MHz, CDCl 3 , TMS, r.t.): d 8.53 (dd, J = 8.5, 2.0 Hz, 1H), 8.49 (d, J = 2.0 Hz, 1H) 8.38 (d, J = 6.5 Hz, 2H), 8.26 (d, J = 9.0 Hz, 1H), 7.68 (d, J = 4.0 Hz, 1H), 7.67 (d, J = 7.5 Hz, 2H), 7.57 (d, J = 9.0 Hz, 2H), 7.32 (d, J = 4.0 Hz, 1H), 6.93 (d, J = 9.0 Hz, 2H), 3.54 (t, J = 5.0 Hz, 4H), 3.37 (t, J = 5.0 Hz, 4H).</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>© 2025 The Author(s). Published by the Royal Society of Chemistry</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>© 2025 The Author(s). Published by the Royal Society of Chemistry RSC Adv., 2025, 15, 135-141 | 141</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We would like to express our sincere gratitude to <rs type="institution">JST SPRING</rs> for their nancial support of this research (No. <rs type="grantNumber">JPMJSP2119</rs>). We also extend our thanks to <rs type="person">Yusuke Ohba Lab</rs> for their invaluable assistance with cell culture and imaging.</p></div>
+<div><head>Notes and references</head></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_wgB4UZf">
+					<idno type="grant-number">JPMJSP2119</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The authors conrm that the data supporting the ndings of this study are available within the article [and/or its ESI materials †].</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>Shuai Zhang: conceptualization, methodology, data curation, formal analysis, investigation, writing-original dra preparation, and project administration. Yoichiro Fujioka and Yusuke Ohba: provided technical support and resources for cell imaging experiments. Koji Yamada: supervision, project administration, funding acquisition, resources, reviewing the manuscript, corresponding author responsibilities. All authors have read and approved the nal manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest</head><p>There are no conicts to declare.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Glutathione metabolism and its implications for health</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">Y</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Z</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Nutr</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="489" to="492" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Facts and recommendations about total homocysteine determinations: an expert opinion</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Refsum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Ueland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Chem</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="3" to="32" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Cysteine-mediated redox signalling in the mitochondria</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Bak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Weerapana</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. BioSyst</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="678" to="697" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Homocysteine and the pathogenesis of atherosclerosis</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Mccully</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Expert Rev. Clin. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="211" to="219" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Redox state of glutathione in human plasma</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Carlson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">C</forename><surname>Mody</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Lynn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sternberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Free Radicals Biol. Med</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="625" to="635" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">A novel HPLC-MS/MS approach for the identication of biological thiols in vegetables</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Silvia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Jeffery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dall'acqua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Masi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Food Chem</title>
+		<imprint>
+			<biblScope unit="page">12780</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Simultaneous assessment of endogenous thiol compounds by LC-MS/MS</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Chromatogr. B</title>
+		<imprint>
+			<biblScope unit="page" from="213" to="221" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Capillary electrophoresis in bioanalysis</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kostal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Katzenmeyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Arriaga</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chem</title>
+		<imprint>
+			<biblScope unit="volume">80</biblScope>
+			<biblScope unit="page" from="4533" to="4550" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Pak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Swamy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yoon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Recent Progress in Fluorescent Imaging Probes</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="24374" to="24396" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Recent progress in luminescent and colorimetric chemosensors for detection of thiols</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">Q</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yoon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Soc. Rev</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="6019" to="6031" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Reaction-based uorescent probes for selective imaging of hydrogen sulde in living cells</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Lippert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>New</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Chang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="page" from="10078" to="10080" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Pak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Swamy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yoon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Recent Progress in Fluorescent Imaging Probes</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="24374" to="24396" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Sensing mechanism of cysteine specic uorescence probes and their application of cysteine recognition</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Asghar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Huo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Biomed. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">108321</biblScope>
+			<date type="published" when="2020">2024. 2020</date>
+		</imprint>
+	</monogr>
+	<note>the development of uorescent probes for detection of biothiols Dyes Pigm.</note>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Biothiol-specic uorescent probes with aggregation-induced emission characteristics</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. China:Chem</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="882" to="891" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">All-nontoxic uorescent probe for biothiols and its clinical applications for real-time glioblastoma visualization</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>An</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Sens</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1723" to="1732" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A novel probe for identifying breast cancer cells based on uorescence response of the cascade process of biothiol and viscosity</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Y</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Q</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sens. Actuators, B</title>
+		<imprint>
+			<biblScope unit="page">132883</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Discriminative uorescence sensing of biothiols in vitro and in living cells</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Miao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Hai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Liang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chem</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="3460" to="3466" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Fluorescent azobenze-nes and aromatic aldimines featuring an N-B interaction</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yoshino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kawashima</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dalton Trans</title>
+		<imprint>
+			<biblScope unit="page">15826</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A ratiometric uorescent probe with DNBS group for biothiols in aqueous solution</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Miao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">X</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sens. Actuators, B</title>
+		<imprint>
+			<biblScope unit="volume">223</biblScope>
+			<biblScope unit="page" from="274" to="279" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">A redemission probe for intracellular biothiols imaging with a large Stokes shi</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">M</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">D</forename><surname>Lou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Photochem. Photobiol., A</title>
+		<imprint>
+			<biblScope unit="volume">368</biblScope>
+			<biblScope unit="page" from="90" to="96" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Development of a Novel Lysosome-Targeted Ruthenium(II) Complex for Phosphorescence/Time-Gated Luminescence Assay of Biothiols</title>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">K</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Z</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">H</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Yuan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chem</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="4517" to="4524" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Design, synthesis, cell imaging, kinetics and thermodynamics of reaction-based turn-on uorescent probes for the detection of biothiols</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dyes Pigm</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="451" to="460" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Construction of a mitochondriatargeted near-infrared uorescence turn-on uorescent probe for H 2 S detection and imaging in living cells and drug-induced mice inammatory models</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Lei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">X</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">R</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Ran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">N</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Spectrochim. Acta, Part A</title>
+		<imprint>
+			<biblScope unit="volume">306</biblScope>
+			<biblScope unit="page">123574</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A highly selective ratiometric uorescent probe for biothiol and imaging in live cells</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">RSC Adv</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="43028" to="43033" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">A novel pyrazolinebased selective uorescent probe for detecting reduced glutathione and its application in living cells and serum</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">H</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">R</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Miao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">X</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Analyst</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="7169" to="7174" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">A new turn-on uorescent probe for selective detection of glutathione and cysteine in living cells</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Yin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Commun</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="4640" to="4642" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">An instantaneous near-infrared trimethyl lock based uorescent probe for biothiols with a large Stokes shi</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Geng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Qi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anal. Chim. Acta</title>
+		<imprint>
+			<biblScope unit="volume">1034</biblScope>
+			<biblScope unit="page" from="168" to="175" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">A near-infrared turn on uorescent probe for specic detection of cysteine and its application based on a corrole uorophore</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dyes Pigm</title>
+		<imprint>
+			<biblScope unit="page">112194</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Enhancing the peroxidase-like activity of cin by rational blocking thiol groups for colorimetric detection of biothiols</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Talanta</title>
+		<imprint>
+			<biblScope unit="volume">204</biblScope>
+			<biblScope unit="page" from="833" to="839" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Anemia in a young Guinean male</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Wiley</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-08">2021-08</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><roleName>Resident Physician,</roleName><forename type="first">Nicholas</forename><forename type="middle">S</forename><surname>Wilcox</surname></persName>
+							<idno type="ORCID">0000-0002-3693-7650</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chantal</forename><surname>Tapé</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Anthony</forename><forename type="middle">J</forename><surname>Cordisco</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Minh</forename><forename type="middle">T</forename><surname>Than</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Leah</forename><surname>Zuroff</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Jane</forename><surname>Dobkin</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ryan</forename><forename type="middle">C</forename><surname>Massa</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrew</forename><forename type="middle">G</forename><surname>Lytle</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Pathology</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<addrLine>3400 Spruce Street</addrLine>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Adam</forename><surname>Bagg</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Htun</forename><surname>Min</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Pathology</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<addrLine>3400 Spruce Street</addrLine>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laurel</forename><forename type="middle">J</forename><surname>Glaser</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Pathology</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<addrLine>3400 Spruce Street</addrLine>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laura</forename><forename type="middle">M</forename><surname>Kosseim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff2">
+								<orgName type="institution">Hospital of the University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Anemia in a young Guinean male</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Clinical Case Reports</title>
+						<title level="j" type="abbrev">Clinical Case Reports</title>
+						<idno type="ISSN">2050-0904</idno>
+						<imprint>
+							<publisher>Wiley</publisher>
+							<biblScope unit="volume">9</biblScope>
+							<biblScope unit="issue">8</biblScope>
+							<date type="published" when="2021-08" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">1C0E12D35532443B6512504A5FECDAA8</idno>
+					<idno type="DOI">10.1002/ccr3.4593</idno>
+					<note type="submission">Received: 15 February 2021 | Revised: 13 June 2021 | Accepted: 28 June 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>anemia</term>
+					<term>hematology</term>
+					<term>infectious diseases</term>
+					<term>pernicious anemia</term>
+					<term>schistosomiasis</term>
+					<term>vitamin B12 deficiency</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The etiology of anemia in adults is often multifactorial. This case highlights an uncommon combination of causes of anemia and the importance of a diagnostic workup guided by a patient's unique history, risk factors, and laboratory findings.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1">| INTRODUCTION</head><p>Anemia is the most common hematologic disorder and is often multifactorial in etiology. In a 23-year-old Guinean male, we identify the first known case of anemia due to schistosomiasis and pernicious anemia. The patient ultimately improved with a combination of supportive care, Praziquantel, and vitamin B12 supplementation.</p><p>Anemia, defined as a reduction in the absolute number of circulating red blood cells, is the most common hematologic disorder, affecting almost 1/4 of the world's population. <ref type="bibr" target="#b0">1</ref> Anemia is rarely a normal finding and may reflect one or more underlying disease processes. Broadly, this includes bleeding, increased destruction or underproduction of red blood cells. In adult patients, the etiology of anemia may be typically multifactorial. Characteristic signs and symptoms result from reduced oxygen delivery to tissues and, in the case of bleeding, hypovolemia. Here, we present a clinical case of an otherwise healthy male of Guinean descent with severe, symptomatic anemia secondary to two uncommon processes: pernicious anemia and schistosomiasis resulting in lower gastrointestinal bleeding. The findings in this case underscore the importance of pursuing a thorough diagnostic workup informed by the patient's unique history, physical exam, and initial laboratory findings.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">| CASE HISTORY/EXAMINATION</head><p>The patient, a 23-year-old male, initially presented to his primary care physician reporting 3 weeks of intermittent bright red blood per rectum with occasional melanotic stools in the setting of 2 months of generalized fatigue. He also reported postprandial abdominal pain with associated intermittent non-bilious and non-bloody vomiting and a 15-pound unintentional weight loss since symptom onset. This occurred in the context of a 2-year history of occasional, small-volume bloody stools, which had been previously been attributed to hemorrhoids. Outpatient complete blood count (CBC) revealed a hemoglobin of 4.5 g/dL, for which he was advised to present to the Emergency Department (ED).</p><p>There, the patient appeared tired but was in no acute distress. He was breathing comfortably on room air and fully alert and oriented. He denied neurologic, infectious, cardiopulmonary, genitourinary or dermatologic signs, and symptoms. His past medical history was notable only for hemorrhoids and his only prior surgery was orchiopexy in childhood. The patient denied recent sick contacts, travel or taking medications. Social history was pertinent for the patient immigrating from Guinea to New York City at the age of eleven, before relocating to Philadelphia one year prior to presentation. He notably lacked health insurance, and this was his first visit to a hospital in the United States. He reported occasional marijuana and social alcohol use but denied use of non-steroidal anti-inflammatory drugs (NSAIDs) or illicit drugs. Family history was significant for one grandparent with late onset colon cancer but otherwise unremarkable.</p><p>Vitals were significant for sinus tachycardia but otherwise within normal limits. Physical exam was notable for anicteric sclera, moderate conjunctival pallor, a normal cardiopulmonary exam, normoactive bowel sounds, and a non-tender, non-distended abdomen without hepatosplenomegaly. Rectal exam revealed light brown, heme-negative stool in vault. Extremities were warm and well-perfused without rashes or petechiae.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1">| Differential diagnosis, investigations, and treatment</head><p>In the ED, the patient's CBC was notable for a normocytic anemia with a hemoglobin (Hgb) of 4.3 g/dl, mean corpuscular volume (MCV) of 94 fl, and profoundly elevated red cell distribution width (RDW) &gt;40.0%. Notably, the differential did not show peripheral eosinophilia. The patient was also thrombocytopenic with platelets of 80,000/μl. Leukocyte count was initially normal, but he was transiently leukopenic on hospital days 3 and 4, with a nadir of 3400/μl. The patient received 3 units of packed red blood cells (pRBCs) with an appropriate increase in his Hgb to 8.1 g/dl.</p><p>Further laboratory studies demonstrated an elevated lactate dehydrogenase (LDH) of 6913 U/L, undetectable haptoglobin, and increased total and indirect bilirubin (1.6 and 1.2 mg/dl, respectively), consistent with hemolysis. Liver function tests were notable for mild transaminitis, with alanine transaminase (ALT) of 66 U/L and aspartate transaminase (AST) of 192 U/L alkaline phosphatase, however, was normal. Peripheral blood smear showed marked red blood cell anisocytosis, with rare schistocytes, ovalocytes, and numerous teardrop cells noted (Figure <ref type="figure" target="#fig_0">1</ref>). No parasites were visualized in the peripheral blood.</p><p>Direct Coombs' testing was negative, ruling out autoimmune hemolysis. Fibrinogen and coagulation studies including PT/PTT/INR were normal, which along with the only rare schistocytes on peripheral smear made a thrombotic microangiopathy less likely. Erythrocyte G6PD activity assay was not performed as this may be falsely normal in G6PD-deficient patients in the setting of active hemolysis. Various microbes can cause hemolysis and/or cytopenias, but human immunodeficiency virus (HIV) IgG, rapid plasma reagin (RPR), Interferon gamma (IFN)-γ release assay, Ehrlichia polymerase chain reaction (PCR), Anaplasma PCR, and Babesia IgG were all negative. Sickle cell preparation and Hgb electrophoresis were negative for underlying hemoglobinopathy. Parvovirus B19 can cause red cell aplasia even without sickle cell disease/trait but PCR was negative for active infection.</p><p>The striking anisocytosis suggested multiple pathologic processes producing cell populations of different sizes. The absolute reticulocyte count was 36.0 (2.7%), suggesting an inappropriately hypoproliferative erythropoietic response to anemia. Iron and transferrin saturation were slightly elevated (187 μg/dl and 58%, respectively), with normal transferrin and elevated ferritin (411.8 ng/ml), consistent with anemia of chronic inflammation. Serum vitamin B12 levels were decreased (116 pg/ml), suggesting a megaloblastic contribution to the anemia and anisocytosis. Folate was near the lower limit of normal (9 ng/ml). The patient was started on oral vitamin B12 supplementation at a dose of 2000 mcg daily while inpatient.</p><p>Though teardrop cells can be seen in vitamin B12 deficiency, iron deficiency, and thalassemia, they are classically associated with anemias due to bone marrow infiltration, or myelophthisis. <ref type="bibr" target="#b1">2</ref> Such processes include myelofibrosis (primary or arising from myelodysplasia), malignancy (hematologic or metastatic carcinomas of the breast, prostate, etc.), lipid storage diseases, and granulomatous inflammation, including miliary tuberculosis and sarcoidosis. <ref type="bibr" target="#b2">3</ref> In this patient, the numerous teardrop cells appreciated on peripheral smear in the setting of a hypoproliferative reticulocyte count warranted a bone marrow biopsy to rule out myelophthisic anemia. Pathology showed a hypercellular (95%) marrow with erythroid and megakaryocytic hyperplasia, normal myeloid and erythroid development, normal lymphocyte number and morphology, and no fibrosis or metastatic disease (Figure <ref type="figure">2</ref>). While non-specific, these findings were most consistent with the vitamin B12 deficiency, albeit with the absence of prototypic megaloblastic morphology due to the coexistent iron-deficient hematopoiesis.</p><p>Upper endoscopy and colonoscopy were also performed to evaluate the patient's history of gastrointestinal bleeding. Biopsies of the gastric mucosa demonstrated chronic inflammation, intestinal metaplasia, and endochromaffin cell hyperplasia consistent with atrophic gastritis (Figure <ref type="figure">3</ref>). H. pylori immunohistochemistry was negative. Anti-parietal cell antibodies were also negative but anti-intrinsic factor antibodies returned positive. In light of the patient's low vitamin B12 and atrophic gastritis, this was most consistent with pernicious anemia. During the colonoscopy, direct visual inspection revealed grossly normal enteric mucosa except in the rectum, where there was patchy erythema (Figure <ref type="figure" target="#fig_2">4</ref>). Histopathology from rectal biopsy demonstrated schistosoma forms with multinucleated giant cell inflammatory reactions (Figure <ref type="figure">5</ref>). As such, the patient's bleeding was attributed to chronic intestinal schistosomiasis. Of note, while stool microscopy is generally considered the gold standard for diagnosing schistosomiasis, rectal biopsies actually have higher diagnostic sensitivity. <ref type="bibr" target="#b3">4</ref> Rectal biopsies are particularly useful when there is a high clinical suspicion for schistosomiasis despite negative laboratory-based testing.</p><p>Praziquantel is the treatment of choice for schistosomiasis. <ref type="bibr" target="#b4">5</ref> Stool ova and parasite assay was performed to identify the Schistosoma species involved as the ideal dosing is somewhat species-dependent. <ref type="bibr" target="#b4">5</ref> However, no ova or parasites were visualized. Therefore, the patient was given a dose of 40 mg/ kg praziquantel empirically as this dose is appropriate for S. mansoni and S. hematobium, both of which are endemic to Guinea. <ref type="bibr" target="#b4">5</ref> The patient tolerated this treatment without appreciable side effects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2">| Outcome and follow-up</head><p>At the time of outpatient follow-up with infectious disease approximately 3 weeks post-discharge, the patient's symptoms of fatigue and hematochezia had resolved, and he had regained the 15 pounds of unintended weight loss. That week, the patient received his second and final dose of Praziquantel without complication. His vitamin B12 level at the time of initial follow-up with hematology was normal (643 pg/ml) and repeat CBC showed a now mild normocytic anemia (Hgb 12.8, MCV 88 fl) with improved RDW of 14.3%. As such, the patient was advised to reduce the dose of supplemental oral Vitamin B12 to 1000 mcg daily. Repeat studies were consistent with iron deficiency anemia (Ferritin 11.3 ng/ml), which had been previously masked by anemia of chronic inflammation, suggesting mobilization of iron stores accompanying the patient's improved hemoglobin. For this, the patient was started on oral ferrous sulfate 325 mg twice daily.</p><p>Given the patient's autoimmune atrophic gastritis, a repeat outpatient endoscopy was scheduled with gastroenterology for 3 months post-discharge for mapping and risk stratification for gastric cancer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3">| DISCUSSION</head><p>The natural history and spectrum of tissue involvement of schistosomiasis infection enables this parasite to induce a variegated array of clinical symptoms. Acute infections in naïve hosts result in localized dermatitis at the site of cercarial penetration, and subsequent dissemination, maturation of schistosomes, and egg-laying to trigger Acute Schistosomiasis (AS). However, in hosts living within endemic regions, AS is rare, presumably through in utero desensitization. <ref type="bibr" target="#b1">2</ref> Instead, these hosts have a prolonged infectious course as egg antigens within tissue parenchyma provoke granuloma formation. Classically, intestinal, hepatic, pulmonary, urinary, genital, and neurological functions can be compromised with established and chronic infection.</p><p>Our patient demonstrated a constellation of symptoms consistent with late chronic schistosomiasis infection. Notably, he emigrated from an endemic area of West Africa and presented with symptomatic anemia, months of vague GI symptoms, and intermittent episodes of melena and hematochezia. Intestinal schistosomiasis is thought to cause iron deficiency anemia through GI blood loss. Thus, these symptoms could be explained alone by intestinal schistosomiasis, which was ultimately confirmed by colonoscopy and subsequent biopsy.</p><p>However, further workup revealed multifactorial causes of this patient's anemia, which are not previously described in canonical cases of chronic schistosomiasis infection. Of note, he showed evidence of hemolysis without autoantibodies, pernicious anemia with atrophic gastritis, and a blood smear with significant tear drop cells. Mechanistic investigations have previously demonstrated that irradiated cercariae can result in an autoimmune hemolytic anemia. <ref type="bibr" target="#b2">3</ref> Our patient's vitamin B12 deficiency contributed to ineffective erythropoiesis and associated intramedullary destruction of RBC precursors, which in turn led to laboratory findings consistent with a hemolytic process including elevated LDH levels.</p><p>Micronutrient deficiency, including B12 and folate deficiency as observed in our patient, has been observed in chronic schistosomiasis, presumably from malabsorption and reduced dietary intake due to poor appetite. <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> Presence of dacrocytes is usually suggestive of a myelophthisic process, which is rare but has previously been identified in the bone marrow of a patient with schistosomiasis. <ref type="bibr" target="#b5">6</ref> However, our patient's bone marrow pathology was non-specific and did not demonstrate findings characteristic of a myelophthisic process including fibrosis or infiltrate. Finally, our patient uniquely had both schistosomiasis and pernicious anemia, and not solely B12 deficiency due to malabsorption, in contrast to prior cases.</p><p>The immune response to schistosomes drives the underlying symptomatology of this disease. <ref type="bibr" target="#b6">7</ref> As such, we postulate that the collection of these atypical features are further extensions of chronic schistosomiasis. How vitamin B12 deficiency and pernicious anemia are mechanistically related to the pathogenesis and immune response to schistosomiasis is deserving of further investigation, given that regions with the highest prevalence of B12 deficiency also bear the greatest burden of neglected tropical diseases. <ref type="bibr" target="#b7">8</ref> This case highlights the importance of thorough diagnostic evaluation of anemia as well as emphasizes unique manifestations of schistosomiasis.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>F I G U R E 1</head><label>1</label><figDesc>Peripheral blood smear. Peripheral blood smear notable for anisopoikilocytosis, numerous tear drop cells, rare schistocytes, without a leukoerythroblastic picture | 3 of 5 WILCOX et aL.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>F</head><figDesc>I G U R E 2 A-C: Pathology from core biopsy of bone marrow. Hematoxylin and eosin stain staining of the bone marrow core biopsy showing hypercellular marrow (95%) with erythroid and megakaryocytic hyperplasia with mildly left-shifted granulopoiesis. There neither an abnormal infiltrate nor increased fibrosis U R E 3 A-C: Pathology from biopsy of stomach. Fragments of benign gastric mucosa showing chronic inflammation and focal intestinal metaplasia. Chromogranin immunostain reveals nodular endochromaffin cell hyperplasia consistent with chronic atrophic gastritis</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>F I G U R E 4</head><label>4</label><figDesc>Colonoscopy images of distal rectum. Colonoscopy showed normal perianal and digital rectal examinations were normal. There was patchy moderate erythema in the distal rectum. The terminal ileum and the rest of the colon appeared normal F I G U R E 5 A and B: Pathology from biopsy of colonic rectum. Schistosoma forms within colonic mucosa with mild acute inflammation and focal presence of multinucleated giant cells</figDesc></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ACKNOWLEDGMENTS</head><p>Published with written consent of the patient.</p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AVAILABILITY STATEMENT</head><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CONFLICTS OF INTEREST</head><p>The authors have no funding sources or conflicts of interest to disclose.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>NSW, CT, AJC, MTT, LZ and JD played a substantial role in data analysis, interpretation, manuscript preparations and revisions. RCM, AGL, AB, HM, LJG and LMK substantially contributed to data analysis, interpretation and manuscript revisions. All authors have given final approval for the manuscript to be published and are accountable for the accuracy and integrity of the paper.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ETHICAL STATEMENT</head><p>Ethics approval was not required for this study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CONSENT STATEMENT</head><p>All the listed authors consent for publication.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PATIENT CONSENT</head><p>The patient provided written consent ahead of submission.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Worldwide prevalence of anaemia, WHO Vitamin and Mineral Nutrition Information System</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mclean</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cogswell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Egli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wojdyla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>De Benoist</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Public Health Nutr</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="444" to="454" />
+			<date type="published" when="1993">1993-2005. 2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">B cell sensitization to helminthic infection develops in utero in humans</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>King</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Malhotra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mungai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">160</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="3578" to="3584" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Mechanisms involved in the anaemia of schistosomiasis</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Mahmoud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Woodruff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trans R Soc Trop Med Hyg</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="75" to="84" />
+			<date type="published" when="1972">1972</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Hepatosplenic schistosomiasis: playing hide-and-seek with an elusive parasite</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baekby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Glerup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Stribolt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Tarp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ Case Rep</title>
+		<imprint>
+			<date type="published" when="2017">2017. 2017-219437</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Schistosomiasis: nutritional implications</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Akpom</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Rev Infect Dis</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="776" to="782" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Schistosomal eggs identified on bone marrow biopsy</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Leday</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Blood</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">1219</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title/>
+		<author>
+			<persName><surname>Schistosomiasis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Disease Primers</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">14</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Neglected tropical diseases and vitamin B12: a review of the current evidence</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Layden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Täse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Finkelstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trans R Soc Trop Med Hyg</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="423" to="435" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

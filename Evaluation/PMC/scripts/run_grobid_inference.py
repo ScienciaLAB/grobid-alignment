@@ -1,9 +1,13 @@
 import logging
 import os
 from grobid_client.grobid_client import GrobidClient
+from dotenv import load_dotenv
+
+load_dotenv()
+GROBID_SERVER = os.getenv("GROBID_SERVER")
 
 logging.basicConfig(
-    level=logging.INFO,  #
+    level=logging.INFO,  
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
         logging.StreamHandler() 
@@ -16,19 +20,19 @@ try:
     logger.info("Starting GROBID processing setup...")
     os.makedirs("./results/grobid", exist_ok=True)
     client = GrobidClient(
-        grobid_server="https://Sanawnaw-grobid-dev.hf.space", 
+        grobid_server=GROBID_SERVER, 
         timeout=300
     )
     logger.info(f"Initialized GROBID client with server: {client.config['grobid_server']}")
     logger.info("Starting GROBID processing...")
     client.process(
         service="processFulltextDocument",
-        input_path="../data/input/PMC_PDF",
+        input_path="../data/pmc_oa/PDFs",
         output="../data/output/results/grobid",
         json_output=True,
-        markdown_output=True,
+        #markdown_output=True,
         #tei_coordinates=True,
-        n=5
+        n=2
     )
     logger.info("GROBID processing completed.")
 

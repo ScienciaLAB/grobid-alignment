@@ -1,0 +1,2024 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Iron and cancer: overview of the evidence from population-based studies",
+    "authors": [
+      "Rola Zeidan",
+      "Hyung-Suk Yoon",
+      "Jae Yang",
+      "Amin Sobh",
+      "Dejana Braithwaite",
+      "Robert Mankowski",
+      "Christian Leeuwenburgh",
+      "Stephen Anton"
+    ],
+    "doi": "10.3389/fonc.2024.1393195",
+    "hash": "065DCEC52FB38805CCB20AB0C3CB12B6",
+    "publication_date": "2024-08-23",
+    "publication_year": 2024,
+    "publisher": "Frontiers Media SA",
+    "journal": "Frontiers in Oncology",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Iron is an essential nutrient required for various physiological processes in the body. However, iron imbalance can potentially contribute to initiating and promoting cancer development. Epidemiological studies have investigated the relationship between dietary iron intake and the risk of different types of cancer, yet, not all studies have consistently shown a significant association between dietary iron and cancer risk. Also, studies have shown different effects of dietary heme and non-heme iron intake on cancer risk. While some epidemiological studies suggest a possible link between high dietary iron (mainly heme-iron) intake and increased cancer risk, the evidence remains inconsistent. Moreover, multiple iron biomarkers, which can mirror physiological iron status, have demonstrated varied correlations with the risk of cancer, contingent upon the specific biomarker analyzed and the type of cancer being investigated. Here, we have investigated the current evidence on the potential relationship between dietary iron intake on one hand, and iron biomarkers on the other hand, with the risk of developing different types of cancer, including breast, prostate, lung, pancreatic, colon, colorectal, and liver cancers. Further research is warranted to better understand the complex relationship between dietary iron, physiological iron and cancer development. Future research should account for factors that affect and interact with dietary iron and physiological iron levels, such as genetic susceptibility, overall diet quality, and lifestyle habits.",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_cbd89b94",
+      "text": "Iron is an indispensable mineral that plays crucial roles in multiple physiological processes including oxygen transport and DNA synthesis (1). Given the importance of iron for proper functioning of cells and organs, iron levels need to be maintained within recommended ranges. Iron imbalance, whether it is an overload or a deficiency, can severely impact normal biological processes (2) and induce several pathologies (3,4). One of the detrimental effects of cellular iron overload is cancer, where iron can induce free radicals that can initiate and promote carcinogenesis (5). Similarly, iron deficiency has been shown to promote cancer progression. Anemia for instance has been associated with several types of cancers including cervical, colorectal and gastrointestinal cancers (6)(7)(8). Since the human body lacks a regulated excretory pathway for excess iron, dietary iron absorption is a critical factor in maintaining physiological iron levels (1). Iron balance is primarily regulated through the regulation of intestinal iron absorption from dietary sources (9). Importantly, physiological iron levels in the body are influenced by dietary iron consumption, as the body absorbs iron from food to maintain optimal levels (1). Even though iron can be recycled, the body requires a consistent supply of iron to meet its metabolic needs and maintain adequate iron stores and replenish daily iron losses (1). This supply of iron is provided by dietary iron intake. Dietary iron exists as heme iron from animal products, which is highly bioavailable and essential for older adults due to absorption issues, and as non-heme iron which is mostly from plant-based sources, with heme iron being the bigger contributor (4). Although heme iron constitutes a smaller portion of dietary iron, it is absorbed more efficiently and has a higher bioavailability than the non-heme iron (4). Non-heme iron absorption can be affected by factors such as duodenal pH and its intestinal absorption can be enhanced by co-consumption of vitamin-C rich foods (4). Thus dietary iron intake directly influences physiological iron levels (1). Therefore, a balanced dietary iron intake would help maintain normal physiological iron levels (1,4). For more details, the readers are prompted to refer to our review titled \"Iron homeostasis in older adults: balancing nutritional requirements and health risks\" (4).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 139,
+          "offset_end": 142
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "(2)",
+          "offset_start": 385,
+          "offset_end": 388
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(3,",
+          "offset_start": 420,
+          "offset_end": 423
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4)",
+          "offset_start": 423,
+          "offset_end": 425
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5)",
+          "offset_start": 576,
+          "offset_end": 579
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(6)",
+          "offset_start": 784,
+          "offset_end": 787
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(7)",
+          "offset_start": 787,
+          "offset_end": 790
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "(8)",
+          "offset_start": 790,
+          "offset_end": 793
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 955,
+          "offset_end": 958
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 1070,
+          "offset_end": 1073
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 1232,
+          "offset_end": 1235
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 1411,
+          "offset_end": 1414
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(4)",
+          "offset_start": 1720,
+          "offset_end": 1723
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(4)",
+          "offset_start": 1879,
+          "offset_end": 1882
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(4)",
+          "offset_start": 2044,
+          "offset_end": 2047
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1)",
+          "offset_start": 2120,
+          "offset_end": 2123
+        },
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "(1,",
+          "offset_start": 2220,
+          "offset_end": 2223
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4)",
+          "offset_start": 2223,
+          "offset_end": 2225
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "(4)",
+          "offset_start": 2388,
+          "offset_end": 2391
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_a4ba6e75",
+      "text": "Iron imbalance can occur in two ways: overload or deficiency. While iron overload is characterized by excessive accumulation of iron in the body, iron deficiency occurs when there is an insufficient amount of physiologically available, circulating iron (10). Iron overload has been shown to promote tumor growth by providing a favorable environment for cancer by several mechanisms such as inducing oxidative DNA damage (11), which can lead to mutagenesis and carcinogenesis. Additionally, excess iron can generate reactive oxygen species that can result in damaging cellular components, mainly lipids and DNA -Figure 1A. Lipid peroxidation leads to mitochondrial damage and dysregulation of mitophagy, both of which are implicated in carcinogenesis and tumor progression (12, 13). Mechanistically, ferrous iron (Fe 2+ ) can react with hydrogen peroxide to produce a hydroxyl radical through the fenton reaction (14). The produced hydroxyl radical can further react with superoxides (a byproduct of cellular respiration) to produce larger amounts of hydroxyl radicals through a cycle known as the Haber-Weiss reaction (14).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(10)",
+          "offset_start": 253,
+          "offset_end": 257
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(11)",
+          "offset_start": 420,
+          "offset_end": 424
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(14)",
+          "offset_start": 912,
+          "offset_end": 916
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(14)",
+          "offset_start": 1118,
+          "offset_end": 1122
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_3181ba7d",
+      "text": "Iron deficiency on the other hand, can jeopardize the immune system's surveillance ability to detect and eliminate cancer cells, therefore facilitating tumor progression (15) -Figure 1B. Also, anemia due to iron deficiency (a condition that usually develops from long-term or severe iron deficiency) has been linked to DNA damage through several potential and unverified mechanisms (16). Additionally, insufficient iron levels can impair DNA repair mechanisms since iron is an essential cofactor for several enzymes that play an essential role in DNA replication, DNA repair, and cell cycle progression (17). Notably, women and girls in the reproductive years are at a higher risk of developing iron deficiency anemia due to the menstrual cycle, potentially increasing their risk for certain cancers (18).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(17)",
+          "offset_start": 603,
+          "offset_end": 607
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "(18)",
+          "offset_start": 800,
+          "offset_end": 804
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_119739f5",
+      "text": "In general, dietary iron intake (both heme iron and non heme iron, although the evidence for heme iron association with cancer appears to be more prominent) has been associated with an increased risk of several types of cancer including, breast, prostate, lung, pancreatic, colon and colorectal, as well as liver cancers (14). Notably, familial genetic factors, such as variations in iron metabolism genes (e.g., HFE mutations), can influence iron absorption and storage, leading to higher iron levels that generate reactive oxygen species (ROS) and increase the risk of cancer (19,20). Despite the growing body of evidence linking both iron overload and deficiency to cancer, these findings primarily stem from epidemiological studies. Systematic confirmation of these observation remains challenging due to the intricate redundancy in the mechanisms that maintain iron homeostasis.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "(14)",
+          "offset_start": 321,
+          "offset_end": 325
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "(19,",
+          "offset_start": 578,
+          "offset_end": 582
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "20)",
+          "offset_start": 582,
+          "offset_end": 585
+        }
+      ],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_74d2e46c",
+      "text": "In most population-based research to date, measuring dietary iron intake (i.e., total, heme, and non-hem iron) or biochemical iron markers has typically been used as a proxy for determining an individual's iron status. However, there remains substantial debate about whether dietary iron contributes to physiological iron status, as well as risk of cancer development and progression. Here we briefly describe findings of epidemiological studies examining the association between dietary and physiological iron with different types of cancer.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Introduction"
+    },
+    {
+      "id": "p_189cbb19",
+      "text": "As this is a narrative review, articles were selected based on their relevance to the topic rather than strict inclusion and exclusion criteria. Although our review is not systemic in nature, a search strategy, described below, has been utilized to find relevant literature. Pubmed was searched using suitable keywords for each section, and the selected keywords were based on the following considerations: 1) the medical and scientific terms pertaining to the focus of each section, 2) the population of cancer patients (focusing on adults not pediatric patients), and 3) the research methodology used, focusing mainly on meta-analyses of the literature, as well as case-control, cohort and epidemiological studies. The search was unrestricted by publication date, with higher emphasis on more recent publications. Only English-language articles were considered. The search was driven by content; however, inclusion criteria encompassed studies offering valuable insights, theoretical frameworks, or empirical evidence pertinent to the correlation of dietary and physiological iron with cancer risk. Studies lacking relevance or methodological rigor were excluded based on the authors' judgment. Additional references were sourced from the literature cited.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Methodological considerations"
+    },
+    {
+      "id": "p_fe9330c1",
+      "text": "After 16 years of follow-up for 536,969 middle-aged and older Americans, the NIH-AARP Diet and Health Study reported that heme iron intake was significantly associated with a 10%-15% increase in cancer (all types) incidence. Interestingly, epidemiological evidence indicates that top non-gender specific cancers correlated with dietary iron intake are GI cancers (specifically colon and colorectal) and lung cancers (21). Several studies concluded that correlation between dietary iron intake and cancer risk depends on the type of dietary iron. Heme iron specifically can act as a nitrosating agent, forming compounds that are known to be carcinogenic (21). For instance, while total iron consumption may lower the risk of esophagus cancer, heme iron intake may increase the risk of developing it (22). Other studies have investigated the association between dietary iron intake and different types of cancer as shown below.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(22)",
+          "offset_start": 798,
+          "offset_end": 802
+        }
+      ],
+      "head_section": "Dietary iron and cancer"
+    },
+    {
+      "id": "p_1f0b0999",
+      "text": "Dietary iron has been shown to affect the expression of tumor specific genes (specifically adenomas polyposis coli or APC) and can induce KRAS (Kirsten rat sarcoma viral oncogene homolog) mutations, promoting the risk of colon and colorectal cancers (23). A meta-analysis by Fonseca-Nunes et al. incorporating 59 epidemiologic studies published between 1995 and 2012 reported that an increase of 1 mg/day in heme iron intake was associated with an 8% increased risk of colorectal cancer and 12% increase in colon cancer (21). In contrast, a meta-analysis of 9 case-control or cohort studies reported a 17%-27% decreased risk of colorectal cancer with dietary iron intake (and supplemental iron intake), but a 23% increased risk associated with dietary heme iron (24). The European Prospective Investigation into Cancer and Nutrition (EPIC) study also showed a 20% risk reduction in colorectal cancer associated with dietary non-heme iron only among men, indicating a potential sex-specific association between iron intake and cancer risk (25). On the other hand, a recent study revealed no association between total (heme and nonheme), heme or non-heme iron intake with the risk of developing colorectal cancer in women, and a similar, with non-significant association of heme with colorectal cancer in men (25). Additionally, the same study showed an inverse association of non-heme iron intake and colorectal cancer only in men (25).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "(23)",
+          "offset_start": 250,
+          "offset_end": 254
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(24)",
+          "offset_start": 762,
+          "offset_end": 766
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(25)",
+          "offset_start": 1038,
+          "offset_end": 1042
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(25)",
+          "offset_start": 1307,
+          "offset_end": 1311
+        }
+      ],
+      "head_section": "Colon and colorectal cancer"
+    },
+    {
+      "id": "p_442f62ba",
+      "text": "A pooled analysis of the stop consortium revealed that total dietary iron intake was inversely associated with gastric cancer, and that adjustment by meat and fruit/vegetable intake had no effect on the results (26). A dose-response meta-analysis of five studies revealed that an increase of 5 mg/day in total iron intake was associated with a 15% reduction in esophageal cancer risk, but an increase of 1 mg/day in heme iron was associated with a 21% risk increase (27). A recent pooled analysis of 11 case-control studies found a 36%-37% risk reduction associated with dietary iron intake and gastric cancer risk (26). In addition, the NIH-AARP study of 322,846 older Americans who were followed-up for an average of 9.2 years showed a non-significant positive association between iron intake and pancreatic cancer (28), but when restricted to heme iron from red meat, a 32% increased risk of pancreatic cancer was observed among men.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "(26)",
+          "offset_start": 211,
+          "offset_end": 215
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "(27)",
+          "offset_start": 466,
+          "offset_end": 470
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "(26)",
+          "offset_start": 615,
+          "offset_end": 619
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "(28)",
+          "offset_start": 817,
+          "offset_end": 821
+        }
+      ],
+      "head_section": "Other GI tract cancers"
+    },
+    {
+      "id": "p_7b93982f",
+      "text": "Lung cancer patients have elevated levels of interleukin-6 (IL-6), which can upregulate hepcidin (29) (a systemic iron availability regulatorfor more information on iron homeostasis regulation, refer to our review titled \" Iron and Organismal Aging\" (1)). Hepcidin can decrease systemic iron bioavailability, inducing cancer-related anemias, and also increasing the cellular iron load, increasing cellular redox stress, further contributing to cancer risk (29). Dietary iron intake has been correlated with an increase in the risk and incidence of lung cancer. The evidence on the association between heme iron consumption and the risk of lung cancer has been inconsistent, however. As such, Fonseca-Nunes and colleagues' meta-analysis revealed that an increase of 1 mg/day in heme iron consumption was associated with a 12% elevated likelihood of developing lung cancer (21). Similarly, the EPIC study found that after controlling for smoking history and other risk factors, heme iron intake was associated with a 16% increased risk of lung cancer (while non-heme iron was associated with a 10% decreased risk of lung cancer) (30). Contrarily, the Rotterdam Study (a prospective cohort study of 5,435 adults aged ≥55 who were followed-up for 22 years) showed a 42% decrease in lung cancer risk in relation to heme iron intake (31). Meanwhile, a meta-analysis of five lung cancer studies yielded a null association between heme iron intake and lung cancer risk (32). Similarly, a recent study revealed no association between dietary iron intake (total heme and non-heme) and lung cancer in the population analysed (33). However, the same study indicated gender-specific positive association between heme iron intake and lung cancer risk only in women (25).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "(29)",
+          "offset_start": 456,
+          "offset_end": 460
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "(30)",
+          "offset_start": 1127,
+          "offset_end": 1131
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "(31)",
+          "offset_start": 1327,
+          "offset_end": 1331
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(32)",
+          "offset_start": 1461,
+          "offset_end": 1465
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "(33)",
+          "offset_start": 1614,
+          "offset_end": 1618
+        }
+      ],
+      "head_section": "Lung cancer"
+    },
+    {
+      "id": "p_e807827e",
+      "text": "Interestingly, elevated iron levels can affect estrogen metabolism, contributing to breast tumor initiation, and alteration of iron metabolism in macrophages foster breast tumor progression (34). Several studies indicated a deleterious effect of increased dietary heme iron on breast cancer incidence risk (35). The meta-analysis by Fonseca-Nunes et al. mentioned above, reported that an increase of 1 mg/day in heme iron intake was associated with a 3% increased risk of breast cancer (21). Another meta-analysis of 16 breast cancer studies showed a 12% increased risk due to heme iron intake but no associations with total dietary or supplemental iron intake (36). As for endometrial cancer, a study has revealed a slight favorable correlation between dietary heme iron, overall iron, and liver consumption, and the risk of developing endometrial cancer. Conversely, the same study revealed no notable statistically significant connections found between the consumption of other types of red and processed meats and the risk of endometrial cancer (37).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "(34)",
+          "offset_start": 190,
+          "offset_end": 194
+        }
+      ],
+      "head_section": "Gender specific cancer 3.4.1 Female-specific cancers"
+    },
+    {
+      "id": "p_b67f86f9",
+      "text": "In terms of prostate cancer risk, the EPIC study did not find a significant association for heme iron intake (38), while the NIH-AARP Diet and Health Study, analyzing 175,343 US men aged 50-71 years, showed a 9%-28% increased risk in relation to heme iron intake depending on stage (39).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b33",
+          "text": "(38)",
+          "offset_start": 109,
+          "offset_end": 113
+        }
+      ],
+      "head_section": "Male-specific cancer"
+    },
+    {
+      "id": "p_0e86cc34",
+      "text": "Taken together, a positive association between heme iron intake and several types of cancers was observed. On the other hand, nonheme iron intake was associated with a reduced risk of lung cancer (in both sexes) and colorectal cancer in men. Figure 2A. Thus, it is hard to define the exact impact of dietary iron intake on carcinogenesis and tumor progression yet from an epidemiologic angle. For instance, while Fonseca-Nunes et al.'s meta-analysis revealed an association of increased dietary iron intake and the cancers mentioned above, including colon, colorectal, breast and lung cancers, they found no significant association with other cancers due to the lack of relevant studies and heterogeneity across studies reported. The inconsistencies observed might be partially explained by variations in dietary assessment, measurement errors, and heterogeneity across baseline characteristics of the study participants. Additionally, gender difference in the correlation between dietary iron intake and the risk of certain cancers exists but is not always prominent, necessitating further focused investigation to better understand the gender differences of dietary iron-induced risk of cancer. A large-scale, prospective investigation incorporating a precise method for diet assessment and specific types of cancers is required to provide evidence of the potential application of dietary iron as a novel, modifiable factor for cancer prevention.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Synopsis"
+    },
+    {
+      "id": "p_373149ef",
+      "text": "In addition to dietary iron intake, iron status can be assessed by measuring blood levels of total iron, transferrin, transferrin saturation (TSAT), total iron-binding capacity, and ferritin. Serum iron is known as a less specific marker for body iron stores, but ferritin and TSAT have been recognized as excellent indicators of body/tissue iron stores (21, 40). Some populationbased studies have evaluated the association of these iron biomarkers with cancer, but no conclusions have been reached yet. Here we present the results of meta-analysis studies that assessed the association between specific blood iron markers (total iron, transferrin, transferrin saturation (TSAT), total iron-binding capacity, and ferritin) and different cancer types.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Physiological iron status and cancer"
+    },
+    {
+      "id": "p_56c28726",
+      "text": "Both iron overload and iron deficiency have been implicated in colorectal cancer (41). A meta-analysis of four observational studies found the null associations for serum ferritin, serum iron, and TSAT with colorectal cancer (24). Meanwhile, in a nested case-control study (130 colorectal cases and 260 matched controls) within the Cancer Prevention Study, serum ferritin was associated with a 60% decreased risk of colorectal cancer (42). Colon cancer also showed an 80%-90% risk reduction in relation to serum ferritin, serum iron, and transferrin saturation, but a 4.7-fold increased risk with unsaturated iron binding capacity (42). Similarly, a study in Korea showed an inverse association between serum ferritin levels and the risk of developing colorectal cancer (43). Also, a large case cohort study revealed that lower levels of plasma ferritin are associated with an increased risk of gastrointestinal cancer (44). A nested case-control study within EPIC-Heidelberg Study, including colorectal cancer, indicated that serum iron, transferrin, or TSAT were not associated with risk of colorectal cancers, as well as cancer mortality. Similarly, a recent study revealed no association between liver iron content and colorectal cancer risk (45). (A)-The intriguing link between dietary iron and cancer remains a topic ripe for investigation. Epidemiological studies can help investigate the current link between dietary iron intake and cancer. Current findings indicate a positive association between heme iron intake (panel A left) and colorectal, breast and pancreatic cancer, no association between heme iron intake and prostate cancer, and conflicting evidence with lung cancer. As for non-heme iron intake (panel A right), studies have revealed a reduction in lung and colorectal cancer, no association with the risk of breast and pancreatic cancer but no evidence on the link between non-heme iron intake and liver and lung cancer. (B)-Figure showing the link between different iron biomarkers and the risk of different types of cancer. Current evidence reveal no association between serum iron and TSAT with colorectal cancer, yet as for serum ferritin, the evidence of its correlation with colorectal cancer remains conflicting. This is similar to the association lung cancer with serum iron levels and TSAT where different studies showed conflicting results. The evidence is more consistent for liver cancer, where serum ferritin and TSAT were correlated with an increased risk, where as study sesults on the correlation between serum iron levels and liver cancers were inconsistent.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "(41)",
+          "offset_start": 81,
+          "offset_end": 85
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(24)",
+          "offset_start": 225,
+          "offset_end": 229
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(42)",
+          "offset_start": 434,
+          "offset_end": 438
+        },
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(42)",
+          "offset_start": 631,
+          "offset_end": 635
+        },
+        {
+          "type": "bibr",
+          "target": "#b38",
+          "text": "(43)",
+          "offset_start": 770,
+          "offset_end": 774
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(44)",
+          "offset_start": 919,
+          "offset_end": 923
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "(45)",
+          "offset_start": 1246,
+          "offset_end": 1250
+        }
+      ],
+      "head_section": "Colon and colorectal cancer"
+    },
+    {
+      "id": "p_4da9b08c",
+      "text": "Some lung cancer patients revealed high levels of serum ferritin (29). A meta-analysis by Ramirez-Carmona et al., of observational studies comparing serum ferritin levels between healthy adults and cancer patients reported higher ferritin levels in lung cancer patients (Standardized mean difference=1.72). Similarly, a meta-analysis of case-control studies showed significantly higher levels of serum ferritin and TSAT among lung cancer cases (SMD=0.235 and SMD=0.07, respectively), but significantly lower levels of serum transferrin concentrations (SMD=-0.591) (32). A nested casecontrol study within EPIC-Heidelberg Study, including lung cancer and other cancer types (see below) reported that serum iron, transferrin, or TSAT were not associated with risk of lung cancer development. On the other hand, a more recent study on the correlation of serum iron with the risk of lung cancer, revealed a causal correlation between serum iron, ferritin, transferrin, transferrin saturation and lower risk of lung squamous cell carcinoma, potentially suggesting a protective effect of iron (46).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "(29)",
+          "offset_start": 65,
+          "offset_end": 69
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(32)",
+          "offset_start": 564,
+          "offset_end": 568
+        },
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "(46)",
+          "offset_start": 1086,
+          "offset_end": 1090
+        }
+      ],
+      "head_section": "Lung cancer"
+    },
+    {
+      "id": "p_654c2257",
+      "text": "A meta-analysis of nine nested case-control or cohort studies showed that liver cancer risk was raised by 1.49 -to 2.47-fold increases in iron biomarkers such as serum ferritin and serum iron with substantial heterogeneity across studies (47). Similarly, a large case cohort study showed that iron overload as well as higher levels of serum ferritin are associated with an increased liver cancer riks (44). A large cohort study of 309,443 Taiwan adults showed that high serum iron levels were linked to a 2.98-fold increase in the risk of developing liver cancer (48). However, a nested case-control study showed no association between serum iron levels and primary liver cancer incidence (49). As for TSAT, it has been correlated with an increase in the risk liver cancer in both men and women (50), as well as in increasing the risk of hepatocellular carcinoma, particularly in people with a non-alcoholic fatty liver disease (51).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "(47)",
+          "offset_start": 238,
+          "offset_end": 242
+        },
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(44)",
+          "offset_start": 401,
+          "offset_end": 405
+        },
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "(48)",
+          "offset_start": 563,
+          "offset_end": 567
+        },
+        {
+          "type": "bibr",
+          "target": "#b44",
+          "text": "(49)",
+          "offset_start": 689,
+          "offset_end": 693
+        }
+      ],
+      "head_section": "Liver cancer"
+    },
+    {
+      "id": "p_d5ed00c5",
+      "text": "The meta-analysis mentioned above by Ramirez-Carmona et al. reported higher ferritin levels among all cancer patients (standardized mean difference [SMD]= 3.07, 95% CI=1.96-4.17), especially for head and neck cancer (SMD=3.88), pancreatic cancer (SMD=6.79), and renal cell carcinoma (SMD=1.77) (52). This study also revealed much higher ferritin levels among cancer patients with advanced stages than among cancer-free adults (SMD=4.89 for stage III and SMD=8.40 for stage IV), indicating the potential of ferritin as a cancer biomarker. Similarly, another study revealed that high serum ferritin levels are associated with an increased risk of pancreatic cancer (53).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b47",
+          "text": "(52)",
+          "offset_start": 294,
+          "offset_end": 298
+        },
+        {
+          "type": "bibr",
+          "target": "#b48",
+          "text": "(53)",
+          "offset_start": 663,
+          "offset_end": 667
+        }
+      ],
+      "head_section": "Other types of cancer"
+    },
+    {
+      "id": "p_cf8399e5",
+      "text": "A meta-analysis of 11 prospective studies investigating the associations between iron markers and breast cancer risk found a 22% increased risk associated with serum/plasma iron, but not for ferritin, transferrin saturation, or total iron-binding capacity (36). A nested case-control study within EPIC-Heidelberg Study, including breast cancer (n=627), prostate cancer (n=554), and cancer deaths (n=759), reported that pre-diagnostic serum concentrations of ferritin were associated with a 30%-33% decreased risk of developing or dying from breast cancer, but serum iron, transferrin, or TSAT were not associated with risk of prostate cancer as well as cancer mortality (54). On the other hand, a recent analysis from the NHANES survey data revealed an association between serum soluble transferrin receptor levels with male-and female-specific cancers of prostate, testis, breast, cervix, ovary and uterus (55).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b49",
+          "text": "(54)",
+          "offset_start": 670,
+          "offset_end": 674
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "(55)",
+          "offset_start": 907,
+          "offset_end": 911
+        }
+      ],
+      "head_section": "Other types of cancer"
+    },
+    {
+      "id": "p_53892bd9",
+      "text": "In the Taiwan cohort study mentioned above, low and high levels of serum iron (<60 mg/dL or ≥140 mg/dL) were associated with a 18%-37% increased risk of developing any kinds of cancer and a 30% to 62% higher risk of dying from any cancers, highlighting a J-shaped association between serum iron and cancer (48). Furthermore, a study on nasopharyngeal cancer patients indicated an abundance of functional iron deficiency in the studied group, with serum iron, total iron binding capacity and transferrin being significantly lower than in their healthy counterparts (56). In addition, the Second National Health and Nutrition Examination Survey including 3,000 men and 3,244 women found a 82%-86% increase in cancer mortality associated with serum iron and TSAT (57). Also, interestingly, a recent study revealed that hair iron levels (although not particularly physiological), are significantly associated with the risk of esophageal squamous cell carcinoma (58).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b43",
+          "text": "(48)",
+          "offset_start": 306,
+          "offset_end": 310
+        },
+        {
+          "type": "bibr",
+          "target": "#b51",
+          "text": "(56)",
+          "offset_start": 564,
+          "offset_end": 568
+        },
+        {
+          "type": "bibr",
+          "target": "#b52",
+          "text": "(57)",
+          "offset_start": 760,
+          "offset_end": 764
+        }
+      ],
+      "head_section": "Other types of cancer"
+    },
+    {
+      "id": "p_ac29a270",
+      "text": "While some studies suggest potential associations between certain physiological iron biomarkers and the risk of cancer development, results vary among cancer types (Figure 2B). For colon and colorectal cancer, mixed findings were observed with serum ferritin, iron, and transferrin saturation. In lung cancer, higher ferritin levels were consistently found among patients, but the correlation between other iron biomarkers and lung cancer was not consistent. Liver cancer risk was raised with elevated serum ferritin and iron levels. Additionally, elevated ferritin levels were noted across various cancer types, particularly in advanced stages. However, breast cancer risk was associated with increased serum/ plasma iron levels but not ferritin or transferrin saturation. These findings underscore the complex relationship between different iron biomarkers and the risk of different cancer developments, necessitating further research to elucidate underlying mechanisms and clinical implications.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Synopsis"
+    },
+    {
+      "id": "p_acccf2d6",
+      "text": "Overall, dietary heme iron intake levels have been associated with several types of cancer, some more prominently than others. Specifically, dietary intake of heme iron has been consistently associated with colorectal, pancreatic and breast cancers but less consistently with prostate and lung cancers. On the other hand, dietary non-heme iron intake levels have been associated with a decreased risk of lung and colorectal cancers. Interestingly, the association between dietary iron intake and the risk of cancer appears to be gender-specific in some instances, warranting further research. Physiological blood iron markers, however, were less consistently associated with different cancer types. For instance, higher ferritin levels but lower transferrin levels were associated with an increased risk of lung cancer.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_3873c909",
+      "text": "The inconsistencies observed in previous studies might be due to study design limitations including insufficient sample size, residual confounding, or heterogeneity in measurement methods.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_63b01f9a",
+      "text": "To fill research gaps and unmet needs, further studies are warranted to conduct a comprehensive evaluation of specific iron biomarkers after controlling for individual variabilities including clinical conditions as well as genetic and socioeconomic factors that can influence genetic susceptibility, overall diet quality, and lifestyle habits (Figure 3).",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_b9430989",
+      "text": "Although findings from epidemiological studies suggest there is a relationship between physiological iron and cancer, the detailed mechanistic relationship between iron and cancer is yet to be elucidated. Despite the biological plausibility between iron and cancer, epidemiological studies have failed to provide Individual variations that can influence the interplay between dietary iron (and physiological iron reflected by iron biomarkers) and cancer encompass multiple factors that can be mainly grouped into genetic (affecting absorption, metabolism and detoxification of iron-induced radicals) and socioeconomic (including access to proper health care and ability to maintain a balanced diet and a healthy lifestyle). Healthcare access allows periodic iron level assessment and reduces the risk of having unattended confounded health issues.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_5ce03062",
+      "text": "consistent evidence of the relationship, perhaps due to methodological limitations. Specifically, epidemiological studies on dietary iron, physiological iron biomarkers, and cancer risk face several limitations and challenges. Heterogeneous study designs, measurement errors (especially in dietary intake and iron biomarkers), confounding factors such as genetics, lifestyle, and presence of comorbidities, in addition to variability in biomarkers levels that can be transiently affected by multiple factors, can complicate the interpretation of results. Additionally, comparing diverse studies is challenging due to differences in populations, dietary assessment tools, definitions, thresholds, and publication bias. These issues necessitate standardized methodologies, thorough adjustment for confounders, and cautious interpretation to draw reliable conclusions. Addressing these factors is crucial for an unbiased analysis of the current evidence for understanding the association between dietary iron, iron biomarkers, and cancer risk.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_94fb4d3b",
+      "text": "Furthermore, while studies have provided more insights on the effect of iron overload on cancer initiation and progression (Figure 1), limited information is available on how iron deficiency may cause cancer, even though studies have suggested that iron deficiency anemias can potentially increase the risk of cancer (59,60). Besides, the newly characterized iron-dependent cell death, known as ferroptosis, appears to play a dual and pivotal role in cancer where it can act as a tumor suppressor in several solid tumors, and even can inhibit the migration and invasion of cancer cells, and metastasis reduction, yet ferroptosis can also act as carcinogen in certain conditions (61). Therefore, it is proving to be a promising potential therapeutic target to regulate tumor progression and reverse resistance to cancer therapies (55,62), providing more evidence on a plausible and important interplay between physiological iron and cancer. Collectively, the overall connection between dietary iron intake (differentiating between heme and non-heme iron), physiological iron levels (reflected by different iron biomarkers) and cancer is worth special scrutiny due to its capacity to shed light on the impact of food intake on illnesses including cancer, both of which can contribute to cancer disparities (5,63,64). This is especially relevant as particular ethnic groups and individuals from disadvantaged socioeconomic backgrounds are recognized for their susceptibility to both iron imbalances and increased cancer risks. Additionally, a better understanding of the relationship of iron and cancer can offer clinical potential for treating cancer. Several studies have already suggested targeting iron metabolism for treating different types of cancer, including osteosarcoma (65). Ferroptosis, as previously mentioned, has been heavily suggested as a promising cancer therapeutic target (66). A group of researchers has also suggested that modulating iron physiology, especially in the tumor microenvironment by iron deprivation and iron overload toxicity, with exercise, can be used to treat cancer patients (67). Furthermore, research evidence suggest the successful use of iron biomarkers as prognostics for certain types of cancer (68). All this warrants further research to better employ iron physiology in cancer therapies.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b54",
+          "text": "(59,",
+          "offset_start": 317,
+          "offset_end": 321
+        },
+        {
+          "type": "bibr",
+          "target": "#b55",
+          "text": "60)",
+          "offset_start": 321,
+          "offset_end": 324
+        },
+        {
+          "type": "bibr",
+          "target": "#b56",
+          "text": "(61)",
+          "offset_start": 678,
+          "offset_end": 682
+        },
+        {
+          "type": "bibr",
+          "target": "#b50",
+          "text": "(55,",
+          "offset_start": 829,
+          "offset_end": 833
+        },
+        {
+          "type": "bibr",
+          "target": "#b57",
+          "text": "62)",
+          "offset_start": 833,
+          "offset_end": 836
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5,",
+          "offset_start": 1304,
+          "offset_end": 1307
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "63,",
+          "offset_start": 1307,
+          "offset_end": 1310
+        },
+        {
+          "type": "bibr",
+          "target": "#b58",
+          "text": "64)",
+          "offset_start": 1310,
+          "offset_end": 1313
+        },
+        {
+          "type": "bibr",
+          "target": "#b59",
+          "text": "(65)",
+          "offset_start": 1778,
+          "offset_end": 1782
+        },
+        {
+          "type": "bibr",
+          "target": "#b60",
+          "text": "(66)",
+          "offset_start": 1890,
+          "offset_end": 1894
+        },
+        {
+          "type": "bibr",
+          "target": "#b61",
+          "text": "(67)",
+          "offset_start": 2112,
+          "offset_end": 2116
+        },
+        {
+          "type": "bibr",
+          "target": "#b62",
+          "text": "(68)",
+          "offset_start": 2238,
+          "offset_end": 2242
+        }
+      ],
+      "head_section": "Discussion"
+    },
+    {
+      "id": "p_385b4bbe",
+      "text": "The authors would like to acknowledge and apologize that not all the relevant literature have been cited due to space constraints. Model figures were made using BioRender.com.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Acknowledgments"
+    },
+    {
+      "id": "p_9d54baf9",
+      "text": "The author(s) declare financial support was received for the research, authorship, and/or publication of this article. This work was supported by the Claude D. Pepper Center (P30AG028740) and by R01AG075136 for CL and SA, and the UF Health Cancer Center, in part by state appropriations provided in Fla. Stat. § 381.915 and the National Cancer Institute of the National Institutes of Health under Award Number P30CA247796, for HSY's, JJY's, and DB's contribution. This work has also been supported by a training grant from the National Institute on Aging (T32 AG062728) for RZ's contribution.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Funding"
+    },
+    {
+      "id": "p_2d7acb48",
+      "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Conflict of interest"
+    },
+    {
+      "id": "p_7225d842",
+      "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Publisher's note"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "FIGURE 1",
+      "type": "figure",
+      "desc": "FIGURE 1Iron imbalance can cause cancer through different mechanisms. (A)the potential mechanism of iron overload-induced cancer through oxidative stress. (B)-Iron deficiency can lead to cancer by compromising the immune system's surveillance, resulting in the inability to detect and eradicate cancer cells, consequently facilitating cancer progression.",
+      "note": "",
+      "coords": [
+        {
+          "x": 2.0,
+          "y": 113.56,
+          "width": 500.32,
+          "height": 368.45
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "2",
+      "head": "FIGURE 2",
+      "type": "figure",
+      "desc": "FIGURE 2",
+      "note": "",
+      "coords": [
+        {
+          "x": 5.0,
+          "y": 113.5,
+          "width": 88.84,
+          "height": 368.5
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "3",
+      "head": "FIGURE 3",
+      "type": "figure",
+      "desc": "FIGURE 3",
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Iron homeostasis and organismal aging",
+      "authors": [
+        "R Zeidan",
+        "S Han",
+        "C Leeuwenburgh",
+        "Xiao"
+      ],
+      "journal": "Ageing Res Rev",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "72",
+      "pages": "101510",
+      "doi": "10.1016/j.arr.2021.101510"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Iron deficiency and overload",
+      "authors": [
+        "E Beutler",
+        "A Hoffbrand",
+        "J Cook"
+      ],
+      "journal": "Hematol Am Soc Hematol Educ Program",
+      "publication_date": "2003",
+      "year": 2003,
+      "page_start": "40",
+      "page_end": "61",
+      "doi": "10.1182/asheducation-2003.1.40"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "One advantageous reflection of iron metabolism in context of normal physiology and pathological phases",
+      "authors": [
+        "N Srivastava",
+        "S Mukherjee",
+        "V Mishra"
+      ],
+      "journal": "Clin Nutr ESPEN",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "58",
+      "page_start": "277",
+      "page_end": "294",
+      "doi": "10.1016/j.clnesp.2023.10.006"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Iron homeostasis in older adults: balancing nutritional requirements and health risks",
+      "authors": [
+        "R Zeidan",
+        "M Martenson",
+        "J Tamargo",
+        "C Mclaren",
+        "A Ezzati",
+        "Y Lin"
+      ],
+      "journal": "J Nutr Health Aging",
+      "publication_date": "2024",
+      "year": 2024,
+      "volume": "28",
+      "pages": "100212",
+      "doi": "10.1016/j.jnha.2024.100212"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Iron imbalance in cancer: Intersection of deficiency and overload",
+      "authors": [
+        "T Basak",
+        "R Kanwar"
+      ],
+      "journal": "Cancer Med",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "11",
+      "page_start": "3837",
+      "page_end": "3853",
+      "doi": "10.1002/cam4.4761"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Prevalence and contributing factors of anemia in patients with gynecological cancer: a retrospective cohort study",
+      "authors": [
+        "K Ning",
+        "X Sun",
+        "L Liu",
+        "L He"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2024",
+      "year": 2024,
+      "volume": "14",
+      "pages": "10628",
+      "doi": "10.1038/s41598-024-61015-4"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Prevalence of gastrointestinal Malignancy in non-anemic iron deficiency and significance for endoscopic screening: A Western Australian multicenter cohort study",
+      "authors": [
+        "S Hodges",
+        "C Attree",
+        "S Picardo",
+        "T Faithfull",
+        "A Mcelholm",
+        "K Ragunath"
+      ],
+      "journal": "J Gastroenterol Hepatol",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "38",
+      "page_start": "1530",
+      "page_end": "1534",
+      "doi": "10.1111/jgh.16215"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Association between iron deficiency anemia and subsequent stomach and colorectal cancer diagnosis in Germany",
+      "authors": [
+        "S Krieg",
+        "S Loosen",
+        "A Krieg",
+        "T Luedde",
+        "C Roderburg",
+        "K Kostev"
+      ],
+      "journal": "J Cancer Res Clin Oncol",
+      "publication_date": "2024",
+      "year": 2024,
+      "volume": "150",
+      "pages": "53",
+      "doi": "10.1007/s00432-023-05534-z"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Chapter 71 -molecular mechanisms of intestinal iron transport",
+      "authors": [
+        "J Collins",
+        "Gj ; Anderson",
+        "L Johnson",
+        "F Ghishan",
+        "J Kaunitz",
+        "J Merchant",
+        "H Said",
+        "J Wood"
+      ],
+      "publisher": "Academic Press",
+      "publication_date": "2012",
+      "year": 2012,
+      "page_start": "1921",
+      "page_end": "1947"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "The evaluation of iron deficiency and iron overload",
+      "authors": [
+        "N Gattermann",
+        "M Muckenthaler",
+        "A Kulozik",
+        "G Metzgeroth",
+        "J Hastka"
+      ],
+      "journal": "Dtsch Arztebl Int",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "118",
+      "page_start": "847",
+      "page_end": "856",
+      "doi": "10.3238/arztebl.m2021.0290"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Cancer cells with irons in the fire",
+      "authors": [
+        "L Bystrom",
+        "S Rivella"
+      ],
+      "journal": "Dmitriev AA, Alekseev BY",
+      "publisher": "Kardymon OL",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "79",
+      "page_start": "337",
+      "page_end": "342",
+      "doi": "10.1016/j.freeradbiomed.2014.04.035",
+      "notes": "Krasnov GS Free Radic Biol Med."
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Mitochondrial dysfunction and oxidative stress in aging and cancer",
+      "authors": "A Sadritdinova",
+      "journal": "Oncotarget",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "page_start": "44879",
+      "page_end": "44905",
+      "doi": "10.18632/oncotarget.v7i29"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Dysregulation of mitophagy in carcinogenesis and tumor progression",
+      "authors": [
+        "J Chang",
+        "H Yi",
+        "H Kim",
+        "M Shong"
+      ],
+      "journal": "Biochim Biophys Acta Bioenerg",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "1858",
+      "page_start": "633",
+      "page_end": "640",
+      "doi": "10.1016/j.bbabio.2016.12.008"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Iron and cancer",
+      "authors": [
+        "S Torti",
+        "D Manz",
+        "B Paul",
+        "N Blanchette-Farra",
+        "F Torti"
+      ],
+      "journal": "Annu Rev Nutr",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "38",
+      "page_start": "97",
+      "page_end": "125",
+      "doi": "10.1146/annurev-nutr-082117-051732"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Lymphocyte DNA damage and oxidative stress in patients with iron deficiency anemia",
+      "authors": [
+        "T Hassan",
+        "M Badr",
+        "N Karam",
+        "M Zkaria",
+        "El Saadany",
+        "H",
+        "Abdel Rahman",
+        "D"
+      ],
+      "journal": "Med (Baltimore)",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "601",
+      "page_start": "144",
+      "page_end": "149",
+      "doi": "10.1016/j.mrfmmm.2006.06.013",
+      "identifiers": {
+        "analytic_identifiers_unknown": "doi: 10.1016/j.mrfmmm.2006.06.013",
+        "biblstruct_identifiers_unknown": "doi: 10.1016/j.mrfmmm.2006.06.013"
+      },
+      "notes": "Impact of iron deficiency anemia on the function of the immune system in children Mutat Res."
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Essential functions of iron-requiring proteins in DNA replication, repair and cell cycle control",
+      "authors": "C Zhang",
+      "journal": "Protein Cell",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "5",
+      "page_start": "750",
+      "page_end": "760",
+      "doi": "10.1007/s13238-014-0083-7"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Iron deficiency in menstruating adult women: much more than anemia",
+      "authors": [
+        "M Fernandez-Jimenez",
+        "G Moreno",
+        "I Wright",
+        "P-C Shih",
+        "M Vaquero",
+        "A Remacha"
+      ],
+      "journal": "Womens Health Rep",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "1",
+      "page_start": "26",
+      "page_end": "35",
+      "doi": "10.1089/whr.2019.0011"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Iron metabolism in cancer progression",
+      "authors": [
+        "S Forciniti",
+        "L Greco",
+        "F Grizzi",
+        "A Malesci",
+        "L Laghi"
+      ],
+      "journal": "Int J Mol Sci",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "21",
+      "pages": "2257",
+      "doi": "10.3390/ijms21062257"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Iron levels, genes involved in iron metabolism and antioxidative processes and lung cancer incidence",
+      "authors": [
+        "G Sukiennicki",
+        "W Marciniak",
+        "M Muszynśka",
+        "P Baszuk",
+        "S Gupta",
+        "K Białkowska"
+      ],
+      "journal": "Cancer Epidemiology Biomarkers Prev",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "14",
+      "page_start": "12",
+      "page_end": "31",
+      "doi": "10.1158/1055-9965.EPI-13-0733",
+      "identifiers": {
+        "analytic_identifiers_unknown": "doi: 10.1158/1055-9965.EPI-13-0733",
+        "biblstruct_identifiers_unknown": "doi: 10.1158/1055-9965.EPI-13-0733"
+      },
+      "notes": "Iron and cancer risk-A systematic review and meta-analysis of the epidemiological evidence PloS One"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Esophagus cancer and essential trace elements",
+      "authors": [
+        "X Yang",
+        "Z Tang",
+        "J Li",
+        "J Jiang"
+      ],
+      "publisher": "Front Public Health",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "10",
+      "pages": "1038153",
+      "doi": "10.3389/fpubh.2022.1038153"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Iron metabolism in colorectal cancer",
+      "authors": [
+        "L Huang",
+        "W Li",
+        "Y Lu",
+        "Q Ju",
+        "M Ouyang"
+      ],
+      "journal": "Front Oncol",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "13",
+      "pages": "1098501",
+      "doi": "10.3389/fonc.2023.1098501"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Iron intake, serum iron indices and risk of colorectal adenomas: a meta-analysis of observational studies",
+      "authors": [
+        "H Cao",
+        "C Wang",
+        "R Chai",
+        "Q Dong",
+        "S Tu"
+      ],
+      "journal": "Eur J Cancer Care",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "26",
+      "pages": "12486",
+      "doi": "10.1111/ecc.2017.26.issue-5"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Dietary intake of total, heme and non-heme iron and the risk of colorectal cancer in a European prospective cohort study",
+      "authors": [
+        "E Aglago",
+        "A Cross",
+        "E Riboli",
+        "V Fedirko",
+        "D Hughes",
+        "A Fournier"
+      ],
+      "journal": "Br J Cancer",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "128",
+      "page_start": "1529",
+      "page_end": "1540",
+      "doi": "10.1038/s41416-023-02164-7"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Inverse association between dietary iron intake and gastric cancer: A pooled analysis of casecontrol studies of the stop consortium",
+      "authors": [
+        "G Collatuzzo",
+        "F Teglia",
+        "C Pelucchi",
+        "E Negri",
+        "C Rabkin",
+        "L Liao"
+      ],
+      "journal": "Nutrients",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "14",
+      "pages": "2555",
+      "doi": "10.3390/nu14122555"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Increased total iron and zinc intake and lower heme iron intake reduce the risk of esophageal cancer: A doseresponse meta-analysis",
+      "authors": [
+        "J Ma",
+        "Q Li",
+        "X Fang",
+        "L Chen",
+        "Y Qiang",
+        "J Wang"
+      ],
+      "journal": "Nutr Res",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "59",
+      "page_start": "16",
+      "page_end": "28",
+      "doi": "10.1016/j.nutres.2018.07.007"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Are meat and heme iron intake associated with pancreatic cancer? Results from the NIH-AARP diet and health cohort",
+      "authors": [
+        "P Taunk",
+        "E Hecht",
+        "R Stolzenberg-Solomon"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "138",
+      "page_start": "2172",
+      "page_end": "2189",
+      "doi": "10.1002/ijc.v138.9"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Iron and lung cancer",
+      "authors": [
+        "Y Kuang",
+        "Q Wang"
+      ],
+      "journal": "Cancer Lett",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "464",
+      "page_start": "56",
+      "page_end": "61",
+      "doi": "10.1016/j.canlet.2019.08.007"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Haem iron intake and risk of lung cancer in the European Prospective Investigation into Cancer and Nutrition (EPIC) cohort",
+      "authors": [
+        "H Ward",
+        "J Whitman",
+        "D Muller",
+        "M Johansson",
+        "P Jakszyn",
+        "E Weiderpass"
+      ],
+      "journal": "Eur J Clin Nutr",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "73",
+      "page_start": "1122",
+      "page_end": "1132",
+      "doi": "10.1038/s41430-018-0271-2"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Dietary mineral intake and lung cancer risk: the Rotterdam Study",
+      "authors": [
+        "T Muka",
+        "B Kraja",
+        "R Ruiter",
+        "L Lahousse",
+        "C De Keyser",
+        "A Hofman"
+      ],
+      "journal": "Eur J Nutr",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "56",
+      "page_start": "1637",
+      "page_end": "1646",
+      "doi": "10.1007/s00394-016-1210-4"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Role of iron biomarkers and iron intakes in lung cancer risk: A systematic review and meta-analysis",
+      "authors": [
+        "Q Wang",
+        "Q Cui",
+        "J Gao",
+        "R Xing"
+      ],
+      "journal": "J Trace Elements Med Biol",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "74",
+      "pages": "127060",
+      "doi": "10.1016/j.jtemb.2022.127060"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Dietary iron and the risk of lung cancer",
+      "authors": [
+        "M Mohammadzadeh",
+        "A Bahrami",
+        "F Ghafouri-Taleghani",
+        "S Khalesi",
+        "F Abdi",
+        "E Hejazi"
+      ],
+      "journal": "Int J Vitam Nutr Res",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "94",
+      "page_start": "264",
+      "page_end": "274",
+      "doi": "10.1024/0300-9831/a000789"
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Iron intake, body iron status, and risk of breast cancer: a systematic review and meta-analysis",
+      "authors": [
+        "S Torti",
+        "F Torti",
+        "S Iqbal",
+        "I ; Ali",
+        "V Chang",
+        "M Cotterchio",
+        "E Khoo"
+      ],
+      "journal": "Biol Trace Elem Res",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "18",
+      "pages": "543",
+      "doi": "10.1186/s12885-019-5642-0",
+      "identifiers": {
+        "analytic_identifiers_unknown": "doi: 10.1186/s12885-019-5642-0",
+        "biblstruct_identifiers_unknown": "doi: 10.1186/s12885-019-5642-0"
+      },
+      "notes": "Cellular iron metabolism in prognosis and therapy of breast cancer Crit Rev Oncog. Dietary trace element intake and risk of breast cancer: A mini review BMC Cancer"
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Long-term dietary heme iron and red meat intake in relation to endometrial cancer risk",
+      "authors": [
+        "J Genkinger",
+        "E Friberg",
+        "R Goldbohm",
+        "A Wolk"
+      ],
+      "journal": "Am J Clin Nutr",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "96",
+      "page_start": "848",
+      "page_end": "854",
+      "doi": "10.3945/ajcn.112.039537"
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Nitrosamines and heme iron and risk of prostate cancer in the european prospective investigation into cancer and nutrition",
+      "authors": [
+        "P Jakszyn",
+        "N Allen",
+        "L Lujan-Barroso",
+        "C Gonzalez",
+        "T Key",
+        "A Fonseca-Nunes"
+      ],
+      "journal": "Cancer Epidemiology Biomarkers Prev",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "21",
+      "page_start": "547",
+      "page_end": "551",
+      "doi": "10.1158/1055-9965.EPI-11-1181"
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Meat and meat-related compounds and risk of prostate cancer in a large prospective cohort study in the United States",
+      "authors": [
+        "R Sinha",
+        "Y Park",
+        "B Graubard",
+        "M Leitzmann",
+        "A Hollenbeck",
+        "A Schatzkin"
+      ],
+      "journal": "Am J Epidemiol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "170",
+      "page_start": "1165",
+      "page_end": "1177",
+      "doi": "10.1093/aje/kwp280"
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Biomarkers of trace mineral intake and status",
+      "authors": "M Hambidge",
+      "journal": "J Nutr",
+      "publication_date": "2003",
+      "year": 2003,
+      "doi": "10.1093/jn/133.3.948S"
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Iron metabolism in colorectal cancer: a balancing act",
+      "authors": [
+        "D Estevão",
+        "M Da Cruz-Ribeiro",
+        "A Cardoso",
+        "A Costa",
+        "̂m",
+        "M Oliveira",
+        "T Duarte"
+      ],
+      "journal": "Cell Oncol (Dordr)",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "46",
+      "page_start": "1545",
+      "page_end": "1558",
+      "doi": "10.1007/s13402-023-00828-3"
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "Iron and colorectal cancer risk in the a-tocopherol, b-carotene cancer prevention study",
+      "authors": [
+        "A Cross",
+        "M Gunter",
+        "R Wood",
+        "P Pietinen",
+        "P Taylor",
+        "J Virtamo"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "118",
+      "page_start": "3147",
+      "page_end": "3152",
+      "doi": "10.1002/ijc.21780"
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Association between serum ferritin levels and colorectal cancer risk in Korea",
+      "authors": [
+        "H Kim",
+        "K Han",
+        "S Ko",
+        "An Hj"
+      ],
+      "journal": "Korean J Intern Med",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "37",
+      "page_start": "1205",
+      "page_end": "1215",
+      "doi": "10.3904/kjim.2022.007"
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Association of plasma iron status with subsequent risk of total and site-specific cancer: A large case-cohort study within JPHC study",
+      "authors": [
+        "Y Miyamoto",
+        "S Nakano",
+        "H Ihira",
+        "T Yamaji",
+        "R Katagiri",
+        "N Sawada"
+      ],
+      "journal": "Cancer Prev Res (Phila)",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "15",
+      "page_start": "669",
+      "page_end": "678",
+      "doi": "10.1158/1940-6207.CAPR-22-0151"
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Causal associations between liver traits and Colorectal cancer: a Mendelian randomization study",
+      "authors": [
+        "Y Ni",
+        "W Wang",
+        "Y Liu",
+        "Y Jiang"
+      ],
+      "journal": "BMC Med Genomics",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "16",
+      "pages": "316",
+      "doi": "10.1186/s12920-023-01755-w"
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "Serum iron status and the risk of lung cancer: a two-sample Mendelian-randomization study",
+      "authors": [
+        "X Feng",
+        "T Zhao",
+        "X Liu",
+        "Y Liu",
+        "Y Gao"
+      ],
+      "journal": "J Thorac Dis",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "15",
+      "page_start": "6291",
+      "page_end": "6300",
+      "doi": "10.21037/jtd"
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Serum biomarkers of iron status and risk of primary liver cancer: A systematic review and meta-analysis",
+      "authors": [
+        "K Tran",
+        "H Coleman",
+        "R Mccain",
+        "C Cardwell"
+      ],
+      "journal": "Nutr Cancer",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "71",
+      "page_start": "1365",
+      "page_end": "1373",
+      "doi": "10.1080/01635581.2019.1609053"
+    },
+    {
+      "id": "b44",
+      "target": "b43",
+      "title": "High serum iron is associated with increased cancer risk",
+      "authors": [
+        "C Wen",
+        "J Lee",
+        "Y Tai",
+        "C Wen",
+        "S Wu",
+        "M Tsai"
+      ],
+      "journal": "Cancer Res",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "74",
+      "page_start": "6589",
+      "page_end": "6597",
+      "doi": "10.1158/0008-5472.CAN-14-0360"
+    },
+    {
+      "id": "b45",
+      "target": "b44",
+      "title": "Relationships between serum iron and liver diseases in nutrition intervention trials: A nested case-control study",
+      "authors": [
+        "Y Liu",
+        "J Yin",
+        "S Dawsey",
+        "B Liu",
+        "N Freedman",
+        "J Cui"
+      ],
+      "journal": "Cancer Epidemiol",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "78",
+      "pages": "102157",
+      "doi": "10.1016/j.canep.2022.102157"
+    },
+    {
+      "id": "b46",
+      "target": "b45",
+      "title": "Risk of cancer by transferrin saturation levels and haemochromatosis genotype: population-based study and metaanalysis",
+      "authors": [
+        "C Ellervik",
+        "A Tybjaerg-Hansen",
+        "B Nordestgaard"
+      ],
+      "journal": "J Intern Med",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "271",
+      "page_start": "51",
+      "page_end": "63",
+      "doi": "10.1111/j.1365-2796.2011.02404.x"
+    },
+    {
+      "id": "b47",
+      "target": "b46",
+      "title": "Serum biomarkers of iron status and risk of hepatocellular carcinoma development in patients with nonalcoholic fatty liver disease",
+      "authors": [
+        "Y Yu",
+        "H Luu",
+        "R Wang",
+        "C Thomas",
+        "N Glynn",
+        "A Youk"
+      ],
+      "journal": "Cancer Epidemiol Biomarkers Prev",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "31",
+      "page_start": "230",
+      "page_end": "235",
+      "doi": "10.1158/1055-9965.EPI-21-0754"
+    },
+    {
+      "id": "b48",
+      "target": "b47",
+      "title": "Are serum ferritin levels a reliable cancer biomarker? A systematic review and meta-analysis",
+      "authors": [
+        "W Ramıŕez-Carmona",
+        "B Dıáz-Fabregat",
+        "Yuri Yoshigae",
+        "A",
+        "Musa De Aquino",
+        "A Scarano",
+        "W De Souza Castilho",
+        "A"
+      ],
+      "journal": "Nutr Cancer",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "74",
+      "page_start": "1917",
+      "page_end": "1926",
+      "doi": "10.1080/01635581.2021.1982996"
+    },
+    {
+      "id": "b49",
+      "target": "b48",
+      "title": "A case-control study in Taiwanese cohort and meta-analysis of serum ferritin in pancreatic cancer",
+      "authors": [
+        "J Park",
+        "C Mau",
+        "Y Chen",
+        "Y Su",
+        "H Chen",
+        "S Huang"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "11",
+      "pages": "21242",
+      "doi": "10.1038/s41598-021-00650-7"
+    },
+    {
+      "id": "b50",
+      "target": "b49",
+      "title": "Iron status in relation to cancer risk and mortality: Findings from a populationbased prospective study: Iron status in relation to cancer risk and mortality",
+      "authors": [
+        "Quintana Pacheco",
+        "D Sookthai",
+        "D Graf",
+        "M Graf",
+        "M Schübel",
+        "R Johnson",
+        "T"
+      ],
+      "journal": "Int J Cancer",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "143",
+      "page_start": "561",
+      "page_end": "569",
+      "doi": "10.1002/ijc.31384"
+    },
+    {
+      "id": "b51",
+      "target": "b50",
+      "title": "Ferroptosis in cancer therapy: a novel approach to reversing drug resistance",
+      "authors": [
+        "C Zhang",
+        "X Liu",
+        "Jin Chen",
+        "Y Guo",
+        "R"
+      ],
+      "journal": "Mol Cancer",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "21",
+      "pages": "47",
+      "doi": "10.1186/s12943-022-01530-y"
+    },
+    {
+      "id": "b52",
+      "target": "b51",
+      "title": "Clinical significance of serum iron metabolism-related markers in patients with nasopharyngeal carcinoma",
+      "authors": [
+        "J Mei",
+        "X Xiao",
+        "N Liang",
+        "L Dong",
+        "S Wei",
+        "L Mo"
+      ],
+      "journal": "ORL J Otorhinolaryngol Relat Spec",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "85",
+      "page_start": "223",
+      "page_end": "230",
+      "doi": "10.1159/000530714"
+    },
+    {
+      "id": "b53",
+      "target": "b52",
+      "title": "Serum iron, copper and zinc concentrations and risk of cancer mortality in US adults",
+      "authors": "T Wu",
+      "journal": "Ann Epidemiol",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "14",
+      "page_start": "195",
+      "page_end": "201",
+      "doi": "10.1016/S1047-2797(03)00119-4"
+    },
+    {
+      "id": "b54",
+      "target": "b53",
+      "title": "Iron, copper, and magnesium concentration in hair and risk of esophageal cancer: A nested case-control study",
+      "authors": [
+        "M Hashemian",
+        "H Poustchi",
+        "M Sharafkhah",
+        "A Pourshams",
+        "F Mohammadi-Nasrabadi",
+        "A Hekmatdoost"
+      ],
+      "journal": "Arch Iran Med",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "26",
+      "page_start": "665",
+      "page_end": "670",
+      "doi": "10.34172/aim.2023.98"
+    },
+    {
+      "id": "b55",
+      "target": "b54",
+      "title": "Risk of cancer in patients with iron deficiency anemia: A nationwide population-based study",
+      "authors": [
+        "N Hung",
+        "C Shen",
+        "Y Hu",
+        "L Hu",
+        "C Yeh",
+        "C Teng"
+      ],
+      "journal": "PloS One",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "10",
+      "pages": "119647",
+      "doi": "10.1371/journal.pone.0119647"
+    },
+    {
+      "id": "b56",
+      "target": "b55",
+      "title": "Cancer risk in persons with new-onset anaemia: a population-based cohort study in Denmark",
+      "authors": [
+        "A Boennelykke",
+        "H Jensen",
+        "Lsg Østgård",
+        "A Falborg",
+        "A Hansen",
+        "K Christensen"
+      ],
+      "journal": "BMC Cancer",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "22",
+      "pages": "805",
+      "doi": "10.1186/s12885-022-09912-7"
+    },
+    {
+      "id": "b57",
+      "target": "b56",
+      "title": "Ferroptosis as a potential target for cancer therapy",
+      "authors": [
+        "Z Chen",
+        "Wang",
+        "Abdul Razak",
+        "S Han",
+        "T Ahmad",
+        "N Li",
+        "X"
+      ],
+      "journal": "Cell Death Dis",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "14",
+      "pages": "460",
+      "doi": "10.1038/s41419-023-05930-w"
+    },
+    {
+      "id": "b58",
+      "target": "b57",
+      "title": "Molecular and clinical aspects of iron homeostasis: From anemia to hemochromatosis",
+      "authors": [
+        "B Hassannia",
+        "P Vandenabeele",
+        "Vanden Berghe",
+        "T Nairz",
+        "M Weiss",
+        "G"
+      ],
+      "journal": "Wien Klin Wochenschr",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "35",
+      "page_start": "442",
+      "page_end": "462",
+      "doi": "10.1007/s00508-006-0653-7",
+      "identifiers": {
+        "analytic_identifiers_unknown": "doi: 10.1007/ s00508-006-0653-7",
+        "biblstruct_identifiers_unknown": "doi: 10.1007/ s00508-006-0653-7"
+      },
+      "notes": "Targeting ferroptosis to iron out cancer Cancer Cell"
+    },
+    {
+      "id": "b59",
+      "target": "b58",
+      "title": "Cancer Disparities -NCI",
+      "publication_date": "2016-02-07",
+      "year": 2016,
+      "volume": "4",
+      "notes": "published online Aug",
+      "urls": [
+        "https://www.cancer.gov/about-cancer/understanding/disparities",
+        "https://www.cancer.gov/about-cancer/understanding/disparities"
+      ]
+    },
+    {
+      "id": "b60",
+      "target": "b59",
+      "title": "Targeting iron metabolism in osteosarcoma",
+      "authors": [
+        "X Ma",
+        "J Zhao",
+        "H Feng"
+      ],
+      "journal": "Discovery Oncol",
+      "publication_date": "2023",
+      "year": 2023,
+      "volume": "14",
+      "pages": "31",
+      "doi": "10.1007/s12672-023-00637-y"
+    },
+    {
+      "id": "b61",
+      "target": "b60",
+      "title": "Fang X. Induction and application of ferroptosis in cancer therapy",
+      "authors": [
+        "Q Nie",
+        "Y Hu",
+        "X Yu",
+        "X Li"
+      ],
+      "journal": "Cancer Cell Int",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "22",
+      "pages": "12",
+      "doi": "10.1186/s12935-021-02366-0"
+    },
+    {
+      "id": "b62",
+      "target": "b61",
+      "title": "Ironing out exercise on immunooncological outcomes",
+      "authors": [
+        "J Soh",
+        "Z Lim",
+        "E Lim",
+        "B Kennedy",
+        "J Goh"
+      ],
+      "journal": "J Immunother Cancer",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "10",
+      "pages": "2976",
+      "doi": "10.1136/jitc-2021-002976"
+    },
+    {
+      "id": "b63",
+      "target": "b62",
+      "title": "Prognostic biomarker HAMP and associates with immune infiltration in gastric cancer",
+      "authors": [
+        "J Yang",
+        "H Wei",
+        "M Liu",
+        "T Huang",
+        "X Fang",
+        "X Ren"
+      ],
+      "journal": "Int Immunopharmacol",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "108",
+      "pages": "108839",
+      "doi": "10.1016/j.intimp.2022.108839"
+    }
+  ]
+}

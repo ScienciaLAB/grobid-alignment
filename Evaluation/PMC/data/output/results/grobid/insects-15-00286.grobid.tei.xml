@@ -1,0 +1,2262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The Effect of Social Norms on Residential Insecticide Use</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>MDPI AG</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2024-04-18">18 April 2024</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Moshe</forename><surname>Gish</surname></persName>
+							<email>mgish@univ.haifa.ac.il</email>
+							<idno type="ORCID">0000-0001-8921-255X</idno>
+							<affiliation key="aff0">
+								<orgName type="department">School of Environmental Sciences</orgName>
+								<orgName type="institution">University of Haifa</orgName>
+								<address>
+									<postCode>3103301</postCode>
+									<settlement>Haifa</settlement>
+									<country>Israel;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The Effect of Social Norms on Residential Insecticide Use</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Insects</title>
+						<title level="j" type="abbrev">Insects</title>
+						<idno type="eISSN">2075-4450</idno>
+						<imprint>
+							<publisher>MDPI AG</publisher>
+							<biblScope unit="volume">15</biblScope>
+							<biblScope unit="issue">4</biblScope>
+							<biblScope unit="page">286</biblScope>
+							<date type="published" when="2024-04-18">18 April 2024</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">7D6D60126F613BC202DCA325F9B20A5D</idno>
+					<idno type="DOI">10.3390/insects15040286</idno>
+					<note type="submission">Received: 28 March 2024 Revised: 15 April 2024 Accepted: 16 April 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>dietary taboo</term>
+					<term>domestic pesticides</term>
+					<term>entomophobia</term>
+					<term>extermination</term>
+					<term>household pesticides</term>
+					<term>household pests</term>
+					<term>kosher</term>
+					<term>non-dietary pesticide exposure</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>This study explores how the level of religious observance in Jewish households affects their use of insecticides. The study was motivated by the hypothesis that religiosity increases insecticide use due to insects being a strict taboo in Judaism. By interviewing secular and religious families about their insecticide use and their level of aversion toward cockroaches, the research found that religious participants tended to use more insecticides and had a stronger dislike for cockroaches, despite facing similar levels of exposure to insect pests as non-religious participants. The primary factor driving the intensity of insecticide use was found to be religiosity, with pest exposure also being a significant, but secondary factor. This suggests that religious views categorizing insects as "impure" may encourage the use of insecticides. The findings highlight the importance of understanding cultural attitudes toward insects for devising novel insecticide-reduction initiatives that will be sensitive to the social characteristics that could affect insecticide use in various communities.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Household insecticides are widely used to control invertebrates that are common in human dwellings such as cockroaches, spiders, and ants (hereafter collectively referred to as "pests") <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>. Insecticides are the primary method of pest control in homes and are often applied routinely regardless of need <ref type="bibr" target="#b2">[3]</ref>. A survey in the United States indicated that 75% of households used at least one insecticide product indoors in the previous year <ref type="bibr" target="#b3">[4]</ref>. Studies from around the world have also reported widespread use of residential insecticides, leading to a ubiquitous non-dietary exposure to insecticides that is consistently reflected in the chemical monitoring of exposed surfaces and dust in homes and human biomonitoring studies <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref>.</p><p>Modern household insecticide products are far less dangerous than their predecessors, due to the low toxicity of the predominant class of active ingredients, pyrethroids <ref type="bibr" target="#b1">[2,</ref><ref type="bibr" target="#b10">11]</ref>.</p><p>Despite being labeled as "green extermination" due to their plant origin and low mammalian toxicity <ref type="bibr" target="#b10">[11]</ref>, there is growing concern about the adverse health effects of pyrethroids and other adjuvants contained in insecticide products <ref type="bibr" target="#b9">[10,</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref>. Consequently, health authorities consider the widespread use of household insecticides a public health concern. To address this, public health authorities and organizations implement regulations <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> and educational programs aimed at lowering the misuse, overuse, and unwarranted use of household insecticides. However, public education programs, which focus on providing reliable information on pests and pest control, may be limited in their ability to modify people's behavior.</p><p>For a behavior change intervention to be effective, it must alter at least one component of the target behavior. The widely used COM-B model of behavior change <ref type="bibr" target="#b17">[18]</ref> is useful for determining what needs to change for an intervention to be effective. According to the COM-B model, three interlinked components are necessary for any behavior to take place: capability (knowledge and skills needed to perform a particular behavior), motivation (cognitive and emotional processes that direct and energize behavior), and opportunity (external factors that facilitate or inhibit behavior). Given that the application of insecticides does not require special capabilities, the interaction between motivation and opportunity should predominantly determine insecticide usage patterns.</p><p>Interventions aimed at educating the public by providing information on best practices in insecticide use mainly target people's motivation. These initiatives also address the "opportunity" component by educating individuals on creating home conditions that reduce the need to use insecticides, such as improving sanitation, sealing entry points, and using alternative integrated pest management techniques. The "opportunity" component, however, includes not only physical external factors ("physical opportunity") but also social factors ("social opportunity") such as cultural norms and social cues <ref type="bibr" target="#b17">[18]</ref>. While it is plausible that social factors influence insecticide use, to the best of my knowledge, there is currently no evidence of whether and how this actually occurs, which hinders the tailoring of intervention programs to various distinct social contexts.</p><p>The use of insecticides varies significantly among households within a society <ref type="bibr" target="#b18">[19]</ref> and is likely to also vary across different societies and cultures. Differences in physical opportunities could theoretically provide straightforward explanations for observed variations in insecticide use in different societies. These variations could arise from factors intrinsic to the geographic location of each society, including climatic conditions, local pest populations, municipal services and public sanitation, construction and infrastructure standards, advertising and availability of insecticide products and extermination services, local regulations, and literacy rates. Although there is little evidence on how such factors impact residential insecticide use, their effects are expected to be direct and easily understandable. On the other hand, the role of social opportunity, which involves less-tangible elements, as a factor that could influence insecticide use, is both enigmatic and potentially complex. Understanding the potential effect of social opportunity on insecticide use could allow public health authorities and environmental agencies and organizations to tailor intervention programs to the social attributes of different societies.</p><p>Gaining insight into the potential effect of social opportunity might be particularly challenging, as various physical and social opportunities can exert simultaneous effects on human behavior <ref type="bibr" target="#b19">[20,</ref><ref type="bibr" target="#b20">21]</ref>, making it difficult to isolate specific influences. For example, when comparing societies from different areas, it would be difficult to determine whether variations in insecticide use are generated by differences in the natural prevalence of pest species in these areas, cultural norms that relate to pest control, or a combination of these factors.</p><p>This study aimed to isolate and test the effects of social opportunity on insecticide use by controlling for physical opportunity. A good way of doing this would be to compare societies subject to similar physical opportunities but characterized by different social opportunities. The ideal setting for such a study would be a place where different cultural groups live in close proximity under similar environmental conditions, and the main cultural difference between them has a direct relevance to attitudes toward pests.</p><p>Therefore, I took advantage of a unique setting in which such conditions exist: in Israel, the Jewish population has a broad spectrum of religious adherence, with 45% defining themselves as secular, 16% as orthodox, 14% as ultra-orthodox, and 25% who do not include themselves in any of these categories <ref type="bibr" target="#b21">[22]</ref>. While these groups sometimes live in different neighborhoods or towns, since Israel is so small, there are practically no differences in environmental conditions (in the north and center of the country, where the climate is Mediterranean) or other physical opportunities that could explain any significant variations in insecticide use among these groups.</p><p>The Jewish religion imposes strict dietary restrictions on its adherents. Food items which are permitted for consumption according to Jewish law are considered "kosher". Food that is "non-kosher" is strictly prohibited and to avoid any potential exposure to it, religious Jews invest considerable effort to ensure that their everyday environment is free of "non-kosher" items <ref type="bibr" target="#b22">[23]</ref>.</p><p>With locust as a single exception, invertebrate animals, including insects and other arthropods, are considered "impure" and are hence a strict taboo in Judaism <ref type="bibr" target="#b24">[24]</ref>. Religious Jews are therefore required to make sure that their food is completely free of invertebrates that could be seen with the naked eye. This is done on a regular basis by inspecting and sometimes soaking fruits and vegetables prior to cooking or eating <ref type="bibr" target="#b25">[25]</ref>. Religious Jews also often prefer buying packaged "insect-free" produce, which is grown under special conditions and then inspected and authorized by dedicated religious institutions.</p><p>The taboo on "impure" animals extends beyond diet; religious Jews avoid all contact or sight of such animals and part of the ultra-orthodox Jews do not even expose their children to pictures, drawings, or toys that could resemble "impure" animals, to protect them from mental and spiritual harm <ref type="bibr" target="#b26">[26]</ref>. Since there is no ban on insecticides in Judaism, I hypothesized that the extreme taboo on insects translates into a high intolerance of household pests among religious Jews, and consequently, greater usage of insecticides compared to neighboring secular Jews. To test this hypothesis, I surveyed religious and secular Israeli families and compared their levels of insecticide use and other various factors that could have affected it.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Sample Characteristics</head><p>The study was carried out in urban areas in northern and central Israel from May to August 2022. A total of 70 Jewish, two-parent, heterosexual families voluntarily participated in the study. Half of the families were secular, while the other half were religious. The spectrum of religiosity of the religious families ranged from orthodox to ultra-orthodox. A family's level of religiosity was determined using three criteria established by the Israeli Central Bureau of Statistics for gauging religiosity among Jews in Israel <ref type="bibr" target="#b27">[27]</ref>: selfidentification, the types of educational institutions attended by the family's children, and the types of authorities overseeing those institutions. Participants were recruited through personal acquaintances and with the assistance of contacts within their communities.</p><p>Two female research assistants visited families in their homes, where they tested and interviewed only the mothers [ages 22-65, average age: 46 ± 10.47 (SD)] in a quiet room. The research assistants had to be female, since religious Jewish women are not allowed to be alone in a private place with a man who is not their husband or immediate family member ["prohibition of seclusion" <ref type="bibr" target="#b28">[28]</ref>]. The decision to interview only women was derived from the need to ask participants to rate their affective attitudes toward pests, in light of research indicating that men tend to report dishonestly on emotions like fear and disgust, which are often stereotypically associated with weakness or femininity <ref type="bibr" target="#b29">[29]</ref><ref type="bibr" target="#b30">[30]</ref><ref type="bibr" target="#b31">[31]</ref>. Interviewing only women on household insecticide use is unlikely to introduce a significant selection bias, as women are substantially involved in the purchase and application of insecticides in their households <ref type="bibr" target="#b32">[32,</ref><ref type="bibr" target="#b33">33]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Data Collection and Procedure</head><p>Initially, participants were informed that the study's topic was "consumption habits and risk factors in the home environment". The exact topic of the study was disclosed to the participants only after the completion of the aversion test, which preceded the interview. This was done to minimize demand characteristics that could affect the aversion test <ref type="bibr" target="#b34">[34]</ref>. Additionally, it was important not to mention insects in the recruitment process, due to the likely reluctance of ultra-orthodox families to volunteer for a study on "impure" animals.</p><p>Each interviewed mother signed an informed consent form before the interview started. The study was approved by the ethics committee of the Faculty of Social Sciences, University of Haifa (042/22). In this study I used the questionnaire and a modified version of the aversion test used by Leibovich-Raveh and Gish <ref type="bibr" target="#b35">[35]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.1.">Aversion Test</head><p>Unlike the study conducted by Leibovich-Raveh and Gish <ref type="bibr" target="#b35">[35]</ref>, in which pictures of hands holding cockroaches were presented on a computer screen, in this study printed pictures were placed on cards (a total of 20 different pictures), which were presented to the participant in random order. Each participant was asked to rate the level of unpleasantness of each picture on a scale of 1-10. The average value of the unpleasantness ratings for each participant is hereafter referred to as "Aversion". The use of a computer was avoided since it would be considered inappropriate to bring a computer into the home of an ultra-orthodox Jewish family.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.2.">Questionnaire</head><p>In short, the questionnaire <ref type="bibr" target="#b35">[35]</ref> consisted of three sections. The first section contained questions designed to assess indoor exposure to pests, here referred to as "Exposure". This included subjective evaluations of how often family members encountered pests in their home. I avoided direct methods of measuring pest populations such as sticky-trap monitoring <ref type="bibr" target="#b36">[36]</ref> because only the pests or pest-related damage tenants are aware of could influence their decision to use insecticides. Since individuals may not always be aware of the presence of pests, or may mistakenly believe that their homes are infested when they are not <ref type="bibr" target="#b37">[37]</ref><ref type="bibr">[38]</ref><ref type="bibr" target="#b39">[39]</ref>, subjective assessments of infestation levels were deemed more relevant to this study than direct pest monitoring.</p><p>The second section of the questionnaire featured questions aimed at estimating the level of insecticide use in each household, hereafter referred to as "Insecticide Use". It included inquiries about insecticide applications by household members and professional extermination services, and information on the number and types of insecticide products present in the household at the time of the interview. Products for controlling pet ectoparasites, such as spot-on treatments and on-animal sprays, were excluded from the study as they do not pertain to household pests.</p><p>The third section included queries about several characteristics of family members and preferences that might suggest a tendency to use or avoid insecticides, henceforth referred to as "Tendency". Factors considered included a desire to avoid exposure to toxic chemicals, the frequency of engagement with nature, and vegetarianism. The research assistants also collected demographic data and information on the family's religiosity. The term "Religion" will hereafter be used to distinguish between religious and secular families.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.3.">Household Density</head><p>Given that household density can affect infestation levels and insecticide use <ref type="bibr" target="#b39">[39]</ref><ref type="bibr" target="#b40">[40]</ref><ref type="bibr" target="#b41">[41]</ref>, the research assistants inquired about the number of people in the household.</p><p>Religious Jewish families, often characterized by their large size <ref type="bibr" target="#b42">[42,</ref><ref type="bibr" target="#b44">43]</ref>, dedicate considerable time and effort to fostering family bonds, and frequently choose to reside in close proximity to their relatives to facilitate daily support and assistance <ref type="bibr" target="#b45">[44]</ref>. Therefore, it was not surprising that some participants (primarily religious) said that the actual number of people regularly present in their homes exceeded the count of their immediate family members. For instance, a 56-year-old religious woman reported that despite having no minor children at home, 28 family members, mainly grandchildren, visit her home nearly every day. Similarly, two 63-year-old religious women described comparable situations with 13 and 10 close relatives, respectively, and a 31-year-old religious woman noted the frequent presence of 10 additional people in her household. Hence, the inquiry was broadened to include not only permanent residents, but also those who regularly visit and spend time in the household. Therefore, the term "household density" hereafter refers to the total number of individuals who are frequently present in the home.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Data Analysis</head><p>Following the methods of <ref type="bibr" target="#b35">[35]</ref>, I created separate index values for Exposure, Insecticide Use, and Tendency, which were based on the answers to the corresponding sections of the questionnaire. In a nutshell, for every question, each possible answer contributed a certain number of points to a total grade (index value) in each interview section. Each index value ranged from 0 (low) to 12 (high). For a detailed explanation on how indices were calculated, see <ref type="bibr" target="#b35">[35]</ref>.</p><p>I examined the relationship between household density and Insecticide Use within secular and religious families separately, to avoid a potential Simpson's paradox, where an apparent correlation between factors in an aggregated dataset reverses or disappears when examined within each subgroup <ref type="bibr" target="#b46">[45]</ref>. Since both household density and Insecticide Use were notably higher among religious families (see results), overlooking the possible confounding effect of Religion could have led to a spurious correlation in the combined dataset.</p><p>I used a stepwise multiple linear regression analysis to identify possible predictors of Insecticide Use out of the following candidate variables: Exposure, Insecticide Use, Tendency, Aversion, and Religion. All statistical analyses were performed in JASP <ref type="bibr" target="#b47">[46]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head><p>The descriptive statistics for the three index values Exposure, Insecticide Use, and Tendency are presented in Figure <ref type="figure" target="#fig_1">1</ref>.  Before conducting a forward stepwise multiple linear regression analysis, Spearman s rank-order correlations were calculated to assess potential multicollinearity. None of the pairwise correlations were strong enough to indicate multicollinearity, and therefore I used all factors in the stepwise multiple linear regression (Table <ref type="table" target="#tab_0">1</ref>). Household density was 4.63 ± 0.27 in secular families and 9.83 ± 0.96 in religious families, and it was not significantly correlated with Insecticide Use, neither among secular families (Spearman's correlation coefficient test; ϱ = 0.231, p = 0.183), nor among religious families (Spearman's correlation coefficient test; ϱ = 0.295, p = 0.085). There was no significant difference in the level of Exposure between secular and religious families (6.23 ± 0.39 vs. 7.06 ± 0.38, respectively. Mann-Whitney, W = 495.5, p = 0.166). Religious families used more insecticides than secular families (6.6 ± 0.36 vs. 5 ± 0.45, respectively. Mann-Whitney, W = 385.5, p = 0.007). The Tendency of religious families to use insecticides was higher than that of secular families (11.06 ± 0.22 vs. 9.43 ± 0.44, respectively. Mann-Whitney, W = 338.5, p &lt; 0.001).</p><p>Before conducting a forward stepwise multiple linear regression analysis, Spearman's rank-order correlations were calculated to assess potential multicollinearity. None of the pairwise correlations were strong enough to indicate multicollinearity, and therefore I used all factors in the stepwise multiple linear regression (Table <ref type="table" target="#tab_0">1</ref>).</p><p>I compared the effect of Exposure on Insecticide Use between secular and religious families (Figure <ref type="figure" target="#fig_4">2</ref>) by testing the hypothesis of the equality of the slopes of the two groups using a multiple regression model with an interaction term between Religion (dummy variable) and Exposure (regressor). The interaction term was not significant (p = 0.966), which deems the difference in the slopes insignificant.</p><p>Aversion levels among religious women were higher than those of secular women (mean: 8.64 ± 0.36 median: 10 vs. mean: 6.73 ± 0.4 median: 6.85, respectively. Mann-Whitney, p &lt; 0.001). Data distribution was notably different between the two groups (Figure <ref type="figure" target="#fig_7">3</ref>).  Aversion levels among religious women were higher than those of secular women (mean: 8.64 ± 0.36 median: 10 vs. mean: 6.73 ± 0.4 median: 6.85, respectively. Mann-Whit-   Aversion levels among religious women were higher than those of secular women (mean: 8.64 ± 0.36 median: 10 vs. mean: 6.73 ± 0.4 median: 6.85, respectively. Mann-Whitney, p &lt; 0.001). Data distribution was notably different between the two groups (Figure <ref type="figure" target="#fig_7">3</ref>). Women were asked to rate the levels of unpleasantness of 20 pictures of hands holding cockroaches, on a scale of 1-10. A higher score indicates a higher level of Aversion. Scores were rounded to the nearest integer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>Religious and secular Jewish families differ in many aspects related to their way of life. One important difference that could potentially be a straightforward explanation of the fact that religious families used more insecticides than secular families is family size, which could affect the frequency of physical opportunities to use insecticides <ref type="bibr" target="#b48">[47]</ref>. Following what they believe to be a divine commandment of having many children, religious Jewish families typically have more children than secular Jewish families <ref type="bibr" target="#b42">[42,</ref><ref type="bibr" target="#b44">43]</ref>. However, in Israel, the average apartment size of religious and secular Jewish families is similar and therefore household density, defined as apartment size divided by the number of persons living in it <ref type="bibr" target="#b49">[48]</ref>, is higher among religious families <ref type="bibr" target="#b50">[49]</ref>. High household density may be associated with high cockroach infestations <ref type="bibr" target="#b40">[40]</ref>, likely due to lower sanitation levels that lead to higher infestations <ref type="bibr" target="#b39">[39]</ref> and consequently to increased insecticide use <ref type="bibr" target="#b41">[41]</ref>. The religious families in this study were indeed larger than the secular families, but family size did not correlate with insecticide use, neither in secular families nor in religious ones. Therefore, I conclude that the higher insecticide use among religious families was not a consequence of higher household density. Moreover, there was no difference between religious and secular families in the level of Exposure. Although Exposure did affect Insecticide Use, this effect was similar in both groups (Figure <ref type="figure" target="#fig_4">2</ref>).</p><p>The main finding in this study was that Insecticide Use was higher in religious families than in secular families despite no apparent differences in the level of Exposure. Since religious and secular families also did not differ in the environmental conditions in which they live, housing types, or public sanitation standards, it is likely that the difference in Insecticide Use lies in social or personal factors that directly relate to Religion, which is overwhelmingly the biggest difference between those two groups. The fact that Tendency did not affect Insecticide Use means that this index, which comprised several different factors that could potentially affect the family's inclination to use insecticides, did not indicate a tendency to use insecticides in this study.</p><p>An interesting finding that could potentially be linked to Insecticide Use was that religious participants had higher Aversion levels than secular ones. In the aversion test, participants were asked to quantify their discomfort when exposed to images of cockroaches, using a numerical scale. Since the main component of negative affective attitudes toward insects is disgust <ref type="bibr" target="#b51">[50]</ref><ref type="bibr" target="#b52">[51]</ref><ref type="bibr" target="#b53">[52]</ref><ref type="bibr" target="#b54">[53]</ref><ref type="bibr" target="#b55">[54]</ref>, the ratings given to cockroach pictures likely largely reflected levels of disgust.</p><p>Disgust toward insects is a common and intense sentiment in societies where they are not part of the diet <ref type="bibr" target="#b51">[50,</ref><ref type="bibr" target="#b54">[53]</ref><ref type="bibr" target="#b55">[54]</ref><ref type="bibr" target="#b56">[55]</ref>. Specifically, a pronounced feeling of disgust toward household pests like cockroaches is considered a normal reaction <ref type="bibr" target="#b55">[54,</ref><ref type="bibr" target="#b57">56,</ref><ref type="bibr" target="#b58">57]</ref>. The widespread disgust toward insects is rooted in what is termed "core disgust", an innate repulsion to potential sources of contamination and harmful stimuli, which helps the individual protect itself against pathogens and maintain bodily integrity <ref type="bibr" target="#b59">[58]</ref><ref type="bibr" target="#b60">[59]</ref><ref type="bibr" target="#b61">[60]</ref><ref type="bibr" target="#b62">[61]</ref><ref type="bibr" target="#b63">[62]</ref>. Core disgust was likely a significant part of the disgust component of the discomfort expressed by both secular and religious women in this study. However, the heightened Aversion reported by religious participants suggests that other forms of disgust, potentially influenced by cultural factors, were at play.</p><p>Emotional experiences, including responses to repellent stimuli, are often shaped by one's cultural background, leading to variations in emotional reactions to similar situations across different societies <ref type="bibr" target="#b64">[63]</ref>. The social origins of disgust <ref type="bibr" target="#b65">[64,</ref><ref type="bibr" target="#b66">65]</ref> could therefore explain the disparity in Aversion levels between secular and religious women. As insects are a religious taboo in Judaism, having insects in the home carries the risk of violating religious law, thus causing a moral transgression that could induce "moral disgust" (disgust elicited by abstract sociomoral transgressions <ref type="bibr" target="#b67">[66]</ref>). Religious individuals tend to view harmless violations of sacred norms as moral transgressions of the binding foundations of their society <ref type="bibr" target="#b68">[67]</ref> or as violations of spiritual purity, which often elicit feelings of disgust among religious people <ref type="bibr" target="#b69">[68]</ref><ref type="bibr" target="#b70">[69]</ref><ref type="bibr" target="#b71">[70]</ref><ref type="bibr" target="#b72">[71]</ref>. This type of disgust as a response to moral transgressions is socially learned and passed from parent to child <ref type="bibr">[72,</ref><ref type="bibr" target="#b74">73]</ref>. Moreover, feelings of disgust are sometimes intentionally nurtured and provoked in modern Judaism as a strategy to steer clear of sin <ref type="bibr" target="#b75">[74]</ref>. Labeling non-kosher animals as "impure" (the literal meaning of the Hebrew adjective for a non-kosher animal-"tamé"-is filthy/contaminated) serves this purpose, and indeed Jews who adhere to eating only kosher feel disgusted by food that is strictly forbidden to them, such as pork and meat-dairy combinations <ref type="bibr" target="#b76">[75]</ref>.</p><p>Another possible explanation for the elevated Aversion among religious women is that, in addition to experiencing discomfort with the images, they may have also used the expression of aversion to underscore their stance on what they perceive as a potential violation of social norms <ref type="bibr" target="#b77">[76]</ref>. Additionally, the extreme scores given by religious women may further reflect a desire to convey a positive and virtuous self-image during an interview, as religious individuals might be more inclined to uphold a moral image compared to their non-religious counterparts. This might make them particularly attentive to how they are perceived socially <ref type="bibr" target="#b78">[77,</ref><ref type="bibr" target="#b79">78]</ref> and more prone to social desirability in self-report studies <ref type="bibr" target="#b80">[79,</ref><ref type="bibr" target="#b81">80]</ref>. Therefore, it is plausible that Aversion reflected core disgust among all participants, and in religious participants it also reflected the levels of moral disgust and a desire to emphasize their position on a potential divinity violation while exhibiting socially desirable responses.</p><p>Even though Aversion was not a predictor of Insecticide Use when examined in the linear regression model together with other variables, the fact that it was significantly higher among religious women raises the following question: if Aversion is higher among religious participants and also Insecticide Use is higher, how come Aversion does not contribute to the model predicting Insecticide Use? Could it be that decisions to use insecticides are not influenced by the person's affective attitudes toward the most common household pests? Since this possibility does not seem very likely, it may be that methodological issues were in play <ref type="bibr" target="#b33">[33]</ref>.</p><p>First, the discomfort reported by participants may have reflected not only factors that are likely to affect Insecticide Use such as core disgust, but also factors that likely do not affect a person's inclination to use insecticides, such as social desirability and a wish to display moral purity.</p><p>The second issue could lie in the distribution of the data on religious women's Aversion (Figure <ref type="figure" target="#fig_7">3</ref>), which indicates an extreme response bias. With 18 out of 35 religious women having an average Aversion of 10, and another nine with an average Aversion of above nine, data variation may simply be too low for an informative data analysis <ref type="bibr" target="#b33">[33]</ref>.</p><p>The issue of extreme responding in studies asking participants to self-report their affective attitudes toward highly aversive invertebrates (e.g., spiders, cockroaches) is a standing problem in biophobia research <ref type="bibr" target="#b33">[33]</ref>. Currently, it limits the ability to gain insight into the causes and effects of extreme biophobia, and therefore the contribution of the Aversion rating used in this study to understanding the reasons for the elevated Insecticide Use among religious Jews is limited. However, since this phenomenon is likely to have a bearing on human health in religious Jewish communities, it is important to delve into the social norms that facilitate insecticide use in religious Jewish families. This could pave the road for novel intervention plans that will work together with religious leaders in order to mitigate the exposure of their community members to residential insecticides, while encouraging them to consider alternative integrated pest management (IPM) techniques.</p><p>This objective may be difficult to achieve with traditional quantitative methods, given the possible homogeneity and limited variability in individual characteristics and reactions in a culture that values conformity and compliance with a comprehensive set of norms encompassing nearly every aspect of everyday life. Therefore, useful insights on the exact reasons for using insecticides among religious Jews, which are the key to effective intervention plans, may be gained most efficiently using qualitative methods and focus groups.</p><p>This research offers the first empirical evidence for the influence of cultural factors on the use of insecticides in homes, highlighting the importance of identifying societies prone to excessive or unwarranted use of residential insecticides, and the social norms that drive the problem within those societies. Conversely, understanding how social norms and societal characteristics affect insecticide use may assist in identifying communities that are at risk of a health hazard that could be mitigated through well-informed interventions.</p><p>Funding: This research received no external funding.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Institutional Review Board Statement:</head><p>The study was approved by the ethics committee of the Faculty of Social Sciences, University of Haifa (042/22).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Informed Consent Statement:</head><p>All the respondents signed a voluntary consent form for participation in the study.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Insects 2024 ,</head><label>2024</label><figDesc>15, x FOR PEER REVIEW 6 of 13</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Descriptive statistics for index values used in this study. Asterisks indicate significant differences between secular and religious families. The X mark represents the mean, the line is the median, top and bottom box borders represent the interquartile range (IQR, 25th-75th percentiles), and the whiskers represent minimal and maximal values in the range of 1.5 IQR. Dots represent outliers that exceed 1.5 IQR.</figDesc><graphic coords="5,163.32,462.01,331.85,220.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Descriptive statistics for index values used in this study. Asterisks indicate significant differences between secular and religious families. The X mark represents the mean, the line is the median, top and bottom box borders represent the interquartile range (IQR, 25th-75th percentiles), and the whiskers represent minimal and maximal values in the range of 1.5 IQR. Dots represent outliers that exceed 1.5 IQR.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Insects 2024 ,</head><label>2024</label><figDesc>15, x FOR PEER REVIEW 7 of 13</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Regression models between Exposure and Insecticide Use for secular (a) and religious (b) families. Values on the X and Y axes are index values. The dotted lines are extrapolated regression lines.</figDesc><graphic coords="6,168.85,391.59,252.72,362.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Regression models between Exposure and Insecticide Use for secular (a) and religious (b) families. Values on the X and Y axes are index values. The dotted lines are extrapolated regression lines.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Regression models between Exposure and Insecticide Use for secular (a) and religious (b) families. Values on the X and Y axes are index values. The dotted lines are extrapolated regression lines.</figDesc><graphic coords="7,158.69,-231.53,252.72,362.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Distribution of the ratings of Aversion levels among secular (n = 35) and religious (n = 35) Jewish women. Women were asked to rate the levels of unpleasantness of 20 pictures of hands holding cockroaches, on a scale of 1-10. A higher score indicates a higher level of Aversion. Scores were rounded to the nearest integer.</figDesc><graphic coords="7,158.69,233.82,336.00,211.68" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>A forward stepwise multiple linear regression analysis for identifying factors affecting Insecticide Use in the homes of secular and religious Jewish families. Tendency and Aversion were considered but not included in the model.</figDesc><table><row><cell>Explanatory Variable</cell><cell>B</cell><cell>t</cell><cell>p</cell></row><row><cell>Constant (intercept)</cell><cell>3.323</cell><cell>3.833</cell><cell>&lt;0.001</cell></row><row><cell>Religion</cell><cell>1.377</cell><cell>2.434</cell><cell>0.018</cell></row><row><cell>Exposure</cell><cell>0.269</cell><cell>2.171</cell><cell>0.033</cell></row><row><cell>Number of observations</cell><cell>70</cell><cell></cell><cell></cell></row><row><cell>R 2</cell><cell>0.162</cell><cell></cell><cell></cell></row><row><cell>F</cell><cell>6.493</cell><cell></cell><cell>0.003</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>Acknowledgments: I wish to thank <rs type="person">Tali Leibovich-Raveh</rs> for her invaluable help and support throughout the project, and <rs type="person">Tzipi Shternberg</rs> and <rs type="person">Sara Buzianu</rs> for conducting the interviews.</p></div>
+			</div>
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Availability Statement:</head><p>The original contributions presented in the study are included in the article; further inquiries can be directed to the author.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest:</head><p>The author declares no conflicts of interest.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Associations between Self-Reported Pest Treatments and Pesticide Concentrations in Carpet Dust</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Deziel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Colt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Kent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Gunier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Reynolds</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Booth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Metayer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Ward</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12940-015-0015-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Health</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">27</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Characterization of Residential Pesticide Use and Chemical Formulations through Self-Report and Household Inventory: The Northern California Childhood Leukemia Study</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Guha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Ward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gunier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Colt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Lea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Buffler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Metayer</surname></persName>
+		</author>
+		<idno type="DOI">10.1289/ehp.1204926</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="page" from="276" to="282" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Pest Control Practices for the German Cockroach (Blattodea: Blattellidae): A Survey of Rural Residents in North Carolina</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Dingha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jackai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Monteverdi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ibrahim</surname></persName>
+		</author>
+		<idno type="DOI">10.1653/024.096.0339</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Fla. Entomol</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="1009" to="1015" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Pesticides Industry Sales and Usage: 2008-2012 Market Estimates</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Atwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Paisley-Jones</surname></persName>
+		</author>
+		<ptr target="https://www.epa.gov/sites/default/files/2017-01/documents/pesticides-industry-sales-usage-2016_0.pdf" />
+		<imprint>
+			<date type="published" when="2024-03-28">28 March 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Hertz-Picciotto, I. Urinary Pyrethroid and Chlorpyrifos Metabolite Concentrations in Northern California Families and Their Relationship to Indoor Residential Insecticide Levels, Part of the Study of Use of Products and Exposure Related Behavior (SUPERB)</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Trunnelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Bennett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Tulve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Clifton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Calafat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Moran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Tancredi</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/es403661a</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Sci. Technol</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="1931" to="1939" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Estimating Household Exposure to Pyrethroids and the Relative Contribution of Inhalation Pathway in a Sample of Japanese Children</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yoshida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sakon</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11356-020-12060-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Sci. Pollut. Res</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="19310" to="19324" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Residential Sources of Pesticide Exposure during Pregnancy and the Risks of Hypospadias and Cryptorchidism: The French ELFE Birth Cohort</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cognez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Warembourg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zaros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-A</forename><surname>Metten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Bouvier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Garlantézec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-A</forename><surname>Charles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Béranger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chevrier</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/oemed-2019-105801</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Occup. Environ. Med</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="672" to="679" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Household Pesticide Exposure: An Online Survey and Shelf Research in the Metropolitan Region of Rio de Janeiro</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L D S</forename><surname>Galdiano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">T</forename><surname>Baltar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Polidoro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gallo</surname></persName>
+		</author>
+		<idno type="DOI">10.1590/0102-311x00099420</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brazil. Cad. Saude Publica</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note>e00099420. [CrossRef</note>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Pyrethroid Exposure among Children Residing in Green versus Non-Green Multi-Family, Low-Income Housing</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Werthmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Rabito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Stout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Tulve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Adamkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Calafat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ospina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Chew</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41370-021-00312-w</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Expo. Sci. Environ. Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="549" to="559" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Pyrethroids and Developmental Neurotoxicity-A Critical Review of Epidemiological Studies and Supporting Mechanistic Evidence</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Freire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Fernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>D'cruz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Reina-Pérez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-B</forename><surname>Fini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Blaha</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.envres.2022.113935</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Res</title>
+		<imprint>
+			<biblScope unit="volume">214</biblScope>
+			<date type="published" when="2022">2022. 113935</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Pyrethroid Pesticide Residues in the Global Environment: An Overview</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.chemosphere.2017.10.115</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Chemosphere</title>
+		<imprint>
+			<biblScope unit="volume">191</biblScope>
+			<biblScope unit="page" from="990" to="1007" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Pyrethroid Pesticide Exposure and Hematological Cancer: Epidemiological, Biological and Molecular Evidence</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D P</forename><surname>Navarrete-Meneses</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pérez-Vera</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/reveh-2018-0070</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Rev. Environ. Health</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="197" to="210" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Association between Exposure to Pyrethroid Insecticides and Risk of All-Cause and Cause-Specific Mortality in the General US Adult Population</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Bao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Simonsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Lehmler</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jamainternmed.2019.6019</idno>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA Intern. Med</title>
+		<imprint>
+			<biblScope unit="volume">180</biblScope>
+			<biblScope unit="page" from="367" to="374" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Pyrethroid Exposure: Not so Harmless after All</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Demeneix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leemans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Couderq</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S2213-8587(20)30039-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Diabetes Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="266" to="268" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<monogr>
+		<title level="m" type="main">Public Health Statement for Pyrethrins and Pyrethroids</title>
+		<author>
+			<persName><surname>Atsdr</surname></persName>
+		</author>
+		<ptr target="https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=785&amp;toxid=153" />
+		<imprint>
+			<date type="published" when="2024-03-10">10 March 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<monogr>
+		<title level="m" type="main">Health Pest and Pesticide Laws for Building Owners and Managers-NYC Health</title>
+		<author>
+			<persName><surname>Nyc</surname></persName>
+		</author>
+		<ptr target="https://www.nyc.gov/site/doh/health/health-topics/pests-and-pesticides-laws.page" />
+		<imprint>
+			<date type="published" when="2024-03">March 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Regulatory and Guidance Information by Topic: Pesticides</title>
+		<author>
+			<persName><surname>Us Epa</surname></persName>
+		</author>
+		<ptr target="https://www.epa.gov/regulatory-information-topic/regulatory-and-guidance-information-topic-pesticides" />
+		<imprint>
+			<date type="published" when="2024-03">March 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The Behaviour Change Wheel: A New Method for Characterising and Designing Behaviour Change Interventions</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Michie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Van Stralen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>West</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1748-5908-6-42</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Implement. Sci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Pyrethroids: Exposure and Health Effects-An Update</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Saillenfait</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ndiaye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Sabaté</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ijheh.2015.01.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Hyg. Environ. Health</title>
+		<imprint>
+			<biblScope unit="volume">218</biblScope>
+			<biblScope unit="page" from="281" to="292" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Capability, Opportunity, and Motivation to Enact Hygienic Practices in the Early Stages of the COVID-19 Outbreak in the United Kingdom</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gibson Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">K</forename><surname>Hartman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Levita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Martinez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Mcbride</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mckay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shevlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V A</forename><surname>Stocks</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/bjhp.12426</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Health Psychol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="856" to="864" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Acceptability, Reliability, and Validity of a Brief Measure of Capabilities, Opportunities, and Motivations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Keyworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Epton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Goldthorpe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Calam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Armitage</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/bjhp.12417</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Health Psychol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="474" to="501" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>COM-B&quot;)</note>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Religion and Self-Definition of Extent of Religiosity: Selected Data from the Society in Israel</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shafir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Yagur-Kroll</surname></persName>
+		</author>
+		<ptr target="https://www.cbs.gov.il/he/mediarelease/DocLib/2018/195/32_18_195b.pdf" />
+	</analytic>
+	<monogr>
+		<title level="m">The Central Bureau of Statistics of the State of Israel: Jerusalem, Israel, 2018. Available online</title>
+		<imprint>
+			<date type="published" when="2024-04-15">15 April 2024</date>
+		</imprint>
+	</monogr>
+	<note>In Hebrew</note>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Kosher and Halal: How They Affect Muslim and Jewish Dietary Practices</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Regenstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Eating and Drinking</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Meiselman</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ed</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Springer International Publishing</publisher>
+			<biblScope unit="page" from="593" to="614" />
+			<pubPlace>Cham, Switzerland</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The Kosher and Halal Food Laws</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Regenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Chaudry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Regenstein</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1541-4337.2003.tb00018.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Compr. Rev. Food Sci. Food Saf</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="111" to="127" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<monogr>
+		<title level="m">Orthodox Union OU. Manual for Checking Fruits and Vegetables</title>
+		<meeting><address><addrLine>New York, NY, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>th ed. Orthodox Union</note>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<monogr>
+		<title level="m" type="main">Playing with Non-Kosher Toys</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Enkin</surname></persName>
+		</author>
+		<ptr target="https://outorah.org/p/100132/" />
+		<imprint>
+			<date type="published" when="2024-03-10">10 March 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Measurement and Estimates of the Population of Ultra-Orthodox Jews</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fridman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Shaul-Mena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fogel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Romanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Amedi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Feldman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Schayek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schifris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Portnoy</surname></persName>
+		</author>
+		<ptr target="https://www.cbs.gov.il/he/publications/DocLib/tec/tec25/tec25.pdf" />
+	</analytic>
+	<monogr>
+		<title level="m">The Central Bureau of Statistics of the State of Israel: Jerusalem, Israel, 2011</title>
+		<imprint>
+			<date type="published" when="2024-04-15">15 April 2024</date>
+		</imprint>
+	</monogr>
+	<note>In Hebrew</note>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<monogr>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ribiat</surname></persName>
+		</author>
+		<title level="m">The Halachos of Yichud; Feldheim Publishers</title>
+		<meeting><address><addrLine>Nanuet, NY, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="volume">ISBN</biblScope>
+			<biblScope unit="page" from="978" to="0873067577" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Do Men Lie on Fear Surveys?</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Pierce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Kirkpatrick</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0005-7967(92)90055-L</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Ther</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="415" to="418" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Gender Role Expectations of Disgust: Men Are Low and Women Are High</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Skolnick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Bascom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11199-013-0279-y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sex Roles</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="72" to="88" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Socially Desirable Responding and the Fear of Crime: Are Women Really More Anxious about Crime?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Sutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Farrall</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Gender</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bjc/azh084</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Criminol</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="212" to="224" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Indoor Pesticide Application Practices and Levels in Homes of Bangkok Metropolitan Region</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pentamwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kanaratanadilok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">T K</forename><surname>Oanh</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10661-010-1834-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Monit. Assess</title>
+		<imprint>
+			<biblScope unit="volume">181</biblScope>
+			<biblScope unit="page" from="363" to="372" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Does Aversion to Insects Affect Insecticide Use? An Elusive Answer Calls for Improved Methods in Biophobia Research</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hisano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Soga</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/pan3.10585</idno>
+	</analytic>
+	<monogr>
+		<title level="j">People Nat</title>
+		<imprint>
+			<biblScope unit="volume">00</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Kreitchmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Abad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ponsoda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Nieto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Morillo</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2019.02309</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Controlling for Response Biases in Self-Report Scales: Forced-Choice vs. Psychometric Modeling of Likert Items</title>
+		<imprint>
+			<date type="published" when="2019">2019, 10, 2309</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<monogr>
+		<title level="m" type="main">Does Insect Aversion Lead to Increased Household Pesticide Use? Insects 2022</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Leibovich-Raveh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gish</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/insects13060555</idno>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Influence of the Public&apos;s Perception, Attitudes, and Knowledge on the Implementation of Integrated Pest Management for Household Insect Pests</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schoelitsz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Meerburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Takken</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/eea.12739</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Entomol. Exp. Appl</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<biblScope unit="page" from="14" to="26" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Prevalence of Cockroaches, Bed Bugs, and House Mice in Low-Income Housing and Evaluation of Baits for Monitoring House Mouse Infestations</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abbar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ranabhat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sked</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Entomol</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="940" to="948" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Diversity and Prevalence of Nuisance Arthropods Detected by Sticky Traps in Apartments in New Jersey</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abbar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ranabhat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cooper</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/jee/toad114</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Econ. Entomol</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="1317" to="1320" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Residents Attitudes and Home Sanitation Predict Presence of German Cockroaches (Blattodea: Ectobiidae) in Apartments for Low-Income Senior Residents</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bischoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Eiden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Graber</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/jee/toy307</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Econ. Entomol</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="284" to="289" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Dust Mite, Cockroach, Cat, and Dog Allergen Concentrations in Homes of Asthmatic Children in the Northeastern United States: Impact of Socioeconomic Factors and Population Density</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Leaderer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Belanger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Triche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Holford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Gold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Jankun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mcsharry Je</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A E</forename><surname>Platts-Mills</surname></persName>
+		</author>
+		<idno type="DOI">10.1289/ehp.02110419</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="419" to="425" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Household Pesticide Contamination from Indoor Pest Control Applications in Urban Low-Income Public Housing Dwellings: A Community-Based Participatory Research</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Adamkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Attfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Spengler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Tao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Xie</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/es303912n</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Sci. Technol</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<date type="published" when="2013">2013. 2018-2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<monogr>
+		<title level="m" type="main">Many Risks? Listening to the Voices of Families with Many Children from the Ultra-Orthodox (Haredi) Community in Israel</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bartl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zohar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">Many</forename><surname>Wahle</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Children</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+	<note>Protection in Israel</note>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><surname>Roer-Strier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nadan</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Springer International Publishing</publisher>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="105" to="129" />
+			<pubPlace>Cham, Switzerland</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Family Day 2024 -Families and Households in Israel</title>
+		<author>
+			<persName><surname>Cbs</surname></persName>
+		</author>
+		<ptr target="https://www.cbs.gov.il/he/mediarelease/DocLib/2024/043/11_24_043e.docx" />
+	</analytic>
+	<monogr>
+		<title level="m">The Central Bureau of Statistics of the State of Israel: Jerusalem, Israel, 2024. Available online</title>
+		<imprint>
+			<date type="published" when="2024-04-15">2024. 15 April 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Parental and Professional Perspectives of Child Risk and Protection in Israel&apos;s Ultra-Orthodox Community</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Keesing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gemara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pollak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Context-Informed Perspectives of Child Risk and Protection in Israel; Roer-Strier</title>
+		<editor>
+			<persName><forename type="first">D</forename><surname>Nadan</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Y</forename></persName>
+		</editor>
+		<meeting><address><addrLine>Cham, Switzerland</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer International Publishing</publisher>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="81" to="104" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Simpson&apos;s Paradox</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sprenger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Weinberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Zalta</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Stanford Encyclopedia of Philosophy</title>
+		<meeting><address><addrLine>Stanford, CA, USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+		<respStmt>
+			<orgName>Metaphysics Research Lab, Stanford University</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title/>
+		<author>
+			<persName><surname>Team</surname></persName>
+		</author>
+		<ptr target="https://jasp-stats.org/download/" />
+	</analytic>
+	<monogr>
+		<title level="j">JASP</title>
+		<imprint>
+			<biblScope unit="page">2024</biblScope>
+			<date type="published" when="2024-04-15">15 April 2024</date>
+		</imprint>
+	</monogr>
+	<note>Version 0.18.3) [Computer Software]. Available online</note>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Association of Housing Disrepair Indicators with Cockroach and Rodent Infestations in a Cohort of Pregnant Latina Women and Their Children</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bradman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chevrier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lipsett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sedgwick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Macher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Vargas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">B</forename><surname>Cabrera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Camacho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Weldon</surname></persName>
+		</author>
+		<idno type="DOI">10.1289/ehp.7588</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Environ. Health Perspect</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="1795" to="1801" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Housing Environment and Mental Health of Europeans during the COVID-19 Pandemic: A Cross-Country Comparison</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Keller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Groot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Matta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>El Aarbaoui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Melchior</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fancourt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goldberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-M</forename><surname>Nybo Andersen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-022-09316-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<monogr>
+		<title level="m" type="main">Quality of Life Among Israel&apos;s Population Groups: Comparative Study; The Haredi Institute for Public Affairs: Jerusalem, Israel</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kasir Kaliner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Romanov</surname></persName>
+		</author>
+		<ptr target="https://machon.org.il/wp-content/uploads/2019/07/quality-of-life-among-israels-population-groups.pdf" />
+		<imprint>
+			<date type="published" when="2018-04-15">2018. 15 April 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Evolutionary Psychology of Entomophobia and Its Implications for Insect Conservation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fukano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Soga</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cois.2023.101100</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Insect Sci</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<date type="published" when="2023">2023. 101100</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Disgust in Response to Some Arthropods Aligns with Disgust Provoked by Pathogens</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Lorenz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Libarkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Ording</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.gecco.2014.09.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Glob. Ecol. Conserv</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="248" to="254" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Test of a Disease-Avoidance Model of Animal Phobias</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Matchett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C L</forename><surname>Davey</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0005-7967(09)80011-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Ther</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="91" to="94" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Bugs Are Blech, Butterflies Are Beautiful, but Both Are Bad to Bite: Admired Animals Are Disgusting to Eat but Are Themselves Neither Disgusting nor Contaminating</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rozin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Ruby</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/emo0000587</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Emotion</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="854" to="865" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Why Do so Many Modern People Hate Insects? The Urbanization-Disgust Hypothesis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fukano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Soga</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.scitotenv.2021.146229</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Total Environ</title>
+		<imprint>
+			<biblScope unit="volume">777</biblScope>
+			<date type="published" when="2021">2021. 146229</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lockwood</surname></persName>
+		</author>
+		<title level="m">The Infested Mind: Why Humans Fear, Loathe, and Love Insects</title>
+		<meeting><address><addrLine>New York, NY, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Oxford University Press</publisher>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">A Cross-Cultural Study of Animal Fears</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C L</forename><surname>Davey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Hirisave</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">G</forename><surname>Prabhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Iwawaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Jim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Merckelbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>De Jong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W L</forename><surname>Leung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Reimann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0005-7967(98)00059-X</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Ther</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="735" to="750" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Shipley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Bixler</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/08927936.2017.1335083</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Beautiful Bugs, Bothersome Bugs, and FUN Bugs: Examining Human Interactions with Insects and Other Arthropods</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="357" to="372" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Disgust: Evolved Function and Structure</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Tybur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lieberman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kurzban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Descioli</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0030778</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="65" to="84" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<monogr>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Cepon-Robins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Blackwell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Gildner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Liebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Urlacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Madimenos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Eick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Snodgrass</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.2018552118</idno>
+		<title level="m">Sugiyama, L.S. Pathogen Disgust Sensitivity Protects against Infection in a High Pathogen Environment. Proc. Natl. Acad. Sci. USA 2021</title>
+		<imprint>
+			<date>2018552118</date>
+			<biblScope unit="volume">118</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Disgust as an Adaptive System for Disease Avoidance Behaviour</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Curtis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Barra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Aunger</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rstb.2010.0117</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Philos Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">366</biblScope>
+			<biblScope unit="page" from="389" to="401" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Disgust as a Disease-Avoidance Mechanism</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oaten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">I</forename><surname>Case</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0014823</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Bull</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="page" from="303" to="321" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b63">
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rozin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Haidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Mccauley</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Disgust</surname></persName>
+		</author>
+		<title level="m">Handbook of Emotions</title>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Lewis</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Haviland-Jones</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">L</forename><surname>Feldman Barrett</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Guilford Publications</publisher>
+			<date type="published" when="2008">2008</date>
+			<biblScope unit="page" from="757" to="776" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Emotions as Dynamic Cultural Phenomena</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mesquita</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Affective Sciences</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Davidson</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Scherer</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Goldsmith</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Oxford University Press</publisher>
+			<date type="published" when="2003">2003</date>
+			<biblScope unit="page" from="871" to="890" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b65">
+	<analytic>
+		<title level="a" type="main">The Social Origins of Disgust</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rottman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Dejesus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gerdin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Moral Psychology of Disgust</title>
+		<editor>
+			<persName><forename type="first">N</forename><surname>Strohminger</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">V</forename><surname>Kumar</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Rowman &amp; Littlefield International: London, UK</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="27" to="52" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Developing Disgust: Theory, Measurement, and Application</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rottman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dejesus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Greenebaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Lobue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Pérez-Edgar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Buss</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Emotional Development</title>
+		<meeting><address><addrLine>Cham, Switzerland</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer International Publishing</publisher>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="page" from="283" to="309" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Things Rank and Gross in Nature: A Review and Synthesis of Moral Disgust</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Chapman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Anderson</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0030964</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Bull</title>
+		<imprint>
+			<biblScope unit="volume">139</biblScope>
+			<biblScope unit="page" from="300" to="327" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Monitoring Moral Virtue: When the Moral Transgressions of in-Group Members Are Judged More Severely</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bettache</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hamamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Amrani Idrissi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G J</forename><surname>Amenyogbo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chiu</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0022022118814687</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cross Cult. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="268" to="284" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Gross Gods and Icky Atheism: Disgust Responses to Rejected Religious Beliefs</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Ritter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Preston</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jesp.2011.05.006</idno>
+		<idno>1225-1230</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Soc. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Imagine No Religion: Heretical Disgust, Anger and the Symbolic Purity of Mind</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Ritter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Preston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Salomon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Relihan-Johnson</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02699931.2015.1030334</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Emot</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="778" to="796" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Look Not at What Is Contrary to Propriety&apos;: A Meta-Analytic Exploration of the Association between Religiosity and Sensitivity to Disgust</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tsikandilakis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Tong</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/bjso.12479</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Soc. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="276" to="299" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Disgust and the Moralization of Purity</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Horberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Oveis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Keltner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pers. Soc. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="963" to="976" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b73">
+	<monogr>
+		<title level="m" type="main">Is Moral Disgust Socially Learned? Emotion 2023</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aznar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Tenenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Russell</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/emo0001066</idno>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="289" to="301" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b74">
+	<analytic>
+		<title level="a" type="main">The Role of Childhood Experiences in the Development of Disgust Sensitivity: A Preliminary Study on Early Moral Memories</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">I</forename><surname>Luppino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tenore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Mancini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mancini</surname></persName>
+		</author>
+		<idno type="DOI">10.36131/cnfioritieditore20230203</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neuropsychiatry</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="109" to="121" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b75">
+	<analytic>
+		<title level="a" type="main">The Role of Disgust in Rabbinic Ethics</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Rubenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Shaye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Cohen; Satlow</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ed</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Strength to Strength: Essays in Honor of</title>
+		<imprint>
+			<publisher>Brown Judaic Studies: Providence, Rhod Island</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="421" to="436" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b76">
+	<analytic>
+		<title level="a" type="main">The Psychological Categorization of Foods and Non-Foods: A Preliminary Taxonomy of Food Rejections</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rozin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fallon</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0195-6663(80)80027-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Appetite</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="193" to="201" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Individual Differences in Three Functional Domains of Disgust</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Tybur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lieberman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Griskevicius</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Microbes</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Mating</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Morality</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0015474</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pers. Soc. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="103" to="122" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b78">
+	<monogr>
+		<title level="m" type="main">Religion and the Individual: A Social-Psychological Perspective</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Batson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schoenrade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Ventis</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1993">1993</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>New York, NY, USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Does Religion Foster Generosity?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sablosky</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.soscij.2014.03.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Soc. Sci. J</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="545" to="555" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Humble Self-Enhancement: Religiosity and the Better-than-Average Effect</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Funcke</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1948550613484179</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Soc. Psychol. Personal. Sci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="76" to="83" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Religiosity as Self-Enhancement: A Meta-Analysis of the Relation between Socially Desirable Responding and Religiosity</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sedikides</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Gebauer</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1088868309351002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Pers. Soc. Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="17" to="36" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b82">
+	<monogr>
+		<title level="m" type="main">The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods</title>
+		<imprint>
+			<publisher>Disclaimer/Publisher&apos;s Note</publisher>
+		</imprint>
+	</monogr>
+	<note>instructions or products referred to in the content</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

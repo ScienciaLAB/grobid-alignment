@@ -1,0 +1,1699 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Hydroquinones Including Tetrachlorohydroquinone Inhibit Candida albicans Biofilm Formation by Repressing Hyphae-Related Genes",
+    "authors": [
+      "Yong-Guy Kim",
+      "Jin-Hyung Lee",
+      "Sunyoung Park",
+      "Sagar Khadke",
+      "Jae-Jin Shim",
+      "Jintae Lee"
+    ],
+    "doi": "10.1128/spectrum.02536-22",
+    "hash": "9B0C346547CCDEC6C48B6775E87475D6",
+    "publication_date": "2022-10-03",
+    "publication_year": 2022,
+    "publisher": "American Society for Microbiology",
+    "journal": "Microbiology Spectrum",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "Candida albicans is an opportunistic pathogenic fungus responsible for candidiasis. The pathogen readily forms antifungal agent-resistant biofilms on implanted medical devices or human tissue. Morphologic transition from yeast to filamentous cells and subsequent biofilm formation is a key virulence factor and a prerequisite for biofilm development by C. albicans. We investigated the antibiofilm and antifungal activities of 18 hydroquinones against fluconazole-resistant C. albicans. Tetrachlorohydroquinone (TCHQ) at subinhibitory concentrations (2 to 10 mg/mL) significantly inhibited C. albicans biofilm formation with an MIC of 50 mg/mL, whereas the backbone hydroquinone did not (MIC . 400 mg/mL), and it markedly inhibited cell aggregation and hyphal formation. Transcriptomic analyses showed that TCHQ downregulated the expressions of several hyphae-forming and biofilm-related genes (ALS3, ECE1, HWP1, RBT5, and UME6) but upregulated hyphae-and biofilm-inhibitory genes (IFD6 and YWP1). Furthermore, it prevented C. albicans biofilm development on porcine skin and at concentrations of 20 to 50 mg/mL was nontoxic to the nematode Caenorhabditis elegans and did not adversely affect Brassica rapa seed germination and growth. This study indicates that hydroquinones, particularly TCHQ, diminish the virulence, biofilm formation, and animal tissue adhesion of C. albicans, which suggests hydroquinones should be considered potential candidate antifungal agents against drug-resistant C. albicans strains.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "IMPORTANCE Persistence in chronic infections by Candida albicans is due to its ability of biofilm formation that endures conventional antifungals and host immune systems. Hence, the inhibition of biofilm formation and virulence characteristics is another mean of addressing infections. This study is a distinctive one since 18 hydroquinone analogues were screened and TCHQ efficiently inhibited the biofilm formation by C. albicans with significantly changed expressional profile of hyphae-forming and biofilm-related genes. The antibiofilm efficacy was confirmed using a porcine skin model and chemical toxicity was investigated using plant seed germination and nematode models. Our findings reveal that TCHQ can efficiently control the C. albicans biofilms and virulence characteristics.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 2,
+        "text": "KEYWORDS biofilm, C. albicans, hydroquinone, hyphal inhibition, tetrachlorohydroquinone C andida albicans is found on skin and in the gastrointestinal tract and normally behaves as a commensal yeast, but can become pathogenic, cause candidiasis, and affect the mouth, genitals, and skin. C. albicans colonizes host tissues and implanted medical devices, such as stents, implants, and catheters (1), and can reversibly switch between yeast and filamentous forms (hyphae), the latter of which plays an important pathogenic role by invading epithelial cells and causing tissue damage (2). Furthermore, this morphogenetic conversion plays a pivotal role in C. albicans biofilm development (1) while the molecular basis of which has been partially unveiled (3).",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_4bd5ed6c",
+      "text": "Biofilm formation results from the encasement of metabolically inactive cells by exopolymeric substances and hinders the diffusion of antifungal agents into cells. Furthermore, it has been widely reported that sessile Candida cells are more resistant to antimicrobial agents (3,4). Candida species also include various virulence factors such as membrane and cell wall barriers, dimorphism, biofilm formation, a signal transduction pathway, hydrolytic enzymes (e.g., proteases, lipases, haemolysins), and toxin production (5). Hence, inhibitions of biofilm and hyphal formation are considered alternative means of controlling Candida virulence (6). Unlike antifungal agents that target planktonic cell growth, nontoxic agents with antibiofilm and antihyphal activities that suppress virulence traits and pathogenesis without killing microbes are required, as these strategies diminish evolutionary pressure toward the development of drug resistance (7,8). Therefore, this study was designed to identify nontoxic antibiofilm hydroquinones exhibiting antifungal activity against drug-resistant C. albicans and to investigate the mechanisms responsible.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "(3,",
+          "offset_start": 275,
+          "offset_end": 278
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4)",
+          "offset_start": 278,
+          "offset_end": 280
+        },
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "(5)",
+          "offset_start": 521,
+          "offset_end": 524
+        },
+        {
+          "type": "bibr",
+          "target": "#b5",
+          "text": "(6)",
+          "offset_start": 643,
+          "offset_end": 646
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "(7,",
+          "offset_start": 948,
+          "offset_end": 951
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8)",
+          "offset_start": 951,
+          "offset_end": 953
+        }
+      ]
+    },
+    {
+      "id": "p_9bd28903",
+      "text": "Diverse natural and synthetic compounds have been reported to inhibit biofilm formation by C. albicans, and several anthraquinones (e.g., alizarin, chrysazin, and purpurin) reportedly inhibit biofilm and hyphal formation by C. albicans by repressing several hyphae-specific and biofilm-related genes (ALS3, ECE1, ECE2, and RBT1) (9). However, the structural backbones of these molecules (hydroquinone and anthraquinone) have no or little effect on C. albicans (9). Hence, the current study was undertaken to investigate various hydroquinone derivatives for their antifungal and antibiofilm activities.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 329,
+          "offset_end": 332
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 460,
+          "offset_end": 463
+        }
+      ]
+    },
+    {
+      "id": "p_71edc123",
+      "text": "In this study, we screened 17 hydroquinone (HQ) derivatives and HQ for antibiofilm activity against an antifungal-resistant C. albicans strain. The effects of the most active compound tetrachlorohydroquinone (TCHQ) and HQ on planktonic growth and hyphal inhibition were further investigated. C. albicans cell morphology and phenotypic switching were observed by live imaging microscopy, confocal laser scanning microscopy (CLSM), and scanning electron microscopy (SEM). In addition, hyphal protrusion and cell aggregation assays were performed to confirm inhibitory effects on hyphal formation. Quantitative real-time reverse transcription-PCR (qRT-PCR) was used to investigate the molecular basis of their activities. In addition, toxicological studies were conducted using a plant seed germination and nematode model to evaluate ecological effects, and a porcine skin ex-vivo model was used to confirm antibiofilm effects.",
+      "coords": [],
+      "refs": []
+    },
+    {
+      "id": "p_828cffbb",
+      "text": "Effects of hydroquinone (HQ) and its derivatives on C. albicans biofilm formation and cell growth. The antibiofilm activities of HQ and the 17 HQ derivatives at 10 or 50 mg/mL were initially examined against C. albicans DAY185 (a fluconazole-resistant strain) on 96-well polystyrene plates. The 18 HQs were found to have widely different antibiofilm activities (Table 1). Three derivatives, namely, 2,5-dibromohydroquinone, TCHQ, and tetrafluorohydroquinone exhibited significant antibiofilm activity while the other 15 HQs did not. At a concentration of 50 mg/mL, 2,5-dibromohydroquinone and TCHQ both inhibited C. albicans biofilm formation by . 97%, but only TCHQ inhibited biofilm formation by . 97% at 10 mg/mL.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_b83e48be",
+      "text": "The MICs of the 18 HQs were also measured. Most had MICs of . 400 mg/mL, but 2,5-dibromohydroquinone and TCHQ had MICs of 200 and 50 mg/mL, respectively. A more detailed biofilm study showed that TCHQ at lower doses significantly inhibited C. albicans DAY185 biofilm formation (Fig. 1A). For example, at 2 and 5 mg/mL, TCHQ inhibited C. albicans biofilm formation by 76 and 96%, respectively, whereas HQ did not show any activity at concentrations # 100 mg/mL (Fig. 1A to C). Notably, TCHQ at 5 mg/mL (10% of its MIC) markedly inhibited biofilm formation. Furthermore, planktonic cell growth curves confirmed that the MIC of TCHQ was 50 mg/mL and at concentrations between 5 and 50 mg/mL it delayed planktonic cell growth (Fig. 1B), whereas HQ at concentrations of up to 400 mg/mL had no effect (Fig. 1D). Due to its potent antibiofilm and antifungal activities, TCHQ was selected for further assays and HQ was included for comparison purposes. The antibiofilm activity of TCHQ was also tested against a fluconazole-sensitive C. albicans ATCC 10231 strain, and as was expected, TCHQ dose-dependently inhibited its biofilm formation. HQ had no effect (see Fig. S1 in the supplemental material). Microscopic assessments of C. albicans biofilm inhibition by TCHQ. Bright-field microscopy and confocal laser scanning microscopy (CLSM) were used to observe biofilm inhibition by TCHQ. Two-and three-dimensional LUT (Lookup table) mesh plots showed that TCHQ at 1 to 10 mg/mL dose-dependently reduced biofilm formation on the bottoms of polystyrene plates (Fig. 1E). Confocal microscopy showed that TCHQ dosedependently inhibited biofilm formation, whereas dense biofilms were observed for untreated controls (Fig. 2A). Biofilm reduction was further quantified by COMSTAT analysis, which showed TCHQ at 5 and 10 mg/mL dramatically reduced average biofilm thickness, substratum coverage, and biofilm formation roughness (Fig. 2B). Specifically, mean thickness and substratum coverage were reduced by TCHQ at 5 mg/mL by more than 95% versus the untreated control, while HQ at 10 mg/mL had no effect.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_b6a06bbd",
+      "text": "TCHQ inhibited C. albicans hyphal development. Hyphal formation and cell aggregation are prerequisites for C. albicans biofilm formation, and thus, we performed hyphal protrusion assays on solid agar and examined cell aggregation and yeast-hyphal transition in liquid medium. In untreated controls, progressive hyphal protrusion was observed around C. albicans colonies from 3 days after plating, whereas TCHQ at 5 and 10 mg/mL abolished hyphal protrusion for 5 days (Fig. 3A). In liquid potato dextrose broth (PDB) medium, C. albicans in the untreated control produced large cell aggregates entangled by hyphae after 24 h, whereas TCHQ at 1 to 10 mg/mL inhibited filamentous growth and cell aggregation (Fig. 3B). Additionally, in cultures observed at higher magnification, untreated controls showed massive hyphal growth with few pseudohyphae and yeast cells after 24 h, but TCHQ at 2 to 10 mg/mL completely prevented hyphal growth and showed only yeast cells (Fig. 3C). SEM analysis (Fig. 4) showed that nontreated controls consisted of mixtures of hyphae and few yeast cells and that TCHQ at 5 or 10 mg/mL reduced adhesion of C. albicans and hyphal lengths and increased the proportion of yeast cells on nylon membranes. These microscopic observations revealed that TCHQ at subinhibitory concentrations inhibited yeast to hyphal transition, adhesion, and aggregation of cells and thus, inhibited biofilm formation.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_1b651a0a",
+      "text": "Gene expression changes in C. albicans after TCHQ treatment. qRT-PCR was used to study the expressions of 17 biofilm-and hyphae-related genes in C. albicans after treating a MICs, biofilm formation, and planktonic cell growth of C. albicans DAY185 were determined after incubation for 24 h in 96-well plates.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_cb029116",
+      "text": "C. albicans with TCHQ or HQ at 5 mg/mL for 6 h. TCHQ markedly downregulated the expressions of five hyphae-specific genes: viz. agglutinin-like protein ALS3 (39-fold), hyphae-specific protein ECE1 (155-fold), hyphal cell wall protein HWP1 (19-fold), hyphae-associated cell wall protein RBT5 (2-fold), and filament-specific regulator UME6 (6-fold), and upregulated the expressions of two biofilm-related genes, alcohol dehydrogenase IFD6 (13-fold) and yeastform wall protein YWP1 (8-fold), compared with untreated controls. HQ at 5 mg/mL had no effect (Fig. 5). These qRT-PCR results showed TCHQ significantly affected the expressions of some hyphae-and biofilm-related genes, supporting the inhibition of biofilm formation and hyphae development.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_597dcd84",
+      "text": "TCHQ prevented C. albicans adhesion to porcine skin. Since C. albicans inhabits animal skins, we used SEM to study the ability of TCHQ to inhibit C. albicans adhesion to porcine skin. Untreated C. albicans DAY185 controls formed dense biofilms comprised of hyphal cells and few yeast cells on skin samples, whereas TCHQ dose-dependently inhibited hyphal and biofilm development (Fig. 6). For example, TCHQ at 5 mg/mL (10% of its MIC) completely prevented C. albicans attachment.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_c3c787bf",
+      "text": "Toxicity of HQs in a nematode model and a plant germination model. Since the safety of HQ has been questioned (10), toxicity assessments of TCHQ and HQ were performed using a seed germination system and a C. elegans model. The seed germination rate was not affected by either TCHQ or HQ at tested concentrations (5, 10, and 20 mg/mL) (Fig. 7B), and plant heights were not much different in TCHQ and HQ for 13 days (Fig. 7A-C). The effects of TCHQ and HQ were also investigated on the Caenorhabditis elegans survival. We found that TCHQ was less toxic to C. elegans than HQ (Fig. 6D and E). For example, most nematodes survived after treatment with TCHQ at 20 mg/mL for 13 days, whereas the majority died after treatment with HQ at 5 to 20 mg/mL for the same amount of days. These results indicate that TCHQ in its active antibiofilm range (5 to 20 mg/mL) was not toxic to B. rapa growth and nematode C. elegans. Additional toxicity assay was performed with all 18 HQs at higher concentrations (20, 50, 100, and 200 mg/mL) and found that most HQs at high concentrations significantly decreased the survival of the nematode (Fig. S2). Particularly, 2,3-dimethylhydroquinone, 2,6-dimethylhydroquinone, 2-methoxyhydroquinone, and trimethylhydroquinone at 100 mg/mL were toxic to the nematode.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(10)",
+          "offset_start": 110,
+          "offset_end": 114
+        }
+      ],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_7c3a47b0",
+      "text": "ADME profiling of HQ and TCHQ. Absorption, distribution, metabolism, and excretion (ADME) profiles of HQ and TCHQ were also evaluated. Neither HQ nor TCHQ violated Lipinski's rule of five. Both had acceptable skin and brain barrier permeabilities and human intestinal adsorptions, did not exhibit acute fish toxicity, and were noncarcinogenic to mice. Full ADME profiles are presented in Table S1.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_7497271f",
+      "text": "We report the biofilm-inhibitory abilities of a series of HQs against a drug-resistant C. albicans strain. In particular, the most active hydroquinone TCHQ at subinhibitory concentrations (2 to 10 mg/mL) significantly inhibited biofilm formation, cell aggregation, and hyphal development. Notably, TCHQ also significantly affected the gene expressions of seven biofilm-related and hyphae-specific genes and exhibited little toxicity in C. elegans and B. rapa seed germination.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_2e3f55fb",
+      "text": "Hydroquinone (HQ) and its derivatives have been reported to exhibit antimicrobial activities against drug-resistant Staphylococcus aureus and Pseudomonas aeruginosa (11)(12)(13). However, the mechanisms responsible have not been determined, and little is known of their antibiofilm activities. Previously, it was reported that several anthraquinones inhibit biofilm and hyphal formation by C. albicans and exhibit only mild animal toxicity (9). Also, chloramine T trihydrate with a benzene ring showed antifungal and antibiofilm activities against Candida spp. ( 14 halogen derivatives of biologically active compounds have been reported to enhance drug activities (16,17). In this study, HQ and tetrafluorohydroquinone showed no or little effect on C. albicans, whereas dibromohydroquinone and TCHQ exhibited significant antifungal and antibiofilm activities (Table 1). Although speculative, the addition of electron- FIG 7 Toxicities of HQ and TCHQ in plant germination and nematode models. (A) B. rapa seed germination was performed using Murashige and Skoog agar medium supplemented with or without HQ or TCHQ (50 mg/mL) at 25°C. Seed germination rate (B) and plant total length (C) were analyzed for 13 days. (D and E) C. elegans survival was assessed in the presence and absence of HQ or TCHQ for 13 days.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "(11)",
+          "offset_start": 165,
+          "offset_end": 169
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "(12)",
+          "offset_start": 169,
+          "offset_end": 173
+        },
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "(13)",
+          "offset_start": 173,
+          "offset_end": 177
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 440,
+          "offset_end": 443
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "(16,",
+          "offset_start": 665,
+          "offset_end": 669
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17)",
+          "offset_start": 669,
+          "offset_end": 672
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_54c5d3c3",
+      "text": "withdrawing halogens, such as two bromine atoms in 2,5-dibromohydroquinone and four Cl-atoms in TCHQ, may increase electrophilicity and increase antifungal and antibiofilm activities. Notably, we found TCHQ was less toxic than HQ in a nematode model and a plant model (Fig. 7). Notably, TCHQ at 5 mg/mL, markedly inhibited Candida biofilm and hyphal development by 90%, and this concentration was 10-fold lower than its MIC for planktonic cells (Fig. 2 and 3). Unlike antifungal agents that inhibit cell growth, TCHQ at low concentrations (2 to 10 mg/mL) suppressed biofilm and hyphal formation development and only showed antifungal activity at concentrations . 50 mg/mL, which indicates TCHQ may be less prone to the generation of drug resistance. HQ is a well-known antihyperpigmentation agent with a history of more 40 years, but the toxicity of HQs has been of concern, as HQ at high concentrations induced a process of carcinogenesis (10). Also, TCHQ showed its toxicity against mice with 370 mg/kg of oral LD 50 (10) and trout liver cells with 15.85 mM (3.7 mg/mL) of MTT 50 (18). While this study provides preliminary toxicity data with plant and nematode models (Fig. 7 and Fig. S2), more rigorous toxicological study would be further verified with animal models. Also, anthraquinones (9) and HQs in this study showed strong antibiofilm activity and mild cytotoxicity; their applications are limited by poor water solubilities. To address this limitation, nanoparticle-based drug carriers conjugated with 1,2-dihydroxyanthraquinone (alizarin) have been used as C. albicans antibiofilm agents (19) since the nanodrug loading system can slow the release of drugs, reduce cell biological toxicity, and increase drug efficacy.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(10)",
+          "offset_start": 940,
+          "offset_end": 944
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "(10)",
+          "offset_start": 1019,
+          "offset_end": 1023
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "(18)",
+          "offset_start": 1082,
+          "offset_end": 1086
+        },
+        {
+          "type": "bibr",
+          "target": "#b8",
+          "text": "(9)",
+          "offset_start": 1294,
+          "offset_end": 1297
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "(19)",
+          "offset_start": 1601,
+          "offset_end": 1605
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_c968c43e",
+      "text": "Our qRT-PCR studies showed that TCHQ at 5 mg/mL significantly repressed the gene expression of ALS3, ECE1, HWP1, RBT1, and UME6 but induced those of IFD6 and YWP1 in C. albicans cells (Fig. 5). ALS3 is essential for hyphal development (20), ECE1 encodes a protein involved in hyphal cell elongation and biofilm formation (21), HWP1 (hyphal cell wall protein, also known as ECE2) is essential for hyphal development and biofilm formation (22), RBT5 (fungal-type cell wall protein) expression is induced during hyphal growth (23), and UME6 is a filament-specific regulator of hyphal extension and maintenance (24). On the other hand, IFD6 is an inhibitor of biofilm matrix production (25) and YWP1 encodes yeast form wall protein 1, and thus, is an indicator of hyphal inhibition (26,27). Experimentally, TCHQ inhibited hyphal protrusion on solid agar, Candida cell aggregation, and hyphal development in liquid media (Fig. 3), which is in line with its observed antibiofilm activity. Taken together, our results suggest that TCHQ inhibits cell adhesion, biofilm formation, and hyphal development by downregulating hyphae-specific genes and upregulating inhibitors of hyphal growth (Fig. 5). Furthermore, our qRT-PCR results support those of several previous studies on the effects of antibiofilm agents on C. albicans. For example, two anthraquinones (alizarin and chrysazin) (9) and 7-benzyloxyindole (28) inhibited biofilm and hyphal formation by downregulating the gene expressions of ALS3, ECE1, HWP1, and RBT1, linoleic acid repressed the gene expressions of ECE1, HWP1, RBT1 and UME6 (29), heptanoic and nonanoic acid repressed the expressions of ALS3, ECE1, HWP1, and UME6 (30), nepodin or propolin D repressed those of ECE1, HGT10, HWP1, and UME6 (31,32), and saw palmetto oil repressed the gene expressions of HWP1 and UME6 (33). However, although the transcriptional changes induced by these antibiofilm compounds are similar, the exact genes or proteins targeted by these compounds have yet to be determined.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "(20)",
+          "offset_start": 235,
+          "offset_end": 239
+        },
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "(21)",
+          "offset_start": 321,
+          "offset_end": 325
+        },
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "(22)",
+          "offset_start": 437,
+          "offset_end": 441
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "(23)",
+          "offset_start": 523,
+          "offset_end": 527
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "(24)",
+          "offset_start": 607,
+          "offset_end": 611
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "(25)",
+          "offset_start": 682,
+          "offset_end": 686
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "(26,",
+          "offset_start": 778,
+          "offset_end": 782
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27)",
+          "offset_start": 782,
+          "offset_end": 785
+        },
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "(31,",
+          "offset_start": 1754,
+          "offset_end": 1758
+        },
+        {
+          "type": "bibr",
+          "target": "#b31",
+          "text": "32)",
+          "offset_start": 1758,
+          "offset_end": 1761
+        },
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(33)",
+          "offset_start": 1832,
+          "offset_end": 1836
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_7faee181",
+      "text": "The emergence of multidrug-resistant Candida strains has promoted the development of antibiofilm and antivirulence agents. The present study shows TCHQ inhibits C. albicans biofilm formation by repressing hyphal development, and that TCHQ exhibits minimal chemical toxicity against a C. elegans and the seeds of B. rapa (Fig. 8). Further in vivo experiments using a mouse model are required to confirm the efficacy of TCHQ against drug-resistant C. albicans. Moreover, other HQ derivatives could offer a basis for the design of potent anti-Candida agents.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_a9d28e97",
+      "text": "Strains and reagents. C. albicans strains DAY185 (fluconazole resistant MIC . 1,024 mg/mL) and ATCC 10231 (fluconazole sensitive) were obtained from the Korean Culture Centre for Microorganisms (KCCM) and the American Type Culture Collection (ATCC), respectively. C. albicans strains were subcultured in potato dextrose agar (PDA) or potato dextrose broth (PDB). PDA plates were placed at 37°C for 48 h, and a single fresh colony was used to inoculate into 25 mL of PDB in 250-mL flat-bottomed flasks and cultivated overnight at 37°C. The 18 compounds tested were as follows: 2,5-bis(1,1,3,3-tetramethylbutyl) hydroquinone, chlorohydroquinone, 2,5-dibromohydroquinone, 2,3-dicyanohydroquinone, 2,3-dimethylhydroquinone, 2,6-dimethylhydroquinone, 2,5-di-tert-butylhydroquinone, hydroquinone (HQ), hydroquinone monobenzyl ether, hydroquinone-o,ò-diacetic acid, methylhydroquinone, 2-methoxyhydroquinone, 4-methoxyphenol, tert-butylhydroquinone, tetrachlorohydroquinone (TCHQ), tetrafluorohydroquinone, 4-((tetrahydro-2H-pyran-2-yl)oxy)phenol, and trimethylhydroquinone (Table 1). All were purchased from Sigma-Aldrich (St. Louis, MO, USA) or Combi-blocks (San Diego, CA, USA), and dissolved in dimethyl sulfoxide (DMSO), the concentration of which did not exceed 0.1% (vol/vol) in any experiment. To assess cell growths, culture turbidities were determined at 620 nm using a spectrophotometer (Multiskan EX microplate reader; Thermo Fisher Scientific, Waltham, MA, USA) after cultivation for 24 h at 37°C. MICs were defined based on the Clinical and Laboratory Standards Institute (CLSI) broth dilution method (34), using 96-well polystyrene plates (SPL Life Sciences, Pocheon, Republic of Korea). Briefly, C. albicans cells were cultured overnight in PDB, diluted to ;10 5 cells/mL, added to the wells of a 96-well plate containing different concentrations (wt/vol) of the tested HQ derivatives, and incubated for 24 h at 37°C. MIC was decided as the lowest concentration inhibiting microbial growth by 80% as evaluated by spectrophotometry (620 nm) and colony counting.",
+      "coords": [],
+      "refs": [],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_4c101410",
+      "text": "Assays of biofilm inhibition. C. albicans biofilms were prepared on 96-well polystyrene plates, as previously reported (33). Briefly, overnight cultures of C. albicans cells were inoculated into fresh PDB at a beginning turbidity of 0.1 at 600 nm and cultivated with or without test HQ derivatives at various concentrations for 24 h without agitation at 37°C. Biofilm formation was quantified after washing plates three times with distilled H 2 O to remove free-floating cells. Biofilms were incubated with 0.1% crystal violet for 20 min, cleaned three times with distilled H 2 O, and then the crystal violet in biofilm cells was extracted using 95% ethanol. Absorbances were measured using the Multiskan EX microplate reader at 570 nm, and results are expressed as the averages of at least six replicates.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b32",
+          "text": "(33)",
+          "offset_start": 119,
+          "offset_end": 123
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_980df87e",
+      "text": "Assays of C. albicans hyphal development. To investigate the colony morphology of C. albicans on solid PDA medium, a glycerol stock was used to streak cells on PDA plates containing HQs and incubated for 5 days at 37°C. Colony morphologies of live cells were observed under an optical microscope (iRiS Digital Cell Imaging System, Anyang, Republic of Korea).",
+      "coords": [],
+      "refs": [],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_91e9a23b",
+      "text": "Cell aggregation was analyzed as previously described (35). Briefly, C. albicans cells were inoculated into 3 mL of PDB at a density of ;10 5 CFU/mL in 14-mL test tubes with or without HQs and incubated under dark for 24 h at 37°C without shaking. Well-mixed cell cultures (0.1 mL) were then transferred to glass-bottomed dishes and observed. Hyphal formation and cell aggregation were observed in bright field using the iRiS Digital Cell Imaging System at magnifications of 4Â and 10Â. At least, four independent experiments were conducted.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b34",
+          "text": "(35)",
+          "offset_start": 54,
+          "offset_end": 58
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_de239aed",
+      "text": "Microscopic observations of C. albicans biofilm formation. To observe biofilm formation, biofilms were produced, as mentioned above, over 24 h at 37°C. Free-floating cells were then removed by gentle washing with distilled H 2 O three times and biofilms were visualized by live imaging microscopy using the iRiS Digital Cell Imaging System (Logos BioSystems). Biofilm images were generated as color-coded 2D and 3D pictures using ImageJ. Also, C. albicans cells were cultivated in 96-well polystyrene plates (SPL Life Sciences) without shaking in the absence or presence of HQs. Free-floating cells were then removed by washing with sterile phosphate-buffered saline (PBS) three times. C. albicans biofilm cells were incubated with carboxyfluorescein diacetate succinimidyl ester (a cell-permeable dye; Thermo Fisher Scientific, Waltham, MA, USA) (36), which becomes highly fluorescent when it loses its acetyl groups due to intracellular esterase activity. Biofilms on plate bottoms were visualized using a 488-nm argon laser (emission wavelength 500 to 550 nm) of a confocal laser microscope (Nikon Eclipse Ti, Tokyo, Japan) equipped with a 20Â objective (37). Color confocal images were constructed using NIS-Elements C version 3.2 (Nikon Eclipse). At least 12 random positions in two independent cultures were analyzed per experiment.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b35",
+          "text": "(36)",
+          "offset_start": 847,
+          "offset_end": 851
+        },
+        {
+          "type": "bibr",
+          "target": "#b36",
+          "text": "(37)",
+          "offset_start": 1157,
+          "offset_end": 1161
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_1c08ee1f",
+      "text": "Examination of hyphae by scanning electron microscopy (SEM). SEM was used to investigate hyphal formation, as previously described (38). Briefly, a sterile nylon membrane (Whatman, Maidstone, UK) was cut into 0.4 Â 0.4 cm pieces and single pieces were set in the wells of 96-well plates having 300 mL of cell suspension of turbidity 0.1 at 600 nm. Cells were incubated in the presence or absence (untreated controls) of HQs for 24 h at 37°C without shaking. Biofilm cells were then fixed with a glutaraldehyde (2.5%) and formaldehyde (2%) mixture for 24 h at 4°C, postfixed in osmium tetroxide (1% OsO 4 ), and dehydrated using a series of ethanol (50, 70, 80, 90, 95, and 100%) followed by isoamyl acetate. After critical-point drying, cells on nylon membranes were examined under an S-4800 field emission scanning electron microscope (FE-SEM, Hitachi, Japan) at a voltage of 10 kV and magnifications ranging from 500Â to 5,000Â.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b37",
+          "text": "(38)",
+          "offset_start": 131,
+          "offset_end": 135
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_be4aef52",
+      "text": "Quantitative real-time PCR (qRT-PCR). For transcriptional analysis of C. albicans genes, C. albicans was inoculated into 20 mL of fresh sterile PDB in 250-mL flat-bottomed flasks at a beginning optical density at 600 nm (OD 600 ) of ;0.1, and then cultivated for 6 h at 37°C without shaking in the presence or absence of HQ or TCHQ (5 mg/mL). RNase inhibitor (RNAlater, Ambion, TX, USA) was added and mixed gently to prevent RNA degradation. Total RNA was isolated and purified using a hot acidic phenol method, as previously described (39), and purified using an RNeasy minikit (Qiagen, Hilden, Germany). qRT-PCR was used to investigate the transcription levels of hyphae-and biofilm-related genes (ALS1, ALS3, CHK1, CHT4, ECE1, EFG1, ERG3, ERG11, FKS1, HWP1 [also called ECE2], IFD6, RBT5, TEC1, UCF1, UME6, YWP1, and ZAP1). Gene-specific primers were used, and RDN18 was used as a housekeeping control (Table S2). The qRT-PCR method used has been previously described (30). qRT-PCR was carried out using a SYBR green qPCR master mix (Applied Biosystems, Foster City, CA, USA) and a StepOne real-time PCR system (Applied Biosystems) on two independent cultures with four reactions.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(30)",
+          "offset_start": 971,
+          "offset_end": 975
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_ba335c85",
+      "text": "Biofilm inhibition analysis on porcine skin. The assay used was a modification of a method devised by Lee et al. (40,41). Briefly, freshly frozen porcine skin (Korea Federation of Livestock Cooperatives, Seoul, Republic of Korea) was purchased and stored at 280°C until required. Skin was sterilized before use by immersing 0.6 Â 0.6 cm pieces sequentially in 70% ethanol and 10% bleach solution for 30 min. Pieces were then washed three times with sterile H 2 O for 10 min. C. albicans cells (10 5 CFU/mL) in PDB were then added to the wells of a 12-well plate containing one piece of porcine skin per well and incubated with or without HQ and TCHQ for 24 h at 37°C. SEM analysis was performed as described above. Two independent samples were analyzed.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b39",
+          "text": "(40,",
+          "offset_start": 113,
+          "offset_end": 117
+        },
+        {
+          "type": "bibr",
+          "target": "#b40",
+          "text": "41)",
+          "offset_start": 117,
+          "offset_end": 120
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_452dbb9e",
+      "text": "Seed germination assay. To analyze the toxicity and effect on the germination and plant growth of Chinese cabbage (B. rapa), seeds of B. rapa were soaked in sterile distilled H 2 O for 16 h and rinsed with H 2 O three times. To sterilize the surface of seeds, seeds were incubated sequentially in 95% ethanol and 3% sodium hypochlorite for 15 min at room temperature (25°C) and rinsed with sterile distilled H 2 O three times. Next, 10 seeds per plate were placed on soft agar Murashige and Skoog plates constituting 0.7% agar and 0.86 g/L Murashige and Skoog (MS) and were incubated at room temperature for 13 days. Seed germination percentages and total length of plant were measured. Four independent experiments were performed for each concentration.",
+      "coords": [],
+      "refs": [],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_95ede9ac",
+      "text": "Chemical toxicity assays in the nematode model. To investigate the chemical toxicity of HQ and TCHQ, we used C. elegans strain fer-15(b26); fem-1(hc17), as previously described (30). Briefly, synchronized adult nematodes were washed twice with M9 buffer (3 g/L KH 2 PO 4 , 6 g/L Na 2 HPO 4 , 5 g/L NaCl, 1 mM MgSO 4 ) before starting experiments. About 40 worms were placed into each well of 96-well plates containing M9 buffer (200 mL) with HQ and TCHQ (5, 10 and 20 mg/mL). Plates were then incubated for 13 days at 25°C without agitation. Four independent experiments were performed in triplicate. Results are expressed as percentages of live worms, as determined by responses to LED lights for 20 to 30s using an iRiS Digital Cell Imaging System (Logos Bio Systems) after incubation.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "(30)",
+          "offset_start": 177,
+          "offset_end": 181
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_dbd1cbb2",
+      "text": "Predictions of absorption, distribution, metabolic, and excretion properties (ADME). The druglike properties of HQ and TCHQ were evaluated using ADME software (42). Online webservers, viz. PreADMET (https://preadmet.qsarhub.com/), Molinspiration (https://www.molinspiration.com/), and GUSAR (http://www .way2drug.com/gusar/) were accessed on 3 June 2022. According to Lipinski's rule of five, an orally active drug should have a molecular weight of #500 g/mol, a Log P of #5, #5 hydrogen bond-donating atoms, #10 hydrogen-bond accepting atoms, and an octanol-water partition coefficient of #140 Å2 (43).",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b41",
+          "text": "(42)",
+          "offset_start": 159,
+          "offset_end": 163
+        },
+        {
+          "type": "bibr",
+          "target": "#b42",
+          "text": "(43)",
+          "offset_start": 598,
+          "offset_end": 602
+        }
+      ],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_ef19fbeb",
+      "text": "Statistical analysis. The analysis was conducted using one-way ANOVA subsequently followed by Dunnett's test in SPSS version 23 (SPSS Inc., Chicago, IL, USA). P values of ,0.05 were treated significant. Asterisks are employed to denote significant differences between untreated and treated samples, and results are presented as means 6 standard deviations. Sample replication numbers are provided above.",
+      "coords": [],
+      "refs": [],
+      "head_section": "MATERIALS AND METHODS"
+    },
+    {
+      "id": "p_85d3f13a",
+      "text": "Supplemental material is available online only.",
+      "coords": [],
+      "refs": [],
+      "head_section": "SUPPLEMENTAL MATERIAL"
+    },
+    {
+      "id": "p_355aa004",
+      "text": "SUPPLEMENTAL FILE 1, PDF file, 0.8 MB. to J.-H. Lee), the NRF funded by the Korean government (MSIT) (2022R1C1C2006146 to Y.-G. Kim and 2021R1A2C1008368 to J. Lee), and the Priority Research Center Program of the NRF funded by the Ministry of Education (2014R1A6A1031189).",
+      "coords": [],
+      "refs": [],
+      "head_section": "SUPPLEMENTAL MATERIAL"
+    },
+    {
+      "id": "p_7e67afb3",
+      "text": "This research was supported by the Basic Science Research Program of the National Research Foundation of Korea (NRF) funded by the Ministry of Education (2021R1I1A3A04037486",
+      "coords": [],
+      "refs": [],
+      "head_section": "ACKNOWLEDGMENTS"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "FIG 1",
+      "type": "figure",
+      "desc": "FIG 1 Inhibition of C. albicans biofilm formation by hydroquinones. The antibiofilm activities of TCHQ and HQ on C. albicans DAY185 (A and C) and planktonic cell growth (B and D) were investigated in 96-well polystyrene plates after culture for 24 h. Constructed color-coded 2D and 3D images of C. albicans biofilms after culture with TCHQ or HQ (E). Yellow scale bars indicate 100 mm. Error bars represent standard deviations. *, P , 0.05 versus nontreated controls; None, nontreated controls.",
+      "note": "",
+      "coords": [
+        {
+          "x": 5.0,
+          "y": 42.24,
+          "width": 72.17,
+          "height": 501.57
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "3",
+      "head": "FIG 3",
+      "type": "figure",
+      "desc": "FIG 3 Effects of TCHQ on C. albicans morphogenesis. (A) C. albicans DAY185 morphology after cultivation on PDA solid medium for 5 days. Inhibition of cell aggregation (B) and hyphal formation (C) in PDB liquid medium. The red and yellow scale bars represent 100 and 30 mm, respectively. None, nontreated control.",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 42.41,
+          "width": 459.27,
+          "height": 396.0
+        }
+      ]
+    },
+    {
+      "id": "fig_2",
+      "label": "2",
+      "head": "FIG 2",
+      "type": "figure",
+      "desc": "FIG 2 CLSM images of C. albicans biofilm inhibition by TCHQ and HQ (A) and the results of COMSTAT analysis of CLSM images (B). Yellow scale bars represent 100 mm. *, P , 0.05 versus nontreated controls (None).",
+      "note": "",
+      "coords": [
+        {
+          "x": 6.0,
+          "y": 42.07,
+          "width": 72.17,
+          "height": 455.99
+        }
+      ]
+    },
+    {
+      "id": "fig_3",
+      "label": "5",
+      "head": "FIG 5",
+      "type": "figure",
+      "desc": "FIG 5  Relative transcriptional profiles of biofilm-and hyphae-related genes. C. albicans DAY185 strain was incubated in PDB medium with or without TCHQ or HQ at 5 mg/mL for 6 h, and fold changes were assessed by qRT-PCR. RDN18 was used as the housekeeping gene. *, P , 0.05 versus nontreated controls.",
+      "note": "",
+      "coords": [
+        {
+          "x": 7.0,
+          "y": 74.32,
+          "width": 568.86,
+          "height": 263.96
+        }
+      ]
+    },
+    {
+      "id": "fig_4",
+      "label": "4",
+      "head": "FIG 4",
+      "type": "figure",
+      "desc": "FIG 4 Inhibitions of hyphal growth in C. albicans biofilms by TCHQ were visualized by SEM. The yellow and red scale bars represent 100 and 10 mm, respectively. None, nontreated control.",
+      "note": "",
+      "coords": [
+        {
+          "x": 7.0,
+          "y": 104.32,
+          "width": 72.17,
+          "height": 203.98
+        }
+      ]
+    },
+    {
+      "id": "fig_5",
+      "label": "67",
+      "head": "FIG 6 FIG 7",
+      "type": "figure",
+      "desc": "FIG 6 Effects of TCHQ on biofilm development by C. albicans on porcine skin. The effect of TCHQ on C. albicans attachment to porcine skin was assessed by SEM after culture for 24 h. Yellow scale bars indicate 20 mm.",
+      "note": "",
+      "coords": [
+        {
+          "x": 8.0,
+          "y": 104.32,
+          "width": 72.17,
+          "height": 203.98
+        }
+      ]
+    },
+    {
+      "id": "fig_6",
+      "label": "8",
+      "head": "FIG 8",
+      "type": "figure",
+      "desc": "FIG 8 Diagram of the putative mechanism of HQs in C. albicans. ! indicates upregulation of gene expression or positively affecting a phenotype, ' indicates downregulation of gene expression or negatively affecting a phenotype, and black dotted lines indicate no change/no effect.",
+      "note": "",
+      "coords": [
+        {
+          "x": 9.0,
+          "y": 44.33,
+          "width": 72.17,
+          "height": 324.0
+        }
+      ]
+    },
+    {
+      "id": "tab_0",
+      "label": "1",
+      "head": "TABLE 1",
+      "type": "table",
+      "desc": "Antibiofilm and antibacterial activities of the 18 hydroquinones against C. albicans a",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Biofilm (%)",
+            "Growth (%)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 1,
+          "column_count": 2,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    },
+    {
+      "id": "tab_1",
+      "label": "1",
+      "head": "TABLE 1 (",
+      "type": "table",
+      "desc": "Continued)",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Biofilm (%)",
+            "Growth (%)"
+          ]
+        ],
+        "metadata": {
+          "row_count": 1,
+          "column_count": 2,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Candida biofilms: an update",
+      "authors": [
+        "G Ramage",
+        "S Saville",
+        "D Thomas",
+        "J Lopez-Ribot"
+      ],
+      "journal": "Eukaryot Cell",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "4",
+      "page_start": "633",
+      "page_end": "638",
+      "doi": "10.1128/EC.4.4.633-638.2005",
+      "urls": [
+        "https://doi.org/10.1128/EC.4.4.633-638.2005",
+        "https://doi.org/10.1128/EC.4.4.633-638.2005"
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Growth of Candida albicans hyphae",
+      "authors": "P Sudbery",
+      "journal": "Nat Rev Microbiol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "9",
+      "page_start": "737",
+      "page_end": "748",
+      "doi": "10.1038/nrmicro2636",
+      "urls": [
+        "https://doi.org/10.1038/nrmicro2636",
+        "https://doi.org/10.1038/nrmicro2636"
+      ]
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Candida biofilms: threats, challenges, and promising strategies",
+      "authors": [
+        "M Cavalheiro",
+        "M Teixeira"
+      ],
+      "journal": "Front Med (Lausanne)",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "5",
+      "pages": "28",
+      "doi": "10.3389/fmed.2018.00028",
+      "urls": [
+        "https://doi.org/10.3389/fmed.2018.00028",
+        "https://doi.org/10.3389/fmed.2018.00028"
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Mechanisms of biofilm resistance to antimicrobial agents",
+      "authors": [
+        "T Mah",
+        "O' Toole",
+        "G"
+      ],
+      "journal": "Trends Microbiol",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "9",
+      "issue": "00",
+      "page_start": "1913",
+      "page_end": "1915",
+      "doi": "10.1016/S0966-842X(00)01913-2",
+      "urls": [
+        "https://doi.org/10.1016/S0966-842X",
+        "https://doi.org/10.1016/S0966-842X"
+      ]
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Virulence factors in Candida species",
+      "authors": "M Staniszewska",
+      "journal": "Curr Protein Pept Sci",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "21",
+      "page_start": "313",
+      "page_end": "323",
+      "doi": "10.2174/1389203720666190722152415",
+      "urls": [
+        "https://doi.org/10.2174/1389203720666190722152415",
+        "https://doi.org/10.2174/1389203720666190722152415"
+      ]
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Targeting virulence: a new paradigm for antimicrobial therapy",
+      "authors": [
+        "A Clatworthy",
+        "Pierson Hung",
+        "D"
+      ],
+      "journal": "Nat Chem Biol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "3",
+      "page_start": "541",
+      "page_end": "548",
+      "doi": "10.1038/nchembio.2007.24",
+      "urls": [
+        "https://doi.org/10.1038/nchembio.2007.24",
+        "https://doi.org/10.1038/nchembio.2007.24"
+      ]
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "Anti-virulence strategies to combat bacteria-mediated disease",
+      "authors": [
+        "D Rasko",
+        "V Sperandio"
+      ],
+      "journal": "Nat Rev Drug Discov",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "9",
+      "page_start": "117",
+      "page_end": "128",
+      "doi": "10.1038/nrd3013",
+      "urls": [
+        "https://doi.org/10.1038/nrd3013",
+        "https://doi.org/10.1038/nrd3013"
+      ]
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Different drugs for bad bugs: antivirulence strategies in the age of antibiotic resistance",
+      "authors": [
+        "S Dickey",
+        "Gyc Cheung",
+        "M Otto"
+      ],
+      "journal": "Nat Rev Drug Discov",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "16",
+      "page_start": "457",
+      "page_end": "471",
+      "doi": "10.1038/nrd.2017.23",
+      "urls": [
+        "https://doi.org/10.1038/nrd.2017.23",
+        "https://doi.org/10.1038/nrd.2017.23"
+      ]
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Alizarin and chrysazin inhibit biofilm and hyphal formation by Candida albicans",
+      "authors": [
+        "R Manoharan",
+        "J-H Lee",
+        "Y-G Kim",
+        "J Lee"
+      ],
+      "journal": "Front Cell Infect Microbiol",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "7",
+      "pages": "447",
+      "doi": "10.3389/fcimb.2017.00447",
+      "urls": [
+        "https://doi.org/10.3389/fcimb.2017.00447",
+        "https://doi.org/10.3389/fcimb.2017.00447"
+      ]
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "The safety of hydroquinone",
+      "authors": [
+        "J Nordlund",
+        "P Grimes",
+        "J Ortonne"
+      ],
+      "journal": "J Eur Acad Dermatol Venereol",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "20",
+      "page_start": "781",
+      "page_end": "787",
+      "doi": "10.1111/j.1468-3083.2006.01670.x",
+      "urls": [
+        "https://doi.org/10.1111/j.1468-3083.2006.01670.x",
+        "https://doi.org/10.1111/j.1468-3083.2006.01670.x"
+      ]
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Antimicrobial mechanism of hydroquinone",
+      "authors": [
+        "C Ma",
+        "N He",
+        "Y Zhao",
+        "D Xia",
+        "J Wei",
+        "W Kang"
+      ],
+      "journal": "Appl Biochem Biotechnol",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "189",
+      "page_start": "1291",
+      "page_end": "1303",
+      "doi": "10.1007/s12010-019-03067-1",
+      "urls": [
+        "https://doi.org/10.1007/s12010-019-03067-1",
+        "https://doi.org/10.1007/s12010-019-03067-1"
+      ]
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Chemical profile and antimicrobial activity of the fungus-growing termite strain Macrotermes Bellicosus used in traditional medicine in the republic of benin",
+      "authors": [
+        "Hammoud Mahdi",
+        "D Hubert",
+        "J Renault",
+        "J Martinez",
+        "A Schubert",
+        "A Engel",
+        "K Koudogbo",
+        "B Vissiennon",
+        "Z Ahyi",
+        "V Nieber",
+        "K Vissiennon",
+        "C"
+      ],
+      "journal": "Molecules",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "25",
+      "pages": "5015",
+      "doi": "10.3390/molecules25215015",
+      "urls": [
+        "https://doi.org/10.3390/molecules25215015",
+        "https://doi.org/10.3390/molecules25215015"
+      ]
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "Effect of naturally isolated hydroquinone in disturbing the cell membrane integrity of Pseudomonas aeruginosa MTCC 741 and Staphylococcus aureus MTCC 740",
+      "authors": [
+        "V Jeyanthi",
+        "P Velusamy",
+        "G Kumar",
+        "K Kiruba",
+        "P Aeruginosa"
+      ],
+      "publication_date": "2021",
+      "year": 2021,
+      "doi": "10.1016/j.heliyon.2021.e07021",
+      "notes": "Heliyon 7:e07021",
+      "urls": [
+        "https://doi.org/10.1016/j.heliyon.2021.e07021",
+        "https://doi.org/10.1016/j.heliyon.2021.e07021"
+      ]
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "Antibiofilm activity and mechanism of action of the disinfectant chloramine T on Candida spp., and its toxicity against human cells",
+      "authors": [
+        "Gls Ferreira",
+        "P Rosalen",
+        "L Peixoto",
+        "A Perez",
+        "Fgc Carlo",
+        "Lrc Castellano",
+        "J Lima",
+        "I Freires",
+        "E Lima",
+        "R Castro"
+      ],
+      "journal": "Molecules",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "22",
+      "pages": "1527",
+      "doi": "10.3390/molecules22091527",
+      "urls": [
+        "https://doi.org/10.3390/molecules22091527",
+        "https://doi.org/10.3390/molecules22091527"
+      ]
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "Antifungal effect of novel 2-bromo-2-chloro-2-(4chlorophenylsulfonyl)-1-phenylethanone against Candida strains",
+      "authors": [
+        "M Staniszewska",
+        "M Bondaryk",
+        "M Wieczorek",
+        "E Estrada-Mata",
+        "Mora Montes",
+        "H Ochal",
+        "Z"
+      ],
+      "journal": "Front Microbiol",
+      "publication_date": "2016",
+      "year": 2016,
+      "volume": "7",
+      "pages": "1309",
+      "doi": "10.3389/fmicb.2016.01309",
+      "urls": [
+        "https://doi.org/10.3389/fmicb.2016.01309",
+        "https://doi.org/10.3389/fmicb.2016.01309"
+      ]
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Halogen-enriched fragment libraries as leads for drug rescue of mutant p53",
+      "authors": [
+        "R Wilcken",
+        "X Liu",
+        "M Zimmermann",
+        "T Rutherford",
+        "A Fersht",
+        "A Joerger",
+        "F Boeckler"
+      ],
+      "journal": "J Am Chem Soc",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "134",
+      "page_start": "6810",
+      "page_end": "6818",
+      "doi": "10.1021/ja301056a",
+      "urls": [
+        "https://doi.org/10.1021/ja301056a",
+        "https://doi.org/10.1021/ja301056a"
+      ]
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Halogen atoms in the modern medicinal chemistry: hints for the drug design",
+      "authors": [
+        "M Hernandes",
+        "S Cavalcanti",
+        "D Moreira",
+        "Azevedo De",
+        "W Junior",
+        "A Leite"
+      ],
+      "journal": "Curr Drug Targets",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "11",
+      "page_start": "303",
+      "page_end": "314",
+      "doi": "10.2174/138945010790711996",
+      "urls": [
+        "https://doi.org/10.2174/138945010790711996",
+        "https://doi.org/10.2174/138945010790711996"
+      ]
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "Cytotoxic effects of pentachlorophenol (PCP) and its metabolite tetrachlorohydroquinone (TCHQ) on liver cells are modulated by antioxidants",
+      "authors": [
+        "C Pietsch",
+        "J Hollender",
+        "F Dorusch",
+        "P Burkhardt-Holm"
+      ],
+      "journal": "Cell Biol Toxicol",
+      "publication_date": "2014",
+      "year": 2014,
+      "volume": "30",
+      "page_start": "233",
+      "page_end": "252",
+      "doi": "10.1007/s10565-014-9283-4",
+      "urls": [
+        "https://doi.org/10.1007/s10565-014-9283-4",
+        "https://doi.org/10.1007/s10565-014-9283-4"
+      ]
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Construction of alizarin conjugated graphene oxide composites for inhibition of Candida albicans biofilms",
+      "authors": [
+        "M Ramasamy",
+        "S Nanda",
+        "J-H Lee",
+        "J Lee"
+      ],
+      "journal": "Biomolecules",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "10",
+      "pages": "565",
+      "doi": "10.3390/biom10040565",
+      "urls": [
+        "https://doi.org/10.3390/biom10040565",
+        "https://doi.org/10.3390/biom10040565"
+      ]
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Developmental regulation of an adhesin gene during cellular morphogenesis in the fungal pathogen Candida albicans",
+      "authors": [
+        "S Argimon",
+        "J Wishart",
+        "R Leng",
+        "S Macaskill",
+        "A Mavor",
+        "T Alexandris",
+        "S Nicholls",
+        "A Knight",
+        "B Enjalbert",
+        "R Walmsley",
+        "F Odds",
+        "N Gow",
+        "A Brown"
+      ],
+      "journal": "Eukaryot Cell",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "6",
+      "page_start": "682",
+      "page_end": "692",
+      "doi": "10.1128/EC.00340-06",
+      "urls": [
+        "https://doi.org/10.1128/EC.00340-06",
+        "https://doi.org/10.1128/EC.00340-06"
+      ]
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Critical role of Bcr1-dependent adhesins in C. albicans biofilm formation in vitro and in vivo",
+      "authors": [
+        "C Nobile",
+        "D Andes",
+        "J Nett",
+        "F Smith",
+        "F Yue",
+        "Q Phan",
+        "J Edwards",
+        "S Filler",
+        "A Mitchell"
+      ],
+      "journal": "PLoS Pathog",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "2",
+      "pages": "63",
+      "doi": "10.1371/journal.ppat.0020063",
+      "urls": [
+        "https://doi.org/10.1371/journal.ppat.0020063",
+        "https://doi.org/10.1371/journal.ppat.0020063"
+      ]
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "Function of Candida albicans adhesin Hwp1 in biofilm formation",
+      "authors": [
+        "C Nobile",
+        "J Nett",
+        "D Andes",
+        "A Mitchell"
+      ],
+      "journal": "Eukaryot Cell",
+      "publication_date": "2006",
+      "year": 2006,
+      "volume": "5",
+      "page_start": "1604",
+      "page_end": "1610",
+      "doi": "10.1128/EC.00194-06",
+      "urls": [
+        "https://doi.org/10.1128/EC.00194-06",
+        "https://doi.org/10.1128/EC.00194-06"
+      ]
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Identification and characterization of TUP1-regulated genes in Candida albicans",
+      "authors": [
+        "B Braun",
+        "W Head",
+        "M Wang",
+        "A Johnson"
+      ],
+      "journal": "Genetics",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "156",
+      "page_start": "31",
+      "page_end": "44",
+      "doi": "10.1093/genetics/156.1.31",
+      "urls": [
+        "https://doi.org/10.1093/genetics/156.1.31",
+        "https://doi.org/10.1093/genetics/156.1.31"
+      ]
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Expression of UME6, a key regulator of Candida albicans hyphal development, enhances biofilm formation via Hgc1-and Sun41-dependent mechanisms",
+      "authors": [
+        "M Banerjee",
+        "P Uppuluri",
+        "X Zhao",
+        "P Carlisle",
+        "G Vipulanandan",
+        "C Villar",
+        "J Lopez-Ribot",
+        "D Kadosh"
+      ],
+      "journal": "Eukaryot Cell",
+      "publication_date": "2013",
+      "year": 2013,
+      "volume": "12",
+      "page_start": "224",
+      "page_end": "232",
+      "doi": "10.1128/EC.00163-12",
+      "urls": [
+        "https://doi.org/10.1128/EC.00163-12",
+        "https://doi.org/10.1128/EC.00163-12"
+      ]
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Biofilm matrix regulation by Candida albicans Zap1",
+      "authors": [
+        "C Nobile",
+        "J Nett",
+        "A Hernday",
+        "O Homann",
+        "J Deneault",
+        "A Nantel",
+        "D Andes",
+        "A Johnson",
+        "A Mitchell"
+      ],
+      "journal": "PLoS Biol",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "7",
+      "pages": "1000133",
+      "doi": "10.1371/journal.pbio.1000133",
+      "urls": [
+        "https://doi.org/10.1371/journal.pbio.1000133",
+        "https://doi.org/10.1371/journal.pbio.1000133"
+      ]
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Yeast wall protein 1 of Candida albicans",
+      "authors": [
+        "B Granger",
+        "M Flenniken",
+        "D Davis",
+        "A Mitchell",
+        "J Cutler"
+      ],
+      "journal": "Microbiology (Reading)",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "151",
+      "page_start": "1631",
+      "page_end": "1644",
+      "doi": "10.1099/mic.0.27663-0",
+      "urls": [
+        "https://doi.org/10.1099/mic.0.27663-0",
+        "https://doi.org/10.1099/mic.0.27663-0"
+      ]
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Genetic control of Candida albicans biofilm development",
+      "authors": [
+        "J Finkel",
+        "A Mitchell"
+      ],
+      "journal": "Nat Rev Microbiol",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "9",
+      "page_start": "109",
+      "page_end": "118",
+      "doi": "10.1038/nrmicro2475",
+      "urls": [
+        "https://doi.org/10.1038/nrmicro2475",
+        "https://doi.org/10.1038/nrmicro2475"
+      ]
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Efficacy of 7-benzyloxyindole and other halogenated indoles to inhibit Candida albicans biofilm and hyphal formation",
+      "authors": [
+        "R Manoharan",
+        "J-H Lee",
+        "J Lee"
+      ],
+      "journal": "Microb Biotechnol",
+      "publication_date": "2018",
+      "year": 2018,
+      "volume": "11",
+      "page_start": "1060",
+      "page_end": "1069",
+      "doi": "10.1111/1751-7915.13268",
+      "urls": [
+        "https://doi.org/10.1111/1751-7915.13268",
+        "https://doi.org/10.1111/1751-7915.13268"
+      ]
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Inhibition of Candida albicans and Staphylococcus aureus biofilms by centipede oil and linoleic acid",
+      "authors": [
+        "Y-G Kim",
+        "J-H Lee",
+        "J Park",
+        "J Lee"
+      ],
+      "journal": "Biofouling",
+      "publication_date": "2020",
+      "year": 2020,
+      "volume": "36",
+      "page_start": "126",
+      "page_end": "137",
+      "doi": "10.1080/08927014.2020.1730333",
+      "urls": [
+        "https://doi.org/10.1080/08927014.2020.1730333",
+        "https://doi.org/10.1080/08927014.2020.1730333"
+      ]
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Antibiofilm and antifungal activities of medium-chain fatty acids against Candida albicans via mimicking of the quorum-sensing molecule farnesol",
+      "authors": [
+        "J-H Lee",
+        "Y-G Kim",
+        "S Khadke",
+        "J Lee"
+      ],
+      "journal": "Microb Biotechnol",
+      "publication_date": "2021",
+      "year": 2021,
+      "volume": "14",
+      "page_start": "1353",
+      "page_end": "1366",
+      "doi": "10.1111/1751-7915.13710",
+      "urls": [
+        "https://doi.org/10.1111/1751-7915.13710",
+        "https://doi.org/10.1111/1751-7915.13710"
+      ]
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Inhibition of biofilm formation by Candida albicans and polymicrobial microorganisms by nepodin via hyphal-growth suppression",
+      "authors": [
+        "J-H Lee",
+        "Y-G Kim",
+        "S Khadke",
+        "A Yamano",
+        "A Watanabe",
+        "J Lee"
+      ],
+      "journal": "ACS Infect Dis",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "5",
+      "page_start": "1177",
+      "page_end": "1187",
+      "doi": "10.1021/acsinfecdis.9b00033",
+      "urls": [
+        "https://doi.org/10.1021/acsinfecdis.9b00033",
+        "https://doi.org/10.1021/acsinfecdis.9b00033"
+      ]
+    },
+    {
+      "id": "b32",
+      "target": "b31",
+      "title": "Antimicrobial and antibiofilm activities of prenylated flavanones from Macaranga tanarius",
+      "authors": [
+        "J-H Lee",
+        "Y-G Kim",
+        "S Khadke",
+        "A Yamano",
+        "J-T Woo",
+        "J Lee"
+      ],
+      "journal": "Phytomedicine",
+      "publication_date": "2019",
+      "year": 2019,
+      "volume": "63",
+      "pages": "153033",
+      "doi": "10.1016/j.phymed.2019.153033",
+      "urls": [
+        "https://doi.org/10.1016/j.phymed.2019.153033",
+        "https://doi.org/10.1016/j.phymed.2019.153033"
+      ]
+    },
+    {
+      "id": "b33",
+      "target": "b32",
+      "title": "Inhibition of polymicrobial biofilm formation by saw palmetto oil, lauric acid and myristic acid",
+      "authors": [
+        "Y-G Kim",
+        "J-H Lee",
+        "S Park",
+        "S Kim",
+        "J Lee"
+      ],
+      "journal": "Microb Biotechnol",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "15",
+      "page_start": "590",
+      "page_end": "602",
+      "doi": "10.1111/1751-7915.13864",
+      "urls": [
+        "https://doi.org/10.1111/1751-7915.13864",
+        "https://doi.org/10.1111/1751-7915.13864"
+      ]
+    },
+    {
+      "id": "b34",
+      "target": "b33",
+      "title": "Susceptibility test for fungi: clinical and laboratorial correlations in medical mycology",
+      "authors": [
+        "A Alastruey-Izquierdo",
+        "M Melhem",
+        "L Bonfietti",
+        "J Rodriguez-Tudela"
+      ],
+      "journal": "Rev Inst Med Trop Sao Paulo",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "57",
+      "page_start": "57",
+      "page_end": "64",
+      "doi": "10.1590/S0036-46652015000700011",
+      "urls": [
+        "https://doi.org/10.1590/S0036-46652015000700011",
+        "https://doi.org/10.1590/S0036-46652015000700011"
+      ]
+    },
+    {
+      "id": "b35",
+      "target": "b34",
+      "title": "Sensing of mammalian IL-17A regulates fungal adaptation and virulence",
+      "authors": [
+        "T Zelante",
+        "R Iannitti",
+        "De Luca",
+        "A Arroyo",
+        "J Blanco",
+        "N Servillo",
+        "G Sanglard",
+        "D Reichard",
+        "U Palmer",
+        "G Latge",
+        "J Puccetti",
+        "P Romani",
+        "L"
+      ],
+      "journal": "Nat Commun",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "3",
+      "pages": "683",
+      "doi": "10.1038/ncomms1685",
+      "urls": [
+        "https://doi.org/10.1038/ncomms1685",
+        "https://doi.org/10.1038/ncomms1685"
+      ]
+    },
+    {
+      "id": "b36",
+      "target": "b35",
+      "title": "Analysis by flow cytometry and fluorescence microscopy",
+      "authors": [
+        "S Weston",
+        "C Parish"
+      ],
+      "journal": "J Immunol Methods",
+      "publication_date": "1990",
+      "year": 1990,
+      "volume": "133",
+      "page_start": "87",
+      "page_end": "97",
+      "doi": "10.1016/0022-1759(90)90322-m",
+      "notes": "New fluorescent dyes for lymphocyte migration studies",
+      "urls": [
+        "https://doi.org/10.1016/0022-1759(90)90322-m",
+        "https://doi.org/10.1016/0022-1759(90)90322-m"
+      ]
+    },
+    {
+      "id": "b37",
+      "target": "b36",
+      "title": "Antibiofilm activity of Streptomyces sp. BFI 230 and Kribbella sp. BFI 1562 against Pseudomonas aeruginosa",
+      "authors": [
+        "Y-G Kim",
+        "J-H Lee",
+        "C Kim",
+        "J Lee",
+        "Y Ju",
+        "M Cho",
+        "J Lee"
+      ],
+      "journal": "Appl Microbiol Biotechnol",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "96",
+      "page_start": "1607",
+      "page_end": "1617",
+      "doi": "10.1007/s00253-012-4225-7",
+      "urls": [
+        "https://doi.org/10.1007/s00253-012-4225-7",
+        "https://doi.org/10.1007/s00253-012-4225-7"
+      ]
+    },
+    {
+      "id": "b38",
+      "target": "b37",
+      "title": "The anticancer agent 3,3'-diindolylmethane inhibits multispecies biofilm formation by acne-causing bacteria and Candida albicans",
+      "authors": [
+        "Y-G Kim",
+        "J-H Lee",
+        "S Park",
+        "J Lee"
+      ],
+      "journal": "Microbiol Spectr",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "10",
+      "page_start": "2056",
+      "page_end": "2077",
+      "doi": "10.1128/spectrum.02056-21",
+      "urls": [
+        "https://doi.org/10.1128/spectrum",
+        "https://doi.org/10.1128/spectrum"
+      ]
+    },
+    {
+      "id": "b39",
+      "target": "b38",
+      "title": "Total RNA isolation from recalcitrant yeast cells",
+      "authors": [
+        "M Amin-Ul Mannan",
+        "S Sharma",
+        "K Ganesan"
+      ],
+      "journal": "Anal Biochem",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "389",
+      "page_start": "77",
+      "page_end": "79",
+      "doi": "10.1016/j.ab.2009.03.014",
+      "urls": [
+        "https://doi.org/10.1016/j.ab.2009.03.014",
+        "https://doi.org/10.1016/j.ab.2009.03.014"
+      ]
+    },
+    {
+      "id": "b40",
+      "target": "b39",
+      "title": "Phytopigment alizarin inhibits multispecies biofilm development by Cutibacterium acnes, Staphylococcus aureus, and Candida albicans",
+      "authors": [
+        "J-H Lee",
+        "Y-G Kim",
+        "S Park",
+        "L Hu",
+        "J Lee"
+      ],
+      "journal": "Pharmaceutics",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "14",
+      "pages": "1047",
+      "doi": "10.3390/pharmaceutics14051047",
+      "urls": [
+        "https://doi.org/10.3390/pharmaceutics14051047",
+        "https://doi.org/10.3390/pharmaceutics14051047"
+      ]
+    },
+    {
+      "id": "b41",
+      "target": "b40",
+      "title": "Inhibition of Staphylococcus aureus biofilm formation and virulence factor production by petroselinic acid and other unsaturated C18 fatty acids",
+      "authors": [
+        "J-H Lee",
+        "Y-G Kim",
+        "J Lee"
+      ],
+      "journal": "Microbiol Spectr",
+      "publication_date": "2022",
+      "year": 2022,
+      "volume": "10",
+      "pages": "133022",
+      "doi": "10.1128/spectrum.01330-22",
+      "urls": [
+        "https://doi.org/10.1128/spectrum.01330-22",
+        "https://doi.org/10.1128/spectrum.01330-22"
+      ]
+    },
+    {
+      "id": "b42",
+      "target": "b41",
+      "title": "SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules",
+      "authors": [
+        "A Daina",
+        "O Michielin",
+        "V Zoete"
+      ],
+      "journal": "Sci Rep",
+      "publication_date": "2017",
+      "year": 2017,
+      "volume": "7",
+      "pages": "42717",
+      "doi": "10.1038/srep42717",
+      "urls": [
+        "https://doi.org/10.1038/srep42717",
+        "https://doi.org/10.1038/srep42717"
+      ]
+    },
+    {
+      "id": "b43",
+      "target": "b42",
+      "title": "Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings",
+      "authors": [
+        "C Lipinski",
+        "F Lombardo",
+        "B Dominy",
+        "P Feeney"
+      ],
+      "journal": "Adv Drug Deliv Rev",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "46",
+      "page_start": "3",
+      "page_end": "26",
+      "doi": "10.1016/s0169-409x(00)00129-0",
+      "urls": [
+        "https://doi.org/10.1016/s0169-409x(00)00129-0",
+        "https://doi.org/10.1016/s0169-409x(00)00129-0"
+      ]
+    }
+  ]
+}

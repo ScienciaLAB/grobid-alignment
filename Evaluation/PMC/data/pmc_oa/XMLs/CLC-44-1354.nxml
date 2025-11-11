@@ -1,0 +1,356 @@
+<!DOCTYPE article
+PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.3 20210610//EN" "JATS-archivearticle1-3-mathml3.dtd">
+<article dtd-version="1.3" id="clc23717" xml:lang="en" article-type="review-article"><?properties open_access?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Clin Cardiol</journal-id><journal-id journal-id-type="iso-abbrev">Clin Cardiol</journal-id><journal-id journal-id-type="doi">10.1002/(ISSN)1932-8737</journal-id><journal-id journal-id-type="publisher-id">CLC</journal-id><journal-title-group><journal-title>Clinical Cardiology</journal-title></journal-title-group><issn pub-type="ppub">0160-9289</issn><issn pub-type="epub">1932-8737</issn><publisher><publisher-name>Wiley Periodicals, Inc.</publisher-name><publisher-loc>New York</publisher-loc></publisher></journal-meta><article-meta><article-id pub-id-type="pmid">34464468</article-id><article-id pub-id-type="pmc">8495087</article-id><article-id pub-id-type="doi">10.1002/clc.23717</article-id><article-id pub-id-type="publisher-id">CLC23717</article-id><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Reviews</subject></subj-group></article-categories><title-group><article-title>Efficacy and safety of early initiation of Sacubitril/Valsartan in patients after acute myocardial infarction: A meta&#x02010;analysis</article-title><alt-title alt-title-type="left-running-head">Zhao et al.</alt-title></title-group><contrib-group><contrib id="clc23717-cr-0001" contrib-type="author"><name><surname>Zhao</surname><given-names>Jing</given-names></name><degrees>MD</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7346-9959</contrib-id><xref rid="clc23717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="clc23717-cr-0002" contrib-type="author"><name><surname>Zeng</surname><given-names>Yuanyuan</given-names></name><degrees>MD</degrees><xref rid="clc23717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="clc23717-cr-0003" contrib-type="author" corresp="yes"><name><surname>Shen</surname><given-names>Xiaoxu</given-names></name><degrees>MD, Ph.D</degrees><xref rid="clc23717-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>shenxiaoxupaper@sina.com</email></address></contrib></contrib-group><aff id="clc23717-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Cardiology Department</named-content>
+<institution>Dongzhimen Hospital, Beijing University of Chinese Medicine</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Xiaoxu Shen, MD, Ph.D, Cardiology Department, Dongzhimen Hospital, Beijing University of Chinese Medicine, Beijing 100700, China.<break/>
+Email: <email>shenxiaoxupaper@sina.com</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>8</month><year>2021</year></pub-date><pub-date pub-type="collection"><month>10</month><year>2021</year></pub-date><volume>44</volume><issue seq="70">10</issue><issue-id pub-id-type="doi">10.1002/clc.v44.10</issue-id><fpage>1354</fpage><lpage>1359</lpage><history>
+<date date-type="received"><day>31</day><month>7</month><year>2021</year></date>
+<date date-type="accepted"><day>17</day><month>8</month><year>2021</year></date>
+</history><permissions><!--&#x000a9; 2021 Wiley Periodicals LLC.--><copyright-statement content-type="article-copyright">&#x000a9; 2021 The Authors. <italic toggle="yes">Clinical Cardiology</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:CLC-44-1354.pdf"/><abstract><title>Abstract</title><p>Some randomized controlled trials have compared the effectiveness and safety outcomes between early initiation of Sacubitril/Valsartan and angiotensin&#x02010;converting enzyme inhibitors (ACEIs) in patients after acute myocardial infarction. Therefore, our current meta&#x02010;analysis aimed to clarify the confusion. Four Databases and relevant grey literature were searched for studies from inception to July 2, 2021. Two reviewers independently screened literature, extracted data, and assessed the risk of bias. Four studies involving 6154 patients were included to perform meta&#x02010;analysis. The results of meta&#x02010;analysis showed that the left ventricular ejection fraction in the Sacubitril/Valsartan group was higher than the ACEI group (SMD: 0.37, 95% CI: 0.19&#x02013;0.55, <italic toggle="no">P</italic>&#x000a0;=&#x000a0;.000), the incidence of major adverse cardiac events in the Sacubitril/Valsartan group was lower than the ACEI group (RR: 0.61, 95% CI: 0.46&#x02013;0.82, <italic toggle="no">P</italic>&#x000a0;=&#x000a0;.001), while the incidences of cardiac death (RR: 1.00, 95% CI: 0.81&#x02013;1.24, <italic toggle="no">P</italic>&#x000a0;=&#x000a0;1.000) and the heart failure hospitalization (RR: 0.62, 95% CI: 0.37&#x02013;1.03, <italic toggle="no">P</italic>&#x000a0;=&#x000a0;.065) showed no difference. For the incidences of myocardial infarction and the adverse side effects, there was no obvious advantage of the Sacubitril/Valsartan group over the ACEI group, because the meta&#x02010;analysis was not performed due to the limited trials. This study indicated that early initiation of Sacubitril/Valsartan in patients after acute myocardial infarction was superior to ACEI in reducing the risks of major adverse cardiac events and left ventricular ejection fraction increasing. As for the other outcomes (the incidences of cardiac death, the heart failure hospitalization, the myocardial infarction and the adverse side effects), Sacubitril/Valsartan showed no obvious advantage than ACEI.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="clc23717-kwd-0001">acute myocardial infarction</kwd><kwd id="clc23717-kwd-0002">early initiation</kwd><kwd id="clc23717-kwd-0003">meta&#x02010;analysis</kwd><kwd id="clc23717-kwd-0004">Sacubitril/Valsartan</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>The National Key Research and Development Program of China</funding-source><award-id>2017YFC1700206</award-id></award-group></funding-group><counts><fig-count count="2"/><table-count count="2"/><page-count count="6"/><word-count count="3430"/></counts><custom-meta-group><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.0.8 mode:remove_FC converted:07.10.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="clc23717-cit-9001">
+<string-name>
+<surname>Zhao</surname>
+<given-names>J</given-names>
+</string-name>, <string-name>
+<surname>Zeng</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name>
+<surname>Shen</surname>
+<given-names>X</given-names>
+</string-name>. <article-title>Efficacy and safety of early initiation of Sacubitril/Valsartan in patients after acute myocardial infarction: A meta&#x02010;analysis</article-title>. <source>Clin Cardiol</source>. <year>2021</year>;<volume>44</volume>(<issue>10</issue>):<fpage>1354</fpage>&#x02010;<lpage>1359</lpage>. doi:<pub-id pub-id-type="doi">10.1002/clc.23717</pub-id>
+</mixed-citation>
+</p><fn-group><fn id="clc23717-note-1002"><p>
+<bold>Funding information</bold> The National Key Research and Development Program of China, Grant/Award Number: 2017YFC1700206</p></fn></fn-group></notes></front><body id="clc23717-body-0001"><sec id="clc23717-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Despite the remarkable advances in the treatment of coronary artery disease and acute myocardial infarction (AMI) over the past two decades, AMI remains the most common cause of heart failure (HF).<xref rid="clc23717-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> The development of HF increases total mortality risk three&#x02010;fold among patients with a history of MI.<xref rid="clc23717-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The activation of the renin&#x02013;angiotensin&#x02013;aldosterone system (RAAS) participates in the process of the left ventricle remodeling and HF development after AMI.<xref rid="clc23717-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Angiotensin&#x02010;converting enzyme inhibitors (ACEIs) and angiotensin receptor blockers (ARBs) inhibit the activation of RAAS by blocking the conversion of angiotensin I into angiotensin II and interfering with the binding of angiotensin II to its receptor, respectively. Early initiation of ACEI from MI symptom onset could reduce 30&#x02010;day mortality and HF by 7% and 4%, respectively.<xref rid="clc23717-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> ARBs are used in patients with intolerance of ACEIs.<xref rid="clc23717-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="clc23717-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>Sacubitril/Valsartan, which consists of the neprilysin inhibitor sacubitril and the ARB valsartan, has been approved for patients with symptomatic heart failure with reduced ejection fraction (HFrEF) and is intended to be substituted for ACEIs or ARBs.<xref rid="clc23717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="clc23717-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> In the PARADIGM&#x02010;HF study, Sacubitril/Valsartan in HFrEF patients reduced HF hospitalization by 20% compared with ACEI enalapril.<xref rid="clc23717-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> The PIONEER&#x02010;HF study showed that early initiation of Sacubitril/Valsartan in MI patients with left ventricle systolic dysfunction could reduce the level of NT&#x02010;pro BNP.<xref rid="clc23717-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> In recent years, many researchers focused on whether AMI patients benefit of early initiation of Sacubitril/Valsartan.<xref rid="clc23717-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="clc23717-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="clc23717-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> However, there is still a lack of relevant clinical evidence. Therefore, we conducted this meta&#x02010;analysis to investigate the efficacy and safety of early initiation of Sacubitril/Valsartan in patients after AMI.</p></sec><sec sec-type="methods" id="clc23717-sec-0002"><label>2</label><title>METHODS</title><p>Our current meta&#x02010;analysis was performed based on the Cochrane handbook for systematic reviews. The results of this study were arranged based on the Preferred Reporting Items for Reporting Systematic Reviews and Meta&#x02010;analyses (PRISMA). The data, methods, and materials of this study are available to others for purposes of reproducing the results or replicating procedures by contacting the corresponding author.</p><sec id="clc23717-sec-0003"><label>2.1</label><title>Search strategy</title><p>Databases including Web of Science, PubMed, Embase, and the Cochrane Library were searched for relevant studies from inception to July 2, 2021. The relevant grey literature, like reports and conference abstracts on the Internet, was also searched. The search terms were as follows: myocardial infarction, sacubitril&#x02010;valsartan, sacubitril valsartan sodium hydrate, LCZ 696, angiotensin receptor neprilysin inhibitor, and randomized controlled trial. All searches were performed independently by two reviewers. Discrepancies between reviewers were resolved by discussion or by a third reviewer.</p></sec><sec id="clc23717-sec-0004"><label>2.2</label><title>Study eligibility</title><p>Eligible studies must meet the following criteria: (a) randomized controlled trial (RCT) focused on the patients after AMI occurred within 1&#x02009;month as well as hemodynamics permit, (b) the comparisons of outcomes between Sacubitril/Valsartan and ACEIs, (c) the effectiveness outcomes included cardiac death, MI, HF hospitalization, major adverse cardiac events (MACE) and left ventricular ejection fraction (LVEF), the safety outcomes including adverse side effects.</p><p>The exclusion criteria were as follows: (a) studies were duplicated publications, (b) studies without useable data, (c) pediatric, animal or cell studies, (d) studies were published in non&#x02010;English or non&#x02010;Chinese.</p></sec><sec id="clc23717-sec-0005"><label>2.3</label><title>Data extraction</title><p>Two investigators extracted the following data independently from each of the studies included: the first author, year of publication, study country, funding support, patient characteristics (age, sex ratio), interventions (grouping, sample size, types of drugs, intervention duration), outcomes. In the case of missing information in the included studies, investigators were contacted by email to obtain the missing information.</p></sec><sec id="clc23717-sec-0006"><label>2.4</label><title>Quality assessment</title><p>Two independent reviewers assessed the risk of bias of all included trials and completed a Risk of Bias Table as described in chapter 8 of the Cochrane Handbook.<xref rid="clc23717-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</p></sec><sec id="clc23717-sec-0007"><label>2.5</label><title>Statistical analysis</title><p>The meta&#x02010;analysis was conducted by Stata 15.0 software. Heterogeneity between trial results was tested using the Q test and the <italic toggle="yes">I</italic>
+<sup>2</sup> statistic where percentages greater than 50% were taken to indicate significant heterogeneity. If heterogeneity was detected for outcomes, meta regression, subgroup analysis and sensitivity analysis were performed to analyze the causes of heterogeneity. The test level of meta regression was set as <italic toggle="yes">&#x003b1;</italic>&#x000a0;=&#x000a0;0.1. Funnel plot was used to evaluate the publication bias. The test level of meta&#x02010;analysis was set as <italic toggle="yes">&#x003b1;</italic>&#x000a0;=&#x000a0;0.05.</p></sec></sec><sec sec-type="results" id="clc23717-sec-0008"><label>3</label><title>RESULTS</title><sec id="clc23717-sec-0009"><label>3.1</label><title>Search results and population characteristics</title><p>The study selection process was illustrated in Figure&#x000a0;<xref rid="clc23717-fig-0001" ref-type="fig">1</xref>. We identified 66 records in the initial search. After removing duplicates and screening, four studies were eligible for inclusion in our meta&#x02010;analysis. The population characteristics of the patients were summarized in Table&#x000a0;<xref rid="clc23717-tbl-0001" ref-type="table">1</xref>.</p><fig position="float" fig-type="FIGURE" id="clc23717-fig-0001"><label>FIGURE 1</label><caption><p>Study selection process</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CLC-44-1354-g001" position="anchor" id="jats-graphic-1"/></fig><table-wrap position="float" id="clc23717-tbl-0001" content-type="TABLE"><label>TABLE 1</label><caption><p>Characteristics of the clinical trials included in the meta&#x02010;analysis</p></caption><table frame="hsides" rules="cols"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Study</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Country</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Patients</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">n</italic>
+</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Age</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Drugs</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Duration</th><th align="left" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1" colspan="1">Funding</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1">(T/C)</th><th align="left" valign="bottom" rowspan="1" colspan="1">(T/C, years old)</th><th align="left" valign="bottom" rowspan="1" colspan="1">(T/C)</th><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="left" valign="bottom" rowspan="1" colspan="1"/></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Rezq<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Egypt</td><td align="left" valign="top" rowspan="1" colspan="1">Patients with ST&#x02010;segment elevation myocardial infarction</td><td align="left" valign="top" rowspan="1" colspan="1">100/100</td><td align="left" valign="top" rowspan="1" colspan="1">52&#x02009;&#x000b1;&#x02009;9.2/57&#x02009;&#x000b1;&#x02009;11.6</td><td align="left" valign="top" rowspan="1" colspan="1">Sacubitril&#x02010;Valsartan/ACEI</td><td align="left" valign="top" rowspan="1" colspan="1">6&#x000a0;months</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wang<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">China</td><td align="left" valign="top" rowspan="1" colspan="1">Patients with left ventricular systolic dysfunction following acute anterior wall myocardial infarction</td><td align="left" valign="top" rowspan="1" colspan="1">68/69</td><td align="left" valign="top" rowspan="1" colspan="1">59.13&#x02009;&#x000b1;&#x02009;7.15/60.56&#x02009;&#x000b1;&#x02009;7.62</td><td align="left" valign="top" rowspan="1" colspan="1">Sacubitril&#x02010;Valsartan/ACEI</td><td align="left" valign="top" rowspan="1" colspan="1">6&#x000a0;months</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Zhang<xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">China</td><td align="left" valign="top" rowspan="1" colspan="1">Patients with ST&#x02010;elevation myocardial infarction after primary percutaneous coronary intervention</td><td align="left" valign="top" rowspan="1" colspan="1">79/77</td><td align="left" valign="top" rowspan="1" colspan="1">60.3&#x02009;&#x000b1;&#x02009;11.7/60.0&#x02009;&#x000b1;&#x02009;10.9</td><td align="left" valign="top" rowspan="1" colspan="1">Sacubitril&#x02010;Valsartan/ACEI</td><td align="left" valign="top" rowspan="1" colspan="1">6&#x000a0;months</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kunbhani<xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">41 countries</td><td align="left" valign="top" rowspan="1" colspan="1">Acute myocardial infarction patients without known prior heart failure</td><td align="left" valign="top" rowspan="1" colspan="1">2380/2381</td><td align="char" char="." valign="top" rowspan="1" colspan="1">64/64</td><td align="left" valign="top" rowspan="1" colspan="1">Sacubitril&#x02010;Valsartan/ACEI</td><td align="left" valign="top" rowspan="1" colspan="1">23&#x02009;months</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr></tbody></table><table-wrap-foot id="clc23717-ntgp-0001"><fn id="clc23717-note-0001"><p>Abbreviations: ACEI, angiotensin&#x02010;converting enzyme inhibitor; C, ACEI group; T, Sacubitril/Valsartan group.</p></fn></table-wrap-foot></table-wrap></sec><sec id="clc23717-sec-0010"><label>3.2</label><title>Quality assessment</title><p>The Cochrane Collaboration's tool for assessing risk of bias was used to assessing the bias of studies included (Table&#x000a0;<xref rid="clc23717-tbl-0002" ref-type="table">2</xref>). Rezq<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> declared that the random numbers were computer&#x02010;generated. Kunbhani<xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> declared that the patients were randomized via an interactive response technology. Only Wang<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> noted that the patients were assigned by the envelope method.</p><table-wrap position="float" id="clc23717-tbl-0002" content-type="TABLE"><label>TABLE 2</label><caption><p>Summary of the quality assessment by The Cochrane Collaboration's tool of included studies</p></caption><table frame="hsides" rules="cols"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="left" valign="bottom" rowspan="1" colspan="1">Random sequence generation</th><th align="left" valign="bottom" rowspan="1" colspan="1">Allocation concealment</th><th align="left" valign="bottom" rowspan="1" colspan="1">Blinding of participants and personnel</th><th align="left" valign="bottom" rowspan="1" colspan="1">Binding of outcome assessment</th><th align="left" valign="bottom" rowspan="1" colspan="1">Incomplete outcome data</th><th align="left" valign="bottom" rowspan="1" colspan="1">Selective reporting</th><th align="left" valign="bottom" rowspan="1" colspan="1">Other bias</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Rezq<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wang<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">High risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Zhang<xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">High risk</td><td align="left" valign="top" rowspan="1" colspan="1">High risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kunbhani<xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Low risk</td><td align="left" valign="top" rowspan="1" colspan="1">Unclear risk</td></tr></tbody></table></table-wrap></sec><sec id="clc23717-sec-0011"><label>3.3</label><title>Cardiac death outcome in patients after <styled-content style="fixed-case" toggle="no">AMI</styled-content>
+</title><p>Three trials<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> involving 5998 patients reported cardiac death outcome. The significant heterogeneity was not noted between the included studies (<italic toggle="yes">I</italic>
+<sup>2</sup>&#x000a0;=&#x02009;24.7%, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.265). Therefore, the fixed&#x02010;effects M&#x02010;H model was used. The meta&#x02010;analysis showed that no significant difference in the incidence of cardiac death was noted between the Sacubitril/Valsartan group and the ACEI group (RR: 1.00, 95% CI: 0.81&#x02013;1.24, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;1.000; Figure&#x000a0;<xref rid="clc23717-fig-0002" ref-type="fig">2(A)</xref>).</p><fig position="float" fig-type="FIGURE" id="clc23717-fig-0002"><label>FIGURE 2</label><caption><p>The forest plots of the effectiveness and safety outcomes between early initiation of Sacubitril/Valsartan and angiotensin&#x02010;converting enzyme inhibitors in patients after acute myocardial infarction. (A) The forest plots of the incidence of cardiac death, (B) the forest plots of the incidence of heart failure hospitalization, (C) the forest plots of the incidence of major adverse cardiac events, (D) the forest plots of the left ventricular ejection fraction</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="CLC-44-1354-g002" position="anchor" id="jats-graphic-3"/></fig></sec><sec id="clc23717-sec-0012"><label>3.4</label><title>
+<styled-content style="fixed-case" toggle="no">MI</styled-content> outcome in patients after <styled-content style="fixed-case" toggle="no">AMI</styled-content>
+</title><p>Two trials<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> involving 337 patients reported myocardial infarction outcome. However, a meta&#x02010;analysis could not be performed due to the limited number of trials. Rezq's study<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> showed that the incidence of MI in the Sacubitril/Valsartan group was lower than that in the ACEI group (1% vs. 2%). On the contrary, Wang's study<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> showed the incidence of MI the Sacubitril/Valsartan group was higher than that in the ACEI group (5.9% vs. 4.3%).</p></sec><sec id="clc23717-sec-0013"><label>3.5</label><title>
+<styled-content style="fixed-case" toggle="no">HF</styled-content> hospitalization outcome in patients after <styled-content style="fixed-case" toggle="no">AMI</styled-content>
+</title><p>Three trials<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> involving 6017 patients reported HF hospitalization outcome. The significant heterogeneity was noted between the included studies (<italic toggle="yes">I</italic>
+<sup>2</sup>&#x000a0;=&#x02009;69.0%, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.040). However, the meta regression, subgroup analysis or sensitivity analysis could not be performed to analyze the causes of heterogeneity due to the limited number of trials. Therefore, the random&#x02010;effects I&#x02010;V model was used. The meta&#x02010;analysis showed no differences in the incidence of HF hospitalization between the Sacubitril/Valsartan group and the ACEI group (RR: 0.62, 95% CI: 0.37&#x02013;1.03, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.065; Figure&#x000a0;<xref rid="clc23717-fig-0002" ref-type="fig">2(B)</xref>).</p></sec><sec id="clc23717-sec-0014"><label>3.6</label><title>
+<styled-content style="fixed-case" toggle="no">MACE</styled-content> outcome in patients after <styled-content style="fixed-case" toggle="no">AMI</styled-content>
+</title><p>Three studies<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> involving 493 patients reported the MACE outcome. The significant heterogeneity was not noted between the included studies (<italic toggle="yes">I</italic>
+<sup>2</sup>&#x000a0;=&#x02009;0.0%, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.414). Therefore, the fixed&#x02010;effects M&#x02010;H model was used. The meta&#x02010;analysis showed that the incidence of MACE in the Sacubitril/Valsartan group was lower than the ACEI group (RR: 0.61, 95% CI: 0.46&#x02013;0.82, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.001; Figure&#x000a0;<xref rid="clc23717-fig-0002" ref-type="fig">2(C)</xref>).</p></sec><sec id="clc23717-sec-0015"><label>3.7</label><title>
+<styled-content style="fixed-case" toggle="no">LVEF</styled-content> outcome in patients after <styled-content style="fixed-case" toggle="no">AMI</styled-content>
+</title><p>Three studies<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> involving 483 patients reported the LVEF outcome. The significant heterogeneity was not noted between the included studies (<italic toggle="yes">I</italic>
+<sup>2</sup>&#x000a0;=&#x02009;0.0%, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.399). Therefore, the fixed&#x02010;effects M&#x02010;H model was used. The meta&#x02010;analysis showed that the LVEF in the Sacubitril/Valsartan group was higher than the ACEI group (SMD: 0.37, 95% CI: 0.19&#x02013;0.55, <italic toggle="yes">P</italic>&#x000a0;=&#x000a0;.000; Figure&#x000a0;<xref rid="clc23717-fig-0002" ref-type="fig">2(D)</xref>).</p></sec><sec id="clc23717-sec-0016"><label>3.8</label><title>Adverse side effects</title><p>Three trials<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> reported adverse side effects. Rezq's study<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> showed that no safety adverse events (such as symptomatic hypotension, worsening renal function, or angioedema) were observed between two groups. Thus, a meta&#x02010;analysis could not be performed due to the limited number of trials. Wang's study<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> and Kunbhani's study<xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> suggested that the incidences of adverse side effects in term of cough and hyperkalemia were lower in the Sacubitril/Valsartan group than the ACEI group, while the incidence of hypotension in the Sacubitril/Valsartan group was higher than the ACEI group.</p></sec></sec><sec sec-type="discussion" id="clc23717-sec-0017"><label>4</label><title>DISCUSSION</title><p>Since the advent of Sacubitril/Valsartan, its benefits for the HFrEF patients and the HF with preserved ejection fraction patients have been confirmed in PARADIGM&#x02010;HF study and PARALLAX study, respectively.<xref rid="clc23717-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="clc23717-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The activation of RAAS is the main determinant of the pathophysiology of AMI and HF. Considering that Sacubitril/Valsartan could inhibit the activation of RAAS, many researchers hypothesized that Sacubitril/Valsartan have benefits in patients after AMI.<xref rid="clc23717-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="clc23717-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> For these patients, there were still confusions about the benefits and risks of Sacubitril/Valsartan and ACEI. After a comprehensive search and strict screening, a total of four studies involving 6154 patients were included. The quantity of included studies was limited, the reason might be that the relevant trials are ongoing or the results have not yet been published. PARADISE&#x02010;MI, a multinational, double&#x02010;blind, active&#x02010;controlled trial, randomized patients within 0.5&#x02013;7&#x02009;days of presentation with index AMI to Sacubitril/Valsartan or ramipril. The design and baseline characteristics of the PARADISE&#x02010;MI trial have been published.<xref rid="clc23717-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> The primary results of the PARADISE&#x02010;MI trial were presented at the American College of Cardiology's 70th Annual Scientific Session,<xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> but they have not been formally published in sources such as books or journals. After discussion, the PARADISE&#x02010;MI trial has been considered eligible to be included in this study. The results of meta&#x02010;analysis showed that the LVEF in the Sacubitril/Valsartan group was higher than ACEI group, the incidence of MACE in the Sacubitril/Valsartan group was lower than the ACEI group, while the incidences of cardiac death and the HF hospitalization showed no difference.</p><p>Owing to limited quantity of trials, the Sacubitril/Valsartan group showed no obvious advantage than the ACEI group in this meta&#x02010;analysis when comparing the incidences of MI and the adverse side effects. According to the Cochrane Handbook,<xref rid="clc23717-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> the funnel plot should generally not be considered when the included studies were less than 10, therefor we do not use funnel plot to evaluate the publication bias.</p><p>All trials had risks of bias in at least one of several key criteria. Two trials<xref rid="clc23717-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="clc23717-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> reported adequate sequence generation and one trial<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> reported adequate concealment of allocation. Two trials<xref rid="clc23717-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="clc23717-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> had the risk of bias due to absence of blinding of participants and personnel and binding of outcome assessment. The GRADE system entails an assessment of the quality of a body of evidence which involves consideration of within&#x02010;study risk of bias, directness of evidence, heterogeneity, precision of effect estimates and risk of publication bias for each individual outcome. Although all trials included did not report adequate concealment of allocation, we think that potential limitations were unlikely to lower confidence in the estimate of effect. Since most trials included did not report adequate sequence generation, we think that potential limitations were probably to lower confidence in the estimate of effect. According to that, we downgraded randomized trial evidence of the cardiac death, the HF hospitalization, the MACE and the LVEF outcomes to moderate quality evidence.</p><sec id="clc23717-sec-0018"><label>4.1</label><title>Limitations</title><p>The present analysis has several limitations. Firstly, four RCTs were included in this study, resulting in a small number of included patients. Secondly, most studies included have not reported the sequence generation and allocation concealment which could result in selection bias. Finally, language restriction could have introduced publication bias.</p></sec></sec><sec sec-type="conclusions" id="clc23717-sec-0019"><label>5</label><title>CONCLUSION</title><p>This meta&#x02010;analysis indicated that early initiation of Sacubitril/Valsartan in patients after AMI was superior to ACEI in reducing the risks of MACE and increasing LVEF, while it had no obvious advantage in reducing the risks of cardiac death, HF hospitalization, MI and adverse side effects.</p></sec><sec sec-type="COI-statement" id="clc23717-sec-0020"><title>CONFLICT OF INTEREST</title><p>All authors declare that they have no competing interests.</p></sec><sec id="clc23717-sec-0021"><title>AUTHOR CONTRIBUTIONS</title><p>Jing Zhao: data curation, formal analysis, writing&#x02010;original draft. Yuanyuan Zeng: data curation. Xiaoxu Shen: writing&#x02010;review and editing.</p></sec></body><back><sec sec-type="data-availability" id="clc23717-sec-0023"><title>DATA AVAILABILITY STATEMENT</title><p>The data supporting this meta&#x02010;analysis are from previously reported studies and datasets, which have been cited.</p></sec><ref-list id="clc23717-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="clc23717-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="clc23717-cit-0001">
+<string-name>
+<surname>Roger</surname>
+<given-names>VL</given-names>
+</string-name>. <article-title>Epidemiology of heart failure</article-title>. <source>Circ Res</source>. <year>2013</year>;<volume>113</volume>(<issue>6</issue>):<fpage>646</fpage>&#x02010;<lpage>659</lpage>.<pub-id pub-id-type="pmid">23989710</pub-id></mixed-citation></ref><ref id="clc23717-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="clc23717-cit-0002">
+<string-name>
+<surname>Gerber</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name>
+<surname>Weston</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name>
+<surname>Enriquez&#x02010;Sarano</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Mortality associated with heart failure after myocardial infarction: a contemporary community perspective</article-title>. <source>Circ Heart Fail</source>. <year>2016</year>;<volume>9</volume>(<issue>1</issue>):<elocation-id>e002460</elocation-id>.<pub-id pub-id-type="pmid">26699392</pub-id></mixed-citation></ref><ref id="clc23717-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="clc23717-cit-0003">
+<string-name>
+<surname>Wang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name>
+<surname>Liang</surname>
+<given-names>YC</given-names>
+</string-name>. <article-title>2018 Chinese guidelines for the diagnosis and trearment of heart failure</article-title>. <source>Chin J Cardiol</source>. <year>2018</year>;<volume>46</volume>(<issue>10</issue>):<fpage>760</fpage>&#x02010;<lpage>789</lpage>.</mixed-citation></ref><ref id="clc23717-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="clc23717-cit-0004">
+<collab collab-type="authors">ACE Inhibitor Myocardial Infarction Collaborative Group</collab>
+. <article-title>Indications for ACE inhibitors in the early treatment of acute myocardial infarction: systematic overview of individual data from 100,000 patients in randomized trials</article-title>. <source>Circulation</source>. <year>1998</year>;<volume>97</volume>(<issue>22</issue>):<fpage>2202</fpage>&#x02010;<lpage>2212</lpage>.<pub-id pub-id-type="pmid">9631869</pub-id></mixed-citation></ref><ref id="clc23717-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="clc23717-cit-0005">
+<string-name>
+<surname>Ponikowski</surname>
+<given-names>P</given-names>
+</string-name>, <string-name>
+<surname>Voors</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name>
+<surname>Anker</surname>
+<given-names>SD</given-names>
+</string-name>, et al. <article-title>2016 ESC guidelines for the diagnosis and treatment of acute and chronic heart failure: the task force for the diagnosis and treatment of acute and chronic heart failure of the European Society of Cardiology (ESC). Developed with the special contribution of the Heart Failure Association (HFA) of the ESC</article-title>. <source>Eur J Heart Fail</source>. <year>2016</year>;<volume>18</volume>(<issue>8</issue>):<fpage>891</fpage>&#x02010;<lpage>975</lpage>.<pub-id pub-id-type="pmid">27207191</pub-id></mixed-citation></ref><ref id="clc23717-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="clc23717-cit-0006">
+<string-name>
+<surname>Yancy</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name>
+<surname>Jessup</surname>
+<given-names>M</given-names>
+</string-name>, <string-name>
+<surname>Bozkurt</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>2013 ACCF/AHA guideline for the management of heart failure: a report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines</article-title>. <source>J Am Coll Cardiol</source>. <year>2013</year>;<volume>62</volume>(<issue>16</issue>):<fpage>e147</fpage>&#x02010;<lpage>e239</lpage>.<pub-id pub-id-type="pmid">23747642</pub-id></mixed-citation></ref><ref id="clc23717-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="clc23717-cit-0007">
+<string-name>
+<surname>McMurray</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name>
+<surname>Packer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name>
+<surname>Desai</surname>
+<given-names>AS</given-names>
+</string-name>, et al. <article-title>Angiotensin&#x02010; neprilysin inhibition versus enalapril in heart failure</article-title>. <source>N Engl J Med</source>. <year>2014</year>;<volume>371</volume>(<issue>11</issue>):<fpage>993</fpage>&#x02010;<lpage>1004</lpage>.<pub-id pub-id-type="pmid">25176015</pub-id></mixed-citation></ref><ref id="clc23717-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="clc23717-cit-0008">
+<string-name>
+<surname>Yancy</surname>
+<given-names>CW</given-names>
+</string-name>, <string-name>
+<surname>Jessup</surname>
+<given-names>M</given-names>
+</string-name>, <string-name>
+<surname>Bozkurt</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>2017 ACC/AHA/HFSA focused update of the 2013 ACCF/AHA guideline for the Management of Heart Failure: a report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Failure Society of America</article-title>. <source>J Am Coll Cardiol</source>. <year>2017</year>;<volume>70</volume>(<issue>6</issue>):<fpage>776</fpage>&#x02010;<lpage>803</lpage>.<pub-id pub-id-type="pmid">28461007</pub-id></mixed-citation></ref><ref id="clc23717-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="clc23717-cit-0009">
+<string-name>
+<surname>Velazquez</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name>
+<surname>Morrow</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name>
+<surname>DeVore</surname>
+<given-names>AD</given-names>
+</string-name>, et al. <article-title>Angiotensin&#x02010;Neprilysin inhibition in acute decompensated heart failure</article-title>. <source>N Engl J Med</source>. <year>2019</year>;<volume>380</volume>(<issue>6</issue>):<fpage>539</fpage>&#x02010;<lpage>548</lpage>.<pub-id pub-id-type="pmid">30415601</pub-id></mixed-citation></ref><ref id="clc23717-bib-0010"><label>10</label><mixed-citation publication-type="book" id="clc23717-cit-0010">
+<collab collab-type="authors">ChiCtr</collab>
+. <source>A prospective, randomized, controlled trial for the efficacy and safety of improving left ventricular remodeling in combined use of sacubitril&#x02010;valsartan and dapagliflozin compared to RAAS inhibitors in very elderly patients with acute myocardial infarction at the early stage of hospitalization</source>. <publisher-loc>UK</publisher-loc>: <publisher-name>Cochrane Central Register of Controlled Trials</publisher-name>; <year>2020</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://who.int/trialsearch/Trial2aspx?TrialID=ChiCTR2000035387" ext-link-type="uri">http://who.int/trialsearch/Trial2aspx?TrialID=ChiCTR2000035387</ext-link>. Accessed May 13, 2021.</mixed-citation></ref><ref id="clc23717-bib-0011"><label>11</label><mixed-citation publication-type="book" id="clc23717-cit-0011">
+<string-name>
+<surname>Euctr</surname>
+<given-names>GB</given-names>
+</string-name>. <source>Studying the effect of medication (sacubitril/valsartan) on heart muscle damage after heart attacks</source>. <publisher-loc>UK</publisher-loc>: <publisher-name>Cochrane Central Register of Controlled Trials</publisher-name>; <year>2018</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://who.int/trialsearch/Trial2aspx?TrialID=EUCTR2017-003460-13-GB" ext-link-type="uri">http://who.int/trialsearch/Trial2aspx?TrialID=EUCTR2017-003460-13-GB</ext-link>. Accessed May 13, 2021.</mixed-citation></ref><ref id="clc23717-bib-0012"><label>12</label><mixed-citation publication-type="book" id="clc23717-cit-0012">
+<collab collab-type="authors">Nct</collab>
+. <source>Early Treatment of ARNI on Myocardial Remodeling and Progress</source>. <publisher-loc>UK</publisher-loc>: <publisher-name>Cochrane Central Register of Controlled Trials</publisher-name>; <year>2018</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://clinicaltrials.gov/show/NCT04342351" ext-link-type="uri">http://clinicaltrials.gov/show/NCT04342351</ext-link>. Accessed May 13, 2021.</mixed-citation></ref><ref id="clc23717-bib-0013"><label>13</label><mixed-citation publication-type="book" id="clc23717-cit-0013">
+<string-name>
+<surname>Higgins</surname>
+<given-names>J</given-names>
+</string-name>, <string-name>
+<surname>Thomas</surname>
+<given-names>J</given-names>
+</string-name>, <string-name>
+<surname>Chandler</surname>
+<given-names>J</given-names>
+</string-name>, et al. <source>Cochrane Handbook for Systematic Reviews of Interventions (version 6.2)</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Cochrane</publisher-name>; <year>2021</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://training.cochrane.org/handbook/current/chapter-08" ext-link-type="uri">http://training.cochrane.org/handbook/current/chapter-08</ext-link>. Accessed May 13, 2021.</mixed-citation></ref><ref id="clc23717-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="clc23717-cit-0014">
+<string-name>
+<surname>Rezq</surname>
+<given-names>A</given-names>
+</string-name>, <string-name>
+<surname>Saad</surname>
+<given-names>M</given-names>
+</string-name>, <string-name>
+<surname>El Nozahi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Comparison of the efficacy and safety of Sacubitril/Valsartan versus Ramipril in patients with ST&#x02010;segment elevation myocardial infarction</article-title>. <source>Am J Cardiol</source>. <year>2021</year>;<volume>143</volume>:<fpage>7</fpage>&#x02010;<lpage>13</lpage>.<pub-id pub-id-type="pmid">33417876</pub-id></mixed-citation></ref><ref id="clc23717-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="clc23717-cit-0015">
+<string-name>
+<surname>Wang</surname>
+<given-names>HY</given-names>
+</string-name>, <string-name>
+<surname>Fu</surname>
+<given-names>XH</given-names>
+</string-name>. <article-title>Effects of sacubitril/valsartan on ventricular remodeling in patents with left ventricular systolic dysfunction following acute anterior wall myocardial infarction</article-title>. <source>Coron Artery Dis</source>. <year>2021</year>;<volume>32</volume>(<issue>5</issue>):<fpage>418</fpage>&#x02010;<lpage>426</lpage>.<pub-id pub-id-type="pmid">32732515</pub-id></mixed-citation></ref><ref id="clc23717-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="clc23717-cit-0016">
+<string-name>
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name>
+<surname>Wu</surname>
+<given-names>YB</given-names>
+</string-name>, <string-name>
+<surname>Zhang</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Benefits of early administration of Sacubitril/Valsartan in patients with ST&#x02010;elevation myocardial infarction after primary percutaneous coronary intervention</article-title>. <source>Coron Artery Dis</source>. <year>2021</year>;<volume>32</volume>(<issue>5</issue>):<fpage>418</fpage>&#x02010;<lpage>426</lpage>.<pub-id pub-id-type="pmid">32732515</pub-id></mixed-citation></ref><ref id="clc23717-bib-0017"><label>17</label><mixed-citation publication-type="book" id="clc23717-cit-0017">
+<string-name>
+<surname>Kumbhani</surname>
+<given-names>DJ</given-names>
+</string-name>. <source>Prospective ARNI vs. ACE inhibitor trial to DetermIne Superiority in reducing heart failure Events after Myocardial Infarction</source>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>The American College of Cardiology</publisher-name>; <year>2021</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://acc.org/latest-in-cardiology/clinical-trials/2021/05/14/01/22/paradise-mi" ext-link-type="uri">http://acc.org/latest&#x02010;in&#x02010;cardiology/clinical&#x02010;trials/2021/05/14/01/22/paradise&#x02010;mi</ext-link>. Accessed July 2, 2021.</mixed-citation></ref><ref id="clc23717-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="clc23717-cit-0018">
+<string-name>
+<surname>Choi</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name>
+<surname>Shin</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Angiotensin receptor&#x02010;neprilysin inhibitor for the treatment of heart failure: a review of recent evidence</article-title>. <source>Korean J Intern Med</source>. <year>2020</year>;<volume>35</volume>(<issue>3</issue>):<fpage>498</fpage>&#x02010;<lpage>513</lpage>.<pub-id pub-id-type="pmid">32392658</pub-id></mixed-citation></ref><ref id="clc23717-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="clc23717-cit-0019">
+<string-name>
+<surname>Wachter</surname>
+<given-names>R</given-names>
+</string-name>, <string-name>
+<surname>Shah</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name>
+<surname>Cowie</surname>
+<given-names>MR</given-names>
+</string-name>, et al. <article-title>Angiotensin receptor neprilysin inhibition versus individualized RAAS blockade: design and rationale of the PARALLAX trial</article-title>. <source>ESC Heart Fail</source>. <year>2020</year>;<volume>7</volume>(<issue>3</issue>):<fpage>856</fpage>&#x02010;<lpage>864</lpage>.<pub-id pub-id-type="pmid">32297449</pub-id></mixed-citation></ref><ref id="clc23717-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="clc23717-cit-0020">
+<string-name>
+<surname>Docherty</surname>
+<given-names>KF</given-names>
+</string-name>, <string-name>
+<surname>Campbell</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name>
+<surname>Brooksbank</surname>
+<given-names>KJM</given-names>
+</string-name>, et al. <article-title>The effect of neprilysin inhibition on left ventricular remodeling in patients with asymptomatic left ventricular systolic dysfunction late after myocardial infarction</article-title>. <source>Circulation</source>. <year>2021</year>;<volume>144</volume>(<issue>3</issue>):<fpage>199</fpage>&#x02010;<lpage>209</lpage>. <pub-id pub-id-type="doi">10.1161/circulationaha.121.054892</pub-id>
+<pub-id pub-id-type="pmid">33983794</pub-id></mixed-citation></ref><ref id="clc23717-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="clc23717-cit-0021">
+<string-name>
+<surname>Jering</surname>
+<given-names>KS</given-names>
+</string-name>, <string-name>
+<surname>Claggett</surname>
+<given-names>B</given-names>
+</string-name>, <string-name>
+<surname>Pfeffer</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Prospective ARNI vs. ACE inhibitor trial to DetermIne Superiority in reducing heart failure Events after Myocardial Infarction (PARADISE&#x02010;MI): design and baseline characteristics</article-title>. <source>Eur J Heart Fail</source>. <year>2021</year>;<volume>23</volume>(<issue>6</issue>):<fpage>1040</fpage>&#x02010;<lpage>1048</lpage>. <pub-id pub-id-type="doi">10.1002/ejhf.2191</pub-id>
+<pub-id pub-id-type="pmid">33847047</pub-id></mixed-citation></ref><ref id="clc23717-bib-0022"><label>22</label><mixed-citation publication-type="book" id="clc23717-cit-0022">
+<string-name>
+<surname>Higgins</surname>
+<given-names>J</given-names>
+</string-name>, <string-name>
+<surname>Thomas</surname>
+<given-names>J</given-names>
+</string-name>, <string-name>
+<surname>Chandler</surname>
+<given-names>J</given-names>
+</string-name>, et al. <source>Cochrane Handbook for Systematic Reviews of Interventions (version 6.2)</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Cochrane</publisher-name>; <year>2021</year>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://training.cochrane.org/handbook/current/chapter-13" ext-link-type="uri">http://training.cochrane.org/handbook/current/chapter-13</ext-link>. Accessed May 13, 2021.</mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,1309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Sequential PBM–Saffron Treatment in an Animal Model of Retinal Degeneration</title>
+				<funder>
+					<orgName type="full">Centro De Biología Molecular Severo Ochoa</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Center for Synaptic Neuroscience and Technology, Istituto Italiano di Tecnologia</orgName>
+					<orgName type="abbreviated">IIT</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>MDPI AG</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-10-03">3 October 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Mattia</forename><surname>Di</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Pharmacy</orgName>
+								<orgName type="institution">University of Pisa</orgName>
+								<address>
+									<addrLine>Via Bonanno, 6</addrLine>
+									<postCode>56121</postCode>
+									<settlement>Pisa</settlement>
+									<country>Italy;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">Interuniversity Consortium Biostructures and Biosystems National Institute</orgName>
+								<address>
+									<addrLine>Via Medaglie d&apos;Oro 305</addrLine>
+									<postCode>00136</postCode>
+									<settlement>Roma</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Biotechnological and Applied Clinical Sciences</orgName>
+								<orgName type="institution">University of l&apos;Aquila</orgName>
+								<address>
+									<addrLine>Via Vetoio, 1</addrLine>
+									<postCode>67100</postCode>
+									<settlement>l&apos;Aquila</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Bio Aurum srl</orgName>
+								<address>
+									<addrLine>Via Mangionello, 12</addrLine>
+									<postCode>73024</postCode>
+									<settlement>Maglie</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Olmo</forename><surname>Aguado</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ignacio</forename><surname>Alcalde</surname></persName>
+						</author>
+						<title level="a" type="main">Sequential PBM–Saffron Treatment in an Animal Model of Retinal Degeneration</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Medicina</title>
+						<title level="j" type="abbrev">Medicina</title>
+						<idno type="eISSN">1648-9144</idno>
+						<imprint>
+							<publisher>MDPI AG</publisher>
+							<biblScope unit="volume">57</biblScope>
+							<biblScope unit="issue">10</biblScope>
+							<biblScope unit="page">1059</biblScope>
+							<date type="published" when="2021-10-03">3 October 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">62B8FBBA9F529CD8BEE23779114F04F6</idno>
+					<idno type="DOI">10.3390/medicina57101059</idno>
+					<note type="submission">Received: 21 August 2021 Accepted: 30 September 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>retinal degeneration</term>
+					<term>oxidative stress</term>
+					<term>photobiomodulation</term>
+					<term>saffron</term>
+					<term>neuroprotection</term>
+					<term>synergistic effect</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background and Objectives: Saffron treatment and photobiomodulation (PBM) are noninvasive therapeutic approaches able to mitigate and stabilize retinal degenerative diseases such as age-related macular degeneration (AMD). Although different, these therapies partially match their modulated pattern of genes. Recent attempts to find an additive effect by coadministration of saffron and PBM have failed. Instead, in this study, a different protocol to increase neuroprotection by providing consecutive saffron and PBM treatment administration is suggested. Materials and Methods: Albino rats, whose retinal damage was caused by light exposure (LD, light damage), were subjected to differential treatment protocols before and after LD: (1) PBM followed by saffron; and (2) single treatments of PBM. Thinning of the photoreceptor layer and neuro-inflammatory markers for gliosis and microglia were assessed via immune-histochemical techniques. Results: Results confirm that PBM and saffron alone cope with retinal neurodegenerative processes, preserving retinal thickness and gliosis and microglia invasion in a differential way. However, the synergistic effect of the combined treatment was restricted to the early neuroinflammation, even when provided sequentially.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion:</head><p>The broad spectra of action of both neuroprotectants require further investigation to identify other key pathways helpful in enhancing the effects of these two approaches in combination.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Age-related macular degeneration (AMD) is a multifactorial retinal neurodegenerative disease in which aging, genetic polymorphisms, and environmental factors lead to an irreversible lack of visual perception by activating neuro-inflammatory and neurodegenerative processes <ref type="bibr" target="#b0">[1]</ref>. Several therapies have been developed to reduce the progression of the disease. In particular, significant results have been obtained by reducing environmental risks such as smoking, by providing the AREDS (Age-Related Eye Disease Study) formulation <ref type="bibr" target="#b1">[2,</ref><ref type="bibr" target="#b2">3]</ref>, or with intravitreal injection of antibodies such as those against vascular endothelial growth factor (anti-VEGF) <ref type="bibr" target="#b3">[4]</ref>.</p><p>Photobiomodulation (PBM) offers a suitable approach to treat retinal neurodegeneration. This non-invasive therapy consists of a 670 nm light treatment to enhance cytochrome C oxidase activity and, through a complex pathway, mitigate the neuroinflammation <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref>. In particular, PBM reduces complement propagation, stress-related markers in Muller cells <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8]</ref>, and lipid peroxidation <ref type="bibr" target="#b4">[5]</ref>, alongside modulating the cellular transcriptome. Furthermore, it was shown that PBM could reduce pathological drusen and preserve visual perception in patients with AMD <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b9">10]</ref>.</p><p>Similar results have been obtained upon saffron treatment <ref type="bibr" target="#b10">[11]</ref>. The neuroprotective effect of this spice administered as a diet supplementation has already been confirmed by several clinical trials <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref>. Specific mechanisms of saffron neuroprotection are still under investigation <ref type="bibr" target="#b10">[11]</ref>. However, several studies suggest that saffron is involved in cellular transcriptome modulation <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b18">19]</ref>, metalloproteinase activity regulation <ref type="bibr" target="#b19">[20]</ref>, and purinergic and cannabinoid receptor expression <ref type="bibr" target="#b20">[21,</ref><ref type="bibr">22]</ref>, as well as mitochondrial activity <ref type="bibr" target="#b22">[23]</ref>.</p><p>The microarray study of Natoli et al. <ref type="bibr" target="#b17">[18]</ref> suggests a partial match in the genes modulated by PBM and saffron treatment, respectively. Furthermore, previous works aimed to characterize and compare their neuroprotective mechanisms to enhance their effectiveness <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b22">23]</ref>. Surprisingly, in vivo experiments showed no additive effect in the simultaneous application of PBM and saffron, suggesting a competition in the activation of the shared pathways and possible negative interference between them <ref type="bibr" target="#b22">[23]</ref>. In this study, we extended those previous results <ref type="bibr" target="#b22">[23]</ref> in order to understand whether a different administration protocol might overcome this negative interaction. Using the same animal model of retinal neurodegeneration of the previous study-light-damaged albino rats-we applied both treatments with the sequential criteria of before or after the light exposure (light damage (LD)). According to a previous study <ref type="bibr" target="#b7">[8]</ref>, where in comparison with prolonged saffron treatment, prolonged PBM exposure is less effective, we selected a combined protocol with short PBM exposure preceding the LD followed by the saffron treatment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and Methods</head><p>All the experiments were conducted following the ARVO Statement for the Use of Animals in Ophthalmic Research and authorized by the Ministry of Health (authorization number 83/96-A of 29 November1996). Sprague Dawley rats were fed ad libitum (4RF18, Mucedola srl, Milan, Italy) and bred at 5 lux with dark:light cycles of 12:12 h. Animals were organized in 5 experimental groups, 5 rats each. The LD control group were exposed for 24 h at 1000 lux; the PBM + LD group was PBM treated for 7 days, before the LD; the LD + PBM group was conditioned with PBM for 7 days following the LD; the PBM + LD + saffron group was treated with PBM for 7 days before the LD, and subsequently rats were exposed with saffron for 7 days following the LD. The healthy control group did not receive any treatment. All the rats were euthanized 7 days after the LD.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">PBM and Saffron Treatments</head><p>PBM treatments were manually applied for 7 days before and 7 days after the LD. Rats were treated daily in small cages, for 3 min. The WARP 75 source (610-730 nm, peak at 670 nm. Quantum Devices Inc., Barneveld, WI, USA), placed 2.5 cm away from the animal, provided 4.0-4.5 J/cm 2 at the eye level. Rats were allowed to move freely in the cage and the exposure was only performed when their eyes faced towards the enclosure and at the right distance. The PBM exposure provided was a non-toxic treatment <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b23">24]</ref>. The saffron treatment consisted of an aqueous extract of saffron provided as a daily diet supplementation (Saffron REPRON, patent: W02015/145316) (1 mg/kg/day). In particular, animals were weighed every week to rectify the amount of saffron required, and a proper daily volume of saffron extract was identified by previous tests and dispensed in an additional feeding bottle (additional to the water bottle). The spontaneous preference for the extract of saffron to the water guaranteed a correct and continuous uptake of the spice. The saffron dosage used is a completely safe treatment <ref type="bibr" target="#b24">[25,</ref><ref type="bibr" target="#b25">26]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Tissue Processing</head><p>Explanted eyes were immediately placed in 4% paraformaldehyde buffer solution for 6 h. Subsequently, the cryoprotection was provided via rinses with graded concentrations of sucrose solutions. The eyes were embedded in mounting medium (Tissue Tek OCT compound; Sakura Finetek, Torrance, CA, USA) and frozen via liquid nitrogen immersion. Cryo-sections were collected on coated gelatin-polylysine by using a cryostat (CM1850 Cryostat; Leica, Wetzlar, Germany) and stored at -20 • C.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Immunohistochemistry</head><p>Retinal cryo-sections were rinsed with physiological saline buffer (PBS, 003002, Thermofisher, Waltham, MA, USA) and exposed to a blocking buffer (10% bovine serum albumin (BSA, A9647, Merk, Darmstadt, Germany)) for 20 min. Afterwards, retinae were left overnight at 4 • C with primary antibodies (1:500 ionized Ca 2+ -binding adapter molecule-1, Iba1, 019-19741, Wako, Osaka, Japan; 1:1000 Glial fibrillary acidic protein, GFAP, Z0334, Dako, Santa Clara, CA, USA). Sections were washed with PBS and incubated with the corresponding secondary antibodies (1:200 ALEXA Fluor; Molecular Probes, Invitrogen Carlsbad, CA, USA) for 2 h at 37 • C. The dye nucleus staining preceded the coverslip application. Images of retinae were acquired by a confocal microscope (Nikon, Tokyo, Japan) and analyzed with ImageJ software. GFAP expression by the Muller cells and outer nuclei layer (ONL) thickness were measured according to the protocol from a previous study <ref type="bibr" target="#b22">[23]</ref>. Statistical tests were performed with Prism7 (GraphPad Software, San Diego, CA, USA). Iba1-positive cells were manually counted with a fluorescence microscope (Nikon, Tokyo, Japan).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Morphological Analysis: PBM Preconditioning Is Enough to Preserve Photoreceptors Layer</head><p>High amounts of light exposure in albino rats induce a specific pattern of retinal neurodegeneration, which starts in the superior side of the retina (known as the hot-spot area) and spreads out over time <ref type="bibr" target="#b26">[27,</ref><ref type="bibr" target="#b27">28]</ref>. After seven days post light exposure, rats in the LD control group had a severe thinning of the ONL. Figure <ref type="figure" target="#fig_2">1A</ref> shows superior retinae sections with nuclei staining from all experimental groups; the ONL thickness related to the treatment is underlined in red. Figure <ref type="figure" target="#fig_2">1B</ref> shows the mean ONL thickness along the retina, measured from the superior to the inferior side, following the axes through the optic nerve (o.n.). The PBM + LD group (green line) demonstrates a greater neuroprotective effect, which involves both the peripheral-superior retina and the inferior retina. The other treatment protocols show a small effect on less damaged tissue near the hot-spot area, such as in the inferior central retina. Statistical tests: Kruskal-Wallis followed by Dunn's test. Superior retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0311; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001. Inferior central retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0058; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Analysis of Gliosis: Combination of PBM and Saffron Markedly Reduces Early Neuroinflammation</head><p>LD produces acute tissue damage in which neuro-inflammation is mostly involved in the early neurodegenerative processes <ref type="bibr" target="#b28">[29]</ref>. Muller cells are retinal glial cells extending across the entire retina, which play an important role as a retinal stress reporter. In particular, high light exposure induces Muller cells to increase glial fibrillary acidic protein (GFAP) expression on their cellular membrane <ref type="bibr" target="#b29">[30]</ref>. Figure <ref type="figure" target="#fig_4">2</ref>   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Analysis of Gliosis: Combination of PBM and Saffron Markedly Reduces Early Neuroinflammation</head><p>LD produces acute tissue damage in which neuro-inflammation is mostly involved in the early neurodegenerative processes <ref type="bibr" target="#b28">[29]</ref>. Muller cells are retinal glial cells extending across the entire retina, which play an important role as a retinal stress reporter. In particular, high light exposure induces Muller cells to increase glial fibrillary acidic protein (GFAP) expression on their cellular membrane <ref type="bibr" target="#b29">[30]</ref>. Figure <ref type="figure" target="#fig_4">2</ref>   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Microglia Activation: PBM Preconditioning of the Retina Mitigates Iba1 Positive Cells Invasion</head><p>Activated microglia cells play a dual role in the degenerated retina <ref type="bibr" target="#b30">[31]</ref>. As a result of high light exposure, there is an initial rapid inflammatory response, which tries to lead back to physiological homeostasis. However, if the toxic insult is chronic, activated microglia can overreact and contribute to the disruption of the retinal tissue. Figure <ref type="figure" target="#fig_6">3</ref> shows the distribution of labeled microglia in the retina strata of all experimental groups. In healthy conditions, quiescent microglia are restricted to the inner retina (GCL and INL). After LD, resident and non-resident cells are attracted to the outer retina by the neurodegenerative signals <ref type="bibr" target="#b27">[28]</ref>. Figure <ref type="figure" target="#fig_6">3</ref> shows the counting of retinal microglia in each group per retinal section. Both the pretreatment with PBM and the PBM-saffron combined protocol can slightly mitigate the microglia activation. On the other hand, the LD + PBM treatment does not seem to influence microglia invasion. (Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control ns; PBM + LD vs. LD control p = 0.0405; LD + PBM vs. LD control ns; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD ns). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Microglia Activation: PBM Preconditioning of the Retina Mitigates Iba1 Positive Cells Invasion</head><p>Activated microglia cells play a dual role in the degenerated retina <ref type="bibr" target="#b30">[31]</ref>. As a result of high light exposure, there is an initial rapid inflammatory response, which tries to lead back to physiological homeostasis. However, if the toxic insult is chronic, activated microglia can overreact and contribute to the disruption of the retinal tissue. Figure <ref type="figure" target="#fig_6">3</ref> shows the distribution of labeled microglia in the retina strata of all experimental groups. In healthy conditions, quiescent microglia are restricted to the inner retina (GCL and INL). After LD, resident and non-resident cells are attracted to the outer retina by the neurodegenerative signals <ref type="bibr" target="#b27">[28]</ref>. Figure <ref type="figure" target="#fig_6">3</ref> shows the counting of retinal microglia in each group per retinal section. Both the pretreatment with PBM and the PBM-saffron combined protocol can slightly mitigate the microglia activation. On the other hand, the LD + PBM treatment does not seem to influence microglia invasion. (Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control ns; PBM + LD vs. LD control p = 0.0405; LD + PBM vs. LD control ns; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD ns). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>In this study, we aimed to identify a new neuroprotective strategy to treat light-induced retinal degeneration. In a previous study <ref type="bibr" target="#b22">[23]</ref>, we showed that a simultaneous application of saffron and PBM does not enhance their neuroprotective effect while, on the contrary, it seems that an adverse interaction occurs. PBM + LD and PBM + LD + saffron are effective in mitigating different consequences of the initial damage, confirming their intriguing properties in improving retina resiliency <ref type="bibr" target="#b31">[32]</ref>. In particular, PBM + LD significantly preserved the ONL morphology and reduced microglia invasion, while PBM + LD + saffron slowed down the neuroinflammation assessed by GFAP expression by Muller cells. This is in line with previously published data <ref type="bibr" target="#b7">[8]</ref>, which demonstrated that saffron treatment reduces gliosis processes better than PBM treatment alone. Specifically, we confirmed that PBM exposure in neurodegeneration requires to be finely administrated, probably more shortly <ref type="bibr" target="#b32">[33]</ref> in comparison with saffron, whose positive effect on Muller cells was also underlined in other glial-dependent retinal dystrophies, such as in Fischer rats <ref type="bibr" target="#b25">[26]</ref>. Furthermore, we confirmed that PBM treatment barely mitigates neurodegenerative processes if provided immediately after LD <ref type="bibr" target="#b32">[33]</ref>. However, compared to the single treatments with PBM (PBM + LD and LD + PBM), the combined conditioning of PBM + saffron does not provide an enhancement in neuroprotection. This treatment strategy confirms that saffron and PBM have an antagonistic effect, even when provided in a sequential manner. Molecular mechanisms involved in this interaction are still unknown. However, Corso et al. <ref type="bibr">[22]</ref> found that saffron treatment might reduce intracellular calcium through the inhibition of purinergic receptors <ref type="bibr" target="#b0">[1]</ref>. On the other hand, Golovynska at al. <ref type="bibr" target="#b33">[34]</ref> show that the exposition of near-infrared light might affect biological structure different from cytochrome c oxidase. In particular, they describe how PBM increases intracellular calcium via the activation of NMDA receptors <ref type="bibr" target="#b34">[35]</ref>. Therefore, treatments applied might compete in the intracellular calcium flux. Furthermore, PBM and saffron neuroprotection might be affected by the physio-pathological context, which requires a different balance among antioxidants, trophic factors, or anti-inflammatory molecules <ref type="bibr" target="#b25">[26]</ref>. Accordingly, a biphasic dose-response related to low-level light therapy was suggested <ref type="bibr" target="#b32">[33]</ref>. Specifically, an excess of PBM treatment might negate the beneficial effect of a lower dosage. As gene modulation of single treatments with saffron and PBM is partially matched <ref type="bibr" target="#b17">[18]</ref>, it would be possible that saffron in this specific protocol of treatment boosts the PBM neuroprotection over the threshold. As both neuroprotectants have a wide range of action, further </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>In this study, we aimed to identify a new neuroprotective strategy to treat lightinduced retinal degeneration. In a previous study <ref type="bibr" target="#b22">[23]</ref>, we showed that a simultaneous application of saffron and PBM does not enhance their neuroprotective effect while, on the contrary, it seems that an adverse interaction occurs. PBM + LD and PBM + LD + saffron are effective in mitigating different consequences of the initial damage, confirming their intriguing properties in improving retina resiliency <ref type="bibr" target="#b31">[32]</ref>. In particular, PBM + LD significantly preserved the ONL morphology and reduced microglia invasion, while PBM + LD + saffron slowed down the neuroinflammation assessed by GFAP expression by Muller cells. This is in line with previously published data <ref type="bibr" target="#b7">[8]</ref>, which demonstrated that saffron treatment reduces gliosis processes better than PBM treatment alone. Specifically, we confirmed that PBM exposure in neurodegeneration requires to be finely administrated, probably more shortly <ref type="bibr" target="#b32">[33]</ref> in comparison with saffron, whose positive effect on Muller cells was also underlined in other glial-dependent retinal dystrophies, such as in Fischer rats <ref type="bibr" target="#b25">[26]</ref>. Furthermore, we confirmed that PBM treatment barely mitigates neurodegenerative processes if provided immediately after LD <ref type="bibr" target="#b32">[33]</ref>. However, compared to the single treatments with PBM (PBM + LD and LD + PBM), the combined conditioning of PBM + saffron does not provide an enhancement in neuroprotection. This treatment strategy confirms that saffron and PBM have an antagonistic effect, even when provided in a sequential manner. Molecular mechanisms involved in this interaction are still unknown. However, Corso et al. <ref type="bibr">[22]</ref> found that saffron treatment might reduce intracellular calcium through the inhibition of purinergic receptors <ref type="bibr" target="#b0">[1]</ref>. On the other hand, Golovynska at al. <ref type="bibr" target="#b33">[34]</ref> show that the exposition of near-infrared light might affect biological structure different from cytochrome c oxidase. In particular, they describe how PBM increases intracellular calcium via the activation of NMDA receptors <ref type="bibr" target="#b34">[35]</ref>. Therefore, treatments applied might compete in the intracellular calcium flux. Furthermore, PBM and saffron neuroprotection might be affected by the physio-pathological context, which requires a different balance among antioxidants, trophic factors, or anti-inflammatory molecules <ref type="bibr" target="#b25">[26]</ref>. Accordingly, a biphasic dose-response related to low-level light therapy was suggested <ref type="bibr" target="#b32">[33]</ref>. Specifically, an excess of PBM treatment might negate the beneficial effect of a lower dosage. As gene modulation of single treatments with saffron and PBM is partially matched <ref type="bibr" target="#b17">[18]</ref>, it would be possible that saffron in this specific protocol of treatment boosts the PBM neuroprotection over the threshold. As both neuroprotectants have a wide range of action, further investigations are required to identify other key pathways modulated by both treatments and to refine an efficient combination protocol. Informed Consent Statement: Not applicable.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Saffron and photobiomodulation effect on the ONL retinal thickness. (A) Representative pictures of nuclei-stained layers (DAPI) of the superior retina. Red lines on the pictures indicate the ONL thickness. (B) The graph shows the mean ONL thickness along the retina, from the superior to the inferior side, following the axes through the optic nerve (o.n.). The light-induced thinning mostly involves the superior retina, whose area is identified as the "hot-spot". (C,D) Histograms describe the ratio of the ONL thickness to retinal thickness in the superior and inferior central retina, respectively. All applied treatments tend to preserve retinal thickness in less damaged areas, neighboring the hot-spot, such as the inferior central retina (5 fields from the o.n.) (D). However, the PBM + LD treatment has a statistical significance for the neuroprotective effect in the inferior central retina and superior retina (C). Statistical tests: Kruskal-Wallis followed by Dunn's test. Superior retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0311; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD p &gt; 0.05. Inferior central retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0058; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001; n = 5. Significance indicator: *** p &lt; 0.001; ** p &lt; 0.01; * p &lt; 0.05.</figDesc><graphic coords="4,-17.27,88.56,630.78,354.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>describes the GFAP expression in the retinal sections of each experimental group. Labeled branches of Muller cells in all treated retinae are in summary shorter than the LD control group. (Histogram in Figure2. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control p = 0.0348; PBM + LD vs. LD control p &gt; 0.05; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.01; PBM + LD + affron vs. PBM + LD p &gt; 0.05).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Saffron and photobiomodulation effect on the ONL retinal thickness. (A) Representative pictures of nuclei-stained layers (DAPI) of the superior retina. Red lines on the pictures indicate the ONL thickness. (B) The graph shows the mean ONL thickness along the retina, from the superior to the inferior side, following the axes through the optic nerve (o.n.). The light-induced thinning mostly involves the superior retina, whose area is identified as the "hot-spot". (C,D) Histograms describe the ratio of the ONL thickness to retinal thickness in the superior and inferior central retina, respectively. All applied treatments tend to preserve retinal thickness in less damaged areas, neighboring the hot-spot, such as the inferior central retina (5 fields from the o.n.) (D). However, the PBM + LD treatment has a statistical significance for the neuroprotective effect in the inferior central retina and superior retina (C). Statistical tests: Kruskal-Wallis followed by Dunn's test. Superior retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0311; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD p &gt; 0.05. Inferior central retina: PBM + LD + saffron vs. LD control p &gt; 0.05; PBM + LD vs. LD control p = 0.0058; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.001; n = 5. Significance indicator: *** p &lt; 0.001; ** p &lt; 0.01; * p &lt; 0.05.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>describes the GFAP expression in the retinal sections of each experimental group. Labeled branches of Muller cells in all treated retinae are in summary shorter than the LD control group. (Histogram in Figure2. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control p = 0.0348; PBM + LD vs. LD control p &gt; 0.05; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.01; PBM + LD + affron vs. PBM + LD p &gt; 0.05).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Impact of the treatments on gliosis. Representative pictures of the retinae sections immuno-labeled for GFAP. The relative histogram to the right shows a significant reduction in GFAP expression in all treatments. In particular, the labeling of the Muller cells' branches appears less extended across the retina. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control p = 0.0348; PBM + LD vs. LD control p &gt; 0.05; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.01; PBM + LD + saffron vs. PBM + LD p &gt; 0.05; n = 5. Significance indicator: ** p &lt; 0.01; * p &lt; 0.05.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Impact of the treatments on gliosis. Representative pictures of the retinae sections immuno-labeled for GFAP. The relative histogram to the right shows a significant reduction in GFAP expression in all treatments. In particular, the labeling of the Muller cells' branches appears less extended across the retina. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control p = 0.0348; PBM + LD vs. LD control p &gt; 0.05; LD + PBM vs. LD control p &gt; 0.05; healthy control vs. LD control p &lt; 0.01; PBM + LD + saffron vs. PBM + LD p &gt; 0.05; n = 5. Significance indicator: ** p &lt; 0.01; * p &lt; 0.05.</figDesc><graphic coords="5,1.85,22.37,585.37,329.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Effect of saffron and photobiomodulation on microglial activation in the retina. (A) Representative pictures of transversal sections of the superior retinae immuno-labeled to Iba1. Dashed lines underline borders among the retinal layers. (B) Counts of microglial cells of the entire retinal section in each experimental group. The number of Iba1-positive cells is significantly lower compared to the LD group in all treatment protocols, except for the LD + PBM group. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control ns; PBM + LD vs. LD control p = 0.0405; LD + PBM vs. LD control ns; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD ns; n = 5. Significance indicator: *** p &lt; 0.001; * p &lt; 0.05.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Effect of saffron and photobiomodulation on microglial activation in the retina. (A) Representative pictures of transversal sections of the superior retinae immuno-labeled to Iba1. Dashed lines underline borders among the retinal layers. (B) Counts of microglial cells of the entire retinal section in each experimental group. The number of Iba1-positive cells is significantly lower compared to the LD group in all treatment protocols, except for the LD + PBM group. Statistical tests: Kruskal-Wallis followed by Dunn's test. PBM + LD + saffron vs. LD control ns; PBM + LD vs. LD control p = 0.0405; LD + PBM vs. LD control ns; healthy control vs. LD control p &lt; 0.001; PBM + LD + saffron vs. PBM + LD ns; n = 5. Significance indicator: *** p &lt; 0.001; * p &lt; 0.05.</figDesc><graphic coords="6,2.23,28.88,597.00,335.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Funding:</head><figDesc>The work presented in this article was partly funded by Hortus Novus srl and BIO-AURUM srl.Institutional Review Board Statement:The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ministry of Health (authorization number 83/96-A of 29 November1996).</figDesc></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments:</head><p>We wish to thank <rs type="person">Maria Maggi</rs> (HN s.r.l.) from the <rs type="institution">Lab of Analytical Chemistry, University of L'Aquila</rs>, for performing the chemical analysis of saffron "Repron"; <rs type="person">Fabiana Di Marco</rs> from <rs type="funder">Centro De Biología Molecular Severo Ochoa</rs> for supporting, <rs type="person">Harriet Oxford</rs> from <rs type="affiliation">The University of Manchester</rs> for English proofreading, and <rs type="person">Silvia Bisti</rs> from the <rs type="funder">Center for Synaptic Neuroscience and Technology, Istituto Italiano di Tecnologia (IIT)</rs>, for mentoring and funding acquisition.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Availability Statement:</head><p>The experimental data that support the figures within this paper and other findings of this study are hosted at the University of l'Aquila, Department of Biotechnological and Applied Clinical Sciences and can be accessed by contacting the corresponding author. A patent "Compositions based on saffron for the prevention and/or treatment of degenerative eye disorders" covering the topic of this manuscript has been filed on 20 March 2015 (W02015/145316) and is owned by Hortus Novus srl. Silvia Bisti, Rita Maccarone and Maria Maggi are the inventors of the patent.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest:</head><p>The grant providers (Hortus Novus srl) had no role in the study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Age-related macular degeneration: A two-level model hypothesis</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Rozing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Durhuus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Nielsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Subhi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Kirkwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Westendorp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Sørensen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.preteyeres.2019.100825</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Prog. Retin. Eye Res</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<date type="published" when="2020">2020. 100825</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Enhancing the efficacy of AREDS antioxidants in light-induced retinal degeneration</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Markey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Rapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Darrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ziesel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Organisciak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Vis</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: The Age-Related Eye Disease Study 2 (AREDS2) randomized clinical trial</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">Y</forename><surname>Chew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Clemons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Sangiovanni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Danis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">L</forename><surname>Ferris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Elman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Antoszyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ruby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Orth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bressler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA J. Am. Med. Assoc</title>
+		<imprint>
+			<biblScope unit="volume">309</biblScope>
+			<biblScope unit="page" from="2005" to="2015" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Recent developments in age-related macular degeneration: A review</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Al-Zamil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Yassin</surname></persName>
+		</author>
+		<idno type="DOI">10.2147/CIA.S143508</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Interv. Aging</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1313" to="1330" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Treatment with 670 nm Light Up Regulates Cytochrome C Oxidase Expression and Reduces Inflammation in an Age-Related Macular Degeneration Model</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Begum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Powner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hudson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hogg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Jeffery</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0057828</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Low-level laser therapy improves vision in patients with age-related macular degeneration</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Ivandic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ivandic</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/pho.2007.2132</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Photomed. Laser Surg</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="241" to="245" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Photobiomodulation protects the retina from light-induced photoreceptor degeneration</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Albarracin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Eells</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Valter</surname></persName>
+		</author>
+		<idno type="DOI">10.1167/iovs.10-6664</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Investig. Opthalmology Vis. Sci</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="3582" to="3592" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The time course of action of two neuroprotectants, dietary saffron and photobiomodulation, assessed in the rat retina</title>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Romeo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nandasena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Purushothuman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Adams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Stone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neurodegener. Dis</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="208" to="220" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Photobiomodulation reduces drusen volume and improves visual acuity and contrast sensitivity in dry age-related macular degeneration</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Merry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Munk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Dotson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Devenyi</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/aos.13354</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Ophthalmol</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="270" to="e277" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Near infrared (NIR) light therapy of eye diseases: A review</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xiao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Hua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-T</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhong</surname></persName>
+		</author>
+		<idno type="DOI">10.7150/ijms.52980</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Med Sci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="109" to="119" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<monogr>
+		<title level="m" type="main">Saffron Shifts the Degenerative and Inflammatory Phenotype in Photoreceptor Degeneration</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Maggi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Di Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<editor>Sarwat, M., Sumaiya, S.</editor>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Elsevier</publisher>
+			<biblScope unit="page" from="163" to="176" />
+			<pubPlace>Amsterdam; The Netherlands</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A longitudinal follow-up study of saffron supplementation in early age-related macular degeneration: Sustained benefits to central retinal function</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marangoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Minnella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Savastano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Valentini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ambrosio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Capoluongo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Maccarone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2012/429124</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Evid. Based Complement. Altern. Med</title>
+		<imprint>
+			<date type="published" when="2012">2012, 2012, 429124</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Influence of saffron supplementation on retinal flicker sensitivity in early age-related macular degeneration</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Minnella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Savastano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Capoluongo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fadda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Balestrazzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Maccarone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<idno type="DOI">10.1167/iovs.09-4995</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Investig. Opthalmology Vis. Sci</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="6118" to="6124" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Functional effect of Saffron supplementation and risk genotypes in early age-related macular degeneration: A preliminary report</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marangoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ambrosio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Minnella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Savastano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Maccarone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fadda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mello</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1479-5876-11-228</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">228</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Saffron therapy for the treatment of mild/moderate age-related macular degeneration: A randomised clinical trial</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Broadhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Grigg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mccluskey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Schlub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Chang</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00417-018-4163-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Graefe&apos;s Arch. Clin. Exp. Ophthalmol</title>
+		<imprint>
+			<biblScope unit="volume">257</biblScope>
+			<biblScope unit="page" from="31" to="40" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Antioxidant Saffron and Central Retinal Function in ABCA4-Related Stargardt Macular Dystrophy</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fadda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Martelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marangoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Magli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Minnella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bertelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu11102461</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<date type="published" when="2019">2019. 2461</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Kyrou, I. Saffron (Crocus sativus L.) in Ocular Diseases: A Narrative Review of the Existing Evidence from Clinical Studies</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Heitmar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Brown</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu11030649</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">649</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Gene and noncoding RNA regulation underlying photoreceptor protection: Microarray study of dietary antioxidant saffron and photobiomodulation in rat retina</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Natoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Valter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Eells</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Vis</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="1801" to="1822" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Widespread brain transcriptome alterations underlie the neuroprotective actions of dietary saffron</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">V</forename><surname>Skladnev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ganeshan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Burton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mitrofanis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Johnstone</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/jnc.13857</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">139</biblScope>
+			<biblScope unit="page" from="858" to="871" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Saffron: A Multitask Neuroprotective Agent for Retinal Degenerative Diseases</title>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Carnicelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Franceschini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Di Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Piccardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Falsini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename></persName>
+		</author>
+		<idno type="DOI">10.3390/antiox8070224</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Antioxidants</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">224</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Modulation of Type-1 and Type-2 Cannabinoid Receptors by Saffron in a Rat Model of Retinal Neurodegeneration</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Maccarone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rapino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zerti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Di Tommaso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Battista</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maccarrone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="page">166827</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Saffron reduces ATP-induced retinal cytotoxicity by targeting P2X7 receptors</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Corso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cavallero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baroni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Garbati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Prestipino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nobile</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Picco</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11302-015-9490-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Purinergic Signal</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="161" to="174" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Marco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Di Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Romeo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Colecchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Fiorani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Spana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Stone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0100389</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Combining Neuroprotectants in a Model of Retinal Degeneration: No Additive Benefit</title>
+		<imprint>
+			<date type="published" when="2014">2014. 100389</date>
+			<biblScope unit="volume">9</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">670-nm light treatment reduces complement propagation following retinal degeneration</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rutar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Natoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Albarracin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Valter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Provis</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1742-2094-9-257</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neuroinflammation</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Toxicology effects of saffron and its constituents: A review</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Bostan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mehri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hosseinzadeh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Iran. J. Basic Med. Sci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="110" to="121" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Retinal Neurodegeneration: Correlation between Nutraceutical Treatment and Animal Model</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Piano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Di Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Corsi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Piragine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gargini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Marco</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/nu13030770</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nutrients</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A Parametric Study of Retinal Light Damage in Albino and Pigmented Rats</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Rapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Williams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Effects of Constant Light on Visual Processes</title>
+		<meeting><address><addrLine>Berlin/Heidelberg, Germany</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="1980">1980</date>
+			<biblScope unit="page" from="135" to="159" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Brief exposure to damaging light causes focal recruitment of macrophages, and long-term destabilization of photoreceptors in the albino rat retina</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rutar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Provis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Valter</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/02713681003682925</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Eye Res</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="631" to="643" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The Timecourses of Functional, Morphological, and Molecular Changes Triggered by Light Exposure in Sprague-Dawley Rat Retinas</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Riccitelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Di Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Marco</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/cells10061561</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cells</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<date type="published" when="1561">2021. 1561</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Müller cell expression of glial fibrillary acidic protein after genetic and experimental photoreceptor degeneration in the rat retina</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Eisenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Bunt-Milam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">V</forename><surname>Sarthy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Investig. Ophthalmol. Vis. Sci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1321" to="1328" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rashid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Akhtar-Schaefer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Langmann</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fimmu.2019.01975</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Microglia in Retinal Degeneration. Front. Immunol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<date type="published" when="1975">2019. 1975</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Acquired Resilience: An Evolved System of Tissue Protection in Mammals</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mitrofanis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Johnstone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Falsini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Adam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bravo-Nuevo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>George-Weinstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Eells</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1559325818803428</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Dose Response</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<date type="published" when="2018">2018. 1559325818803428</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">670nm light treatment following retinal injury modulates Müller cell gliosis: Evidence from in vivo and in vitro stress models</title>
+		<author>
+			<persName><forename type="first">Y.-Z</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fernando</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Natoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Madigan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Valter</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.exer.2018.01.011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Eye Res</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Navigated Retina Laser Therapy as a Novel Method for Laser Retinopexy of Retinal Tears</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gologorsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Rosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Giovinazzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Landa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.3928/23258160-20181101-19</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ophthalmic Surg. Lasers Imaging Retin</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="206" to="e209" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Red and nearinfrared light induces intracellular Ca2+ flux via the activation of glutamate N-methyl-D-aspartate receptors</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Golovynska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Golovynskyi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">V</forename><surname>Stepanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">V</forename><surname>Garmanchuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Stepanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Qu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">Y</forename><surname>Ohulchanskyy</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jcp.28257</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">234</biblScope>
+			<biblScope unit="page" from="15989" to="16002" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

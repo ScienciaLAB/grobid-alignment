@@ -1,0 +1,1538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Structural basis for biomolecular recognition in overlapping binding sites in a diiron enzyme system</title>
+				<funder>
+					<orgName type="full">Use of the Life Science Collaborative Access Team</orgName>
+					<orgName type="abbreviated">CAT</orgName>
+				</funder>
+				<funder ref="#_Nmn3mRs">
+					<orgName type="full">US Department of Energy, Office of Science</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">College of Agricultural and Life Sciences, Department of Biochemistry</orgName>
+				</funder>
+				<funder ref="#_j9pt2gT">
+					<orgName type="full">National Science Foundation</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Graduate School of the University of Wisconsin</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2014-09-24">24 Sep 2014</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Justin</forename><forename type="middle">F</forename><surname>Acheson</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Biochemistry Addition</orgName>
+								<orgName type="institution">University of Wisconsin</orgName>
+								<address>
+									<addrLine>433 Babcock Drive</addrLine>
+									<postCode>53706</postCode>
+									<settlement>Madison</settlement>
+									<region>Wisconsin</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lucas</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Biochemistry Addition</orgName>
+								<orgName type="institution">University of Wisconsin</orgName>
+								<address>
+									<addrLine>433 Babcock Drive</addrLine>
+									<postCode>53706</postCode>
+									<settlement>Madison</settlement>
+									<region>Wisconsin</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nathaniel</forename><forename type="middle">L</forename><surname>Elsen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Biochemistry Addition</orgName>
+								<orgName type="institution">University of Wisconsin</orgName>
+								<address>
+									<addrLine>433 Babcock Drive</addrLine>
+									<postCode>53706</postCode>
+									<settlement>Madison</settlement>
+									<region>Wisconsin</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Brian</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+							<email>bgfox@biochem.wisc.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Biochemistry Addition</orgName>
+								<orgName type="institution">University of Wisconsin</orgName>
+								<address>
+									<addrLine>433 Babcock Drive</addrLine>
+									<postCode>53706</postCode>
+									<settlement>Madison</settlement>
+									<region>Wisconsin</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Structural basis for biomolecular recognition in overlapping binding sites in a diiron enzyme system</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Nature Communications</title>
+						<title level="j" type="abbrev">Nat Commun</title>
+						<idno type="eISSN">2041-1723</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<biblScope unit="volume">5</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<date type="published" when="2014-09-24">24 Sep 2014</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">B7093B0039CEF0730FB283DA2B051650</idno>
+					<idno type="DOI">10.1038/ncomms6009</idno>
+					<note type="submission">Received 25 Apr 2014 | Accepted 18 Aug 2014 |</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Productive biomolecular recognition requires exquisite control of affinity and specificity. Accordingly, nature has devised many strategies to achieve proper binding interactions. Bacterial multicomponent monooxygenases provide a fascinating example, where a diiron hydroxylase must reversibly interact with both ferredoxin and catalytic effector in order to achieve electron transfer and O 2 activation during catalysis. Because these two accessory proteins have distinct structures, and because the hydroxylase-effector complex covers the entire surface closest to the hydroxylase diiron centre, how ferredoxin binds to the hydroxylase has been unclear. Here we present high-resolution structures of toluene 4-monooxygenase hydroxylase complexed with its electron transfer ferredoxin and compare them with the hydroxylase-effector structure. These structures reveal that ferredoxin or effector protein binding produce different arrangements of conserved residues and customized interfaces on the hydroxylase in order to achieve different aspects of catalysis.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>P</head><p>rotein-protein interactions are involved in nearly all parts of life from reproduction to central metabolism to function of the global carbon cycle. The molecular contacts made in binary pairs of proteins have been elucidated and many examples are known <ref type="bibr" target="#b0">1</ref> . However, considerably less is known about how multiple proteins can use overlapping binding surfaces <ref type="bibr" target="#b1">2</ref> . Diiron enzymes <ref type="bibr" target="#b2">3</ref> provide an example where multiple protein interactions are needed to achieve catalysis. These versatile complexes are involved in many critical biological processes including hydroxylation <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> of the potent greenhouse gas methane <ref type="bibr" target="#b5">6</ref> , aromatic compounds derived from lignin <ref type="bibr" target="#b6">7</ref> and pollutants <ref type="bibr" target="#b7">8</ref> and antibiotic precursors <ref type="bibr" target="#b8">9</ref> , desaturation of fatty acids <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> and synthesis of deoxyribonucleotides <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13</ref> .</p><p>Among the many different diiron enzyme complexes, the bacterial multicomponent monooxygenases (BMMs) have a unique requirement for both effector and redox proteins, as their absence hampers or eliminates catalysis <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b13">14</ref> . Effector protein binding is associated with changing the redox potentials <ref type="bibr" target="#b14">15</ref> and spectroscopic signals from the mixed-valence and integer-spin states <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref> of the diiron centre, improving the coupling between electron transfer and hydroxylation <ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b21">22</ref> , influencing the timing of the O 2 activation steps of the catalytic cycle <ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref> , and altering the regio-specificity of hydroxylation <ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b26">27</ref> . Toluene 4-monoxygenase (T4MO) is a member of these enzymes, and high-resolution structures of the hydroxylase T4moH (PDB: 3DHG), effectorhydroxylase T4moHD (PDB: 3DHH) and T4moHD-product (PDB: 3Q14) complexes are available <ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref> . These structures reveal conformational changes driven by T4moD binding occur along the substrate access channel, within the active site, and at the diiron centre <ref type="bibr" target="#b27">28</ref> .</p><p>In the BMMs, electrons are typically provided by an flavin adenine dinucleotide-and [2Fe-2S]-containing NAD(P)H reductase <ref type="bibr" target="#b31">32</ref> , although direct reduction of a diiron enzyme by NADH has also been observed <ref type="bibr" target="#b32">33</ref> . In some BMMs, an additional electron transfer ferredoxin is needed to reduce the diiron centre <ref type="bibr" target="#b31">32</ref> . For example, in the T4MO complex, T4moC (12 kDa) <ref type="bibr" target="#b33">34</ref> is a Riesketype ferredoxin that forms a specific complex with T4moH <ref type="bibr" target="#b34">35</ref> . However, structures of T4moHD show that effector protein binding covers all T4moH surface residues within B20 Å of the buried diiron centre in a tightly matched protein-protein interface. Therefore, how T4moH forms an effective complex with T4moC, a protein with a different structural topology than T4moD, has not yet been clarified.</p><p>In this communication, we report X-ray crystal structures of the T4MO ferredoxin-hydroxylase electron-transfer complex (T4moHC) and compare them to the effector-hydroxylase O 2activation complex. The T4moHC structures reveal that a combination of proximal shape complementarity, unique positioning of conserved residues and hydrogen bonds connecting the [2Fe-2S] and diiron centres, and rearrangement of a surface loop from T4moH B30 Å away from the redox centres give rise to a high-specificity electron transfer complex. In contrast, the T4moHD complex uses a larger surface area and specific steric contacts to collapse the substrate access channel and place both diiron ligands and active water molecules into a unique configuration presumably poised for O 2 activation. In combination, these structures provide unique new insight into the ability of protein-protein interactions to optimize configurations of conserved residues and overlapping binding interfaces to achieve different aspects of catalysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Structure determination.</head><p>To gain insight into the protein interface used for electron transfer, we determined the structure of the hydroxylase-ferredoxin complex (T4moHC). Data collection and refinement statistics for two structures are presented in Table <ref type="table" target="#tab_0">1</ref> (4P1C, P2 1 2 1 2 1 space group, 2.4 Å; 4P1B, P3 2 21, 2.05 Å). In both diffraction data sets, the asymmetric unit contains the biological dimer, with the TmoA, TmoB, TmoE and TmoC polypeptides (ABEC protomer) arranged into an (ABEC) 2 structure. All polypeptide chains, diiron centres and [2Fe-2S] centres have full occupancy. The two structures have minor differences in resolution, variant of T4moC used and whether acetate was present in the crystallization buffer. Further details of the structure determination can be found in Methods.</p><p>Differences between 4P1C and 4P1B. T4moC used to obtain the lower resolution 4P1C structure (P2 1 2 1 2 1 space group, 2.4 Å resolution) contains three mutations and acetate was not present in the crystallization buffers. The combination of Cys84Ala and Cys85Ala previously yielded a 1.4 Å structure of T4moC <ref type="bibr" target="#b35">36</ref> ; the third mutation, Cys7Ser, was created as part of this work to remove the remaining surface cysteine in order to eliminate possibilities for intermolecular disulfide bond formation. 4P1C contains no mutations in the biologically relevant HC interface. In the 4P1C active site, a polyethylene glycol (PEG) molecule has been modelled as a weakly coordinating m-alkoxo ligand extending from the diiron centre into the substrate-binding cavity. Similar partially complete electron density assigned to exogenous ligands has been observed in other diiron hydroxylase structures <ref type="bibr" target="#b36">37</ref> .</p><p>T4moC used to obtain the higher resolution 4P1B structure (P3 2 21, 2.05 Å resolution) contained an additional Glu16Cys mutation to potentially allow covalent crosslinking to mutated variants of T4moH, however, crystals were obtained without the use of chemical cross-linkers. This mutation resulted in a loss of a hydrogen bond between T4moC and TmoE, however, the position of binding of T4moC was nearly indistinguishable to that of 4P1C. In the 4P1B complex, acetate was included in the crystallization solutions, and yielded an acetate bound to the diiron centre as is often seen in other diiron enzymes and BMMs <ref type="bibr" target="#b37">38</ref> . Root mean squared deviation (RMSD) comparisons of subunits in the two T4moHC structures are shown in Supplementary Table <ref type="table" target="#tab_0">1</ref>.</p><p>Binding interface. T4moC binds in the canyon formed at the dimer interface of T4moH, making extensive contacts with TmoA (Fig. <ref type="figure" target="#fig_0">1a</ref> and Supplementary Fig. <ref type="figure" target="#fig_0">1a</ref>). Furthermore, T4moC bridges to TmoE of the opposite protomer of T4moH to recognize the quaternary structure of the hydroxylase. The T4moHC complex utilizes a smaller protein-protein interface with an area of B1150 Å 2 and the interface is dominated by electrostatic interactions (Fig. <ref type="figure" target="#fig_1">2a</ref> and Supplementary Fig. <ref type="figure" target="#fig_0">1a</ref>). There are 23 residues from TmoA within 5 Å of T4moC; 12 are also within 15 Å of the diiron centre of TmoA. Six deeply recessed residues, including diiron centre ligand Glu231, are uniquely involved in the T4moHC complex. Consequently, the T4moHC interface includes all TmoA residues that provide closest approach from the surface to the diiron centre.</p><p>For comparison, the T4moHD interface (B2,200 Å 2 ) is B2 Â larger than the T4moHC interface (Fig. <ref type="figure" target="#fig_1">2b</ref>). In T4moHD, 53 residues from TmoA are within 5 Å of T4moD, including both polar and non-polar residues (Fig. <ref type="figure" target="#fig_1">2b</ref> and Supplementary Fig. <ref type="figure" target="#fig_0">1b</ref>). Seventeen of these residues are also found in the T4moHC interface; however, a water-filled cavity overlays the six most deeply recessed residues from TmoA in the T4moHD complex.</p><p>Inhibition by T4moD. T4moD activates toluene hydroxylation at low concentrations and inhibits at high concentrations <ref type="bibr" target="#b21">22</ref> . Kinetic studies show that T4moD acts as a competitive inhibitor of T4moC by increasing the apparent K M (B3 mM increased to 16 mM) while yielding the same k cat (B3 s À 1 per T4moH) at saturating T4moC (Supplementary Table <ref type="table">2</ref> and Supplementary Fig. <ref type="figure" target="#fig_1">2a</ref>). The K I for T4moD was also increased from 45±7 to 240 ± 50 mM when [T4moC] was increased from 12 to 42 mM (Supplementary Table <ref type="table">2</ref> and Supplementary Fig. <ref type="figure" target="#fig_1">2b</ref>). These steady-state kinetic behaviours are consistent with the overlap in binding sites established by the structures of T4moHC and T4moHD (Fig. <ref type="figure" target="#fig_0">1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Substrate channels.</head><p>As first shown in toluene/o-xylene monooxygenase <ref type="bibr" target="#b38">39</ref> , T4moH has a hydrophobic tunnel with a forked entrance that allows access to the active site <ref type="bibr" target="#b27">28</ref> . T4moC binding leaves this tunnel open (Fig. <ref type="figure" target="#fig_1">2c</ref>) and in a nearly identical configuration to T4moH. With the tunnel open, substrates may enter and product may leave through the forked position controlled by residues L208 and D211 (Fig. <ref type="figure" target="#fig_1">2c</ref>). T4moD binding shifts helix E (Fig. <ref type="figure" target="#fig_1">2d</ref>), which moves these gating residues and collapses the active site access at the fork position.</p><p>Distal contribution to T4moC binding. The T4moHC structure revealed that T4moC bridges between (ABE) protomers in T4moH. Loop residues 10-21 (RTWSHLAEMRKK) from the opposite TmoE make electrostatic contacts with T4moC and also form a hydrophobic loop surrounding T4moC Trp13 (Fig. <ref type="figure">3a</ref>). Thus, molecular recognition of the ferredoxin is enhanced through interaction with the hydroxylase over 30 Å distal from the primary interface. The TmoE loop residues adopt different configurations in both the uncomplexed T4moH and the T4moHD complex structures (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>). In the T4moH crystals (PBD 3DHG), the loop makes several contacts with an adjacent dimer in the crystal lattice. In solution, however, the TmoE loop would be solvent exposed and likely disordered or able to sample multiple conformations <ref type="bibr" target="#b39">40</ref> . When T4moD binds (PDB 3DHH), this loop adopts a third conformation as a result of minor binding interactions with the effector (Fig. <ref type="figure">3a</ref> and Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>). Electron transfer. The distance between redox partners is an important factor in efficient electron transfer. In the T4moHC complex, the distance between the [2Fe-2S] cofactor and diiron centre is B12 Å (Fig. <ref type="figure">3b</ref> and Supplementary Fig. <ref type="figure">5</ref>), a typical distance compared with other biological electron transfer complexes <ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b41">42</ref> . HARLEM predicts a shortest gap 3.4 Å electron transfer (Fig. <ref type="figure">3b</ref>) between His67 of T4moC and Glu231 of TmoA, which are ligands to the [2Fe-2S] and diiron centres, respectively <ref type="bibr" target="#b42">43</ref> . A hydrogen-bonding network, which is generated in the protein interface, connects residues His67 of T4moC to Gln228 of TmoA and then to Fe2 ligand Glu231.</p><p>Outer sphere active site residues. A triad of non-ligand TmoA residues, Thr201, Asn202 and Gln228, are important in catalysis <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b43">44</ref> . The involvement of these residues in positioning active site water is consistent for both T4moHC and T4moHD (Fig. <ref type="figure">3b</ref>,<ref type="figure">c</ref>), but with several differences revealed by the structures. Relative to their positions in T4moHD (Fig. <ref type="figure">3c</ref>), Thr201 is shifted by B2 Å inside the T4moHC active site (Fig. <ref type="figure">3b</ref>), whereas Asn202 and Gln228 are displaced by B3 Å and B2 Å, respectively, in order to accommodate His67 of T4moC, a ligand to the [2Fe-2S] cofactor. Along with the carbonyl oxygen of Fe2 ligand Glu197, this triad holds HOH506 B4 Å from Fe2 (Fig. <ref type="figure">3b</ref>). Importantly, Glu231 in T4moHC has bidentate coordination to Fe2, thus cannot provide hydrogen bonds to either Thr201 or an active site water molecule, which are both observed in the T4moHD complex.</p><p>No waters are present in T4moHC at a position comparable to where HOH519 and HOH507 are found in the T4moHD and reduced T4moHD complexes, respectively (Figs 3b,c and 4) <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b28">29</ref> . We have hypothesized that the uniquely positioned water in T4moHD is a potential candidate for proton donation during catalysis, perhaps to facilitate cleavage of the O-O bond in a peroxo-diferric complex <ref type="bibr" target="#b29">30</ref> , or to maintain charge balance as the pK a of metal-bound water/hydroxide responds to changes in redox state of the diiron centre.</p><p>Active site coordination. The T4moHC complex has a unique active site geometry compared with other T4moH structures (Fig. <ref type="figure" target="#fig_3">4</ref> and Supplementary Fig. <ref type="figure">6</ref>). With the exceptions of Glu104 and Glu231, other diiron centre ligands have nearly identical geometries to those observed previously. In the higher-resolution 4P1B structure, Glu104 is present in two equal-occupancy configurations with the carboxyl groups rotated B90°relative to each other. Acetate is also observed as a bridging ligand to the diiron centre. Glu231 was modelled in a single, bidentate configuration that is similar to the geometry of the homologous Glu243 observed in crystals of mixed valence methane monooxygenase <ref type="bibr" target="#b44">45</ref> . This configuration is distinct from the monodentate geometry observed in resting T4moH (PDB 3DHG, Fig. <ref type="figure" target="#fig_3">4a</ref>) other diferric BMMs <ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b45">46</ref> and the bidentate carboxylate-bridging geometry in reduced T4moHD (PDB 3DHI, Fig. <ref type="figure" target="#fig_3">4d</ref>) and other BMMs <ref type="bibr" target="#b44">45</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The T4moHC complex reveals, to the best of our knowledge, the first structural account of how overlapped binding sites can be shared in a multicomponent enzyme. The combination of shape complementarity, unique configurations of three conserved residues and their hydrogen bonds in the interfaces used for either electron transfer or O 2 activation, and a distal, bindinginduced rearrangement are used to achieve both high specificity and efficiency of the enzyme reaction with toluene. Shape complementarity in the deepest portion of the binding interface allows the ferredoxin [2Fe-2S] centre to achieve the closest possible through-space approach to the hydroxylase diiron active site, whereas the unique 4-,5-coordinate geometry produced by T4moC binding (Fig. <ref type="figure" target="#fig_3">4c</ref>) likely represents a new diiron centre configuration involved in electron transfer. In the outer portion of the overlapping binding surface, rearrangements of alpha helices on the hydroxylase place a triad of conserved hydroxylase residues (Thr201, Asn202, Gln228) into a hydrogenbonded electron transfer interface that connects the [2Fe-2S] and diiron centres and entrains a water molecule that may help to maintain charge balance during electron transfer. This triad has a different arrangement in the hydroxylase-effector complex <ref type="bibr" target="#b27">28</ref> , which plausibly serves to position diiron ligand Glu231 and active site water for O 2 activation, proton transfer and substrate hydroxylation steps of the catalytic cycle <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b25">26</ref> .</p><p>Figure <ref type="figure" target="#fig_3">4</ref> shows that Glu231 has a different coordination geometry in T4moH (Fig. <ref type="figure" target="#fig_3">4a</ref>, resting diferric state), T4moHD (Fig. <ref type="figure" target="#fig_3">4c</ref>, diferric state) and reduced T4moHD (Fig. <ref type="figure" target="#fig_3">4d</ref>, diferrous state produced in the presence of excess sodium dithionite). Thus, changes in T4moH coordination are produced both by protein binding and by changes in redox state of the diiron centre. The bidentate geometry of Glu231 in T4moHC is most similar to the coordination observed for homologous Glu243 in methane monooxygenase crystals treated with redox mediators so as to stabilize a 1e -reduced, mixed valence state <ref type="bibr" target="#b44">45</ref> . In the absence of spectroscopic evidence obtained on T4moHC crystals, assignment of the redox state of a diiron centre in a crystal is an inferential process. Because ferredoxins are known to be reduced by synchrotron radiation <ref type="bibr" target="#b46">47</ref> , it is possible that T4moHC contains either a diferric or a mixed valence diiron centre, but less likely a diferrous centre because the bidentate carboxylatebridging geometry is not present.</p><p>Acetate has been frequently used as an additive in the crystallization of diiron enzymes <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b37">38</ref> . In 4P1B, acetate formed a bridge between Fe1 and Fe2, with the methyl group uniquely pointing towards TmoA Gln228 (Fig. <ref type="figure" target="#fig_3">4c</ref>). In other diiron enzyme structures, Fe-bound acetate projects away from the diiron centre into the substrate binding cavity, a B90°reorientation relative to that observed in 4P1B. Also in 4P1B, Glu104 showed two conformations with occupancies of 61/39 in chain A and 53/47 in chain D. The majority conformation was hydrogen bonded to the bound acetate, whereas the other conformation had the carboxylate rotated 90°towards the substrate-binding cavity with respect to previous structures. In the rotated conformation, the carboxylate group was hydrogen bonded to HOH966 that also weakly interacted with Fe1 (2.7 Å) and Fe2 (3.3 Å). These new configurations further demonstrate the influence of ferredoxin binding on the properties of the diiron centre.</p><p>Control of substrate access is presumed necessary to promote coupling of diiron centre reduction with substrate hydroxylation <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b38">39</ref> . Binding of T4moD shifts helix E (Fig. <ref type="figure" target="#fig_1">2d</ref>), effectively trapping substrate in the active site and deterring uncoupled electron consumption. Release of product from the diferric centre may be facilitated by reduction and the open egress in T4moHC <ref type="bibr" target="#b30">31</ref> . Consequently, the T4moHC complex enables both access and egress to the active site and also electron transfer, whereas the T4moHD complex restricts access to the active site but poises the complex for catalysis by repositioning the diiron centre ligands and active site waters <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b30">31</ref> . The requirement for separate effector and redox partners to control active site access, provide electron transfer and rearrange the position of conserved active residues for catalysis distinguishes the BMMs from P450s, which use only a ferredoxin to achieve both effector and redox functions without major conformational changes <ref type="bibr" target="#b47">48</ref> .</p><p>Previous studies with other Rieske-type ferredoxins showed that TbuB, the Rieske-type ferredoxin from Ralstonia pickettii toluene monooxygenase (46% sequence identity, Swissmodel <ref type="bibr" target="#b48">49</ref> , QMEAN score-0.2), was able to substitute as the proximal electron donor for T4moC in catalysis, whereas BphF from Burkeholderia cepacia LB400 biphenyl dioxygenase (26% sequence identity, 0.8 Å rms deviation, PDB 1FQT) could not <ref type="bibr" target="#b34">35,</ref><ref type="bibr" target="#b49">50</ref> . The present structure provides insight into these prior results. In a homology model with T4moC, TbuB has identical residues in nearly every interface position, including T4moC Trp13 that interacts with the adjacent protomer. Furthermore, substitution of T4moC Val14 by TbuB Glu14 may allow formation of an additional salt bridge with TmoE Lys20 on the adjacent protomer. With this similarity, it is likely the interactions with the flexible loop from TmoE observed in T4moHC will also occur with TbuB. Minor differences include the substitution of T4moC Asp83 with TbuB Gly82, resulting in the loss of an electrostatic interaction, and two fewer residues at the C-terminus, leading to a loss of favourable packing interactions with TmoA Pro50 and TmoA Gln336. These changes may account for the modest increase in apparent K M for TbuB. In contrast, BphF is missing a looporganizing hydrophobic residue analogous to T4moC Trp13, and so may not induce the stabilizing disorder-to-order transition. BphF also has a loop containing three Pro residues, which would unfavourably protrude into the electron transfer interface at TmoA Tyr51. The loss of key interactions that help to anchor the ferredoxin and likelihood of steric clashes in the interface provides a structural basis for inability of BphF to act as an effective reductant for T4moH.</p><p>The functional imperative to bind structurally distinct proteins to the same docking surface presents an interesting dilemma in biomolecular specificity. In methane monooxygenase, effector protein binding advances the catalytic cycle by enhancing the rate of formation of several increasingly oxidized intermediates (diferrous-O 2 adduct (P*) <ref type="bibr" target="#b25">26</ref> ; diferric peroxo (P) <ref type="bibr" target="#b50">51</ref> ; and diferryl (Q) <ref type="bibr" target="#b50">51</ref> ) formed after combination of the diferrous centre with O 2 . However, reduction of the diferric hydroxylase to the diferrous state, which is required to initiate the catalytic cycle, also apparently requires disassociation of the tightly bound effector (K D ¼ 70 nM (ref. 24) so that the ferredoxin (reductase) may bind. In T4MO, the overlapped binding sites for effector and ferredoxin with hydroxylase may be a key element in redox gating of the catalytic cycle, with formation of diferrous centre controlled by competitive formation of either a non-productive diferric T4moHD complex or a complex with 1e À reduced T4moC at the same surface of T4moH and involving the same conserved residues. Preferential reduction to the diferrous state may arise from an B10 4 -fold weaker affinity of the effector as the hydroxylase is reduced <ref type="bibr" target="#b51">52</ref> , which would otherwise block reduction at the overlapping sites, and by an increase in the redox potential of the diiron centre correlated with rearrangements of the diiron centre ligands. Subsequent combination of the diferrous centre with O 2 would initiate the oxidative steps of catalysis, and an increase in the affinity of effector would productively drive the catalytic cycle forward <ref type="bibr" target="#b23">24</ref> . Presence of a tightly bound effector during this stage of catalysis would also help to prevent adventitious reduction of the activated intermediates <ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b52">53</ref> .</p><p>Here we have shown how binding of either effector or ferredoxin to an overlapping surface on the diiron hydroxylase can be achieved. Although effector protein binds tightly to a large surface area and induces a conformational change extending into the hydroxylase active site <ref type="bibr" target="#b27">28</ref> , ferredoxin binding combines rearrangement of a loop B30 Å distal with a tightly matched, hydrogen bonded contact surface that places the [2Fe-2S] and diiron centres in their closest possible approach for electron transfer. The differences provided by a combination of intricate shape matching, alternative conformations of a conserved triad of residues and flexible accommodation provides an exquisite example of how specificity can be achieved in biomolecular catalysis. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head><p>Cloning. All mutagenesis experiments were carried out by Quickchange (Stratagene) and sequence-verified at the University of Wisconsin Biotechnology Center. Vector pVP58kABE (T4moH) was modified to contain stop codons at codon 492 in the tmoA gene and codon 307 in tmoE gene in order to eliminate C-terminal sequences that were disordered in all prior crystal structures. Vector pET28T4-moCD, encoding C84A/C85A mutations in T4moC and also T4moD, was modified to also encode an E16C mutation in T4moC. Both the pET28T4moCD and pET28T4moCD E16C plasmids were modified to encode a C7S mutation to remove the only remaining surface cysteine from T4moC.</p><p>Protein expression. pVP58kABE was transformed into Escherichia coli BL21 and the T4moCD vectors were transformed into E. coli BL21(DE3). The transformation reaction was plated onto Luria-Bertani agar plates containing 50 mg ml À 1 of kanamycin and grown overnight at 37 °C. A starting inoculum for the stirred vessel fermentation was prepared by placing a single colony into 2 ml of non-inducing medium containing (NH 4 ) 2 SO 4 , KH 2 PO 4 , Na 2 HPO 4 , aspartate, amino acids, and glucose and 50 mg ml À 1 of kanamycin <ref type="bibr" target="#b53">54</ref> . The 2-ml culture was incubated at 37 °C with shaking at 250 r.p.m. until it reached an OD 600 between 0.5 and 1. Next, two 2 l flasks were prepared containing 500 ml of the same medium and 50 mg ml À 1 kanamycin was inoculated with B500 ml of the 2 ml culture and incubated overnight (B12 to 14 h) at 25 °C with shaking at 250 r.p.m. When the overnight cultures had reached an OD 600 B1, they we added to 9 l of medium in a Bioflo 110 fermenter (New Brunswick Scientific) and grown at 37 °C with agitation at 300 r.p.m. The dissolved O 2 content was allowed to decrease to 20% of air saturation and subsequently, the agitation was allowed to increase under feedback control to maintain the dissolved O 2 content at 20% of air saturation. At an OD 600 B3, the temperature was decreased to 25 °C and 0.4 g of isopropyl-b-Dthiogalactoside (Fisher Scientific) dissolved in 10 ml of ddH 2 O, 20 g of Casamino acids (Fisher Scientific) and 36 g of lactose were added to the culture medium. After induction of protein expression, the culture growth was continued for 5 h, and the OD 600 reached B8. The cells were recovered by centrifugation at 4,200g for 25 min at 4 °C in a JS-4.2 rotor and an AvantiTM J-HC centrifuge (Beckman Coulter). The yield from this expression protocol was B8 to 9 g of wet cell paste per litre of culture medium. The cell paste was stored at À 80 °C.</p><p>Purification of T4moH. T4moH cell paste was re-suspended in 25 mM MOPS, pH 6.9, containing 150 mM NaCl and 2% glycerol at a ratio of 1.5 ml per g of wet cell paste <ref type="bibr" target="#b30">31</ref> . The cell suspension was sonicated on ice at high intensity for 8 min (15 s on; 30 s off). The supernatant from the sonicated cells was recovered by centrifugation at 39,200 g for 60 min at 4 °C. The supernatant was carefully decanted and diluted with two volumes of the above buffer and loaded onto a DEAE Sepharose column (45 mm diameter Â 250 mm, GE Health Care) equilibrated in the above buffer and eluted in a 150-450 mM NaCl gradient in the same buffer at a linear flow rate of 40 cm h À 1 . Fractions were pooled based on both activity and purity as determined by SDS-polyacrylamide gel electrophoresis (SDS-PAGE. Pooled fractions were concentrated and applied to a Sephacryl S-300 (45 mm diameter Â 1,000 mm, GE Health Care) column equilibrated in 25 mM MOPS, pH 7.5, 200 mM NaCl and 5% glycerol at a flow rate of 5 ml min À 1 . Fractions were pooled based on activity and purity, concentrated to B800 mM active sites, and exchanged into 10 mM MOPS, pH 6.9, containing 200 mM NaCl. The purified protein was drop frozen in liquid N 2 and stored at À 80 °C.</p><p>Purification of T4moC and T4moD. Cell paste containing a co-expression of T4moC and T4moD was re-suspended in 25 mM MOPS, pH 7.5, containing 2% glycerol but no NaCl at a ratio of 1.5 ml per g of wet cell paste <ref type="bibr" target="#b30">31</ref> . The cell-free extract was prepared as described above for T4moH. The supernatant was carefully decanted and diluted with two volumes of the above buffer and loaded onto a DEAE Sepharose column (45 mm diameter Â 250 mm, GE Health Care) equilibrated in the above buffer and eluted in a 0-450 mM NaCl gradient in the same buffer at a linear flow rate of 5 ml min À 1 . T4moD fractions were pooled based on activity and T4moC was pooled based on the brown colour of the [2Fe-2S] cofactor. Purity of both proteins was monitored by SDS-PAGE. Pooled fractions were individually concentrated and applied to a Sephacryl S-100 (45 mm diameter Â 1,000 mm, GE Health Care) column equilibrated in the above buffer at a linear flow rate of 3.33 ml min À 1 . Fractions were pooled based on activity and purity, concentrated to B1 mM for both proteins, and exchanged into 10 mM MOPS, pH 7.5, containing 50 mM NaCl. The purified protein was drop frozen in liquid N 2 and stored at À 80 °C.</p><p>Purification of T4moF. T4moF cell paste was re-suspended in 25 mM MOPS, pH 7.5, containing 80 mM NaCl and 2% glycerol at a ratio of 1.5 ml per g of wet cell paste <ref type="bibr" target="#b54">55</ref> . The cell-free extract was prepared as described above for T4moH. The supernatant was carefully decanted and diluted with two volumes of the above buffer and loaded onto a DEAE Sepharose column (45 mm diameter Â 250 mm, GE Health Care) equilibrated in the above buffer and eluted in an 80-400 mM NaCl gradient in the same buffer at a flow rate of 5 ml min À 1 . T4moF was pooled based on the colour of the flavin adenine dinucleotide and [2Fe-2S] cofactors and catalytic activity. Purity was monitored by SDS-PAGE. Pooled fractions were concentrated and applied to a Sephacryl S-100 (45 mm diameter Â 1,000 mm, GE Health Care) column equilibrated with 25 mM MOPS, pH 7.5, 200 mM NaCl and 5% glycerol at a flow rate of 3.33 ml min À 1 . Fractions were pooled based on activity and purity, concentrated to B1 mM and exchanged into 10 mM MOPS, pH 7.5, containing 50 mM NaCl. The purified protein was drop frozen in liquid N 2 and stored at À 80 °C.</p><p>Steady-state catalysis. Reactions with toluene were performed in 10 ml crimp-sealed vials in 50 mM sodium phosphate, pH 7.5, containing 50 mM NaCl, 3 mM NADH, saturating substrate, 4 mM T4moH, 0.4 mM T4moF and varying amounts of T4moC and T4moD. The reactions were quenched with NaCl-saturated 2 N HCl, and extracted with chloroform containing 3-methyl benzylalcohol as an internal standard for toluene reactions. Products were quantified by gas chromatography using flame ionization detection (GD-FID) <ref type="bibr" target="#b21">22</ref> .</p><p>Crystallization and structure determination. Crystals used to solve 4P1C were obtained by mixing 1.5 ml of T4moH (100 mM) and 1.5 ml of T4moC (200 mM) with an equal volume of 0.1 M MOPS/HEPES, pH 7.5, containing 20% PEG 3350, 200 mM ammonium chloride, 5% Jeffamine (Hampton Research) and 10 mM MgCl 2 . After B1 week at 19 °C, large thin petal-like crystals formed with dimensions (mm) of B200 Â 500 Â 25. Crystals used to solve 4P1B were obtained from hanging drop vapour diffusion by mixing 1.5 ml of a mixture of T4moH (100 mM) and T4moC (200 mM) with an equal volume of 0.1 M Bis-Tris, pH 6.0, containing 18% PEG 3350, 200 mM ammonium acetate, 5% Jeffamine and 10 mM MgCl 2 . After B1 week at 19 °C, clusters of crystals were formed. Crystals of 4P1C and 4P1B were cryo-protected in Fomblin 2500 and frozen in liquid N 2 . Diffraction data were collected at the Life Sciences Collaborative Access Team (LS-CAT) at the Advanced Photon Source (Argonne National Lab). Diffraction data for 4P1C were collected at station 21-ID-G l ¼ 0.97857 Å, whereas data for 4P1B were collected at station 21-ID-D l ¼ 0.97857 Å, both at 100 K. The data were indexed, integrated and scaled using HKL2000 (ref. 56). Phase solutions were obtained from CCP4 MolRep by using one protomer of T4moH PDB accession 3DHG as the starting model <ref type="bibr" target="#b56">57</ref> . Electron density was fit and refined in multiple iterations using Phenix.refine <ref type="bibr" target="#b56">57</ref> and Coot <ref type="bibr" target="#b57">58</ref> . Ramachandran and rotamer analysis were performed using MolProbity <ref type="bibr" target="#b58">59</ref> . Ramachandran analysis (%) for 4P1C resulted in 96.48 favourable, 3.42 allowed and 0.10 disallowed conformations, whereas analysis for 4P1B gave 97.0 favourable, 2.86 allowed and 0.16 disallowed conformations. Protein-protein interface surface areas were calculated using PISA <ref type="bibr" target="#b59">60</ref> . Predictions of preferred electron transfer pathways were from HARLeM <ref type="bibr" target="#b42">43</ref> . Figures were prepared using </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 |</head><label>1</label><figDesc>Figure 1 | Structure of T4moHC complex. The T4moHC complex consists of two copies of the TmoA (blue), TmoB (red), TmoE (green) and Riesketype ferredoxin T4moC (gold) polypeptides. (a,b) Two views given by 90°r otation about the x axis. The positions of the [2Fe-2S] cluster in TmoC, and the position of the diiron centre [Fe-Fe] in TmoA are shown as spheres in a to illustrate their relative positions in the complex. (c) T4moD (orange) is shown bound to the same surface of TmoA as T4moC.</figDesc><graphic coords="3,307.61,432.73,240.14,124.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 |</head><label>2</label><figDesc>Figure2| Surfaces and tunnels of TmoA. (a) Surface of TmoA (blue) alone, showing residues involved in T4moC binding (gold), entrance to the substrate channel (light blue), residues Asn202 (green) and Gln228 (purple), and six residues unique to the T4moHC interface (white). (b) Surface of TmoA from the T4moHD complex, showing 53 residues within 5 Å of T4moD that are unique to the T4moHD complex (orange), 17 residues in common with the T4moHC complex (gold), and six residues unique to the T4moHC complex (white). (c) Mesh mapping (raspberry and blue) of the open tunnel from solvent to the active site in TmoA from the T4moHC complex. (d) Mesh mapping of the closed tunnel in the T4moHD complex caused by repositioning of TmoA residues Leu208 and Asp211 relative to their positions in T4moHC (dark grey). These shifts are produced by steric contacts with T4moD residues Ala47 and Tyr48, causing complete collapse of the entrance to the substrate channel at the fork position.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>2 Figure 3 |</head><label>23</label><figDesc>Figure 3 | Effects of T4moC and T4moD binding to T4moH. (a) Binding site for T4moC Trp13 formed from TmoE residues 10-21 (green cartoon with sticks shown for Arg10 and Arg19 that provide stabilizing H-bonding interactions with T4moC Glu16, Asp10 and Asp96). Another view of this interface shows the positions of the TmoE loop residues in the T4moHD complex (PDB accession 3DHH) are shown in Supplementary Fig. 3. (b) Electron transfer interface in T4moHC including T4moC (gold) and T4moH diiron ligands (blue), E231 (white), Asn202 (green) and Gln228 (purple). The distance from the [2Fe-2S] to the diiron centre is B12 Å, and the closest contact between T4moC His67 and TmoA Glu231 is indicated by a dashed red line (3.4 Å). (c) T4moD binding and hydrogen bonding rearrangement poises a catalytic water HOH519 for O 2 activation.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 |</head><label>4</label><figDesc>Figure 4 | Stereo diiron centre configurations in different complexes and redox states of T4moH. Positions of key residues Thr201 (yellow), Asn202 (green), Gln228 (purple), Glu231 (white) shown as sticks. Unique active site water molecules are identified by their PDB ID numbers. (a) Resting T4moH (PDB 3DHG) with diferric centre and iron atoms Fe1 and Fe2 identified. (b) Resting T4moHD (PDB 3DHH) with diferric centre and polyethylene glycol (1PE) bound to Fe1 and projecting into the substrate cavity. (c) Resting T4moHC (PDB 4P1B) with acetate (ACT2) bound in a bridging position between Fe2 and Fe1. (d) Reduced T4moHD (PDB 3DHI) with acetate (ACT605) bound in a bridging position that projects into the substrate cavity.</figDesc><graphic coords="6,56.57,473.65,231.50,145.94" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>Pymol<ref type="bibr" target="#b60">61</ref> .</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 |</head><label>1</label><figDesc>Data collection and refinement statistics.</figDesc><table><row><cell></cell><cell>4P1C</cell><cell>4P1B</cell></row><row><cell>Data collection</cell><cell></cell><cell></cell></row><row><cell>Space group</cell><cell>P2 1 2 1 2 1</cell><cell>P3 2 21</cell></row><row><cell>Cell dimensions</cell><cell></cell><cell></cell></row><row><cell>a, b, c (Å)</cell><cell cols="2">95.22, 106.35, 213.42 128.37, 128.37, 284.46</cell></row><row><cell>a, b, g (°)</cell><cell>90, 90, 90</cell><cell>90, 90, 120</cell></row><row><cell>Resolution (Å)</cell><cell>47.69-2.40</cell><cell>42.56-2.05</cell></row><row><cell></cell><cell>(2.43-2.40)*</cell><cell>(2.07-2.05)</cell></row><row><cell>R sym</cell><cell>0.129 (0.76)</cell><cell>0.118 (0.65)</cell></row><row><cell>I/sI</cell><cell>12.4 (2.0)</cell><cell>6.6 (2.2)</cell></row><row><cell>Completeness (%)</cell><cell>95.10 (93.00)</cell><cell>100 (100)</cell></row><row><cell>Redundancy</cell><cell>6.0 (4.5)</cell><cell>8.4 (7.6)</cell></row><row><cell>Refinement</cell><cell></cell><cell></cell></row><row><cell>Resolution (Å)</cell><cell>47.69-2.40</cell><cell>42.56-2.06</cell></row><row><cell>No. of reflections</cell><cell>81,284/6649</cell><cell>188,039/12,518</cell></row><row><cell>R work/ R free</cell><cell>0.153/0.215</cell><cell>0.146/0.177</cell></row><row><cell>No. of atoms</cell><cell></cell><cell></cell></row><row><cell>Protein</cell><cell>16,137</cell><cell>16,269</cell></row><row><cell>Ligand/ion</cell><cell>24</cell><cell>66</cell></row><row><cell>Water</cell><cell>609</cell><cell>1,917</cell></row><row><cell>B-factors</cell><cell></cell><cell></cell></row><row><cell>Protein</cell><cell>20.17</cell><cell>28.87</cell></row><row><cell>Ligand/ion</cell><cell>21.36</cell><cell>39.71</cell></row><row><cell>Water</cell><cell>19.92</cell><cell>38.08</cell></row><row><cell>R.m.s deviations</cell><cell></cell><cell></cell></row><row><cell>Bond lengths (Å)</cell><cell>0.008</cell><cell>0.008</cell></row><row><cell>Bond angles (°)</cell><cell>1.077</cell><cell>0.859</cell></row><row><cell>r.m.s., root mean square.</cell><cell></cell><cell></cell></row><row><cell cols="2">Each data set was collected from a single crystal.</cell><cell></cell></row></table><note><p>*Data collection statistics for the highest resolution shell are shown in parenthesis.</p></note></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>&amp; 2014 Macmillan Publishers Limited. All rights reserved.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>NATURE COMMUNICATIONS | 5:5009 | DOI: 10.1038/ncomms6009 | www.nature.com/naturecommunications &amp; 2014 Macmillan Publishers Limited. All rights reserved.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>NATURE COMMUNICATIONS | 5:5009 | DOI: 10.1038/ncomms6009 | www.nature.com/naturecommunications</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This work was funded by the <rs type="funder">National Science Foundation</rs> <rs type="grantNumber">MCB-0843239</rs> to <rs type="person">B.G.F. Use</rs> of the <rs type="projectName">Advanced Photon Source</rs> was supported by the <rs type="funder">US Department of Energy, Office of Science</rs> contract No. <rs type="grantNumber">W-31-109-ENG-38</rs>. <rs type="funder">Use of the Life Science Collaborative Access Team (LS-CAT)</rs> was supported by the <rs type="funder">College of Agricultural and Life Sciences, Department of Biochemistry</rs>, and <rs type="funder">Graduate School of the University of Wisconsin</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funded-project" xml:id="_j9pt2gT">
+					<idno type="grant-number">MCB-0843239</idno>
+					<orgName type="project" subtype="full">Advanced Photon Source</orgName>
+				</org>
+				<org type="funding" xml:id="_Nmn3mRs">
+					<idno type="grant-number">W-31-109-ENG-38</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>J.F.A designed experiments, obtained crystals, solved and refined structures, analysed data and wrote the manuscript. L.J.B. designed experiments, obtained initial crystallization results and analysed data. N.L.E. designed exeriments, performed enzymatic assays and analysed data. B.G.F. designed experiments, analysed data and wrote the manuscript. All authors discussed results and commented on the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head><p>Accession codes: Atomic coordinates and structure factors have been deposited in the Protein Databank under the accession codes 4P1B and 4P1C, respectively. Supplementary Information accompanies this paper at <ref type="url" target="http://www.nature.com/naturecommunications">http://www.nature.com/  naturecommunications</ref> Competing financial interests: The authors declare no competing financial interests.</p><p>Reprints and permission information is available online at <ref type="url" target="http://npg.nature.com/reprintsandpermissions/">http://npg.nature.com/  reprintsandpermissions/</ref> </p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Principles of protein-protein interactions</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Thornton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="13" to="20" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Convergent solutions to binding at a protein-protein interface</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Delano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Ultsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>De Vos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Wells</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">287</biblScope>
+			<biblScope unit="page" from="1279" to="1283" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Di-iron-carboxylate proteins</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nordlund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eklund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Struct. Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="758" to="766" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Biochemistry of the soluble methane monooxygenase</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Microbiol</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="371" to="399" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Dioxygen activation in soluble methane monooxygenase</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Tinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acc. Chem. Res</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="280" to="288" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Methanotrophic bacteria</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Hanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Hanson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Microbiol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="439" to="471" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">An oxygenase that forms and deoxygenates toxic epoxide</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Teufel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Friedrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fuchs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">483</biblScope>
+			<biblScope unit="page" from="359" to="362" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Dioxygen activation by enzymes containing binuclear non-heme iron clusters</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wallar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Chem. Rev</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="2625" to="2658" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">A family of diiron monooxygenases catalyzing amino acid beta-hydroxylation in antibiotic biosynthesis</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Makris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chakrabarti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Munck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="15391" to="15396" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Reactions of the diiron enzyme stearoylacyl carrier protein desaturase</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Lyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Rogge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acc. Chem. Res</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="421" to="429" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Desaturases: emerging models for understanding functional diversification of diiron-containing enzymes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shanklin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Guy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mishra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lindqvist</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">284</biblScope>
+			<biblScope unit="page" from="18559" to="18563" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Di-iron-tyrosyl radical ribonucleotide reductases</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stubbe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="183" to="188" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Ribonucleotide reductase. A virtual playground for electron transfer reactions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sahlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Sjoberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Subcell. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="405" to="443" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Multiple roles of component proteins in bacterial multicomponent monooxygenases: phenol hydroxylase and toluene/o-xylene monooxygenase from Pseudomonas sp. OX1</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Tinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Izzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="1788" to="1798" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Oxidation-reduction potentials of the methane monooxygenase hydroxylase component from Methylosinus trichosporium OB3b</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Paulsen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="713" to="722" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Integer-spin EPR studies of the fully reduced methane monooxygenase hydroxylase component</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Hendrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mu ¨nck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="5861" to="5865" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Complex formation between the protein components of methane monooxygenase from Methylosinus trichosporium OB3b. Identification of sites of component interaction</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Dege</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">266</biblScope>
+			<biblScope unit="page" from="540" to="550" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Ligation of the diiron site of the hydroxylase component of methane monooxygenase. An electron nuclear double resonance study</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Hendrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Debrunner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">267</biblScope>
+			<biblScope unit="page" from="261" to="269" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Kinetic and spectroscopic characterization of intermediates and component interactions in reactions of methane monooxygenase from Methylococcus capsulatus (Bath)</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="10174" to="10185" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">CD and MCD studies of the effects of component B variant binding on the biferrous active site of methane monooxygenase</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mitic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Brazeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Solomon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="8386" to="8397" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Protein B of soluble methane monooxygenase from Methylococcus capsulatus (Bath)</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dalton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">260</biblScope>
+			<biblScope unit="page" from="15795" to="15801" />
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+	<note>A novel regulatory protein of enzyme activity</note>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Combined participation of hydroxylase active site residues and effector protein binding in a para to ortho modulation of toluene 4-monooxygenase regiospecificity</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Mitchell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Studts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="3176" to="3188" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Methane monooxygenase component B mutants alter the kinetics of steps throughout the catalytic cycle</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wallar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="2220" to="2233" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Gating effects of component B on oxygen activation by the methane monooxygenase hydroxylase component</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Nesheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">270</biblScope>
+			<biblScope unit="page" from="24662" to="24665" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Roles of the methane monooxygenase reductase component in the regulation of catalysis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Nesheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Paulsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Stankovich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="5223" to="5233" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Intermediate P* from soluble methane monooxygenase contains a diferrous cluster</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Banerjee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Meier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Munck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="4331" to="4342" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Methane monooxygenase component B and reductase alter the regioselectivity of the hydroxylase component-catalyzed reactions. A novel role for protein-protein interactions in an oxygenase mechanism</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Froland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">267</biblScope>
+			<biblScope unit="page" from="17588" to="17597" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Structural consequences of effector protein complex formation in a diiron hydroxylase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Mccoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Phillips</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="19194" to="19198" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Role for threonine 201 in the catalytic cycle of the soluble diiron hydroxylase toluene 4-monooxygenase</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Elsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Hauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="3838" to="3846" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Crystallographic and catalytic studies of the peroxide-shunt reaction in a diiron hydroxylase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="8932" to="8939" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Crystallographic analysis of active site contributions to regiospecificity in the diiron enzyme toluene 4-monooxygenase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="1101" to="1113" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Evolution of the soluble diiron monooxygenases</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Leahy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Batchelor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Morcomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">FEMS Microbiol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="449" to="479" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The aging-associated enzyme CLK-1 is a member of the carboxylate-bridged diiron family of proteins</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Behan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="9679" to="9681" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Recombinant toluene-4-monooxygenase: catalytic and Mossbauer studies of the purified diiron and rieske components of a fourprotein complex</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Pikus</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="9106" to="9119" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Redox and functional analysis of the Rieske ferredoxin component of the toluene 4-monooxygenase</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Elsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Moe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Mcmartin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="976" to="986" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Structure of T4moC, the Rieske-type ferredoxin component of toluene 4-monooxygenase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Moe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Bingman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Wesenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">N</forename><surname>Phillips</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta. Crystallogr. D. Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="476" to="482" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">X-ray crystal structures of manganese(II)-reconstituted and native toluene/o-xylene monooxygenase hydroxylase reveal rotamer shifts in conserved residues and an enhanced view of the protein interior</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Mccormick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Sazinsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Condon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="15108" to="15110" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Crystal structure of a bacterial non-haem iron hydroxylase that catalyses the biological oxidation of methane</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Rosenzweig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Frederick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nordlund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">366</biblScope>
+			<biblScope unit="page" from="537" to="543" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Crystal structure of the toluene/o-xylene monooxygenase hydroxylase from Pseudomonas stutzeri OX1. Insight into the substrate specificity, substrate channeling, and active site tuning of multicomponent monooxygenases</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Sazinsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Di Donato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">279</biblScope>
+			<biblScope unit="page" from="30600" to="30610" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Protein conformational disorder and enzyme catalysis</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schulenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hilvert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Top Curr. Chem</title>
+		<imprint>
+			<biblScope unit="volume">337</biblScope>
+			<biblScope unit="page" from="41" to="67" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Nature of biological electron transfer</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Keske</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Warncke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Farid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Dutton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">355</biblScope>
+			<biblScope unit="page" from="796" to="802" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Electron transfer in proteins</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Winkler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Biochem</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="537" to="561" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<monogr>
+		<title level="m" type="main">HARLEM molecular modelling package (Department of Chemistry</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">V</forename><surname>Kurnikov</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2000">2000</date>
+		</imprint>
+		<respStmt>
+			<orgName>University of Pittsburgh</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Active site threonine facilitates proton transfer during dioxygen activation at the diiron center of toluene/o-xylene monooxygenase hydroxylase</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="13582" to="13585" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Crystal structures of the soluble methane monooxygenase hydroxylase from Methylococcus capsulatus (Bath) demonstrating geometrical variability at the dinuclear iron active site</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Whittington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="827" to="838" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Analysis of substrate access to active sites in bacterial multicomponent monooxygenase hydroxylases: X-ray crystal structure of xenon-pressurized phenol hydroxylase from Pseudomonas sp. OX1</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Mccormick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="11058" to="11069" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Redox-dependent structural reorganization in putidaredoxin, a vertebrate-type [2Fe-2S] ferredoxin from Pseudomonas putida</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">F</forename><surname>Sevrioukova</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">347</biblScope>
+			<biblScope unit="page" from="607" to="621" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Structural basis for effector control and redox partner recognition in cytochrome P450</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tripathi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Poulos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">340</biblScope>
+			<biblScope unit="page" from="1227" to="1230" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b48">
+	<analytic>
+		<title level="a" type="main">The SWISS-MODEL workspace: a web-based environment for protein structure homology modelling</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Arnold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bordoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kopp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Schwede</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="195" to="201" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b49">
+	<analytic>
+		<title level="a" type="main">A cluster exposed: structure of the Rieske ferredoxin from biphenyl dioxygenase and the redox properties of Rieske Fe-S proteins</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Colbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Couture</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Eltis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Bolin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Structure</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1267" to="1278" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Transient intermediates of the methane monooxygenase catalytic cycle</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Nesheim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Lipscomb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">268</biblScope>
+			<biblScope unit="page" from="21569" to="21577" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Methane monooxygenase hydroxylase and B component interactions</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochemistry</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="2913" to="2926" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Electron transfer control in soluble methane monooxygenase</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Iacob</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Luoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Engen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Lippard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Chem. Soc</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="9754" to="9762" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Autoinduction of protein expression</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Blommel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Protoc. Protein. Sci. Chapter</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">23</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note>Unit</note>
+</biblStruct>
+
+<biblStruct xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Soluble expression and purification of the oxidoreductase component of toluene 4-monooxygenase</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bailey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Elsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Pierce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Fox</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Protein Expr. Purif</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="9" to="16" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Processing of X-ray diffraction data collected in oscillation mode</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Otwinowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Minor</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Macromol. Crystallogr. A</title>
+		<imprint>
+			<biblScope unit="volume">276</biblScope>
+			<biblScope unit="page" from="307" to="326" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Molecular replacement with MOLREP</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vagin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Teplyakov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta. Crystallogr. D. Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="22" to="25" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Coot: model-building tools for molecular graphics</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Emsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cowtan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta. Crystallogr. D. Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="2126" to="2132" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b58">
+	<analytic>
+		<title level="a" type="main">MolProbity: all-atom structure validation for macromolecular crystallography</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">B</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Crystallogr. D Biol. Crystallogr</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="12" to="21" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Inference of macromolecular assemblies from crystalline state</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Krissinel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Henrick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">372</biblScope>
+			<biblScope unit="page" from="774" to="797" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b60">
+	<monogr>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Delano</surname></persName>
+		</author>
+		<title level="m">The PyMOL Molecular Graphics System</title>
+		<imprint>
+			<publisher>DeLano Scientific</publisher>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

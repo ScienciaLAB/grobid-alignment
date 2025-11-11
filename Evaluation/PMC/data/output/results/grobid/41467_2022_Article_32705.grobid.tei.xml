@@ -1,0 +1,1098 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Arctic sea-ice loss is projected to lead to more frequent strong El Niño events</title>
+				<funder ref="#_U8Tw9Bn">
+					<orgName type="full">Chinese Academy of Sciences</orgName>
+				</funder>
+				<funder ref="#_gq4cf9a">
+					<orgName type="full">NOAA Climate Program Office</orgName>
+				</funder>
+				<funder ref="#_R6Nz2SP">
+					<orgName type="full">National Key R&amp;D Program of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-08-23">2022-08-23</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Jiping</forename><surname>Liu</surname></persName>
+							<idno type="ORCID">0000-0003-1149-3472</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Atmospheric and Environmental Sciences</orgName>
+								<orgName type="institution" key="instit1">University at Albany</orgName>
+								<orgName type="institution" key="instit2">State University of New York</orgName>
+								<address>
+									<settlement>Albany</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mirong</forename><surname>Song</surname></persName>
+							<idno type="ORCID">0000-0002-8548-0263</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Atmospheric Physics</orgName>
+								<orgName type="laboratory">State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics</orgName>
+								<orgName type="institution">Chinese Academy of Sciences</orgName>
+								<address>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhu</forename><surname>Zhu</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Atmospheric Physics</orgName>
+								<orgName type="laboratory">State Key Laboratory of Numerical Modeling for Atmospheric Sciences and Geophysical Fluid Dynamics</orgName>
+								<orgName type="institution">Chinese Academy of Sciences</orgName>
+								<address>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Radley</forename><forename type="middle">M</forename><surname>Horton</surname></persName>
+							<idno type="ORCID">0000-0002-5574-9962</idno>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">Lamont-Doherty Earth Observatory</orgName>
+								<orgName type="institution" key="instit2">Columbia University Earth Institute</orgName>
+								<address>
+									<settlement>Palisades</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yongyun</forename><surname>Hu</surname></persName>
+							<idno type="ORCID">0000-0002-4003-4630</idno>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Department of Atmospheric and Oceanic Sciences</orgName>
+								<orgName type="department" key="dep2">School of Physics</orgName>
+								<orgName type="institution">Peking University</orgName>
+								<address>
+									<settlement>Beijing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shang-Ping</forename><surname>Xie</surname></persName>
+							<idno type="ORCID">0000-0002-3676-1325</idno>
+							<affiliation key="aff4">
+								<orgName type="department">Scripps Institution of Oceanography</orgName>
+								<orgName type="institution">University of California San Diego</orgName>
+								<address>
+									<addrLine>La Jolla</addrLine>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Arctic sea-ice loss is projected to lead to more frequent strong El Niño events</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Nature Communications</title>
+						<title level="j" type="abbrev">Nat Commun</title>
+						<idno type="eISSN">2041-1723</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<biblScope unit="volume">13</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<date type="published" when="2022-08-23" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">4A30D3940C4B5833389DDA3BFB9E915F</idno>
+					<idno type="DOI">10.1038/s41467-022-32705-2</idno>
+					<note type="submission">Received: 31 August 2021 Accepted: 9 August 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:37+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Arctic sea ice has decreased substantially and is projected to reach a seasonally ice-free state in the coming decades. Little is known about whether dwindling Arctic sea ice is capable of influencing the occurrence of strong El Niño, a prominent mode of climate variability with global impacts. Based on time slice coupled model experiments, here we show that no significant change in the occurrence of strong El Niño is found in response to moderate Arctic sea-ice loss that is consistent with satellite observations to date. However, as the ice loss continues and the Arctic becomes seasonally ice-free, the frequency of strong El Niño events increases by more than one third, as defined by gradientbased indices that remove mean tropical Pacific warming induced by the seasonally ice-free Arctic. By comparing our time slice experiments with greenhouse warming experiments, we conclude that at least 37-48% of the increase of strong El Ninõ near the end of the 21st century is associated specifically with Arctic sea-ice loss. Further separation of Arctic sea-ice loss and greenhouse gas forcing only experiments implies that the seasonally ice-free Arctic might play a key role in driving significantly more frequent strong El Niño events.</p><p>Arctic sea-ice cover has decreased in all months since the early 1950s and by nearly half during summer 1-3 . This alters exchanges of heat and moisture between the ocean and the atmosphere and contributes to Arctic amplification 4 . Most current climate models project a seasonally ice-free Arctic before the mid-century under scenarios with future cumulative emissions of ~270 GtC beyond the emissions through 2019 <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref> . A recent modeling effort found a complete loss of summer Arctic sea ice under forcings consistent with the last interglacial 9 . The rapid decline of Arctic sea ice is an integral part of the Arctic response to natural variability and greenhouse gas forcing. A large body of evidence in observations and model simulations has shown that Arctic sea-ice variability is strongly influenced by the El Ninõ-Southern Oscillation (ENSO) via teleconnections, i.e., the Rossby wave train initiated through tropical convection, the shift of jet streams in response to tropical sea-surface temperature (SST) anomalies, changes in meridional and zonal circulations and associated heat transports, and anomalous transient eddy activity <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> . However, it is unclear how much Arctic sea-ice loss can influence El Niño characteristics and whether such an influence might depend on the magnitude and pattern of Arctic sea-ice loss, though a few recent studies have indicated that the effect of decreasing Arctic sea ice might reach deep into the tropics <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> .</p><p>Our understanding of the impacts of decreasing Arctic sea ice on climate and weather has historically been derived largely by forcing stand-alone atmospheric models with prescribed sea-ice cover change as well as associated sea-surface temperature change <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . That type of model experiment neglects potential feedbacks from interactions of ocean dynamics with the atmosphere induced by Arctic sea-ice</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>change. Recently, coupled climate models have been used to investigate the impacts of Arctic sea-ice loss, but the ice cover is altered indirectly by imposing a "ghost flux" on the Arctic energy balance (e.g., by specifying an artificially seasonally varying downward longwave radiative flux <ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref> ). Such an indirect approach is based on the assumption that change in Arctic sea ice cover has an approximately linear relationship with additional downward longwave radiative flux, which is clearly deficient, especially in summer. This makes it difficult to isolate and directly assess the role of Arctic sea-ice loss specifically within a coupled model framework. Here we conduct coupled model experiments by directly altering sea-ice cover in Community Earth System Model version 1.2 (CESM1.2) to investigate whether different amounts of Arctic sea-ice loss have detectable impacts on the occurrence of El Ninõ events (see Methods for details). In brief, our reference simulation (hereafter ICEhist) is constrained by the climatology of Arctic sea ice during 1980-1999, as a representation of the observed sea-ice state in the late 20th century. Two sensitivity simulations are otherwise identical, except they are constrained with Arctic sea-ice climatology during 2020-2039 (hereafter ICEp1) and 2080-2099 (seasonally ice-free, hereafter ICEp2) based on the large ensemble RCP8.5 'high emissions' projections. Consistent with rapid recent seaice loss, the seasonal evolution of the ice extent in ICEp1 is close to the observations averaged during 2007-2020, which are the lowest 14 records in the satellite era (Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>). Comparisons between these experiments reflect the response solely induced by the projected amount of Arctic sea-ice loss, not other factors like the change in radiative forcing. Here, we focus on the peak season of El Ninõ (December-January-February).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>In the tropical Pacific, the response to the moderate reduction in Arctic sea ice of ICEp1 shows a very weak basin-wide SST warming and minimal changes in zonal winds (Supplementary Fig. <ref type="figure" target="#fig_1">2a</ref>) and the thermocline across the equatorial Pacific. In contrast, the seasonally ice-free Arctic of ICEp2 induces pronounced changes in the mean state of the tropical Pacific that are reminiscent of El Ninõ. A greatly enhanced warming is observed in the equatorial Pacific with much larger anomalies of 0.8-1 °C in the east, which are associated with pronounced westerly wind anomalies in the central and eastern equatorial Pacific (Supplementary Fig. <ref type="figure" target="#fig_1">2b</ref>). The weakened trade winds reduce the zonal tilt of the equatorial thermocline <ref type="bibr" target="#b22">23</ref> and weaken the meridional ocean circulation (the so-called tropical cell), particularly on the south side of the equator (Supplementary Fig. <ref type="figure" target="#fig_3">3</ref>). Both changes contribute to the intensified eastern warming in the upper ocean.</p><p>We examine whether the changes in the tropical Pacific induced by Arctic sea-ice loss of different magnitudes alter the occurrence of strong El Ninõ events (defined in the literature as exceeding 1.5 standard deviations) using a nonparametric bootstrap statistical test (see "Methods" for details). We first use the widely used Oceanic Niño Index (ONI) to track El Ninõ. Compared to ICEhist, ICEp1 does not have a significant change in the occurrence of strong El Ninõ events. By contrast, the seasonally ice-free condition of ICEp2 yields a ~50% increase in strong El Ninõ, due to a spike in extremely strong El Ninõ events (defined as exceeding 2 standard deviations, Fig. <ref type="figure" target="#fig_0">1a</ref> and Table <ref type="table" target="#tab_0">1</ref>). It is also noted that the occurrence of strong La Ninã events are dramatically reduced, especially in ICEp2.</p><p>However, indices like the ONI that are defined by SST anomalies in a fixed region can be influenced by the mean tropical Pacific warming induced by Arctic sea-ice loss as discussed above. By contrast, indices based on SST differences/gradients between key tropical Pacific regions are effectively to remove the mean tropical Pacific warming, allowing consideration of simulated El Ninõ events within different steady climate states. Hence, we use two different ENSO indices, representing zonal and meridional SST gradients <ref type="bibr" target="#b23">24</ref> , respectively (see "Methods" for definitions). Consistently, ICEp1 has little effect on the frequency of strong El Ninõ events (Fig. <ref type="figure" target="#fig_0">1b</ref>, <ref type="figure">c</ref> and Table <ref type="table" target="#tab_0">1</ref>), whereas ICEp2 leads to a ~35-42% increase of strongest reversals for both the zonal and meridional SST gradients (Fig. <ref type="figure" target="#fig_0">1b</ref>, <ref type="figure">c</ref> and Table <ref type="table" target="#tab_0">1</ref>), which translate into more frequent occurrences of strong El Ninõ.</p><p>We also perform the Empirical Orthogonal Function (EOF) analysis on the simulated SST in the tropical Pacific, as an alternate way of removing the mean tropical Pacific SST warming, while cognizant that El Ninõ occurs across a range of spatial scales and can be described by more than one EOF mode. The first EOF mode of ICEhist, ICEp1, and ICEp2 shows an ENSO-like pattern, though the center of action is more towards the central-to-eastern equatorial Pacific compared to the classic ENSO pattern (Supplementary Fig. <ref type="figure" target="#fig_2">4</ref>). ICEp2 has relatively larger variability in the central-to-eastern equatorial Pacific than those of ICEhist and ICEp1. The ENSO index is then defined as the principal component time series of the first EOF mode (Supplementary Fig. <ref type="figure" target="#fig_2">4</ref>). Their histograms suggest that relative to ICEhist, ICEp1 has an insignificant effect on the frequency of strong El Ninõ events, whereas ICEp2 leads to a ~35% increase of strong El Ninõ (Supplementary Fig. <ref type="figure" target="#fig_4">5</ref> and Supplementary Table <ref type="table" target="#tab_0">1</ref>). This further confirms the aforementioned results based on the indices of zonal and meridional gradients.</p><p>To exclude the possibility that the identified increase in the occurrence of strong El Ninõ events are model dependent, we conduct an identical set of experiments using an additional coupled model-Community Climate System Model version 4 (CCSM4), which has numerous differences in physics as well as different climate sensitivity compared to CESM1.2 (see "Methods" for details). The results of the CCSM4 experiments showed that for the ONI index, the seasonally icefree Arctic yields a ~80% increase in the occurrence of strong El Ninõ (Supplementary Fig. <ref type="figure" target="#fig_6">6a</ref> and Supplementary Table <ref type="table">2</ref>). For the indices based on the zonal and meridional SST gradients, the seasonally icefree Arctic leads to ~37-40% more frequent occurrences of strong El Ninõ events (Supplementary Fig. <ref type="figure" target="#fig_6">6b</ref>, <ref type="figure">c</ref> and Supplementary Table <ref type="table">2</ref>). This is in consistent with the results of CESM1.2, which gives us more confidence about the findings of our study. In addition, a recent study based on the Geophysical Fluid Dynamics Laboratory Climate Model, in which a historical SST is restored in the Arctic to isolate the effect of Arctic sea-ice loss (the ocean model is coupled with the atmosphere outside the Arctic), showed that Arctic sea-ice loss can lead to an El Ninõ-like warming in the central tropical Pacific <ref type="bibr" target="#b24">25</ref> .</p><p>Next, we explore possible physical processes linking Arctic sea-ice loss to the increased frequency of strong El Niño events, focusing on the seasonally ice-free Arctic. The impact of Arctic sea-ice loss on atmospheric circulation is largest in winter since the maximum net surface heat flux response occurs in winter that delays the maximum ice loss in autumn (Supplementary Fig. <ref type="figure" target="#fig_5">7</ref>). ICEp2 produces large and significant below-normal (above-normal) winter SLP anomalies over the Arctic Ocean and the extratropical North Pacific and North America (Siberia and Europe), which are small and insignificant in ICEp1. Hence the Aleutian Low is dramatically intensified (far exceeding unforced internal variability) and extends southward (Fig. <ref type="figure" target="#fig_1">2a</ref>). Meanwhile, the Siberian High becomes significantly stronger and extends southeastwards to the subtropical and tropical Pacific. We thus generate an index that represents the pressure gradient between the Aleutian Low and Siberian High induced by sea-ice changes between ICEp2 and ICEhist, and then regress the time-varying SST and near-surface wind difference between ICEp2 and ICEhist on that index, respectively. It is evident that the increased pressure gradient between the Aleutian Low and Siberian High is associated with a band of positive SST anomalies extending from the northeastern Pacific to the tropical Pacific and a zonal band of negative SST anomalies along ~30°N. Such a pattern bears resemblance to the Pacific Meridional Mode (PMM) <ref type="bibr" target="#b25">26</ref> . It propagates the effect of the intensified Aleutian Low to the tropical Pacific through the wind-evaporation-SST feedback <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> and favors especially central Pacific El Ninõ, as evidenced by the largest warm anomalies in the central Pacific coupled with westerly wind anomalies (Fig. <ref type="figure" target="#fig_1">2b</ref>) to form the Bjerknes feedback. Thus the atmospheric circulation change induced by the ice loss triggers a PMM-like response over the North Pacific, leading eventually to a central Pacific El Ninõlike warming pattern (Fig. <ref type="figure" target="#fig_1">2b</ref>).</p><p>To understand the role of the interactions of ocean dynamics with the atmosphere induced by the seasonally ice-free Arctic, we conduct two additional numerical experiments using the atmospheric model-Community Atmosphere Model version 5 (CAM5). Consistent with ICEhist and ICEp2, the reference and sensitivity experiments of CAM5 are forced with a specified seasonal cycle of Arctic sea-ice cover during 1980-1999 and 2080-2099, respectively (hereafter ICEhist_CAM5 and ICEp2_CAM5, see "Methods" for details). Compared to ICEp2, ICEp2_ CAM5 produces much weaker SLP response in mid-and high-latitudes in winter (i.e., the Aleutian Low and Siberian High). Moreover, the significant SLP anomalies in spring, summer and autumn in ICEp2 are almost entirely absent in ICEp2_CAM5 (Fig. <ref type="figure" target="#fig_3">3</ref>). Another key difference is the aforementioned development of a distinct winter westerly wind anomalies extending from the central to the eastern equatorial Pacific in response to ICEp2, which is completely absent in ICEp2_-CAM5 (Fig. <ref type="figure" target="#fig_2">4</ref>).</p><p>A recent coupled model study examined the response of the mean tropical Pacific SST to Arctic sea-ice loss in two different ocean configurations (full ocean model vs. slab-ocean model) <ref type="bibr" target="#b20">21</ref> . Their result demonstrates a SST warming with maxima in the eastern equatorial Pacific in the full ocean model configuration, which is completely absent in the slab-ocean model configuration. These experiments together highlight the key role of ocean feedbacks in persistent/lagged atmospheric response to Arctic sea-ice changes.</p><p>Some studies have suggested that the mean tropical Pacific climate is sensitive to the change of the thermal gradient between the two hemispheres and the equatorial zonal SST gradient increases with an enhanced northward interhemispheric thermal gradient <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b29">30</ref> . ICEp2 does result in a significant positive change in the interhemispheric gradient in the Pacific (~0.37 °C), favoring enhanced zonal SST gradient in the tropical Pacific.</p><p>In turn, changes in the tropical Pacific SST induced by the seasonally ice-free Arctic can initiate tropical and Arctic teleconnections <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> , further feeding back on mid-and high-latitudes and reinforcing the Arctic atmospheric response (i.e., the Aleutian Low), especially in winter. Here, we calculate the response of the eddy geopotential height and associated wave activity flux at 200 hPa. It appears that a Rossby wave propagates from the tropical/subtropical Pacific to the mid-and high- latitude Pacific, which is connected to the deepening of the Aleutian Low (Supplementary Fig. <ref type="figure">8</ref>). Recent research implied that the deepening of the Aleutian low in response to Arctic sea-ice loss might be related to a weakening of the Atlantic Meridional Overturning Circulation <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b31">32</ref> . The seasonally ice-free Arctic of ICEp2 leads to a substantially weaker Atlantic Meridional Overturning Circulation (~4 Sv, Supplementary Fig. <ref type="figure">9</ref>). As shown in Supplementary Fig. <ref type="figure" target="#fig_0">10</ref>, the North Pacific is functionally ice-free for the entire year during 2080-2099. To understand to what extent the year-round lack of ice in the North Pacific specifically contributes to the frequency change of strong El Ninõ events, we conduct an additional numerical experiment using CESM1.2, in which we fix sea-ice cover in the North Pacific sector only, using the projection simulation during 2080-2099 (hereafter ICEp2NP, see "Methods" for details). For the ONI index, ICEp2NP does not produce a significant increase in the occurrence of strong El Ninõ (Supplementary Fig. <ref type="figure" target="#fig_0">11a</ref> and Supplementary Table <ref type="table">2</ref>), though it leads to a significant increase in extremely strong El Ninõ events, albeit two times less than that of ICEp2. Moreover, for the indices of zonal and meridional SST gradients, ICEp2NP does not show significant increases in the occurrence of strong El Ninõ (Supplementary Fig. <ref type="figure" target="#fig_0">11b</ref>, <ref type="figure">c</ref> and Supplementary Table <ref type="table">2</ref>). This highlights the key role of the seasonally ice-free condition for the entire Arctic in driving significantly more frequent strong El Niño events, as opposed to the North Pacific sea-ice sector specifically.</p><p>A major mechanism describing El Ninõ dynamics is the "rechargedischarge oscillator" <ref type="bibr" target="#b32">33</ref> . Prior to El Ninõ events, heat builds up in the equatorial Pacific; during El Ninõ events, heat is transported poleward (discharge); subsequently, heat is recharged in the tropical Pacific. Oceanic heat transport (OHT) is key to the recharge and discharge, which thus modulates the level of El Ninõ activity. However, the effect the decreasing Arctic sea ice on the Pacific OHT in the Pacific is largely unstudied. The poleward OHT in the tropical and subtropical north and south Pacific is greatly reduced in ICEp2 (Fig. <ref type="figure" target="#fig_4">5a</ref>), which is a factor of three smaller than that of ICEp1, meaning much less heat is advected away from the tropical Pacific. This results in a pronounced (significant) warming in the zonally averaged SST in the equatorial Pacific in ICEp2 (Fig. <ref type="figure" target="#fig_4">5b</ref>). The change in the meridional heat advection also influences variation of integrated warm water volume above the thermocline in the equatorial Pacific, which is a key ENSO predictor. Thus ICEp2 results in a large increase in the frequency of the largest warm water volumes (Supplementary Fig. <ref type="figure" target="#fig_1">12</ref>), which contributes to an increase in strong El Ninõ.</p><p>After decades of research, there is general, albeit not universal, agreement that the frequency of El Niño events, especially extremely strong El Niño events, will increase under greenhouse warming <ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b34">35</ref> . Since Arctic sea ice is projected to decline dramatically, it is important to assess whether the projected increase in strong El Niño can be connected specifically to Arctic sea-ice loss. Here we assess the occurrence of strong El Niño during 1980-1999 (hereafter HIST), 2020-2039 (RCP85p1), and 2080-2099 (RCP85p2), respectively, using the RCP8.5 CESM large ensemble experiments, and compare these results to our time-slice experiments. The CESM large ensemble simulations use the same model employed in our time-slice model simulations and these three periods are consistent with the three time slices we defined based on sea-ice changes. Not surprisingly, relative to HIST, there is a huge increase in strong El Ninõ events as defined by ENSO indices based on actual SSTs (ONI, Niño3, and Niño4) in RCP85p2, in conjunction with the strong mean global warming in the CESM large ensemble experiments (Fig. <ref type="figure" target="#fig_6">6a</ref> and Table <ref type="table" target="#tab_0">1</ref>). More interestingly, we find that the changes in the zonal and meridional SST gradients that remove the mean tropical Pacific warming indicate an ~97-156% increase in the frequency of occurrence of strong El Ninõ events during 2080-2099 in the CESM large ensemble experiment (Fig. <ref type="figure" target="#fig_6">6b</ref>, <ref type="figure">c</ref> and Table <ref type="table" target="#tab_0">1</ref>).</p><p>Thus the seasonally ice-free condition in our previously described ICEp2 experiment leads to a change in strong El Niño frequency that is ~37-48% of the size of the change in RCP85p2 of the CESM large ensemble experiment, when the mean tropical Pacific warming is removed from both experiments. The above comparisons are based on changes relative to each model experiment's baseline; if the increases in strong El Niño frequency from our time-slice experiments are instead applied to the CESM large ensemble baseline, ENSO increases based on the zonal and meridional gradients in our ICEp2 experiment are larger relative to those discussed above, at ~35-73% of the size of the increase in RCP85p2. Thus, within the CESM model framework applied here, a large fraction of the increase of El Niño due to greenhouse warming is connected to Arctic sea-ice loss specifically.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Both Arctic sea-ice loss and greenhouse gas forcing play a role in influencing the ENSO variability, and the RCP85p2 experiment includes both forcings as well as other feedbacks. To further separate the role of Arctic sea-ice loss and greenhouse gas forcing, we conduct one more numerical experiment using CESM1.2. In this experiment, we fix Arctic sea-ice cover based on the historical simulations during 1980-1999, but allowed a 1% per-year increase in atmospheric CO 2 for 100 years starting from the level of the year 2000 (hereafter ICE1%CO 2 , see "Methods" for details), so that ENSO variability is only influenced by increased atmospheric CO 2 forcing. The ONI index in ICE1%CO 2 , as expected, produces a large increase in the occurrence of extremely strong El Ninõ (Fig. <ref type="figure" target="#fig_5">7a</ref> and Table <ref type="table" target="#tab_0">1</ref>), due again to that the ONI index's direct dependence on the large mean tropical Pacific warming associated with strong global warming induced by increased atmospheric CO 2 . The zonal and meridional SST gradients, in contrast, suggest that the increased greenhouse gas forcing only produces a moderate increase in strong El Nino events, which is not statistically significant (Fig. <ref type="figure" target="#fig_5">7b</ref>, <ref type="figure">c</ref> and Table <ref type="table" target="#tab_0">1</ref>). Importantly, the combination of ICEp2 (Arctic sea-ice loss only) and ICE1%CO 2 (increased atmospheric CO 2 forcing only) can explain more than two third of the frequency change of strong El Ninõ in RCP85p2 (Supplementary Fig. <ref type="figure" target="#fig_3">13</ref>). This suggests the critical role of the seasonally ice-free Arctic in driving significantly more frequent strong El Niño events.</p><p>It has been increasingly recognized that two types of El Ninõ-with larger SST anomalies over the eastern Pacific (EP) and central Pacific (CP), respectively-produce different global impacts. The CP El Ninõ has been suggested to be related to extratropical atmospheric forcing <ref type="bibr" target="#b35">36</ref> , possibly through the PMM. We also examine whether Arctic sea-ice loss affects the occurrence of EP and CP El Ninõs differently. Relative to ICEhist, the occurrence of strong EP El Ninõ does not change significantly in ICEp1, although the strong CP El Ninõ becomes more frequent (Table <ref type="table" target="#tab_0">1</ref>). The seasonally ice-free condition in ICEp2 yields a substantial increase in the frequency of both strong EP and CP El Ninõs, most notably an increase in strong CP El Ninõ events by a factor of 2 (Table <ref type="table" target="#tab_0">1</ref>). Moreover, ICEp2 dramatically increases the coexistence of both types of El Ninõ (the so-called mixed type) by a factor of 6. While we have emphasized how strongly mean tropical warming can influence the frequency of location-based ENSO indices, these comparisons of location-based indices are instructive nonetheless since different teleconnections are associated with each type.</p><p>In summary, a seasonally ice-free Arctic induces marked changes in the tropical Pacific with an El Ninõ-like warming pattern. Strong El Niño events become more frequent, presumably with continued devastating impacts around the globe <ref type="bibr" target="#b36">37</ref> . The seasonally ice-free Arctic also induces changes in ENSO diversity, in favor of CP El Niño events and ENSO events of mixed type with SST anomalies spanning both CP and EP regions. Mixed-type events are an example of a vexing compound extreme event, a class of extreme events that are gaining increasing attention among scientists and decision-makers <ref type="bibr" target="#b37">38</ref> in part due to their potential for novel behavior and societal impacts. Should mixed-type events become more common and more extreme, they could lead to large, yet poorly understood, teleconnections and impacts. Our results indicate that change in strong El Ninõ events may depend on the magnitude and pattern of Arctic sea-ice loss. Although the findings presented here are supported by two different coupled models (CESM1.2 and CCSM4), coordinated experiments, including those that utilize different coupled climate models, different sea-ice constraints, and different model configurations are needed to further quantify relationships between El Ninõ, Arctic sea-ice loss, and other aspects of climate change. Research is also needed to determine the extent to which changes in mid-latitude climate, including variability and extremes, could be linked to changes in ENSO that are themselves partially driven by Arctic sea-ice loss. It is becoming clearer though that climate models need to simulate decreasing Arctic sea ice realistically in order to correctly simulate ENSO variability. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Numerical experiments</head><p>To investigate the impacts of different amounts of Arctic sea-ice loss on El Ninõ events, we perform numerical experiments utilizing CESM1.2, a fully coupled atmosphere, land, ocean, and sea-ice model <ref type="bibr" target="#b38">39</ref> . For the atmospheric component, CAM5 is employed, which includes many improvements in the representation of atmospheric processes (i.e., shallow convection, cloud macro and microphysics, radiation and aerosol) as compared to CAM4 employed in the previous Community Climate System Model (CCSM) to investigate the impacts of Arctic seaice loss. For the ocean and sea-ice components, POP2 and CICE5 are used, and CICE5 includes a range of improved sea-ice physics as compared to CICE4 used in the previous CCSM. The CESM1.2 is run at a spatial resolution of 1.9°× 2.5°for atmosphere and land models and ~1°f or ocean and sea-ice models. Detailed information of each model components and their coupling can be found at <ref type="url" target="http://www.cesm.ucar.edu/models/cesm1.2">http://www.cesm.ucar.   edu/models/cesm1.2</ref>. Previous studies showed that the CESM1.2 can simulate the mean state of the tropics and Arctic reasonably well <ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b40">41</ref> .</p><p>We conduct three main experiments using CESM1.2. The fixed seasonal cycle of Arctic sea-ice concentration is employed in the seaice model component of CESM1.2, generated from the average of historical and projection simulations of the CESM large ensemble project <ref type="bibr" target="#b39">40</ref> , including 40 ensemble members from different initial conditions. The CESM large ensemble mean during 1979-2005 from the historical simulation shows that sea ice has decreasing trends for almost the entire Arctic with pronounced trends in an arc around the periphery of the central Arctic Basin during 1979-2005, which is in good agreement with observations. In the reference experiment (ICEhist), the climatological Arctic sea-ice cover is specified based on the ensemble mean of historical simulations during 1980-1999. In the two sensitivity experiments, Arctic sea-ice cover is specified using the ensemble mean of the RCP8.5 projection simulations during  2020-2039 (ICEp1) and 2080-2099 (ICEp2), respectively. Our model setting allows ocean-atmosphere interactions and ocean dynamics outside the region with prescribed Arctic sea-ice cover as well as ocean dynamics below prescribed Arctic sea-ice cover, but neglects the potential feedbacks from interactions with interactive Arctic sea ice. Sea-ice cover in the Southern Hemisphere is computed by the sea-ice model component of the CESM1.2 model.</p><p>Compared to ICEhist, Arctic sea-ice extent in both ICEp1 and ICEp2 shows a year-round reduction, peaking in magnitude at the end of the melting season (Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>). Spatially, relative to ICEhist, March sea-ice concentration (seasonal maximum) in ICEp1 does not change much, but September ice concentration (seasonal minimum) is significantly reduced in the Arctic Basin (Supplementary Fig. <ref type="figure" target="#fig_0">10</ref>). For ICEp2, there is a dramatic northward retreat of the sea-ice edge in the North Pacific and North Atlantic sectors in March, and the Arctic is ice-free in September. The radiative forcings in all experiments are kept fixed at the level of the year 2000. Each experiment is run for 450 years. Ocean dynamics shows a large adjustment to the fixed Arctic sea ice loss during the first 150-year integration, i.e., the Atlantic Meridional Overturning Circulation reaches an approximate equilibrium response after 150-year integration (Supplementary Fig. <ref type="figure">9</ref>). In this study, we analyze the integration for the last 300 years to avoid the initial adjustment due to the sudden change of sea-ice conditions. Since the prescribed sea-ice conditions repeat annually, but the atmospheric and oceanic initial conditions vary, each year can be considered an ensemble member (300 ensemble members).</p><p>To facilitate the analysis, we also conduct six additional numerical experiments using CESM1.2 (fully coupled model), CCSM4 (different fully coupled model), and CAM5 (stand-alone atmospheric model).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Two additional CESM1.2 experiments</head><p>(1) In the ICEp2NP experiment, we only fix the sea-ice cover in the North Pacific sector using the ensemble mean of the RCP8.5 projection simulation during 2080-2099. Outside the North Pacific sector, sea ice is allowed to evolve dynamically and thermodynamically, as computed by the sea-ice model in CESM1.2. This experiment is run for 450 years.</p><p>(2) In the ICE1%CO 2 experiment, we fix Arctic sea-ice cover using the ensemble mean of historical simulations during 1980-1999, but allowed a 1% per-year increase in atmospheric CO 2 for 100 years starting from the level of the year 2000. Thus the ENSO variability is only influenced by increased greenhouse gas forcing in this experiment. This experiment is run for 100 years.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Two CCSM4 experiments</head><p>We repeat the ICEhist and ICEp2 experiments discussed above using a different coupled model-CCSM4. There are numerous differences in physic packages between CCSM4 and CESM1.2. Using the atmospheric model component as an example, CAM5 of CESM1.2 has a range of enhancements and improvements in the representation of physical processes compared to CAM4 of CCSM4 (in fact, almost all of the physical parameterizations in CAM4 have been changed in CAM5), such as a new moist turbulence scheme, shallow convection scheme, and 3-mode modal aerosol scheme, improved cloud macro and microphysical scheme, and radiation scheme <ref type="bibr" target="#b41">42,</ref><ref type="bibr" target="#b42">43</ref> . Each experiment is run for 450 years with the same spatial resolution as that of CESM1.2.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Two CAM5 experiments</head><p>We conduct two numerical experiments, named ICEhist_CAM5 and ICEp2_CAM5, using a stand-alone atmospheric model-CAM5 <ref type="bibr" target="#b41">42</ref> . ICE-hist_CAM5 (ICEp2_CAM5) is forced with the prescribed Arctic sea-ice cover using the ensemble mean of the historical simulation (RCP8.5 projection) during 1980-1999 (2080-2099). Each experiment is run for 150 years with a horizontal resolution of 1.9 °× 2.5 °.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The CESM large ensemble</head><p>A 40-member ensemble of the CESM simulation for the historical simulation and the projection under the RCP8.5 emission scenario <ref type="bibr" target="#b39">40</ref> are used to assess to what extent the projected increase in strong El Niño in response to increasing greenhouse gases can be attributed to Arctic sea-ice loss by comparing the frequency change of strong El Niño events between our time-slice experiments as described above and the CESM large ensemble experiments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical test</head><p>A nonparametric bootstrap statistical test <ref type="bibr" target="#b43">44</ref> is employed for statistical significance testing of strong El Nino events. Using the index based on the zonal SST gradient as an example, first, we extract samples from time series of the zonal SST gradient calculated from ICEhist using random sampling to generate two new time series. Each time series has 300 samples with different numbers of strong El Ninõ events. We then find the difference in the number of strong El Ninõ events between the two new time series. Secondly, we repeat this bootstrap resampling ten thousand times and obtain ten thousand differences in the number of strong El Ninõ events. We then generate the PDF of ten thousand differences and used the value of the 95th percentile as the criteria. Thirdly, if the number of strong El Ninõ events based on the zonal SST gradient between the sensitivity experiment (i.e., ICEp2) and ICEhist is greater than the above criteria, we conclude that the change in strong El Ninõ occurrence is significant at the 95% confidence level.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Diagnosis of El Ninõ events</head><p>We define two indices to characterize El Ninõ, in order to facilitate comparison of simulated El Ninõ events in different steady climate states. The first index is calculated as the SST difference between the Ninõ3.4 region (5°S-5°N, 170°W-120°W) and the Maritime Continent region (5°S-5°N, 110°E-160°E) where fingerprints of oceanic and atmospheric anomalies have the strongest ENSO-related variability. A comparison of this index (with no attempt to remove the seasonal cycle) and the NOAA Climate Prediction Center's operational Oceanic Niño Index show very good agreement in interannual variability associated with ENSO. The second index is calculated as the SST difference between 2.5°S-2.5°N, 150°W-90°W and 5°N-10°N, 150°W-90°W. A positive index used here physically means that the SST gradient has reversed, thereby favoring tropical convection over the central and eastern Pacific.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Histograms of El Ninõ indices associated with Arctic sea-ice loss experiments. a The Oceanic Ninõ Index, b the zonal sea-surface temperature (SST) gradient in the equatorial Pacific that is defined as the average SST over the Ninõ3.4 region (5°S-5°N, 170°W-120°W) minus the Maritime Continent region (5°S-5°N, 110°E-160°E), and c the meridional SST gradient in the eastern equatorial Pacific that is defined as the average SST over 5°N-10°N, 160°W-100°W minus 2.5°S-2.5°N, 160°W-100°W. Gray, blue, and red bars are the time-slice-coupled model experiment with fixed Arctic sea ice during 1980-1999 (ICEhist), during 2020-2039 (ICEp1), and 2080-2099 (ICEp2), respectively. Each bin represents 0.5 standard deviations of the corresponding SST anomalies or gradients. Black dashed lines represent 1.5 and 2 standard deviations.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Changes in winter sea-level pressure (SLP), and sea-surface temperature (SST) and near-surface winds induced by the seasonally ice-free Arctic. a Difference in SLP (hPa) between the time-slice-coupled model experiments with fixed Arctic sea ice during 2080-2099 (ICEp2) and during 1980-1999 (ICEhist). Contours outline the climatological Aleutian Low and Siberian High based on ICEhist. b Regression of changes in SST (color shaded, °C) and near-surface winds (vector, m s -1 ) on the pressure gradient between the Aleutian Low and Siberian High between ICEp2 and ICEhist. Statistically significant (&gt;95% confidence level) values are marked by gray dots and black vectors.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Responses of winter near-surface winds (m s -1 ) in the tropical Pacific to the seasonally ice-free Arctic. a Difference between the time-slice-coupled model experiment with fixed Arctic sea ice during 2080-2099 (ICEp2) and during 1980-1999 (ICEhist), and (b) difference between the atmosphere-only model experiment with fixed Arctic sea ice during 2080-2099 (ICEp2_CAM5) and during 1980-1999 (ICEhist_CAM5).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Responses of seasonal sea-level pressure to the seasonally ice-free Arctic. a-d Difference between the time-slice-coupled model experiment with fixed Arctic sea ice during 2080-2099 (ICEp2) and during 1980-1999 (ICEhist), and e-h difference between the atmosphere-only model experiment with fixed Arctic sea ice during 2080-2099 (ICEp2_CAM5) and during 1980-1999 (ICEhist_CAM5).The contour interval is 1-hPa, and statistically significant (&gt;95% confidence level) values are marked by gray dots.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Changes in northward oceanic heat transport (OHT) and sea-surface temperature (SST) in the Pacific induced by Arctic sea-ice loss. a The difference in the zonally averaged OHT (PW) between the time-slice-coupled model experiment with fixed Arctic sea ice during 2020-2039 (ICEp1) and during 1980-1999 (ICEhist) (blue line) and between the time-slice-coupled model experiment with fixed Arctic sea ice during 2080-2099 (ICEp2) and ICEhist (red line). b Regression of the zonally averaged SST difference (°C) in the Pacific between ICEp1 and ICEhist (blue line) and between ICEp2 and ICEhist (red line) on the corresponding averaged Pacific OHT in (a). Statistically significant (&gt;95% confidence level) values are marked by stars.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 7 |</head><label>7</label><figDesc>Fig. 7 | Histograms of El Ninõ indices associated with the 1% per-year CO 2 increase experiment (ICE1%CO 2 ). a The Oceanic Ninõ Index, b the zonal seasurface temperature (SST) gradient in the equatorial Pacific, and c the meridional SST gradient. Gray and red bars are the time-slice-coupled model experiment with fixed Arctic sea ice during 1980-1999 (ICEhist) and ICE1%CO 2 , respectively. Each bin represents 0.5 standard deviation of the corresponding SST anomalies or gradients. Black dashed lines represent 1.5 and 2 standard deviations.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 6 |</head><label>6</label><figDesc>Fig. 6 | Histograms of El Ninõ indices associated with greenhouse warming experiments. a The Oceanic Ninõ Index, b the zonal sea-surface temperature (SST) gradient in the equatorial Pacific, and c the meridional SST gradient. Gray, blue, and red bars are the historical simulation during 1980-1999 (HIST), the greenhouse warming experiments during 2020-2039 (RCP85p1) and 2080-2099 (RCP85p2) from the Community Earth System Model large ensemble, respectively. Each bin represents 0.5 standard deviation of the corresponding SST anomalies or gradients. Black dashed lines represent 1.5 and 2 standard deviations.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 |</head><label>1</label><figDesc>Frequency of strong El Ninõ events in the time-slice-coupled model experiment with fixed Arctic sea ice during 1980-1999 (ICEhist, row 2) and the historical simulation during 1980-1999 from the Community Earth System Model (CESM) large ensemble (HIST, row 5)Bold numbers mean that frequency changes are statistically significant (&gt;95% confidence level) based on the nonparametric bootstrap significant test. Frequency changes of strong El Ninõ events in the time-slice-coupled model experiments with fixed Arctic sea ice during 2020-2039 (ICEp1) and 2080-2099 (ICEp2) relative to that of ICEhist (rows 3 and 4), the greenhouse warming experiments during 2020-2039 (RCP85p1) and 2080-2099 (RCP85p2) from the CESM large ensemble relative to that of HIST (rows 6 and 7), and the 1% per-year CO2 increase experiment (ICE1%CO 2 ) relative to that of ICEhist (row 8), i.e., based on the Oceanic Niño Index (ONI) index, strong El Ninõ events occur 14.0% of the time in ICEhist and 21.0% of the time in ICEp2, hence the frequency change is 21.0% minus 14.0%, or 7.0%, as shown in the table. The numbers in parentheses are for extremely strong El Ninõ events.</figDesc><table><row><cell></cell><cell>ONI</cell><cell>Ninõ3</cell><cell>Ninõ4</cell><cell>Zonal sea-surface temperature</cell><cell>Meridional sea-surface temperature</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>gradient</cell><cell>gradient</cell></row><row><cell>ICEhist</cell><cell>14.0% (2.3%)</cell><cell>10.7% (8.0%)</cell><cell>6.0% (0.3%)</cell><cell>14.3% (7.7%)</cell><cell>12.0% (8.7%)</cell></row><row><cell>ICEp1-ICEhist</cell><cell>-0.7% (2.7%)</cell><cell>2.0% (1.3%)</cell><cell>4.3% (0%)</cell><cell>-1.0% (-0.7%)</cell><cell>0.7% (0.3%)</cell></row><row><cell>ICEp2-ICEhist</cell><cell>7.0% (10.7%)</cell><cell>8.3% (6.7%)</cell><cell>13.7% (1.3%)</cell><cell>5.0% (3.0%)</cell><cell>5.0% (4.0%)</cell></row><row><cell>HIST</cell><cell>9.5% (5.0%)</cell><cell>9.1% (4.5%)</cell><cell>10.3% (0.4%)</cell><cell>10.8% (6.9%)</cell><cell>8.6% (5.6%)</cell></row><row><cell>RCP85p1-HIST</cell><cell>13.6% (6.9%)</cell><cell>15.1% (8.4%)</cell><cell>18.1% (15.9%)</cell><cell>1% (1.9%)</cell><cell>2.3% (1.8%)</cell></row><row><cell>RCP85p2-HIST</cell><cell>82.1% (67%)</cell><cell>89.1% (83%)</cell><cell>80% (75.4%)</cell><cell>10.5% (7.9%)</cell><cell>13.5% (9%)</cell></row><row><cell>ICE1%CO 2 -ICEhist</cell><cell>8.0% (11.7%)</cell><cell></cell><cell></cell><cell>2.0% (1.7%)</cell><cell>4.0% (2%)</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2022) 13:4952</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank the three anonymous reviewers for their helpful comments. M.S. and Z.Z. were supported by the <rs type="funder">National Key R&amp;D Program of China</rs> (<rs type="grantNumber">2018YFA0605901</rs>) and <rs type="funder">Chinese Academy of Sciences</rs> <rs type="programName">Strategic Priority Research Program</rs> (<rs type="grantNumber">XDA19070403</rs>). J.L. was supported by the <rs type="funder">NOAA Climate Program Office</rs> (<rs type="grantNumber">NA15OAR4310163</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_R6Nz2SP">
+					<idno type="grant-number">2018YFA0605901</idno>
+				</org>
+				<org type="funding" xml:id="_U8Tw9Bn">
+					<idno type="grant-number">XDA19070403</idno>
+					<orgName type="program" subtype="full">Strategic Priority Research Program</orgName>
+				</org>
+				<org type="funding" xml:id="_gq4cf9a">
+					<idno type="grant-number">NA15OAR4310163</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The CESM large ensemble data are available at <ref type="url" target="https://www.cesm.ucar.edu/projects/community-projects/LENS/data-sets.html">https://www.cesm.ucar.  edu/projects/community-projects/LENS/data-sets.html</ref>. The satelliteobserved Arctic sea-ice data are available at <ref type="url" target="ftp://sidads.colorado.edu/DATASETS/NOAA/G02135">ftp://sidads.colorado.edu/  DATASETS/NOAA/G02135</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Code availability</head><p>The code of the CESM1.2 model used in this study is available at <ref type="url" target="http://www.cesm.ucar.edu/models/cesm1.2">http://  www.cesm.ucar.edu/models/cesm1.2</ref>. The code of the CCSM4 model used in this study is available <ref type="url" target="https://www.cesm.ucar.edu/models/ccsm4.0">https://www.cesm.ucar.edu/models/  ccsm4.0</ref>. Other codes used here are available from the corresponding author upon request.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>J.L. conceived the study and wrote the manuscript. J.L., M.S., and Z.Z. performed the model experiments, data analysis, and prepared figures. R.H., Y.H., and S.-P.X. participated in constructive discussions and helped improve the manuscript. All authors contributed to the final version of the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head><p>Supplementary information The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-022-32705-2">https://doi.org/10.1038/s41467-022-32705-2</ref>.</p><p>Correspondence and requests for materials should be addressed to Jiping Liu.</p><p>Peer review information Nature Communications thanks Christine Chung and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Peer reviewer reports are available.</p><p>Reprints and permission information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p><p>Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/  licenses/by/4.0/</ref>. © The Author(s) 2022</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Arctic sea ice variability and trends</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cavalieri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Parkinson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cryosphere</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="881" to="889" />
+			<date type="published" when="1979">1979-2010. 2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">A database for depicting Arctic sea ice variations back to 1850</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Walsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fetterer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Scott Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chapman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geographical Rev</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="89" to="107" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Arctic sea-ice variability during the instrument era</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Brennan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hakim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Blanchard-Wrigglesworth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page">86843</biblScope>
+			<date type="published" when="2019">2019. 2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Arctic amplification is caused by sea-ice loss under increasing CO 2</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">121</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Reducing spread in climate model projections of a September ice-free Arctic</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Horton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="12571" to="12576" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">When will the summer Arctic be nearly sea ice free?</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Overland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="2097" to="2101" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Observed Arctic sea-ice loss directly follows anthropogenic CO 2 emission</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Notz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stroeve</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">354</biblScope>
+			<biblScope unit="page" from="747" to="750" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Arctic sea ice in CMIP6</title>
+		<author>
+			<persName><surname>Simip Community</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page">86749</biblScope>
+			<date type="published" when="2019">2019. 2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Sea-ice-free Arctic during the last interglacial supports fast future loss</title>
+		<author>
+			<persName><forename type="first">M.-V</forename><surname>Guarino</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Clim. Chang</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="928" to="932" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The interconnected global climate system-a review of tropical-polar teleconnections</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Yuan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kaplan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cane</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="5765" to="5792" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">The influence of ENSO on Arctic sea ice in large ensembles and observations</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Clancy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Blanchard-Wriggleworth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="9585" to="9604" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The role of ocean heat transport in the global climate response to projected Arctic sea ice loss</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Tomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deser &amp; Sun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="6841" to="6859" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The effect of Arctic sea ice loss on the Hadley circulation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Chemke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Polvani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Deser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="963" to="972" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Influence of Arctic sea-ice variability on Pacific trade winds</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kennel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Yulaeva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="2824" to="2834" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Impact of declining Arctic sea ice on winter snowfall</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Curry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Horton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="4074" to="4079" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Robust Arctic sea-ice influence on the frequent Eurasian cold winters in past decades</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Watanabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shiogama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Inoue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kimoto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Geosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="869" to="873" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Response of the wintertime northern hemisphere atmospheric circulation to current and projected Arctic sea ice decline</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Peings</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Magnusdottir</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="244" to="264" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Simulated atmospheric response to regional and Pan-Arctic sea-ice loss</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Screen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="3945" to="3962" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Does ocean coupling matter for the northern extratropical response to projected Arctic sea ice loss?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Deser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Tomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Screen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="2149" to="2157" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Future loss of Arctic sea-ice cover could drive a substantial decrease in California&apos;s rainfall</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cvijanovic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">1947</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Fast response of the tropics to an abrupt loss of Arctic sea ice via ocean dynamics</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Deser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Tomas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="4264" to="4272" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Tropical climate responses to projected Arctic and Antarctic sea ice loss</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>England</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Polvani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Deser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Geosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="275" to="281" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Global warming and the weakening of tropical circulation</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vecchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Soden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="4316" to="4340" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Increasing frequency of extreme El Ninõ events due to greenhouse warming</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Cai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Clim. Change</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="111" to="1116" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Arctic sea ice loss as a potential trigger for central Pacific El Ninõ events</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page">87028</biblScope>
+			<date type="published" when="2020">2020. 2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">The Pacific meridional mode and ENSO: a review</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Amaya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Clim. Change Rep</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="296" to="307" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A coupled ocean-atmosphere model of relevance to the ITCZ in the eastern Pacific</title>
+		<author>
+			<persName><forename type="first">S.-P</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Philander</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Tellus</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="340" to="350" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The role of the windevaporation-sea surface temperature feedback as a thermodynamics pathway for the equatorward propagation of high-latitude sea ice-induced cold anomalies</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mahajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Saravanan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1350" to="1361" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Interhemispheric thermal gradient and tropical Pacific climate</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page">14704</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Sensitivity of the tropical climate to an interhemispheric thermal gradient: the role of tropical ocean dynamics</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Talento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Barreiro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Earth Syst. Dynam</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="285" to="297" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Remarkable separability of circulation response to Arctic sea ice loss and green-house gas forcing</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mccusker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Geophys. Res. Lett</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="7955" to="7964" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Respective roles of direct GHG radiative forcing and induced Arctic sea ice loss on the Northern Hemisphere atmospheric circulation</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Oudar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clim. Dyn</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="3693" to="3713" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">An equatorial ocean recharge paradigm for ENSO. Part I: conceptual model</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Jin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Atmos. Sci</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="811" to="829" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Increased variability of eastern Pacific El Nino under greenhouse warming</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Cai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">564</biblScope>
+			<biblScope unit="page" from="201" to="206" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Historical change of El Nino properties sheds light on future changes of extreme El Nino</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl Acad. Sci</title>
+		<meeting>Natl Acad. Sci<address><addrLine>USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="22512" to="22517" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Relationships between extratropical sea level pressure variations and the central-pacific and eastern-pacific types of ENSP</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="708" to="720" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b36">
+	<analytic>
+		<title level="a" type="main">ENSO as an integrating concept in Earth science</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mcphaden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zebiak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Glantz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">314</biblScope>
+			<biblScope unit="page" from="1740" to="1745" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Understanding and managing connected extreme events</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Raymond</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Clim. Chang</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="611" to="621" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b38">
+	<analytic>
+		<title level="a" type="main">The Community Earth System Model: a framework for collaborative research</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hurrell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bull. Am. Meteorol. Soc</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="1339" to="1360" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b39">
+	<analytic>
+		<title level="a" type="main">The Community Earth System Model (CESM) large ensemble project: a community resource for studying climate change in the presence of internal climate variability</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bull. Am. Meteorol. Soc</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="1333" to="1349" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Evaluating climate models with the CLIVAR 2020 ENSO metrics package</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Planton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bull. Am. Meteorol. Soc</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page" from="193" to="E217" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b41">
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><surname>Neale</surname></persName>
+		</author>
+		<idno>No. NCAR/TN-486+STR</idno>
+		<title level="m">Description of The NCAR Community Atmosphere Model (CAM5)</title>
+		<imprint>
+			<publisher>National Center for Atmospheric Research</publisher>
+			<date type="published" when="2012">2012</date>
+			<biblScope unit="page">289</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">Technical Report</note>
+</biblStruct>
+
+<biblStruct xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Climate change projections In CESM1 (CAM5) compared to CCSM4</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Meehl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clim</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="6287" to="6308" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Bootstrap methods for developing predictive models</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Austin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. Stat</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="131" to="137" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

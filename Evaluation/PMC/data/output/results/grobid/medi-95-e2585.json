@@ -1,0 +1,1185 @@
+{
+  "level": "paragraph",
+  "biblio": {
+    "title": "Comparison of Sagittal Spinopelvic Alignment in Patients With Ankylosing Spondylitis and Thoracolumbar Fracture",
+    "authors": [
+      "Tao Pan",
+      "Bang-Ping Qian",
+      "Yong Qiu"
+    ],
+    "doi": "10.1097/md.0000000000002585",
+    "hash": "D896B559B4E0C8709681855F7917A306",
+    "publication_date": "2016-01",
+    "publication_year": 2016,
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "journal": "Medicine",
+    "abstract": [
+      {
+        "id": 0,
+        "text": "This article is a comparative study. The aim of the study is to investigate the difference of sagittal alignment of the pelvis and spine between patients with thoracolumbar kyphosis secondary to ankylosing spondylitis (AS) and thoracolumbar fracture, and to evaluate the role of sacropelvic component in AS patients' adaption to the changes in sagittal alignment.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 1,
+        "text": "Advanced stages of AS are often associated with thoracolumbar kyphosis, resulting in an abnormal spinopelvic balance and pelvic morphology, whereas thoracolumbar fractures may lead to major kyphosis with a potential compromise of the spinal canal, which can cause an abnormal spinopelvic balance. Until now, the comparison of that sagittal alignment between AS and thoracolumbar fracture is not found in the literature.",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 2,
+        "text": "This study included 30 cases of AS and 30 cases of thoracolumbar fracture. Sagittal spinal and pelvic parameters were measured from the standing lateral radiograph, and the following 11 radiological parameters were measured, including global kyphosis (GK), thoracic kyphosis (TK), C7 tilt (C7T), sagittal vertical axis (SVA), spino-pelvic angle (SSA), lumbar lordosis (LL), upper arc of lumbar lordosis (ULL), lower arc of lumbar lordosis (LLL), pelvic incidence (PI), sacrum slope (SS), pelvic tilt (PT), and T9 tilt (T9T). Analysis of variance was used in the comparison of each dependent variable between the 2 cohorts. The relationship between sagittal spinal alignment and pelvic morphology of AS patients was determined via Pearson correlation coefficient (r).",
+        "coords": [],
+        "refs": []
+      },
+      {
+        "id": 3,
+        "text": "Compared with the thoracolumbar fracture group, AS patients had significantly lower C7T,",
+        "coords": [],
+        "refs": []
+      }
+    ]
+  },
+  "body_text": [
+    {
+      "id": "p_028271a8",
+      "text": "A standing posture contains a delicate balance between the spine and pelvis. 1 In order to minimize energy expenditure, a stable and compensated posture is obtained when these adjacent body segments are related and aligned closely. 2,3 The sagittal balance is characterized by both pelvic and spinal parameters, 4 and there has been an increasing recognition of the importance to evaluate the relationships between sagittal spinal and pelvic parameters. 1,2,5 -9 To date, some radiographical parameters are used to depict the spine, such as thoracic kyphosis (TK) and lumbar lordosis (LL). 10,11 In addition, Legaye et al 12 introduced 3 angles to assess the shape and orientation of the pelvis: pelvic tilt (PT), sacral slope (SS), and pelvic incidence (PI), due to the relation PI ¼ PT þ SS.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b0",
+          "text": "1",
+          "offset_start": 77,
+          "offset_end": 78
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2,",
+          "offset_start": 232,
+          "offset_end": 234
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3",
+          "offset_start": 234,
+          "offset_end": 235
+        },
+        {
+          "type": "bibr",
+          "target": "#b3",
+          "text": "4",
+          "offset_start": 312,
+          "offset_end": 313
+        },
+        {
+          "type": "bibr",
+          "target": "",
+          "text": "1,2,5 -9",
+          "offset_start": 454,
+          "offset_end": 462
+        },
+        {
+          "type": "bibr",
+          "target": "#b9",
+          "text": "10,",
+          "offset_start": 590,
+          "offset_end": 593
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11",
+          "offset_start": 593,
+          "offset_end": 595
+        },
+        {
+          "type": "bibr",
+          "target": "#b11",
+          "text": "12",
+          "offset_start": 622,
+          "offset_end": 624
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_adc54426",
+      "text": "Ankylosing spondylitis (AS) is an inflammatory arthritis, which is characterized clinically by pain and stiffness of the back, and radiologically by arthritic changes in the sacroiliac joints and the entire spine. 13,14 In the early stage of the disease, the sacroiliac joints are first involved, 15 whereas advanced stages of AS are often characterized by a progressive stiffening of the spine and thorax. 16 During the course of AS, the sagittal balance of the patient deteriorates, leading to a rigid thoracolumbar kyphosis. 17 A severe thoracolumbar kyphotic deformity causes a downward tilt of the head and face and an anterior movement of the patient's trunkal center of mass. 18 In order to compensate for the sagittal imbalance, the patient retroverts the pelvis positioning the hips in extension, flexes the ankles and the knees, and tilts the entire rigid segment of the spine backwards. 19 Compared with flexion of the ankles and the knees, extension of the hips is much easier to be measured from the standing posterior-anterior and lateral radiographs of the entire spine, therefore becoming the mostly investigated parameter in the analysis of patients' compensation in sagittal alignment. 20 AS patients have an abnormal spinopelvic balance and pelvic morphology, but the role of sacropelvic component in their adaption to the changes in sagittal alignment is still under investigation. 17,19 Thoracolumbar fractures may lead to major kyphosis with a potential compromise of the spinal canal, which can cause an abnormal spinopelvic balance. Until now, however, no published study has analyzed the spinopelvic morphology in AS patients with thoracolumbar kyphosis. Hence, the objectives of the present study were to investigate the difference of sagittal alignment of the pelvis and spine between patients with thoracolumbar kyphosis secondary to AS and thoracolumbar fracture, and to evaluate the role of sacropelvic component in AS patients' adaption to the changes in sagittal alignment.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b12",
+          "text": "13,",
+          "offset_start": 214,
+          "offset_end": 217
+        },
+        {
+          "type": "bibr",
+          "target": "#b13",
+          "text": "14",
+          "offset_start": 217,
+          "offset_end": 219
+        },
+        {
+          "type": "bibr",
+          "target": "#b14",
+          "text": "15",
+          "offset_start": 297,
+          "offset_end": 299
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16",
+          "offset_start": 407,
+          "offset_end": 409
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17",
+          "offset_start": 528,
+          "offset_end": 530
+        },
+        {
+          "type": "bibr",
+          "target": "#b17",
+          "text": "18",
+          "offset_start": 683,
+          "offset_end": 685
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19",
+          "offset_start": 898,
+          "offset_end": 900
+        },
+        {
+          "type": "bibr",
+          "target": "#b19",
+          "text": "20",
+          "offset_start": 1204,
+          "offset_end": 1206
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17,",
+          "offset_start": 1402,
+          "offset_end": 1405
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19",
+          "offset_start": 1405,
+          "offset_end": 1407
+        }
+      ],
+      "head_section": "INTRODUCTION"
+    },
+    {
+      "id": "p_51e73831",
+      "text": "A total of 30 patients with AS were included in this study from December 2008 to November 2012. The inclusion criteria were as follows: (1) patients had global kyphosis (GK) 21 ranging from 40 to 1208; (2) no scoliosis or with a coronal curve <108. Patients having previous spinal surgery, pseudarthorosis, discitis, or spinal fractures were excluded from the study. The diagnosis of AS was established by laboratory tests, radiographic features, and clinical features. There were 26 men and 4 women with an average age of 35.0 years (range, 19-62 years). Another thoracolumbar fracture group, including 11 men and 19 women, was also enrolled for comparison of sagittal spinopelvic alignment. The age ranged from 20 to 79 years and the average age was 51.7 years. The inclusion criteria were: (1) age ! 18 years, and with a thoracolumbar fracture > 3 months; (2) patients had a thoracolumbar kyphosis resulting from thoracolumbar fracture, with the apex located between T10 and L3; (3) no scoliosis or with a coronal curve <158. Patients with leg length discrepancy of >1 cm were excluded. None of these people had a prior spine surgery, history of chronic back pain, or any neurological deficit. The study was approved by the Clinical Research Ethics Committee of our hospital.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Subjects"
+    },
+    {
+      "id": "p_43044aef",
+      "text": "Standing posterior-anterior and lateral radiographs of the entire spine were obtained from patients with AS and thoracolumbar fracture in the fist-on-clavicle position. 22 All the xray films were acquired in digital format. Using Surgimap (Spine Software, version 1.1.2, New York, NY), parameters related to sagittal spinopelvic alignment were then measured by the same spine surgeon. Duplicate measurements were taken for each parameter, and the average values were calculated. Measurements in the sagittal plane included (Figures 1 and 2):",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b21",
+          "text": "22",
+          "offset_start": 169,
+          "offset_end": 171
+        }
+      ],
+      "head_section": "Radiological Assessment"
+    },
+    {
+      "id": "p_e874b730",
+      "text": "(1) C7 tilt (C7T): 16 the angle between the horizontal plane and the line joining the center of C7 vertebral body and the center of the sacral endplate. (2) Spino-sacral angle (SSA): 16 the angle between the sacral endplate and the line joining the center of C7 vertebral body and the center of the sacral endplate. (3) Sagittal vertical axis (SVA): 16,23,24 distance between the C7 plumb line (C7PL) and the posterior superior corner of S1, positive when C7PL fell in front of S1 and negative when C7PL fell behind of S1.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16",
+          "offset_start": 19,
+          "offset_end": 21
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16",
+          "offset_start": 183,
+          "offset_end": 185
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16,",
+          "offset_start": 350,
+          "offset_end": 353
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23,",
+          "offset_start": 353,
+          "offset_end": 356
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "24",
+          "offset_start": 356,
+          "offset_end": 358
+        }
+      ],
+      "head_section": "Radiological Assessment"
+    },
+    {
+      "id": "p_31008b60",
+      "text": "(4) Global kyphosis (GK): 21,24 the Cobb angle between the superior endplate of the most tilted vertebra cranially and the inferior endplate of the most tilted vertebra caudally. (5) Thoracic kyphosis (TK): 23,25 the angle between the upper end plate of T5 and the lower end plate of T12. (6) Lumbar lordosis (LL): 23,25 the angle between the upper end plate of L1 and the lower end plate of S1. (7) Upper arc of the lumbar lordosis (ULL): 2,3,26 the angle between the tangent line to the vertical axis at the apex of the lumber curve and the upper end plate of L1. (8) Lower arc of the lumbar lordosis (LLL) 2,3,26 : the angle between the tangent to the vertical axis at the apex of the lumber curve and the upper end plate of S1. (9) Pelvic incidence (PI) 11,27 : the angle between the line vertical to the sacral plate at its midpoint and the line linking this point with the axis of the femoral heads. (10) Pelvic tilt (PT) 27,28 : the angle between the line linking the midpoint of the sacral plate with the femoral head axis and the vertical axis. (11) Sacral slope (SS) 27,28 : the angle between the upper plate of S1 and a horizontal line. In geometry, LLL equals to SS. (12) T9 tilt (T9T) 11 : the angle between the vertical axis passing through the middle of both femoral heads' centers and an axe passing through the center of T9 vertebral body.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b20",
+          "text": "21,",
+          "offset_start": 26,
+          "offset_end": 29
+        },
+        {
+          "type": "bibr",
+          "target": "#b23",
+          "text": "24",
+          "offset_start": 29,
+          "offset_end": 31
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23,",
+          "offset_start": 207,
+          "offset_end": 210
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "25",
+          "offset_start": 210,
+          "offset_end": 212
+        },
+        {
+          "type": "bibr",
+          "target": "#b22",
+          "text": "23,",
+          "offset_start": 315,
+          "offset_end": 318
+        },
+        {
+          "type": "bibr",
+          "target": "#b24",
+          "text": "25",
+          "offset_start": 318,
+          "offset_end": 320
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2,",
+          "offset_start": 440,
+          "offset_end": 442
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3,",
+          "offset_start": 442,
+          "offset_end": 444
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26",
+          "offset_start": 444,
+          "offset_end": 446
+        },
+        {
+          "type": "bibr",
+          "target": "#b1",
+          "text": "2,",
+          "offset_start": 609,
+          "offset_end": 611
+        },
+        {
+          "type": "bibr",
+          "target": "#b2",
+          "text": "3,",
+          "offset_start": 611,
+          "offset_end": 613
+        },
+        {
+          "type": "bibr",
+          "target": "#b25",
+          "text": "26",
+          "offset_start": 613,
+          "offset_end": 615
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11,",
+          "offset_start": 758,
+          "offset_end": 761
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27",
+          "offset_start": 761,
+          "offset_end": 763
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27,",
+          "offset_start": 928,
+          "offset_end": 931
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28",
+          "offset_start": 931,
+          "offset_end": 933
+        },
+        {
+          "type": "bibr",
+          "target": "#b26",
+          "text": "27,",
+          "offset_start": 1077,
+          "offset_end": 1080
+        },
+        {
+          "type": "bibr",
+          "target": "#b27",
+          "text": "28",
+          "offset_start": 1080,
+          "offset_end": 1082
+        },
+        {
+          "type": "bibr",
+          "target": "#b10",
+          "text": "11",
+          "offset_start": 1198,
+          "offset_end": 1200
+        }
+      ],
+      "head_section": "Radiological Assessment"
+    },
+    {
+      "id": "p_e6a9e1c1",
+      "text": "Statistical analyses were performed using SPSS 13.0 statistical software (SPSS Inc, Chicago, IL). Statistical data are presented as mean AE SD. In the present study, an independentsamples t test was used in the comparison of 2 groups. The relationship between 2 variables was determined via Pearson correlation coefficient (r). Difference was regarded as significant when the P value was < 0.05.",
+      "coords": [],
+      "refs": [],
+      "head_section": "Statistical Analysis"
+    },
+    {
+      "id": "p_0bb7a841",
+      "text": "The geometric parameters of sagittal spinal and pelvic alignment of the 2 groups were listed in Table 1. Compared with the thoracolumbar fracture group, AS patients had significantly lower C7T, SSA, LL, LLL, and SS (P < 0.001 for C7T; P < 0.001 for SSA; P ¼ 0.001 for LL; P < 0.001 for LLL; and P < 0.001 for SS), whereas in terms of SVA and PT, AS patients had an obviously higher value than those of thoracolumbar fracture patients (P < 0.001 for SVA; and P < 0.001 for PT). However, no significant differences in GK, ULL, PI, or T9T were found between the 2 groups (P ¼ 0.490 for GK; P ¼ 0.406 for ULL; P ¼ 0.323 for PI; and P ¼ 0.069 for T9T). And Figure 3 showed the comparison of sagittal alignment between AS patient and thoracolumbar fracture patient.",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_da582508",
+      "text": "The correlation between sagittal spine parameters and the pelvic measurements for AS patients is shown in Table 2. SS was found to be significantly correlated with SVA, SSA, and LL (P < 0.05 for SVA; P < 0.05 for SSA; P < 0.001 for LL). PT was found to be significantly correlated with SSA and LL (P < 0.05 for SSA; P < 0.001 for LL). Also, PI was just observed to have significant correlation with LL (P < 0.05).",
+      "coords": [],
+      "refs": [],
+      "head_section": "RESULTS"
+    },
+    {
+      "id": "p_c4c7ae48",
+      "text": "Several studies have reported that the sagittal profile of the spine and pelvis influences the standing balance of healthy adult importantly. 5,7,8 Berthonnaud et al 2 proposed the concept of a linear chain linking the head to the pelvis to maintain a stable posture with minimum energy expenditure. Investigation of the spino-pelvic parameters provides for better understanding of the main compensatory mechanisms in patients with sagittal imbalance disorders.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b4",
+          "text": "5,",
+          "offset_start": 142,
+          "offset_end": 144
+        },
+        {
+          "type": "bibr",
+          "target": "#b6",
+          "text": "7,",
+          "offset_start": 144,
+          "offset_end": 146
+        },
+        {
+          "type": "bibr",
+          "target": "#b7",
+          "text": "8",
+          "offset_start": 146,
+          "offset_end": 147
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_830e490e",
+      "text": "It has been shown that patients with AS have an abnormal spinopelvic balanceand pelvicmorphology. 17,19 Duringthe course of AS, the thoracic kyphosis increased and the lumbar lordosis decreased, which dramatically restrict patients' daily life, such as interpersonal communication and the activities of walking. 29 In addition, the thoracolumbar kyphosis may cause significant sagittal imbalance. Debarge et al 16 reported that compared with those of normal controls, AS patients' SSA and C7T significantly decreased. Min et al 30 observed a mean SVA value of 106.8 mm through a retrospective study of 11 AS patients. To the authors' knowledge, no data have documented the spinopelvic morphology in AS patients with thoracolumbar kyphosis. Therefore, the aims of this study were to compare the sagittal lumbosacral spine morphologybetween patientswithASand thoracolumbarfracture, and to illustrate the role of sacropelvic component in AS patients' adjust to the changes in sagittal alignment. C7T is the angle between the horizontal plane and the line joining the center of C7 vertebral body and the center of the sacral endplate. SSA is the angle between the sacral endplate and the line joining the center of C7 vertebral body and the center of the sacral endplate. SVA is the distance between the C7 plumb line (C7PL) and the posterior superior corner of S1. GK is the Cobb angle between the upper endplate of the most tilted vertebra cranially and the lower endplate of the most tilted vertebra caudally. TK is the angle between the superior end plate of T5 and the inferior end plate of T12. LL is the angle between the superior end plate of L1 and the superior end plate of S1. ULL is the angle between the tangent line to the vertical axis at the apex of the lumber curve and the superior end plate of L1. LLL is the angle between the tangent to the vertical axis at the apex of the lumber curve and the superior end plate of S1. C7PL ¼ C7 plumb line, C7T ¼ C7 tilt, GK ¼ global kyphosis, LL ¼ lumbar lordosis, LLL ¼ lower arc of lumbar lordosis, SSA ¼ spino-pelvic angle, SVA ¼ sagittal vertical axis, TK ¼ thoracic kyphosis, ULL ¼ upper arc of lumbar lordosis.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17,",
+          "offset_start": 98,
+          "offset_end": 101
+        },
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19",
+          "offset_start": 101,
+          "offset_end": 103
+        },
+        {
+          "type": "bibr",
+          "target": "#b28",
+          "text": "29",
+          "offset_start": 312,
+          "offset_end": 314
+        },
+        {
+          "type": "bibr",
+          "target": "#b15",
+          "text": "16",
+          "offset_start": 411,
+          "offset_end": 413
+        },
+        {
+          "type": "bibr",
+          "target": "#b29",
+          "text": "30",
+          "offset_start": 528,
+          "offset_end": 530
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_af07446e",
+      "text": "In the present study, both AS and thoracolumbar fracture patients had large global kyphosis. Nevertheless, in AS patients, SSA and C7T were significantly lower than those in thoracolumbar fracture patients; besides, AS patients had obviously higher SVA values than thoracolumbar fracture patients. Although PI was approaching in these 2 groups, AS patients had remarkably higher PT and lower SS when compared with thoracolumbar fracture patients, showing that different compensation patterns in terms of pelvic parameters might exist. The lumbar spine of AS patients could not compensate for increased thoracic kyphosis in the proximal region because of the loss of lumbar lordosis. Therefore, in order to compensate for the thoracolumbar kyphosis and to maintain a horizontal gaze, AS patients must depend more on pelvic retroversion through hip extension or ankle and the knee flexion. 19 In the present study, the lumbar lordosis was much higher in thoracolumbar fracture patients (36.38 AE 16.88) than in AS patients (20.78 AE 20.958). From this study, we can see that thoracolumbar fracture patients' pelvis and hips may not work in compensation for the localized thoracolumbar kyphosis, as they could have subsequent increase in lumbar lordosis to compensate for the localized thoracolumar kyphosis to achieve spinal balance, which is different from AS patients.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b18",
+          "text": "19",
+          "offset_start": 888,
+          "offset_end": 890
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_1e4b078d",
+      "text": "Compared with thoracolumbar fracture patients, AS patients had significantly higher SVA values and lower SS values. The Pearson correlation coefficient showed that SS was the only parameter significantly correlated with SVA, indicating that AS patients with lower SS could be more potential to have sagittal imbalance. Also, we can see that PT and SS were correlated with SSA and LL in this study. Several previous studies had reported that the SS angle is an essential component of overall sagittal alignment, 31 which can be predictive of patients' ability to compensate the sagittal imbalance. Pelvic tilting is the first way of compensation when the kyphosis occurs on a rigid spine of AS patient, 17 which decreases the SS and increases the horizontal length between the femoral heads and the sacral plate.",
+      "coords": [],
+      "refs": [
+        {
+          "type": "bibr",
+          "target": "#b30",
+          "text": "31",
+          "offset_start": 511,
+          "offset_end": 513
+        },
+        {
+          "type": "bibr",
+          "target": "#b16",
+          "text": "17",
+          "offset_start": 702,
+          "offset_end": 704
+        }
+      ],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_b2622ecf",
+      "text": "To the best of our knowledge, this is the first study to systematically investigate the difference of sagittal lumbosacral spine morphology between patients with thoracolumbar kyphosis secondary to AS and thoracolumbar fracture. However, 1 limitation of the present study is that the ages were not matched perfectly between AS patients and thoracolumbar fracture patients.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    },
+    {
+      "id": "p_1eb8caee",
+      "text": "In conclusion, this study demonstrated that there were significant differences in sagittal alignment of the pelvis and spine between patients with AS and thoracolumbar fracture, and changes in pelvic morphology compensated more in AS patients for a thoracolumbar kyphosis. In addition, we can see that AS patients with lower SS could be more likely to have sagittal imbalance. These findings may be helpful for better understanding of sagittal alignment in patients with thoracolumbar kyphosis secondary to AS. FIGURE 2. Sagittal pelvic parameters were measured from the standing lateral radiograph. PI is the angle between the line perpendicular to the sacral plate at its midpoint and the line connecting this point to the axis of the femoral heads. PT is the angle between the line connecting the midpoint of the sacral plate to the femoral head axis and the vertical axis. SS is the angle between the superior plate of S1 and a horizontal line. T9T is the angle between the vertical axis passing through the middle of both femoral heads' centers and an axe passing through the center of T9 vertebral body. PI ¼ pelvic incidence, PT ¼ pelvic tilt, SS ¼ sacrum slope, T9T ¼ T9 tilt.",
+      "coords": [],
+      "refs": [],
+      "head_section": "DISCUSSION"
+    }
+  ],
+  "figures_and_tables": [
+    {
+      "id": "fig_0",
+      "label": "1",
+      "head": "FIGURE 1 .",
+      "type": "figure",
+      "desc": "FIGURE 1. A 46-year-old man with ankylosing spondylitis. Sagittal spinal parameters were measured from the standing lateral radiograph. C7T is the angle between the horizontal plane and the line joining the center of C7 vertebral body and the center of the sacral endplate. SSA is the angle between the sacral endplate and the line joining the center of C7 vertebral body and the center of the sacral endplate. SVA is the distance between the C7 plumb line (C7PL) and the posterior superior corner of S1. GK is the Cobb angle between the upper endplate of the most tilted vertebra cranially and the lower endplate of the most tilted vertebra caudally. TK is the angle between the superior end plate of T5 and the inferior end plate of T12. LL is the angle between the superior end plate of L1 and the superior end plate of S1. ULL is the angle between the tangent line to the vertical axis at the apex of the lumber curve and the superior end plate of L1. LLL is the angle between the tangent to the vertical axis at the apex of the lumber curve and the superior end plate of S1. C7PL ¼ C7 plumb line, C7T ¼ C7 tilt, GK ¼ global kyphosis, LL ¼ lumbar lordosis, LLL ¼ lower arc of lumbar lordosis, SSA ¼ spino-pelvic angle, SVA ¼ sagittal vertical axis, TK ¼ thoracic kyphosis, ULL ¼ upper arc of lumbar lordosis.",
+      "note": "",
+      "coords": [
+        {
+          "x": 3.0,
+          "y": 112.08,
+          "width": 74.61,
+          "height": 336.2
+        }
+      ]
+    },
+    {
+      "id": "fig_1",
+      "label": "3",
+      "head": "FIGURE 3 .",
+      "type": "figure",
+      "desc": "FIGURE 3. A comparison of sagittal spinopelvic alignment between AS patients (A) and thoracolumbar fracture patients (B). AS ¼ ankylosing spondylitis.",
+      "note": "",
+      "coords": [
+        {
+          "x": 5.0,
+          "y": 112.08,
+          "width": 74.61,
+          "height": 336.2
+        }
+      ]
+    },
+    {
+      "id": "bbdd4e28",
+      "label": "",
+      "head": "",
+      "type": "figure",
+      "desc": "",
+      "note": "",
+      "coords": [
+        {
+          "x": 4.0,
+          "y": 41.78,
+          "width": 74.61,
+          "height": 228.2
+        }
+      ]
+    },
+    {
+      "id": "tab_1",
+      "label": "1",
+      "head": "TABLE 1 .",
+      "type": "table",
+      "desc": "Comparison of Sagittal and Pelvic Parameters Between Different Groups AE 4.25 AS ¼ ankylosing spondylitis, C7T ¼ C7 tilt, GK ¼ global kyphosis, LL ¼ lumbar lordosis, LLL ¼ lower arc of LL, PI ¼ pelvic incidence, PT ¼ pelvic tilt, SS ¼ sacrum slope, SSA ¼ spino-sacral angle, SVA ¼ sagittal vertical axis, T9T ¼ T9 tilt, TK ¼ thoracic kyphosis, ULL ¼ upper arc of LL.",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "",
+            "Thoracolumbar"
+          ],
+          [
+            "",
+            "AS Group",
+            "Fracture Group"
+          ],
+          [
+            "Age C7T (8) SSA (8) SVA (mm)",
+            "35 AE 9.99 78.3 AE 9.33 91.6 AE 22.65 94.5 AE 58.44",
+            "Ã 51.7 AE 14.81 Ã 88 AE 2.70 Ã 119.1 AE 9.03 8.0 AE 23.32 Ã"
+          ],
+          [
+            "GK (8)",
+            "58.4 AE 16.55",
+            "58.3 AE 15.11"
+          ],
+          [
+            "TK (8) LL (8)",
+            "33.1 AE 13.14 20.7 AE 20.95",
+            "32.2 AE 17.94 36.3 AE 16.8 Ã"
+          ],
+          [
+            "ULL (8) LLL (8)",
+            "2.5 AE 13.39 18.1 AE 11.91",
+            "7.3 AE 11.34 29.0 AE 9.72 Ã"
+          ],
+          [
+            "PI (8) PT (8) SS (8)",
+            "44.6 AE 8.47 26.5 AE 10.30 18.1 AE 11.91",
+            "45.8 AE 11.96 Ã 17.5 AE 6.65 29.0 AE 9.72 Ã"
+          ],
+          [
+            "T9T (8)",
+            "10.0 AE 6.48",
+            "12.1"
+          ]
+        ],
+        "metadata": {
+          "row_count": 8,
+          "column_count": 3,
+          "has_headers": false
+        }
+      },
+      "note": "Ã P < 0.05 for comparison between the AS group and the thoracolumbar fracture group.",
+      "coords": []
+    },
+    {
+      "id": "tab_2",
+      "label": "2",
+      "head": "TABLE 2 .",
+      "type": "table",
+      "desc": "Correlation Coefficient (r) Between Sagittal Spine Parameters and Pelvic Measures for AS Patients",
+      "content": {
+        "headers": [],
+        "rows": [
+          [
+            "Correlation Coefficiency (r)",
+            "P I",
+            "P T",
+            "S S"
+          ],
+          [
+            "C7T (8) SSA (8) SVA (mm)",
+            "0.071 0.149 À0.059",
+            "À0.289 À0.426 Ã À0.312",
+            "0.300 Ã 0.475 À0.312 Ã"
+          ],
+          [
+            "GK (8)",
+            "À0.219",
+            "À0.065",
+            "À0.100"
+          ],
+          [
+            "TK (8)",
+            "0.025",
+            "À0.355",
+            "0.324"
+          ],
+          [
+            "LL (8)",
+            "0.372",
+            "",
+            ""
+          ]
+        ],
+        "metadata": {
+          "row_count": 5,
+          "column_count": 4,
+          "has_headers": false
+        }
+      },
+      "note": "",
+      "coords": []
+    }
+  ],
+  "references": [
+    {
+      "id": "b1",
+      "target": "b0",
+      "title": "Sagittal spinopelvic balance in normal children and adolescents",
+      "authors": [
+        "J Mac-Thiong",
+        "H Labelle",
+        "E Berthonnaud"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "16",
+      "page_start": "227",
+      "page_end": "234"
+    },
+    {
+      "id": "b2",
+      "target": "b1",
+      "title": "Analysis of the sagittal balance of the spine and pelvis using shape and orientation parameters",
+      "authors": [
+        "E Berthonnaud",
+        "J Dimnet",
+        "P Roussouly"
+      ],
+      "journal": "J Spinal Disord Tech",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "18",
+      "page_start": "40",
+      "page_end": "47"
+    },
+    {
+      "id": "b3",
+      "target": "b2",
+      "title": "Classification of the normal variation in the sagittal alignment of the human lumbar spine and pelvis in the standing position",
+      "authors": [
+        "P Roussouly",
+        "S Gollogly",
+        "E Berthonnaud"
+      ],
+      "journal": "Spine",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "30",
+      "page_start": "346",
+      "page_end": "353"
+    },
+    {
+      "id": "b4",
+      "target": "b3",
+      "title": "Sagittal balance of the pelvisspine complex and lumbar degenerative diseases. A comparative study about 85 cases",
+      "authors": [
+        "C Barrey",
+        "J Jund",
+        "O Noseda"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "16",
+      "page_start": "1459",
+      "page_end": "1467"
+    },
+    {
+      "id": "b5",
+      "target": "b4",
+      "title": "Congruent spinopelvic alignment on standing lateral radiographs of adult volunteers",
+      "authors": [
+        "R Jackson",
+        "C Hales"
+      ],
+      "journal": "Spine",
+      "publication_date": "2000",
+      "year": 2000,
+      "volume": "25",
+      "page_start": "2808",
+      "page_end": "2815"
+    },
+    {
+      "id": "b6",
+      "target": "b5",
+      "title": "Sagittal alignment of the spine and pelvis during growth",
+      "authors": [
+        "J Mac-Thiong",
+        "E Berthonnaud",
+        "J Dimar"
+      ],
+      "journal": "Spine",
+      "publication_date": "2004",
+      "year": 2004,
+      "volume": "29",
+      "page_start": "1642",
+      "page_end": "1647"
+    },
+    {
+      "id": "b7",
+      "target": "b6",
+      "title": "The association of sagittal spinal and pelvic parameters in asymptomatic persons and patients with isthmic spondylolisthesis",
+      "authors": [
+        "P Rajnics",
+        "A Templier",
+        "W Skalli"
+      ],
+      "journal": "J Spinal Disord Tech",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "15",
+      "page_start": "24",
+      "page_end": "30"
+    },
+    {
+      "id": "b8",
+      "target": "b7",
+      "title": "Sagittal morphology and equilibrium of pelvis and spine",
+      "authors": [
+        "G Vaz",
+        "P Roussouly",
+        "E Berthonnaud"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2002",
+      "year": 2002,
+      "volume": "11",
+      "page_start": "80",
+      "page_end": "87"
+    },
+    {
+      "id": "b9",
+      "target": "b8",
+      "title": "Comparison of standing sagittal spinal alignment in asymptomatic adolescents and adults",
+      "authors": [
+        "R Vedantam",
+        "L Lenke",
+        "J Keeney"
+      ],
+      "journal": "Spine",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "23",
+      "page_start": "211",
+      "page_end": "215"
+    },
+    {
+      "id": "b10",
+      "target": "b9",
+      "title": "Radiographic analysis of the sagittal alignment and balance of the spine in asymptomatic subjects",
+      "authors": [
+        "R Vialle",
+        "N Levassor",
+        "L Rillardon"
+      ],
+      "journal": "J Bone Joint Surg Am",
+      "publication_date": "2005",
+      "year": 2005,
+      "volume": "87",
+      "page_start": "260",
+      "page_end": "267"
+    },
+    {
+      "id": "b11",
+      "target": "b10",
+      "title": "Segmental analysis of the sagittal plane alignment of the normal thoracic and lumbar spines and thoracolumbar junction",
+      "authors": [
+        "M Bernhardt",
+        "K Bridwell"
+      ],
+      "journal": "Spine",
+      "publication_date": "1989",
+      "year": 1989,
+      "volume": "14",
+      "page_start": "717",
+      "page_end": "721"
+    },
+    {
+      "id": "b12",
+      "target": "b11",
+      "title": "Pelvic incidence: a fundamental pelvic parameter for three-dimensional regulation of spinal sagittal curves",
+      "authors": [
+        "J Legaye",
+        "G Duval-Beaupere",
+        "J Hecquet"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "1998",
+      "year": 1998,
+      "volume": "7",
+      "page_start": "99",
+      "page_end": "103"
+    },
+    {
+      "id": "b13",
+      "target": "b12",
+      "title": "The assessment of ankylosing spondylitis in clinical practice",
+      "authors": [
+        "R Sengupta",
+        "M Stone"
+      ],
+      "journal": "Nat Clin Pract Rheumatol",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "3",
+      "page_start": "496",
+      "page_end": "503"
+    },
+    {
+      "id": "b14",
+      "target": "b13",
+      "title": "The influence of closing-opening wedge osteotomy on sagittal balance in thoracolumbar kyphosis secondary to ankylosing spondylitis: a comparison with closing wedge osteotomy",
+      "authors": [
+        "B Qian",
+        "X Wang",
+        "Y Qiu"
+      ],
+      "journal": "Spine",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "37",
+      "page_start": "1415",
+      "page_end": "1423"
+    },
+    {
+      "id": "b15",
+      "target": "b14",
+      "title": "The natural disease course of ankylosing spondylitis",
+      "authors": [
+        "S Carette",
+        "D Graham",
+        "H Little"
+      ],
+      "journal": "Arthritis Rheum",
+      "publication_date": "1983",
+      "year": 1983,
+      "volume": "26",
+      "page_start": "186",
+      "page_end": "190"
+    },
+    {
+      "id": "b16",
+      "target": "b15",
+      "title": "Radiological analysis of ankylosing spondylitis patients with severe kyphosis before and after pedicle subtraction osteotomy",
+      "authors": [
+        "R Debarge",
+        "G Demey",
+        "P Roussouly"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "19",
+      "page_start": "65",
+      "page_end": "70"
+    },
+    {
+      "id": "b17",
+      "target": "b16",
+      "title": "Ankylosing spondylitis",
+      "authors": [
+        "J Braun",
+        "J Sieper"
+      ],
+      "journal": "Lancet",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "369",
+      "page_start": "1379",
+      "page_end": "1390"
+    },
+    {
+      "id": "b18",
+      "target": "b17",
+      "title": "The clinical biomechanics of kyphotic deformities",
+      "authors": [
+        "A White",
+        "M Panjabi",
+        "C Thomas"
+      ],
+      "journal": "Clin Orthop Relat Res",
+      "publication_date": "1977",
+      "year": 1977,
+      "page_start": "8",
+      "page_end": "17"
+    },
+    {
+      "id": "b19",
+      "target": "b18",
+      "title": "Biomechanical analysis of posture in patients with spinal kyphosis due to ankylosing spondylitis: a pilot study",
+      "authors": [
+        "S Bot",
+        "M Caspers",
+        "B Van Royen"
+      ],
+      "journal": "Rheumatology (Oxford)",
+      "publication_date": "1999",
+      "year": 1999,
+      "volume": "38",
+      "page_start": "441",
+      "page_end": "443"
+    },
+    {
+      "id": "b20",
+      "target": "b19",
+      "title": "Sagittal spinopelvic alignment in chronic low back pain",
+      "authors": [
+        "E Chaleat-Valayer",
+        "J Mac-Thiong",
+        "J Paquet"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2011",
+      "year": 2011,
+      "volume": "20",
+      "page_start": "634",
+      "page_end": "640",
+      "notes": "suppl 5"
+    },
+    {
+      "id": "b21",
+      "target": "b20",
+      "title": "Closing-opening wedge osteotomy for the treatment of sagittal imbalance",
+      "authors": [
+        "K Chang",
+        "C Cheng",
+        "H Chen"
+      ],
+      "journal": "Spine",
+      "publication_date": "2008",
+      "year": 2008,
+      "volume": "33",
+      "page_start": "1470",
+      "page_end": "1477"
+    },
+    {
+      "id": "b22",
+      "target": "b21",
+      "title": "A new MRI technique for imaging scoliosis in the sagittal plane",
+      "authors": [
+        "A Schmitz",
+        "U Jaeger",
+        "R Koenig"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2001",
+      "year": 2001,
+      "volume": "10",
+      "page_start": "114",
+      "page_end": "117"
+    },
+    {
+      "id": "b23",
+      "target": "b22",
+      "title": "Role of pelvic incidence, thoracic kyphosis, and patient factors on sagittal plane correction following pedicle subtraction osteotomy",
+      "authors": [
+        "P Rose",
+        "K Bridwell",
+        "L Lenke"
+      ],
+      "journal": "Spine",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "34",
+      "page_start": "785",
+      "page_end": "791"
+    },
+    {
+      "id": "b24",
+      "target": "b23",
+      "title": "Loss of correction in the treatment of thoracolumbar kyphosis secondary to ankylosing spondylitis: a comparison between Smith-Petersen osteotomies and pedicle subtraction osteotomy",
+      "authors": [
+        "Z Zhu",
+        "X Wang",
+        "B Qian"
+      ],
+      "journal": "J Spinal Disord Tech",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "25",
+      "page_start": "383",
+      "page_end": "390"
+    },
+    {
+      "id": "b25",
+      "target": "b24",
+      "title": "Lumbar retrolisthesis in aging spine: what are the associated factors?",
+      "authors": [
+        "F Zhu",
+        "H Bao",
+        "Z Liu"
+      ],
+      "journal": "J Spinal Disord Tech",
+      "publication_date": "2014",
+      "year": 2014,
+      "notes": "Epub ahead of print"
+    },
+    {
+      "id": "b26",
+      "target": "b25",
+      "title": "Comparison of sagittal spinopelvic alignment in Chinese adolescents with and without idiopathic thoracic scoliosis",
+      "authors": [
+        "Y Qiu",
+        "Z Liu",
+        "Z Zhu"
+      ],
+      "journal": "Spine",
+      "publication_date": "2012",
+      "year": 2012,
+      "volume": "37",
+      "notes": "E714-E720"
+    },
+    {
+      "id": "b27",
+      "target": "b26",
+      "title": "Will immediate postoperative imbalance improve in patients with thoracolumbar/lumbar degenerative kyphoscoliosis? A comparison between Smith-Petersen osteotomy and pedicle subtraction osteotomy with an average 4 years of follow-up",
+      "authors": [
+        "H Bao",
+        "S He",
+        "Z Liu"
+      ],
+      "journal": "Spine",
+      "publication_date": "2015",
+      "year": 2015,
+      "volume": "40",
+      "page_start": "293",
+      "page_end": "E300"
+    },
+    {
+      "id": "b28",
+      "target": "b27",
+      "title": "Pelvic tilt and truncal inclination: two key radiographic parameters in the setting of adults with spinal deformity",
+      "authors": [
+        "V Lafage",
+        "F Schwab",
+        "A Patel"
+      ],
+      "journal": "Spine",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "34",
+      "page_start": "599",
+      "page_end": "E606"
+    },
+    {
+      "id": "b29",
+      "target": "b28",
+      "title": "Transpedicular closed wedge osteotomy in ankylosing spondylitis: results of surgical treatment and prospective outcome analysis",
+      "authors": [
+        "T Kiaer",
+        "M Gehrchen"
+      ],
+      "journal": "Eur Spine J",
+      "publication_date": "2010",
+      "year": 2010,
+      "volume": "19",
+      "page_start": "57",
+      "page_end": "64"
+    },
+    {
+      "id": "b30",
+      "target": "b29",
+      "title": "Lumbar spinal osteotomy for kyphosis in ankylosing spondylitis: the significance of the whole body kyphosis angle",
+      "authors": [
+        "K Min",
+        "F Hahn",
+        "M Leonardi"
+      ],
+      "journal": "J Spinal Disord Tech",
+      "publication_date": "2007",
+      "year": 2007,
+      "volume": "20",
+      "page_start": "149",
+      "page_end": "153"
+    },
+    {
+      "id": "b31",
+      "target": "b30",
+      "title": "Spinopelvic parameters in postfusion flatback deformity patients",
+      "authors": [
+        "O Gottfried",
+        "M Daubs",
+        "A Patel"
+      ],
+      "journal": "Spine J",
+      "publication_date": "2009",
+      "year": 2009,
+      "volume": "9",
+      "page_start": "639",
+      "page_end": "647"
+    }
+  ]
+}
