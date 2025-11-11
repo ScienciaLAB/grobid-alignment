@@ -28,7 +28,7 @@
   },
   "body_text": [
     {
-      "id": "p_f336bdd4",
+      "id": "p_ddcd27d8",
       "text": "Bovine veterinarians serve as key advisors in improving cattle health, welfare, and production (1)(2)(3). However, calf health has historically been a secondary focus to the adult herd (4). Almost half of Canadian dairy farmers reported that their veterinarians seldom or never provided feedback based on their calf health records (5). Furthermore, Palczynski et al. (6) reported that many veterinary practices did not include calves as part of their standard herd health visits. Yet, feedback on health data is important to producers. In a survey of cow-calf operators in the United States, 32% of respondents said they would pay for veterinarians to analyze their health records and provide management advice based on the data (7). Further, producers indicated that they wanted practical and tailored actionable recommendations based on their calf health data (6), and when veterinarians provide calf health record analysis and feedback, producers are more likely to record the primary data (5).",
       "coords": [],
       "refs": [
@@ -99,7 +99,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_ff976774",
+      "id": "p_d50fc3a9",
       "text": "The perspectives of veterinarians regarding calf disease management (8), calf welfare (3,9), and surplus calves (10) have been explored. Veterinarians rank neonatal calf diarrhea as a top priority for the dairy industry (8) and perceive that an important part of their role as a farm advisor is advocating for calf care, including that of surplus calves (10). Further, veterinarians believe that motivating changes in calf care can be achieved through various techniques, including benchmark reporting (10). Veterinarians also desire a more active role in calf health management and welfare (9); however, the barriers to veterinarians' involvement in calf health are unclear. Ventura et al. (3) reported that veterinarians felt that a lack of knowledge regarding animal behavior and pain compromised their ability to improve dairy cattle welfare. Similarly, a lack of knowledge regarding calf health management may be a barrier to veterinarians' involvement in calf health on client farms.",
       "coords": [],
       "refs": [
@@ -170,14 +170,14 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_c8de6470",
+      "id": "p_46783750",
       "text": "The objectives of this cross-sectional study were to investigate barriers to veterinary involvement in calf health and to identify potential knowledge gaps in calf health management among American and Canadian veterinarians. We hypothesized that veterinarians would not be involved in calf health management due to a selfperceived lack of knowledge.",
       "coords": [],
       "refs": [],
       "head_section": "Introduction"
     },
     {
-      "id": "p_c56a7cbb",
+      "id": "p_11592c47",
       "text": "A questionnaire was developed (complete questionnaire is available in Supplementary material S1); that contained 31 multiple choice and seven open text questions divided into seven areas of interest: (1) participant and employment demographics; (2) satisfaction with current knowledge of calf health management, specifically regarding neonatal calf diarrhea (NCD) treatment and prevention, bovine respiratory disease (BRD) prevention and treatment, milk feeding and weaning recommendations, colostrum management, and vaccination strategies; (3) involvement in calf health management decision-making for treatment protocol development, feeding and weaning, colostrum management, and vaccination protocols; (4) satisfaction with their current level of involvement with calves on client farms; (5) calf health records analysis and feedback; (6) topics in calf health management that respondents would like to learn more about; and (7) preferred formats of knowledge translation and transfer (KTT). Responses to the questions were collected through an online questionnaire (Qualtrics, Provo, UT) intended to take 5 min to complete. The questionnaire was pre-tested by three veterinarians for clarity. No changes were made following the pre-test.",
       "coords": [],
       "refs": [
@@ -192,98 +192,98 @@
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_30e384b2",
+      "id": "p_1d97e0e4",
       "text": "The questionnaire was electronically distributed to a convenience sample of veterinarians in the United States and Canada from April 2024 until July 2024 through three bovine veterinary associations: American Association of Bovine Practitioners (AABP), Canadian Association of Bovine Veterinarians (CABV), and the Ontario Association of Bovine Practitioners (OABP). No formal sample size calculation was performed; the sample size was based on convenience and willingness of veterinary associations to distribute the questionnaire to their member lists. Eligibility criteria for study participation were residing in the United States or Canada, literate in English or French, being a licensed veterinarian, and having worked with dairy calves, veal calves, or calf ranches within the last 12 months. Individual participant information was anonymous.",
       "coords": [],
       "refs": [],
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_072ddafe",
+      "id": "p_c401c030",
       "text": "Questionnaire data were exported from Qualtrics into Excel (Microsoft Corporation, Redmond, WA) and manually examined for errors and completeness. Multiple choice or open-text responses that contained errors or were incomplete were excluded from the analyses. Variables were renamed and labeled, and multiple-choice responses were converted to numeric values to facilitate analysis. Lastly, responses to open-ended questions about why calf health records were not analyzed or feedback was not provided, and preferred format of KTT, were inductively coded and classified for quantitative analysis. Data were imported into STATA 18.0 SE (StataCorp LP, College Station, TX) for analysis.",
       "coords": [],
       "refs": [],
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_cbc62c16",
+      "id": "p_20bd5124",
       "text": "Descriptive analyses were performed for all quantitative variables. The frequency of making actionable recommendations after review of calf health records was transformed from an ordinal to a binary outcome (most or all of the time, or less frequently than most of the time). Similarly, due to lack of variability, the frequency of reviewing calf health records was also categorized into a binary outcome: frequent (reviewing records during every or every other herd visit), or infrequent (less than every other herd visit). In total, four multivariable logistic regression models were built to assess the following outcomes:",
       "coords": [],
       "refs": [],
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_36ee8aed",
+      "id": "p_574ad64e",
       "text": "(1) frequency of making actionable recommendations after review of calf health records; (2) frequency of reviewing calf health records; (3) satisfaction of involvement with calves on client farms; and (4) involvement in decision making for milk feeding and weaning protocols. Univariable logistic regression models were built to assess the associations between explanatory variables and these outcomes. The variables screened in univariable analyses for each outcome were identical and included the respondent's sex, years practicing as a veterinarian, country of residence, percentage of employment hours spent working with calves, type of employment, role in private practice if employed in private practice, number of veterinarians in the private practice, and number of calves serviced by their place of employment. Additionally, the degree of satisfaction with current knowledge in the calf health management areas of NCD prevention, BRD prevention, milk feeding, and vaccination were assessed as explanatory variables. Due to a low frequency of observations for lower degrees of satisfaction, satisfaction was categorized from five levels (extremely dissatisfied, somewhat dissatisfied, neither satisfied nor dissatisfied, somewhat satisfied, extremely satisfied), to three (less than somewhat satisfied, somewhat satisfied, extremely satisfied). In each model, Kendall's tau-b rank correlation coefficient was calculated for all ordinal explanatory variables to assess pairwise correlations, where variables were considered collinear at tau > |0.6| and p < 0.05. Collinear variables included level of knowledge regarding milk feeding and weaning, level of knowledge regarding BRD treatment and BRD prevention, level of knowledge regarding NCD treatment and BRD prevention, level of knowledge regarding NCD treatment and prevention, respondent's age and number of years practicing as a veterinarian, and the desire to be involved in treatment protocol development and the desire for involvement in vaccination protocol development. As a result, level of knowledge regarding milk feeding, BRD prevention, NCD prevention, years practicing as a veterinarian, and the desire to be involved in treatment protocol development were selected to be offered to the models, as we were more interested in preventative medicine than aspects of treatment.",
       "coords": [],
       "refs": [],
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_10887907",
+      "id": "p_9adad2c7",
       "text": "In each model, continuous variables were assessed graphically for the assumption of linearity and adjusted for non-linearity by assessing if the variable had a quadratic relationship with the outcome. If the relationship was not quadratic or linear, the variable was categorized into quartiles. Any variable with p < 0.20 in univariable analysis was included in multivariable models. The multivariable models were built through a backward stepwise elimination process, with variables with p ≤ 0.05 retained in the final model, along with variables identified as confounders if their removal led to a > 25% change in the coefficient of a significant variable. The final logistic regression models were assessed using Hosmer-Lemeshow goodness-of-fit tests when continuous variables were included, and Pearson goodness-of-fit tests when only categorical variables were included in the final model.",
       "coords": [],
       "refs": [],
       "head_section": "Materials and methods"
     },
     {
-      "id": "p_8be672c8",
+      "id": "p_dafa875e",
       "text": "The questionnaire was shared with approximately 4,954 veterinarians with some overlap of members in more than one of the associations which we could not quantify, of which 135 responded to the questionnaire, resulting in an approximate response rate of 2.7%. Seven responses were excluded from analysis because the respondent had not worked with calves in the last 12 mo, leading to 128 responses eligible for analysis.",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_2087ecaf",
+      "id": "p_6e313591",
       "text": "Veterinarian respondents were primarily males (53%), from Canada (62%), 30 to 39 years old (38%), having practiced for 10 to 20 yr., and employed in private practice (80%), of which the majority (61%) were practice owners. The median (range) proportion of working hours spent working with calves in the last 12 mo was 15% (1-99%) and most respondents' practices serviced between 1,000 to 9,000 calves.",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_cf841d5a",
+      "id": "p_9aabb8e7",
       "text": "Satisfaction with knowledge across various calf health management areas is presented in Figure 1, with colostrum management, NCD prevention, and NCD treatment being the areas in which veterinarians reported highest satisfaction. Veterinarians were most interested in learning about post-weaning nutrition (74%), followed by automated calf feeders (72%). Additionally, most respondents wanted to receive KTT from oral presentations at conferences (81%), followed by podcasts (56%).",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_e01524dd",
+      "id": "p_9b55f6d5",
       "text": "Approximately a quarter (28%) of veterinarians frequently reviewed calf health records and 44% of all respondents reported making actionable recommendations most or all of the time after reviewing calf health records. For those that frequently reviewed calf health records, 81% reported making actionable recommendations most or all of the time. Reasons for why calf health records were not Edwards et al. 10.3389/fvets.2025.1503915 Frontiers in Veterinary Science 04 frontiersin.org",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_49f4f11c",
+      "id": "p_0b2d6f9e",
       "text": "frequently reviewed were provided by 19% (n = 15/79) of those who did not frequently review records, with the most common reason being that calf health records were incomplete (60%), followed by a lack of requests from clients to review the records (20%). Twenty percent of respondents who reported making actionable recommendations less than \"most of the time\" provided reasons, the most common of which was that calf health records were incomplete (67%), followed by a lack of habit for making recommendations based on calf health records (17%).",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_22278663",
+      "id": "p_cd112364",
       "text": "Veterinarians had greater odds of frequently reviewing calf health records if they were female (OR = 2.9; 95% CI: 1.2 to 7.3, p = 0.02) and if they spent more employment hours working with calves (OR: 10.2 per 10% increment, 95% CI: 10.0-10.5, p = 0.02). The probability of frequently reviewing calf health records is shown in Figure 2. Additionally, veterinarians who felt extremely satisfied with their knowledge regarding NCD prevention had 11.6-times greater odds of making actionable recommendations most or all the time compared to those that felt less than somewhat satisfied with their NCD prevention knowledge (Table 1). Also, for every 10% increment of time spent working with calves, the odds of making actionable recommendations most or all the time were 10.5 times greater (Table 1). Lastly, respondents had 15.5-times greater odds of making actionable recommendations most or all the time after reviewing calf health records if they reviewed calf health records frequently compared to those that did not (Table 1).",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_389273e0",
+      "id": "p_c05676fd",
       "text": "The majority of veterinarians were involved in the decisionmaking process regarding protocols for vaccination (94%), disease treatment (93%), colostrum management (81%), and feeding and weaning (52%). If given the opportunity, 99% of veterinarians agreed that they wanted to be involved in the decision-making process regarding vaccination, disease treatment (98%), colostrum management (96%), and feeding and weaning (94%). Veterinarians had almost 3 times greater odds of being involved in the decisionmaking process regarding milk feeding and weaning protocols if they worked in the United States compared to Canada (Table 2) and 6.3 times greater odds if they felt extremely satisfied with their level of knowledge regarding milk feeding recommendations compared to those who were somewhat dissatisfied or extremely dissatisfied (Table 2). Further, veterinarians had 3.2 times greater odds for involvement in milk feeding and weaning protocols if they spent at least 30% of their working hours with calves compared to those that spent 10% or less (Table 2).",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_c97a6c40",
+      "id": "p_903fb593",
       "text": "Most veterinarians (56%) did not feel satisfied with their level of involvement with calves on client farms. Respondents had lower odds for satisfaction with their level of involvement if they were female compared to male (Table 3) and if they reviewed calf health records every other herd visit, less than every other herd visit, or never, compared to those that reviewed records every herd visit (Table 3).",
       "coords": [],
       "refs": [],
       "head_section": "Results"
     },
     {
-      "id": "p_3da1fb99",
+      "id": "p_51b20315",
       "text": "This study identified various demographic and knowledge factors associated with veterinarians' involvement in calf health management. Overall, few veterinarians frequently reviewed calf health records; however, female veterinarians were more likely to review calf health records compared to males. There is little literature evaluating sex-associated differences in health records review among veterinarians, but in human medicine, female physicians spent more time reviewing patient health records than males (11). Further, patients spoke more and disclosed more medical information to female physicians than male physicians (12). In studies evaluating clinical communication among dairy veterinarians and their clients, female veterinarians asked more open-ended questions than male veterinarians (13). These communication differences between sexes may explain why female veterinarians review calf health records more frequently than males, as their communication style may foster a more thorough exchange of information, making them more likely to review calf health records.",
       "coords": [],
       "refs": [
@@ -305,14 +305,14 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_9c20e4fb",
+      "id": "p_59acf98f",
       "text": "Predicted probability for frequent review of calf health records based on (A) the proportion of employment hours spent working with calves, and (B) the respondents' sex. Predicted probabilities are from a logistic regression model using the logit postestimation tool in STATA. The data was obtained from a questionnaire completed by of 128 veterinarians from the United States and Canada. Error bars represent SD. Note that the responses in (A) were skewed so the decile categories are not equal percentages of veterinarians' working time.",
       "coords": [],
       "refs": [],
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_c32b244f",
+      "id": "p_f4b8f209",
       "text": "Additionally, female veterinarians asking more open-ended questions may prompt them to use calf health records as a tool to guide comprehensive care and decision-making. We also detected an association of frequent review of calf health records with greater satisfaction regarding involvement in calf health management. Interestingly, females reviewed calf health records more frequently than males, but also felt less satisfied with their level of involvement with calves on client farms. Sex-based differences in veterinary involvement in youngstock care have not previously been explored. However, females are more often involved and interested in calf care on farm (14,15) and these sex-associated differences may carry over to the veterinary profession. Specifically, females may desire greater involvement with calves compared to males, leading to a decreased sense of satisfaction with their involvement in calves. It is important to note that these sex-associated differences were independent of age. While females increasingly make up the bovine veterinarian population, especially for practitioners under 40 years old (16), sex was not associated with age or number of years in veterinary practice in our data.",
       "coords": [],
       "refs": [
@@ -341,7 +341,7 @@
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_e8550444",
+      "id": "p_d95e5a48",
       "text": "Low satisfaction with the level of knowledge regarding NCD prevention was identified as a barrier to frequently providing feedback on calf health records. Lack of clinical knowledge has been identified as a barrier to providing successful calf health services (17). As NCD is the most common cause of preweaning morbidity and mortality (18), we speculate that veterinarians who feel less confident in their knowledge regarding NCD prevention strategies may not feel sufficiently competent to provide actionable feedback based on calf health records, especially as it relates to the reduction of NCD.",
       "coords": [],
       "refs": [
@@ -363,7 +363,7 @@
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_15803d1c",
+      "id": "p_caeae055",
       "text": "The most common reason for not frequently reviewing or providing feedback on calf health records was that calf health records were incomplete. This is consistent with Doidge et al. (19) who identified that poor quality farm data decreased veterinary confidence in providing feedback on health records. While previous studies have demonstrated that calf health data are often poorly recorded (5,20), lack of calf health record analysis and feedback from veterinarians influences farmers' data recording habits and results in incomplete records (5). Moreover, producers believe that veterinarians can motivate improvements in calf heath by making farm-specific databased recommendations (21) and are more willing to adopt veterinary advice when veterinarians frequently discuss their herd data with them (22). This highlights the importance of veterinarians working with farmers to set up efficient data capture for analysis and feedback to improve both the completeness of calf health data and veterinarians' involvement in records analysis and feedback.",
       "coords": [],
       "refs": [
@@ -413,7 +413,7 @@
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_5f186c36",
+      "id": "p_bac3fff4",
       "text": "A greater proportion of working time spent with calves was associated with more frequent calf health record review and feedback, as well as increased involvement in milk feeding and weaning protocol development. Previous studies have identified an association between time and competence, whereby mixed animal veterinarians reported challenges developing competence across multiple species due to insufficient time spent with any given species (23). This may explain why veterinarians who spent more hours working with calves reviewed and reported on calf health records more frequently, as increased competence is associated with increased participation and engagement, as well as decision making (24). We identified that among calf health management topics, veterinarians felt least satisfied with their knowledge regarding milk feeding and weaning recommendations. Similarly, Palczynski et al. (25) reported uncertainty among both veterinarians and dairy farmers regarding milk feeding and weaning recommendations, thus highlighting the need for nutritional training among veterinarians to competently advise farmers. Additionally, veterinarians were most interested in learning about post-weaning nutrition and automated calf feeders. As milk feeding and weaning knowledge satisfaction was positively correlated with veterinarians' involvement in milk feeding and weaning decision-making, these findings provide important insight into areas in which bovine veterinarians could be further trained. Lastly, veterinarians identified a preference for learning through oral presentations at conferences as well as podcasts. This is consistent with Gates et al. (26) who also identified conference presentations as the preferred method for veterinary KTT, providing valuable insight for how veterinarians can be most effectively trained in dairy calf nutrition.",
       "coords": [],
       "refs": [
@@ -449,14 +449,14 @@
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_05ad8548",
+      "id": "p_8b1b6541",
       "text": "There are limitations to consider when interpreting the study results. The first is the low response rate, which might reflect response bias (e.g., to veterinarians with greater interest in calf health), such that the detected associations in this study may differ from the American and Canadian bovine veterinarian populations. As the questionnaire was distributed electronically through three bovine veterinary associations, bovine veterinarians who are not members of those organizations, and those who do not read the membership electronic communications, may not be accurately represented, contributing to a potential nonresponse bias.",
       "coords": [],
       "refs": [],
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_43373b95",
+      "id": "p_f906ece4",
       "text": "The AABP member list accounted for 93% (n = 4601/4954) of the questionnaire recipients. As the questionnaire was shared through the AABP newsletter, this may have influenced the low response rate by requiring that veterinarians read the newsletter to become aware of the questionnaire. Lastly, we did not provide incentives, which may also have influenced the response rate. Previous questionnaires administered to bovine veterinarians through AABP have had response rates ranging from 2% (27) to 4% (28). Despite our response rate being within the range of previous studies, the low response rate still serves as a limitation and may be affected by selection bias. Specifically, we had similar respondent demographics to the AABP membership, apart from country of residence. Our respondents were primarily from Canada (n = 77/128; 62%) despite only 8% (n = 373/4601) of AABP members being Canadian. Due to the anonymous nature of the questionnaire, we were not able to determine the proportion of Canadian respondents that were AABP members versus OABP or CABV members; however, more Canadians may have responded since two of the three bovine organizations were of Canadian origin. As a result, American veterinarians may be underrepresented in this study, thus distorting associations involving country of residence. We also did not explore the veterinary priorities of respondents, which may influence motivations and attitudes toward calf health management and should be investigated in future research. Finally, we did not assess the extent to which client farms relied on other industry advisors for calf care. As a result, veterinarians may not have been the sole advisors, which could also influence their role in calf health management.",
       "coords": [],
       "refs": [
@@ -478,56 +478,56 @@
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_3bdf7507",
+      "id": "p_512802b9",
       "text": "This study identified opportunities and challenges to veterinary involvement in dairy calf health management. Less than one third (28%) of veterinarians frequently reviewed calf health records and less than half (44%) of respondents made actionable recommendations most or all of the time after reviewing calf health records. However, there are opportunities to increase veterinary involvement in calf health management by improving veterinarians' knowledge of NCD prevention, milk feeding, and weaning. Additionally, working with producers to set up efficient calf health data capture for analysis improves calf health record completeness and, subsequently, could be associated with increases in veterinarians' feedback and involvement. Lastly, we found that veterinarians were most interested in learning about post-weaning nutrition and automated calf feeders and preferred learning through oral presentations at conferences.",
       "coords": [],
       "refs": [],
       "head_section": "FIGURE 2"
     },
     {
-      "id": "p_2c58b720",
+      "id": "p_9765eb5c",
       "text": "We thank the AABP, CABV, and OABP for their help in the distribution of this questionnaire.",
       "coords": [],
       "refs": [],
       "head_section": "Acknowledgments"
     },
     {
-      "id": "p_eebd6c0a",
+      "id": "p_1f7bd5cd",
       "text": "The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.",
       "coords": [],
       "refs": [],
       "head_section": "Data availability statement"
     },
     {
-      "id": "p_80ed39d6",
+      "id": "p_0fabfe26",
       "text": "The studies involving humans were approved by Research Ethics Boards at the University of Guelph (Ontario, Canada) (REB #23-12-006). The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study.",
       "coords": [],
       "refs": [],
       "head_section": "Ethics statement"
     },
     {
-      "id": "p_e6be5237",
+      "id": "p_06a266bc",
       "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
       "coords": [],
       "refs": [],
       "head_section": "Conflict of interest"
     },
     {
-      "id": "p_bac0ca14",
+      "id": "p_c913fb8f",
       "text": "The authors declare that no Generative AI was used in the creation of this manuscript.",
       "coords": [],
       "refs": [],
       "head_section": "Generative AI statement"
     },
     {
-      "id": "p_4e88e12a",
+      "id": "p_6d5f8ac7",
       "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.",
       "coords": [],
       "refs": [],
       "head_section": "Publisher's note"
     },
     {
-      "id": "p_37b405d9",
+      "id": "p_e3353e52",
       "text": "The Supplementary material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fvets.2025.1503915/ full#supplementary-material",
       "coords": [],
       "refs": [],
@@ -552,7 +552,7 @@
       ]
     },
     {
-      "id": "d002b5f4",
+      "id": "921f953e",
       "label": "",
       "head": "",
       "type": "figure",

@@ -7,11 +7,11 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Analysis of Fluid Balance and Urine Values in Elite Soccer Players: Impact of Different Environments, Playing Positions, Sexes, and Competitive Levels</title>
-				<funder ref="#_cDXfsdb">
-					<orgName type="full">Declaration of Helsinki</orgName>
-				</funder>
-				<funder ref="#_fYz2Rev">
+				<funder ref="#_hXKmeyY">
 					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_pJ67XKN">
+					<orgName type="full">Declaration of Helsinki</orgName>
 				</funder>
 				<funder>
 					<orgName type="full">Jaime Sebastiá Rico</orgName>
@@ -145,7 +145,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:35+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -215,10 +215,10 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Institutional Review Board Statement:</head><p>The study was conducted in accordance with the <rs type="funder">Declaration of Helsinki</rs> and approved by the <rs type="institution">Ethics Committee at University of Valencia</rs> (file no. <rs type="grantNumber">1534145</rs>, <rs type="grantNumber">15 January 2021</rs>).</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_cDXfsdb">
+				<org type="funding" xml:id="_pJ67XKN">
 					<idno type="grant-number">1534145</idno>
 				</org>
-				<org type="funding" xml:id="_fYz2Rev">
+				<org type="funding" xml:id="_hXKmeyY">
 					<idno type="grant-number">15 January 2021</idno>
 				</org>
 			</listOrg>

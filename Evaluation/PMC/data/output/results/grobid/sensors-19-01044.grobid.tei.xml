@@ -7,10 +7,10 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Thinger.io: An Open Source Platform for Deploying Data Fusion Applications in IoT Environments</title>
-				<funder ref="#_nenQn9Y">
+				<funder ref="#_uyTg9BA">
 					<orgName type="full">Spanish Ministry of Economy and Competitivity (MINECO)</orgName>
 				</funder>
-				<funder ref="#_G5BSzN8 #_Vp6eX3C #_hUph8yw">
+				<funder ref="#_CzYfaYN #_KBCv6qr #_dcm5CBD">
 					<orgName type="full">unknown</orgName>
 				</funder>
 			</titleStmt>
@@ -82,7 +82,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -172,16 +172,16 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><p>Funding: This work was funded by public research projects of <rs type="funder">Spanish Ministry of Economy and Competitivity (MINECO)</rs>, references <rs type="grantNumber">TEC2017-88048-C2-2-R</rs>, <rs type="grantNumber">TEC2014-57022-C2-2-RRTC-2016-5595-2</rs>, <rs type="grantNumber">RTC-2016-5191-8</rs> and <rs type="grantNumber">RTC-2016-5059-8</rs>.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_nenQn9Y">
+				<org type="funding" xml:id="_uyTg9BA">
 					<idno type="grant-number">TEC2017-88048-C2-2-R</idno>
 				</org>
-				<org type="funding" xml:id="_G5BSzN8">
+				<org type="funding" xml:id="_CzYfaYN">
 					<idno type="grant-number">TEC2014-57022-C2-2-RRTC-2016-5595-2</idno>
 				</org>
-				<org type="funding" xml:id="_Vp6eX3C">
+				<org type="funding" xml:id="_KBCv6qr">
 					<idno type="grant-number">RTC-2016-5191-8</idno>
 				</org>
-				<org type="funding" xml:id="_hUph8yw">
+				<org type="funding" xml:id="_dcm5CBD">
 					<idno type="grant-number">RTC-2016-5059-8</idno>
 				</org>
 			</listOrg>

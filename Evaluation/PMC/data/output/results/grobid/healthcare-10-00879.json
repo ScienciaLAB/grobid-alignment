@@ -23,7 +23,7 @@
   },
   "body_text": [
     {
-      "id": "p_5d1b930f",
+      "id": "p_e0023961",
       "text": "Tennis elbow, lateral epicondylitis, or lateral epicondylalgia (LE) is a clinical term for the pain syndrome connected with enthesopathy lesions in the common extensor tendon that is formed by the extensor carpi radialis brevis and longus, extensor digitorum, extensor digiti minimi and extensor carpi ulnaris muscles [1,2]. The etiology of LE is associated with recurrent microtraumas caused by repetitive movements such as wrist grip or extension, radial deviation and/or forearm supination [3]. Previously, it was thought that the symptoms of LE were associated with the inflammatory process, especially in its early stages, but histopathological examinations did not reveal the presence of inflammatory cells in chronic LE biopsies [4]. New evidence identifies LE as a tendinosis, a symptomatic degenerative process characterized by abundant fibroblasts, vascular hypertrophy, and unstructured collagen [3,5]. On microscopic imaging, the tendon is characterized by an increase in the number of immature type III collagen fibers, loss of collagen continuity, an increase in the amount of basic substance, and a chaotic increase in pathologic vascularization [5]. In situations of repetitive stretching, multiple micronephral tendons potentially cause irreversible denaturation of matrix proteins and proliferation of fibrous tissue [6]. Forming scar tissue is susceptible to injuries, and immature repair causes more serious tears and, in the chronic period, degenerative changes and failure of the musculotendinous biomechanics [3]. Pain in LE is of neurogenic etiology, as indicated by the presence of nerve fibers showing reactivity to neuropeptides, including substance P (SP) and calcitonin gene-related peptide (CGRP) [7][8][9]. The role of neurogenic inflammation is also supported by the fact that CGRP mRNA and IL-1α mRNA levels were inhibited after the administration of corticosteroids effective in the temporary relief of pain in LE [3].",
       "coords": [],
       "refs": [
@@ -122,7 +122,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_d7105a54",
+      "id": "p_4dbb5290",
       "text": "The main clinical symptoms of LE include: pain or burning around the lateral epicondyle of the humerus, which frequently radiates down the forearm and sometimes extends proximally to the upper arm [3], pain usually triggered or exacerbated during: resisted wrist extension, resisted middle finger extension, and passive wrist flexion. Another symptoms are decreased grip strength, and tenderness on palpation over the facet of the lateral epicondyle [1,10,11]. An average period of an LE episode ranges between 6 months and 2 years. It affects most activities of daily living (ADL) and could lead to considerable functional disability and a loss of performance in occupational and sport activities [1,12,13].",
       "coords": [],
       "refs": [
@@ -179,7 +179,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_b8d535db",
+      "id": "p_93100e1f",
       "text": "There is a distinction between surgical and non-surgical methods of LE treatment, with non-surgical treatment remaining the priority and surgical interventions being recommended in difficult cases. Surgical methods include open surgery, percutaneous surgery, and arthroscopic surgery. Nonoperative methods, on the other hand, include activity modification, anti-inflammatory medications, counterforce braces, autologous blood injection, platelet-rich plasma (PRP) injection and physiotherapy [3]. Physiotherapy includes exercises (stretching exercises, eccentric epicondylar muscle strengthening exercises) [5], mobilisation, manipulation, deep transverse friction massage and different kinds of physical agents (shockwave, laser, low-frequency transcutaneous electrical nerve stimulation, ultrasound, pulsed magnetic wave therapies, kinesiology taping) [11,[14][15][16][17] as well as local cryotherapy [5,[18][19][20]. Local cryotherapy (LC) is a therapy in which a small area of the body is exposed to low temperatures [21]. The term local cryotherapy is often understood very broadly, covering the use of various cooling agents and various treatment procedures. Among the many forms of LC (ice [5], ice bag [22], gel packs [23], water immersion [24]), refrigerant gases (liquid nitrogen vapours [21], carbon dioxide microcrystals [25], cold air [26]) are most commonly used clinically. The history of using cold in medicine dates back to ancient times, when snow, ice and water mixtures and cold water were used [27,28]. Clinically, the most common applications of cryotherapy include the treatment of musculoskeletal disorders such as osteoarthritis [29,30], osteoporosis [31,32], rheumatoid arthritis, post-traumatic stress disorders, ankylosing spondylitis, spinal pain syndromes [32] and fibromyalgia [33]. Contraindications to cryotherapy are cold intolerance, Raynaud's disease, open wounds and skin lesions, cold urticaria, and gangrenous lesions [32].",
       "coords": [],
       "refs": [
@@ -383,7 +383,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_20061c06",
+      "id": "p_b2a98de3",
       "text": "Cold therapy induces a number of physiological reactions such as analgesic effects, neuromuscular effects, and anti-inflammatory and antiedema effects [21]. Tendinosis begins with tendinitis, which then instigates a healing process that changes the collagen and weakens the tendon, becoming tendinosis [5]. The benefits to LE of lowering tissue temperature include the ability to reduce extravasation of blood and protein from new capillaries present in tendinopathy and to reduce the metabolic rate of the tendon, which promotes healing of LE [18,34]. Local decreases in tendon temperature causes vasoconstriction and is believed to inhibit the abnormal neovascularization of tendon tissue [5]. In addition, local cryotherapy can be used for symptomatic relief of pain [19]. It has also been shown that cooling of the skin could improve endurance exercise performance [35,36], and excessive external cooling could reduce muscular performance as a result of reductions in muscle/nerve conduction velocity [37]. However, it is not known how local cryotherapy may affect muscle performance during fatigue isometric contraction in enthesopathy.",
       "coords": [],
       "refs": [
@@ -454,7 +454,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_35f5f99c",
+      "id": "p_e48aeaca",
       "text": "Previously, studies have been conducted on the effect of various rehabilitation procedures, including LC, on clinical symptoms of LE (pain, grip strength) [18,38]. However, no studies have been found that assessed the effect of cryotherapy alone. This seems to be very important for the assessment of the validity of LC application in LE therapy.",
       "coords": [],
       "refs": [
@@ -476,7 +476,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_2ca66f11",
+      "id": "p_a7cde922",
       "text": "Surface electromyography is a recommended research tool in sport and rehabilitation sciences because sEMG allows for non-invasive insight into how the neuromuscular system behaves (myoelectric features of the neuromuscular activation associated with muscle contraction) [39]. The sEMG apparatus is a highly sensitive voltmeter that detects increases and decreases in the muscle voltage resulting from depolarisations and hyperpolarisation of the muscle fibre membrane [40]. An electromyographic parameter that determines the value of mean voltage being generated by muscle MUs is amplitude (µV), while the parameter of signal density is the indicator of the frequency spectrum [40].",
       "coords": [],
       "refs": [
@@ -505,7 +505,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_083bb87c",
+      "id": "p_b9534b2d",
       "text": "The most commonly used sEMG parameters are root-mean-square amplitude (ARMS), mean frequency (MNF) and median frequency (MDF) [41,42]. It has been well established that a decrease in MNF or MDF indicates a shift in sEMG from high to low frequencies, which is associated with the decreased conduction velocity of action potentials in fatigued muscles [42]. During sustained submaximal static contractions the signal amplitude (RMS) also increases. Both shifts in the EMG spectrum and amplitude (RMS) are used as markers of muscle fatigue [43][44][45][46]. The above-mentioned myoelectric manifestations of fatigue are explained by the slowing of motor-unit action potentials due to reduced conduction velocity and the synchronisation of motor units by the central nervous system to increase the mechanical output when the whole motor-unit pool is recruited [47].",
       "coords": [],
       "refs": [
@@ -569,7 +569,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_6d3d2e09",
+      "id": "p_6a59b613",
       "text": "Surface electromyography has been previously used to investigate the function of the forearm muscle in healthy and LE individuals. Based on the sEMG examination, the following was found: a muscular asymmetry characterised by decreased activation of the radial wrist extensor muscle, a compensatory increase in activation of the ulnar extensor muscle and a higher rate of muscle fatigue in LE subjects compared with controls [48][49][50].",
       "coords": [],
       "refs": [
@@ -598,7 +598,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_350de605",
+      "id": "p_27df9f01",
       "text": "Surface electromyography has also been used for assessing neuromuscular function after different types of exposure to cold, for example: cold water immersion [51,52], cold pack [53], partial-body cryotherapy [47,54], a computer-controlled cooling device that administered continuous cooling through a knee cuff [55], and ice massage [56]. Nevertheless, no studies have been found that assessed the activity of extensor muscles with enthesopathy subjected to cryotherapy.",
       "coords": [],
       "refs": [
@@ -655,98 +655,98 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_0a842adc",
+      "id": "p_13a0f6ae",
       "text": "The aim of the study was to verify the direct effect of a one-time local cryotherapy treatment with the use of cryogenic gas on the clinical symptoms of lateral epicondylitis (pain and pain-free grip) and its effect on the myoelectrical activity of extensor carpi muscles at rest on maximal contraction and isometric contraction during fatigue in male office workers.",
       "coords": [],
       "refs": [],
       "head_section": "Introduction"
     },
     {
-      "id": "p_dc478a99",
+      "id": "p_d0c9b970",
       "text": "The study was approved by the local Ethics Committee (Ref. KB-0012/36/13). Each of the subjects included in the study was informed in detail about examination procedures and signed a written informed consent according to the Declaration of Helsinki. In the first stage of the study, 45 volunteers were recruited who were clinically diagnosed with lateral epicondylalgia. In stage II, the participants were additionally subjected to medical verification (clinical examination) of confirmed LE. The subjects were also asked to complete a personal questionnaire, the results of which allowed for confirmation of the inclusion criteria of this research (Figure 1).",
       "coords": [],
       "refs": [],
       "head_section": "Participants"
     },
     {
-      "id": "p_55f95bc5",
+      "id": "p_5211aad9",
       "text": "Criteria for inclusion were as follows:",
       "coords": [],
       "refs": [],
       "head_section": "Participants"
     },
     {
-      "id": "p_017623d7",
+      "id": "p_de9349a6",
       "text": "-Age from 25 to 40 years; -Pain around the lateral epicondyle during the extension of wrist and fingers against resistance and/or pain with resisted supination, pain with passive stretch to the wrist extensor or supinator muscles, and tenderness over the lateral epicondyle; -Symptoms lasting for at least 3 months; -Unilateral epicondylitis. Subjects with systemic inflammatory disease, fibromyalgia syndrome, cervical radiculopathy, peripheral neuropathy in the upper extremity, identified neurological and myogenic diseases, history of upper limb injuries and hospitalisation in the last 6 months due to infectious diseases were excluded. Only 11 women entered the study, 8 of whom met the inclusion criteria and entered the study group. The group of women turned out to be too small for reliable statistical analyses (sample size). The combination of a group of women and men was considered inappropriate due to the significant influence of gender on strength, perception of pain and characteristics of the sEMG signal. Due to this, it was decided to completely exclude the group of women from the next stage of the study. In addition, 3 blue-collar workers were excluded from the study due to the different nature of their work, which could affect muscle strength and pain perception. Finally, the study involved 28 men with a mean age of 35.4 ± 6.13 years and a mean body mass index of 24.6 ± 4.01 kg/m 2 . The participants were office workers (12 programmers, 8 IT specialists, 5 statistical analysis specialists, and 3 corporate office workers). After being included in the study, the participants were instructed to refrain from any exercise and not to use any painkillers during the next stage III.",
       "coords": [],
       "refs": [],
       "head_section": "Participants"
     },
     {
-      "id": "p_27278cba",
+      "id": "p_7c5f2645",
       "text": "In the third stage of the study, all measurement procedures and cryotherapy treatments were performed on two consecutive research days. Examination procedures were performed on one side only (with or without enthesopathy). The order of the examined forearms was random. Measurements were carried out in the morning between 9:00 a.m. and 12:00 p.m. at an ambient temperature of 21-23 • C. Examination procedures were carried out in the following order:",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_30bcf226",
+      "id": "p_1fc3adfe",
       "text": "1.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_2319fd86",
+      "id": "p_2ec7c2c6",
       "text": "Preparation for research -Detailed presentation of examination procedures by the researcher; -Skin preparation for sEMG measurement; -Making sure that procedures were understood and performing 1 PFG and sEMG test run;",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_0298e0f3",
+      "id": "p_18e36174",
       "text": "2.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_8a159514",
+      "id": "p_9fcb57ca",
       "text": "After 10 min of rest, the subject assessed pain in the lateral epicondylar region on a 10-point VAS scale (visual analogue scale) felt during the resisted extension of the wrist in the upper limb diagnosed with LE; 3.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_a2810d4c",
+      "id": "p_4aafc3f4",
       "text": "Immediately after VAS, PFG was assessed; 4.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_5f9683e0",
+      "id": "p_b5896ef7",
       "text": "Immediately after PFG, the extensor carpi radialis activity was assessed (EMG) during the rest position, and maximal voluntary contraction (MVC), and 60 s of fatigue isometric contraction were measured; 5.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_29a1af0c",
+      "id": "p_bf4df783",
       "text": "After 10 min of rest, a local cryotherapy treatment with liquid nitrogen vapours in the area of the lateral epicondyle and forearm was performed; 6.",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_1d0ee6c9",
+      "id": "p_3da44559",
       "text": "Immediately after the end of LC, the measurement procedures were repeated in the indicated sequence (points 2-5).",
       "coords": [],
       "refs": [],
       "head_section": "Experimental Design and Protocol"
     },
     {
-      "id": "p_a7921f20",
+      "id": "p_0d1c1f97",
       "text": "One of the most troublesome symptoms of LE is pain in the area of the lateral epicondyle, which occurs during the activity of wrist extensors. Therefore, to evaluate the clinical effect of LC, we assessed pain on the VAS scale during resisted wrist extension before and immediately after the treatment [18,38,57]. Pain was measured on a visual analogue scale (VAS), where 0 (cm) was \"least pain imaginable\" and 10 (cm) was \"worst pain imaginable\" [58]. The pain VAS was used to measure pain during resisted wrist extension of the forearm with lateral enthesopathy before and immediately after local cryotherapy.",
       "coords": [],
       "refs": [
@@ -782,7 +782,7 @@
       "head_section": "Pain Assessment"
     },
     {
-      "id": "p_293bbcdb",
+      "id": "p_65aeef48",
       "text": "We also assessed pain-free grip strength because it is commonly measured to quantify the progression of LE. We decided to measure pain-free grip strength (PFG) instead of maximal handgrip strength (HGS) because PFG, apart from adequate interobserver reproducibility and advantageous interobserver reliability, shows a better correlation with common pain scales [50,59]. The PFG test was performed according to the measurement standards recommended for LE assessment, which include a standing position during the measurement and positioning the upper limb with a relaxed elbow in full extension along with the body. The subjects also received standardised instructions: they were to squeeze the dynamometer slowly until they began to feel discomfort [59]. The PFG was measured 3 times, with a 20-s rest interval between each measurement, respectively, for the LE limb and the non-LE limb. The results were averaged for better reproducibility. The PFG was assessed using a SAEHAN digital hand dynamometer (DHD-1 Digital Hand Dynamometer). The grip strength measurement range for DHD-1 is from 0 to 90 kg.",
       "coords": [],
       "refs": [
@@ -811,7 +811,7 @@
       "head_section": "Pain-Free Grip (PFG)"
     },
     {
-      "id": "p_cf0e9a07",
+      "id": "p_dc9b11c4",
       "text": "Symptoms such as pain and decreased grip strength are both a cause and effect of abnormal muscle activity in LE. For this reason, we searched for an objective method to assess the activity of the wrist extensor muscles, and we assessed it both before and after LC exposure. To assess the muscle activity, surface electromyography (sEMG) was applied, which is recommended for the global characterisation of muscle activity in sport and rehabilitation sciences [60,61].",
       "coords": [],
       "refs": [
@@ -833,21 +833,21 @@
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_5934eb4c",
+      "id": "p_2533571f",
       "text": "The bioelectrical activity of the ECR muscles was tested in a sitting position, starting with recording a 30-s electromyographic signal in the rest position. The rest position was characterised by wrist and palm support and flexion of the glenohumeral and humeroulnar joints of the examined limb (maintaining a position that was comfortable for the subject). Registration of the records during MVC and fatigue took place using the identical position as in the rest-related procedure, except for the absence of wrist and palm support. The subjects performed a 10 s and then 60 s isometric contraction against static resistance, but other examination procedures were kept unchanged (Figure 1).",
       "coords": [],
       "refs": [],
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_f18c321c",
+      "id": "p_ca4eabf4",
       "text": "During each session, two electromyograms were made simultaneously recording the signal from the extensor carpi radialis longus and brevis (ECR) muscles before and after local cryotherapy treatment (T0 and T1) on the region corresponding to the muscles being assessed.",
       "coords": [],
       "refs": [],
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_5b046699",
+      "id": "p_f69cbdfb",
       "text": "The Surface EMG for Non-Invasive Assessment of Muscles (SENIAM) recommendations for scientific research using sEMG were included in the measurement. The skin over the muscle bellies under investigation was shaved and wiped with alcohol. EMG electrodes were placed on the extensor carpi radialis longus and brevis muscles of both forearms. The reference electrode (ground) was placed on the olecranon. For recording the signal, Noraxon Ag/AgCl dual electrodes (with a 1-cm diameter and an inter-electrode distance of 2 cm) were used [61,62].",
       "coords": [],
       "refs": [
@@ -869,14 +869,14 @@
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_5e084055",
+      "id": "p_6e74ab4e",
       "text": "A 4-channel Myotrace 400 Noraxon electromyograph was used for the tests. Measurement of the muscle activity was performed according to the standard Amplitude Analysis and Frequency/Fatigue Analysis protocol available in Myo Research XP Master Edition software (v. 1.08.27). Recommendations for the assessment of MVC and fatigue isometric contraction were included. The subjects performed one maximal voluntary contraction (MVC) followed by a 60 s fatigue isometric contraction of 60-80% MVC. The MVC force measurement was performed using a KORDYNACJA digital push-pull PFD dynamometer, which was also used to maintain 60-80% MVC during fatigue isometric contraction by biofeedback (visualisation of the force value on the computer screen).",
       "coords": [],
       "refs": [],
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_d6afc8db",
+      "id": "p_7ae1cf5d",
       "text": "Mathematical analysis of electromyograms was also performed using Myo Research XP Master Edition software (Figure 1). To assess the density of bioelectrical signal, raw electromyograms were used, which were subjected to mathematical analysis with the fast Fourier transform (FFT) algorithm in order to determine the values of mean frequencies for amplitude changes. Determination of the objective values of amplitude was associated with the necessity of prior record rectification (straightening out) and creation of an envelope (smoothing) by applying the calculation algorithm RMS (root-mean-square) [61,63,64]. These analyses were made independently for each of the 1000 ms time intervals, which allowed for the determination of any possible changes in the parameters in the time domain, as well as for the whole electromyogram, in order to demonstrate a possible change in the mean values of parameters before and after exposure.",
       "coords": [],
       "refs": [
@@ -905,77 +905,77 @@
       "head_section": "Surface Electromyography"
     },
     {
-      "id": "p_83785f77",
+      "id": "p_347c0e45",
       "text": "Local cryotherapy treatment was performed for 3 min with a local cryotherapy apparatus Kriopol R (Poland) using liquid nitrogen vapours (nozzle mouth temperature of -160 • C), directing the stream of gas perpendicularly to the surface of the dorsal forearm from the lateral epicondyle to the wrist. The nozzle distance from the surface of the cooled skin was 10 cm, while the exposure time was 3 min.",
       "coords": [],
       "refs": [],
       "head_section": "Local Cryotherapy"
     },
     {
-      "id": "p_b37c8698",
+      "id": "p_2763c28f",
       "text": "All subjects completed all examination and therapy procedures.",
       "coords": [],
       "refs": [],
       "head_section": "Local Cryotherapy"
     },
     {
-      "id": "p_554a7310",
+      "id": "p_4bb23465",
       "text": "Statistical analysis was performed using Statistica 13.3 software (Statistica PL, StatSoft). Data distribution was assessed using the Kolmogorov-Smirnov test. For the data with normal distribution, descriptive statistics were presented as the arithmetic mean and standard deviation. The data with a non-normal distribution were presented as the median and minimum and maximum values. For the data with normal distribution, the Student's t-test for dependent variables was used to assess the effect of cryotherapy, and the Student's t-test for independent variables was used to assess differences between the ECRE and ECRN/E groups. For the data with a non-normal distribution, the Mann-Whitney U test was used for intergroup comparisons (ECRN/E vs. ECRE), and for the assessment of the effect of local cryotherapy (T 0 vs. T 1 ), the Wilcoxon signed-rank test was used. Additionally, the sample size was calculated for the tests used, which, depending on the test and the analysed variable, ranged from 9 to 27. The ARMS and MDF values extracted from fatigue electromyograms from 28 subjects were averaged for each 1 s time window. Then, the linear regression equation was determined, and the results were presented in a scatter plot. Additionally, the accuracy of the estimated equation was assessed using multiple regression.",
       "coords": [],
       "refs": [],
       "head_section": "Statistical Analysis"
     },
     {
-      "id": "p_1e7803d9",
+      "id": "p_3f53ced5",
       "text": "The analysis of the collected research material started with the evaluation of the effect of LC treatment on the resting value of the RMS amplitude for ECR N/E and ECRE. There was a significant increase in the A RMS values of signals recorded from the ECR muscles both with (p = 0.0001) and without enthesopathy (p = 0.006) (Figure 2a). Similarly, the RMS amplitude of the signal recorded from both ECR muscles during maximal isometric contraction was higher after LC (ECR N/E p < 0.0001, ECR E p < 0.0001) (Figure 2b). It is worth noting that the PFG value significantly increased after LC only on the side with enthesopathy (p < 0.0001) (Figure 2c). After LC, pain during resisted wrist extension decreased (p < 0.0001) (Figure 2d).",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Resting and MVC Signal Amplitude, PFG and VAS"
     },
     {
-      "id": "p_026f10a5",
+      "id": "p_4600dc3f",
       "text": "Except for the PFG values before therapy (ECR N/E vs ECR E p = 0.038), there were no significant differences in the parameters analysed (rest-A RMS , MVC A RMS , PFG) between the side with enthesopathy and without enthesopathy both before (T 0 ) and immediately after (T 1 ) local cryotherapy (Figure 2a-c).",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Resting and MVC Signal Amplitude, PFG and VAS"
     },
     {
-      "id": "p_d3b173e3",
+      "id": "p_ff59dd31",
       "text": "The present study also analysed the direct effect of LC treatment on the electromyographic activity of the ECR muscles recorded during fatigue isometric contraction. As expected, an increase in the A RMS values with a concomitant decrease in MNF was found during a 60 s contraction. The above-described characteristics of the electromyographic signs of fatigue were found in both electromyograms recorded from ECR N/E and ECR E , before (T 0 ) and after (T 1 ) the LC therapy was applied. An increase in A RMS and a decrease in MNF during 60 s of contraction are shown in detail in Figures 3 and 4, respectively. The determined regression lines and the equations describing them (placed below the graphs) further confirm an increase in the A RMS values and a decrease in MNF during contraction (Figures 3 and 4). As in the resting recording and during the maximal contraction, a significantly higher value of the RMS amplitude was found after stimulation with LC (y-axis is always higher after LC treatment in ECR N/E : T 0 = 170.27 vs. T 1 = 226.43, ECR E : T 0 = 106.7 vs. T 1 = 160.97). The increased value of A RMS after LC was maintained throughout a 60 s fatigue isometric contraction, while the values of the slope coefficients of the regression line were similar (ECR N/E : T 0 = +0.85 vs. T 1 = +0.78, ECR E : T 0 = +0.57 vs. T 1 = +0.59) (Figure 3). At the same time, an increase in the A RMS value over time, described by the slope of the regression line, is significantly higher on the side without enthesopathy compared to the side with pathology (Figure 3). Except for the record recorded with ECR on the side with enthesopathy before the LC treatment was applied (ECR E R 2 = 0.66), the coefficients of determination for the presented regression models are high (T 0 ECR N/E R 2 = 86, T 1 ECR N/E R+ = 86, T 1 ECR E R 2 = 84), confirming the high reliability of the analysis (Figure 3).",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Electromyographic Indices of Fatigue"
     },
     {
-      "id": "p_2957ff96",
+      "id": "p_2a1b1b37",
       "text": "Data on median A RMS values from the entire 60 s recording are placed in Table 1. Significantly higher A RMS values were found on the ECR N/E side compared to ECR E both before (p < 0.0001) and after LC (p < 0.0001). At the same time, an increase in A RMS values was found on both the ECR N/E side (p < 0.0001) and the ECR E side (p < 0.0001) after LC treatment. The MNF value decreased during fatigue isometric contraction. Interestingly, in contrast to A RMS , the intersection of the regression line for MNF with the y-axis was a little lower after LC (ECR N/E : T 0 = 89.45 vs. T 1 = 76.04, ECR E : T 0 = 79.26 vs. T 1 = 71.74), while a periodic decrease described by the slope coefficient of the regression line after LC was also similar (ECR N/E : T 0 = -0.29 vs. T 1 = -0.19, ECR E : T 0 = -0.2 vs. T 1 = -0.18) (Figure 4). All the presented regression models characterising changes in the MNF values during a 60 s contraction are highly reliable (T 0 -ECR N/E R 2 = 0.95, T 1 -ECR N/E R 2 = 0.82, T 0 -ECR E R 2 = 0.87, T 1 -ECR E R 2 = 81 (Figure 4).",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Electromyographic Indices of Fatigue"
     },
     {
-      "id": "p_d1bfdb00",
+      "id": "p_3a5827a5",
       "text": "The median MNF values from the fatigue records are placed in Table 2. Significantly higher MNF values were found on the ECR N/E side compared to the ECR E both before (p < 0.0001) and after LC (p < 0.0001). At the same time, after LC, MNF values were lower on both the ECR N/E (p < 0.0001) and the ECR E side (p < 0.0001). Except for the PFG values before therapy (ECRN/E vs ECRE p = 0.038), there were no significant differences in the parameters analysed (rest-ARMS, MVC ARMS, PFG) between the side with enthesopathy and without enthesopathy both before (T0) and immediately after (T1) local cryotherapy (Figure 2a-c). Table 1. Analysis of the effect of local cryotherapy on the ARMS value recording during a 60 s contraction. Median (Min.-Max.) T0 [µV] T1 Wilcoxon Test ECR N/LE 192.62 (169.07-242.17) 250.33 (223.99-278.63) Z = 6.735 p < 0.0001 ECR E 121.21 (101.73-159.56) 179.27 (156.42-202.77) Z = 6.165 p < 0.0001 U Manna-Whitneya Test Z = -9.261 p < 0.0001 Z = -9.441 p < 0.0001 ECR-extensor carpi radialis longus and brevis muscles, LE-lateral enthesopathy, N/LE-healthy side, T0-before local cryotherapy, T1-after local cryotherapy.",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Electromyographic Indices of Fatigue"
     },
     {
-      "id": "p_6572def1",
+      "id": "p_d784b4c6",
       "text": "The MNF value decreased during fatigue isometric contraction. Interestingly, in contrast to ARMS, the intersection of the regression line for MNF with the y-axis was a little lower after LC (ECRN/E: T0 = 89.45 vs. T1 = 76.04, ECRE: T0 = 79.26 vs. T1 = 71.74), while a Healthcare 2022, 10, x 11 of 20 periodic decrease described by the slope coefficient of the regression line after LC was also similar (ECRN/E: T0 = -0.29 vs. T1 = -0.19, ECRE: T0 = -0.2 vs. T1 = -0.18) (Figure 4). All the presented regression models characterising changes in the MNF values during a 60 s contraction are highly reliable (T0-ECR N/E R 2 = 0.95, T1-ECRN/E R 2 = 0.82, T0-ECRE R 2 = 0.87, T1-ECRE R 2 = 81 (Figure 4). The median MNF values from the fatigue records are placed in Table 2. Significantly higher MNF values were found on the ECRN/E side compared to the ECRE both before (p < 0.0001) and after LC (p < 0.0001). At the same time, after LC, MNF values were lower on both the ECRN/E (p < 0.0001) and the ECRE side (p < 0.0001). Table 2. Analysis of the effect of local cryotherapy on the MNF value recording during a 60 s contraction. Median (Min.-Max.) T0 T 1 Wilcoxon Test 80.51818 69.41932857",
       "coords": [],
       "refs": [],
       "head_section": "Effect of Local Cryotherapy on Electromyographic Indices of Fatigue"
     },
     {
-      "id": "p_e1ecc41c",
+      "id": "p_881a02e3",
       "text": "In the present study, we investigated the direct effect of a single LC procedure on characteristics of sEMG signals recorded during rest, MVC and isometric fatigue contraction in patients with lateral epicondylitis enthesopathy. We compared the effect of LC on the surface electromyographic signal recorded from both the radial wrist extensors on the side with enthesopathy and on the healthy side. In addition, we assessed the effect of a single LC procedure on pain experienced during resisted wrist extension and strength of the pain-free grip of the affected side.",
       "coords": [],
       "refs": [],
       "head_section": "Discussion"
     },
     {
-      "id": "p_52f9a122",
+      "id": "p_b272e262",
       "text": "Due to the positive effect of cold on pain relief, inhibition of inflammation, regulation of muscle tension and stimulation of blood circulation, cryotherapy is a frequent adjunct to basic therapy of persistent musculoskeletal pain [19,20,38]. Although LC is recommended as a supplement to an exercise programme in lateral elbow tendinopathy, only single studies have examined its effectiveness [16,18]. Therefore, the present study assessed the effect of LC on pain perception during the provocation test and PFG, which is impaired in lateral epicondylitis enthesopathy.",
       "coords": [],
       "refs": [
@@ -1018,7 +1018,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_75b531a8",
+      "id": "p_659e06e1",
       "text": "The present study confirmed a decreased PFG value on the lateral epicondylitis enthesopathy side, as reported in the literature. This seems to confirm the validity of PFG as a screening test for this enthesopathy (Figure 2c) [50]. Immediately after LC application, the PFG value increased only on the side with enthesopathy (Figure 2c). At the same time, there was a significant reduction in the pain experienced during resisted wrist extension immediately after LC (Figure 2d). In view of this, the recorded increase in strength was probably related to the effect of low-temperature analgesia. The analgesic effect is caused by microvasculature alterations that decrease the production of inflammatory mediators, decrease local edema, disrupt the overall inflammatory response, and reduce nerve conduction velocity. The analgesic effect of cryotherapy is well documented in the literature. Cooling the area has been proven to relieve pain and reduce pain medication intake in patients with postoperative pain for orthopedic reasons and in patients with injuries and degeneration of the tendons [65][66][67][68].",
       "coords": [],
       "refs": [
@@ -1061,7 +1061,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_cb9f4f30",
+      "id": "p_38b9e879",
       "text": "A similar effect of increased grip strength (pain-free grip or handgrip strength) and reduced pain was demonstrated after an exercise programme with ice therapy [18], after manual therapy and local cryostimulation (high-pressure refrigerated carbon dioxide microcrystals at -78 • C) [38], after exercise with a conventional cold pack [57], and after cryoultrasound therapy sessions (a new technology that combines the therapeutic ultrasound 1.8 W/cm 2 with cryotherapy at a temperature of -2 • C) [69]. Although cryotherapy is one of the therapies that make up a comprehensive rehabilitation program for treating lateral elbow tendinopathy [70], no evidence was found evaluating only the effect of LC on this enthesopathy symptoms. In all the studies cited, LC is combined with other therapies, making it impossible to reliably assess its effect on the symptoms experienced. It seems that the presented study is the first to verify the direct effect of a typical local cryotherapy procedure on the clinical symptoms of LE.",
       "coords": [],
       "refs": [
@@ -1104,7 +1104,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_e7182938",
+      "id": "p_5bb435c9",
       "text": "In the presented study, the direct effect of LC on the myoelectric activity using the sEMG method was assessed. In recent years, there has been a dynamic increase in the use of sEMG as a technique to objectify muscle function assessment for the purpose of, among others, rehabilitation and sports medicine [39]. We also decided to use the sEMG method to assess whether cryotherapy affects muscle excitation during various activities and in people with enthesopathy.",
       "coords": [],
       "refs": [
@@ -1119,7 +1119,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_6b442809",
+      "id": "p_85f5279c",
       "text": "The evaluation of the sEMG signal recorded during rest showed an increase in the A RMS value after the single therapy was applied. The described increase occurred both on the side with and without LE (Figure 2 a,b). The normative bioelectric activity of the muscles at rest is characterised by a minimal electrical voltage. When recorded with sEMG, it reaches amplitude values that do not exceed 25 µV [71,72]. It has been found that the average value of the amplitude of resting electromyograms from carpal radial extensor muscles is 4.5 to 5.9 µV, in healthy people, without a significant change in the circadian rhythm [73]. In our study, the recorded myoelectric activity at rest was like the above-mentioned one, before local cooling, averaging 3-5 µV, and after surgery, significantly increasing to 9-10 µV. Despite the real increase, the amplitude did not exceed the normative values (Figure 2a). There were no significant differences in the A RMS resting value between the enthesopathy side and the healthy side both before and after LC (Figure 2a). The above indicates that the increased muscle excitation expressed by an increase in the value of A RMS occurs independently of enthesopathy in response to the stimulation of extremely low temperatures. Although the resting sEMG signals were used to objectively evaluate the muscular response to various sorts of manipulations [74], to assess the daily variability of wrist extensor muscle activation during forearm rest in healthy volunteers [73], we were unable to find studies that included LC with which we could compare the obtained results.",
       "coords": [],
       "refs": [
@@ -1162,7 +1162,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_d0fa66d2",
+      "id": "p_218449da",
       "text": "Additionally, the effect of a single exposure to LC on the maximum voluntary contraction, both with and without enthesopathy, has been observed (Figure 2b). During the voluntary contraction, the amplitude of the sEMG signal increases dramatically, which is the effect of an increase in the muscle excitation during contraction and muscle activation. The definition \"muscle activation\" refers to the state of a muscle and is related to the magnitude of the force that a muscle actively produces (i.e., not including passive contributions) in relation to its maximum ability to produce force actively. Activation does not consider muscle contraction dynamics (force-length, force-velocity, etc.). Therefore, activation is related to the number of fibres that are active and not the force-generating capacity of those fibres. Activation can be estimated from muscle excitation and sEMG, but the relationship is not straightforward. However, based on rectified sEMG amplitude (used in this study), we can scale the level of global muscle excitation during activity [39,75].",
       "coords": [],
       "refs": [
@@ -1184,7 +1184,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_7c3248f0",
+      "id": "p_7c024efa",
       "text": "It has been found the mean A RMS of 150-170 µV for the ECR was recorded during maximum voluntary extension of the wrist, without significant differences between the forearms with and without enthesopathy (Figure 2b). Immediately after the use of LC, the A RMS value recorded during MVC increased to an average of 200-220 µV. Despite the significant increase in the A RMS value after LC therapy, no difference was observed between the sides (ECR LE vs. ECR N/LE ) (Figure 2b). With respect to healthy muscles, an increase in the sEMG signal amplitude is interpreted by many researchers as an increase in the MU efficiency as it shows a greater number of motor units being involved in contraction or an increase in the frequency of bioelectrical discharges in the already working motor units [39,61,64]. This is confirmed by the studies showing the co-existence of an increase in this parameter with an increase in the isometric strength and endurance of quadriceps femoris muscle [76] and an increase in maximal isometric grip strength [77] following local stimulation with low temperature. The demonstrated increase in the value of amplitude for the contraction of the same muscle under the same conditions but following activation by cryogenic agents is evidence of the stimulating effect of LC on muscle excitation (bioelectrical activity), as evidenced by the presented research results (Figure 2b).",
       "coords": [],
       "refs": [
@@ -1227,7 +1227,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_8c8d23c5",
+      "id": "p_a483305c",
       "text": "The source data on the effect of low temperatures on the sEMG signal amplitude are ambiguous. Both increases [51,[78][79][80][81] and decreases [51,82] were reported, as well as no effect of cooling [53] on the value of amplitude after exposure to different cold temperatures. This discrepancy might be explained by different experimental protocols, including cooling procedures and measured muscle groups. As regards the literature data, results similar to our findings in the form of increased amplitude and decreased frequency have been obtained after the application of a 30-min cooling with an ice pack on the region of biceps brachii muscle [83] and foot plantar flexors [80], as well as previously cited reports, which showed an increase in the electromyographic parameters following the local stimulation with low temperature [77,84,85]. There are also reports in the literature that have contradicted the significant effect of cooling treatments on the bioelectric muscle activity [86,87]. The researchers reported that cryostimulation (temperature of -30 • C, 4 times, 3 days, following a physical exercise) did not significantly affect the electromyographic parameters being recorded during maximal isokinetic eccentric contractions of the elbow flexors [86]. Another study showed no significant effect of a single bout of whole-body cryotherapy (-110 • C, nitrogen) on the electromyographic parameters of the elbow flexors during isokinetic exercises [87]. However, after 20 min of cold-water immersion, a decrease in the amplitude of the MVC electromyogram was found (23 • C and 26 • C water temperature) [51]. The decrease in muscle excitation was probably related to the decrease in muscle temperature, which was the result of a long cooling (20 min). As mentioned above, muscle excitation is associated with the depolarisation of the sarcolemma following neural excitation, delivered to the muscle via the neuromuscular junction [40]. It has been shown that muscle cooling decreases the nerve conduction velocity [88]. In addition, based on the literature, it is known that a muscle temperature of 27 • C is assumed to be a critical temperature for initiating maximal isometric voluntary contraction [89,90]. Thus, it is likely that if the cooling procedure used causes the muscles to cool below the critical value for MVC performance, the MVC electromyogram amplitude value will decrease. The above will be the result of impaired recruitment of motor units for contraction, generating a lower total value of the bioelectric voltage recorded on the skin surface in the EMG test. On the other hand, a short time of stimulation by cryogenic temperature may cause an increase in the skin temperature due to vasodilation (cold-induced vasodilation, CIVD), which improves the efficiency of motor units and results in higher amplitude values recorded during contraction, as found in our study and parts of other studies [78][79][80]84,89] (Figure 2b). Given the wide variety of LC protocols used in the literature (exposure time, temperature, and state of matter of cooling agents), it is not surprising that there are conflicting study results, as noted in our previous paper [91]. Therefore, it should be emphasised that our study results should be related only to the procedure we used, i.e., a 3-min local exposure to liquid nitrogen vapours. Based on our own previously published research using the same cooling procedure, we know that the skin temperature quickly returns to the state before stimulation. Significant tissue (skin) surface cooling persists for up to 15 min after exposure to liquid nitrogen vapours [91]. Therefore, it seems that despite the extremely low temperature of the refrigerant used, due to the short time of its action (3 min), it was not able to cool the muscle to the critical 27 • C and limit its activation to contraction. The observed increase in the RMS amplitude proves the stimulating effect of the applied LC procedure on the state of muscle excitation (Figure 2b).",
       "coords": [],
       "refs": [
@@ -1438,7 +1438,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_ba1ad0b4",
+      "id": "p_69de4fd5",
       "text": "Based on the sEMG examination, the effect of local cryotherapy on neuromuscular functions related to fatigue has been assessed. The sEMG method is often used to assess muscle fatigue in rehabilitation (in people with various musculoskeletal dysfunctions) and sports (e.g., for training and assessing the risk of injury) and was also used in a few studies to assess muscle fatigue after exposure to low temperatures [47,51,78,92]. To our knowledge, there are no source data assessing the effect of LC on electromyographic indicators of muscle fatigue in patients with lateral epicondylitis enthesopathy. Myoelectric manifestations of muscle fatigue are quantified by monitoring the time course of the spectral variables (MNF, MDF) [41,42]. In the presented study, as expected, during a 60 s isometric contraction, the MNF value decreased, and the A RMS value increased. This was found both on the side with and without LE and before and after the application of LC (Figures 3 and 4). Throughout the 60 s observation time, A RMS was significantly higher on the non-LE side versus the LE side (p < 0.0001) (Figure 3, Table 1). This is indicative of the stimulating effect of LC on muscle excitation. Elevated muscle excitation is maintained throughout a 60 s static contraction regardless of the presence of enthesopathy. Although cryotherapy increased the A RMS value, its value remained lower throughout a 60 s contraction in relation to the ECR without enthesopathy (p < 0.0001) (Figure 3, Table 1). This explanation seems to be additionally confirmed by the reduced mean value of the MNF fatigue signal on the enthesopathy side (p < 0.0001) (Figure 4, Table 2).",
       "coords": [],
       "refs": [
@@ -1488,7 +1488,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_9bfe1330",
+      "id": "p_b759b578",
       "text": "The mechanism that is responsible for the above-mentioned physiological changes in the muscle activity is directly affected by reducing the skin and subcutaneous tissue temperature and, indirectly, by the muscle temperature (due to vasoconstriction, which still persists for about 1 min after treatment). This decelerates the nerve conduction velocity and reduces the reactivity of peripheral sensory-motor endings, as well as decreases the frequency of afferent information being provided by the muscle spindles in muscles [93]. The decreased nerve conduction velocity is considered an explanation for the decrease in mean signal frequency being observed [51,[94][95][96][97]. Probably, the stimulation with low temperatures also decreases the number of active motor units, which would explain the decreased frequency that occurred after treatment, also reported in our study (Figure 4).",
       "coords": [],
       "refs": [
@@ -1538,7 +1538,7 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_2503d603",
+      "id": "p_e561b298",
       "text": "During fatigue isometric contraction, the sEMG frequency power spectrum is expected to shift to lower values. At the same time, the amplitude of the signal increases. This phenomenon is well established for static contractions at constant load levels and is believed to reflect the slowing of motor-unit action potentials, reduced conduction velocity and the synchronisation of motor units during fatigue [41,47]. Although the LC procedure clearly increased the amplitude value and decreased the MNF value, the regression lines marking the rate of these changes during isometric fatigue contractions did not differ significantly. Thus, the LC procedure did not affect the acceleration or deceleration of the muscle fatigue assessed using the surface electromyography method (Figures 3 and 4).",
       "coords": [],
       "refs": [
@@ -1560,62 +1560,62 @@
       "head_section": "Discussion"
     },
     {
-      "id": "p_6d89ff9b",
+      "id": "p_6e2be5c7",
       "text": "The authors are aware of the limitation of the presented research. First, the thickness of the skin-fat fold was not assessed at the site of LC application and sEMG signal recording. Additional skinfold measurements would have been useful owing to the effect of the amount of local adipose tissue on the decrease in tissue temperature and modification of the sEMG signal. On the other hand, we assessed the dorsal area of the forearm, where both the thickness and the variability in the thickness of the adipose tissue are small. This does not change the fact that we do not recommend our results to directly relate to other areas with much greater adipose tissue thickness. Moreover, no skin or muscle temperatures were assessed before and after LC. Such temperature measurements may have provided useful information for the interpretation of the data. The fact that there is no female group may also be a limitation in the research. Therefore, the results of our study should be referred only to groups of men. Further research in this area could be enriched with a group of women and follow-up observation. In the described studies, however, the main goal was to understand the mechanism of an immediate, direct response to the LC.",
       "coords": [],
       "refs": [],
       "head_section": "Discussion"
     },
     {
-      "id": "p_2accae00",
+      "id": "p_a69af51c",
       "text": "Nevertheless, we believe that our research could be interesting, and the results are clinically useful. Enthesopathies are a common cause of musculoskeletal pain, and local cryotherapy is recommended as a supplement to the comprehensive treatment of these disorders. The local cryotherapy procedure used in this study is often applied in rehabilitation and sports. Therefore, we believe that the results of the present study might be of particular interest to physiotherapists and athletes' trainers who use local cooling before exercise.",
       "coords": [],
       "refs": [],
       "head_section": "Discussion"
     },
     {
-      "id": "p_37437513",
+      "id": "p_ad2d766c",
       "text": "Local cryotherapy soothes the clinical symptoms of male office workers with lateral epicondylitis, causing immediate relief after exposure in the form of pain reduction during resisted wrist extension and increased pain-free grip. Since the increase in the strength of the pain-free grip occurred only on the LE side, we believe that it is caused by the analgesic effect of muscle cooling. A 3-min exposure to liquid nitrogen vapours also causes increased muscle excitation expressed by an increase in the value of ARMS. The increases in muscle excitation occur during rest, maximum voluntary contraction, and isometric fatigue contraction on both the healthy side and the side affected by LE. At the same time, LC does not affect muscle fatigue, as shown by the approximate values of the linear regression coefficients characterising the rate of the increase in the ARMS value and the decrease in the MNF value during 60 s contractions.",
       "coords": [],
       "refs": [],
       "head_section": "Conclusions"
     },
     {
-      "id": "p_3bb55a96",
+      "id": "p_b6583167",
       "text": "The research was conducted at the Research Center for Impact of Cryogenic Temperatures on the Human Body (Chair and Department of Functional Diagnostics and Physical Medicine, Pomeranian Medical University in Szczecin). The research was financed by a grant from the Ministry",
       "coords": [],
       "refs": [],
       "head_section": "Funding:"
     },
     {
-      "id": "p_8417b862",
+      "id": "p_0d0f5042",
       "text": "of Science and Higher Education obtained by the Faculty of Health Sciences of the Pomeranian Medical University in Szczecin (WNoZ-318-01/S/13) (6570/IA/SP/2016).",
       "coords": [],
       "refs": []
     },
     {
-      "id": "p_9ccd3e87",
+      "id": "p_3888b415",
       "text": "The study was approved by the local Ethics Committee (Ref. KB-0012/36/13). Each of the patients included in the study was informed in detail about examination procedures and signed a written informed consent according to the Declaration of Helsinki.",
       "coords": [],
       "refs": [],
       "head_section": "Institutional Review Board Statement:"
     },
     {
-      "id": "p_36eb46db",
+      "id": "p_222e01c4",
       "text": "Informed Consent Statement: Informed consent was obtained from all subjects involved in the study.",
       "coords": [],
       "refs": [],
       "head_section": "Institutional Review Board Statement:"
     },
     {
-      "id": "p_eee41d09",
+      "id": "p_19729129",
       "text": "The authors would like to thank all participants for participating in the research.",
       "coords": [],
       "refs": [],
       "head_section": "Acknowledgments:"
     },
     {
-      "id": "p_663340cc",
+      "id": "p_a9490ebf",
       "text": "The authors declare no conflict of interest.",
       "coords": [],
       "refs": [],
@@ -1675,14 +1675,7 @@
       "type": "figure",
       "desc": "Figure 3. Change in the ARMS value recording during a 60 s fatigue isometric contraction. Legend: ARMS-root-mean-square amplitude, ECR-extensor carpi radialis longus and brevis muscles, Eenthesopathy, N/E-healthy side.",
       "note": "",
-      "coords": [
-        {
-          "x": 10.0,
-          "y": 165.01,
-          "width": 92.49,
-          "height": 284.21
-        }
-      ]
+      "coords": []
     },
     {
       "id": "fig_6",
@@ -1694,9 +1687,9 @@
       "coords": [
         {
           "x": 10.0,
-          "y": 166.13,
-          "width": 480.28,
-          "height": 221.08
+          "y": 165.01,
+          "width": 92.49,
+          "height": 284.21
         }
       ]
     },
@@ -1716,7 +1709,14 @@
       "type": "figure",
       "desc": "Figure 4. Change in the NF value recording during a 60 s fatigue isometric contraction. Legend: ECR-extensor carpi radialis longus and brevis muscles, LE -lateral enthesopathy, N/LE -healthy side, MNF-mean frequency.",
       "note": "",
-      "coords": []
+      "coords": [
+        {
+          "x": 10.0,
+          "y": 166.13,
+          "width": 480.28,
+          "height": 221.08
+        }
+      ]
     },
     {
       "id": "tab_0",

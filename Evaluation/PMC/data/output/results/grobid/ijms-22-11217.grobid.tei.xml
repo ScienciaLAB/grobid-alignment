@@ -7,17 +7,17 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Progranulin A Promotes Compensatory Hepatocyte Proliferation via HGF/c-Met Signaling after Partial Hepatectomy in Zebrafish</title>
-				<funder ref="#_PCkTCdw #_jHmnkyH">
-					<orgName type="full">Ministry of Science and Technology, Taiwan</orgName>
+				<funder>
+					<orgName type="full">Institute of Cellular and Organismic Biology</orgName>
+				</funder>
+				<funder ref="#_akVpFW2">
+					<orgName type="full">Taiwan</orgName>
 				</funder>
 				<funder>
 					<orgName type="full">Academia Sinica, Taiwan</orgName>
 				</funder>
-				<funder ref="#_t7bGEHq">
-					<orgName type="full">Taiwan</orgName>
-				</funder>
-				<funder>
-					<orgName type="full">Institute of Cellular and Organismic Biology</orgName>
+				<funder ref="#_mCEyzBW #_ptHUs5p">
+					<orgName type="full">Ministry of Science and Technology, Taiwan</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -167,7 +167,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -229,8 +229,8 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Cell cycle progression and cell proliferation were suppressed in GrnA morphants after PHx. (A) Cell cycle analysis of hepatectomized control and GrnA morphant zebrafish for 0 h (upper) and 24 h (lower) after PHx. PI staining was performed, and samples were analyzed using flow cytometry. The proportion of cells at each stage at 0 h (B) and 24 h (C) after PHx was analyzed by Flow-Jo software and is presented as mean ± SD. The cell cycle regulatory genes included (D) ccnd1, (E) ccne, and (F) ccna2, and (G) myc, the cell proliferation related gene, was probed by quantitative PCR. Data are shown as relative expression of indicated genes normalized to control 0 h after PHx. EF1a served as the internal control. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy.</figDesc></figure>
 <figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Knockdown of GrnA decreased the expression of HGF/c-met axis in hepatectomized zebrafish. Quantitative PCR analysis of zebrafish HGF paralogs, (A) HGFa and (B) HGFb, as well as the HGF-specific receptor, (C) c-met, in control and</figDesc></figure>
 <figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>Figure 5 .</head><label>5</label><figDesc>Figure5. Knockdown of GrnA decreased the expression of HGF/c-met axis in hepatectomized zebrafish. Quantitative PCR analysis of zebrafish HGF paralogs, (A) HGFa and (B) HGFb, as well as the HGF-specific receptor, (C) c-met, in control and GrnA morphant zebrafish after PHx. The relative expression levels compared to control group at 0 h after PHx are presented as mean ± SD. EF1a served as the internal control. (D) Protein levels of p-met, HGF, and GAPDH were examined by Western blot analysis at 48 h after PHx. The levels of p-met and HGF proteins were normalized to GAPDH protein levels and then compared to control group. The fold change compared to controls is presented as mean ± SD. (E) Quantitative PCR analysis of c-met upstream signaling-related genes, including MMP2, MIF, and YBX1, and c-met downstream signaling-related genes, including Sub1, Rac1, rps6kb1, and Fn1. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, as determined by t-test; PHx, partial hepatectomy; p-met, phospho-met.</figDesc></figure>
-<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 μm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc><graphic coords="11,38.82,85.19,517.98,354.33" type="bitmap" /></figure>
-<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 µm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 μm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Liver-specific overexpression of GrnA positively regulated the HGF/c-met axis in hepatectomized zebrafish. (A) Quantitative PCR analysis of zebrafish GrnA, HGFa, HGFb, and c-met in hepatectomized zebrafish at 36 h after PHx. (B) The cell cycle regulatory genes (ccnd1, ccne, and ccna2) and cell proliferation-associated gene, myc, were examined by quantitative PCR. The relative expression levels compared to control group are presented as mean ± SD. EF1a served as the internal control. (C) Immunohistochemistry staining of PCNA in liver ventral lobe at 48 h after PHx. Scale bar: 50 µm. Number of PCNA-positive cells was quantified using ImageJ. The data are presented as mean ± SD. Significance was set at * p &lt; 0.05, ** p &lt; 0.01, as determined by t-test; PHx, partial hepatectomy; GL, green liver transgenic line.</figDesc><graphic coords="11,38.82,85.19,517.98,354.33" type="bitmap" /></figure>
 <figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Vivo-Morpholinos used in this study.</figDesc><table><row><cell>Vivo-Morpholino Name</cell><cell>Sequence 5 to 3</cell></row><row><cell>GrnA vivo-MO</cell><cell>GGCTTAACTCTGCTCAATACCTTTT</cell></row><row><cell>Ctrl-MO</cell><cell>GCCTTAAATCTCCTAAATACATTTT</cell></row><row><cell>GrnA vivo-MO sense</cell><cell>AAAAGGTATTGAGCAGAGTTAAGCC</cell></row></table></figure>
 		</body>
 		<back>
@@ -242,13 +242,13 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><p>Funding: This research was funded by <rs type="funder">Ministry of Science and Technology, Taiwan</rs> (grant number: <rs type="grantNumber">104-2321-B-001-007</rs> and <rs type="grantNumber">104-2313-B-001-005</rs>) and <rs type="funder">Institute of Cellular and Organismic Biology</rs>, <rs type="funder">Academia Sinica, Taiwan</rs>.</p><p>Institutional Review Board Statement: All the animal protocols used in this study had been evaluated and approved by the <rs type="institution">Institutional Animal Care and Use Committee of Academia Sinica (AS IACUC)</rs>, <rs type="funder">Taiwan</rs> (Protocol ID: <rs type="grantNumber">12-01-307</rs>).</p><p>Informed Consent Statement: Not applicable.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_PCkTCdw">
+				<org type="funding" xml:id="_mCEyzBW">
 					<idno type="grant-number">104-2321-B-001-007</idno>
 				</org>
-				<org type="funding" xml:id="_jHmnkyH">
+				<org type="funding" xml:id="_ptHUs5p">
 					<idno type="grant-number">104-2313-B-001-005</idno>
 				</org>
-				<org type="funding" xml:id="_t7bGEHq">
+				<org type="funding" xml:id="_akVpFW2">
 					<idno type="grant-number">12-01-307</idno>
 				</org>
 			</listOrg>

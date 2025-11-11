@@ -7,21 +7,21 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Characterization of Acyl-CoA Oxidases from the Lipolytic Yeast &lt;i&gt;Candida aaseri&lt;/i&gt; SH14</title>
-				<funder ref="#_P43XwvT">
-					<orgName type="full">Ministry of Health &amp; Welfare, Republic of Korea</orgName>
+				<funder ref="#_PqFYdtH">
+					<orgName type="full">Cooperative Research Program for Agriculture Science and Technology Development</orgName>
 				</funder>
 				<funder>
 					<orgName type="full">Rural Development Administration of Korea</orgName>
 				</funder>
-				<funder ref="#_te9Kdaa">
-					<orgName type="full">Cooperative Research Program for Agriculture Science and Technology Development</orgName>
-				</funder>
-				<funder ref="#_U8hqwnQ">
-					<orgName type="full">Ministry of Agriculture, Food and Rural Affairs</orgName>
-				</funder>
 				<funder>
 					<orgName type="full">Korea Health Industry Development Institute</orgName>
 					<orgName type="abbreviated">KHIDI</orgName>
+				</funder>
+				<funder ref="#_GBeNyXV">
+					<orgName type="full">Ministry of Health &amp; Welfare, Republic of Korea</orgName>
+				</funder>
+				<funder ref="#_74BbUBM">
+					<orgName type="full">Ministry of Agriculture, Food and Rural Affairs</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -131,7 +131,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -179,14 +179,14 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Acknowledgments</head><p>This work was supported by the <rs type="funder">Cooperative Research Program for Agriculture Science and Technology Development</rs> (<rs type="grantNumber">PJ0149382021</rs>) through the <rs type="funder">Rural Development Administration of Korea</rs>; <rs type="person">Korea Health Technology R&amp;D Project</rs> through the <rs type="funder">Korea Health Industry Development Institute (KHIDI)</rs>, funded by the <rs type="funder">Ministry of Health &amp; Welfare, Republic of Korea</rs> (<rs type="grantNumber">HP20C0087</rs>); <rs type="programName">High Value-Added Food Technology Development Program</rs> through the <rs type="institution">Korea Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry (IPET)</rs> funded by the <rs type="funder">Ministry of Agriculture, Food and Rural Affairs</rs> (<rs type="grantNumber">320065021SB010</rs>); and <rs type="programName">Research Initiative Program of KRIBB</rs>.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_te9Kdaa">
+				<org type="funding" xml:id="_PqFYdtH">
 					<idno type="grant-number">PJ0149382021</idno>
 				</org>
-				<org type="funding" xml:id="_P43XwvT">
+				<org type="funding" xml:id="_GBeNyXV">
 					<idno type="grant-number">HP20C0087</idno>
 					<orgName type="program" subtype="full">High Value-Added Food Technology Development Program</orgName>
 				</org>
-				<org type="funding" xml:id="_U8hqwnQ">
+				<org type="funding" xml:id="_74BbUBM">
 					<idno type="grant-number">320065021SB010</idno>
 					<orgName type="program" subtype="full">Research Initiative Program of KRIBB</orgName>
 				</org>

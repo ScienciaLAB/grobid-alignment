@@ -8,10 +8,10 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 			<titleStmt>
 				<title level="a" type="main">Discrepancy in the suppressive function of regulatory T cells in allergic asthmatic vs. allergic rhinitis subjects upon low-dose allergen challenges</title>
 				<funder>
-					<orgName type="full">Allergen NCE</orgName>
+					<orgName type="full">Canadian Institutes for Health Research</orgName>
 				</funder>
 				<funder>
-					<orgName type="full">Canadian Institutes for Health Research</orgName>
+					<orgName type="full">Allergen NCE</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -86,7 +86,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:35+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>

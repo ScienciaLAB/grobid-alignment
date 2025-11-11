@@ -7,7 +7,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">High prevalence of cerebral venous sinus thrombosis in seven Chinese patients with cystathionine β-synthase deficiency</title>
-				<funder ref="#_AANTTEw">
+				<funder ref="#_SJjTA3d">
 					<orgName type="full">Natural Science Foundation of Hunan Province</orgName>
 				</funder>
 			</titleStmt>
@@ -154,7 +154,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -179,7 +179,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Funding</head><p>The study was supported by a grant from the <rs type="funder">Natural Science Foundation of Hunan Province</rs> (No. <rs type="grantNumber">2020JJ4875</rs>).</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_AANTTEw">
+				<org type="funding" xml:id="_SJjTA3d">
 					<idno type="grant-number">2020JJ4875</idno>
 				</org>
 			</listOrg>

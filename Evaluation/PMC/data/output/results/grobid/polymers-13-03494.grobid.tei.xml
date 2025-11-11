@@ -7,14 +7,14 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Properties of Particleboard from Oil Palm Biomasses Bonded with Citric Acid and Tapioca Starch</title>
-				<funder ref="#_ApXQDCP">
+				<funder ref="#_5prHekH">
 					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_ThwzJeM">
+					<orgName type="full">Ministry of Higher Education, Malaysia</orgName>
 				</funder>
 				<funder>
 					<orgName type="full">Higher Institution Center of Excellence (HICoE)</orgName>
-				</funder>
-				<funder ref="#_NYhfyJP">
-					<orgName type="full">Ministry of Higher Education, Malaysia</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -126,7 +126,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:34+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -185,11 +185,11 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Institutional Review Board Statement: Not applicable.</head><p>Informed Consent Statement: Not applicable.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_ApXQDCP">
+				<org type="funding" xml:id="_5prHekH">
 					<idno type="grant-number">FRGS 2019-1</idno>
 					<orgName type="grant-name">Fundamental Research Grant Scheme</orgName>
 				</org>
-				<org type="funding" xml:id="_NYhfyJP">
+				<org type="funding" xml:id="_ThwzJeM">
 					<idno type="grant-number">FRGS/1/2019/WAB07/UPM/02/3</idno>
 				</org>
 			</listOrg>

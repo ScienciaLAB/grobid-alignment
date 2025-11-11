@@ -7,7 +7,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Effect of pathologic stages on postmastectomy radiation therapy in breast cancer receiving neoadjuvant chemotherapy and total mastectomy: A Cancer Database Analysis</title>
-				<funder ref="#_9WfSpuz #_yaju85B">
+				<funder ref="#_QuR6uhd #_xGHkEzh">
 					<orgName type="full">unknown</orgName>
 				</funder>
 			</titleStmt>
@@ -156,7 +156,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-10T11:35+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-11T14:31+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -219,11 +219,11 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Acknowledgments</head><p><rs type="projectName">Lo-Hsu Medical Foundation, LotungPoh-Ai Hospital, supports Szu-Yuan Wu</rs>'s work (Funding Number: <rs type="grantNumber">10908</rs> and <rs type="grantNumber">10909</rs>).</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funded-project" xml:id="_9WfSpuz">
+				<org type="funded-project" xml:id="_QuR6uhd">
 					<idno type="grant-number">10908</idno>
 					<orgName type="project" subtype="full">Lo-Hsu Medical Foundation, LotungPoh-Ai Hospital, supports Szu-Yuan Wu</orgName>
 				</org>
-				<org type="funding" xml:id="_yaju85B">
+				<org type="funding" xml:id="_xGHkEzh">
 					<idno type="grant-number">10909</idno>
 				</org>
 			</listOrg>

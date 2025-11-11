@@ -5,11 +5,13 @@ import json
 import logging
 import unicodedata
 from difflib import SequenceMatcher
-import Levenshtein
 from nltk.translate.bleu_score import sentence_bleu, SmoothingFunction
 from rouge_score import rouge_scorer
 from tqdm import tqdm
+from scipy.stats import kendalltau
 
+import re
+from scipy.stats import kendalltau
 OUT_DIR = "../data/output/eval_results"    
 
 # --- Logging Setup ---
@@ -42,6 +44,44 @@ def normalize_text(t: str, lowercase=True, remove_citations=True) -> str:
     except Exception as e:
         logger.error(f"Error normalizing text: {e}")
         return t 
+
+def normalize_section_title(title: str) -> str:
+    # Remove brackets and hashes
+    title = re.sub(r'[\[\]#]', '', title)
+    # Remove leading numbering (1., 2.1., etc.)
+    title = re.sub(r'^\s*\d+(\.\d+)*\s*\.\s*', '', title)
+    return title.strip().lower()
+
+def reading_order_score(gt_text: str, pred_text: str, level="section") -> float:
+    if level == "section":
+        gt_units = re.findall(r"^\[.*?\]|^##\s.*$", gt_text, flags=re.MULTILINE)
+        pred_units = re.findall(r"^\[.*?\]|^##\s.*$", pred_text, flags=re.MULTILINE)
+    else:
+        gt_units = [p.strip() for p in gt_text.split("\n\n") if p.strip()]
+        pred_units = [p.strip() for p in pred_text.split("\n\n") if p.strip()]
+
+    gt_clean = [normalize_section_title(u) for u in gt_units]
+    pred_clean = [normalize_section_title(u) for u in pred_units]
+
+    #print(f"gt_clean: {gt_clean}")
+    #print(f"pred_clean: {pred_clean}")
+    order_gt, order_pred = [], []
+    for i, g in enumerate(gt_clean):
+        for j, p in enumerate(pred_clean):
+            if g == p:
+                order_gt.append(i)
+                order_pred.append(j)
+                break
+
+    #print(f"gt_order: {order_gt}")
+    #print(f"pred_order: {order_pred}")
+
+    if len(order_gt) < 2:
+        return 0.0
+
+    tau, _ = kendalltau(order_gt, order_pred)
+    return tau if tau is not None else 0.0
+
 def clean_section_titles(text: str) -> str:
     # Remove lines starting with '## ' (Grobid)
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
@@ -65,6 +105,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     """Evaluate a single pair of GT and predicted texts."""
     logger = logging.getLogger(__name__)
     try:
+        ro_score = reading_order_score(gt_text, pred_text)
         gt_text = clean_section_titles(gt_text)
         pred_text = clean_section_titles(pred_text)
 
@@ -83,7 +124,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
 
         logger.info(f"Evaluated {file_name}: NED={ned:.4f}, BLEU={bleu:.4f}, ROUGE-L={rouge_l:.4f}")
 
-        return {"ned": ned, "bleu": bleu, "rouge_l": rouge_l, "em": em}
+        return {"ned": ned, "bleu": bleu, "rouge_l": rouge_l, "em": em,    "reading_order": ro_score}
     except Exception as e:
         logger.error(f"Error evaluating pair for file '{file_name}': {e}", exc_info=True)
         return {"ned": 0.0, "bleu": 0.0, "rouge_l": 0.0, "em": 0.0}
@@ -158,6 +199,7 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
         "avg_bleu": sum(r["bleu"] for r in all_results) / len(all_results),
         "avg_rouge_l": sum(r["rouge_l"] for r in all_results) / len(all_results),
         "avg_em": sum(r["em"] for r in all_results) / len(all_results),
+        "avg_reading_order": sum(r["reading_order"] for r in all_results) / len(all_results),
         "n_docs_evaluated": len(all_results),
         "n_docs_failed": len(failed_files),
         "total_docs_found": len(common)
