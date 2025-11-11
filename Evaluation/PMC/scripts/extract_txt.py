@@ -15,6 +15,7 @@ Output example:
 import os
 import re
 import unicodedata
+import argparse
 from bs4 import BeautifulSoup
 from tqdm import tqdm
 
@@ -33,7 +34,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     body = soup.find("body")
 
     if not body:
-        return ""  
+        return ""
 
     def extract_from_section(sec):
         title = sec.find("title", recursive=False)
@@ -48,7 +49,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
         for subsec in sec.find_all("sec", recursive=False):
             extract_from_section(subsec)
 
-        parts.append("") 
+        parts.append("")
 
     for sec in body.find_all("sec", recursive=False):
         extract_from_section(sec)
@@ -85,10 +86,16 @@ def extract_all(input_dir: str, output_dir: str):
         except Exception as e:
             print(f"Error processing {xml_path}: {e}")
 
-    print(f"\n Done! Extracted BODY texts saved to: {output_dir}")
+    print(f"\n✅ Done! Extracted BODY texts saved to: {output_dir}")
 
 
 if __name__ == "__main__":
-    INPUT_DIR = "../data/input/pmc_sample"
-    OUTPUT_DIR = "../data/output/txt_from_xml"
-    extract_all(INPUT_DIR, OUTPUT_DIR)
+    parser = argparse.ArgumentParser(
+        description="Extract full body text from PMC JATS XML files"
+    )
+    parser.add_argument("input_dir", help="Path to directory containing XML files")
+    parser.add_argument("output_dir", help="Path to directory where text files will be saved")
+
+    args = parser.parse_args()
+
+    extract_all(args.input_dir, args.output_dir)
