@@ -86,7 +86,7 @@ def extract_all(input_dir: str, output_dir: str):
         except Exception as e:
             print(f"Error processing {xml_path}: {e}")
 
-    print(f"\n✅ Done! Extracted BODY texts saved to: {output_dir}")
+    print(f"\n Done! Extracted BODY texts saved to: {output_dir}")
 
 
 if __name__ == "__main__":
