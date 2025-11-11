@@ -56,8 +56,9 @@ This allows for a **direct comparison** between:
 
 
 ### **4. Evaluation using applied metrics by omnidocbench**
--The evaluation was inspired by the OmniDocBench methodology and applied four metrics: Normalized Edit Distance (NED), BLEU, ROUGE-L and Exact Match (EM), these metrics were used to evaluate the quality of the text extracted by grobid.
--For evaluating reading order we used (Kendal tau correlation).
+
+The evaluation was inspired by the OmniDocBench methodology and applied four metrics: Normalized Edit Distance (NED), BLEU, ROUGE-L and Exact Match (EM), these metrics were used to evaluate the quality of the text extracted by grobid.
+For evaluating reading order we used (Kendal tau correlation).
 ---
 
 ## 🧾 Project Structure
@@ -100,21 +101,21 @@ This project uses the following environment variables:
 
 
 💻 Main Commands
-# 1 Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
+### 1 Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
 python download_process_data.py
-# 2 Extract text from PMC XMLs (ground truth)
+### 2 Extract text from PMC XMLs (ground truth)
 python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml
-# 3 Run grobid inference
+### 3 Run grobid inference
 python run_grobid_inference.py \
   --input ../data/pmc_oa/PDFs \
   --output ../data/output/results/grobid \
   --threads 4
 
-# 4 Extract text from grobid output
+### 4 Extract text from grobid output
 python convert_grobid_output.py \
   --input ../data/output/results/grobid \
   --output ../data/output/grobid_txt
 
-# 5 Evaluate GROBID vs. PMC
+### 5 Evaluate GROBID vs. PMC
 python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
 
