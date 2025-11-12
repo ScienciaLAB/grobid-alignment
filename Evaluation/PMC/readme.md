@@ -4,7 +4,29 @@
 This part of the project focuses on **extracting and structuring text from scientific documents** using **GROBID**, with additional comparison and alignment against **PubMed Central (PMC) XML files**.  
 The main objective is to evaluate how well GROBID performs when extracting structured textual information from diverse and complex document sources.
 
----
+## Getting started
+
+### 1 Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
+python download_process_data.py
+
+### 2 Extract text from PMC XMLs (ground truth)
+python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml
+
+### 3 Run grobid inference
+python run_grobid_inference.py \
+  --input ../data/pmc_oa/PDFs \
+  --output ../data/output/results/grobid \
+  --threads 4
+
+### 4 Extract text from grobid output
+python convert_grobid_output.py \
+  --input ../data/output/results/grobid \
+  --output ../data/output/grobid_txt
+
+### 5 Evaluate GROBID vs. PMC
+python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
+
+
 
 
 ### **PubMed Central (PMC) Dataset**
@@ -13,7 +35,7 @@ The main objective is to evaluate how well GROBID performs when extracting struc
 
 ## ⚙️ Processing Steps
 
-### **1. GROBID infrence **
+### **1. GROBID inference **
 Each PDF is processed with **GROBID** to extract structured data in JSON format.  
 The GROBID output typically includes:
 ```json
@@ -95,27 +117,4 @@ This project uses the following environment variables:
 |-----------------|------------------------------------------|--------------------------------------|
 | GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space              |
 
-
----
-
-
-
-💻 Main Commands
-### 1 Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
-python download_process_data.py
-### 2 Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml
-### 3 Run grobid inference
-python run_grobid_inference.py \
-  --input ../data/pmc_oa/PDFs \
-  --output ../data/output/results/grobid \
-  --threads 4
-
-### 4 Extract text from grobid output
-python convert_grobid_output.py \
-  --input ../data/output/results/grobid \
-  --output ../data/output/grobid_txt
-
-### 5 Evaluate GROBID vs. PMC
-python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
 
