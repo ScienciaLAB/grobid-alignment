@@ -1,8 +1,10 @@
 import argparse
+from datetime import timedelta
 import os
 import re
 import json
 import logging
+import time
 import unicodedata
 from difflib import SequenceMatcher
 from nltk.translate.bleu_score import sentence_bleu, SmoothingFunction
@@ -44,7 +46,8 @@ def normalize_text(t: str, lowercase=True, remove_citations=True) -> str:
     except Exception as e:
         logger.error(f"Error normalizing text: {e}")
         return t 
-
+def format_seconds(seconds):
+    return str(timedelta(seconds=int(seconds)))
 def normalize_section_title(title: str) -> str:
     # Remove brackets and hashes
     title = re.sub(r'[\[\]#]', '', title)
@@ -139,7 +142,8 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
     logger.info(f"Output Directory: {out_dir}")
     
     os.makedirs(out_dir, exist_ok=True)
-
+    # Start timing
+    start_time = time.perf_counter()
     try:
         gt_files = {os.path.splitext(f)[0]: os.path.join(gt_dir, f)
                     for f in os.listdir(gt_dir) if f.endswith(".txt")}
@@ -204,6 +208,16 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
         "n_docs_failed": len(failed_files),
         "total_docs_found": len(common)
     }
+    # --- Stop timing and report runtime ---
+    end_time = time.perf_counter()
+    total_time = end_time - start_time
+    avg_time = total_time / len(common) if common else 0
+
+    logger.info("=======================================")
+    logger.info(f" Evaluation completed for {len(all_results)} documents")
+    logger.info(f" Total runtime: {format_seconds(total_time)} ({total_time:.2f} seconds)")
+    logger.info(f" Average time per document: {format_seconds(avg_time)} ({avg_time:.2f} seconds)")
+    logger.info("=======================================")
 
     results_file = os.path.join(out_dir, "aggregate_eval.json")
     try:

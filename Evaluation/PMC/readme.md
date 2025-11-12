@@ -25,7 +25,16 @@ python convert_grobid_output.py \
 
 ### 5 Evaluate GROBID vs. PMC
 python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
+### 6 Run dotsocr to process pdfs
 
+python dots_ocr_batch.py \
+  --pdf_folder ../data/pmc_oa/pdf \
+  --output_dir ../data/output/dotsocr \
+  --endpoint https://$$$$$$$$$--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
+  --prompt_mode prompt_layout_all_en \
+  --num_threads 64 \
+  --output_format markdown_content \
+  --csv_output dotsocr_results.csv
 
 
 
