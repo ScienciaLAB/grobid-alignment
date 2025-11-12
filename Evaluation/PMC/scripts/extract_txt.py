@@ -39,8 +39,8 @@ def xml_to_full_body_text(xml_path: str) -> str:
     def extract_from_section(sec):
         title = sec.find("title", recursive=False)
         if title:
-            parts.append(f"[{normalize_text(title.get_text(' ', strip=True))}]")
-
+            section_title = normalize_text(title.get_text(' ', strip=True))
+            parts.append(f"## {section_title}")
         for p in sec.find_all("p", recursive=False):
             txt = normalize_text(p.get_text(" ", strip=True))
             if txt:
