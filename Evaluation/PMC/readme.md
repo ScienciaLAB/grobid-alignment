@@ -14,9 +14,9 @@ python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml
 
 ### 3 Run grobid inference
 python run_grobid_inference.py \
-  --input ../data/pmc_oa/PDFs \
+  --input ../data/pmc_oa/pdf \
   --output ../data/output/results/grobid \
-  --threads 4
+  --threads 4 
 
 ### 4 Extract text from grobid output
 python convert_grobid_output.py \
@@ -26,16 +26,28 @@ python convert_grobid_output.py \
 ### 5 Evaluate GROBID vs. PMC
 python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
 ### 6 Run dotsocr to process pdfs
-
-python dots_ocr_batch.py \
+python run_dotsOCR_inference.py \
   --pdf_folder ../data/pmc_oa/pdf \
   --output_dir ../data/output/dotsocr \
-  --endpoint https://$$$$$$$$$--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
+  --endpoint https://sana-khamaassi--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
   --prompt_mode prompt_layout_all_en \
   --num_threads 64 \
   --output_format markdown_content \
-  --csv_output dotsocr_results.csv
-
+  --csv_output csv_infrenece_runtime/dotsocr_results.csv
+### 7 Run olmocr to process pdfs
+python run_olmocr_inference.py \
+  --pdf_folder ../data/pmc_oa/pdf \ 
+  --output_dir ../data/output/olmocr_outputs \
+  --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run/ \
+  --csv_output csv_infrenece_runtime/olmocr_results.csv \
+  --num_threads 3
+### 8 Run docling
+python run_granite_docling_inference.py \
+  --pdf_folder ../data/pmc_oa/pdf \
+  --output_dir ../data/output/docling_outputs \
+  --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
+  --csv_output csv_infrenece_runtime/docling_results.csv \
+  --num_threads 3
 
 
 ### **PubMed Central (PMC) Dataset**
@@ -125,5 +137,35 @@ This project uses the following environment variables:
 | Variable        | Description                              | Example Value                        |
 |-----------------|------------------------------------------|--------------------------------------|
 | GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space              |
+
+
+
+
+## total runtime and avg rutime inference using diffrent models  
+
+### dotsOcr model with A100-40gb gpu
+DotsOCR processing complete! Results saved to dotsocr_results.csv
+Processed 10 documents: 10 succeeded, 0 failed
+Average runtime per document: 0:00:34
+Total cost: $0.397302
+Average cost per document: $0.039730
+### olmocr model with A100-40gb gpu
+OlmoOCR processing complete! Results saved to olmocr_results.csv
+Processed 10 documents: 10 succeeded, 0 failed
+Average runtime per document: 0:00:47
+Total cost: $0.556964
+Average cost per document: $0.055696 
+### docling output 
+DocLing processing complete! Results saved to docling_results.csv
+Processed 10 documents: 10 succeeded, 0 failed
+Average runtime per document: 0:00:30
+Total cost: $0.176915
+Average cost per document: $0.017691
+### grobid output 
+Processing completed: 10 out of 10 files processed
+GROBID processing completed successfully.
+Total documents processed: 10
+Total runtime: 0:00:49 (49.06 seconds)
+Average time per document: 0:00:04 (4.91 seconds)
 
 
