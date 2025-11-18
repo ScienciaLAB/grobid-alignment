@@ -10,25 +10,25 @@ The main objective is to evaluate how well GROBID performs when extracting struc
 python download_process_data.py
 
 ### 2 Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../data/pmc_oa/XMLs ../data/output/txt_from_xml
+python extract_txt.py ../../data/evaluation/pmc_oa/XMLs ../../data/evaluation/output/txt_from_xml
 
 ### 3 Run grobid inference
 python run_grobid_inference.py \
-  --input ../data/pmc_oa/pdf \
-  --output ../data/output/results/grobid \
+  --input ../../data/evaluation/pmc_oa/pdf \
+  --output ../../data/evaluation/output/results/grobid \
   --threads 4 
 
 ### 4 Extract text from grobid output
 python convert_grobid_output.py \
-  --input ../data/output/results/grobid \
-  --output ../data/output/grobid_txt
+  --input ../../data/evaluation/output/results/grobid \
+  --output ../../data/evaluation/output/grobid_txt
 
 ### 5 Evaluate GROBID vs. PMC
-python evaluation_script.py ../data/output/txt_from_xml ../data/output/grobid_txt
+python evaluation_script.py ../../data/evaluation/output/txt_from_xml ../../data/evaluation/output/grobid_txt
 ### 6 Run dotsocr to process pdfs
 python run_dotsOCR_inference.py \
   --pdf_folder ../data/pmc_oa/pdf \
-  --output_dir ../data/output/dotsocr \
+  --output_dir ../../data/evaluation/output/dotsocr \
   --endpoint https://sana-khamaassi--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
   --prompt_mode prompt_layout_all_en \
   --num_threads 64 \
@@ -37,14 +37,14 @@ python run_dotsOCR_inference.py \
 ### 7 Run olmocr to process pdfs
 python run_olmocr_inference.py \
   --pdf_folder ../data/pmc_oa/pdf \ 
-  --output_dir ../data/output/olmocr_outputs \
+  --output_dir ../../data/evaluation/output/olmocr_outputs \
   --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run/ \
   --csv_output csv_infrenece_runtime/olmocr_results.csv \
   --num_threads 3
 ### 8 Run docling
 python run_granite_docling_inference.py \
   --pdf_folder ../data/pmc_oa/pdf \
-  --output_dir ../data/output/docling_outputs \
+  --output_dir ../../data/evaluation/output/docling_outputs \
   --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
   --csv_output csv_infrenece_runtime/docling_results.csv \
   --num_threads 3
