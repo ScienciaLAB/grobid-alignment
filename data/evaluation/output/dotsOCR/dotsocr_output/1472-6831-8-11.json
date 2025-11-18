@@ -1,0 +1,1102 @@
+[
+  {
+    "bbox": [
+      146,
+      91,
+      762,
+      156
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health"
+  },
+  {
+    "bbox": [
+      1405,
+      63,
+      1594,
+      148
+    ],
+    "category": "Page-header",
+    "text": "BioMed Central"
+  },
+  {
+    "bbox": [
+      146,
+      235,
+      390,
+      273
+    ],
+    "category": "Text",
+    "text": "Research article"
+  },
+  {
+    "bbox": [
+      1388,
+      233,
+      1612,
+      269
+    ],
+    "category": "Text",
+    "text": "Open Access"
+  },
+  {
+    "bbox": [
+      146,
+      285,
+      1496,
+      381
+    ],
+    "category": "Title",
+    "text": "# The Dutch version of the Oral Health Impact Profile (OHIP-NL): Translation, reliability and construct validity"
+  },
+  {
+    "bbox": [
+      146,
+      384,
+      1318,
+      475
+    ],
+    "category": "Text",
+    "text": "Marylee J van der Meulen*\u00b9,\u00b2, Mike T John\u00b3, Machiel Naeije\u00b9 and Frank Lobbezoo\u00b9"
+  },
+  {
+    "bbox": [
+      146,
+      533,
+      1532,
+      615
+    ],
+    "category": "Text",
+    "text": "Address: \u00b9Department of Oral Function, Academic Centre for Dentistry Amsterdam (ACTA), Louwesweg 1, 1066 EA, Amsterdam, The Netherlands, \u00b2Centre for Special Dental Care (SBT), Amsterdam, The Netherlands and \u00b3Department of Prosthodontics and Material Science, University of Leipzig, Germany"
+  },
+  {
+    "bbox": [
+      146,
+      626,
+      1532,
+      679
+    ],
+    "category": "Text",
+    "text": "Email: Marylee J van der Meulen* - mvdmeulen@acta.nl; Mike T John - Mike.John@medizin.uni-leipzig.de; Machiel Naeije - M.Naeije@acta.nl; Frank Lobbezoo - F.Lobbezoo@acta.nl"
+  },
+  {
+    "bbox": [
+      146,
+      684,
+      385,
+      712
+    ],
+    "category": "Footnote",
+    "text": "* Corresponding author"
+  },
+  {
+    "bbox": [
+      146,
+      803,
+      371,
+      829
+    ],
+    "category": "Text",
+    "text": "Published: 11 April 2008"
+  },
+  {
+    "bbox": [
+      854,
+      803,
+      1115,
+      827
+    ],
+    "category": "Text",
+    "text": "Received: 9 November 2007"
+  },
+  {
+    "bbox": [
+      146,
+      842,
+      677,
+      867
+    ],
+    "category": "Text",
+    "text": "BMC Oral Health 2008, 8:11 doi:10.1186/1472-6831-8-11"
+  },
+  {
+    "bbox": [
+      854,
+      829,
+      1076,
+      855
+    ],
+    "category": "Text",
+    "text": "Accepted: 11 April 2008"
+  },
+  {
+    "bbox": [
+      146,
+      882,
+      840,
+      908
+    ],
+    "category": "Text",
+    "text": "This article is available from: http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      146,
+      921,
+      681,
+      946
+    ],
+    "category": "Text",
+    "text": "\u00a9 2008 van der Meulen et al; licensee BioMed Central Ltd."
+  },
+  {
+    "bbox": [
+      146,
+      948,
+      1512,
+      1000
+    ],
+    "category": "Text",
+    "text": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited."
+  },
+  {
+    "bbox": [
+      304,
+      1096,
+      430,
+      1125
+    ],
+    "category": "Section-header",
+    "text": "## Abstract"
+  },
+  {
+    "bbox": [
+      304,
+      1137,
+      1381,
+      1235
+    ],
+    "category": "Text",
+    "text": "**Background:** The purpose of this study was to make a cross-culturally adapted, Dutch version of the Oral Health Impact Profile (OHIP), a 49-item questionnaire measuring oral health-related quality of life, and to examine its psychometric properties."
+  },
+  {
+    "bbox": [
+      304,
+      1248,
+      1381,
+      1541
+    ],
+    "category": "Text",
+    "text": "**Methods:** The original English version of the OHIP was translated into the Dutch language, following the guidelines for cross-cultural adaptation of health-related quality of life measures. The resulting OHIP-NL's psychometric properties were examined in a sample of 119 patients (68.9 % women; mean age = 57.1 \u00b1 12.2 yrs). They were referred to the clinic of Prosthodontics and Implantology with complaints concerning their partial or full dentures or other problems with missing teeth. To establish the reliability of the OHIP-NL, internal consistency and test-retest reliability (N = 41; 1 \u2013 2 weeks interval) were examined, using Cronbach's alpha and intraclass correlation coefficients (ICC), respectively. Further, construct validity was established by calculating ANOVA."
+  },
+  {
+    "bbox": [
+      304,
+      1556,
+      1381,
+      1621
+    ],
+    "category": "Text",
+    "text": "**Results:** Internal consistency and test-retest reliability were excellent (Cronbach's alpha = 0.82 \u2013 0.97; ICC = 0.78 \u2013 0.90). In addition, all associations were significant and in the expected direction."
+  },
+  {
+    "bbox": [
+      304,
+      1635,
+      1381,
+      1700
+    ],
+    "category": "Text",
+    "text": "**Conclusion:** In conclusion: the OHIP-NL can be considered a reliable and valid instrument to measure oral health-related quality of life."
+  },
+  {
+    "bbox": [
+      146,
+      1806,
+      318,
+      1839
+    ],
+    "category": "Section-header",
+    "text": "## Background"
+  },
+  {
+    "bbox": [
+      146,
+      1839,
+      820,
+      2033
+    ],
+    "category": "Text",
+    "text": "Since the recognition of the multidimensional character of health issues, a conceptual framework has been created to analyze the role of psychosocial factors in health and disease [1]. In order to study the role of such factors in dentistry, Reisine et al. [2] examined dental patients with the use of a general health-related quality of life measure,"
+  },
+  {
+    "bbox": [
+      863,
+      1804,
+      1540,
+      2033
+    ],
+    "category": "Text",
+    "text": "the Sickness Impact Profile. Specific instruments to measure the impact of oral disease on the quality of life of individuals were developed as well, like the Social Impact of Dental Disease [3] and the Dental Impact Profile [4]. Likewise, Slade & Spencer [5] published a study on the development and evaluation of the Oral Health Impact Profile (OHIP), in which the guidelines of the World Health"
+  },
+  {
+    "bbox": [
+      1192,
+      2100,
+      1538,
+      2161
+    ],
+    "category": "Page-footer",
+    "text": "Page 1 of 7\n(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      144,
+      108,
+      466,
+      143
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1012,
+      108,
+      1538,
+      143
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      144,
+      233,
+      824,
+      466
+    ],
+    "category": "Text",
+    "text": "Organization [6], to distinguish more systematically between functional limitation and social impact of physical problems, were followed. This instrument consists of 49 questions about the negative effects of oral conditions on daily functioning. It was shown to be a reliable and valid instrument for the examination of oral disease-related disability in different patient groups [7-12]."
+  },
+  {
+    "bbox": [
+      144,
+      494,
+      824,
+      889
+    ],
+    "category": "Text",
+    "text": "To be able to assess levels of oral health-related quality of life in non-English-speaking populations, cross-culturally adapted translations of the OHIP-E (i.e., the original English-language version of the 49-item OHIP) have already been accomplished in several countries [13-17]. The comparison between levels of perceived oral health-related quality of life in The Netherlands and those in other countries and cultures demanded the development of a cross-culturally adapted Dutch version of the OHIP-E. Therefore, the aim of this study was to translate the OHIP-E into the Dutch language, and to examine the reliability and construct validity of the resulting OHIP-NL."
+  },
+  {
+    "bbox": [
+      144,
+      918,
+      273,
+      951
+    ],
+    "category": "Section-header",
+    "text": "## Methods"
+  },
+  {
+    "bbox": [
+      144,
+      951,
+      465,
+      984
+    ],
+    "category": "Section-header",
+    "text": "### Oral Health Impact Profile"
+  },
+  {
+    "bbox": [
+      144,
+      984,
+      824,
+      1608
+    ],
+    "category": "Text",
+    "text": "The English-language Oral Health Impact Profile (OHIP-E) consists of 49 questions that are conceptually categorized according to Locker's model [1]. This model uses a hierarchy in which different levels of disease-related disruptive impairment are distinguished, resulting in seven domains (see left column in Table 1). The domain 'Functional limitation' (9 questions) concerns the loss of function of parts of the body, like difficulty with chewing. The domains 'Physical discomfort' (9 questions) and 'Psychological discomfort' (5 questions) deal with experiences of pain and discomfort, such as toothache and feeling miserable. The domains 'Physical disability' (9 questions), 'Psychological disability' (6 questions), and 'Social disability' (5 questions) refer to limitations in performing daily life activities, like avoiding certain foods, lack of concentration, and feeling irritable with others, respectively. Finally, the domain 'Handicap' (6 questions) concerns a sense of disadvantage in functioning, like suffering financial loss due to dental problems. Answers to the 49 questions are"
+  },
+  {
+    "bbox": [
+      861,
+      233,
+      1540,
+      431
+    ],
+    "category": "Text",
+    "text": "scored on 5-point ordinal scales, ranging from never (0), hardly ever (1), occasionally (2), and fairly often (3), to very often (4). The 49 scale scores are then summed; the total score can thus range from 0 to 196. Similarly, domain scores can be obtained. Higher scores imply a more impaired oral health-related quality of life."
+  },
+  {
+    "bbox": [
+      861,
+      462,
+      1131,
+      494
+    ],
+    "category": "Section-header",
+    "text": "### Translation into Dutch"
+  },
+  {
+    "bbox": [
+      861,
+      494,
+      1540,
+      1346
+    ],
+    "category": "Text",
+    "text": "The OHIP-E was translated into Dutch by four different translators through the use of the so-called forward-backward approach, thereby mostly following the guidelines for cross-cultural adaptation of health-related quality of life measures [18,19]. The forward translation into Dutch was performed by two independent, bilingual translators whose native language was Dutch. One of them was an expert in quality of life measures; the other had no specific experience in that field. The two forward translations were compared and synthesized into one common version by an expert panel, consisting of a dentist/TMD-expert and a psychologist, specialized in the field of dentistry. When competing options for a translation were debated, other bilingual experts were consulted. The resulting common forward translation was translated back into English by two independent, professional translators whose native language was English. The two back-translations were discussed again by the expert panel, comparing semantic, experiential, and conceptual equivalence between the two versions. The expert panel then reviewed the back-translations against the original OHIP-E. Finally, the resulting OHIP-NL, that uses a 1-month reference period (see Discussion), was read and commented upon by members of the Department of Oral Function. An electronic version of the OHIP-NL can be obtained from the authors, free of charge."
+  },
+  {
+    "bbox": [
+      861,
+      1377,
+      1196,
+      1410
+    ],
+    "category": "Section-header",
+    "text": "### Study sample and procedure"
+  },
+  {
+    "bbox": [
+      861,
+      1410,
+      1540,
+      1608
+    ],
+    "category": "Text",
+    "text": "In order to study the reliability and construct validity of the OHIP-NL, a convenience sample of 119 consecutive patients (68.9 % women; mean age \u00b1 SD = 57.1 \u00b1 12.2 yrs) was recruited during a pre-specified period of 4 months. They were referred by their dentists to the clinic of Prosthodontics and Implantology of the Department of"
+  },
+  {
+    "bbox": [
+      144,
+      1639,
+      1532,
+      1695
+    ],
+    "category": "Caption",
+    "text": "**Table 1: Mean total scores and mean item scores of the total OHIP-NL and of its seven domains (the number of constituent questions is given between parentheses)**"
+  },
+  {
+    "bbox": [
+      144,
+      1706,
+      1538,
+      2026
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>Mean total score</th><th>SD</th><th>Mean item score</th><th>SD</th></tr></thead><tbody><tr><td>Total OHIP-NL (49)</td><td>44.1</td><td>40.2</td><td>0.9</td><td>0.8</td></tr><tr><td>Functional limitation (9)</td><td>10.6</td><td>7.8</td><td>1.2</td><td>0.9</td></tr><tr><td>Physical discomfort (9)</td><td>9.2</td><td>8.1</td><td>1.0</td><td>0.9</td></tr><tr><td>Psychological discomfort (5)</td><td>6.6</td><td>5.9</td><td>1.3</td><td>1.2</td></tr><tr><td>Physical disability (9)</td><td>7.2</td><td>8.5</td><td>0.8</td><td>1.0</td></tr><tr><td>Psychological disability (6)</td><td>4.8</td><td>6.1</td><td>0.8</td><td>1.0</td></tr><tr><td>Social disability (5)</td><td>2.6</td><td>4.9</td><td>0.5</td><td>1.0</td></tr><tr><td>Handicap (6)</td><td>3.2</td><td>5.4</td><td>0.5</td><td>0.9</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1190,
+      2134,
+      1538,
+      2162
+    ],
+    "category": "Page-footer",
+    "text": "(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      144,
+      108,
+      466,
+      144
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1014,
+      110,
+      1538,
+      144
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      144,
+      232,
+      823,
+      564
+    ],
+    "category": "Text",
+    "text": "Oral Function, ACTA, with complaints concerning their dentures or other problems with missing teeth. The purpose of the referral was either to repair or replace their dental provisions and/or to undergo implant surgery. All patients signed a statement of informed consent. Immediately after the patients registered at the clinic, they were sent the OHIP-NL and a dental complaints questionnaire, concerning measures that were used to assess the construct validity of the OHIP-NL. They completed both questionnaires at home and returned them by mail."
+  },
+  {
+    "bbox": [
+      144,
+      593,
+      384,
+      626
+    ],
+    "category": "Section-header",
+    "text": "### Internal consistency"
+  },
+  {
+    "bbox": [
+      144,
+      626,
+      823,
+      1086
+    ],
+    "category": "Text",
+    "text": "Internal consistency of the total OHIP-NL as well as of its seven constituent domains was assessed by calculating Cronbach's alphas. According to Bland & Altman [20], Cronbach's alphas of 0.70 - 0.80 are considered satisfactory for a reliable comparison between groups. However, for clinical purposes, a minimum of 0.90 is required, while values of at least 0.95 are considered desirable [20]. In addition, inter-item correlations were calculated, as to register a possible increase of the Cronbach's alphas due to the length of the questionnaire [21]. According to Clark & Watson [22], a mean inter-item correlation of 0.15 - 0.20 is desirable for scales that measure broad characteristics, while values of 0.40-0.50 are required for scales tapping narrower ones, which is the case in the present study."
+  },
+  {
+    "bbox": [
+      144,
+      1115,
+      393,
+      1149
+    ],
+    "category": "Section-header",
+    "text": "### Test-retest reliability"
+  },
+  {
+    "bbox": [
+      144,
+      1149,
+      823,
+      1804
+    ],
+    "category": "Text",
+    "text": "A convenience sub-sample of 41 consecutive patients received a second OHIP-NL immediately after their first completed questionnaire was received by mail. The interval between the first and second instrument administration was one to two weeks. Test-retest reliability of the OHIP-NL and of its seven domains was assessed by calculating intraclass correlation coefficients (ICCs). ICC values were based on the outcome of a one-way repeated measures ANOVA [23] and on the mean differences between the two trials. Following the method of Bland & Altman [24], which involves the computation of the standard deviation of the differences between the measures at the two time points, limits of agreement around the mean difference were calculated as 1.96 times the standard deviation of the differences. Hence, the limits of agreement represent the test-retest differences that can be expected for 95% of the individuals in the sample. ICCs were interpreted according to Fleiss [25]: ICC < 0.40 = poor reliability; ICC \u2265 0.40 but ICC \u2264 0.75 = fair to good reliability; and ICC > 0.75 = excellent reliability."
+  },
+  {
+    "bbox": [
+      144,
+      1834,
+      358,
+      1867
+    ],
+    "category": "Section-header",
+    "text": "### Construct validity"
+  },
+  {
+    "bbox": [
+      144,
+      1867,
+      823,
+      2030
+    ],
+    "category": "Text",
+    "text": "In order to establish construct validity of the OHIP-NL, aspects of both convergent validity and group validity were investigated. For convergent validity, the relationships were examined between OHIP-NL scores and other measures that are assumed to be derived from the same"
+  },
+  {
+    "bbox": [
+      860,
+      232,
+      1542,
+      952
+    ],
+    "category": "Text",
+    "text": "construct. Variables used for this analysis were self-reported oral health status, and complaints-related disability. It was hypothesized that low oral status and high complaints-related disability would be associated with high scores on the OHIP-NL. For group validity, OHIP-NL scores were compared between groups of patients who either had or didn't have certain dental conditions that have shown to be related to oral health-related quality of life [12, 13, 17, 26]. It was expected that a high number of missing teeth, having a partial or full denture, and more burning mouth- and other dental complaints, would be related to high OHIP-NL scores. Using the statistical software package STATA 9.0 (StataCorp. 2005, Stata Statistical Software, College Station, TX, USA) and with the probability of a type I error set at the 0.05 level, ANOVA was used for convergent and group validity; omega2 was calculated to measure the strength of the associations [27]. Omega2 < 0.01 is considered to be a small, 0.06 a medium, and 0.14 a large association; effect size of 0.10 is considered to be small, 0.25 medium and 0.40 large. Associations were examined between the mean total OHIP-NL score and:"
+  },
+  {
+    "bbox": [
+      860,
+      983,
+      1542,
+      1118
+    ],
+    "category": "List-item",
+    "text": "1. Oral health status \u2013 \"Would you say your oral health in general is...?\", to which patients could reply with the following options: excellent (1), very good (2), good (3), fair (4), or poor (5)."
+  },
+  {
+    "bbox": [
+      860,
+      1149,
+      1542,
+      1245
+    ],
+    "category": "List-item",
+    "text": "2. Burning mouth syndrome \u2013 \"Do you sometimes have a burning feeling in your mouth?\". This could be answered as 'No' or 'Yes'."
+  },
+  {
+    "bbox": [
+      860,
+      1278,
+      1542,
+      1346
+    ],
+    "category": "List-item",
+    "text": "3. Dental status \u2013 \"Do you have a natural dentition, a partial denture, or a full denture?\"."
+  },
+  {
+    "bbox": [
+      860,
+      1377,
+      1542,
+      1477
+    ],
+    "category": "List-item",
+    "text": "4. Number of teeth still present in the upper and lower jaw \u2013 \"How many teeth do you have in your upper/lower jaw?\". The response could range from 0 to 32."
+  },
+  {
+    "bbox": [
+      860,
+      1508,
+      1542,
+      1869
+    ],
+    "category": "List-item",
+    "text": "5. Specific complaints related to denture or missing teeth \u2013 \"Which dental complaints do you have at this moment?\". Specifically, patients could indicate to what extent they were bothered by the following 12 possible complaints: gagging, pain, pressure, burning feeling, aesthetics, looseness of fit, difficulty with chewing, difficulty with talking, dry mouth, wet mouth, painful corners of mouth, or other complaints (this latter option was used by less than 10 % of the patients). The answers could range from none (1), a little bit (2), somewhat (3), and rather much (4), to very much (5). The total score could thus range from 12 to 60."
+  },
+  {
+    "bbox": [
+      860,
+      1898,
+      1542,
+      2033
+    ],
+    "category": "List-item",
+    "text": "6. Dental complaints-related disability \u2013 \"Do your dental complaints have a negative impact on ...your mood? ...your physical/psychological health? ...your work? ...your relations? ...your lovemaking?\". Responses, on 5-point scales, ranged"
+  },
+  {
+    "bbox": [
+      1189,
+      2134,
+      1538,
+      2163
+    ],
+    "category": "Page-footer",
+    "text": "(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      145,
+      108,
+      466,
+      143
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1014,
+      111,
+      1538,
+      143
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      145,
+      232,
+      822,
+      335
+    ],
+    "category": "Text",
+    "text": "from none (1), a little bit (2), somewhat (3), and rather much (4), to very much (5). The total score could thus range from 5 to 25."
+  },
+  {
+    "bbox": [
+      145,
+      364,
+      824,
+      694
+    ],
+    "category": "Text",
+    "text": "For the associations 4 (number of teeth still present in the upper and lower jaw), 5 (specific complaints related to denture or missing teeth), and 6 (dental complaints-related disability), the total set of actually obtained scores was split into three groups (tertiles). In principle, every tertile contains an equal percentage of observations. However, since patients with the same score are grouped together in the same tertile, a relatively high frequency of a certain score sometimes caused a skewed distribution of patients over the tertiles."
+  },
+  {
+    "bbox": [
+      145,
+      724,
+      356,
+      754
+    ],
+    "category": "Section-header",
+    "text": "### Control measures"
+  },
+  {
+    "bbox": [
+      145,
+      756,
+      824,
+      1150
+    ],
+    "category": "Text",
+    "text": "In order to control for a possible tendency of patients to rate most dental questions in an identical way, another dental factor, which was expected *not* to be related to oral health-related quality of life, was used. For this purpose, self-reports of biting on nails, on pens, and on chewing gum were used, using the question \"*How often have you engaged in the following activities during the past time?*\" [28]. These oral habits were rated on a 5-point scale, ranging from never (0), sometimes (1), regularly (2), and often (3), to always (4). The total score could range from 0 to 12. As for the validity assessment, its association with OHIP-NL scores was calculated (see Construct validity)."
+  },
+  {
+    "bbox": [
+      145,
+      1182,
+      299,
+      1213
+    ],
+    "category": "Section-header",
+    "text": "### Missing data"
+  },
+  {
+    "bbox": [
+      145,
+      1213,
+      824,
+      1445
+    ],
+    "category": "Text",
+    "text": "Subjects, who missed more than five questions on the total OHIP-NL, or more than two questions from within one of the seven domains, were discarded. Missing answers that did not exceed these criteria, were imputed using regression imputation within the relevant domain, i.e., the domain's mean was calculated and entered for missing values."
+  },
+  {
+    "bbox": [
+      145,
+      1474,
+      252,
+      1507
+    ],
+    "category": "Section-header",
+    "text": "### Results"
+  },
+  {
+    "bbox": [
+      145,
+      1507,
+      824,
+      1608
+    ],
+    "category": "Text",
+    "text": "No difficulties with semantic, experiential, or conceptual equivalence were encountered during any part of the translation procedure. Items for discussion were only"
+  },
+  {
+    "bbox": [
+      861,
+      232,
+      1542,
+      400
+    ],
+    "category": "Text",
+    "text": "related to finding idiomatic equivalences. Examples were expressions like 'painful aching', a tooth that doesn't 'look right', a 'sense of taste', and 'affected by', for which several translations are possible that would all be very well understandable by a Dutch speaking person."
+  },
+  {
+    "bbox": [
+      861,
+      429,
+      1542,
+      596
+    ],
+    "category": "Text",
+    "text": "No patients had to be discarded for missing more than five questions on the total OHIP-NL or more than two questions from within one of the seven domains. In seven patients, a total of 14 missing answers that did not exceed these criteria were imputed."
+  },
+  {
+    "bbox": [
+      861,
+      625,
+      1542,
+      1409
+    ],
+    "category": "Text",
+    "text": "The mean total scores, and the mean item scores of the total OHIP-NL and of its seven constituent domains, are shown in Table 1; their internal consistency, measured as Cronbach's alpha's, in Table 2. Cronbach's alpha for the total OHIP-NL was 0.97 and fulfilled the criterion for clinical usefulness of the instrument. The average inter-item correlation of the total OHIP-NL was within the desired range of 0.40\u20130.50. For the seven domains, all Cronbach's alpha values exceeded the 0.80 threshold for being considered satisfactory for making group comparisons. Except for 'Functional limitation', 'Physical discomfort', and 'Physical disability', the Cronbach's alpha values also exceeded the 0.90 threshold for clinical applications. Five domains yielded a mean inter-item correlation value higher than 0.50, i.e., outside the desired range of 0.40\u20130.50, that is required for the reliable use of 'narrow' (i.e., specific) scales like the ones of the OHIP-NL. The intraclass correlation coefficients (ICCs), characterizing the test-retest reliability of the total OHIP-NL and of its seven constituent domains, are shown in Table 3. Although all ICC values could be qualified as excellent, the limits of agreement indicate a considerable variability for the individual test-retest differences, both for the total OHIP-NL and for its seven constituent domains."
+  },
+  {
+    "bbox": [
+      861,
+      1442,
+      1542,
+      1608
+    ],
+    "category": "Text",
+    "text": "The outcomes of the convergent and group validity assessments can be gathered from Table 4. Both measures used for convergent validity (oral health status, and complaints-related disability) were significant at the 0.001 level. The effect size was large for both variables. Except"
+  },
+  {
+    "bbox": [
+      145,
+      1639,
+      1509,
+      1693
+    ],
+    "category": "Caption",
+    "text": "**Table 2:** Internal consistency measured for the total OHIP-NL and for its seven domains: Cronbach's alphas and average inter-item correlations"
+  },
+  {
+    "bbox": [
+      145,
+      1705,
+      1538,
+      2027
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>Cronbach's alpha</th><th>Average inter-item correlation</th></tr></thead><tbody><tr><td>Total OHIP-NL</td><td>0.97</td><td>0.42</td></tr><tr><td>Functional limitation</td><td>0.82</td><td>0.34</td></tr><tr><td>Physical discomfort</td><td>0.87</td><td>0.42</td></tr><tr><td>Psychological discomfort</td><td>0.90</td><td>0.64</td></tr><tr><td>Physical disability</td><td>0.88</td><td>0.54</td></tr><tr><td>Psychological disability</td><td>0.92</td><td>0.66</td></tr><tr><td>Social disability</td><td>0.95</td><td>0.79</td></tr><tr><td>Handicap</td><td>0.92</td><td>0.65</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      1192,
+      2134,
+      1538,
+      2162
+    ],
+    "category": "Page-footer",
+    "text": "(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      145,
+      110,
+      465,
+      141
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1015,
+      110,
+      1537,
+      141
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      145,
+      234,
+      1512,
+      289
+    ],
+    "category": "Caption",
+    "text": "**Table 3: Test-retest reliability measured for the total OHIP-NL and for its seven domains: Intraclass correlation coefficients (ICCs), mean differences, and limits of agreement**"
+  },
+  {
+    "bbox": [
+      145,
+      302,
+      1537,
+      619
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th>ICC</th><th>Mean difference</th><th>Limits of agreement</th></tr></thead><tbody><tr><td>Total OHIP-NL</td><td>0.90</td><td>-5.6</td><td>-37.9 to 26.7</td></tr><tr><td>Functional limitation</td><td>0.89</td><td>-0.2</td><td>-7.6 to 7.3</td></tr><tr><td>Physical discomfort</td><td>0.78</td><td>-1.9</td><td>-11.3 to 7.5</td></tr><tr><td>Psychological discomfort</td><td>0.87</td><td>-6.1</td><td>-6.5 to 5.4</td></tr><tr><td>Physical disability</td><td>0.85</td><td>-0.8</td><td>-9.5 to 8.0</td></tr><tr><td>Psychological disability</td><td>0.86</td><td>-1.0</td><td>-6.9 to 4.9</td></tr><tr><td>Social disability</td><td>0.89</td><td>-0.6</td><td>-4.3 to 3.1</td></tr><tr><td>Handicap</td><td>0.89</td><td>-0.6</td><td>-5.4 to 4.1</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      145,
+      657,
+      822,
+      1183
+    ],
+    "category": "Text",
+    "text": "for 'Burning mouth syndrome', for which the F-value was low and did not reach statistical significance, all self-reported aspects of oral conditions, related to group validity, were significantly correlated with the total OHIP-NL scores ($P < 0.01$ \u2013 $0.001$). The associations were all in the expected direction. For example, the F value for the association between the total OHIP-NL scores and the 'Number of teeth' (5.60; $P < 0.01$) indicates, that the less teeth are still present in the upper and lower jaw, the more impairment there is of the oral health-related quality of life. Likewise, the F-value for 'Specific dental complaints' (38.09; $P < 0.001$) indicates, that more complaints in relation to dentures or missing teeth are associated with a higher impairment. Effect sizes for group validity measures were medium (oral health status, and number of teeth), and high (specific dental complaints)"
+  },
+  {
+    "bbox": [
+      861,
+      657,
+      1539,
+      855
+    ],
+    "category": "Text",
+    "text": "Self-reported oral habits (i.e., the control measures) were not related to the total OHIP-NL scores (Table 4). Because about two thirds of the patients scored three times 'never' on these control questions. It was therefore decided to dichotomize the answers as 'Absent' (total score = 0) and 'Present' (total score > 0)."
+  },
+  {
+    "bbox": [
+      861,
+      887,
+      1013,
+      917
+    ],
+    "category": "Section-header",
+    "text": "## Discussion"
+  },
+  {
+    "bbox": [
+      861,
+      919,
+      1539,
+      1214
+    ],
+    "category": "Text",
+    "text": "In the present study, the original English-language Oral Health Impact Profile (OHIP-E) was translated into Dutch, mostly following the international guidelines for cross-cultural adaptation of self-reported measures [18,19]. The resulting OHIP-NL showed good psychometric properties: both its reliability and its construct validity were satisfactory. The new instrument is therefore suitable for use in multi-national and multi-cultural studies to self-perceived oral health-related quality of life."
+  },
+  {
+    "bbox": [
+      145,
+      1241,
+      1453,
+      1295
+    ],
+    "category": "Caption",
+    "text": "**Table 4: Construct validity: associations between the mean total OHIP-NL scores and self-reported aspects of oral conditions, complaints, and disability and measure of strength of the associations (omega2)**"
+  },
+  {
+    "bbox": [
+      145,
+      1308,
+      1537,
+      1996
+    ],
+    "category": "Table",
+    "text": "<table><thead><tr><th></th><th></th><th>n</th><th>OHIP-NL</th><th>ANOVA F (df)</th><th>Omega2 (effect size)</th></tr></thead><tbody><tr><td rowspan=\"5\">Oral health status</td><td>Excellent</td><td>7</td><td>25.3</td><td rowspan=\"5\">8.16*** (4)</td><td rowspan=\"5\">0.19 (0.49)</td></tr><tr><td>Very good</td><td>20</td><td>23.6</td></tr><tr><td>Good</td><td>45</td><td>39.4</td></tr><tr><td>Fair</td><td>34</td><td>49.7</td></tr><tr><td>Poor</td><td>12</td><td>93.5</td></tr><tr><td rowspan=\"2\">Burning mouth syndrome</td><td>No</td><td>95</td><td>40.7</td><td rowspan=\"2\">3.44 NS (1)</td><td rowspan=\"2\">0.02 (0.14)</td></tr><tr><td>Yes</td><td>22</td><td>58.2</td></tr><tr><td rowspan=\"3\">Dental status</td><td>Natural dentition</td><td>37</td><td>27.0</td><td rowspan=\"3\">4.90** (2)</td><td rowspan=\"3\">0.06 (0.27)</td></tr><tr><td>Partial denture</td><td>39</td><td>53.8</td></tr><tr><td>Full denture</td><td>35</td><td>47.2</td></tr><tr><td rowspan=\"3\">Number of teeth</td><td>1st tertile (&lt;7)</td><td>41</td><td>56.1</td><td rowspan=\"3\">5.60** (2)</td><td rowspan=\"3\">0.07 (0.28)</td></tr><tr><td>2nd tertile (7\u201321)</td><td>37</td><td>45.4</td></tr><tr><td>3rd tertile (&gt;21)</td><td>37</td><td>27.0</td></tr><tr><td rowspan=\"3\">Specific dental complaints</td><td>1st tertile (&lt;15)</td><td>40</td><td>20.7</td><td rowspan=\"3\">38.09*** (2)</td><td rowspan=\"3\">0.39 (0.80)</td></tr><tr><td>2nd tertile (15\u201321)</td><td>40</td><td>33.7</td></tr><tr><td>3rd tertile (&gt;21)</td><td>36</td><td>79.7</td></tr><tr><td rowspan=\"3\">Dental complaints-related disability</td><td>1st tertile (5)</td><td>49</td><td>19.4</td><td rowspan=\"3\">50.19*** (2)</td><td rowspan=\"3\">0.47 (0.93)</td></tr><tr><td>2nd tertile (6\u20138)</td><td>27</td><td>36.7</td></tr><tr><td>3rd tertile (&gt;8)</td><td>37</td><td>81.9</td></tr><tr><td rowspan=\"2\">Self-reported oral habits</td><td>Absent</td><td>81</td><td>43.3</td><td rowspan=\"2\">0.00 NS (1)</td><td rowspan=\"2\">-0.01 (0.00)</td></tr><tr><td>Present</td><td>37</td><td>43.1</td></tr></tbody></table>"
+  },
+  {
+    "bbox": [
+      156,
+      2010,
+      630,
+      2038
+    ],
+    "category": "Text",
+    "text": "NS = not significant; ** = $P < 0.01$; *** = $P < 0.001$"
+  },
+  {
+    "bbox": [
+      1192,
+      2100,
+      1537,
+      2161
+    ],
+    "category": "Page-footer",
+    "text": "Page 5 of 7\n(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      144,
+      109,
+      468,
+      142
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1015,
+      109,
+      1539,
+      142
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      144,
+      234,
+      824,
+      890
+    ],
+    "category": "Text",
+    "text": "Where the afore-mentioned international guidelines suggest a small-scale field test to be performed prior to the implementation of a new instrument [18,19], final testing of the OHIP-NL was done by discussions with colleagues of the Department of Oral Function and bilingual experts instead. Despite this minor departure from the recommended procedure, we have confidence in the quality of the translation process, because the discussions only yielded some small idiomatic issues while no difficulties with semantic, experiential, or conceptual equivalence were encountered. Further, no patients had to be discarded for omitting too many questions of the OHIP-NL, suggesting that the formulations were clearly understandable for Dutch-speaking individuals. Patients showed no signs of misunderstanding the questions or instructions of the OHIP-NL: only very few modifications or cross-outs of responses were found on the paper forms. This supported our impression that the questions were comprehensible, and that the cross-cultural adaptation of the OHIP-E had been accomplished successfully."
+  },
+  {
+    "bbox": [
+      144,
+      918,
+      824,
+      1148
+    ],
+    "category": "Text",
+    "text": "The patients' compliance was good. Even though the OHIP-NL consists of many questions, most patients seemed willing (or even eager) to make a statement about the perceived negative effects of their dental condition on their quality of life. The questionnaire's length thus seems not to be a factor that will interfere with the collection of the OHIP-NL data."
+  },
+  {
+    "bbox": [
+      144,
+      1180,
+      824,
+      1966
+    ],
+    "category": "Text",
+    "text": "In some previous studies, so-called 'weighing' of the OHIP items was performed as to obtain a reflection of the relative importance of each question for the subject [3,13]. In the present study, full question weights were not determined or used, because they did not result in improvements of measurement properties in the recent study by John *et al.* [13]. To confirm or refute this latter finding, we did apply an indirect weighing technique to our data. This technique, recommended by Slade [29], consists of counting 'fairly often' and 'very often' responses only, implicating that these questions would be more important for the patient than questions scoring 'never', 'hardly ever', or 'occasionally'. The latter responses are then scored as '0'; the 'fairly often' and 'very often' responses, as '1'. This results in a count summary score that could range from 0 to 49. When applied to the present data, the Pearson correlation between the sum scores of all responses (i.e., the method used in this study) and the count summary scores was 0.95. (P = 0.00). Not unexpectedly, the outcomes of the data analyses using the count summary scores (results not shown) were therefore very similar to the sum scores of all responses. This corroborates the recommendation of John *et al.* [13] not to weigh OHIP items for most purposes."
+  },
+  {
+    "bbox": [
+      861,
+      234,
+      1542,
+      756
+    ],
+    "category": "Text",
+    "text": "In the original OHIP study (5), no specific reference period was recommended, although Slade & Spencer (5) do specify that all 49 questions should refer to a fixed time-period. Nevertheless, most studies so far do not mention the time span over which patients reported their oral health-related quality of life, with a few exceptions. Slade [29], for example, used a 12-month period for reference. John *et al.* [13] showed that a 1-month reference period yields the highest ICC values and the narrowest limits of agreement as compared to a 1-year period and lifetime experience. In other words: the 1-month reference period is characterized by the highest test-retest reliability. Further, this time span accomplishes a high responsiveness in treatment follow-up studies [13]. For those reasons, the 1-month reference period was chosen for the OHIP-NL."
+  },
+  {
+    "bbox": [
+      861,
+      789,
+      1542,
+      1575
+    ],
+    "category": "Text",
+    "text": "Internal consistency of the total OHIP-NL and of its seven constituent domains fulfilled the criteria for group comparisons, while most of the domains also fulfilled the criteria for clinical applications [20]. It should be noted that very high Cronbach's alphas can be the result of a high number of items in a questionnaire. Therefore, a maximum alpha of 0.90 is sometimes recommended by other authors [21,22]. Especially when the average inter-item correlations are higher than 0.50, redundancy of questions can be suspected. Fortunately, the average inter-item correlation of the total OHIP-NL was within the desired range of 0.40-0.50. The average inter-item correlations of five of the seven separate domains however, were higher than 0.50, which may indicate a redundancy of questions within those domains. As stated in the introduction, the seven domains of the OHIP-E were obtained on a theoretical basis, instead of by factor analysis. In the Dutch translation, all questions of these original seven domains were adopted. Factor analysis of the OHIP-NL might confirm the outcome of a German study, which resulted in a selection of domains and questions that deviated from the OHIP-E [30]. Developing a shorter version of the OHIP-NL, may improve some of the statistical properties of the questionnaire."
+  },
+  {
+    "bbox": [
+      861,
+      1606,
+      1542,
+      1837
+    ],
+    "category": "Text",
+    "text": "Test-retest reliability of the total OHIP-NL as well as of its domains could be qualified as excellent. This is a common finding in other translated versions (viz., the German, Chinese, Swedish, Italian, and Hungarian ones), both in the 49-item versions and in the short 14-item versions, and regardless of the composition of the study sample (e.g., prosthodontic patients, TMD patients) [13-17,31]."
+  },
+  {
+    "bbox": [
+      861,
+      1866,
+      1542,
+      2031
+    ],
+    "category": "Text",
+    "text": "In this study, special emphasis was placed on construct validity measures. All *a priori* hypothesized associations between the mean total OHIP-NL scores and self-reported aspects of oral conditions, complaints, and disability were confirmed, except for the association with burning mouth"
+  },
+  {
+    "bbox": [
+      1191,
+      2135,
+      1539,
+      2162
+    ],
+    "category": "Page-footer",
+    "text": "(page number not for citation purposes)"
+  },
+  {
+    "bbox": [
+      144,
+      109,
+      467,
+      143
+    ],
+    "category": "Page-header",
+    "text": "BMC Oral Health 2008, 8:11"
+  },
+  {
+    "bbox": [
+      1015,
+      109,
+      1539,
+      143
+    ],
+    "category": "Page-header",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11"
+  },
+  {
+    "bbox": [
+      144,
+      233,
+      823,
+      921
+    ],
+    "category": "Text",
+    "text": "syndrome. This latter result was also surfaced in the Hungarian OHIP study [17]. Possibly, a question about a burning sensation in the mouth is too non-specific to distinguish between patients who do and those who do not suffer from burning mouth syndrome. As in most previous studies, convergent validity, as indicated by the questions about the subjects' self-reported oral health status, and the complaints-related disability, was high. Interestingly, this latter measure, which was newly introduced in the present study, was highly correlated with oral health-related quality of life. This supports their association with a common concept, indicating the influence of oral conditions on a person's daily functioning. Also the group validity was high: the questions about specific complaints related to denture or missing teeth yielded a highly significant relation with the total OHIP-NL scores, showing that problems with oral structures may have a large influence on a person's quality of life indeed. This finding is strengthened by the fact that no relationship was found between the control measures (i.e., the self-reported oral habits) and the total OHIP-NL scores."
+  },
+  {
+    "bbox": [
+      144,
+      953,
+      306,
+      985
+    ],
+    "category": "Section-header",
+    "text": "## Conclusion"
+  },
+  {
+    "bbox": [
+      144,
+      985,
+      823,
+      1213
+    ],
+    "category": "Text",
+    "text": "The OHIP-NL offers patients a possibility to describe in detail how their dental problems affect their daily lives. Like the original OHIP-E and its translated versions, the OHIP-NL appears to be a reliable and valid instrument to measure oral health-related quality of life. This makes the instrument a good tool for comparison of this important variable between different countries and cultures."
+  },
+  {
+    "bbox": [
+      144,
+      1246,
+      469,
+      1280
+    ],
+    "category": "Section-header",
+    "text": "## Authors' contributions"
+  },
+  {
+    "bbox": [
+      144,
+      1280,
+      823,
+      1444
+    ],
+    "category": "Text",
+    "text": "MM carried out the study and wrote the major part of the paper. MJ initiated the study and did the statistical analyses. MN and FL contributed significantly to improve the design and interpretations of this manuscript. All authors read and approved the final manuscript."
+  },
+  {
+    "bbox": [
+      144,
+      1474,
+      306,
+      1506
+    ],
+    "category": "Section-header",
+    "text": "## References"
+  },
+  {
+    "bbox": [
+      144,
+      1506,
+      823,
+      2030
+    ],
+    "category": "Text",
+    "text": "1. Locker D: **Measuring oral health: a conceptual framework. Community Dent Health** 1988, 5:3-18.\n2. Reisine ST, Fertig J, Weber J, Leder S: **Impact of dental conditions on patients' quality of life. Community Dent Oral Epidemiol** 1989, 17:7-10.\n3. Cushing AM, Sheiman A, Maizels J: **Developing socio-dental indicators-the social impact of dental disease. Community Dent Health** 1986, 4:3-17.\n4. Leao A, Sheiham A: **The development of a socio-dental measure of dental impacts on daily living. Community Dent Health** 1996, 13:22-26.\n5. Slade GD, Spencer J: **Development and evaluation of the Oral Health Impact Profile. Community Dent Health** 1994, 11:3-11.\n6. World Health Organization: **International classification of impairments, disabilities and handicaps: a manual of classification** Geneva, Switzerland: World Health Organization; 1980.\n7. Locker D, Slade G: **Oral health and the quality of life among older adults: the oral health impact profile. J Can Dent Assoc** 1993, 59:830-833. 837-838, 844\n8. Slade GD: **Assessing change in quality of life using the Oral Health Impact Profile. Community Dent Oral Epidemiol** 1998, 26:52-61."
+  },
+  {
+    "bbox": [
+      860,
+      233,
+      1539,
+      1799
+    ],
+    "category": "Text",
+    "text": "9. Allen PF, McMillan AS: **The impact of tooth loss in a denture wearing population: an assessment using the Oral health Impact Profile. Community Dent Health** 1999, 16:176-180.\n10. Allen PF, McMillan AS, Locker D: **An assessment of sensitivity to change of the Oral Health Impact Profile in a clinical trial. Community Dent Oral Epidemiol** 2001, 29:175-182.\n11. Jones JA, Kressin NR, Miller DR, Orner MB, Avron G: **Comparison of patient-based oral health outcome measures. Qual LifeRes** 2004, 13:975-985.\n12. Bae KH, Kim C, Paik DI, Kim JB: **A comparison of oral health related quality of life between complete and partial removable denture-wearing older adults in Korea. J Oral Rehabil** 2006, 33:317-322.\n13. John MT, Patrick DL, Slade PDL: **The German version of the Oral Health Impact Profile \u2013 translation and psychometric properties. Eur J Oral Sci** 2002, 110:425-433.\n14. Wong MCM, Lo ECM, McMillan AS: **Validation of a Chinese version of the Oral Health Impact Profile (OHIP). Community Dent Oral Epidemiol** 2002, 30:423-431.\n15. Larsson P, List Th, Lundstr\u00f6m I, Marcusson A, Ohrbach R: **Reliability and validity of a Swedish version of the Oral health Impact profile (OHIP-S). Acta Odontol Scand** 2004, 62:147-152.\n16. Segu M, Collesano V, Lobbia S, Rezzani C: **Cross-cultural validation of a short form of the Oral health Impact Profile for temporomandibular disorders. Community Dent Oral Epidemiol** 2005, 33:125-130.\n17. Szentp\u00e9tery A, Szab\u00f3 G, Marada G, Sz\u00e1nt\u00f3 I, John MT: **The Hungarian version of the Oral health Impact Profile. Eur J Oral Sci** 2006, 114:197-203.\n18. Guillemin F, Bombardier C, Beaton D: **Cross-cultural adaptation of health-related quality of life measures: Literature review and proposed guidelines. J Clin Epidemiol** 1993, 46:1417-1432.\n19. Beaton DE, Bombardier C, Guillemin F, Ferraz MB: **Guidelines for the process of cross-cultural adaptation of self-report measures. Spine** 2000, 25:3186-3191.\n20. Bland JM, Altman DG: **Cronbach's alpha. BMJ** 1997, 314:572.\n21. Streiner DL: **Starting at the beginning: an introduction to Coefficient Alpha and internal consistency. J Pers Assess** 2003, 80(1):99-103.\n22. Clark LA, Watson D: **Constructing validity: Basic issues in objective scale development. Psychol Assess** 1995, 7:309-319.\n23. Shrout PE, Fleiss JL: **Intraclass correlations: uses in assessing rater reliability. Psychol Bull** 1979, 86:420-428.\n24. Bland JM, Altman DG: **Statistical methods for assessing agreement between two methods of clinical measurement. Lancet** 1986, 1:307-311.\n25. Fleiss JL: **The Design and Analysis of Clinical Experiments** New York, NY: Wiley; 1986.\n26. \u00c5str\u00f6m AN, Haugejorden O, Skaret E, Trovik TA, Klock KS: **Oral impacts on daily performance in Norwegian adults: the influence of age, number of missing teeth, and sociodemographic factors. Eur J Oral Sci** 2006, 114:115-121.\n27. Ender PhD: **Statistical Computing and Consulting** UCLA Academic Technology Services. ender@ucla.edu\n28. van der Meulen MJ, Lobbezoo F, Aartman IH, Naeije M: **Self-reported oral parafunctions and pain intensity in temporomandibular disorder patients. J Orofac Pain** 2006, 20:31-35.\n29. Slade GD: **Derivation and validation of a short-form oral health impact profile. Community Dent Oral Epidemiol** 1997, 25:284-29.\n30. John MT, Hujoel P, Miglioretti DL, LeResche L, Koepsell TD, Michealis W: **Dimensions of oral-health-related quality of life. J Dent Res** 2004, 83:956-960.\n31. John MT, Miglioretti DL, LeResche L, Koepsell TD, Hujoel P, Michealis W: **German short forms of the Oral Health Impact Profile. Community Dent Oral Epidemiol** 2006, 34:277-288."
+  },
+  {
+    "bbox": [
+      863,
+      1827,
+      1186,
+      1860
+    ],
+    "category": "Section-header",
+    "text": "## Pre-publication history"
+  },
+  {
+    "bbox": [
+      860,
+      1860,
+      1539,
+      1920
+    ],
+    "category": "Text",
+    "text": "The pre-publication history for this paper can be accessed here:"
+  },
+  {
+    "bbox": [
+      860,
+      1955,
+      1539,
+      1989
+    ],
+    "category": "Text",
+    "text": "http://www.biomedcentral.com/1472-6831/8/11/prepub"
+  },
+  {
+    "bbox": [
+      1190,
+      2134,
+      1539,
+      2162
+    ],
+    "category": "Page-footer",
+    "text": "(page number not for citation purposes)"
+  }
+]

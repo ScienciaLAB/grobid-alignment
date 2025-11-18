@@ -1,0 +1,895 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The optomotor response of the praying mantis is driven predominantly by the central visual field</title>
+				<funder ref="#_2bZhUs9">
+					<orgName type="full">Leverhulme Trust</orgName>
+				</funder>
+				<funder ref="#_E3gFarq">
+					<orgName type="full">Ministerio de Economía y Competitividad (Spain)</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Springer Science and Business Media LLC</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2016-12-22">22 December 2016</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct>
+					<analytic>
+						<author>
+							<persName><forename type="first">Vivek</forename><surname>Nityananda</surname></persName>
+							<email>vivek.nityananda@ncl.ac.uk</email>
+							<idno type="ORCID">0000-0002-2878-2425</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Institute of Neuroscience</orgName>
+								<orgName type="department" key="dep2">Henry Wellcome Building for Neuroecology</orgName>
+								<orgName type="institution">Newcastle University</orgName>
+								<address>
+									<addrLine>Framlington Place</addrLine>
+									<postCode>NE2 4HH</postCode>
+									<settlement>Newcastle upon Tyne</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ghaith</forename><surname>Tarawneh</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Institute of Neuroscience</orgName>
+								<orgName type="department" key="dep2">Henry Wellcome Building for Neuroecology</orgName>
+								<orgName type="institution">Newcastle University</orgName>
+								<address>
+									<addrLine>Framlington Place</addrLine>
+									<postCode>NE2 4HH</postCode>
+									<settlement>Newcastle upon Tyne</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Steven</forename><surname>Errington</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Institute of Neuroscience</orgName>
+								<orgName type="department" key="dep2">Henry Wellcome Building for Neuroecology</orgName>
+								<orgName type="institution">Newcastle University</orgName>
+								<address>
+									<addrLine>Framlington Place</addrLine>
+									<postCode>NE2 4HH</postCode>
+									<settlement>Newcastle upon Tyne</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ignacio</forename><surname>Serrano-Pedraza</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Faculty of Psychology</orgName>
+								<orgName type="institution">Universidad Complutense de Madrid</orgName>
+								<address>
+									<addrLine>Campus de Somosaguas</addrLine>
+									<postCode>28223</postCode>
+									<settlement>Madrid</settlement>
+									<country key="ES">Spain</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jenny</forename><surname>Read</surname></persName>
+							<email>jenny.read@ncl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Institute of Neuroscience</orgName>
+								<orgName type="department" key="dep2">Henry Wellcome Building for Neuroecology</orgName>
+								<orgName type="institution">Newcastle University</orgName>
+								<address>
+									<addrLine>Framlington Place</addrLine>
+									<postCode>NE2 4HH</postCode>
+									<settlement>Newcastle upon Tyne</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The optomotor response of the praying mantis is driven predominantly by the central visual field</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Journal of Comparative Physiology A</title>
+						<title level="j" type="abbrev">J Comp Physiol A</title>
+						<idno type="ISSN">0340-7594</idno>
+						<idno type="eISSN">1432-1351</idno>
+						<imprint>
+							<publisher>Springer Science and Business Media LLC</publisher>
+							<biblScope unit="volume">203</biblScope>
+							<biblScope unit="issue">1</biblScope>
+							<biblScope unit="page" from="77" to="87"/>
+							<date type="published" when="2016-12-22">22 December 2016</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">060CCBBC31BCBFAE856FDC49733F432A</idno>
+					<idno type="DOI">10.1007/s00359-016-1139-3</idno>
+					<note type="submission">Received: 6 July 2016 / Revised: 30 October 2016 / Accepted: 8 December 2016 /</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.8.2" ident="GROBID" when="2025-11-18T09:50+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">a91ee48</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Optomotor response</term>
+					<term>Spatial integration</term>
+					<term>Praying Mantis</term>
+					<term>Motion detection</term>
+				</keywords>
+			</textClass>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>The optomotor response is a behaviour that has been widely used to investigate insect vision <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b21">Pick and Buchner 1979;</ref><ref type="bibr" target="#b24">Reichardt and Guo 1986)</ref>. It consists of whole-body movement in the direction of motion in response to perceived wide field motion <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b14">Kaiser and Liske 1974;</ref><ref type="bibr" target="#b22">Poggio and Reichardt 1976</ref>). The response has been particularly useful to investigate the spatiotemporal frequency and contrast ranges of insect visual systems and has been used to determine the contrast sensitivity functions of several insects including mantises <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b21">Pick and Buchner 1979;</ref><ref type="bibr" target="#b24">Reichardt and Guo 1986;</ref><ref type="bibr" target="#b19">Nityananda et al. 2015)</ref>. Its dependency on a variety of visual parameters has thus been well characterized.</p><p>The optomotor response is typically triggered by optic flow across a wide area visual field. For naturally behaving insects, such optic flow would be generated by their own body movements and the optomotor response would serve as a stabilizing movement. Body movements by flying insects typically have six degrees of freedom. Three of these would related to translation (thrust, lift, sideslip) while the other three would be rotational (yaw, pitch, roll) <ref type="bibr" target="#b1">(Balint and Dickinson 2004)</ref>. Each of these distinct types of movements generates a distinct pattern of optic flow on the visual sphere <ref type="bibr" target="#b7">(Gibson 1950;</ref><ref type="bibr" target="#b16">Koenderink and van Doorn 1977;</ref><ref type="bibr" target="#b18">Krapp and Hengstenberg 1996;</ref><ref type="bibr" target="#b8">Glennerster and Read 2016)</ref>. The optic flow in turn leads to specific flight or motion responses from insects. For example, optic flow with radial expansions and contraction flow lines on the Abstract The optomotor response has been widely used to investigate insect sensitivity to contrast and motion. Several studies have revealed the sensitivity of this response to frequency and contrast, but we know less about the spatial integration underlying this response. Specifically, few studies have investigated how the horizontal angular extent of stimuli influences the optomotor response. We presented mantises with moving gratings of varying horizontal extents at three different contrasts in the central or peripheral regions of their visual fields. We assessed the relative effectivity of different regions to elicit the optomotor response and modelled the dependency of the response on the angular extent subtended by stimuli at these different regions. Our results show that the optomotor response is governed by stimuli in the central visual field and not in the periphery. The model also shows that in the central region, the probability of response increases linearly with increase in horizontal extent up to a saturation point. Furthermore, the dependency of the optomotor response on the angular extent of the stimulus is modulated by contrast. We discuss the implications of our results for different modes of stimulus presentation and for models of the underlying mechanisms of motion detection in the mantis. retina drives both the landing response of flies <ref type="bibr" target="#b33">(Wehrhahn et al. 1981;</ref><ref type="bibr" target="#b2">Borst and Bahde 1986;</ref><ref type="bibr" target="#b5">Duistermars et al. 2007;</ref><ref type="bibr" target="#b32">van Breugel and Dickinson 2012;</ref><ref type="bibr" target="#b0">Baird et al. 2013</ref>) and defensive responses in other insects <ref type="bibr" target="#b26">(Robertson and Johnson 1993;</ref><ref type="bibr" target="#b31">Tammero et al. 2004;</ref><ref type="bibr" target="#b28">Santer et al. 2005;</ref><ref type="bibr" target="#b29">Sato and Yamawaki 2014)</ref>.</p><p>The stabilizing optomotor response of insects can be elicited both by the optic flow pattern generated by lateral translation, i.e. sideslip (Fig. <ref type="figure" target="#fig_0">1a</ref>), and also by that generated by rotation about an axis perpendicular to the line of sight, i.e. yaw (Fig. <ref type="figure" target="#fig_0">1b</ref>) <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b21">Pick and Buchner 1979;</ref><ref type="bibr" target="#b24">Reichardt and Guo 1986;</ref><ref type="bibr" target="#b19">Nityananda et al. 2015)</ref>. To study the optomotor response in the laboratory, yaw (self-motion about the dorsoventral axis, Fig. <ref type="figure" target="#fig_0">1b</ref>) is best simulated by presenting stimuli on a rotating cylinder around the insect <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b21">Pick and Buchner 1979;</ref><ref type="bibr" target="#b24">Reichardt and Guo 1986)</ref> while lateral translation perpendicular to the line of sight (Fig. <ref type="figure" target="#fig_0">1a</ref>) is best simulated by presenting stimuli on a planar monitor screen <ref type="bibr" target="#b6">(Dvorak et al. 1980;</ref><ref type="bibr" target="#b30">Srinivasan and Dvorak 1980;</ref><ref type="bibr" target="#b19">Nityananda et al. 2015)</ref>. Both these approaches have been used to study the optomotor response in insects, but we know little about how or whether the optomotor response differs for the two types of flow. The answer depends critically on how much the optomotor response integrates information across the retina. The patterns of optic flow are horizontal lines of longitude for sideways translational motion (Fig. <ref type="figure" target="#fig_0">1a</ref>) and horizontal lines of latitude for yaw rotational motion (Fig. <ref type="figure" target="#fig_0">1b</ref>). In the vicinity of the fovea, however, the flow is very similar in the two cases (Fig. <ref type="figure" target="#fig_0">1</ref>, within the central black circle). It differs mainly in the periphery. Thus, differentiating these two types of flow requires integrating information from the visual periphery.</p><p>The extent of spatial integration involved in the optomotor response has been surprisingly understudied. Some work has investigated vertical integration perpendicular to the direction of motion flow <ref type="bibr" target="#b3">(Borst et al. 1995)</ref>. Other studies have identified neurons responsive to motion flow in the horizontal direction and their spatial sensitivity to this motion <ref type="bibr">(Hausen 1982a, b)</ref>. However, what is relevant here is integration over different visual angles along the direction of motion flow (here horizontal).</p><p>As a first step towards investigating this, we therefore designed our study to examine the relative contribution of central and peripheral regions of the visual field to the optomotor response. We presented moving luminance gratings on a planar screen and restricted the moving stimulus to central or peripheral regions of the visual field along the direction of motion. In the first condition, the gratings moved with constant speed and spatial frequency on the planar monitor (Fig. <ref type="figure">2a</ref>, <ref type="figure">b</ref>). This simulates lateral translational motion of the insect (Fig. <ref type="figure" target="#fig_0">1a</ref>). The flow lines are horizontal lines of longitude on the visual sphere, and the spatial frequency on the insect's retina increases with eccentricity while the angular speed decreases (Fig. <ref type="figure">3</ref>). In the second condition, the stimulus was designed so as to approximate a grating moving with constant speed and spatial frequency on a virtual cylindrical surface surrounding the insect (Fig. <ref type="figure">2c</ref>, <ref type="figure">d</ref>). This simulates yaw rotational motion of the insect (Fig. <ref type="figure" target="#fig_0">1b</ref>), where both spatial frequency and speed are constant across the retina. In both conditions, the total visual angle subtended by the stimulus was varied to see how this affected the optomotor response. By comparing the responses, we could deduce whether the central or the peripheral presentation of optic flow was more effective in eliciting the optomotor response.</p><p>This question is especially interesting in an insect such as the praying mantis which has a central foveal region of the eye where visual acuity is higher <ref type="bibr" target="#b27">(Rossel 1979</ref>). It may be that the mantis weights movement information in this central high-acuity region more strongly than movement in the periphery, where acuity is lower. Mantises are also largely stationary ambush predators, but do show peering behaviour <ref type="bibr" target="#b13">(Horridge 1986;</ref><ref type="bibr" target="#b17">Kral 2012)</ref>, where they move their heads laterally to generate motion parallax information for depth computation. Such a behaviour generates predominantly translation perpendicular to the line of sight (Fig. <ref type="figure" target="#fig_0">1a</ref>). We might, therefore, expect different results in praying mantises compared to flying insects without foveae, which are likely to experience predominantly translation parallel to the line of sight, generating radial flow, and rotational motion. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Animals</head><p>We ran two experiments with 6 individuals each of the species Sphodromantis lineola in each experiment. Each insect was stored in a plastic box of dimensions 17 × 17 × 19 cm with a porous lid for ventilation and fed a live cricket twice per week. The boxes were kept at a temperature of 25°C and were cleaned and misted with water twice per week.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental setup</head><p>As in <ref type="bibr" target="#b19">Nityananda et al. (2015)</ref>, the setup consisted of a CRT monitor (HP P1130) and a 5 × 5 cm Perspex ® base which the mantises held onto while hanging upside down facing the [horizontal and vertical] middle point of the screen at a distance of 7 cm. The Perspex base was held in place by a clamp attached to a retort stand and a web camera (Kinobo USB B3 HD Webcam) was placed underneath providing a view of the mantis but not the screen. The monitor, Perspex ® base and camera were all placed inside a wooden enclosure to isolate the mantis from distractions and maintain consistent dark ambient lighting during experiments.</p><p>The screen had physical dimensions of 40.4 × 30.2 cm and pixel dimensions of 1600 × 1200 pixels. At the viewing distance of the mantis, the horizontal extent of the monitor subtended a visual angle of 142° and the vertical extent subtended a visual angle of 130°. The mean luminance of the monitor was 46 cd/m 2 and its refresh rate was 85 Hz. We used a Minolta LS-100 photometer to measure the luminance levels of the monitor and applied the appropriate The colours show the 5 different regions within which grating stimuli were presented (Fig. <ref type="figure" target="#fig_0">1</ref>). We use x to represent horizontal position on the screen, in pixels, and θ to represent angular position in the visual field; tanθ = x/V, where V is the viewing distance. All marked angles are the same, i.e. 14.2°. Thus, when we consider its locations on either side of the midline, each region covers a total of 28.3° Gamma correction (Gamma = 2.0) using the PTB function PsychColorCorrection('SetEncodingGamma').</p><p>The monitor was connected to a Dell OptiPlex 9010 computer with an Nvidia Quadro K600 graphics card and operated on Microsoft Windows 7 ® . All experiments were administered by a Mathworks Matlab (2012b) script which was initiated at the beginning of each experiment and subsequently controlled the presentation of stimuli and the storage of keyed-in observer responses. The web camera was connected and viewed by the observer on another computer to reduce the processing load on the rendering computer's graphics card and minimize the chance of frame drops.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Visual stimulus</head><p>Visual stimuli were developed using Psychophysics Toolbox version 3 <ref type="bibr" target="#b4">(Brainard 1997;</ref><ref type="bibr" target="#b20">Pelli 1997;</ref><ref type="bibr" target="#b15">Kleiner et al. 2007)</ref>. In each trial, the stimulus was a sinusoidal grating with a constant spatial frequency of 0.1 cpd on screen, and a Michelson contrast of either 0.05, 0.20 or 1.00, moving to either left or right at a temporal frequency of 8 Hz for 5 s.</p><p>Stimuli were presented in two locations: "central" and "peripheral". In the central condition, gratings were restricted to an extent of the central region of the visual field by multiplying luminance levels with the Butterworth window function:</p><formula xml:id="formula_0">w(x) = 1 1 + |x| W /2 2n</formula><p>where x is the horizontal pixel position (relative to the middle of the screen), W is the window size in pixels (defined as the distance between the half-gain points) and n is the window function order (taken as 10 in our experiments). In the peripheral condition, on the other hand, gratings were restricted to peripheral regions of the visual field by multiplying luminance levels with the complementary function h(x) = 1w(x). The values of W used during the experiment corresponded to 5 fixed-step increments of visual degrees up to the screen width (i.e. 28.4°, 56.8°, 85.2°, 114° and 142°). As shown in Fig. <ref type="figure" target="#fig_2">5</ref>, this corresponds to values of W = 140, 299, 509, 844, 1600 pixels. In the central stimulus condition, gratings thus occupied linearly increasing extents starting from the middle of the screen (Fig. <ref type="figure">2a</ref>, <ref type="figure">c</ref>) while for the peripheral condition, gratings occupied the same total visual degrees but extending from the two sides of the screen (Fig. <ref type="figure">2b</ref>, <ref type="figure">d</ref>).</p><p>In Experiment 1, these sine gratings were presented unmanipulated on a planar screen (Fig. <ref type="figure">2a</ref>, <ref type="figure">b</ref>). The spatial period was a constant 53 pixels or 1.33 cm on the screen. At the viewing distance of 7 cm, this subtended an angle of 10.6° when positioned at the centre of the screen, but only 1.26° when positioned at the edge. The luminance level of each pixel on the screen was calculated as:</p><p>where f ps is the spatial frequency in cycles/px (0.0189), p is the horizontal pixel position relative to the centre of the screen, f t is the temporal frequency (8 Hz) and t is the time. In Experiment 2, we applied a non-linear horizontal transformation to simulate the presentation on a cylindrical surface. The spatial period of the stimuli was increased towards the edges of the screen, so as to subtend a constant angle of 10° at the mantis, regardless of position on the screen (Fig. <ref type="figure">2b</ref>, <ref type="figure">c</ref>). This was done by first calculating the visual angle of each pixel relative to the centre of the screen, where D is the viewing distance (7 cm) and R is the pixel resolution (39.6 pix/cm), and then rendering luminance levels as:</p><formula xml:id="formula_1">l 1 (p) = sin 2π f ps × p + f t × t</formula><p>where f s is the spatial frequency in cpd (0.1). By applying this transformation, all grating periods subtended a constant visual angle of 10° regardless of their position on the screen.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental procedure</head><p>In both experiments, each experimental run consisted of 900 trials in which an individual mantis viewed moving gratings covering various regions of their visual field (depending on stimulus condition, see Fig. <ref type="figure">2</ref>). An experimenter observed the mantis through the camera underneath and blindly coded the direction of the elicited optomotor response, if any. The response typically consisted of a combined movement of the entire body and head in the direction of the grating motion. The response code for each trial was either "moved left", "moved right" or "did not move". The mantises were shown gratings in both locations (central and peripheral) across five window sizes (Fig. <ref type="figure">2</ref>: 28.4°, 56.8°, 85.2°, 114° and 142°) and three different contrasts (0.01, 0.05 and 1) making for a total of 30 conditions. There were 30 repeats of each condition per experiment (consisting of 15 left-moving and 15 right-moving gratings), for a total of 900 trials per mantis. The different stimuli within an experiment were presented in a pseudo-random order chosen by the computer.</p><p>In between trials, a special "alignment stimulus" was presented and used to steer the mantis back to its initial body and head posture as closely as possible. The alignment stimulus consisted of a random chequer-like pattern which could be moved in either horizontal direction by keyboard shortcuts and served to re-align the mantis by triggering the optomotor response.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data collection and analysis</head><p>Observer SE collected the data for the presented experiments. We tested the response rates for both central and</p><formula xml:id="formula_2">α(p) = arctan p D × R , l 2 (p) = sin (2π(f s × α(p) + f t × t))</formula><p>peripheral conditions. The response rate for each stimulus condition was calculated as the proportion of trials in which the blindly coded direction matched that of the grating.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>We ran a generalized linear model with the number of correct responses as the dependent variable, using a Poisson log link function and the region of presentation (central or peripheral), visual angle subtended and contrast as predictors. We made planned comparisons between the number of correct responses for different contrasts in the central region of presentation to investigate the effect of contrast in this specific condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Modelling</head><p>Our data are described well by a very simple one-dimensional model in which the efficacy of a region of visual space in driving the optomotor response declines linearly with horizontal eccentricity, until a maximum eccentricity, beyond which stimuli do not contribute to eliciting the response. Formally, we assumed that a vertical strip of stimulus at eccentricity x degrees would have weight D(x) in driving the optomotor response. We assumed that where ⌊z⌋ = z when z &gt; 0 and 0 otherwise. M is the maxi- mum contribution per degree, which applies at the fovea (x = 0°), and b is the bounding eccentricity beyond which stimuli no longer help drive the optomotor response. The optomotor response is also elicited more reliably by stimuli of higher contrast <ref type="bibr" target="#b19">(Nityananda et al. 2015)</ref>. We write W(C) for the weight of contrast C, normalized such that W(1) = 1 by definition; clearly W(0) = 0 (a zero-contrast stimulus cannot drive the optomotor response). In general, therefore, the total optomotor drive provided by a one-dimensional grating of a given spatial and temporal frequency is where C is the contrast of the stimulus, and the integral is taken over the stimulus. For example, for a central grating of extent g, extending between eccentricities ±g/2, S = Mg(4bg)/(4b). The maximum possible signal is S max = Mb, when the grating has an extent of 2b. We can estimate W(C) from the data in <ref type="bibr" target="#b19">Nityananda et al. (2015)</ref>. Their Figure <ref type="figure">2</ref>, middle bottom panel, shows the optomotor response rate as a function of contrast for fullscreen gratings of the relevant spatial and temporal frequency (SF = 0.098 cycles per degree, TF = 8 Hz). The maximum response rate is 0.62 at C = 1. For C = 0.2, it is 0.39 (i.e. 63% of the maximum) while for C = 0.05</p><formula xml:id="formula_3">(1) D(x) = M 1 -|x| b (2) S = dxD(x)W (C)</formula><p>it is 0.21 (34% of maximum). We, therefore, estimate W(0.05) = 0.34 and W(0.2) = 0.63.</p><p>We then applied a traditional signal detection theory model. That is, we assumed that within the mantis brain, the signal S is subject to Gaussian noise, and the mantis is then classified as making an optomotor response if the sum of signal and noise exceeds a fixed threshold θ. The noise level does not need to be a free parameter in our model, since changes in the noise are already accounted for by changes in the maximum signal strength M. Without loss of generality, therefore, we fixed the noise variance to a value of 0.5. This means that the expected response rate is where erf is the Gauss's error function, We found that good fits were obtained if the threshold θ was close to 1. Therefore, we did not include θ as a free parameter in our fitting, but fixed it at 1, meaning that the threshold is equal to sqrt(2) times the SD of the noise. We adjusted the 2 free parameters M and b so as to maximize the likelihood of observing our actual response rates R, assuming simple binomial statistics. Optimization was carried out by the Matlab function FMINSEARCH.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Across all contrast values in Experiment 1, mantises showed some response to central stimuli at even the lowest grating extent of 28. <ref type="bibr">4° (Fig. 5,</ref><ref type="bibr">left column)</ref>. This response to central stimuli increased with increase in grating extent until it saturated at a grating extent of around 85°. In contrast, when gratings were presented in the peripheral regions (Fig. <ref type="figure" target="#fig_2">5</ref>, right column), mantises did not respond to the lower grating extents and only responded to gratings subtending angles greater than 85°. The response rates at higher grating extents gradually increased but did not clearly saturate even at the highest grating extent of 142°.</p><p>If we look at the actual areas covered by stimuli on the screen for these grating extents (Fig. <ref type="figure">2</ref>), we see that stimuli encroaching from the periphery do not elicit the optomotor response until they start overlapping with the central ~85°. Stimuli presented in the centre, however, immediately elicit optomotor responses. The mantis optomotor response thus seems to be driven solely by stimuli in the central ~85° of the visual field, and not at all by those in the periphery.</p><p>The varying contrast levels of the gratings had a significant main effect on the mantis response rates (GLM, χ 2 2 = 32.34, P &lt; 0.001; Fig. <ref type="figure" target="#fig_2">5</ref>, rows). For central</p><formula xml:id="formula_4">(3) R pred = 0.5(1 + erf(S -θ)) erf(x) = 2 √ π x 0 exp -t 2 dt.</formula><p>presentations, mantises made an equal number of responses to contrast levels of 1 or 0.2 (GLM, pairwise comparisons, Mean difference = 0.55, P = 0.26). However, at a contrast level of 0.05, the number of responses was much reduced (GLM, pairwise comparisons, Mean differences [to contrast = 1, 0.2] = [-4.95, -4.40], Ps &lt; 0.01). Interestingly, the contrast did not affect the way the grating extent affected the response rate. Thus, the response rate for gratings at all contrasts saturated at 85° independent of contrast. Similarly, gratings presented in the periphery generated no response to smaller grating extents for all contrasts.</p><p>The response to peripheral stimuli also only began to show saturation for the largest grating extent at the highest contrast. This implies that the movement in the central visual field is necessary to elicit the optomotor response; lack of input in the central field cannot be compensated for by increasing contrast in the periphery.</p><p>In this experiment, the stimuli were sine gratings on a planar screen. Gratings in the centre of the screen, therefore, presented lower spatial frequencies to the retina than gratings in the periphery. One possible explanation for our results might, therefore, have been that mantises have different sensitivities to the frequencies they saw in the centre compared to the periphery. To rule out this possibility, we modified the stimulus in Experiment 2. In this experiment, the stimuli were warped so that the spatial frequencies at the retina were the same across all regions of the screen, simulating presentation of a sine grating on a cylindrical screen (Fig. <ref type="figure">2c</ref>, <ref type="figure">d</ref>). Our results from Experiment 2 were qualitatively very similar to the results described above for Experiment 1 (Fig. <ref type="figure" target="#fig_3">6</ref>), although the response rate rose somewhat less for every increase in grating extent for central stimuli, and rose more for peripheral stimuli. This indicates that the peripheral regions of the screen were more effective in driving the optomotor response once the spatial frequencies had been adjusted as in Experiment 2. However, the central region clearly remains much more effective than the periphery, and this must genuinely reflect different sensitivity rather than the effect of spatial frequency or to translational versus rotational optic flow. Furthermore, an inspection of the videos recorded shows that they make similar optomotor responses to stimuli in both Experiments 1 and 2. This indicates that this response is fairly stereotyped and does not differ when faced with translational or rotational optic flow.</p><p>The aspects of the data described above suggested to us the model explained in the "Methods". The red curves in Figs. <ref type="figure" target="#fig_2">5</ref> and <ref type="figure" target="#fig_3">6</ref> show the response rates predicted by such a model with just 2 free parameters fitted simultaneously to all 6 stimulus conditions (30 data-points) in each Experiment. The fitted parameters were M = 0.064 and b = 49° in Experiment 1, and M = 0.046 and b = 71° in Experiment 2. With just two free parameters plus two further parameters taken from an independent data-set published in a previous paper <ref type="bibr" target="#b19">(Nityananda et al. 2015)</ref>, this simple model does a good job of capturing the data.</p><p>Figure <ref type="figure" target="#fig_4">7</ref> shows the model's internal structure for the fit to Experiment 2. The sloping red lines in Fig. <ref type="figure" target="#fig_4">7a</ref> show the weight D(x) (Eq 1) as a function of horizontal eccentricity x. Stimuli at the fovea are weighted most strongly in driving the optomotor response, and the weight declines linearly as a function of eccentricity towards the edge of the screen at ±71°. Figure <ref type="figure" target="#fig_4">7b</ref> shows the resulting total signal S (Eq 2) as a function of grating extent for the central and peripheral conditions across different contrasts. As the grating extends from the centre (Fig. <ref type="figure" target="#fig_2">5a</ref>), the signal initially rises steeply, but then saturates, reaching its peak when the grating covers the full screen. The half-maximal value is obtained for a grating extending across an angle b(2 -√2), or 42° (between ±21°). Conversely as gratings move in from the edge, the signal initially rises slowly and then accelerates. This explains why in the data (Fig. <ref type="figure" target="#fig_3">6</ref>) little increase in response is seen when the central stimuli expand beyond the central 57°, and why the most peripheral stimuli do not elicit any response at all except at the highest contrast.</p><p>Of course, an exact linear dependence of driving weight per degree with eccentricity is almost certainly a simplification. We also fitted a more general model in which the total driving weight of each portion of grating was a free parameter, instead of being specified by integrating Eq 1. We also fitted the threshold as free parameter. The fitted weights for this more complex model are shown by the horizontal blue lines in Fig. <ref type="figure" target="#fig_4">7a</ref>. The model again gives most weight to stimuli close to the fovea and progressively less weight to more eccentric stimuli. The fall-off is not quite linear, as can be seen by the fact that the blue lines are not exactly at the average value of the red line for each patch, but the deviation is small. Other, more elaborate models are also possible (for example, we could fit the contrast weights instead of taking them from our previous paper), but give very similar fits to our data and do not change our conclusions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>We tested the ability of moving gratings presented on a planar screen in either the central or peripheral regions of the visual field to drive the optomotor response in the praying mantis. We found that motion in the central regions of the visual field drives the optomotor response much more strongly than motion in the periphery. We developed a simple model with just two free parameters, which gave an excellent account of the data.</p><p>We found that a given grating extent is much more powerful at eliciting the optomotor response when presented at the centre of the screen. When gratings extend inwards from the periphery, the response continues to rise all the way up to the widest extents tested, 140°. Conversely, when gratings extend outwards from the centre, the response saturates when the grating covers around 80°; in Figs. <ref type="figure" target="#fig_2">5a</ref> and <ref type="figure" target="#fig_3">6a</ref>, there is no difference in the response rates for the last 3 data points. This is not simply because the response is already maximal, since the same saturation point is observed for the 5% contrast stimulus, where the response rate never rises above 50%.</p><p>All the features of our data could be well modelled simply by postulating a linear decrease in weight with eccentricity and a maximal response at the fovea. The model is not perfect; for example, in the left column of Fig. <ref type="figure" target="#fig_3">6</ref>, it is noticeable that the modelled response rate (solid red line) for the lower contrasts continues to increase as ery); cf values for linear model = 1.17, 0.91, 0.66, 0.40, 0.14]. b The modelled total signal driving the optomotor response, as a function of grating extent for central (left) and peripheral (right) locations. The curves depict the function S, Eq 2, for different stimulus sizes. The parameters were those fitted to Experiment 2, i.e. M = 0.046, b = 71°. The colours show the three different contrasts. The solid horizontal line shows the threshold, which was constrained to be equal to the SD of the noise, and the dotted line the threshold plus one SD. In our model, an optomotor response is recorded if the signal strength exceeds this threshold plus a random sample from a Gaussian with this SD</p><p>the central grating expands right to the edges of the screen, whereas the data are flat beyond a grating extent of ~80°. Conversely, in the right column of Fig. <ref type="figure" target="#fig_3">6</ref>, the model predicts more response to low-contrast peripheral stimuli than is observed. Nevertheless, for such a simple model, the agreement is good.</p><p>The same model structure explained the data from both Experiments, but Experiment 2 required a larger bounding eccentricity b (71° as compared to 49° for Experiment 1), with a correspondingly lower signal at the fovea (M = 0.046 vs M = 0.064) for a similar maximum signal (M × b = 3.3 vs 3.1). This probably reflects the stimulus. In Experiment 2, the stimulus was designed to present a constant spatial frequency at the mantis retina, and thus a constant angular speed of flow across the retina. In Experiment 1, the spatial frequency of the grating was constant on the planar monitor, meaning that the spatial frequency experienced on the mantis retina increased with eccentricity. The spatial frequency at the centre of the monitor was already towards the upper limit of mantis sensitivity <ref type="bibr" target="#b19">(Nityananda et al. 2015)</ref>, and it appears that the increasing frequency combined with the decreasing weight of the visual periphery to make the effective drive decrease even more steeply with eccentricity. By testing both types of flow (translational in Experiment 1 and rotational in Experiment 2), which are similar at the fovea but differ in the visual periphery, we confirm that the greater weight given to foveal motion does not depend on the type of flow. A limitation of our study is that we have used only a single spatial frequency, which is towards the upper limit of frequencies which elicit optomotor responses in mantises. This limit is essentially imposed by the geometry: as Fig. <ref type="figure">2</ref> shows, even this frequency only allows just over 1 cycle in the smallest peripheral patch. We could not therefore examine substantially lower frequencies without either using larger regions of the visual field (reducing resolution) or having the stimulus spatial frequency be less well-defined (thus effectively re-introducing higher frequencies).</p><p>Mantises are visually guided predators with unusually good acuity among insects. Specifically, they have a central foveal region with greater acuity <ref type="bibr" target="#b27">(Rossel 1979)</ref>. We might, therefore, expect to find different results in other insects that lack foveae. We are not aware of similar behavioural experiments in other species. However, previous investigations into the neural basis of motion detection in houseflies have found that the motion-sensitive neurons saturated for small angular extents (~12°) of patterns but increased in response to increase in the oscillation amplitude of the pattern <ref type="bibr" target="#b3">(Borst et al. 1995)</ref>.</p><p>Our results have implications for the presentation of moving stimuli to insects on cylindrical or planar screens. Both of these have been previously used in experiments <ref type="bibr" target="#b25">(Reichardt and Wenking 1969;</ref><ref type="bibr" target="#b21">Pick and Buchner 1979;</ref><ref type="bibr" target="#b6">Dvorak et al. 1980;</ref><ref type="bibr" target="#b30">Srinivasan and Dvorak 1980;</ref><ref type="bibr" target="#b24">Reichardt and Guo 1986;</ref><ref type="bibr" target="#b19">Nityananda et al. 2015)</ref>, and simulate, respectively, rotation and sideways translation (perpendicular to the line of sight). In principle, the results obtained using both approaches could be different, since the speeds and spatial frequencies in the periphery would be different for these two presentations, as described above. Our results, however, show that in mantises, the periphery does not drive the optomotor response as strongly as the central visual field. Therefore, since the optic flow for both rotational and sideways translational movements (Fig. <ref type="figure" target="#fig_0">1</ref>) is similar in the central region, we should not expect the major differences in response to stimuli presented on planar versus cylindrical screens. The spatial and temporal frequency tuning of the optomotor response in these two cases should also be comparable. This might not, however, be true for other animals where similar paradigms have been used. If peripheral stimuli do have a strong effect on the optomotor response in other animals, it would be important to choose the type of presentation used in vision studies carefully so that comparison across studies would be possible.</p><p>These combined results can be modelled with the elementary motion detectors (EMDs) known to underlie motion detection in insects <ref type="bibr" target="#b10">(Hassenstein and Reichardt 1956;</ref><ref type="bibr" target="#b23">Reichardt and Egelhaaf 1988)</ref>. In such a model, the EMDs would have a saturating response to contrast. This is a modification of the classical motion detection models used so far in the insect literature. The EMDs feed into lobula plate tangential neurons <ref type="bibr" target="#b9">(Haag et al. 1999)</ref>. The relevant neurons for our experiment would be the HS neurons that integrate motion horizontally rather than vertically <ref type="bibr">(Hausen 1982a, b)</ref>. There is also a saturating response to the total EMD input to the HS output. Our results further suggest that the full saturation response is reached when the EMDs detect a full-contrast central stimulus subtending an angle of around 85°. Further experiments would be necessary to confirm important aspects of this model in other insects including the saturation to contrast of the EMDs and the differential weighting of the input from peripheral and central ommatidia. These would shed further light on the mechanisms underlying spatial integration in the insect motion detection system.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1</head><label>1</label><figDesc>Fig. 1 Optic flow patterns that elicit the optomotor response. Optic flow lines on the visual hemisphere generated by a lateral translation (sideslip) and b rotational motion (yaw). The visual axis is straight ahead, directly into the page. The faint green lines represent directions 15° apart on the visual hemisphere. Red lines represent the direction of optic flow on the retina. Sketches above each panel depict the mantis head motion that would generate such optic flow. Within the central 60° or so (central black circle), the flow patterns are similar for the two flow types. Flow lines, however, differ in the extreme periphery outside this circle</figDesc><graphic coords="2,53.74,57.76,232.68,150.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 Fig. 3 Fig. 4</head><label>234</label><figDesc>Fig. 2 Screen previews of the central (a, c) and peripheral (b, d) stimuli. a, b Stimuli used in Experiment 1. c, d Stimuli used in Experiment 2. The number above each plot is the sum of visual degrees subtended by the gratings in each condition. Gratings in each</figDesc><graphic coords="3,85.12,57.76,425.04,383.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 5</head><label>5</label><figDesc>Fig. 5 Mantis psychometric functions for Experiment 1. Blue symbols show the mean response rate (probability of observing the optomotor response) as a function of the angle subtended by the moving grating. Error bars represent the 68% confidence interval assuming simple binomial statistics (equivalent to ±1 standard error for normally distributed data). Columns represent responses to central (left) and peripheral (right) stimuli. Rows represent responses to different contrasts. The red curves show the results of a model with 2 free parameters which were fitted simultaneously to all 6 conditions (30 data points) (M = 0.064, b = 49°; see "Methods" section for details)</figDesc><graphic coords="5,204.05,57.76,340.20,262.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 6</head><label>6</label><figDesc>Fig. 6 Mantis psychometric functions for Experiment 2; other details as for Fig. 3. The red solid curves show the results of a model with 2 free parameters fitted simultaneously to these data (M = 0.046, b = 71°); for comparison, the dotted curves show the Experiment 1 fits (M = 0.064, b = 49°, as shown previously in Fig. 5)</figDesc><graphic coords="8,204.17,57.76,340.08,261.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 7</head><label>7</label><figDesc>Fig. 7 Detailed description of the model. a The modelled signal per unit degree contributing to the optomotor response, as a function of horizontal eccentricity. The sloping red lines depict the function D(x), Eq 1, with parameters fitted to Experiment 2, i.e. M = 0.046, b = 71°. The vertical dotted lines mark the boundaries of the five stimulus regions used in our model. The horizontal blue lines show the results of a more elaborate model in which the average signal contributed by each region was a free parameter, instead of being constrained to be the average value of the red line (Eq 1) in each region [fitted parameters: threshold θ = 0.90, average driving weight per degree for each patch = 1.16, 0.79, 0.62, 0.32, 0.14 (centre to periph-</figDesc><graphic coords="9,114.82,57.76,365.64,456.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0"><graphic coords="4,127.78,57.76,339.72,260.04" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>Acknowledgements VN and GT are funded by a <rs type="funder">Leverhulme Trust</rs> <rs type="grantName">Research Leadership Award</rs> <rs type="grantNumber">RL-2012-019</rs> to JR. ISP was supported by grant <rs type="grantNumber">PSI2014-51960-P</rs> from <rs type="funder">Ministerio de Economía y Competitividad (Spain)</rs>. We are grateful to <rs type="person">Adam Simmons</rs> for the maintenance of the mantises and to <rs type="person">Prof Andrew Glennerster</rs> for insights into optic flow.</p></div>
+<div><head>Compliance with ethical standards</head></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_2bZhUs9">
+					<idno type="grant-number">RL-2012-019</idno>
+					<orgName type="grant-name">Research Leadership Award</orgName>
+				</org>
+				<org type="funding" xml:id="_E3gFarq">
+					<idno type="grant-number">PSI2014-51960-P</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of interest</head><p>The authors declare that they have no conflict of interest.</p><p>Human and animal rights All applicable international, national, and/ or institutional guidelines for the care and use of animals were followed. All procedures performed in studies involving animals were in accordance with the ethical standards of the institution or practice at which the studies were conducted.</p><p>Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (<ref type="url" target="http://creativecommons.org/licenses/by/4.0/">http://crea- tivecommons.org/licenses/by/4.0/</ref>), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">A universal strategy for visually guided landing</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Baird</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Boeddeker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Ibbotson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1314311110</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="18686" to="18691" />
+			<date type="published" when="2013">2013</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Neuromuscular control of aerodynamic forces and moments in the blowfly, Calliphora vicina</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Balint</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Dickinson</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/jeb.01229</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">207</biblScope>
+			<biblScope unit="page" from="3813" to="3838" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">What kind of movement detector is triggering the landing response of the housefly?</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Borst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bahde</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00363978</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="65" to="69" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Mechanisms of dendritic integration underlying gain control in fly motion-sensitive interneurons</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Borst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Egelhaaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Haag</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00962705</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="5" to="18" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The psychophysics toolbox</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Brainard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Spat Vis</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="433" to="436" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The spatial, temporal and contrast properties of expansion and rotation flight optomotor responses in Drosophila</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Duistermars</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Chow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Condro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Frye</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/jeb.007807</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">210</biblScope>
+			<biblScope unit="page" from="3218" to="3227" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The contrast sensitivity of fly movement-detecting neurons</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dvorak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>French</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Vis Res</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="397" to="407" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The perception of visual surfaces</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Gibson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Psychol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="367" to="384" />
+			<date type="published" when="1950">1950</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">2-D coordinate frames for optic flow and disparity (VSS abstract)</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Glennerster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Read</surname></persName>
+		</author>
+		<idno type="DOI">10.1167/16.12.436</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Vis</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">436</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The intrinsic elactrophysiological characteristics of fly lobula plate tangential cells: III. Visual response properties</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Haag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vermeulen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Borst</surname></persName>
+		</author>
+		<idno type="DOI">10.1023/A:1008950515719</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Comput Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="213" to="234" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Systemtheoretische analyse der zeit, reihenfolgen und vorzeichenauswertung bei der bewegungsperzeption des rüsselkäfers chlorophanus</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hassenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Reichardt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Zeitschrift Naturforsch</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="513" to="524" />
+			<date type="published" when="1956">1956</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Motion sensitive interneurons in the optomotor system of the fly I. The horizontal cells: structure and signals</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hausen</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00335352</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="67" to="79" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Motion sensitive interneurons in the optomotor system of the fly II. The horizontal cells: receptive field organization and response characteristics</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hausen</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00337264</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="67" to="79" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A theory of insect vision: velocity parallax</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Horridge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc R Soc B Biol Sci</title>
+		<imprint>
+			<biblScope unit="volume">229</biblScope>
+			<biblScope unit="page" from="13" to="27" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Die optomotorischen Reaktionen von fixiert fliegenden Bienen bei Reizung mit Spektrallichtern</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Kaiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liske</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="391" to="408" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<monogr>
+		<title level="m" type="main">What&apos;s new in Psychtoolbox-3?</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kleiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Brainard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pelli</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<publisher>Percept</publisher>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page">14</biblScope>
+		</imprint>
+	</monogr>
+	<note>Suppl</note>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Representation of local geometry in the visual system</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Koenderink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Van Doorn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="367" to="375" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The functional significance of mantis peering behaviour</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Entomol</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="295" to="301" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Estimation of self-motion by optic flow processing in single visual interneurons</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Krapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hengstenberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/384463a0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">384</biblScope>
+			<biblScope unit="page" from="463" to="466" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The contrast sensitivity function of the praying mantis Sphodromantis lineola</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Nityananda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tarawneh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jones</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00359-015-1008-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">201</biblScope>
+			<biblScope unit="page" from="741" to="750" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b20">
+	<analytic>
+		<title level="a" type="main">The VideoToolbox software for visual psychophysics: transforming numbers into movies</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Spat Vis</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="437" to="442" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Visual movement detection under light-and dark-adaptation in the fly Musca domestica</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Pick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Buchner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="45" to="54" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Visual control of orientation behaviour in the fly. Part II. Towards the underlying neural interactions</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Poggio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Reichardt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Q Rev Biophys</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="377" to="438" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Properties of individual movement detectors as derived from behavioural experiments on the visual system of the fly</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Reichardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Egelhaaf</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00363937</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="287" to="294" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Elementary pattern discrimination (Behavioural experiments with the fly Musca domestica)</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Reichardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Guo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">306</biblScope>
+			<biblScope unit="page" from="285" to="306" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Optical detection and fixation of objects by fixed flying flies</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Reichardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wenking</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Naturwissenschaften</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="424" to="425" />
+			<date type="published" when="1969">1969</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Collision avoidance of flying locusts: steering torques and behaviour</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Robertson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Johnson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page" from="35" to="60" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Regional differences in photoreceptor performance in the eye of the praying mantis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rossel</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00619070</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="page" from="95" to="112" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Gliding behaviour elicited by lateral looming stimuli in flying locusts</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Santer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Simmons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Rind</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00359-004-0572-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">191</biblScope>
+			<biblScope unit="page" from="61" to="73" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Role of a looming-sensitive neuron in triggering the defense behavior of the praying mantis Tenodera aridifolia</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yamawaki</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.00049.2014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Spatial processing of visual information in the movement-detecting pathway of the fly. Characteristics and functional significance</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Dvorak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol A</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="1" to="23" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Spatial organization of visuomotor reflexes in Drosophila</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Tammero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Frye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Dickinson</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/jeb.00724</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">207</biblScope>
+			<biblScope unit="page" from="113" to="122" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The visual control of landing and obstacle avoidance in the fruit fly Drosophila melanogaster</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Van Breugel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Dickinson</surname></persName>
+		</author>
+		<idno type="DOI">10.1242/jeb.066498</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Biol</title>
+		<imprint>
+			<biblScope unit="volume">215</biblScope>
+			<biblScope unit="page" from="1783" to="1798" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Is the landing response of the housefly (Musca) driven by motion of a flow field?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wehrhahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hausen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zanker</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00335364</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol Cybern</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="91" to="99" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

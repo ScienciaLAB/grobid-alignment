@@ -1,0 +1,10 @@
+Correction to: Scientific Reports 10.1038/s41598-024-59087-3, published online 09 April 2024
+The original version of this Article contained an error in the Acknowledgements section.
+“The authors extend their appreciation to Researchers Supporting Project (No. RSPD2024R816), King Saud University, Riyadh, Saudi Arabia.”
+now reads:
+“The authors extend their appreciation to the Researchers Supporting Project (RSP 2024/520), King Saud University, Riyadh, Saudi Arabia, for their financial support. We also acknowledge the Prince Naif Health Research Center, Investigator Support Unit, for providing language editing services.”
+In addition, the Funding section contained an error.
+“This research was funded by the Researchers Supporting Project (No. RSPD2024R816), King Saud University, Riyadh, Saudi Arabia.”
+now reads:
+“This research was supported by the Researchers Supporting Project (RSP 2024/520), King Saud University, Riyadh, Saudi Arabia.”
+The original Article has been corrected.
