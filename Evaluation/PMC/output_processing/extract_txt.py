@@ -1,15 +1,6 @@
 """
 Extract all body text (including subsections, subtitles, and paragraphs)
 from PMC JATS XML files into simple structured text files.
-
-Output example:
-
-    [Introduction]
-    Paragraph 1
-    Paragraph 2
-
-    [2. Results]
-    Paragraphs...
 """
 
 import os
@@ -26,15 +17,49 @@ def normalize_text(t: str) -> str:
     return t.strip()
 
 
+def extract_abstract(soup) -> str:
+    abstract = soup.find("abstract")
+    if not abstract:
+        return ""
+    parts = ["## Abstract"]
+    secs = abstract.find_all("sec", recursive=False)
+    if secs:
+        for sec in secs:
+            title = sec.find("title", recursive=False)
+            if title:
+                title_txt = normalize_text(title.get_text(" ", strip=True))
+                if title_txt:
+                    parts.append(title_txt)
+
+            for p in sec.find_all("p", recursive=False):
+                txt = normalize_text(p.get_text(" ", strip=True))
+                if txt:
+                    parts.append(txt)
+
+        return "\n".join(parts) + "\n\n"
+
+    for p in abstract.find_all("p", recursive=False):
+        txt = normalize_text(p.get_text(" ", strip=True))
+        if txt:
+            parts.append(txt)
+
+    return "\n".join(parts) + "\n\n"
+
+
+
+
 def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
+
+    # Extract abstract (NEW)
+    abstract_text = extract_abstract(soup)
 
     parts = []
     body = soup.find("body")
 
     if not body:
-        return ""
+        return abstract_text  # return only abstract if no body exists
 
     def extract_from_section(sec):
         title = sec.find("title", recursive=False)
@@ -60,9 +85,10 @@ def xml_to_full_body_text(xml_path: str) -> str:
             if txt:
                 parts.append(txt)
 
-    text = "\n".join(parts)
-    text = re.sub(r"\n{3,}", "\n\n", text).strip()
-    return text
+    body_text = "\n".join(parts)
+    body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
+
+    return abstract_text + body_text  # NEW: prepend abstract
 
 
 def extract_all(input_dir: str, output_dir: str):
@@ -76,7 +102,7 @@ def extract_all(input_dir: str, output_dir: str):
 
     print(f"🔍 Found {len(xml_files)} XML files")
 
-    for xml_path in tqdm(xml_files, desc="Extracting full BODY text"):
+    for xml_path in tqdm(xml_files, desc="Extracting full BODY text + ABSTRACT"):
         try:
             txt = xml_to_full_body_text(xml_path)
             base = os.path.splitext(os.path.basename(xml_path))[0]
@@ -86,12 +112,12 @@ def extract_all(input_dir: str, output_dir: str):
         except Exception as e:
             print(f"Error processing {xml_path}: {e}")
 
-    print(f"\n Done! Extracted BODY texts saved to: {output_dir}")
+    print(f"\n Done! Extracted texts saved to: {output_dir}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Extract full body text from PMC JATS XML files"
+        description="Extract full body text + abstract from PMC JATS XML files"
     )
     parser.add_argument("input_dir", help="Path to directory containing XML files")
     parser.add_argument("output_dir", help="Path to directory where text files will be saved")

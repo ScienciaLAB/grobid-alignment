@@ -10,43 +10,43 @@ The main objective is to evaluate how well GROBID performs when extracting struc
 python download_process_data.py
 
 ### 2 Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../../data/evaluation/pmc_oa/XMLs ../../data/evaluation/output/txt_from_xml
+python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/output/GroundTruth
 
 ### 3 Run grobid inference
 python run_grobid_inference.py \
-  --input ../../data/evaluation/pmc_oa/pdf \
-  --output ../../data/evaluation/output/results/grobid \
+  --input ../../../data/evaluation/pmc_oa/pdf \
+  --output ../../../data/evaluation/output/grobid/grobid_output \
   --threads 4 
 
 ### 4 Extract text from grobid output
 python convert_grobid_output.py \
-  --input ../../data/evaluation/output/results/grobid \
-  --output ../../data/evaluation/output/grobid_txt
+  --input ../../../data/evaluation/output/grobid/grobid_output \
+  --output ../../../data/evaluation/output/grobid/grobid_txt
 
 ### 5 Evaluate GROBID vs. PMC
-python evaluation_script.py ../../data/evaluation/output/txt_from_xml ../../data/evaluation/output/grobid_txt
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt
 ### 6 Run dotsocr to process pdfs
 python run_dotsOCR_inference.py \
-  --pdf_folder ../data/pmc_oa/pdf \
-  --output_dir ../../data/evaluation/output/dotsocr \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
+  --output_dir ../../../data/evaluation/output/dotsOCR/dotsocr_output \
   --endpoint https://sana-khamaassi--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
   --prompt_mode prompt_layout_all_en \
   --num_threads 64 \
-  --output_format markdown_content \
-  --csv_output csv_infrenece_runtime/dotsocr_results.csv
+  --output_format json_content \
+  --csv_output ../../../data/evaluation/inference/dotsocr_results.csv
 ### 7 Run olmocr to process pdfs
-python run_olmocr_inference.py \
-  --pdf_folder ../data/pmc_oa/pdf \ 
-  --output_dir ../../data/evaluation/output/olmocr_outputs \
-  --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run/ \
-  --csv_output csv_infrenece_runtime/olmocr_results.csv \
+python run_olmoocr_inference.py \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
+  --output_dir ../../../data/evaluation/output/olmoCR/olmocr_output \
+  --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run \
+  --csv_output ../../../data/evaluation/inference/olmocr_results.csv \
   --num_threads 3
 ### 8 Run docling
 python run_granite_docling_inference.py \
-  --pdf_folder ../data/pmc_oa/pdf \
-  --output_dir ../../data/evaluation/output/docling_outputs \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
+  --output_dir ../../../data/evaluation/output/docling/docling_output \
   --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
-  --csv_output csv_infrenece_runtime/docling_results.csv \
+  --csv_output ../../../data/evaluation/inference/docling_results.csv \
   --num_threads 3
 
 
@@ -143,29 +143,23 @@ This project uses the following environment variables:
 
 ## total runtime and avg rutime inference using diffrent models  
 
-### dotsOcr model with A100-40gb gpu
-DotsOCR processing complete! Results saved to dotsocr_results.csv
-Processed 10 documents: 10 succeeded, 0 failed
-Average runtime per document: 0:00:34
-Total cost: $0.397302
-Average cost per document: $0.039730
-### olmocr model with A100-40gb gpu
-OlmoOCR processing complete! Results saved to olmocr_results.csv
-Processed 10 documents: 10 succeeded, 0 failed
-Average runtime per document: 0:00:47
-Total cost: $0.556964
-Average cost per document: $0.055696 
-### docling output 
-DocLing processing complete! Results saved to docling_results.csv
-Processed 10 documents: 10 succeeded, 0 failed
-Average runtime per document: 0:00:30
-Total cost: $0.176915
-Average cost per document: $0.017691
-### grobid output 
-Processing completed: 10 out of 10 files processed
-GROBID processing completed successfully.
-Total documents processed: 10
-Total runtime: 0:00:49 (49.06 seconds)
-Average time per document: 0:00:04 (4.91 seconds)
+| Model    | GPU        | Documents | Avg Runtime per Document | Total Cost (USD) | Avg Cost per Document |
+|----------|------------|-----------|---------------------------|-------------------|------------------------|
+| DotsOCR  | A100-40GB  | 10        | 34s                       | $0.397302         | $0.039730              |
+| OlmoOCR  | A100-40GB  | 10        | 53s                       | $0.626760         | $0.062676              |
+| Docling  | A100-40GB  | 10        | 30s                       | $0.176915         | $0.017691              |
+| GROBID   | A100-40G   | 10        | 4.9s                      | N/A               | N/A                    |
 
 
+## teVALUATION METRICS
+
+| Metric              | GROBID        | DotsOCR       |
+|---------------------|---------------|---------------|
+| Avg NED             | 0.6888921526  | 0.4227173337  |
+| Avg BLEU            | 0.7014997594  | 0.5992132220  |
+| Avg ROUGE-L         | 0.7956964338  | 0.7093807107  |
+| Avg Exact Match     | 0.0291262136  | 0.0           |
+| Avg Reading Order   | 0.8184421303  | 0.9019248330  |
+| Documents Evaluated | 103           | 10            |
+| Documents Failed    | 0             | 0             |
+| Total Docs Found    | 103           | 10            |
