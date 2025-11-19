@@ -1,0 +1,114 @@
+import os
+import re
+import argparse
+
+REFERENCES_TITLES = {"references", "références"}
+
+def clean_paragraph(text):
+    text = re.sub(r"\[[0-9,\-\s]+\]", "", text)  
+    text = re.sub(r"[*_`]", "", text)           
+    return text.strip()
+
+def is_section_heading(line):
+    if not line:
+        return False
+    if line.lower() in REFERENCES_TITLES:
+        return True
+    if len(line.split()) > 15:
+        return False
+    return line[0].isupper() and not line.endswith(".") and not line.startswith("|")
+
+def process_olmocr_md(input_dir, output_dir):
+    os.makedirs(output_dir, exist_ok=True)
+
+    for filename in os.listdir(input_dir):
+        if not filename.endswith(".md"):
+            continue
+
+        path = os.path.join(input_dir, filename)
+        with open(path, "r", encoding="utf-8") as f:
+            lines = f.readlines()
+
+        sections = {}
+        current_section = None
+        skip_mode = False
+        in_html_table = False
+
+        for line in lines:
+            line = line.strip()
+            if not line:
+                continue
+
+            #  Skip OLMOCR image-
+            if re.match(r"^\([a-z]\)", line.lower()):     # (a), (b), (c)...
+                continue
+            if re.search(r"\bpixel\b", line.lower()):     # Pixel Pixel ...
+                continue
+            if re.search(r"\bdeg\b", line.lower()):       # 28.3 deg
+                continue
+         
+
+            # Skip Markdown images 
+            if line.startswith("!"):
+                continue
+
+            #  Skip HTML tables 
+            if "<table" in line.lower():
+                in_html_table = True
+                continue
+            if "</table>" in line.lower():
+                in_html_table = False
+                continue
+            if in_html_table:
+                continue
+
+            #  Skip Markdown tables 
+            if line.startswith("|") or line.startswith(":-") or line.startswith("---"):
+                continue
+
+            #  References section 
+            if line.lower() in REFERENCES_TITLES:
+                skip_mode = True
+                continue
+            if skip_mode:
+                continue
+
+            #  Detect headings 
+            if is_section_heading(line):
+                current_section = line
+                sections.setdefault(current_section, [])
+                continue
+
+            #  Default title 
+            if current_section is None:
+                current_section = "Unknown Section"
+                sections.setdefault(current_section, [])
+
+            clean = clean_paragraph(line)
+            if clean:
+                sections[current_section].append(clean)
+
+        out_lines = []
+        for head, paras in sections.items():
+            out_lines.append(f"## {head}\n")
+            out_lines.append("\n".join(paras))
+            out_lines.append("\n")
+
+        result = "\n".join(out_lines).strip()
+        out_path = os.path.join(output_dir, filename.replace(".md", ".txt"))
+
+        with open(out_path, "w", encoding="utf-8") as out:
+            out.write(result)
+
+        print(f"Processed → {out_path}")
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", "-i", required=True)
+    parser.add_argument("--output", "-o", required=True)
+    args = parser.parse_args()
+
+    process_olmocr_md(args.input, args.output)
+
+if __name__ == "__main__":
+    main()
