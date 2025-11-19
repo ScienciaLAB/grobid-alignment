@@ -11,20 +11,12 @@ python download_process_data.py
 
 ###  Extract text from PMC XMLs (ground truth)
 python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/output/GroundTruth
-
 ###  Run grobid inference
 python run_grobid_inference.py \
   --input ../../../data/evaluation/pmc_oa/pdf \
   --output ../../../data/evaluation/output/grobid/grobid_output \
   --threads 3
 
-###  Extract text from grobid output
-python convert_grobid_output.py \
-  --input ../../../data/evaluation/output/grobid/grobid_output \
-  --output ../../../data/evaluation/output/grobid/grobid_txt
-
-###  Evaluate GROBID vs. PMC
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --out_file=grobid_eval.json
 ###  Run dotsocr to process pdfs
 python run_dotsOCR_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
@@ -41,20 +33,26 @@ python run_olmoocr_inference.py \
   --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run \
   --csv_output ../../../data/evaluation/inference/olmocr_results.csv \
   --num_threads 3
-###  Run docling
+###  Run docling to process pdfs
 python run_granite_docling_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/output/docling/docling_output \
   --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
   --csv_output ../../../data/evaluation/inference/docling_results.csv \
   --num_threads 3
-###  Run qwen 
+###  Run qwen to process pdfs
 python run_qwen_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/output/qwen_output \
   --endpoint https://sana-khamaassi--extract-pdf.modal.run \
   --csv_output ../../../data/evaluation/inference/qwen_results.csv \
   --num_threads 3
+
+###  Extract text from grobid output
+python convert_grobid_output.py \
+  --input ../../../data/evaluation/output/grobid/grobid_output \
+  --output ../../../data/evaluation/output/grobid/grobid_txt
+
 ###  Extract text from docling output
 python convert_docling_output.py \
   --input ../../../data/evaluation/output/docling/docling_output \
@@ -68,6 +66,9 @@ python convert_dotsOcr_output.py \
 python convert_olmocr_output.py \
   --input ../../../data/evaluation/output/olmoCR/olmocr_output \
   --output ../../../data/evaluation/output/olmoCR/olmocr_txt
+
+###  Evaluate GROBID vs. PMC
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --out_file=grobid_eval.json
 
 ###  Evaluate dotsocr text
 python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/dotsOCR/dots_txt --out_file=dotsOcr_eval.json
@@ -140,11 +141,11 @@ This project uses the following environment variables:
 
 | Metric                                 | GROBID        | DotsOCR       | Docling       |Olmocr.            |
 |----------------------------------------|---------------|---------------|---------------|-------------------|
-| Avg NED (Higher is better)             | 0.7546375920  | 0.72310257544 | 0.75463759204 | 0.7287943460      |  
-| Avg BLEU (Higher is better)            | 0.8227828015  | 0.73581016944 | 0.827349573   | 0.7972102095      |
-| Avg ROUGE-L (Higher is better)         | 0.9252399419  | 0.84904072214 | 0.9309331975  | 0.9136849852      |
+| Avg NED (Higher is better)             | 0.7546375920  | 0.72310257544 | 0.75463759204 | 0.7075618006      |  
+| Avg BLEU (Higher is better)            | 0.8227828015  | 0.73581016944 | 0.827349573   | 0.7820561754      |
+| Avg ROUGE-L (Higher is better)         | 0.9252399419  | 0.84904072214 | 0.9309331975  | 0.8990157000      |
 | Avg Exact Match (Higher is better)     | 0.0           | 0.0           | 0.0           | 0.0               |
-| Avg Reading Order (Higher is better)   | 0.9989473684  | 0.9094735330  | 0.99894736842 | 1                 |
+| Avg Reading Order (Higher is better)   | 0.9989473684  | 0.9094735330  | 0.99894736842 | 0.99894736842     |
 | Documents Evaluated                    | 10            | 10            | 10            | 10                |
 | Documents Failed                       | 0             | 0             | 0             | 0                 |
 | Total Docs Found                       | 10            | 10            | 10            | 10                |
