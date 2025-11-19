@@ -26,20 +26,27 @@ def process_dotsOcr_json(input_dir, output_dir):
             category = block.get("category", "").strip()
             text = block.get("text", "").strip()
 
-            if not text:
-                continue
+            if not text: 
+                continue 
 
-            # DOTS-OCR detect section title
             if category == "Section-header":
                 clean_title = text.lstrip("# ").strip()
+                # Skip References section completely
+                if clean_title.upper() in ["REFERENCES", "RÉFÉRENCES"]:
+                    current_section = "SKIP_REFERENCES"
+                    continue
+
                 current_section = clean_title
                 sections.setdefault(current_section, [])
                 continue
 
-            # DOTS-OCR paragraph text
+
             if category == "Text":
+                if current_section == "SKIP_REFERENCES":
+                    continue  # skip reference paragraphs entirely
                 sections.setdefault(current_section, []).append(text)
                 continue
+
 
 
         output_lines = []

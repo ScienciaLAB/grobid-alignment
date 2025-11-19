@@ -16,6 +16,42 @@ def normalize_text(t: str) -> str:
     t = re.sub(r"\s+", " ", t)
     return t.strip()
 
+def is_not_real_text(tag):
+    """
+    Returns True if tag is inside:
+    - figure
+    - table, table-wrap, rows, cells
+    - captions
+    - supplementary materials
+    - boxed sidebars
+    - permissions block
+    — anything that should NOT appear in the final text
+    """
+    bad_tags = {
+        "fig",
+        "fig-group",
+        "table-wrap",
+        "table",
+        "tbody",
+        "thead",
+        "tr",
+        "td",
+        "th",
+        "caption",
+        "graphic",
+        "media",
+        "supplementary-material",
+        "boxed-text",
+        "permissions",
+        "attrib",
+        "label"
+    }
+    parent = tag.parent
+    while parent:
+        if parent.name in bad_tags:
+            return True
+        parent = parent.parent
+    return False
 
 def extract_abstract(soup) -> str:
     abstract = soup.find("abstract")
@@ -32,6 +68,9 @@ def extract_abstract(soup) -> str:
                     parts.append(title_txt)
 
             for p in sec.find_all("p", recursive=False):
+                if is_not_real_text(p):
+                    continue  # skip figure/table captions
+
                 txt = normalize_text(p.get_text(" ", strip=True))
                 if txt:
                     parts.append(txt)
@@ -51,6 +90,9 @@ def extract_abstract(soup) -> str:
 def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
+    # REMOVE unwanted structures BEFORE processing anything
+    for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table", "boxed-text", "supplementary-material"]):
+        tag.decompose()
 
     # Extract abstract (NEW)
     abstract_text = extract_abstract(soup)
@@ -60,6 +102,14 @@ def xml_to_full_body_text(xml_path: str) -> str:
 
     if not body:
         return abstract_text  # return only abstract if no body exists
+    # FIRST: extract top-level paragraphs inside <body>
+    for p in body.find_all("p", recursive=False):
+        if is_not_real_text(p):
+            continue
+        txt = normalize_text(p.get_text(" ", strip=True))
+        if txt:
+            parts.append(txt)
+    parts.append("")
 
     def extract_from_section(sec):
         title = sec.find("title", recursive=False)
@@ -67,6 +117,8 @@ def xml_to_full_body_text(xml_path: str) -> str:
             section_title = normalize_text(title.get_text(' ', strip=True))
             parts.append(f"## {section_title}")
         for p in sec.find_all("p", recursive=False):
+            if is_not_real_text(p):
+                continue
             txt = normalize_text(p.get_text(" ", strip=True))
             if txt:
                 parts.append(txt)
@@ -81,9 +133,13 @@ def xml_to_full_body_text(xml_path: str) -> str:
 
     if not parts:
         for p in body.find_all("p"):
+            if is_not_real_text(p):
+                continue
+
             txt = normalize_text(p.get_text(" ", strip=True))
             if txt:
                 parts.append(txt)
+
 
     body_text = "\n".join(parts)
     body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
