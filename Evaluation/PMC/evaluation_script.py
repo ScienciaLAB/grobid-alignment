@@ -14,7 +14,7 @@ from scipy.stats import kendalltau
 
 import re
 from scipy.stats import kendalltau
-OUT_DIR = "../data/output/eval_results"    
+OUT_DIR = "../../../data/evaluation/output/eval_results"    
 
 # --- Logging Setup ---
 def setup_logging(out_dir): 
@@ -134,7 +134,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
 
 
 
-def evaluate_text_folders(gt_dir, pred_dir, out_dir):
+def evaluate_text_folders(gt_dir, pred_dir, out_dir,out_file):
     logger = logging.getLogger(__name__)
     logger.info("--- Starting Text Extraction Evaluation ---")
     logger.info(f"GT Directory: {gt_dir}")
@@ -219,7 +219,7 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir):
     logger.info(f" Average time per document: {format_seconds(avg_time)} ({avg_time:.2f} seconds)")
     logger.info("=======================================")
 
-    results_file = os.path.join(out_dir, "aggregate_eval.json")
+    results_file = os.path.join(out_dir, out_file)
     try:
         with open(results_file, "w", encoding="utf-8") as f:
             json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
@@ -239,7 +239,11 @@ if __name__ == "__main__":
     )
     parser.add_argument("xml_txt_dir", help="Path to directory containing txt files extracted from xml files")
     parser.add_argument("grobid_txt_dir", help="Path to directory where text files extracted from grobid outputs")
+    parser.add_argument(
+    "--out_file",
+    help="Name of the output JSON file"
+        )
 
     args = parser.parse_args()
 
-    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir,OUT_DIR)
+    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, OUT_DIR, args.out_file)

@@ -6,26 +6,26 @@ The main objective is to evaluate how well GROBID performs when extracting struc
 
 ## Getting started
 
-### 1 Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
+###  Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each pdf to it related nxml file
 python download_process_data.py
 
-### 2 Extract text from PMC XMLs (ground truth)
+###  Extract text from PMC XMLs (ground truth)
 python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/output/GroundTruth
 
-### 3 Run grobid inference
+###  Run grobid inference
 python run_grobid_inference.py \
   --input ../../../data/evaluation/pmc_oa/pdf \
   --output ../../../data/evaluation/output/grobid/grobid_output \
-  --threads 4 
+  --threads 3
 
-### 4 Extract text from grobid output
+###  Extract text from grobid output
 python convert_grobid_output.py \
   --input ../../../data/evaluation/output/grobid/grobid_output \
   --output ../../../data/evaluation/output/grobid/grobid_txt
 
-### 5 Evaluate GROBID vs. PMC
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt
-### 6 Run dotsocr to process pdfs
+###  Evaluate GROBID vs. PMC
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --out_file=grobid_eval.json
+###  Run dotsocr to process pdfs
 python run_dotsOCR_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
   --output_dir ../../../data/evaluation/output/dotsOCR/dotsocr_output \
@@ -34,74 +34,55 @@ python run_dotsOCR_inference.py \
   --num_threads 64 \
   --output_format json_content \
   --csv_output ../../../data/evaluation/inference/dotsocr_results.csv
-### 7 Run olmocr to process pdfs
+###  Run olmocr to process pdfs
 python run_olmoocr_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/output/olmoCR/olmocr_output \
   --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run \
   --csv_output ../../../data/evaluation/inference/olmocr_results.csv \
   --num_threads 3
-### 8 Run docling
+###  Run docling
 python run_granite_docling_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/output/docling/docling_output \
   --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
   --csv_output ../../../data/evaluation/inference/docling_results.csv \
   --num_threads 3
+###  Run qwen 
+python run_qwen_inference.py \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
+  --output_dir ../../../data/evaluation/output/qwen_output \
+  --endpoint https://sana-khamaassi--extract-pdf.modal.run \
+  --csv_output ../../../data/evaluation/inference/qwen_results.csv \
+  --num_threads 3
+###  Extract text from docling output
+python convert_docling_output.py \
+  --input ../../../data/evaluation/output/docling/docling_output \
+  --output ../../../data/evaluation/output/docling/docling_txt
+
+###  Extract text from dotsocr output
+python convert_dotsOcr_output.py \
+  --input ../../../data/evaluation/output/dotsOCR/dotsocr_output \
+  --output ../../../data/evaluation/output/dotsOCR/dots_txt
+###  Extract text from olmocr output
+python convert_olmocr_output.py \
+  --input ../../../data/evaluation/output/olmoCR/olmocr_output \
+  --output ../../../data/evaluation/output/olmoCR/olmocr_txt
+
+###  Evaluate dotsocr text
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/dotsOCR/dots_txt --out_file=dotsOcr_eval.json
+
+###  Evaluate docling text
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/docling/docling_txt --out_file=docling_eval.json
+
+###  Evaluate olmocr text
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/olmoCR/olmocr_txt --out_file=olmocr_eval.json
 
 
-### **PubMed Central (PMC) Dataset**
-- To generate the ground-truth for our pipeline evaluation, we used **PMC XML files** (official structured full-text files from the PubMed Central Open Access Subset).  
-- These XML files serve as **ground truth references**
-
-## ⚙️ Processing Steps
-
-### **1. GROBID inference **
-Each PDF is processed with **GROBID** to extract structured data in JSON format.  
-The GROBID output typically includes:
-```json
-{
-  "body_text": [
-    {
-      "id": "p_06483f37",
-      "text": "AML comprises a group of malignant neoplastic disorders...",
-      "head_section": "Introduction"
-    }
-  ]
-}
-```
-
----
-
-### **2. Section-based Text Structuring**
-Extract body content from grobid output.
-
-**Output example:**
-```
-## Introduction
-AML comprises a group of malignant neoplastic disorders...
-In AML, recent studies showed that patients with progressive AML...
-
-## Methods
-Samples were collected and processed using...
-```
-
----
-
-### **3. PMC XML Parsing**
-We also parse PMC `.nxml` files to extract the same structural elements:
-- Section titles (`<title>`)
-- Paragraphs (`<p>`)
-
-This allows for a **direct comparison** between:
-- GROBID-extracted text (from PDFs)
-- PMC “gold-standard” structured text (from XML)
 
 
-### **4. Evaluation using applied metrics by omnidocbench**
 
-The evaluation was inspired by the OmniDocBench methodology and applied four metrics: Normalized Edit Distance (NED), BLEU, ROUGE-L and Exact Match (EM), these metrics were used to evaluate the quality of the text extracted by grobid.
-For evaluating reading order we used (Kendal tau correlation).
+
 ---
 
 ## 🧾 Project Structure
@@ -141,25 +122,32 @@ This project uses the following environment variables:
 
 
 
+
 ## total runtime and avg rutime inference using diffrent models  
-
-| Model    | GPU        | Documents | Avg Runtime per Document | Total Cost (USD) | Avg Cost per Document |
+| Model    | GPU        | Documents | Avg Runtime per Document  | Total Cost (USD) | Avg Cost per Document   | Cost per million document
 |----------|------------|-----------|---------------------------|-------------------|------------------------|
-| DotsOCR  | A100-40GB  | 10        | 34s                       | $0.397302         | $0.039730              |
-| OlmoOCR  | A100-40GB  | 10        | 53s                       | $0.626760         | $0.062676              |
-| Docling  | A100-40GB  | 10        | 30s                       | $0.176915         | $0.017691              |
+| DotsOCR  | A100-40GB  | 10        | 31.5s                     | $0.218562         | $0.0218562             |
+| OlmoOCR  | A100-40GB  | 10        | 50s                       | $0.592682         | $0.059268              |
+| Docling  | A100-40GB  | 10        | 21s                       | $0.122770         | $0.012277              |
 | GROBID   | A100-40G   | 10        | 4.9s                      | N/A               | N/A                    |
+| Qwen.    | A100-40GB  | 10        | 4m 52s (292s)             | 1.583722          | $0.158372              |
 
 
-## teVALUATION METRICS
 
-| Metric              | GROBID        | DotsOCR       |
-|---------------------|---------------|---------------|
-| Avg NED             | 0.6888921526  | 0.4227173337  |
-| Avg BLEU            | 0.7014997594  | 0.5992132220  |
-| Avg ROUGE-L         | 0.7956964338  | 0.7093807107  |
-| Avg Exact Match     | 0.0291262136  | 0.0           |
-| Avg Reading Order   | 0.8184421303  | 0.9019248330  |
-| Documents Evaluated | 103           | 10            |
-| Documents Failed    | 0             | 0             |
-| Total Docs Found    | 103           | 10            |
+## EVALUATION METRICS
+
+--- Evaluation Summary ---
+
+| Metric                                 | GROBID        | DotsOCR       | Docling       |Olmocr.            |
+|----------------------------------------|---------------|---------------|---------------|-------------------|
+| Avg NED (Higher is better)             | 0.7546375920  | 0.72310257544 | 0.75463759204 | 0.7287943460      |  
+| Avg BLEU (Higher is better)            | 0.8227828015  | 0.73581016944 | 0.827349573   | 0.7972102095      |
+| Avg ROUGE-L (Higher is better)         | 0.9252399419  | 0.84904072214 | 0.9309331975  | 0.9136849852      |
+| Avg Exact Match (Higher is better)     | 0.0           | 0.0           | 0.0           | 0.0               |
+| Avg Reading Order (Higher is better)   | 0.9989473684  | 0.9094735330  | 0.99894736842 | 1                 |
+| Documents Evaluated                    | 10            | 10            | 10            | 10                |
+| Documents Failed                       | 0             | 0             | 0             | 0                 |
+| Total Docs Found                       | 10            | 10            | 10            | 10                |
+
+
+
