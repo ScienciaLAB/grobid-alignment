@@ -116,22 +116,22 @@ PMC/
 
 This project uses the following environment variables:
 
-| Variable        | Description                              | Example Value                          |
-|-----------------|------------------------------------------|----------------------------------------|
-| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space          |
+| Variable        | Description                              | Example Value                        |
+|-----------------|------------------------------------------|--------------------------------------|
+| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space              |
 
 
 
 
 
-## total runtime and avg runtime inference using different models  
-| Model    | GPU       | Documents | Avg Runtime per Document  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
-|----------|-----------|-----------|---------------------------|------------------|------------------------------|----------------------------------|
-| DotsOCR  | A100-40GB | 10        | 31.5s                     | 0.218562         | 0.021856                     | 21856                            |
-| OlmoOCR  | A100-40GB | 10        | 50s                       | 0.592682         | 0.059268                     | 59268                            |
-| Docling  | A100-40GB | 10        | 21s                       | 0.122770         | 0.012277                     | 12277                            |
-| GROBID   | -         | 10        | 4.9s                      | N/A              | N/A                          |  
-| Qwen.    | A100-40GB | 10        | 4m 52s (292s)             | 1.583722         | 0.158372                     | 158372                           |
+## total runtime and avg rutime inference using diffrent models  
+| Model    | GPU        | Documents | Avg Runtime per Document  | Total Cost (USD) | Avg Cost per Document   | Cost per million document
+|----------|------------|-----------|---------------------------|-------------------|------------------------|
+| DotsOCR  | A100-40GB  | 10        | 31.5s                     | $0.218562         | $0.0218562             |
+| OlmoOCR  | A100-40GB  | 10        | 50s                       | $0.592682         | $0.059268              |
+| Docling  | A100-40GB  | 10        | 21s                       | $0.122770         | $0.012277              |
+| GROBID   | A100-40G   | 10        | 4.9s                      | N/A               | N/A                    |
+| Qwen.    | A100-40GB  | 10        | 4m 52s (292s)             | 1.583722          | $0.158372              |
 
 
 
