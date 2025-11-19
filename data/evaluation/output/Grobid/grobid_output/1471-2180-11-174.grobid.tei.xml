@@ -7,17 +7,17 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Factors influencing lysis time stochasticity in bacteriophage λ</title>
-				<funder ref="#_SHpgXua">
-					<orgName type="full">National Science Foundation (Division of Environmental Biology</orgName>
-				</funder>
-				<funder ref="#_h9RPNWM">
-					<orgName type="full">Division of Molecular and Cellular Biosciences</orgName>
-				</funder>
-				<funder ref="#_Agukekv">
-					<orgName type="full">National Institutes of Health</orgName>
-				</funder>
 				<funder>
 					<orgName type="full">Professional Staff Congress of the City University of New York</orgName>
+				</funder>
+				<funder ref="#_267eC4F">
+					<orgName type="full">Division of Molecular and Cellular Biosciences</orgName>
+				</funder>
+				<funder ref="#_Xhj475U">
+					<orgName type="full">National Science Foundation (Division of Environmental Biology</orgName>
+				</funder>
+				<funder ref="#_FzKR7MX">
+					<orgName type="full">National Institutes of Health</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -73,7 +73,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-18T09:50+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-19T09:14+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -121,13 +121,13 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Acknowledgements</head><p>The authors are grateful for insightful comments from <rs type="person">Tom Caraco</rs>, <rs type="person">Andrew Rutenberg</rs>, <rs type="person">Gillian Ryan</rs>, <rs type="person">Samuel Sheppard</rs> and several anonymous reviewers. The authors would also like to thank <rs type="person">Yongping Shao</rs> for the initial setup of the experimental apparatus and <rs type="person">Kuangnan Xiong</rs> for technical assistance. This work was supported by grant <rs type="grantNumber">GM072815</rs> from the <rs type="funder">National Institutes of Health</rs> to INW. During manuscript preparation, JJD was supported by grants from the <rs type="funder">Professional Staff Congress of the City University of New York</rs> and the <rs type="funder">National Science Foundation (Division of Environmental Biology</rs> Award #<rs type="grantNumber">0804039</rs> and <rs type="funder">Division of Molecular and Cellular Biosciences</rs> Award #<rs type="grantNumber">0918199</rs>).</p><p>Dennehy and Wang BMC Microbiology 2011, 11:174</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_Agukekv">
+				<org type="funding" xml:id="_FzKR7MX">
 					<idno type="grant-number">GM072815</idno>
 				</org>
-				<org type="funding" xml:id="_SHpgXua">
+				<org type="funding" xml:id="_Xhj475U">
 					<idno type="grant-number">0804039</idno>
 				</org>
-				<org type="funding" xml:id="_h9RPNWM">
+				<org type="funding" xml:id="_267eC4F">
 					<idno type="grant-number">0918199</idno>
 				</org>
 			</listOrg>

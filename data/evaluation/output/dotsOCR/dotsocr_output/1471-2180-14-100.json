@@ -1,30 +1,30 @@
 [
   {
     "bbox": [
-      150,
+      152,
       86,
-      629,
-      149
+      628,
+      148
     ],
     "category": "Page-header",
     "text": "Setlhare et al. BMC Microbiology 2014, **14**:100\nhttp://www.biomedcentral.com/1471-2180/14/100"
   },
   {
     "bbox": [
-      1281,
-      90,
-      1503,
-      205
+      1282,
+      91,
+      1500,
+      204
     ],
     "category": "Page-header",
     "text": "BMC\nMicrobiology"
   },
   {
     "bbox": [
-      158,
-      250,
-      548,
-      295
+      162,
+      252,
+      545,
+      294
     ],
     "category": "Section-header",
     "text": "RESEARCH ARTICLE"
@@ -32,36 +32,36 @@
   {
     "bbox": [
       1275,
-      250,
-      1493,
-      298
+      252,
+      1492,
+      297
     ],
     "category": "Section-header",
     "text": "Open Access"
   },
   {
     "bbox": [
-      150,
+      152,
       334,
-      1432,
-      480
+      1433,
+      478
     ],
     "category": "Title",
     "text": "Identification of airborne microbiota in selected areas in a health-care setting in South Africa"
   },
   {
     "bbox": [
-      150,
-      497,
+      152,
+      498,
       914,
-      541
+      540
     ],
     "category": "Text",
     "text": "Gaofetoge Setlhare, Ntsoaki Malebo*, Karabo Shale and Ryk Lues"
   },
   {
     "bbox": [
-      168,
+      169,
       610,
       287,
       643
@@ -71,9 +71,9 @@
   },
   {
     "bbox": [
-      168,
-      659,
-      1472,
+      169,
+      660,
+      1473,
       930
     ],
     "category": "Text",
@@ -81,9 +81,9 @@
   },
   {
     "bbox": [
-      168,
-      936,
-      1457,
+      169,
+      934,
+      1454,
       1138
     ],
     "category": "Text",
@@ -91,20 +91,20 @@
   },
   {
     "bbox": [
-      168,
-      1144,
-      1438,
-      1247
+      169,
+      1143,
+      1437,
+      1246
     ],
     "category": "Text",
     "text": "**Conclusion:** Results from this study indicate the importance of air quality monitoring in health-care settings to prevent possible hospital-acquired infections and contamination of hospital surfaces including food contact surfaces by airborne contaminants."
   },
   {
     "bbox": [
-      168,
-      1257,
+      169,
+      1258,
       986,
-      1294
+      1295
     ],
     "category": "Text",
     "text": "**Keywords:** Air quality, Bio-aerosols, Health-care setting, MALDI-TOF MS"
@@ -113,8 +113,8 @@
     "bbox": [
       152,
       1342,
-      315,
-      1378
+      316,
+      1377
     ],
     "category": "Section-header",
     "text": "**Background**"
@@ -122,8 +122,8 @@
   {
     "bbox": [
       152,
-      1378,
-      812,
+      1377,
+      813,
       1748
     ],
     "category": "Text",
@@ -131,9 +131,9 @@
   },
   {
     "bbox": [
-      840,
+      839,
       1342,
-      1499,
+      1500,
       1612
     ],
     "category": "Text",
@@ -141,9 +141,9 @@
   },
   {
     "bbox": [
-      840,
-      1610,
-      1499,
+      839,
+      1612,
+      1500,
       1880
     ],
     "category": "Text",
@@ -151,20 +151,20 @@
   },
   {
     "bbox": [
-      150,
-      1846,
-      778,
-      1951
+      152,
+      1847,
+      777,
+      1950
     ],
     "category": "Footnote",
     "text": "* Correspondence: nmalebo@cut.ac.za\nDepartment of Life Sciences, Unit for Applied Food Science and \u2013\nBiotechnology, Central University of Technology, Free State, Private Bag X\n20539, Bloemfontein 9300, South Africa"
   },
   {
     "bbox": [
-      150,
-      1970,
-      468,
-      2038
+      152,
+      1971,
+      467,
+      2037
     ],
     "category": "Page-footer",
     "text": "BioMed Central"
@@ -172,18 +172,18 @@
   {
     "bbox": [
       495,
-      1970,
-      1435,
-      2043
+      1971,
+      1433,
+      2042
     ],
     "category": "Page-footer",
     "text": "\u00a9 2014 Setlhare et al.; licensee BioMed Central Ltd. This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly credited."
   },
   {
     "bbox": [
-      152,
-      88,
-      628,
+      151,
+      87,
+      629,
       148
     ],
     "category": "Page-header",
@@ -191,7 +191,7 @@
   },
   {
     "bbox": [
-      152,
+      151,
       242,
       811,
       411
@@ -201,8 +201,8 @@
   },
   {
     "bbox": [
-      152,
-      409,
+      151,
+      410,
       811,
       1142
     ],
@@ -211,7 +211,7 @@
   },
   {
     "bbox": [
-      152,
+      151,
       1142,
       811,
       1643
@@ -221,10 +221,10 @@
   },
   {
     "bbox": [
-      152,
+      151,
       1643,
       811,
-      2045
+      2044
     ],
     "category": "Text",
     "text": "Lack of reports especially in South Africa regarding\nthe composition and quantity of airborne microbial con-\ntaminants especially in health-care settings is a concern\nattributable to the increasing risk associated with con-\ntracting HAI via the aerial route [10,11]. The gradual\ndevelopment of drug resistance and sudden emergence\nand re-emergence of infectious disease around the world\nincluding infection control challenges at South African\nhospitals highlights a need to improve existing health\nsystems. Although HAIs are commonly associated with\nperson-to-person contact, cases of transmission via the\naerosol route have been reported in various studies"
@@ -233,8 +233,8 @@
     "bbox": [
       841,
       242,
-      1500,
-      614
+      1499,
+      613
     ],
     "category": "Text",
     "text": "[4,12]. There is enough evidence that suggests that the\npresence of bio-aerosols in hospitals is a threat to people\nwith poor immune systems, particularly in South Africa\nwhich has high numbers of patients with HIV/AIDS and\nTB amongst other diseases [5]. The aims of this study\nwere to quantify aerosolised microbes in food prepar-\nation areas and selected wards using active and passive\nsampling methods. Consequently Analytic Profile Index\n(API) and a Matrix-Assisted Laser Desorption/Ionization\nTime of Flight Mass Spectrometry (MALDI-TOF MS)\nshall be used to identify isolated organisms."
@@ -252,8 +252,8 @@
   {
     "bbox": [
       841,
-      678,
-      1012,
+      677,
+      1011,
       710
     ],
     "category": "Section-header",
@@ -263,17 +263,17 @@
     "bbox": [
       841,
       710,
-      1500,
-      1179
+      1499,
+      1178
     ],
     "category": "Text",
-    "text": "The study was conducted at a district hospital in the\nFree State province. The hospital is amongst the oldest\ngovernment hospitals built. Air samples were taken from\nthe following sites: the entire kitchen area (KA), male ward\ncorridor (MWC), male ward room 3 (MWR3), male\nward room 4 (MWR4), male ward room 5 (MWR5),\nmale ward TB room (MWTB), female ward corridor\n(FWC), female ward room 40 (FWR40), female ward\npreparation room (FWPR) and diabetic female ward\n(DFW). In each setting, air samples were collected twice\nover four rounds in duplicate at different time periods\n(between 10:00 \u2013 12:00) during preparation of food.\nThe samples were kept on ice during transportation to\nthe laboratory and analysed without delay on arrival."
+    "text": "The study was conducted at a district hospital in the Free State province. The hospital is amongst the oldest government hospitals built. Air samples were taken from the following sites: the entire kitchen area (KA), male ward corridor (MWC), male ward room 3 (MWR3), male ward room 4 (MWR4), male ward room 5 (MWR5), male ward TB room (MWTB), female ward corridor (FWC), female ward room 40 (FWR40), female ward preparation room (FWPR) and diabetic female ward (DFW). In each setting, air samples were collected twice over four rounds in duplicate at different time periods (between 10:00 \u2013 12:00) during preparation of food. The samples were kept on ice during transportation to the laboratory and analysed without delay on arrival."
   },
   {
     "bbox": [
       841,
       1212,
-      989,
+      988,
       1244
     ],
     "category": "Section-header",
@@ -283,8 +283,8 @@
     "bbox": [
       841,
       1244,
-      1500,
-      1712
+      1499,
+      1711
     ],
     "category": "Text",
     "text": "Two methods (passive and active air sampling) were\nused to monitor microbial activity in the air at the hos-\npital. Passive sampling was selected because it provides\ninformation about the long-term contamination of the\nstudied environmental compartment. Additionally, this\nmethod can be used to predict possible contamination\nof surfaces as it allows measurement of settling microor-\nganisms. Active air sampling is recommended when the\nconcentration of microorganisms is not high [13]. This\nmethod can also be used to obtain information on the\nconcentration of inhalable airborne particles in indoor\nenvironments. In the current study, both methods were\nused because this is the first time a study on air moni-\ntoring is conducted at the selected hospital."
@@ -303,17 +303,17 @@
     "bbox": [
       841,
       1778,
-      1500,
-      2043
+      1499,
+      2042
     ],
     "category": "Text",
     "text": "Air samples were collected 1.5 meters above the floor on\nPlate Count Agar (PCA) and Potato Dextrose Agar (PDA)\nplates using the SAS Super 90 air sampler (Rodac Nunc,\nDenmark). The air sampler was calibrated at an airflow\nrate of 0.03 m\u00b3.min\u207b\u00b9 and detachable parts were auto-\nclaved before use and sterilized with 70% ethanol between\nsampling runs [14]. PCA and PDA were used (Merck, SA)\nfor the isolation of total viable aerobic counts and total"
   },
   {
     "bbox": [
-      153,
-      88,
-      629,
+      151,
+      87,
+      628,
       148
     ],
     "category": "Page-header",
@@ -321,47 +321,47 @@
   },
   {
     "bbox": [
-      153,
-      242,
+      151,
+      241,
       811,
-      511
+      510
     ],
     "category": "Text",
     "text": "fungi respectively. Samples were then placed in a cooler\nbox and transported to the laboratory for further analysis.\nThe plates were incubated at 25\u00b0C for fungi and 37\u00b0C for\nbacteria for 24 to 72 hours. Sampled air volume concen-\ntrations were calculated using the positive-hole conversion\ntable provided by the manufacturer. Colonies were speci-\nfied and expressed as colony-forming units per cubic\nmeter of air (cfu/m\u207b\u00b3)."
   },
   {
     "bbox": [
-      153,
+      151,
       560,
-      344,
-      594
+      345,
+      593
     ],
     "category": "Section-header",
     "text": "Passive sampling"
   },
   {
     "bbox": [
-      153,
-      594,
+      151,
+      595,
       811,
-      1262
+      1261
     ],
     "category": "Text",
     "text": "Moreover, the settle plate method was used for measuring\nthe rate of deposition of large particles from air [13,15].\nThe current method was used to determine the *Index of\nMicrobial Air Contamination* (IMA). According to litera-\nture [15] the index corresponds to the number of colony\nforming units (CFU) on a Petri dish with a diameter of\n90 mm placed for 1 hour, 1 m above the floor about 1 m\naway from obstacles and walls. In the current study,\nIMA plates were placed according to the method of\nNapoli et al. [15] at the following sites: the kitchen area\n(KA), male ward corridor (MWC), male ward room 3\n(MWR3), male ward room 4 (MWR4), male ward room\n5 (MWR5), male ward TB room (MWTB), female ward\ncorridor (FWC), female ward room 40 (FWR40), female\nward preparation room (FWPR) and diabetic female\nward (DFW). In each setting, air samples were collected\ntwice over four rounds in duplicate at different time pe-\nriods (between 10:00 \u2013 12:00) during preparation of food.\nThe samples were kept on ice during transportation to the\nlaboratory and analyzed without delay on arrival."
   },
   {
     "bbox": [
-      153,
-      1310,
-      573,
-      1343
+      151,
+      1309,
+      574,
+      1342
     ],
     "category": "Section-header",
     "text": "Microbial sample preparation for API"
   },
   {
     "bbox": [
-      153,
+      151,
       1343,
       811,
       2046
@@ -371,27 +371,27 @@
   },
   {
     "bbox": [
-      842,
-      242,
+      841,
+      241,
       1498,
-      313
+      315
     ],
     "category": "Text",
     "text": "of profiles or with the identification software by enter-\ning the 7-digit numerical profile manually [16]."
   },
   {
     "bbox": [
-      842,
+      841,
       343,
       1391,
       376
     ],
     "category": "Section-header",
-    "text": "Microbial sample preparation for MALDI-TOF MS"
+    "text": "**Microbial sample preparation for MALDI-TOF MS**"
   },
   {
     "bbox": [
-      842,
+      841,
       376,
       1498,
       2044
@@ -401,8 +401,8 @@
   },
   {
     "bbox": [
-      153,
-      88,
+      151,
+      87,
       628,
       147
     ],
@@ -411,9 +411,9 @@
   },
   {
     "bbox": [
-      153,
-      243,
-      447,
+      151,
+      242,
+      448,
       275
     ],
     "category": "Section-header",
@@ -421,47 +421,47 @@
   },
   {
     "bbox": [
-      153,
+      151,
       277,
-      710,
-      308
+      711,
+      309
     ],
     "category": "Section-header",
-    "text": "Quantification of bacterial airborne contaminants"
+    "text": "**Quantification of bacterial airborne contaminants**"
   },
   {
     "bbox": [
-      153,
-      310,
-      811,
+      151,
+      309,
+      813,
       1347
     ],
     "category": "Text",
-    "text": "During sampling rounds, bacterial counts obtained using settle plates and SAS-Super 90 in both the kitchen area and wards (male and female) ranged between \u2265 2 cfu/m\u207b\u00b3 for the first sampling round, \u2264 3.0 \u00d7 10\u00b9 cfu/m\u207b\u00b3 for the second sampling round, \u2264 1.5 \u00d7 10\u00b9 cfu/m\u207b\u00b3 for the third sampling round and \u2264 6.0 \u00d7 10\u00b9 cfu/m\u207b\u00b3 in the fourth sampling round (Figure 1). Generally, counts observed were higher when passive sampling was used in comparison to the active sampling (Figures 1 and 2). The differences observed using both sampling methods were statistically significant for the bacterial samples p = 0.0015 (Figure 1). The results were comparable with results observed elsewhere [15]. In the current study, the fourth sampling round using both sampling methods higher counts were observed when values were compared with those obtained in other sampling rounds (the first, second and third). This was due to increased human activity (e.g. large number of patients, personnel, and visitors occupying the hospital wards within a short period of time) in rooms as well as corridors while in the first three sampling rounds patients were discharged from the hospital thus there was less activity. The current results are similar to results observed in a study conducted in 2012 [15] where human activity resulted in higher total viable counts. Throughout the entire kitchen area (\u22645.8 \u00d7 10\u00b9 cfu/m\u207b\u00b3), male (\u22644.3 \u00d7 10\u00b9 cfu/m\u207b\u00b3) and female wards (\u22646.0 \u00d7 10\u00b9 cfu/m\u207b\u00b3) in the last round demonstrated high microbial levels (Figure 1) using both sampling methods. Airborne contaminants are usually introduced into the air through production of aerosol droplets by humans via coughing, sneezing and talking. Possible sources of bio-"
+    "text": "During sampling rounds, bacterial counts obtained using settle plates and SAS-Super 90 in both the kitchen area and wards (male and female) ranged between $\\ge 2$ cfu/m$^{-3}$ for the first sampling round, $\\le 3.0 \\times 10^1$ cfu/m$^{-3}$ for the second sampling round, $\\le 1.5 \\times 10^1$ cfu/m$^{-3}$ for the third sampling round and $\\le 6.0 \\times 10^1$ cfu/m$^{-3}$ in the fourth sampling round (Figure 1). Generally, counts observed were higher when passive sampling was used in comparison to the active sampling (Figures 1 and 2). The differences observed using both sampling methods were statistically significant for the bacterial samples $p = 0.0015$ (Figure 1). The results were comparable with results observed elsewhere [15]. In the current study, the fourth sampling round using both sampling methods higher counts were observed when values were compared with those obtained in other sampling rounds (the first, second and third). This was due to increased human activity (e.g. large number of patients, personnel, and visitors occupying the hospital wards within a short period of time) in rooms as well as corridors while in the first three sampling rounds patients were discharged from the hospital thus there was less activity. The current results are similar to results observed in a study conducted in 2012 [15] where human activity resulted in higher total viable counts. Throughout the entire kitchen area ($\\le 5.8 \\times 10^1$ cfu/m$^{-3}$), male ($\\le 4.3 \\times 10^1$ cfu/m$^{-3}$) and female wards ($\\le 6.0 \\times 10^1$ cfu/m$^{-3}$) in the last round demonstrated high microbial levels (Figure 1) using both sampling methods. Airborne contaminants are usually introduced into the air through production of aerosol droplets by humans via coughing, sneezing and talking. Possible sources of bio-"
   },
   {
     "bbox": [
-      841,
-      243,
-      1499,
-      510
+      840,
+      242,
+      1501,
+      511
     ],
     "category": "Text",
     "text": "aerosols in hospitals are commonly patients, staff and hospital visitors [18] and results in the current study also indicate these as possible sources that may have led to an increase in bio-aerosol counts in the fourth rounds. However, no attempts were made in the current study to correlate air samples with clinical samples or with samples from other hospital occupants, which was a noted limitation in the current study."
   },
   {
     "bbox": [
-      841,
-      510,
-      1499,
+      840,
+      509,
+      1501,
       1347
     ],
     "category": "Text",
-    "text": "The presence of these contaminants in the air may inadvertently introduce pathogenic organisms into the body that at a later stage may cause HAIs [19]. In addition, mainly because of improper food hygiene practices and especially improper cleaning of surfaces, food handlers may be carriers of airborne contaminants that may settle on food preparation areas and be transferred to patients. Poor food hygiene practices remains a serious public health problem [20] as it is known to cause food poisoning especially to vulnerable groups such as the sick, elderly, young children and pregnant women. During the third sampling visit the male ward (Room 4), male ward (Room 5), female ward corridor, female ward prep room and female ward (Room 40) had the lowest bacterial counts. This may be attributable to lack of activity in these rooms since patients were discharged at that time of sampling. Counts obtained in this study were lower (\u22646.0 \u00d7 10\u00b9 cfu/m\u207b\u00b3) when compared with counts (2.54 \u00d7 10\u00b2 cfu/m\u207b\u00b3) obtained in another study by Qudiesat and co-workers [19], and furthermore, counts in the current study were even lower in comparison to the levels of acceptable microbial population at hospitals. This is the first report on levels of bio-aerosols at this hospital. Even though bacterial counts were low, results indicate biological activity in the air at this hospital"
+    "text": "The presence of these contaminants in the air may inadvertently introduce pathogenic organisms into the body that at a later stage may cause HAIs [19]. In addition, mainly because of improper food hygiene practices and especially improper cleaning of surfaces, food handlers may be carriers of airborne contaminants that may settle on food preparation areas and be transferred to patients. Poor food hygiene practices remains a serious public health problem [20] as it is known to cause food poisoning especially to vulnerable groups such as the sick, elderly, young children and pregnant women. During the third sampling visit the male ward (Room 4), male ward (Room 5), female ward corridor, female ward prep room and female ward (Room 40) had the lowest bacterial counts. This may be attributable to lack of activity in these rooms since patients were discharged at that time of sampling. Counts obtained in this study were lower ($\\le 6.0 \\times 10^1$ cfu/m$^{-3}$) when compared with counts ($2.54 \\times 10^2$ cfu/m$^{-3}$) obtained in another study by Qudiesat and co-workers [19], and furthermore, counts in the current study were even lower in comparison to the levels of acceptable microbial population at hospitals. This is the first report on levels of bio-aerosols at this hospital. Even though bacterial counts were low, results indicate biological activity in the air at this hospital"
   },
   {
     "bbox": [
-      153,
+      151,
       1388,
       1499,
       2039
@@ -470,7 +470,7 @@
   },
   {
     "bbox": [
-      153,
+      152,
       88,
       628,
       148
@@ -480,7 +480,7 @@
   },
   {
     "bbox": [
-      153,
+      152,
       245,
       1497,
       889
@@ -489,7 +489,7 @@
   },
   {
     "bbox": [
-      153,
+      152,
       944,
       811,
       1244
@@ -499,8 +499,8 @@
   },
   {
     "bbox": [
-      153,
-      1276,
+      152,
+      1275,
       686,
       1310
     ],
@@ -509,7 +509,7 @@
   },
   {
     "bbox": [
-      153,
+      152,
       1310,
       811,
       2045
@@ -530,7 +530,7 @@
   {
     "bbox": [
       840,
-      1409,
+      1411,
       1500,
       2045
     ],
@@ -539,9 +539,9 @@
   },
   {
     "bbox": [
-      151,
-      88,
-      628,
+      152,
+      86,
+      627,
       148
     ],
     "category": "Page-header",
@@ -549,40 +549,40 @@
   },
   {
     "bbox": [
-      151,
+      152,
       243,
       811,
-      445
+      444
     ],
     "category": "Text",
     "text": "in hospital areas when dust enters the patient's room as a contaminant on the clothing of personnel, such as on aprons or uniforms, or even on the patient's personal items [22,23]. Even though fungal counts were high, visible fungal growth on walls and ceilings was not observed during sampling."
   },
   {
     "bbox": [
-      151,
-      445,
+      152,
+      444,
       811,
-      1045
+      1042
     ],
     "category": "Text",
     "text": "Throughout sampling, the first, second and third rounds low fungal counts (6 cfu/m\u207b\u00b3) were observed in the kitchen. This may be because during those sampling rounds some food handlers were absent and the kitchen was not as busy as it was during the fourth sampling round. In general, bacterial levels were found to be higher and more sensitive when compared to fungal levels, in relation to all activities of workers and to the number of people in each ward and corridors. Moreover, the results in this study were found to be similar to results obtained by [24-26]. However, it is also true that fungal counts obtained by Qudiesat et al. [19] were compared to fungal counts obtained in this study and the results quantified showed low counts (\u22652 cfu/m\u207b\u00b3) when correlated to results the other studies (7.3 \u00d7 10\u00b9 cfu/m\u207b\u00b3). For the identification of unknown bacteria and fungi present in kitchen areas and selected wards, MALDI-TOF MS and API tests were performed."
   },
   {
     "bbox": [
-      151,
+      152,
       1076,
       440,
-      1109
+      1108
     ],
     "category": "Section-header",
     "text": "Bacterial characterization"
   },
   {
     "bbox": [
-      151,
-      1109,
+      152,
+      1110,
       811,
-      1780
+      1781
     ],
     "category": "Text",
     "text": "In the entire kitchen area (Table 1), *Bacillus cereus* was identified using both MALDI-TOF MS and API. Studies have shown that the source of this Gram-positive bacterium may be paper towels, and interestingly food handlers at the hospital studied used paper towels for cleaning, covering or wrapping food [6]. This current practice is of concern because covering or wrapping food with contaminated paper towels may result in possible infections or food poisoning. Moreover, other possible sources of this bacterium may be dust particles, since *B. cereus* is found in soil and its presence on a dust particle in the air may result in settling on food and food contact surfaces. *B. cereus* can multiply and survive in unfavorable conditions such as very low and also very high temperatures due to its ability to form spores [27], thus ensuring its survival in the kitchen and posing a possible threat to patients. In addition, improper cleaning in the kitchen (leading to floors, walls and ceilings that were not free from visible dust and soot) observed during the fourth sampling rounds, as well as the structural"
@@ -592,7 +592,7 @@
       841,
       243,
       1499,
-      643
+      644
     ],
     "category": "Text",
     "text": "defects (such as holes and cracks in the wall) on the premises may serve as possible sources of airborne microbial contamination of food. *B. cereus* can cause food-borne illnesses with symptoms such as nausea, vomiting and diarrhea, and is known to be harmful to people with weakened immune systems [6]. Moreover, when samples were collected in the female ward prep room, *B. cereus* was present and its presence may be due to aerosols from the kitchen area travelling from one room to another since the kitchen area is located close to the male ward, or alternatively by means of the clothing of hospital personnel (Tables 1, 2 and 3)."
@@ -600,7 +600,7 @@
   {
     "bbox": [
       841,
-      643,
+      644,
       1499,
       1141
     ],
@@ -612,16 +612,16 @@
       841,
       1141,
       1499,
-      1780
+      1781
     ],
     "category": "Text",
     "text": "*Kocuria* and *Staphylococcus* are Gram-positive bacteria isolated from soil, dust, water and air causing food poisoning, urinary tract infection and human skin infections such as folliculitis, boils, impetigo, and cellulitis [5,29]. Members of the genera *Staphylococcus* and *Kocuria* are characterized as catalase-positive Gram-positive cocci and both are hospital-acquired pathogens belonging to the family Micrococcaceae. Their presence in health-care settings should not be overlooked as it places patients staying in the hospital at high risk of contracting these opportunistic pathogens [34]. The presence of *S. aureus* may be due to aerosols dispersed by food handlers as well as by extensive handling by nurses, during visits to patients and from changing of bed linen. Moreover, food handlers carrying enterotoxigenic staphylococci in their nostrils (or skins) and handling cooked food products were implicated in a staphylococcal food poisoning outbreak [5,35]. *Kocuria*, considered a natural part of the skin's microbial flora [33], is also an opportunistic"
   },
   {
     "bbox": [
-      151,
+      152,
       1821,
-      687,
+      686,
       1852
     ],
     "category": "Caption",
@@ -629,40 +629,40 @@
   },
   {
     "bbox": [
-      151,
-      1854,
+      152,
+      1853,
       1499,
-      2039
+      2038
     ],
     "category": "Table",
     "text": "<table><thead><tr><th>Origin</th><th>Species identification (Gram (+) bacteria) using MALDI-TOF MS</th><th>Species identification (Gram (+) bacteria) using API</th><th>Source</th><th>Health effects</th><th>References</th></tr></thead><tbody><tr><td>Kitchen area</td><td>Bacillus cereus 994000168 LBK<br>Bacillus cereus 4080 LBK<br>Bacillus cereus DSM 31 T DSM</td><td>Bacillus cereus</td><td>Soil</td><td>Food-borne illness causing severe nausea, vomiting and diarrhea</td><td>[28]</td></tr></tbody></table>"
   },
   {
     "bbox": [
-      153,
+      151,
       88,
-      628,
-      147
+      627,
+      148
     ],
     "category": "Page-header",
     "text": "Setlhare et al. BMC Microbiology 2014, **14**:100\nhttp://www.biomedcentral.com/1471-2180/14/100"
   },
   {
     "bbox": [
-      153,
-      242,
-      697,
-      274
+      151,
+      243,
+      696,
+      273
     ],
     "category": "Caption",
-    "text": "**Table 2 Bacterial characterisation: female wards**"
+    "text": "Table 2 Bacterial characterisation: female wards"
   },
   {
     "bbox": [
       151,
-      274,
+      276,
       1497,
-      884
+      883
     ],
     "category": "Table",
     "text": "<table><thead><tr><th>Origin</th><th>Species identification (Gram (+) bacteria) using MALDI-TOF MS</th><th>Species identification (Gram (+) bacteria) using API</th><th>Source</th><th>Health effects</th><th>References</th></tr></thead><tbody><tr><td>Female ward corridor</td><td>Micrococcus luteus N203 CPB<br>Staphylococcus lugdunensis DSM 4805 DSM</td><td>Micrococcus spp.</td><td>Soil, dust, water and air</td><td>Skin infection</td><td>[29,30]</td></tr><tr><td>Female ward Room 40</td><td>Corynebacterium afermentans spp. afermentans 72_D4_coll ISB<br>Corynebacterium glaucum DSM 44530 T DSM</td><td>Corynebacterium spp.</td><td>Soil, water, plant, and food products</td><td>Causes diphtheria</td><td>[31]</td></tr><tr><td>Female ward preparation room</td><td>Bacillus cereus 4080 LBK<br>Bacillus cereus 994000168 LBK<br>Arthrobacter spp. DSM 20125_DSM</td><td></td><td>Soil</td><td>Food-borne illness causing severe nausea, vomiting and diarrhea</td><td>[30]</td></tr><tr><td>Diabetic female ward</td><td>Kocuria rosea IMET 11363 T HKJ<br>Arthrobacter oxydans DSM 20119 T DSM<br>Arthrobacter tumbae DSM 16406 T DSM</td><td>Micrococcus spp.<br>Staphylococcus spp.</td><td>Soil, alkaline waste water.</td><td></td><td>[32]</td></tr></tbody></table>"
@@ -672,7 +672,7 @@
       151,
       910,
       810,
-      1144
+      1143
     ],
     "category": "Text",
     "text": "pathogen causing bacteremia, septic shock, septic arthritis, and endocarditis especially to immuno-compromised patients such as HIV positive patients. *Kocuria* has also been reported in patients undergoing peripheral blood stem cell transplantation in hospitals [33]. Possible sources of these bacteria may be personnel, visitors and multiple patients per room [32]."
@@ -680,7 +680,7 @@
   {
     "bbox": [
       151,
-      1144,
+      1143,
       810,
       1245
     ],
@@ -689,7 +689,7 @@
   },
   {
     "bbox": [
-      840,
+      841,
       910,
       1499,
       1245
@@ -699,18 +699,18 @@
   },
   {
     "bbox": [
-      153,
+      151,
       1292,
-      677,
+      676,
       1322
     ],
     "category": "Caption",
-    "text": "**Table 3 Bacterial characterization: male wards**"
+    "text": "Table 3 Bacterial characterization: male wards"
   },
   {
     "bbox": [
       151,
-      1322,
+      1325,
       1497,
       2038
     ],
@@ -719,19 +719,19 @@
   },
   {
     "bbox": [
-      151,
-      87,
-      628,
-      148
+      153,
+      88,
+      627,
+      147
     ],
     "category": "Page-header",
     "text": "Setlhare et al. BMC Microbiology 2014, **14**:100\nhttp://www.biomedcentral.com/1471-2180/14/100"
   },
   {
     "bbox": [
-      151,
-      241,
-      812,
+      153,
+      242,
+      811,
       544
     ],
     "category": "Text",
@@ -739,19 +739,19 @@
   },
   {
     "bbox": [
-      151,
+      153,
       544,
-      812,
+      811,
       979
     ],
     "category": "Text",
-    "text": "Fungi were isolated and identified in both male and female wards. Results obtained (Table 4) indicated that Candida, Aureobasidium, Phoma exigua, Agromyces and Penicillium were the predominant yeasts and moulds identified, known to cause fungal infections to patients. Candida species were identified mainly from samples collected in the kitchen area, diabetic female wards, male ward Room 3, male ward Room 5 and male ward TB ward. The presence of this fungus in the TB and diabetic wards is disturbing because it can result in candidiasis especially to vulnerable patients suffering from diabetes mellitus, HIV/AIDS and cancer [9]. The spread of these fungal hospital acquired infection-causing airborne"
+    "text": "Fungi were isolated and identified in both male and female wards. Results obtained (Table 4) indicated that *Candida*, *Aureobasidium*, *Phoma exigua*, *Agromyces* and *Penicillium* were the predominant yeasts and moulds identified, known to cause fungal infections to patients. *Candida* species were identified mainly from samples collected in the kitchen area, diabetic female wards, male ward Room 3, male ward Room 5 and male ward TB ward. The presence of this fungus in the TB and diabetic wards is disturbing because it can result in candidiasis especially to vulnerable patients suffering from diabetes mellitus, HIV/AIDS and cancer [9]. The spread of these fungal hospital acquired infection-causing airborne"
   },
   {
     "bbox": [
-      841,
-      243,
-      1499,
+      842,
+      242,
+      1498,
       377
     ],
     "category": "Text",
@@ -759,19 +759,19 @@
   },
   {
     "bbox": [
-      841,
+      842,
       377,
-      1499,
+      1498,
       979
     ],
     "category": "Text",
-    "text": "Fungal spores usually accumulate when dust particles enter the patient room via personnel's clothing. Another element that encourages the proliferation of airborne fungi can be moisture as fungi proliferates in moist environments [19]. In addition, medical interventions such as insertion of catheters, fluids and nutrients inhalation, and wounds, as well as prolonged hospitalisation, have been reported as possible causes of candidiasis leading to infections of the skin, mucous membranes and internal organs [38,39]. Moreover, Pfaller et al. [40] report that candidiasis is the most common cause of blood-stream infections, which are mostly acquired during the hospital stay. Studies done by Miller and colleagues in 2001 showed that the cost of invasive candidiasis was approaching $1 billion per year [22,41]. Various studies cited indicate that the spread of Candida takes place via the contact route; however, results from the current study indicate that a possibility exists that the spread of"
+    "text": "Fungal spores usually accumulate when dust particles enter the patient room via personnel's clothing. Another element that encourages the proliferation of airborne fungi can be moisture as fungi proliferates in moist environments [19]. In addition, medical interventions such as insertion of catheters, fluids and nutrients inhalation, and wounds, as well as prolonged hospitalisation, have been reported as possible causes of candidiasis leading to infections of the skin, mucous membranes and internal organs [38,39]. Moreover, Pfaller et al. [40] report that candidiasis is the most common cause of blood-stream infections, which are mostly acquired during the hospital stay. Studies done by Miller and colleagues in 2001 showed that the cost of invasive candidiasis was approaching $1 billion per year [22,41]. Various studies cited indicate that the spread of *Candida* takes place via the contact route; however, results from the current study indicate that a possibility exists that the spread of"
   },
   {
     "bbox": [
-      151,
+      153,
       1019,
-      887,
+      884,
       1052
     ],
     "category": "Caption",
@@ -780,18 +780,18 @@
   {
     "bbox": [
       151,
-      1052,
-      1499,
-      2039
+      1054,
+      1498,
+      2037
     ],
     "category": "Table",
-    "text": "<table><thead><tr><th>Origin</th><th>Species identification using MALDI-TOF MS</th><th>Species identification using API</th><th>Source</th><th>Health effects</th><th>References</th></tr></thead><tbody><tr><td>Kitchen area</td><td>Candida kefyr [anamorph] (Kluyveromyces marxianus spp. marxianus [teleomorph]) CBS 834<br>Aureobasidium pullulans 16419 CBS BS<br>Aureobasidium pullulans 12235 CBS</td><td>Candida spp.</td><td>Plant debris, soil, wood, textiles, indoor air environment</td><td>Causes pneumonia, keratomycosis, pulmonary mycosis with sepsis eumycotic dermatitis, peritonitis, etc.</td><td>[36,37]</td></tr><tr><td>Diabetic female ward</td><td>Candida krusei [anamorph] (Issatchenkia orientalis [teleomorph]) ATCC 14243 THL<br>Phoma exigua spp. exigua CBS 431_74 CBS<br>Candida robustad [anamorph] (Saccharomyces cerevisiae [teleomorph]) INVSc1 BRL</td><td>Candida spp.</td><td>Plant debris, soil, water, wood, textiles, food products, indoor and outdoor air environment</td><td>Candidiasis with fungal infections of the skin, mucous membranes and internal organs</td><td>[36,37]</td></tr><tr><td>Male ward Room 3</td><td>Candida glabrata ATCC 2001 T THL</td><td>Candida spp.</td><td>Plant debris, soil, water, wood, textiles, food products, indoor and outdoor air</td><td>Candidiasis with fungal infections of the skin, mucous membranes and internal organs</td><td>[36,37]</td></tr><tr><td>Male ward Room 5</td><td>Agromyces rhizospherae HKI 302_DSM 14597 T HKJ<br>Candida parapsilosis ATCC 22019 THL</td><td>Agromyces rhizospherae</td><td>Plant debris, soil, wood, textiles, and indoor air environment</td><td>Causes pneumonia, keratomycosis, pulmonary mycosis with sepsis eumycotic dermatitis, peritonitis, etc.</td><td>[36,37]</td></tr><tr><td>Male ward TB room</td><td>Aureobasidium pullulans 16420 CBS<br>Penicillium spp. IsolateS2 HED<br>Candida orthopsilosis P3118_8_37 HAC</td><td>Penicillium spp.</td><td>Plant debris, soil, wood, food products, textiles, and indoor air environment</td><td>Causes pneumonia, keratomycosis, peritonitis, etc. hypersensitivity pneumonitis, asthma, allergic alveolitis</td><td>[36,37]</td></tr></tbody></table>"
+    "text": "<table><thead><tr><th>Origin</th><th>Species identification using MALDI-TOF MS</th><th>Species identification using API</th><th>Source</th><th>Health effects</th><th>References</th></tr></thead><tbody><tr><td>Kitchen area</td><td><i>Candida kefyr</i> [anamorph] (Kluyveromyces marxianus spp. marxianus [teleomorph]) CBS 834<br><i>Aureobasidium pullulans</i> 16419 CBS BS<br><i>Aureobasidium pullulans</i> 12235 CBS</td><td><i>Candida</i> spp.</td><td>Plant debris, soil, wood, textiles, indoor air environment</td><td>Causes pneumonia, keratomycosis, pulmonary mycosis with sepsis eumycotic dermatitis, peritonitis, etc.</td><td>[36,37]</td></tr><tr><td>Diabetic female ward</td><td><i>Candida krusei</i> [anamorph] (Issatchenkia orientalis [teleomorph]) ATCC 14243 THL<br><i>Phoma exigua</i> spp. exigua CBS 431_74 CBS<br><i>Candida robustad</i> [anamorph] (Saccharomyces cerevisiae [teleomorph]) INVSc1 BRL</td><td><i>Candida</i> spp.</td><td>Plant debris, soil, water, wood, textiles, food products, indoor and outdoor air environment</td><td>Candidiasis with fungal infections of the skin, mucous membranes and internal organs</td><td>[36,37]</td></tr><tr><td>Male ward Room 3</td><td><i>Candida glabrata</i> ATCC 2001 T THL</td><td><i>Candida</i> spp.</td><td>Plant debris, soil, water, wood, textiles, food products, indoor and outdoor air</td><td>Candidiasis with fungal infections of the skin, mucous membranes and internal organs</td><td>[36,37]</td></tr><tr><td>Male ward Room 5</td><td><i>Agromyces rhizospherae</i> HKI 302_DSM 14597 T HKJ<br><i>Candida parapsilosis</i> ATCC 22019 THL</td><td><i>Agromyces rhizospherae</i></td><td>Plant debris, soil, wood, textiles, and indoor air environment</td><td>Causes pneumonia, keratomycosis, pulmonary mycosis with sepsis eumycotic dermatitis, peritonitis, etc.</td><td>[36,37]</td></tr><tr><td>Male ward TB room</td><td><i>Aureobasidium pullulans</i> 16420 CBS<br><i>Penicillium</i> spp. IsolateS2 HED<br><i>Candida orthopsilosis</i> P3118_8_37 HAC</td><td><i>Penicillium</i> spp.</td><td>Plant debris, soil, wood, food products, textiles, and indoor air environment</td><td>Causes pneumonia, keratomycosis, peritonitis, etc. hypersensitivity pneumonitis, asthma, allergic alveolitis</td><td>[36,37]</td></tr></tbody></table>"
   },
   {
     "bbox": [
-      152,
-      88,
-      630,
+      153,
+      87,
+      629,
       148
     ],
     "category": "Page-header",
@@ -799,29 +799,29 @@
   },
   {
     "bbox": [
-      152,
-      241,
-      812,
-      510
+      151,
+      243,
+      813,
+      511
     ],
     "category": "Text",
     "text": "this fungus may also be via the aerial route. These results\nmay have serious implications for health-care settings;\nhowever, future studies will have to be done to confirm\nthe spread of this fungus via the aerial route. Air samples\nwill have to be correlated with clinical samples in future\nstudies. Furthermore these findings indicate a need to\ncontrol hospital acquired pathogens especially if these\npathogens may be airborne."
   },
   {
     "bbox": [
-      152,
-      510,
-      812,
-      977
+      151,
+      511,
+      813,
+      978
     ],
     "category": "Text",
     "text": "In male ward Room 4, male ward TB room and the\nkitchen area, the yeast identified was *Aureobasidium\npullulans*. *A. pullulans* is found in soil, water, air and\nlimestone; it causes fungal infections that are more likely\nto occur in immuno-suppressed patients with symptoms\nsuch as pneumonia, asthma, dermatitis, keratitis and\nrespiratory system irritation. The fungus has been im-\nplicated in an HAI case by Hermenides-Nijhof [42].\nReported possible sources of infection may be surgical\nprocedures that provide several entry sites for the organ-\nism to survive; traumatic injuries such as road accidents\nleading to contact with the soil (rich reservoir of microor-\nganisms) and accidental contamination of the temporary\ncatheters used during the hospital stay [43]."
   },
   {
     "bbox": [
-      152,
+      151,
       977,
-      812,
+      813,
       1846
     ],
     "category": "Text",
@@ -829,19 +829,19 @@
   },
   {
     "bbox": [
-      152,
+      153,
       1876,
       313,
-      1908
+      1907
     ],
     "category": "Section-header",
     "text": "Conclusions"
   },
   {
     "bbox": [
-      152,
-      1910,
-      812,
+      153,
+      1909,
+      813,
       2046
     ],
     "category": "Text",
@@ -849,10 +849,10 @@
   },
   {
     "bbox": [
-      840,
-      241,
+      842,
+      243,
       1500,
-      1280
+      1279
     ],
     "category": "Text",
     "text": "with other results obtained by Qudiesat et al. [19] and\nNkhebenyane [5]. Higher counts were observed during\npassive sampling when compared with active sampling\nan indication that microbial contaminants may settle on\nhospital surfaces possibly resulting in acquired infec-\ntions. However, because a preliminary walk through was\nnot conducted prior sampling, factors that affected bio-\naerosol recovery were not investigated and this will be\nconsidered in future studies. Observations made during\nsampling rounds found that, floors, walls, painted sur-\nfaces and ceilings were not free from visible dust, soot,\nholes and cracks. This was of concern as it could lead to\nan increase in microbial contaminants. Lack of limita-\ntions on the time duration of visits at this hospital may\nalso increase the proliferation of airborne contaminants.\nOther factors that influenced the levels of indoor air\nmicroorganisms especially in the kitchen areas were\npoor and deficient hygiene conditions, a low degree of\ncleanliness and minimal disinfection procedures used\nagainst airborne contaminants. The presence of oppor-\ntunist pathogens was of concern as these may lead to\nHAI. Therefore, to reduce contamination in this hospital,\nfrequent air monitoring and educational training for food\nhandlers is needed. Moreover, future studies also need to\nbe done to determine if the airborne bacteria found on\nhospital premises are also present in clinical samples\nand not resistant to antibiotics. Additionally, results ob-\ntained in this study indicate the MALDI TOF MS as the\nbest technique for the analysis and fingerprinting of un-\nknown airborne microbes especially bacteria in health-\ncare settings."
@@ -860,7 +860,7 @@
   {
     "bbox": [
       842,
-      1307,
+      1308,
       1034,
       1335
     ],
@@ -871,8 +871,8 @@
     "bbox": [
       842,
       1334,
-      1349,
-      1362
+      1348,
+      1361
     ],
     "category": "Text",
     "text": "The authors declare that they have no competing interests."
@@ -880,7 +880,7 @@
   {
     "bbox": [
       842,
-      1394,
+      1395,
       1052,
       1420
     ],
@@ -890,8 +890,8 @@
   {
     "bbox": [
       842,
-      1422,
-      1489,
+      1420,
+      1490,
       1573
     ],
     "category": "Text",
@@ -901,7 +901,7 @@
     "bbox": [
       842,
       1605,
-      1029,
+      1028,
       1631
     ],
     "category": "Section-header",
@@ -912,7 +912,7 @@
       842,
       1630,
       1494,
-      1733
+      1732
     ],
     "category": "Text",
     "text": "The authors would like to thank Innovation Fund (CUT, FS) & Unit of Applied Food Science and Biotechnology and National Research Foundation (NRF) for financial assistance. Authors would also like to thank the medical directors of the studied hospital for their support and cooperation."
@@ -921,7 +921,7 @@
     "bbox": [
       842,
       1755,
-      1261,
+      1260,
       1808
     ],
     "category": "Text",
@@ -931,8 +931,8 @@
     "bbox": [
       842,
       1841,
-      947,
-      1865
+      946,
+      1866
     ],
     "category": "Section-header",
     "text": "References"
@@ -940,8 +940,8 @@
   {
     "bbox": [
       842,
-      1865,
-      1497,
+      1866,
+      1496,
       2042
     ],
     "category": "Text",
@@ -949,7 +949,7 @@
   },
   {
     "bbox": [
-      152,
+      153,
       88,
       629,
       147
@@ -961,25 +961,25 @@
     "bbox": [
       149,
       245,
-      810,
+      811,
       2042
     ],
     "category": "Text",
-    "text": "4. David MZ, Daum RS: Community-associated methicillin-resistant *Staphylococcus aureus*: epidemiology and clinical consequences of an emerging epidemic. *Clin Microbiol Rev* 2010, **23**:616\u2013687.\n5. Nkhebenyane JS: Microbial hazards associated with food preparation in central South African HIV/AIDS hospices. In *M.Tech. dissertation*. South Africa: Central University of Technology, Health department; 2010.\n6. Gendron LM, Trudel L, Moineau S, Duchaine C: Evaluation of bacterial contaminants found on unused paper towels and possible post contamination after hand washing: a pilot study. *J Infect Control* 2012, **40**:5\u20139.\n7. Eames I, Tang JW, Wilson P: Airborne transmission of disease in hospitals. *J R Soc* 2009, **6**:697\u2013702.\n8. Hachem RY, Chemaly RF, Ahmar CA, Jiang Y, Boktour MR, Rjaili GA, Bodey GP, Raad II: Colistin is effective in treatment of infections caused by multidrug-resistant *Pseudomonas aeruginosa* in cancer patients. *Antimicrob Agents and Chemother* 2007, **51**:1905\u20131911.\n9. Choo ZW, Chakravarthi S, Wong SF, Nagaraja HS, Thanikachalam PM, Mak JW, Radhakrishnan A, Tay A: A comparative histopathological study of systemic candidiasis in association with experimentally induced breast cancer. *Oncol Lett* 2010, **1**:215\u2013222.\n10. Chuaybamroong P, Choomser P, Sribenjalux P: Comparison between hospital single air unit and central air unit for ventilation performances and airborne microbes. *Aerosol Air Qual Res* 2008, **8**:28\u201336.\n11. Fang H, Hedin G: Rapid screening and identification of methicillin resistant *Staphylococcus aureus* from clinical samples be selective-broth and real-time PCR assay. *J Clin Microbiol* 2003, **41**:2894\u20132899.\n12. Moore G, Cookson B, Jackson R, Kearns A, Singleton J, Smyth D, Wislon APR: MRSA: the transmission paradigm investigated. *BMC Proc* 2011, **5**(6):086.\n13. Group SQASI: Guidelines on environmental monitoring for aseptic dispensing facilities. 3rd edition; 2002.\n14. Venter P, Lues JFR, Theron H: Quantification of bio-aerosols in automated chicken egg production plants. *Poult Sci* 2004, **83**:1226\u20131231.\n15. Napoli C, Marcotrigiano V, Montagna MT: Air sampling procedures to evaluate microbial contamination: a comparison between active and passive methods in operating theatres. *BMC Public Health* 2012, **12**:594.\n16. Van Veen SQ, Claas ECJ, Kuijper JE: High-throughput identification of bacteria and yeast by matrix-assisted laser desorption ionization-time of fight mass spectrometry in conventional medical microbiology laboratories. *J Clin Microbiol* 2010, **48**:900\u2013907.\n17. Bizzini A, Durussel C, Bille J, Greub G, Prod'hom G: Performance of matrix-assisted laser desorption ionisation-time of flight mass spectrometry for identification of bacterial strains routinely isolated in a clinical microbiology laboratory. *J Clin Microbiol* 2010, **48**(5):1549\u20131554.\n18. Obbard JP, Fang LS: Airborne concentrations of bacteria in a hospital environment in Singapore. *Water Air Soil Pollut* 2003, **144**(1-4):333\u2013341.\n19. Qudiesat K, Abu-Elteen K, Elkarmi A, Hamad M, Abussaud M: Assessment of airborne pathogens in healthcare settings. *Afr J Microbiol Res* 2009, **3**(2):066\u2013076.\n20. Bloomfield SF, Exner M, Fara GM, Nath KJ, Scott EA, Van der Voorden C: The global burden of hygiene-related diseases in relation to the home and community: international scientific forum on home hygiene; 2009. http://www.ifh-homehygiene.org/review/global-burden-hygiene-related-diseases-relation-home-and-community. Accessed on 22 January 2013.\n21. Pitt JI, Bas\u00edlico JC, Abarca ML, L\u00f3pez C: Mycotoxins and toxigenic fungi. *Med Mycol* 2000, **38**(1):41\u201346.\n22. Pastuszka JS, Marchwinska-Wyrwal E, Wlazlo A: Bacterial aerosol in Silesian hospital: preliminary results. *Pol J Environ Stud* 2005, **14**(6):883\u2013890.\n23. McCarthy J, Luscuere P, Streifel A, Kalliokoski P: Indoor air quality in hospitals and other health care facilities. Espoo, Finland: In Proceeding of Healthy Buildings; 2000.\n24. Krogulski A: Microorganisms in operating room air-selected aspects. *Rocz Panstw Zakl Hig* 2006, **59**(3):277\u2013282.\n25. Lemmen SW, Hafner H, Zolldann D, Stanzel S, Lutticken R: Distribution of multi- resistant gram-negative versus gram-positive bacteria in the hospital inanimate environment. *J Hosp Infect* 2004, **56**(3):191\u2013197.\n26. Li CS, Hou PA: Bioaerosols characteristics in hospital clean rooms. *Sci Total Environ* 2003, **305**(1-3):169\u2013176.\n27. Whyte PJ, Collins D, Mcgill K, Monahan C, O'Mahony H: Distribution and prevalence of airborne microorganisms in three commercial poultry processing plants. *J Food Prot* 2001, **64**:388\u2013391.\n28. Madigan M, Martinko J: *Brock biology of microorganisms*. 11th edition. Upper Saddle River, NJ, USA: Prentice Hall; 2005."
+    "text": "4. David MZ, Daum RS: Community-associated methicillin-resistant *Staphylococcus aureus*: epidemiology and clinical consequences of an emerging epidemic. *Clin Microbiol Rev* 2010, 23:616\u2013687.\n5. Nkhebenyane JS: Microbial hazards associated with food preparation in central South African HIV/AIDS hospices. In *M.Tech. dissertation*. South Africa: Central University of Technology, Health department; 2010.\n6. Gendron LM, Trudel L, Moineau S, Duchaine C: Evaluation of bacterial contaminants found on unused paper towels and possible post contamination after hand washing: a pilot study. *J Infect Control* 2012, 40:5\u20139.\n7. Eames I, Tang JW, Wilson P: Airborne transmission of disease in hospitals. *J R Soc* 2009, 6:697\u2013702.\n8. Hachem RY, Chemaly RF, Ahmar CA, Jiang Y, Boktour MR, Rjaili GA, Bodey GP, Raad II: Colistin is effective in treatment of infections caused by multidrug-resistant *Pseudomonas aeruginosa* in cancer patients. *Antimicrob Agents and Chemother* 2007, 51:1905\u20131911.\n9. Choo ZW, Chakravarthi S, Wong SF, Nagaraja HS, Thanikachalam PM, Mak JW, Radhakrishnan A, Tay A: A comparative histopathological study of systemic candidiasis in association with experimentally induced breast cancer. *Oncol Lett* 2010, 1:215\u2013222.\n10. Chuaybamroong P, Choomser P, Sribenjalux P: Comparison between hospital single air unit and central air unit for ventilation performances and airborne microbes. *Aerosol Air Qual Res* 2008, 8:28\u201336.\n11. Fang H, Hedin G: Rapid screening and identification of methicillin resistant *Staphylococcus aureus* from clinical samples be selective-broth and real-time PCR assay. *J Clin Microbiol* 2003, 41:2894\u20132899.\n12. Moore G, Cookson B, Jackson R, Kearns A, Singleton J, Smyth D, Wislon APR: MRSA: the transmission paradigm investigated. *BMC Proc* 2011, 5(6):086.\n13. Group SQASI: Guidelines on environmental monitoring for aseptic dispensing facilities. 3rd edition; 2002.\n14. Venter P, Lues JFR, Theron H: Quantification of bio-aerosols in automated chicken egg production plants. *Poult Sci* 2004, 83:1226\u20131231.\n15. Napoli C, Marcotrigiano V, Montagna MT: Air sampling procedures to evaluate microbial contamination: a comparison between active and passive methods in operating theatres. *BMC Public Health* 2012, 12:594.\n16. Van Veen SQ, Claas ECJ, Kuijper JE: High-throughput identification of bacteria and yeast by matrix-assisted laser desorption ionization-time of fight mass spectrometry in conventional medical microbiology laboratories. *J Clin Microbiol* 2010, 48:900\u2013907.\n17. Bizzini A, Durussel C, Bille J, Greub G, Prod'hom G: Performance of matrix-assisted laser desorption ionisation-time of flight mass spectrometry for identification of bacterial strains routinely isolated in a clinical microbiology laboratory. *J Clin Microbiol* 2010, 48(5):1549\u20131554.\n18. Obbard JP, Fang LS: Airborne concentrations of bacteria in a hospital environment in Singapore. *Water Air Soil Pollut* 2003, 144(1-4):333\u2013341.\n19. Qudiesat K, Abu-Elteen K, Elkarmi A, Hamad M, Abussaud M: Assessment of airborne pathogens in healthcare settings. *Afr J Microbiol Res* 2009, 3(2):066\u2013076.\n20. Bloomfield SF, Exner M, Fara GM, Nath KJ, Scott EA, Van der Voorden C: The global burden of hygiene-related diseases in relation to the home and community: international scientific forum on home hygiene; 2009. http://www.ifh-homehygiene.org/review/global-burden-hygiene-related-diseases-relation-home-and-community. Accessed on 22 January 2013.\n21. Pitt JI, Bas\u00edlico JC, Abarca ML, L\u00f3pez C: Mycotoxins and toxigenic fungi. *Med Mycol* 2000, 38(1):41\u201346.\n22. Pastuszka JS, Marchwinska-Wyrwal E, Wlazlo A: Bacterial aerosol in Silesian hospital: preliminary results. *Pol J Environ Stud* 2005, 14(6):883\u2013890.\n23. McCarthy J, Luscuere P, Streifel A, Kalliokoski P: Indoor air quality in hospitals and other health care facilities. Espoo, Finland: In Proceeding of Healthy Buildings; 2000.\n24. Krogulski A: Microorganisms in operating room air-selected aspects. *Rocz Panstw Zakl Hig* 2006, 59(3):277\u2013282.\n25. Lemmen SW, Hafner H, Zolldann D, Stanzel S, Lutticken R: Distribution of multi- resistant gram-negative versus gram-positive bacteria in the hospital inanimate environment. *J Hosp Infect* 2004, 56(3):191\u2013197.\n26. Li CS, Hou PA: Bioaerosols characteristics in hospital clean rooms. *Sci Total Environ* 2003, 305(1-3):169\u2013176.\n27. Whyte PJ, Collins D, Mcgill K, Monahan C, O'Mahony H: Distribution and prevalence of airborne microorganisms in three commercial poultry processing plants. *J Food Prot* 2001, 64:388\u2013391.\n28. Madigan M, Martinko J: *Brock biology of microorganisms*. 11th edition. Upper Saddle River, NJ, USA: Prentice Hall; 2005."
   },
   {
     "bbox": [
       839,
       245,
-      1499,
+      1498,
       1454
     ],
     "category": "Text",
-    "text": "29. Ogston A: On abscesses: classics in infectious diseases. *Rev Infect Dis* 1984, **6**(1):122-128.\n30. Kotiranta A, Lounatmaa K, Haapasalo M: Epidemiology and pathogenesis of *Bacillus cereus* infections. *Microbes Infect* 2000, **2**(2):189-198.\n31. Collins MD, Hoyles L, Foster G, Falsen E: Corynebacterium caspium sp. *Nov.*, from a Caspian seal (*Phoca caspica*). *Int J Syst Evol Microbiol* 2004, **54**(Pt 3):925-928.\n32. Mages IS, Reinhard F, Bernard KA, Funke G: Identities of *Arthrobacter* spp. and *Arthrobacter*-like bacteria encountered in human clinical specimens. *J Clin Microbiol* 2008, **46**(9):2980-2986.\n33. Smith KJ, Neafie R, Yeager J, Skelton HG: *Micrococcus folliculitis* in HIV-1disease. *Br J Dermatol* 1999, **141**(3):558-561.\n34. Selladurai B, Sivakumaran S, Subramanian A, Mohamad AR: Intracranial suppuration caused by *Micrococcus luteus*. *Br J Neurosurg* 1993, **7**(2):205-207.\n35. Angellilo IF, Viggiani NM, Rizzo L, Bianco A: Food handlers and food-borne diseases: knowledge, attitudes, and reported behaviours in Italy. *J Food Prot* 2000, **63**(3):381-385.\n36. Kreger-Van Rij NJW: *The yeasts: a taxonomic study*. 3rd edition. Amsterdam: The Netherlands: Elsevier Science Publishers BV; 1984.\n37. Rippon JW: *Medical mycology*. 3rd edition. W.B. Saunders Co: Philadelphia, USA; 1988.\n38. Adams SP: Dermacase: Erosio interdigitalis blastomycetica. *Can Fam Physician* 2002, **48**:271-277.\n39. Kirkpatrick CH: Chronic mucocutaneous candidiasis. *Pediatr Infect Dis* 2001, **20**(2):197-206.\n40. Pfaller MA, Jones RN, Messer SA, Edmond MB, Wenzel RP: National surveillance of nosocomial blood stream infection due to Candida albicans: frequency of occurrence and antifungal susceptibility in the SCOPE Program. *Diagn Microbiol Infect Dis* 1998, **31**:327-332.\n41. Miller LG, Hajjeh RA, JE E (J): Estimating the cost of nosocomial candidemia in the United States. *Clin Infect Dis* 2001, **32**(7):1110.\n42. Hermenides-Nijhof EJ: *Aureobasidium* and allied genera. *Stud Mycol* 1977, **15**:141-177.\n43. Hogan LH, Klein BS, Levitz SM: Virulence factors of medically important fungi. *Clin Microbiol* 1996, **9**(4):469-488.\n44. Balgrie B: *Taints and off-flavours in food*. USA: CRC Press Boca Raton; 2003:134.\n45. Samson RA, Seifert KA, Kuijpers AF, Houbraken JA, Frisvad JC: Phylogenetic analysis of *Penicillium* subgenus *Pencillium* using partial beta-tubulin sequences. *Stud Mycol* 2004, **49**:175-200.\n46. Jung SY, Lee SY, Oh TK, Yoon JH: *Agromyces allii* sp. Nov., isolated from the rhizosphere of *Allium victorialis* var. *platyphyllum*. *Int J Syst Evol Microbiol* 2007, **57**(Pt 3):588-593.\n47. Kirk PM, Cannon PF, Minter DW, Stalpers JA: *Dictionary of the Fungi*. 10th edition. Wallingford: CABI; 2008:524.\n48. Balis E, Velegraki A, Fragou A, Pefanis A, Kalabokas T, Mountokalakis T: Lung mass caused by *Phoma exigua*. *Scand J Infect Dis* 2006, **38**(6-7):552-555."
+    "text": "29. Ogston A: On abscesses: classics in infectious diseases. *Rev Infect Dis* 1984, 6(1):122-128.\n30. Kotiranta A, Lounatmaa K, Haapasalo M: Epidemiology and pathogenesis of *Bacillus cereus* infections. *Microbes Infect* 2000, 2(2):189-198.\n31. Collins MD, Hoyles L, Foster G, Falsen E: Corynebacterium caspium sp. Nov., from a Caspian seal (Phoca caspica). *Int J Syst Evol Microbiol* 2004, 54(Pt 3):925-928.\n32. Mages IS, Reinhard F, Bernard KA, Funke G: Identities of *Arthrobacter* spp. and *Arthrobacter*-like bacteria encountered in human clinical specimens. *J Clin Microbiol* 2008, 46(9):2980-2986.\n33. Smith KJ, Neafie R, Yeager J, Skelton HG: *Micrococcus folliculitis* in HIV-1disease. *Br J Dermatol* 1999, 141(3):558-561.\n34. Selladurai B, Sivakumaran S, Subramanian A, Mohamad AR: Intracranial suppuration caused by *Micrococcus luteus*. *Br J Neurosurg* 1993, 7(2):205-207.\n35. Angellilo IF, Viggiani NM, Rizzo L, Bianco A: Food handlers and food-borne diseases: knowledge, attitudes, and reported behaviours in Italy. *J Food Prot* 2000, 63(3):381-385.\n36. Kreger-Van Rij NJW: *The yeasts: a taxonomic study*. 3rd edition. Amsterdam: The Netherlands: Elsevier Science Publishers BV; 1984.\n37. Rippon JW: *Medical mycology*. 3rd edition. W.B. Saunders Co: Philadelphia, USA; 1988.\n38. Adams SP: Dermacase: Erosio interdigitalis blastomycetica. *Can Fam Physician* 2002, 48:271-277.\n39. Kirkpatrick CH: Chronic mucocutaneous candidiasis. *Pediatr Infect Dis* 2001, 20(2):197-206.\n40. Pfaller MA, Jones RN, Messer SA, Edmond MB, Wenzel RP: National surveillance of nosocomial blood stream infection due to Candida albicans: frequency of occurrence and antifungal susceptibility in the SCOPE Program. *Diagn Microbiol Infect Dis* 1998, 31:327-332.\n41. Miller LG, Hajjeh RA, JE E (J): Estimating the cost of nosocomial candidemia in the United States. *Clin Infect Dis* 2001, 32(7):1110.\n42. Hermenides-Nijhof EJ: *Aureobasidium* and allied genera. *Stud Mycol* 1977, 15:141-177.\n43. Hogan LH, Klein BS, Levitz SM: Virulence factors of medically important fungi. *Clin Microbiol* 1996, 9(4):469-488.\n44. Balgrie B: *Taints and off-flavours in food*. USA: CRC Press Boca Raton; 2003:134.\n45. Samson RA, Seifert KA, Kuijpers AF, Houbraken JA, Frisvad JC: Phylogenetic analysis of *Penicillium* subgenus *Pencillium* using partial beta-tubulin sequences. *Stud Mycol* 2004, 49:175-200.\n46. Jung SY, Lee SY, Oh TK, Yoon JH: *Agromyces allii* sp. Nov., isolated from the rhizosphere of *Allium victorialis* var. *platyphyllum*. *Int J Syst Evol Microbiol* 2007, 57(Pt 3):588-593.\n47. Kirk PM, Cannon PF, Minter DW, Stalpers JA: *Dictionary of the Fungi*. 10th edition. Wallingford: CABI; 2008:524.\n48. Balis E, Velegraki A, Fragou A, Pefanis A, Kalabokas T, Mountokalakis T: Lung mass caused by *Phoma exigua*. *Scand J Infect Dis* 2006, 38(6-7):552-555."
   },
   {
     "bbox": [
-      855,
+      856,
       1476,
       1125,
       1503
@@ -989,9 +989,9 @@
   },
   {
     "bbox": [
-      855,
+      856,
       1502,
-      1486,
+      1487,
       1575
     ],
     "category": "Text",
@@ -999,28 +999,28 @@
   },
   {
     "bbox": [
-      889,
-      1681,
-      1457,
-      1748
+      890,
+      1683,
+      1456,
+      1747
     ],
     "category": "Text",
     "text": "Submit your next manuscript to BioMed Central\nand take full advantage of:"
   },
   {
     "bbox": [
-      889,
-      1776,
-      1391,
-      1977
+      890,
+      1775,
+      1388,
+      1976
     ],
     "category": "List-item",
     "text": "* Convenient online submission\n* Thorough peer review\n* No space constraints or color figure charges\n* Immediate publication on acceptance\n* Inclusion in PubMed, CAS, Scopus and Google Scholar\n* Research which is freely available for redistribution"
   },
   {
     "bbox": [
-      891,
-      2008,
+      892,
+      2009,
       1166,
       2056
     ],
@@ -1029,10 +1029,10 @@
   },
   {
     "bbox": [
-      1252,
-      2010,
-      1457,
-      2054
+      1253,
+      2009,
+      1458,
+      2053
     ],
     "category": "Text",
     "text": "BioMed Central"

@@ -7,7 +7,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Association of Use of a Mobile Tackling Dummy During College Football Practice With Reduced Sport-Related Concussion: Results of a Pilot Investigation</title>
-				<funder ref="#_9bRyZvf">
+				<funder ref="#_nd7mFGz">
 					<orgName type="full">unknown</orgName>
 				</funder>
 			</titleStmt>
@@ -166,7 +166,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-18T09:50+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-19T09:15+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -217,7 +217,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>ACKNOWLEDGMENT</head><p>The authors acknowledge <rs type="person">Carolyn McGovern</rs> and <rs type="person">Robin Harris</rs> at the Ivy League, along with <rs type="person">Doug Wiebe</rs> from the <rs type="affiliation">Ivy League-Big Ten Epidemiology of Concussion Study group</rs>, for providing some of the data for this study. The findings and conclusions in this presentation are those of the authors and do not necessarily represent the views of <rs type="institution">Dartmouth College Athletics</rs>, the <rs type="person">Ivy League</rs>, or the <rs type="projectName">Ivy League-Big Ten Epidemiology of Concussion Study</rs>. Finally, the authors acknowledge <rs type="person">Coach Buddy Teevens</rs>, who pioneered the no-tackle to football practice and continued to innovate primary prevention in concussion with the development of the mobile tackling dummy. His work in injury prevention leaves his unquestioned legacy as one of the greatest ambassadors for football and player safety.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funded-project" xml:id="_9bRyZvf">
+				<org type="funded-project" xml:id="_nd7mFGz">
 					<orgName type="project" subtype="full">Ivy League-Big Ten Epidemiology of Concussion Study</orgName>
 				</org>
 			</listOrg>

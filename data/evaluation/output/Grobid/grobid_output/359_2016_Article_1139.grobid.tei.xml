@@ -7,11 +7,11 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">The optomotor response of the praying mantis is driven predominantly by the central visual field</title>
-				<funder ref="#_2bZhUs9">
-					<orgName type="full">Leverhulme Trust</orgName>
-				</funder>
-				<funder ref="#_E3gFarq">
+				<funder ref="#_322e6Sn">
 					<orgName type="full">Ministerio de Economía y Competitividad (Spain)</orgName>
+				</funder>
+				<funder ref="#_PMrNSG4">
+					<orgName type="full">Leverhulme Trust</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -119,7 +119,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-18T09:50+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-19T09:15+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -165,11 +165,11 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><head>Compliance with ethical standards</head></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_2bZhUs9">
+				<org type="funding" xml:id="_PMrNSG4">
 					<idno type="grant-number">RL-2012-019</idno>
 					<orgName type="grant-name">Research Leadership Award</orgName>
 				</org>
-				<org type="funding" xml:id="_E3gFarq">
+				<org type="funding" xml:id="_322e6Sn">
 					<idno type="grant-number">PSI2014-51960-P</idno>
 				</org>
 			</listOrg>

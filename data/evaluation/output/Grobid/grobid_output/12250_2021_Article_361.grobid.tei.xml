@@ -7,20 +7,20 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		<fileDesc>
 			<titleStmt>
 				<title level="a" type="main">Exploration of a Sequential Gp140-Gp145 Immunization Regimen with Heterologous Envs to Induce a Protective Cross-Reactive HIV Neutralizing Antibody Response In Non-human Primates</title>
-				<funder ref="#_KFrQ6Ta">
+				<funder ref="#_G3ntSVc">
 					<orgName type="full">Shanghai Public Health Clinical Center</orgName>
 				</funder>
-				<funder ref="#_BauNfQ8">
-					<orgName type="full">National Basic Research Program of China</orgName>
-				</funder>
-				<funder ref="#_458NeZH">
-					<orgName type="full">National 13th Five-Year Grand Program on Key Infectious Disease Control</orgName>
-				</funder>
-				<funder ref="#_h8uvX5Z">
+				<funder ref="#_57qejub">
 					<orgName type="full">National Natural Science Foundation of China</orgName>
 				</funder>
-				<funder ref="#_5TVRffC">
+				<funder ref="#_9HDUKWv">
+					<orgName type="full">National 13th Five-Year Grand Program on Key Infectious Disease Control</orgName>
+				</funder>
+				<funder ref="#_gyxBuE7">
 					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_usFwCAe">
+					<orgName type="full">National Basic Research Program of China</orgName>
 				</funder>
 			</titleStmt>
 			<publicationStmt>
@@ -283,7 +283,7 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 		</fileDesc>
 		<encodingDesc>
 			<appInfo>
-				<application version="0.8.2" ident="GROBID" when="2025-11-18T09:50+0000">
+				<application version="0.8.2" ident="GROBID" when="2025-11-19T09:15+0000">
 					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
 					<label type="revision">a91ee48</label>
 					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], sentenceSegmentation=false, flavor=null</label>
@@ -332,20 +332,20 @@ xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.co
 <div><p>Acknowledgements This work was supported by the <rs type="funder">National Natural Science Foundation of China</rs> (<rs type="grantNumber">81672018</rs>, <rs type="grantNumber">81561128008</rs>), the <rs type="funder">National Basic Research Program of China</rs> (973program#<rs type="grantNumber">2014CB542502</rs>), the <rs type="funder">National 13th Five-Year Grand Program on Key Infectious Disease Control</rs> (<rs type="grantNumber">2017ZX10202102</rs>), <rs type="programName">Shanghai Pujiang Program</rs> (<rs type="grantNumber">19PJ1409100</rs>), and Intramural Funding from <rs type="funder">Shanghai Public Health Clinical Center</rs>.</p></div>
 			</div>
 			<listOrg type="funding">
-				<org type="funding" xml:id="_h8uvX5Z">
+				<org type="funding" xml:id="_57qejub">
 					<idno type="grant-number">81672018</idno>
 				</org>
-				<org type="funding" xml:id="_BauNfQ8">
+				<org type="funding" xml:id="_usFwCAe">
 					<idno type="grant-number">81561128008</idno>
 				</org>
-				<org type="funding" xml:id="_458NeZH">
+				<org type="funding" xml:id="_9HDUKWv">
 					<idno type="grant-number">2014CB542502</idno>
 				</org>
-				<org type="funding" xml:id="_5TVRffC">
+				<org type="funding" xml:id="_gyxBuE7">
 					<idno type="grant-number">2017ZX10202102</idno>
 					<orgName type="program" subtype="full">Shanghai Pujiang Program</orgName>
 				</org>
-				<org type="funding" xml:id="_KFrQ6Ta">
+				<org type="funding" xml:id="_G3ntSVc">
 					<idno type="grant-number">19PJ1409100</idno>
 				</org>
 			</listOrg>

@@ -21,12 +21,11 @@ def extract_docling_sections(input_dir, output_dir):
             print(f"Error reading {filename}: {e}")
             continue
 
-        # The core arrays
         texts = data.get("texts", [])
         groups = data.get("groups", [])
         body = data.get("body", {})
 
-        # Build a dictionary to dereference "#/texts/10" → texts[10]
+        # a dictionary to dereference "#/texts/10" → texts[10]
         def get_ref(obj):
             if "$ref" not in obj:
                 return None
@@ -36,9 +35,7 @@ def extract_docling_sections(input_dir, output_dir):
             index = int(parts[2])
             return data[array_name][index]
 
-        # -------------------------------
         # Collect all items in reading order
-        # -------------------------------
         ordered_items = []
         for child in body.get("children", []):
             item = get_ref(child)
@@ -46,16 +43,14 @@ def extract_docling_sections(input_dir, output_dir):
                 continue
             ordered_items.append(item)
 
-        # -------------------------------
         # Extract sections
-        # -------------------------------
         sections = {}
         current_section = "UNKNOWN"
 
         for item in ordered_items:
             label = item.get("label", "")
             layer = item.get("content_layer", "")
-            text = (item.get("text") or "").strip()
+            text = (item.get("orig") or "").strip()
 
             if not text:
                 continue
@@ -64,11 +59,8 @@ def extract_docling_sections(input_dir, output_dir):
             if label in ["page_header", "page_footer"]:
                 continue
 
-            # SECTION TITLES
             if label == "section_header":
                 clean_title = text.strip()
-
-                # Stop collecting when we hit REFERENCES
                 if clean_title.upper() in ["REFERENCES", "RÉFÉRENCES"]:
                     current_section = "SKIP_REFERENCES"
                     continue
@@ -84,13 +76,9 @@ def extract_docling_sections(input_dir, output_dir):
                 sections.setdefault(current_section, []).append(text)
                 continue
 
-            # ignore captions, footnotes, tables, lists, etc
-            # we only want real running text
             continue
 
-        # -------------------------------
-        # Write output TXT
-        # -------------------------------
+
         output_lines = []
         for head, paras in sections.items():
             output_lines.append(f"## {head}\n")

@@ -1,12 +1,3 @@
-## RESEARCH ARTICLE
-
-
-
-
-## Open Access
-
-Gaofetoge Setlhare, Ntsoaki Malebo*, Karabo Shale and Ryk Lues
-
 
 ## **Abstract**
 
@@ -74,27 +65,14 @@ Time of Flight Mass Spectrometry (MALDI-TOF MS)
 shall be used to identify isolated organisms.
 
 
-## Methods
+## **Methods**
 
 
 
 
 ## Sampling sites
 
-The study was conducted at a district hospital in the
-Free State province. The hospital is amongst the oldest
-government hospitals built. Air samples were taken from
-the following sites: the entire kitchen area (KA), male ward
-corridor (MWC), male ward room 3 (MWR3), male
-ward room 4 (MWR4), male ward room 5 (MWR5),
-male ward TB room (MWTB), female ward corridor
-(FWC), female ward room 40 (FWR40), female ward
-preparation room (FWPR) and diabetic female ward
-(DFW). In each setting, air samples were collected twice
-over four rounds in duplicate at different time periods
-(between 10:00 – 12:00) during preparation of food.
-The samples were kept on ice during transportation to
-the laboratory and analysed without delay on arrival.
+The study was conducted at a district hospital in the Free State province. The hospital is amongst the oldest government hospitals built. Air samples were taken from the following sites: the entire kitchen area (KA), male ward corridor (MWC), male ward room 3 (MWR3), male ward room 4 (MWR4), male ward room 5 (MWR5), male ward TB room (MWTB), female ward corridor (FWC), female ward room 40 (FWR40), female ward preparation room (FWPR) and diabetic female ward (DFW). In each setting, air samples were collected twice over four rounds in duplicate at different time periods (between 10:00 – 12:00) during preparation of food. The samples were kept on ice during transportation to the laboratory and analysed without delay on arrival.
 
 
 ## Air sampling
@@ -186,7 +164,7 @@ of profiles or with the identification software by enter-
 ing the 7-digit numerical profile manually [16].
 
 
-## Microbial sample preparation for MALDI-TOF MS
+## **Microbial sample preparation for MALDI-TOF MS**
 
 The MALDI Biotyper uses Matrix Assisted Laser
 Desorption/Ionization Time of Flight Mass Spectrom-
@@ -259,7 +237,7 @@ In general, fungal counts (Figure 2) obtained using the passive and active metho
 and significant differences. Microbial counts in the kitchen area and the, male and female wards showed a correlation coefficient between bacteria and fungi to be r² = 0.5 (first sampling rounds), r² = 0.07 (second sampling rounds), r² = -0.01 (third sampling rounds) and r² = -0.3 (fourth sampling rounds) respectively. The first and second sampling rounds showed a fair positive correlation, whereas a negative poor correlation for third and fourth sampling rounds was observed. In addition, no significant difference was observed for bacteria during the first and second four sampling rounds (p = 0.798) additionally no significant difference was observed for fungi during the first and second four sampling rounds (p = 0.981).
 The fourth sampling round also showed high fungal counts (Figure 2), approximately 4.5 × 10¹ cfu/m⁻³; this was high when compared to other sampling rounds (the first, second and third sampling rounds). From the results, possible sources of fungal airborne contaminants increasing microbial levels may be attributable to the high level of human activity observed during the fourth sampling round that resulted to a need to open windows, and possibly to the introduction of outdoor fungi to the indoor areas. Other possible sources include inadequate air filtration systems: insufficient air filtering may provide easy access to the hospital indoor environment for mould spores [5,21]. Additional studies to assess the efficacy of the air filtration systems shall have to be assessed in future. In addition, Pastuszka and colleagues [22] report that surfaces and problems such as painted surfaces, wallpapers, cracks, holes, ceilings and dust may be major sources of fungal contamination causing serious infections to patients. Fungal spores can accumulate
 in hospital areas when dust enters the patient's room as a contaminant on the clothing of personnel, such as on aprons or uniforms, or even on the patient's personal items [22,23]. Even though fungal counts were high, visible fungal growth on walls and ceilings was not observed during sampling.
-Throughout sampling, the first, second and third rounds low fungal counts ($6 \text{ cfu/m}^{-3}$) were observed in the kitchen. This may be because during those sampling rounds some food handlers were absent and the kitchen was not as busy as it was during the fourth sampling round. In general, bacterial levels were found to be higher and more sensitive when compared to fungal levels, in relation to all activities of workers and to the number of people in each ward and corridors. Moreover, the results in this study were found to be similar to results obtained by [24-26]. However, it is also true that fungal counts obtained by Qudiesat et al. [19] were compared to fungal counts obtained in this study and the results quantified showed low counts ($\ge 2 \text{ cfu/m}^{-3}$) when correlated to results the other studies ($7.3 \times 10^1 \text{ cfu/m}^{-3}$). For the identification of unknown bacteria and fungi present in kitchen areas and selected wards, MALDI-TOF MS and API tests were performed.
+Throughout sampling, the first, second and third rounds low fungal counts (6 cfu/m⁻³) were observed in the kitchen. This may be because during those sampling rounds some food handlers were absent and the kitchen was not as busy as it was during the fourth sampling round. In general, bacterial levels were found to be higher and more sensitive when compared to fungal levels, in relation to all activities of workers and to the number of people in each ward and corridors. Moreover, the results in this study were found to be similar to results obtained by [24-26]. However, it is also true that fungal counts obtained by Qudiesat et al. [19] were compared to fungal counts obtained in this study and the results quantified showed low counts (≥2 cfu/m⁻³) when correlated to results the other studies (7.3 × 10¹ cfu/m⁻³). For the identification of unknown bacteria and fungi present in kitchen areas and selected wards, MALDI-TOF MS and API tests were performed.
 
 
 ## Bacterial characterization
@@ -272,9 +250,9 @@ pathogen causing bacteremia, septic shock, septic arthritis, and endocarditis es
 The female ward preparation room, diabetic female wards and male ward corridor (Tables 2 and 3) had *Arthrobacter* as predominant bacteria found. In the
 current study, *Arthrobacter oxydans* and *Micrococcus luteus* were identified as predominant bacteria in both male and female wards and, according to the phylogenetic tree based on 16S rRNA gene sequences analysis [32], *Micrococcus luteus* is closely related to *Arthrobacter oxydans*; they have the same characteristics [32], with both of them usually originating from humans and soil. While in other studies *A. oxydans* was reported in clinical samples [32], a limitation in the current study was that no attempts were made to correlate air samples with clinical samples
 since this was the first time air sampling was conducted at this hospital. The current results do however emphasize the importance of using sensitive and rapid identification techniques such as the MALDI TOF MS as the identity of these microorganisms may easily be confused when using conventional techniques such as API. Even though molecular techniques may be used to identify microorganisms, these techniques are often time-consuming in comparison to the MALDI-TOF MS.
-Fungi were isolated and identified in both male and female wards. Results obtained (Table 4) indicated that Candida, Aureobasidium, Phoma exigua, Agromyces and Penicillium were the predominant yeasts and moulds identified, known to cause fungal infections to patients. Candida species were identified mainly from samples collected in the kitchen area, diabetic female wards, male ward Room 3, male ward Room 5 and male ward TB ward. The presence of this fungus in the TB and diabetic wards is disturbing because it can result in candidiasis especially to vulnerable patients suffering from diabetes mellitus, HIV/AIDS and cancer [9]. The spread of these fungal hospital acquired infection-causing airborne
+Fungi were isolated and identified in both male and female wards. Results obtained (Table 4) indicated that *Candida*, *Aureobasidium*, *Phoma exigua*, *Agromyces* and *Penicillium* were the predominant yeasts and moulds identified, known to cause fungal infections to patients. *Candida* species were identified mainly from samples collected in the kitchen area, diabetic female wards, male ward Room 3, male ward Room 5 and male ward TB ward. The presence of this fungus in the TB and diabetic wards is disturbing because it can result in candidiasis especially to vulnerable patients suffering from diabetes mellitus, HIV/AIDS and cancer [9]. The spread of these fungal hospital acquired infection-causing airborne
 contaminants in the indoor environment at hospitals may be attributable to open windows, inadequate air filtration systems or contamination of damaged surfaces such as ceilings, holes, and cracks.
-Fungal spores usually accumulate when dust particles enter the patient room via personnel's clothing. Another element that encourages the proliferation of airborne fungi can be moisture as fungi proliferates in moist environments [19]. In addition, medical interventions such as insertion of catheters, fluids and nutrients inhalation, and wounds, as well as prolonged hospitalisation, have been reported as possible causes of candidiasis leading to infections of the skin, mucous membranes and internal organs [38,39]. Moreover, Pfaller et al. [40] report that candidiasis is the most common cause of blood-stream infections, which are mostly acquired during the hospital stay. Studies done by Miller and colleagues in 2001 showed that the cost of invasive candidiasis was approaching $1 billion per year [22,41]. Various studies cited indicate that the spread of Candida takes place via the contact route; however, results from the current study indicate that a possibility exists that the spread of
+Fungal spores usually accumulate when dust particles enter the patient room via personnel's clothing. Another element that encourages the proliferation of airborne fungi can be moisture as fungi proliferates in moist environments [19]. In addition, medical interventions such as insertion of catheters, fluids and nutrients inhalation, and wounds, as well as prolonged hospitalisation, have been reported as possible causes of candidiasis leading to infections of the skin, mucous membranes and internal organs [38,39]. Moreover, Pfaller et al. [40] report that candidiasis is the most common cause of blood-stream infections, which are mostly acquired during the hospital stay. Studies done by Miller and colleagues in 2001 showed that the cost of invasive candidiasis was approaching $1 billion per year [22,41]. Various studies cited indicate that the spread of *Candida* takes place via the contact route; however, results from the current study indicate that a possibility exists that the spread of
 this fungus may also be via the aerial route. These results
 may have serious implications for health-care settings;
 however, future studies will have to be done to confirm
@@ -297,11 +275,11 @@ ism to survive; traumatic injuries such as road accidents
 leading to contact with the soil (rich reservoir of microor-
 ganisms) and accidental contamination of the temporary
 catheters used during the hospital stay [43].
-Penicillium was also identified in the TB ward. This
+*Penicillium* was also identified in the TB ward. This
 genus is found in the soil, air, dust and on salted food
 products such as cheese, meat, seeds, bread, fruits, etc.
-causing food spoilage [40,44,45]. The presence of Peni-
-cillium in the TB ward is concerning as inhalation can
+causing food spoilage [40,44,45]. The presence of *Peni-
+cillium* in the TB ward is concerning as inhalation can
 lead to hypersensitivity pneumonitis, asthma, and aller-
 gic alveolitis in susceptible individuals [44]. Results ob-
 tained show a need for constant air monitoring as well
@@ -309,9 +287,9 @@ as identifying the source of this fungus as it has serious
 health implications in this ward. Follow up studies shall
 be conducted to confirm the survival of these fungi in
 the TB ward at this hospital as it has a UV irradiation
-system. Phoma exigua, commonly found in soil, was
+system. *Phoma exigua*, commonly found in soil, was
 identified in the diabetic female ward as a predominant
-organism [46,47]. Infection by Phoma exigua causes
+organism [46,47]. Infection by *Phoma exigua* causes
 phaeomycotic cysts especially to vulnerable patients,
 leading to symptoms such as fever, painful joints, and
 tumors. Previous studies have reported the presence of
@@ -379,62 +357,3 @@ GG conceived the study and have made substantial contribution to acquisition, an
 The authors would like to thank Innovation Fund (CUT, FS) & Unit of Applied Food Science and Biotechnology and National Research Foundation (NRF) for financial assistance. Authors would also like to thank the medical directors of the studied hospital for their support and cooperation.
 Received: 7 June 2013 Accepted: 11 April 2014
 Published: 22 April 2014
-
-
-## References
-
-1. Bhatia L: Impact of bioaerosols on indoor air quality - a growing concern. *Advances in Bioresearch* 2011, 2(2):120-123.
-2. Beggs CB: The airborne transmission of infection in hospital buildings: fact or fiction. *Indoor and Built Environ* 2003, 12:9-18.
-3. Durmaz G, Kiremitci A, Akgun Y, Oz Y, Kasifoglu N, Aybey A, Kiraz N: The relationship between airborne colonization and nosocomial infections in intensive care units. *Mikrobiyol Bul* 2005, 39:465-471.
-4. David MZ, Daum RS: Community-associated methicillin-resistant *Staphylococcus aureus*: epidemiology and clinical consequences of an emerging epidemic. *Clin Microbiol Rev* 2010, 23:616–687.
-5. Nkhebenyane JS: Microbial hazards associated with food preparation in central South African HIV/AIDS hospices. In *M.Tech. dissertation*. South Africa: Central University of Technology, Health department; 2010.
-6. Gendron LM, Trudel L, Moineau S, Duchaine C: Evaluation of bacterial contaminants found on unused paper towels and possible post contamination after hand washing: a pilot study. *J Infect Control* 2012, 40:5–9.
-7. Eames I, Tang JW, Wilson P: Airborne transmission of disease in hospitals. *J R Soc* 2009, 6:697–702.
-8. Hachem RY, Chemaly RF, Ahmar CA, Jiang Y, Boktour MR, Rjaili GA, Bodey GP, Raad II: Colistin is effective in treatment of infections caused by multidrug-resistant *Pseudomonas aeruginosa* in cancer patients. *Antimicrob Agents and Chemother* 2007, 51:1905–1911.
-9. Choo ZW, Chakravarthi S, Wong SF, Nagaraja HS, Thanikachalam PM, Mak JW, Radhakrishnan A, Tay A: A comparative histopathological study of systemic candidiasis in association with experimentally induced breast cancer. *Oncol Lett* 2010, 1:215–222.
-10. Chuaybamroong P, Choomser P, Sribenjalux P: Comparison between hospital single air unit and central air unit for ventilation performances and airborne microbes. *Aerosol Air Qual Res* 2008, 8:28–36.
-11. Fang H, Hedin G: Rapid screening and identification of methicillin resistant *Staphylococcus aureus* from clinical samples be selective-broth and real-time PCR assay. *J Clin Microbiol* 2003, 41:2894–2899.
-12. Moore G, Cookson B, Jackson R, Kearns A, Singleton J, Smyth D, Wislon APR: MRSA: the transmission paradigm investigated. *BMC Proc* 2011, 5(6):086.
-13. Group SQASI: Guidelines on environmental monitoring for aseptic dispensing facilities. 3rd edition; 2002.
-14. Venter P, Lues JFR, Theron H: Quantification of bio-aerosols in automated chicken egg production plants. *Poult Sci* 2004, 83:1226–1231.
-15. Napoli C, Marcotrigiano V, Montagna MT: Air sampling procedures to evaluate microbial contamination: a comparison between active and passive methods in operating theatres. *BMC Public Health* 2012, 12:594.
-16. Van Veen SQ, Claas ECJ, Kuijper JE: High-throughput identification of bacteria and yeast by matrix-assisted laser desorption ionization-time of fight mass spectrometry in conventional medical microbiology laboratories. *J Clin Microbiol* 2010, 48:900–907.
-17. Bizzini A, Durussel C, Bille J, Greub G, Prod'hom G: Performance of matrix-assisted laser desorption ionisation-time of flight mass spectrometry for identification of bacterial strains routinely isolated in a clinical microbiology laboratory. *J Clin Microbiol* 2010, 48(5):1549–1554.
-18. Obbard JP, Fang LS: Airborne concentrations of bacteria in a hospital environment in Singapore. *Water Air Soil Pollut* 2003, 144(1-4):333–341.
-19. Qudiesat K, Abu-Elteen K, Elkarmi A, Hamad M, Abussaud M: Assessment of airborne pathogens in healthcare settings. *Afr J Microbiol Res* 2009, 3(2):066–076.
-20. Bloomfield SF, Exner M, Fara GM, Nath KJ, Scott EA, Van der Voorden C: The global burden of hygiene-related diseases in relation to the home and community: international scientific forum on home hygiene; 2009. http://www.ifh-homehygiene.org/review/global-burden-hygiene-related-diseases-relation-home-and-community. Accessed on 22 January 2013.
-21. Pitt JI, Basílico JC, Abarca ML, López C: Mycotoxins and toxigenic fungi. *Med Mycol* 2000, 38(1):41–46.
-22. Pastuszka JS, Marchwinska-Wyrwal E, Wlazlo A: Bacterial aerosol in Silesian hospital: preliminary results. *Pol J Environ Stud* 2005, 14(6):883–890.
-23. McCarthy J, Luscuere P, Streifel A, Kalliokoski P: Indoor air quality in hospitals and other health care facilities. Espoo, Finland: In Proceeding of Healthy Buildings; 2000.
-24. Krogulski A: Microorganisms in operating room air-selected aspects. *Rocz Panstw Zakl Hig* 2006, 59(3):277–282.
-25. Lemmen SW, Hafner H, Zolldann D, Stanzel S, Lutticken R: Distribution of multi- resistant gram-negative versus gram-positive bacteria in the hospital inanimate environment. *J Hosp Infect* 2004, 56(3):191–197.
-26. Li CS, Hou PA: Bioaerosols characteristics in hospital clean rooms. *Sci Total Environ* 2003, 305(1-3):169–176.
-27. Whyte PJ, Collins D, Mcgill K, Monahan C, O'Mahony H: Distribution and prevalence of airborne microorganisms in three commercial poultry processing plants. *J Food Prot* 2001, 64:388–391.
-28. Madigan M, Martinko J: *Brock biology of microorganisms*. 11th edition. Upper Saddle River, NJ, USA: Prentice Hall; 2005.
-29. Ogston A: On abscesses: classics in infectious diseases. *Rev Infect Dis* 1984, 6(1):122-128.
-30. Kotiranta A, Lounatmaa K, Haapasalo M: Epidemiology and pathogenesis of *Bacillus cereus* infections. *Microbes Infect* 2000, 2(2):189-198.
-31. Collins MD, Hoyles L, Foster G, Falsen E: Corynebacterium caspium sp. *Nov.*, from a Caspian seal (*Phoca caspica*). *Int J Syst Evol Microbiol* 2004, 54(Pt 3):925-928.
-32. Mages IS, Reinhard F, Bernard KA, Funke G: Identities of *Arthrobacter* spp. and *Arthrobacter*-like bacteria encountered in human clinical specimens. *J Clin Microbiol* 2008, 46(9):2980-2986.
-33. Smith KJ, Neafie R, Yeager J, Skelton HG: *Micrococcus folliculitis* in HIV-1disease. *Br J Dermatol* 1999, 141(3):558-561.
-34. Selladurai B, Sivakumaran S, Subramanian A, Mohamad AR: Intracranial suppuration caused by *Micrococcus luteus*. *Br J Neurosurg* 1993, 7(2):205-207.
-35. Angellilo IF, Viggiani NM, Rizzo L, Bianco A: Food handlers and food-borne diseases: knowledge, attitudes, and reported behaviours in Italy. *J Food Prot* 2000, 63(3):381-385.
-36. Kreger-Van Rij NJW: *The yeasts: a taxonomic study*. 3rd edition. Amsterdam: The Netherlands: Elsevier Science Publishers BV; 1984.
-37. Rippon JW: *Medical mycology*. 3rd edition. W.B. Saunders Co: Philadelphia, USA; 1988.
-38. Adams SP: Dermacase: Erosio interdigitalis blastomycetica. *Can Fam Physician* 2002, 48:271-277.
-39. Kirkpatrick CH: Chronic mucocutaneous candidiasis. *Pediatr Infect Dis* 2001, 20(2):197-206.
-40. Pfaller MA, Jones RN, Messer SA, Edmond MB, Wenzel RP: National surveillance of nosocomial blood stream infection due to Candida albicans: frequency of occurrence and antifungal susceptibility in the SCOPE Program. *Diagn Microbiol Infect Dis* 1998, 31:327-332.
-41. Miller LG, Hajjeh RA, JE E (J): Estimating the cost of nosocomial candidemia in the United States. *Clin Infect Dis* 2001, 32(7):1110.
-42. Hermenides-Nijhof EJ: *Aureobasidium* and allied genera. *Stud Mycol* 1977, 15:141-177.
-43. Hogan LH, Klein BS, Levitz SM: Virulence factors of medically important fungi. *Clin Microbiol* 1996, 9(4):469-488.
-44. Balgrie B: *Taints and off-flavours in food*. USA: CRC Press Boca Raton; 2003:134.
-45. Samson RA, Seifert KA, Kuijpers AF, Houbraken JA, Frisvad JC: Phylogenetic analysis of *Penicillium* subgenus *Pencillium* using partial beta-tubulin sequences. *Stud Mycol* 2004, 49:175-200.
-46. Jung SY, Lee SY, Oh TK, Yoon JH: *Agromyces allii* sp. Nov., isolated from the rhizosphere of *Allium victorialis* var. *platyphyllum*. *Int J Syst Evol Microbiol* 2007, 57(Pt 3):588-593.
-47. Kirk PM, Cannon PF, Minter DW, Stalpers JA: *Dictionary of the Fungi*. 10th edition. Wallingford: CABI; 2008:524.
-48. Balis E, Velegraki A, Fragou A, Pefanis A, Kalabokas T, Mountokalakis T: Lung mass caused by *Phoma exigua*. *Scand J Infect Dis* 2006, 38(6-7):552-555.
-doi:10.1186/1471-2180-14-100
-Cite this article as: Setlhare et al.: Identification of airborne microbiota in selected areas in a health-care setting in South Africa. *BMC Microbiology* 2014 **14**:100.
-Submit your next manuscript to BioMed Central
-and take full advantage of:
-Submit your manuscript at
-www.biomedcentral.com/submit
-BioMed Central

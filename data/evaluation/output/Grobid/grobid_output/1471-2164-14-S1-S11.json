@@ -30,7 +30,7 @@
   },
   "body_text": [
     {
-      "id": "p_4fef53cf",
+      "id": "p_8f778f2a",
       "text": "In most existing genetic variant association studies, \"common trait, common variants\", which asserts that common genetic variants contribute to most of traits (disease susceptibilities), serves as the central assumption. Researchers have successfully identified some significant associations between common single nucleotide polymorphisms (SNPs) and disease traits [1]. However, despite the enormous efforts expended on association studies of complex traits, common genetic variants only show a moderate influence on different phenotypes in many reported disease associations and consequently have limited diagnostic value [2,3]. While the identification of common variants creates a dilemma, known as \"common trait, rare variants\", an alternative hypothesis, which asserts that multiple rare variants with moderate to high penetrances may collectively influence disease susceptibilities, has been suggested in some literatures [3][4][5]. Rare variants are defined as those whose minor allele frequencies (MAF) are less than or equal to 0.01 (≤ 10 -2 ). Although some rare variants associated with Mendelian diseases have been identified, more often, the allelic population attributable risk (PAR), which describes a small reduction in the incidence that would be observed in unexposed samples compared to the actual exposure pattern, is low. The odds ratio (OR), a measure of the strength of association or non-independence between two binary data values, is also low. Moreover, based on the \"common trait, rare variants\" hypothesis, in many cases, a set of rare variants, instead of just one variant, should be identified to fully explain the genetic influence. Both the single-variant test [6] and the multiple-variant test [7] have been applied to rare variant association studies. However, due to the reasons outlined above, neither of them shows satisfactory power in obtaining associations. Although more and more attention is being focused upon rare variants, there has only been limited success thus far [8][9][10].",
       "coords": [],
       "refs": [
@@ -115,7 +115,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_46856d8a",
+      "id": "p_2854251f",
       "text": "Alternatively, the collapsing strategy, also called the \"burden-based test\", is another approach for rare variants association studies. Most of the collapse-based approaches build on the \"recessive-set\" genetic model, in which the predisposing haplotype contains mutation(s) in at least one variant [11]. Multiple rare variants in the same locus are collapsed, based on different standards, then statistical tests are applied. The locus here is defined as a selected region that consists of a group of candidate rare variants [9,[12][13][14]. However, it is argued that existing collapsebased approaches assume all rare variants implicitly influencing the phenotype in the same direction and with the same magnitude [10,15]. Researchers have observed that any given rare variant could have no effect, could be causal, or could be protective for the endpoints (traits) [15]. For example, some low-frequency variants in African Americans PCSK9 can have a substantial effect on serum Low-Density Lipoprotein Cholesterol (LDL-C) by increasing the risk of or protecting against myocardial infarction [16][17][18].",
       "coords": [],
       "refs": [
@@ -200,7 +200,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_8885e42f",
+      "id": "p_39da83b2",
       "text": "Collapse-based approaches have low statistical powers when \"causal\", \"neutral\" and \"protective\" variants are combined [13,15,19]. To overcome this weakness, some approaches [9,14] assume that the rare variants are well selected by experts, while weighting of each variant is another widely used strategy [9,11,14]. In a recent study, Bhatia and others [19] suggest the development of a \"model-free\" approach, RareCover, that only collapses a subset of potentially causal variants from all of the given variants. Here, the \"model\" refers to the genetic association model that consists of the pre-selection candidate variants.",
       "coords": [],
       "refs": [
@@ -271,7 +271,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_82adf243",
+      "id": "p_22533d9e",
       "text": "Motivated by RareCover, in this article, we focus on rare variant association analysis without any pre-selection of candidate variants. We propose a probabilistic approach, RareProb, to make selections using a Markov random field (MRF) model and identify multiple causal rare variants that influence a dichotomous phenotype using statistical tests. Our approach considers both the causal and the protective variants, which distinguishes it from the previous study RareCover, and it is therefore a robust predictor of the direction and the magnitude of the genetic effects. Moreover, inspired by the weight-sum approaches [9,11,14], we also weight each variant; however, we not only consider the likelihood of a variant being causal but also compute the pair-wise likelihood of candidate variants being collapsed together. Note that although it is difficult to observe, relatively low interactions (e.g., linkage disequilibrium) are expected between rare variants [4,11,13,20]. Furthermore, in regression-based association methods, genetic similarities are often used to reduce the dimensions of the regression models. Therefore, we introduced two kinds of genetic regions, the elevated region and the background region, in our model analysis; the elevated region has a higher probability of harboring a causal variant. This assumption that the causal variants are often located close to each other is often used, e.g. slide windows in RareCover [19]. However, the regions are more flexible than a preset slide window, as in RareCover.",
       "coords": [],
       "refs": [
@@ -335,7 +335,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_40a8bfb1",
+      "id": "p_d0548285",
       "text": "We adopt the \"dominant\" and \"recessive set\" genetic model, which are also used in [9][10][11]14,15,19]. In the dominant and recessive-set model, the predisposing genotype harbors the mutation(s) in at least one variant on any of the two haplotypes. Therefore, for one genotype, there are two possible allelic values at each variant: one denotes that both haplotypes carry a wide-type allele, while the other denotes that at least one haplotype carries a mutant. In our method, each variant has two hidden states, causal/non-causal status and elevated/background region status. The MRF includes the hidden states, emission probabilities and transition probabilities. The emission probabilities bridge the hidden states and the genotypes, while the transition probabilities link the two hidden states. Following the pseudo-likelihood estimation method [21], we infer the model parameters and all of the hidden states. The simulation experiments show that our approach outperforms RareCover, RWAS [14] and LRT [9] on different parametric settings. In particular, RareProb obtains better results on large-scale data.",
       "coords": [],
       "refs": [
@@ -406,28 +406,28 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_b2cc8d74",
+      "id": "p_cc699ffa",
       "text": "Suppose we are given M rare variants (allelic sites) on a set of N genotypes. Let s i denote the allelic value of the site s on the genotype i (1 ≤ i ≤ N, 1 ≤ s ≤ M), where s i = 0 means both haplotypes of i have the wild type allele, while s i = 1 means at least one haplotype has a mutant allele. Each genotype carries a dichotomous phenotype. Let vector P denotes the phenotypes, where P i = 1 represents that i is affected by the phenotype trait (being a case), while P i = 0 represents that i is a control.",
       "coords": [],
       "refs": [],
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_be91eaac",
+      "id": "p_c921181f",
       "text": "The core of our approach is a Markov random field (MRF) model. We first introduce four key components of modeling this MRF:",
       "coords": [],
       "refs": [],
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_a45e6d45",
+      "id": "p_c18b1c35",
       "text": "• The observed data of this MRF consist of all of the genotypes and phenotypes.",
       "coords": [],
       "refs": [],
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_2a2c2eec",
+      "id": "p_ee8e5aaa",
       "text": "• There are two unknown states for each site: one is the causal or non-causal status and the other is the region location status. Here, we define them as the hidden states of this Markov random field. Let a latent vector R represent the region status, where R s = 1 denotes that the site s is located in an elevated region, while R s = 0 denotes the s is located in a background region. Additionally, let a latent vector X represent the causal/non-causal status, where X s = 1 if the site s is causal (contributes to the phenotype); otherwise, X s = 0. Probabilistic functions are designed to present the probabilities of each hidden state. The RareProb framework is able to incorporate prior information, obtained by different software tools, e.g. Align-GVGD [22] and SIFT [23], etc, by updating initial X vector and R vector. • A neighborhood system is required in the MRF model to describe the interactions among hidden states. Details of the hidden states and neighborhood system are shown in the section \"Estimation of the transition probabilities in HMRF\".",
       "coords": [],
       "refs": [
@@ -449,14 +449,14 @@
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_ca6fe425",
+      "id": "p_9c6c78f6",
       "text": "• There are two kinds of probabilities in the MRF model: emission probabilities and transition probabilities. Emission probabilities bridge the relationships among genotypes, phenotypes and hidden states. Moreover, hidden states X and R are not independent of each other, as the relationships between the hidden states are described by the transition probabilities. The conditional probability P(X s = 1|R s = 1) denotes the probability that the site s is a causal site when it is located in an elevated region, while P(X s = 0|R s = 1) denotes the probability that the site s is non-causal when it is located in an elevated region. Similarly, another two conditional probabilities, P(X s = 1|R s = 0) and P(X s = 0|R s = 0), present the probabilities of being causal or non-causal if the site is located in a background region. Details of the emission probabilities are shown in the section \"Estimation of the emission probabilities in HMRF\", and the transition probabilities are shown in the section \"Estimation of the transition probabilities in HMRF\".",
       "coords": [],
       "refs": [],
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_35cee69c",
+      "id": "p_88f7ab18",
       "text": "The central thesis of our approach is that causal rare variants, which should be collapsed together, are treated as one random vector variable with certain dimensions. Then, the probability of this bunch of causal rare variants becomes the probability of one variable being associated with the phenotype. Based on the Markov-Gibbs equivalence [21], the probability of this random variable can be decomposed into the sum of clique potentials. The firstorder clique potentials describe the probability of one variant being causal, while the second-order clique potentials measure the pair-wise genetic similarities, which share the idea of the kernel machine in regression frameworks [10,24,25]. The neighborhood system in the MRF model consists of clique potentials. In our approach, we select that the neighborhood system only contains the first-order and the second-order clique potentials because there is scanty evidence supporting the biological or medical scenario of high-order potentials. For each variable, the MAFs and model parameters can be estimated by maximizing the likelihoods of the genotypes. Then, the probability of the variable and the variable itself can be updated by MAFs and model parameters. Two or three iterations can be applied if needed for the convergence of the MRF. Thus, our approach selects a subset of candidate causal variants by updating the variables and avoids the weakness of the same magnitude effect assumption because the neighborhood system is able to describe both the \"causal\" and \"protective\" variants.",
       "coords": [],
       "refs": [
@@ -492,7 +492,7 @@
       "head_section": "Notions and model overview"
     },
     {
-      "id": "p_ebe7bc70",
+      "id": "p_ed73fc6f",
       "text": "Assume there are N/2 cases and N/2 controls among all of the genotypes (if the number of cases is not equal to the number of controls, then all of the results still can be used by applying noncentrality parameters). At a certain variant s, let θ s denote the MAF for the cases, and let the number of genotypes in cases that carry at least one mutant allele be c + s . Let r s denote the MAF for the controls, and let the number of genotypes in controls that carry at least one mutant allele be c - s . Then, we can draw two binomial distributions for the cases and the controls [9,14]",
       "coords": [],
       "refs": [
@@ -514,21 +514,21 @@
       "head_section": "Estimation of the hidden states in HMRF Neighborhood system"
     },
     {
-      "id": "p_6e806d09",
+      "id": "p_168cb72e",
       "text": "Thus, for a site s, the statistic of the difference between θ and r is",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the hidden states in HMRF Neighborhood system"
     },
     {
-      "id": "p_81bc0517",
+      "id": "p_9ab89139",
       "text": "θs + ρs 2 -θs -ρs",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the hidden states in HMRF Neighborhood system"
     },
     {
-      "id": "p_fd8e6485",
+      "id": "p_1a45b444",
       "text": "is the estimation of θ s and ρs = c - s N/2 is the estimation of r s . Similar to the linear kernel function, which calculates genetic similarities [10], we measure the likelihood between pairwise rare variants, which denotes how likely two variants would be collapsed together. For two variants s and s', we define ω s,s' as the likelihood of collapsing as follows:",
       "coords": [],
       "refs": [
@@ -543,7 +543,7 @@
       "head_section": "Estimation of the hidden states in HMRF Neighborhood system"
     },
     {
-      "id": "p_715c3a9e",
+      "id": "p_8e0c9699",
       "text": "The ω function has the following properties: (1) When both s and s' are causal variants, due to the PAR, ω s,s' locates in the interval (0, 1]. (2) If one variant is \"causal\" but the other is \"protective\", the likelihood takes on a negative value. (3) The likelihood encourages the collapse of the variants with similar PAR. Those rare variants whose MAFs increase rapidly in some cases, as we mentioned before, could be identified by single-site tests or pair-wise tests, which are often not considered in collapsing models [8]. Let ω.,. be the weight of two neighbors. The closer the statistics z s and z s' are, the larger the likelihood will be. And thus, the neighborhood system is built up.",
       "coords": [],
       "refs": [
@@ -565,35 +565,35 @@
       "head_section": "Estimation of the hidden states in HMRF Neighborhood system"
     },
     {
-      "id": "p_3a1915b9",
+      "id": "p_3b29365f",
       "text": "Rare variant s is either located in an elevated region or in a background region. Thus, we define the probability (Bayesian classifier) of s as",
       "coords": [],
       "refs": [],
       "head_section": "Hidden states"
     },
     {
-      "id": "p_6cb4dab3",
+      "id": "p_1dac6598",
       "text": "where n (s) denotes the neighbors of s. g and h are two MRF parameters. g represents how strongly the status of X s affects the probability of X s , while h represents how strongly the neighbors of s affect the probability of X s . Here, we limit h >0, which encourages the pair-wise weights and prevents them from counteracting the negative weights. Thus, the joint probability of the latent vector",
       "coords": [],
       "refs": [],
       "head_section": "Hidden states"
     },
     {
-      "id": "p_ca7aedec",
+      "id": "p_fae1db4c",
       "text": ", where Φ = (g, h). As the variants in different subsets (different collapsing groups) are conditional independent, this joint probability covers all of the probabilities of the random variables (collapsing groups). Similarly, the probability of s located in an elevated region can be represented by",
       "coords": [],
       "refs": [],
       "head_section": "Hidden states"
     },
     {
-      "id": "p_ea3e8208",
+      "id": "p_9840f817",
       "text": "and the joint probability of latent vector R can be represented by p(R; R ) ∝ exp τ M s R + υ s,s ω s,s R s , where Φ R = (τ, υ)•τ and υ are two MRF parameters. We also limit υ >0, which encourages the pair-wise weights and prevents them from counteracting the negative weights.",
       "coords": [],
       "refs": [],
       "head_section": "Hidden states"
     },
     {
-      "id": "p_6abcfd5d",
+      "id": "p_5b3ddfc9",
       "text": "We now estimate the emission probabilities to relate X and R with the observed data. As linkage disequilibrium is rarely observed between rare variants [8], the vector consists of the allelic values from one variant that is conditionally independent from the others, when a particular X is given. Thus, the joint conditional probability of all of the genotypes is",
       "coords": [],
       "refs": [
@@ -608,7 +608,7 @@
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_603699fd",
+      "id": "p_771e9427",
       "text": "If X s = 1, due to the PAR, θ s ≠ r s . We place a prior distribution on θ s and a prior on r s [26]:",
       "coords": [],
       "refs": [
@@ -623,7 +623,7 @@
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_c3bb36f0",
+      "id": "p_60715e13",
       "text": ", where a(•) and b(•) are hyper-parameters in the prior distributions [26][27][28]. Then, the marginal distribution of c + s is",
       "coords": [],
       "refs": [
@@ -652,84 +652,84 @@
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_0ddc0de7",
+      "id": "p_95c99a69",
       "text": "The marginal distribution of c - s is similar. The probability of the observed genotypes on s is equal to the sum of",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_91e56638",
+      "id": "p_10e99e7f",
       "text": "Thus we have:",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_271fddfc",
+      "id": "p_f86ba541",
       "text": "On the other hand, if X s = 0, then there is no PAR between θ s and r s that infers θ s = r s . Here, we simply use r s to denote the MAF of s for both the cases and controls. Thus, we have",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_424156b0",
+      "id": "p_5ed23a6e",
       "text": "where c s = c + s + c - s . We have now obtained all the three emission probabilities of this HMRF: p (Y|X), P (Y s |X s = 0) and P (Y s |X s = 1).",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the emission probabilities in HMRF"
     },
     {
-      "id": "p_e5d68673",
+      "id": "p_3dbe9369",
       "text": "The transition probabilities link the hidden states X and R. Let c + X be the counts of the causal variants on all of the elevated regions, and let c E be the number of variants in those regions. Let c - X be the counts of the causal variants on all of the background regions, and c B be the number of variants in those regions. Then, we draw two binomial distributions: c + X ∼ Bin(c E , ξ ); c - X ∼ Bin(c B , ζ ) where ξ = P (X = 1|R = 1) and ζ = P (X = 1|R = 0). We also place the prior distributions on ξ and ζ, as follows:",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_ae091f1f",
+      "id": "p_20efe63c",
       "text": "where ξ = P (X = 1|R = 1) and ζ = P (X = 1|R = 0). We also place the prior distributions on ξ and ζ, as follows:",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_ec6e8894",
+      "id": "p_0489a8a8",
       "text": "where a(•) and b(•) are also hyper-parameters.",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_c489e0d9",
+      "id": "p_2cabe96e",
       "text": "Thus, we have the conditional probability of X given R:",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_1ce02ebb",
+      "id": "p_dd6c942b",
       "text": "and the posterior distribution of ξ given c + X is",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_27fb0cef",
+      "id": "p_a0a1288e",
       "text": "Similarly, the posterior distribution of",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_a0a1e7fa",
+      "id": "p_6357bf4d",
       "text": "Thus far, we have obtained all of the three transition probabilities of this HMRF: p (X|R), π (ξ |c + X ) and π (ζ |c - X ).",
       "coords": [],
       "refs": [],
       "head_section": "Estimation of the transition probabilities in HMRF"
     },
     {
-      "id": "p_d4a7d3af",
+      "id": "p_75fb2416",
       "text": "Based on the Gibbs-Markov Equivalence [21], a pseudolikelihood estimation cycle can be applied to this hidden MRF to estimate the model parameters and update the hidden states. We use the pseudo-likelihood estimation because p (X; Φ) and p (R; Φ R ) are difficult to compute directly. The algorithm involves the following four steps:",
       "coords": [],
       "refs": [
@@ -744,14 +744,14 @@
       "head_section": "Estimation the model parameters"
     },
     {
-      "id": "p_e5bca707",
+      "id": "p_b90f3a7e",
       "text": "• Step 1: Estimate a θ and b r with θ and ρ by maximizing the likelihood L(Y/ X) . Update θs by maximizing the posterior distribution:",
       "coords": [],
       "refs": [],
       "head_section": "Estimation the model parameters"
     },
     {
-      "id": "p_86ce1a53",
+      "id": "p_ff5f2354",
       "text": "Similarly, Update ρs . There are several ways to exit from this iteration. We measure the Euclidean distance between the current and the updated X . If the distance is less than a preset threshold, our approach will stop the iteration. After the convergence of HMRF, we obtain the estimations of X and R, as well as the MAFs for every variant. The collapsed rare variants can be tested based on the existing statistics, e.g. in [9,10,14].",
       "coords": [],
       "refs": [
@@ -780,7 +780,7 @@
       "head_section": "Estimation the model parameters"
     },
     {
-      "id": "p_7b949af5",
+      "id": "p_7e974572",
       "text": "In this section, we apply our approach on a real dataset from [30] and also compare it with three other approaches using different types of simulated datasets. The three comparison approaches are RareCover, which is based on [19], RWAS from [14] and LRT from [9]. Additionally, it seems that RareCover is not released online, so as in many previous works, we re-implement this algorithm and the related statistics by ourselves.",
       "coords": [],
       "refs": [
@@ -816,7 +816,7 @@
       "head_section": "Experiments and results"
     },
     {
-      "id": "p_0dbd8f86",
+      "id": "p_c190886d",
       "text": "As the simulation settings in different papers [9,14,19] are quite different, we adopt all of them and generate three types of simulated datasets. In the first one, each dataset has a fixed number of causal variants, while in the second dataset, the number of causal variants is determined by allelic population attributable risk (PAR). The last simulation method first generates elevated regions and background regions and then plants causal variants in each region. We describe the three simulation methods in the following sections.",
       "coords": [],
       "refs": [
@@ -845,7 +845,7 @@
       "head_section": "Simulation frameworks"
     },
     {
-      "id": "p_54bc8539",
+      "id": "p_48a2858d",
       "text": "First, we generate the datasets with fixed numbers of causal variants, following previous approaches [14] and [9]. Each variant is generated independently because they believe that rare variants do not show significant linkage disequilibrium [9,14]. For each variant, the probability distribution of the MAF of site s on controls, r s , satisfies the Wright's distribution under purifying selection [4],",
       "coords": [],
       "refs": [
@@ -888,7 +888,7 @@
       "head_section": "Fix number of causal variants"
     },
     {
-      "id": "p_c9931049",
+      "id": "p_8e30c38b",
       "text": "where s is the selection coefficient, b S is the probability that the normal allelic site mutates to the causal variant, and b N is the probability that a causal variant repairs to a normal variant. We take s = 12.0, b S = 0.001 and b N = 0.00033, which are the same settings used by [9,11,14].",
       "coords": [],
       "refs": [
@@ -917,7 +917,7 @@
       "head_section": "Fix number of causal variants"
     },
     {
-      "id": "p_ef96e776",
+      "id": "p_8d10a4d9",
       "text": "Then, the relative risk of s is: RR = δ (1-δ)ρ s + 1, where δ is the marginal PAR. The marginal PAR is equal to the group PAR (Δ) divided by the number of causal variants, while the relative risk of M variants is 1 [14]. Afterwards, the MAF of s for the cases is calculated according to θ s = RR×ρ s (RR-1)ρ s +1 . In each dataset, we simulate N = 2000 genotypes with half cases and half controls. The mutations on the cases and the controls are sampled independently according to θ s and r s , respectively.",
       "coords": [],
       "refs": [
@@ -932,7 +932,7 @@
       "head_section": "Fix number of causal variants"
     },
     {
-      "id": "p_eb980e67",
+      "id": "p_a1fb0934",
       "text": "The second way generates a set, C, that contains all of the causal variants. Instead of a fixed number, the total number of causal variants depends on PAR [19], which is limited by Δ (the group PAR):",
       "coords": [],
       "refs": [
@@ -947,14 +947,14 @@
       "head_section": "Causal variants depends on PAR"
     },
     {
-      "id": "p_e8b366e1",
+      "id": "p_a1af42b5",
       "text": "where Pr represents the penetrance of the group of causal variants and P D is the disease prevalence in the population. Different settings are applied in the experiments.",
       "coords": [],
       "refs": [],
       "head_section": "Causal variants depends on PAR"
     },
     {
-      "id": "p_0eddf25a",
+      "id": "p_95b4f3bc",
       "text": "We use the algorithm proposed in [19] to obtain the MAF of each causal variant. The algorithm samples the MAF of a causal variant s, θ s , from the Wright's distribution with s = 30.0, b S = 0.2 and b N = 0.002 [4,19], and then appends s to C. Next, the algorithm checks whether For those non-causal variants, we use Fu's model [29] of allelic distributions on a coalescent, which is the same used in [19]. We adopt ρ s = 5.0 N . The mutations on genotypes are sampled according to r s . The phenotype of each individual (genotype) is computed by the penetrance of the subset, Pr. Thereafter, we sample 1000 of the cases and 1000 of the controls.",
       "coords": [],
       "refs": [
@@ -997,21 +997,21 @@
       "head_section": "Causal variants depends on PAR"
     },
     {
-      "id": "p_08763ae1",
+      "id": "p_a40e389b",
       "text": "There are many ways to generate a dataset with regions. The simplest way is to preset the elevated regions and the background regions and to plant causal variants based on certain probabilities. An alternate way creates the regions by a Markov chain. For each site, there are two groups of states. The E state denotes that the variant is located in an elevated region, while the B state denotes that the variant is located in a background region. Both states E and B can transfer to a causal state C or a noncausal state C . If the Markov chain travels to the C state, it plants a mutant on the genotype with probability r. If the variant is considered to be causal, it may continuously transfer to the state A, which means that the genotype carries a mutant that may affect the phenotype with penetrance Pr. Otherwise it arrives in the state Ā, and the Markov chain plants a mutant or a wild-type allele on the genotype afterwards.",
       "coords": [],
       "refs": [],
       "head_section": "Causal variants depends on regions"
     },
     {
-      "id": "p_04b07384",
+      "id": "p_21e8e945",
       "text": "To generate enough genotypes, we perform the following steps for each variant: if the process drops into C , we take 50,000 iterations to yield a mutant, where r is sampled from the Wright's distribution with s = 30.0, b S = 0.2 and b N = 0.002. If it drops into A or Ā, we design an iteration to C until it reaches 50,000 iterations. The transition probability from C to A is equal to r × Pr. After we have enough genotypes, we sample 1000 cases and 1000 controls from them.",
       "coords": [],
       "refs": [],
       "head_section": "Causal variants depends on regions"
     },
     {
-      "id": "p_d6bcc4ea",
+      "id": "p_6acd2e99",
       "text": "Similar to the measurements in [9,14], the power of an approach is measured by the number of significant datasets, among many datasets, using a significance threshold of 2.5 × 10 -6 based on the Bonferroni correction assuming 20000 genes, genome-wide. We test at most 1000 datasets for each comparison experiment.",
       "coords": [],
       "refs": [
@@ -1033,14 +1033,14 @@
       "head_section": "Comparisons on power"
     },
     {
-      "id": "p_a0486e0d",
+      "id": "p_3b898ef8",
       "text": "We compare the powers under different sizes of total variants. In the first group of experiments, we include 50 causal variants and vary the total number of variants from 100 to 5000. Thus, the proportions of causal variants decrease from 50% to 1%. In the second group of experiments, we hold the group PAR as 5% and vary the total number of variants as before. The results are compared in Table 1. From the results, our approach clearly shows more powerful and more robust at dealing with large-scale data. We also test our approach on different settings of the group PARs. Those results can be found in Table S1 in the Additional file 1.",
       "coords": [],
       "refs": [],
       "head_section": "Power versus different proportions of causal variants"
     },
     {
-      "id": "p_adeadcad",
+      "id": "p_66b22990",
       "text": "The Type I error rate is another important measurement for estimating an approach. To compute the Type I error rate, we apply the same technique as [19]. Type I error rate is defined as the probability of a non-causal variant being selected in the potential causal set. We compare our approach only with RareCover because RWAS or LRT does not select any potential causal variants. The results on different configurations can be found in supplementary documents. Based on the results, our approach always holds reasonable Type I error rates. Although on some configurations RareProb has a little higher Type I error rates, e.g. 1%-10% higher when gourp PAR is 5%, than RareCover, the absolute values are still satisfied. Moreover, when the group PAR decreases, RareProb always performs lower Type I error rates than RareCover. These results can be found in Table S2 in the Additional file 2. Considering both statistical power and Type I error rate, the advantage of RareProb cannot be neglected: it is able to identify most of the causal variants with an acceptable Type I error rate. In the other words, if an approach rarely identifies correct variants, a low Type I error rate becomes meaningless.",
       "coords": [],
       "refs": [
@@ -1055,21 +1055,21 @@
       "head_section": "Power versus different proportions of causal variants"
     },
     {
-      "id": "p_4430042e",
+      "id": "p_245a127f",
       "text": "We compare the powers on different configurations of elevated regions and background regions and test the performance of our approach in identifying the regions. At each total variant number, we preset the number of regions between 2 and 8, with half elevated regions and half background regions. In these datasets, the probability of a rare variant being causal is 0.1 if the variant is located in an elevated region; otherwise, the probability is 0.001 if variant is located in a background region. In the last group of experiments, the regions are generated by the Markov chain, where the transition probability of remaining in the same regions (keeps in elevated region or background region) is 0.8, while the transition probability of transitioning between different regions (jumps from an elevated region to a background region, or jumps from a background region to an elevated region) is 0.2. The emission probabilities are the same as before.",
       "coords": [],
       "refs": [],
       "head_section": "Power versus different configurations of regions"
     },
     {
-      "id": "p_33271028",
+      "id": "p_e02ce5a3",
       "text": "We test the powers and record the percentages of correct identifications on the regions. The results are listed in Table 2. The results show that our approach successfully estimates the regions, while RareCover suffers difficulty on identifying neither candidate causal variants nor region information. We also test our approach on total variants being 3000, 4000 and 5000. These results can be found in Table S3 in the Additional file 3.",
       "coords": [],
       "refs": [],
       "head_section": "Power versus different configurations of regions"
     },
     {
-      "id": "p_76e05b02",
+      "id": "p_671d494e",
       "text": "Finally, we apply our approach to a real mutation screening dataset. This dataset has been previously published by [30]. Authors screen for a susceptibility gene, ATM, which is thought to associate with ataxia telangiectasia. ATM is also an intermediate-risk susceptibility gene for breast cancer [9,14]. The dataset (ATM_CCMSdata_-Dec2011_v1) we have consists of 121 rare variants in a set of 2506 cases and 2235 controls, which is called \"bona fide case-control studies\" [9,14]. We apply RareProb to this dataset without any prior information. RareProb identifies variant #c.4424A >G as a causal variant and reports a significant association with a p-value of 8.8817 × 10 -16 . As a comparison, authors in [30] reports that they did identify a significant association with the help of the prior information, but that they did not find a significant association only according to the results of CMC. Sul and others [14] applied RWAS and reports a non-significant association with p-value of 0.3946 without prior information and a non-significant association with pvalue of 0.0078 and 0.0881 when prior information of variants is obtained by Align-GVGD [22] and SIFT [23], respectively. Sul and others [9] also applied LRT and reports that a non-significant association with p-value of 0.3934 was found without prior information, but a significant association with p-value of 0.0058 and 0.08384 were found introducing Align-GVGD scores and SIFT scores, respectively. Our approach successfully identifies an association and clearly points out the candidate causal variant, without prior information, while either RWAS or LRT cannot achieve this.",
       "coords": [],
       "refs": [
@@ -1147,70 +1147,70 @@
       "head_section": "RareProb on real mutation screening data"
     },
     {
-      "id": "p_2ba77a83",
+      "id": "p_af455428",
       "text": "In this article, we propose a probabilistic method, Rare-Prob, to identify multiple rare variants that contribute to dichotomous disease susceptibility. Our approach is inspired by RareCover. Both approaches select a subset of The column \"Causal\" represents the total number of causal variants, \"Region\" denotes the total number of elevated regions, \"Length\" indicates the total number of variants locating in elevated regions. The column \"Correct R\" shows the percentage of correct identification of regions.",
       "coords": [],
       "refs": [],
       "head_section": "Conclusion"
     },
     {
-      "id": "p_037ad46a",
+      "id": "p_776aedd5",
       "text": "potentially causal variants from the given variants, which means our approach does not rely on the pre-selection of candidate rare variants. Furthermore, as opposed to simply merging the variants in RareCover, our approach gains power by considering the directions and the magnitudes of the genetic effects. Both the causal and the protective variants can be described by pair-wise measurements, respectively. This method gets rid of the weakness of losing statistical power when \"causal\", \"neutral\" and \"protective\" variants are combined. Note that the pair-wise weight is not the linkage disequilibrium (LD). LD is quite difficult to observe, although it is expected among rare variants. The pair-wise measurements indicate the likelihood of two variants being collapsed, which is similar to the kernel functions in regression-based frameworks. This weight is then used to build up the neighborhood system of the hidden Markov random field model. The Markov random field model treats all of the variants as one vector and estimates their causal/non-causal status by globally maximizing the likelihood of genotypes instead of by local optimization. Our approach gains more power than existing group-wise collapsing approaches; RareProb filters out those variants with non-causal status. At the same time, unlike the previous selection-based approaches, RareProb controls the false positive rate by partitioning elevated regions and background regions, instead of by presetting any sliding windows. Regions are much more flexible than preset sliding windows. While existing approaches can only handle hundreds of variants, there is no doubt that the total number of variants will increase rapidly with the development of new technologies, e.g. applications of next generation sequencing. The simulation experiments show that our approach obtains significantly more power, especially when the total number of given rare variants is large. We also apply our approach to a real mutation screening dataset and a significant association is found. Our approach is able to handle thousands of variants. Moreover, our approach is easy to extend to an \"additive\" genetic model and multiple phenotypes by updating the Dirichlet prior distribution.",
       "coords": [],
       "refs": [],
       "head_section": "Conclusion"
     },
     {
-      "id": "p_6a942db2",
+      "id": "p_78cff9b2",
       "text": "This work was supported by National Science Foundation [IIS-0803440], [CCF-1116175] and [IIS-0953563] and the Ph.D. Programs Foundation of Ministry of Education of China [20100201110063]. Authors thank Professor Sean Tavtigian and Professor Georgia Chenevix-Trench for sharing the ATM datasets with us. Authors thank Professor Chun-Xia Yan M.D. and M.D. Feng Zhu for discussing the elevated region and the background region from a medical and clinical view.",
       "coords": [],
       "refs": [],
       "head_section": "Acknowledgements"
     },
     {
-      "id": "p_60ed8d7f",
+      "id": "p_b85f825f",
       "text": "Additional file 1: Table S1. The power comparisons at different levels of PAR and different numbers of causal variants.",
       "coords": [],
       "refs": [],
       "head_section": "Additional material"
     },
     {
-      "id": "p_4e8670fe",
+      "id": "p_38849e04",
       "text": "Additional file 2: Table S2. The power comparisons for different configurations of causal variants depended on PARs.",
       "coords": [],
       "refs": [],
       "head_section": "Additional material"
     },
     {
-      "id": "p_33bd6a8e",
+      "id": "p_4b21f923",
       "text": "Additional file 3: Table S3. The power comparisons for different configurations of regions.",
       "coords": [],
       "refs": [],
       "head_section": "Additional material"
     },
     {
-      "id": "p_cd995368",
+      "id": "p_7da07354",
       "text": "Author details 1 Department of Computer Science and Technology, Xi'an Jiaotong University, Xi'an, P.R.China. 2 Computer Science and Engineering Department, University of Connecticut, Storrs, Connecticut 06269-2155, USA.",
       "coords": [],
       "refs": [],
       "head_section": "Additional material"
     },
     {
-      "id": "p_abe51872",
+      "id": "p_07fd1e62",
       "text": "Authors' contributions JW and ZM conducted this research. JW designed algorithms and experiments. ZC, AY and JZ developed the software packages and participated in the performance analysis and the experiments on the real dataset. JW, ZM and JZ wrote this paper. All authors have read and approved the final manuscript.",
       "coords": [],
       "refs": [],
       "head_section": "Additional material"
     },
     {
-      "id": "p_b466a616",
+      "id": "p_8ad786b9",
       "text": "The publication costs for this article were funded by Xi'an Jiaotong University. This article has been published as part of BMC Genomics Volume 14 Supplement 1, 2013: Selected articles from the Eleventh Asia Pacific Bioinformatics Conference (APBC 2013): Genomics. The full contents of the supplement are available online at http://www.biomedcentral.com/ bmcgenomics/supplements/14/S1.",
       "coords": [],
       "refs": [],
       "head_section": "Declarations"
     },
     {
-      "id": "p_0d6248c5",
+      "id": "p_fe1cd400",
       "text": "The authors declare that they have no competing interests.",
       "coords": [],
       "refs": [],

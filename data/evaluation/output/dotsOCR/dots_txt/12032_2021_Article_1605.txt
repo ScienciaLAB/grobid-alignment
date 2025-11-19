@@ -1,13 +1,7 @@
-## ORIGINAL PAPER
-
-Hend A. Nooh¹ · Mona S. Abdellateif²,⁶ ID · Lobna Refaat¹ · Eman Z. Kandeel¹ · Ahmed Bayoumi³ · Mohamed Samra⁴ · Medhat Khafagy⁵
-Received: 20 September 2021 / Accepted: 27 October 2021 / Published online: 8 November 2021
-© Springer Science+Business Media, LLC, part of Springer Nature 2021
-
 
 ## Abstract
 
-To assess the prognostic role of different inflammatory indices on the outcome of cancer patients with COVID-19. Sixty-two adults and 22 pediatric cancer patients with COVID-19 infection were assessed for the prognostic value of certain inflammatory indices including the neutrophil to lymphocyte ratio (NLR), monocyte to lymphocyte ratio (MLR), platelet to lymphocyte ratio (PLR), derived NLR (dNLR), systemic inflammation index (SII), mean platelet volume to platelet ratio (MPR), C-reactive protein to lymphocyte ratio (CRP/L), aggregate index of systemic inflammation (AISI), systemic inflammation response index (SIRI), and neutrophil to lymphocyte, platelet ratio (NLPR). Data were correlated to patients' outcome regarding ICU admission, and incidence of mortality. Increased CRP/L ratio in adult COVID-19 cancer patients was significantly associated with inferior survival [152 (19–2253) in non-survivors, compared to 27.4 (0.8–681) in survivors (P=0.033)]. It achieved a sensitivity (60%) and a specificity (90.2%) at a cut-off 152, while it achieved a sensitivity of 60% and specificity 95.1% at a cut-off 252 (AUC 0.795, P=0.033). When combining both CRP/L and NLPR for the prediction of poor outcome in adult cancer patients with COVID19, the sensitivity increased to 80% and the specificity was 70.7% (AUC 0.805, P=0.027). Increased incidence of ICU admission in pediatric cancer patients associated significantly with the severity of covid19 infection, decreased mean corpuscular hemoglobin (MCH) <28.3, increased red cell distribution width (RDW) >16, lymphopenia <1.04, pseudo Pelger-Huet appearance, and PLR <196.4 (P=0.004, P=0.040, P=0.029, P=0.039, P=0.050, and P=0.040; respectively). The mean corpuscular volume (MCV), MCH, and RDW could be useful prognostic markers for poor outcome in COVID-19 pediatric cancer patients (P<0.05 for all). Increased both CRP/L and NLPR associated significantly with poor survival in adult COVID-19 cancer patients, while PLR associated significantly with ICU admission in pediatric COVID-19 cancer patients.
+To assess the prognostic role of different inflammatory indices on the outcome of cancer patients with COVID-19. Sixty-two adults and 22 pediatric cancer patients with COVID-19 infection were assessed for the prognostic value of certain inflammatory indices including the neutrophil to lymphocyte ratio (NLR), monocyte to lymphocyte ratio (MLR), platelet to lymphocyte ratio (PLR), derived NLR (dNLR), systemic inflammation index (SII), mean platelet volume to platelet ratio (MPR), C-reactive protein to lymphocyte ratio (CRP/L), aggregate index of systemic inflammation (AISI), systemic inflammation response index (SIRI), and neutrophil to lymphocyte, platelet ratio (NLPR). Data were correlated to patients' outcome regarding ICU admission, and incidence of mortality. Increased CRP/L ratio in adult COVID-19 cancer patients was significantly associated with inferior survival [152 (19–2253) in non-survivors, compared to 27.4 (0.8–681) in survivors (P=0.033)]. It achieved a sensitivity (60%) and a specificity (90.2%) at a cut-off 152, while it achieved a sensitivity of 60% and specificity 95.1% at a cut-off 252 (AUC 0.795, P=0.033). When combining both CRP/L and NLPR for the prediction of poor outcome in adult cancer patients with COVID19, the sensitivity increased to 80% and the specificity was 70.7% (AUC 0.805, P=0.027). Increased incidence of ICU admission in pediatric cancer patients associated significantly with the severity of covid19 infection, decreased mean corpuscular hemoglobin (MCH) <28.3, increased red cell distribution width (RDW) > 16, lymphopenia < 1.04, pseudo Pelger-Huet appearance, and PLR < 196.4 (P=0.004, P=0.040, P=0.029, P=0.039, P=0.050, and P=0.040; respectively). The mean corpuscular volume (MCV), MCH, and RDW could be useful prognostic markers for poor outcome in COVID-19 pediatric cancer patients (P<0.05 for all). Increased both CRP/L and NLPR associated significantly with poor survival in adult COVID-19 cancer patients, while PLR associated significantly with ICU admission in pediatric COVID-19 cancer patients.
 **Keywords** COVID-19 · Inflammation index · Cancer · Pediatric · PLR · CRP/L and NLPR
 Mona S. Abdellateif
 mona.sayed@nci.cu.edu.eg
@@ -43,42 +37,42 @@ The MCV, MCH, RDW, and lymphopenia could be useful prognostic markers for poor o
 **Acknowledgements** This work was supported by Cairo University, Fund No. 10/2020.
 
 
-## Declarations
+## **Declarations**
 
 **Conflict of interest** All authors declare that there is no possible conflict of interest.
 **Ethical approval** The manuscript protocol had been approved by the institutional review board (IRB) committee of the National Cancer institute, which is in concordance with 2011 Declaration of Helsinki.
 **Informed consent** A written informed consent had been obtained from all participant patients before inclusion in the study.
 
 
-## References
+## **References**
 
-1. WHO. Coronavirus disease 2019 (COVID-19) Situation Report – 76 2020. https://www.who.int/docs/defaultsource/coronaviruse/situation-reports/20200405-sitrep76-covid-19.pdf?sfvrsn=6ecf0977_2. Accessed 6 Apr 2020.
-2. Moujaess E, Kourie HR, Ghosn M. Cancer patients and research during COVID-19 pandemic: a systematic review of current evidence. Crit Rev Oncol Hematol. 2020;150:102972.
-3. Guan WJ, Liang WH, Zhao Y, Liang HR, Chen ZS, et al. Comorbidity and its impact on 1590 patients with COVID-19 in China: a nationwide analysis. Eur Respir J. 2020;55(5):2000547.
+1. WHO. Coronavirus disease 2019 (COVID-19) Situation Report – 76 2020. https://www.who.int/docs/defaultsource/coronaviruse/ situation-reports/20200405-sitrep76-covid-19.pdf?sfvrsn=6ecf0 977_2. Accessed 6 Apr 2020.
+2. Moujaess E, Kourie HR, Ghosn M. Cancer patients and research during COVID-19 pandemic: a systematic review of current evi- dence. Crit Rev Oncol Hematol. 2020;150:102972.
+3. Guan WJ, Liang WH, Zhao Y, Liang HR, Chen ZS, et al. Comor- bidity and its impact on 1590 patients with COVID-19 in China: a nationwide analysis. Eur Respir J. 2020;55(5):2000547.
 4. Liang W, Guan W, Chen R, Wang W, Li J, et al. Cancer patients in SARS-CoV-2 infection: a nationwide analysis in China. Lancet Oncol. 2020;21(3):335–7.
 5. Huang C, Wang Y, Li X, Ren L, Zhao J, Hu Y, Zhang L, Fan G, Xu J, Gu X. Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China. Lancet. 2020;395(10223):497–506.
-6. Guan WJ, Ni ZY, Hu Y, Liang WH, Ou CQ, et al. China medical treatment expert group for Covid-19. Clinical characteristics of coronavirus disease 2019 in China. N Engl J Med. 2020;382(18):1708–20. https://doi.org/10.1056/NEJMoa2002032.
-7. Wang D, Hu B, Hu C, Zhu F, Liu X, Zhang J, Wang B, Xiang H, Cheng Z, Xiong Y. Clinical characteristics of 138 hospitalized patients with 2019 novel coronavirus–infected pneumonia in Wuhan. China JAMA. 2020;323(11):1061–9.
+6. Guan WJ, Ni ZY, Hu Y, Liang WH, Ou CQ, et al. China medi- cal treatment expert group for Covid-19. Clinical character- istics of coronavirus disease 2019 in China. N Engl J Med. 2020;382(18):1708–20. https://doi.org/10.1056/NEJMoa2002032.
+7. Wang D, Hu B, Hu C, Zhu F, Liu X, Zhang J, Wang B, Xiang H, Cheng Z, Xiong Y. Clinical characteristics of 138 hospital- ized patients with 2019 novel coronavirus–infected pneumonia in Wuhan. China JAMA. 2020;323(11):1061–9.
 8. Zhu N, Zhang D, Wang W, Li X, Yang B, Song J, Zhao X, Huang B, Shi W, Lu R, et al. A novel coronavirus from patients with pneumonia in China. N Engl J Med. 2019;2020:10–1056.
-9. Rokni M, Ghasemi V, Tavakoli Z. Immune responses and pathogenesis of SARS-CoV-2 during an outbreak in Iran: comparison with SARS and MERS. Rev Med Virol. 2020;30(3):e2107.
+9. Rokni M, Ghasemi V, Tavakoli Z. Immune responses and patho- genesis of SARS-CoV-2 during an outbreak in Iran: comparison with SARS and MERS. Rev Med Virol. 2020;30(3):e2107.
 10. Ying H, Deng Q, He B, Pan Y, Wang F, Sun H, Chen J, Liu X, Wang S. The prognostic value of preoperative NLR, d-NLR, PLR and LMR for predicting clinical outcome in surgical
 colorectal cancer patients. Med Oncol (Northwood, Lond, Engl). 2014;31(12):305.
-11. Usul E, Şan İ, Bekgöz B, Şahin A. Role of hematological parameters in COVID-19 patients in the emergency room. Biomark Med. 2020;14(13):1207–15.
-12. Peng J, Qi D, Yuan G, Deng X, Mei Y, Feng L, Wang D. Diagnostic value of peripheral hematologicmarkers for coronavirus disease 2019 (COVID-19): a multicenter, cross-sectional study. J Clin Lab Anal. 2020;34:e23475.
-13. Yang A-P, Liu J-P, Tao W-Q, Li H-M. The diagnostic and predictive role of NLR, d-NLR and PLR inCOVID-19 patients. Int Immunopharmacol. 2020;84:106504.
-14. Longbottom ER, Torrance HDT, Owen HC, Fragkou PC, Hinds CJ, Pearse RM, et al. Features of postoperative immune suppression are reversible with interferon gamma and independent of interleukin-6 pathways. Ann Surg. 2016;264:370–7.
+11. Usul E, Şan İ, Bekgöz B, Şahin A. Role of hematological param- eters in COVID-19 patients in the emergency room. Biomark Med. 2020;14(13):1207–15.
+12. Peng J, Qi D, Yuan G, Deng X, Mei Y, Feng L, Wang D. Diag- nostic value of peripheral hematologicmarkers for coronavirus disease 2019 (COVID-19): a multicenter, cross-sectional study. J Clin Lab Anal. 2020;34:e23475.
+13. Yang A-P, Liu J-P, Tao W-Q, Li H-M. The diagnostic and pre- dictive role of NLR, d-NLR and PLR inCOVID-19 patients. Int Immunopharmacol. 2020;84:106504.
+14. Longbottom ER, Torrance HDT, Owen HC, Fragkou PC, Hinds CJ, Pearse RM, et al. Features of postoperative immune suppres- sion are reversible with interferon gamma and independent of interleukin-6 pathways. Ann Surg. 2016;264:370–7.
 15. Sica A, Massarotti M. Myeloid suppressor cells in cancer and autoimmunity. J Autoimmun. 2017;85:117–25.
-16. World Health Organization. Clinical management of severe acute respiratory infection (SARI) when COVID-19 disease is suspected: interim guidance. Geneva: World Health Organization; 2020.
-17. Madhusoodhan PP, Pierro J, Musante J, Kothari P, Gampel B, Appel B, Levy A, et al. Characterization of COVID-19 disease in pediatric oncology patients: the New York-New Jersey regional experience. Pediatr Blood Cancer. 2021;68(3):e28843.
-18. Fois AG, Paliogiannis P, Scano V, Cau S, Babudieri S, Perra R, Ruzzittu G, Zinellu E, Pirina P, Carru C, Arru LB, Fancellu A, Mondoni M, Mangoni AA, Zinellu A. The systemic inflammation index on admission predicts in-hospital mortality in COVID-19 patients. Molecules. 2020;25(23):5725.
-19. Albarrán-Sánchez A, González-Ríos RD, Alberti-Minutti P, Noyola-García ME, Contreras-García CE, Anda-Garay JC, Martínez-Ascencio LE, Castillo-López DJ, Reyes-Naranjo LA, Guízar-García LA, Flores-Padilla G, Ramírez-Rentería C. Association of neutrophil-to-lymphocyte and lymphocyte-to-C-reactive protein ratios with COVID-19-related mortality. Gac Med Mex. 2020;156(6):553–8.
+16. World Health Organization. Clinical management of severe acute respiratory infection (SARI) when COVID-19 disease is suspected: interim guidance. Geneva: World Health Organiza- tion; 2020.
+17. Madhusoodhan PP, Pierro J, Musante J, Kothari P, Gampel B, Appel B, Levy A, et al. Characterization of COVID-19 dis- ease in pediatric oncology patients: the New York-New Jersey regional experience. Pediatr Blood Cancer. 2021;68(3):e28843.
+18. Fois AG, Paliogiannis P, Scano V, Cau S, Babudieri S, Perra R, Ruzzittu G, Zinellu E, Pirina P, Carru C, Arru LB, Fancellu A, Mondoni M, Mangoni AA, Zinellu A. The systemic inflam- mation index on admission predicts in-hospital mortality in COVID-19 patients. Molecules. 2020;25(23):5725.
+19. Albarrán-Sánchez A, González-Ríos RD, Alberti-Minutti P, Noyola-García ME, Contreras-García CE, Anda-Garay JC, Martínez-Ascencio LE, Castillo-López DJ, Reyes-Naranjo LA, Guízar-García LA, Flores-Padilla G, Ramírez-Rentería C. Association of neutrophil-to-lymphocyte and lymphocyte-to-C- reactive protein ratios with COVID-19-related mortality. Gac Med Mex. 2020;156(6):553–8.
 20. Rokni M, Ahmadikia K, Asghari S, Mashaei S, Hassanali F. Comparison of clinical, para-clinical and laboratory findings in survived and deceased patients with COVID-19: diagnostic role of inflammatory indications in determining the severity of illness. BMC Infect Dis. 2020;20(1):869.
-21. Liu J, Li S, Zhang S, Liu Y, Ma L, Zhu J, Xin Y, Wang Y, Yang C, Cheng Y. Systemic immune-inflammation index, neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio can predict clinical outcomes in patients with metastatic non-small-cell lung cancer treated with nivolumab. J Clin Lab Anal. 2019;33(8):e22964.
+21. Liu J, Li S, Zhang S, Liu Y, Ma L, Zhu J, Xin Y, Wang Y, Yang C, Cheng Y. Systemic immune-inflammation index, neutrophil-to-lymphocyte ratio, platelet-to-lymphocyte ratio can predict clinical outcomes in patients with metastatic non- small-cell lung cancer treated with nivolumab. J Clin Lab Anal. 2019;33(8):e22964.
 22. Zhang W, Wang R, Ma W, Wu Y, Maskey N, et al. Systemic immune-inflammation index predicts prognosis of bladder cancer patients after radical cystectomy. Ann Transl Med. 2019;7(18):431.
-23. Huang H, Liu Q, Zhu L, Zhang Y, Lu X, Wu Y, Liu L. Prognostic value of preoperative systemic immune-inflammation index in patients with cervical cancer. Sci Rep. 2019;9(1):3284.
-24. Mehta V, Goel S, Kabarriti R, et al. Case fatality rate of cancer patients with COVID-19 in a New York Hospital System. Cancer Discov. 2020;10(7):935–76.
+23. Huang H, Liu Q, Zhu L, Zhang Y, Lu X, Wu Y, Liu L. Prognos- tic value of preoperative systemic immune-inflammation index in patients with cervical cancer. Sci Rep. 2019;9(1):3284.
+24. Mehta V, Goel S, Kabarriti R, et al. Case fatality rate of cancer patients with COVID-19 in a New York Hospital System. Can- cer Discov. 2020;10(7):935–76.
 25. Atkins S, He F. Chemotherapy and beyond: infections in the era of old and new treatments for hematologic malignancies. Infect Dis Clin North Am. 2019;33(2):289–309.
-26. Williamson EJ, Walker AJ, Bhaskaran K, et al. Factors associated with COVID-19 death in 17 million patients using OpenSAFELY. Nature. 2020;584:430–6.
+26. Williamson EJ, Walker AJ, Bhaskaran K, et al. Factors associ- ated with COVID-19 death in 17 million patients using Open- SAFELY. Nature. 2020;584:430–6.
 27. Ullah W, Basyal B, Tariq S, Almas T, Saeed R, et al. Lymphocyte-to-C-reactive protein ratio: a novel predictor of adverse outcomes in COVID-19. J Clin Med Res. 2020;12(7):415-22.
 28. Acar E, Demir A, Yıldırım B, Kaya MG, Gökçek K. The role of hemogram parameters and C-reactive protein in predicting mortality in COVID-19 infection. Int J Clin Pract. 2021;75(7):e14256.
 29. Chau VQ, Oliveros E, Mahmood K, Singhvi A, Lala A, Moss N, Gidwani U, Mancini DM, Pinney SP, Parikh A. The imperfect cytokine storm: severe COVID-19 with ARDS in a patient on durable LVAD support. JACC Case Rep. 2020;2(9):1315-20.
@@ -118,7 +112,8 @@ respectively, (P = 0.064)]. Also, there was a significant difference between the
 statistical difference between the assessed adult and pediatric patients' groups (Table 2).
 
 
-## Inflammatory indices in adult and pediatric COVID-19 cancer patients
+## **Inflammatory indices in adult and pediatric
+COVID-19 cancer patients**
 
 The median NLR in pediatric patients was 1.889 (IQR 0.1–16.6), while in adults it was 2.838 (IQR 0–30.3, P = 0.345). The median LMR in pediatric patients was 2.072 (IQR 0.1–18.5), and in adults was 2.550 (IQR 0.4–120, P = 0.274). The median PLR in pediatric patients was 196.428 (IQR 4.4–2054.5), and in adults, it was 156
 Bold values indicate statistically significant
@@ -131,14 +126,14 @@ ALT alanine transaminase, AST aspartate transaminase, CRP C- reactive protein, H
 
 Patients were categorized according to their outcome regarding ICU admission and mortality.
 Increased CRP/L ratio in adult COVID-19 cancer patients was significantly associated with inferior survival, as it was 152 (19–2253) in non-survivors, compared to 27.4 (0.8–681) in survivors (*P*=0.033). Other inflammatory indices showed no statistical difference between ICU admitted/non admitted patients nor survivors/non-survivors COVID-19 cancer patients (Table 3).
-Regarding COVID-19 pediatric cancer patients, the association between inflammatory indices and patients’ outcome showed no statistically significant difference between ICU admitted pediatric patients and non-ICU patients. Also, there were no significant differences between survivors
+Regarding COVID-19 pediatric cancer patients, the association between inflammatory indices and patients' outcome showed no statistically significant difference between ICU admitted pediatric patients and non-ICU patients. Also, there were no significant differences between survivors
 and non-survivors in pediatric COVID-19 cancer patients (Table 4).
 The ROC curve analysis of inflammatory indices showed that CRP/L associated significantly with increased mortality in adult COVID-19 cancer patients with a sensitivity of 60% and a specificity of 90.2% at a cut-off 152, while it achieved a sensitivity of 60% and specificity 95.1% at a cut-off 252 (AUC 0.795, *P*=0.033, Fig. 2). While, when combining both CRP/L and NLPR for the prediction of the poor outcome in adult COVID19 cancer patients, the sensitivity increased to 80% and the specificity was 70.7% (AUC 0.805, *P*=0.027, Table 5). However, ROC analysis did not reveal any statistical significance of the assessed other inflammatory indices for predicting mortality in either adult or pediatric COVID-19 cancer patients (Figs. 2 and 3).
 
 
 ## Univariate analysis of risk factors for COVID-19 associated ICU admission in cancer patients
 
-Increased incidence of ICU admission in pediatric cancer patients associated significantly with increased severity of covid19 infection (OR 72, *P*=0.004), as out of the 11 patients who admitted to the ICU, 10 patients had severe COVID-19 infection. Also, increased incidence of ICU admission in pediatric cancer patients associated significantly with decreased MCH below 28.3 (O.R 7.11, *P*=0.040), increased RDW > 16 (OR 12, *P*=0.029). In addition, the degree of lymphopenia (lymphocytes < 1.04) associated significantly with poor prognosis (OR 1.77, *P*=0.039). Similarly, abnormality in neutrophils morphology with pseudo Pelger-Huet appearance associated with dismal outcome (OR 8, *P*=0.050). The PLR as an inflammatory index (< 196.4 vs > 196.4) significantly predicts poor patients’ prognosis (OR 7.11, *P*=0.040, Table 6).
+Increased incidence of ICU admission in pediatric cancer patients associated significantly with increased severity of covid19 infection (OR 72, *P*=0.004), as out of the 11 patients who admitted to the ICU, 10 patients had severe COVID-19 infection. Also, increased incidence of ICU admission in pediatric cancer patients associated significantly with decreased MCH below 28.3 (O.R 7.11, *P*=0.040), increased RDW > 16 (OR 12, *P*=0.029). In addition, the degree of lymphopenia (lymphocytes < 1.04) associated significantly with poor prognosis (OR 1.77, *P*=0.039). Similarly, abnormality in neutrophils morphology with pseudo Pelger-Huet appearance associated with dismal outcome (OR 8, *P*=0.050). The PLR as an inflammatory index (< 196.4 vs > 196.4) significantly predicts poor patients' prognosis (OR 7.11, *P*=0.040, Table 6).
 Bold value indicates statistically significant
 The *P* value is significant if *P* < 0.05
 AISI aggregate index of systemic inflammation, CRP/L C-reactive protein to lymphocyte ratio, dNLR derived neutrophil to lymphocyte ratio, MLR monocyte to lymphocyte ratio, MPR mean platelet volume to platelet ratio, NLPR neutrophil to lymphocyte, platelet ratio, NLR the neutrophil to lymphocyte ratio, PLR platelet to lymphocyte ratio, SII systemic inflammation response index, and SIRI systemic inflammation response index

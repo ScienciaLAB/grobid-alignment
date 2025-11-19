@@ -27,7 +27,7 @@
   },
   "body_text": [
     {
-      "id": "p_8ae467cb",
+      "id": "p_72db46ea",
       "text": "InCoB2017 was co-organized by The University of Technology Sydney, Tsinghua University, Graduate School at Shenzhen and APBioNet [1]. Six keynote and two invited talks covered the latest bioinformatics applications and big data developments in basic and applied biomedical research. The theme of big data-driven bioinformatics and precision medicine was highlighted in a panel discussion on its current status and future. Jianzhu Chen (Koch Institute for Integrative Cancer Research, Massachusetts Institute of Technology) presented bioinformatics-driven immunological research towards the identification of transcription factors in memory CD8 + T cell development, and the screening of bioactive and natural compounds that are able to induce human macrophages into either inflammatory or anti-inflammatory states. Yuelong Shu of the School of Public Health (Shenzhen) at Sun Yat-sen University and WHO Collaborating Center for Reference and Research on Influenza demonstrated how large-scale sequencing of human influenza virus in combination with antigenic surveillance of hemagglutinin using the computational platform PREDAC improved vaccine strain recommendations for China.",
       "coords": [],
       "refs": [
@@ -42,14 +42,14 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_5b1eb61b",
+      "id": "p_b556e24a",
       "text": "Single cell RNA sequencing can reveal small differences among cells which are important to know in understanding of cellular responses to signals and variations among one cell type. Yong Hou (BGI-Shenzhen) gave in his invited talk a comprehensive overview of single cell sequencing, its application in cancer research and potential to improve cancer diagnosis. Limsoon Wong (National University of Singapore) provided insight into reproducibility and coverage issues of mass spectrometry-based proteomics data, and introduced algorithms that produce more robust and biologically meaningful proteomic profiling results.",
       "coords": [],
       "refs": [],
       "head_section": "Introduction"
     },
     {
-      "id": "p_ecbc3343",
+      "id": "p_1cd38b74",
       "text": "Two keynotes covered epigenetic modifications in embryonic stem cells from the perspectives of miRNA regulation and networks of chromatin-related proteins. Xiujie Wang (Institute of Genetics and Developmental Biology, Chinese Academy of Sciences) reported on clusters of miRNAs that were positively correlated with the pluripotency level of embryonic stem cells. One of the miRNAs was involved in a new form of mRNA regulation through N 6 -methyladenosine modification. Alfonso Valencia (Barcelona Supercomputing Center) concentrated in his talk on network-based approaches in epigenomics, evolution and biomedicine on the role of 5-hydroxymethylcytosine as a communication hub in the chromatin network of embryonic stem cells, and concluded with a network property analysis that revealed 2D-EM two-step clustering approach applied to transcriptome and methylome data; filtering produces a feature matrix which is used as input for clustering by modified EM [9].",
       "coords": [],
       "refs": [
@@ -64,7 +64,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_4aad392d",
+      "id": "p_d13b3e09",
       "text": "Deep learning; convolutional neural network (CNN) using gradient boosted feature selection for classification of β-lactamases [10].",
       "coords": [],
       "refs": [
@@ -79,7 +79,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_5219a123",
+      "id": "p_3fa00f05",
       "text": "Bio-molecular networks Prediction of protein complexes from protein-protein interaction networks utilizing gene expression data and protein functional annotations; CPredictor3.0 [11].",
       "coords": [],
       "refs": [
@@ -94,7 +94,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_1c5a9d51",
+      "id": "p_12ca9962",
       "text": "Boolean network model simulation of signaling networks; changes of modularity and robustness by edge-removal mutations [12].",
       "coords": [],
       "refs": [
@@ -109,7 +109,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_fa59b503",
+      "id": "p_8c9154a8",
       "text": "Integrated protein-protein interaction network construction using DIP, Biogrid, Reactome and HPRD data; refinement/correction using relationship of functional similarity and proximity scores [13].",
       "coords": [],
       "refs": [
@@ -124,7 +124,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_7a57889b",
+      "id": "p_169b09b5",
       "text": "Boolean network modeling; topology comparison of gene-gene dynamics influence and gene-gene molecular interaction networks [14].",
       "coords": [],
       "refs": [
@@ -139,7 +139,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_12be19fa",
+      "id": "p_77b9d20c",
       "text": "Integration of gene regulatory network inference with constraint-based metabolic models to simulate growth phenotype and exchange fluxes [15].",
       "coords": [],
       "refs": [
@@ -154,7 +154,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_fe24bbe9",
+      "id": "p_65500a32",
       "text": "Causal relationship detection between gene pairs for short time-series gene expression data (E. coli; yeast) based on lagged-coordinate delay embedding theorem [16].",
       "coords": [],
       "refs": [
@@ -169,7 +169,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_38233b5c",
+      "id": "p_5e9ddf51",
       "text": "Cell fate predictions derived from polynomial modeling of human pancreatic single-cell gene expression data [17].",
       "coords": [],
       "refs": [
@@ -184,7 +184,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_85ac5b6e",
+      "id": "p_acccbf73",
       "text": "Case study of network bi-stability and positive/negative feedback loops in TGF-β1 activation [18].",
       "coords": [],
       "refs": [
@@ -199,7 +199,7 @@
       "head_section": "Introduction"
     },
     {
-      "id": "p_002230a9",
+      "id": "p_78ac9294",
       "text": "Multi-view clustering method with enhanced consensus; breast cancer sub-typing and survival analysis [19].",
       "coords": [],
       "refs": [
@@ -214,7 +214,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_23049fc5",
+      "id": "p_605b9e82",
       "text": "Network hubs as prognostic signatures in ovarian cancer, breast cancer and glioblastoma multiforme selected by Cox regression for correlating DNA methylation levels with outcome [20].",
       "coords": [],
       "refs": [
@@ -229,7 +229,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_2289b8d1",
+      "id": "p_f9cce4aa",
       "text": "Analysis pipeline in Python to classify tumors using a supervised machine-learning algorithm that predicts mutation status based on transcriptional patterns [21].",
       "coords": [],
       "refs": [
@@ -244,7 +244,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_ea07d4a5",
+      "id": "p_c2f7829a",
       "text": "Breast cancer outcome predictions from microarray data using Hadamard kernel [22].",
       "coords": [],
       "refs": [
@@ -259,7 +259,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_0c9ce52c",
+      "id": "p_b67ef3ee",
       "text": "Application of node-weighted Steiner tree approach to identify proteins and protein-protein interactions in PI3K/Akt and MAPK signaling pathways; subnetwork identification [23].",
       "coords": [],
       "refs": [
@@ -274,7 +274,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_4cf6da87",
+      "id": "p_575b8d6b",
       "text": "Tensor decomposition-based unsupervised feature extraction from gene expression data infers genes that induce post-traumatic stress disorder-mediated heart diseases and potential therapeutic targets [24].",
       "coords": [],
       "refs": [
@@ -289,7 +289,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_a7c84696",
+      "id": "p_a72f6540",
       "text": "Graph regression-based approach which creates a unified framework for predicting binary, discrete and continued lncRNA-disease associations [25].",
       "coords": [],
       "refs": [
@@ -304,7 +304,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_1caf2192",
+      "id": "p_60d6eba3",
       "text": "Network consistency projection for human microbe-disease association predictions assuming that microbes with similar functions may have similar associated/not associated patterns with similar diseases [26].",
       "coords": [],
       "refs": [
@@ -319,7 +319,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_2f70a36e",
+      "id": "p_17044559",
       "text": "Target control problem with objectives-guided optimization algorithm to identify drivers (e.g. drug target nodes or network biomarkers) controlling targets in disease-associated networks [27].",
       "coords": [],
       "refs": [
@@ -334,7 +334,7 @@
       "head_section": "Cancer and disease informatics"
     },
     {
-      "id": "p_04833117",
+      "id": "p_eabc385b",
       "text": "Ligand-based quantitative structure-activity relationship modeling using Random Forest for drug target identification; web server application [28].",
       "coords": [],
       "refs": [
@@ -349,7 +349,7 @@
       "head_section": "Drug-target interactions and drug efficacy"
     },
     {
-      "id": "p_a03403d4",
+      "id": "p_c8500184",
       "text": "Whole-body physiologically based pharmacokinetic modelling using constraint-based perturbation analysis with cluster Newton method; can handle mixed patient-dependent and patient-independent parameters [29].",
       "coords": [],
       "refs": [
@@ -364,7 +364,7 @@
       "head_section": "Drug-target interactions and drug efficacy"
     },
     {
-      "id": "p_3c6b2272",
+      "id": "p_0290bbca",
       "text": "Ternary status based integer linear programming approach for MCF7 breast cancer cell line specific pathway network reconstruction and prediction of treatment efficacy of compounds using prior knowledge of literature and phosphoproteomic data [30].",
       "coords": [],
       "refs": [
@@ -379,7 +379,7 @@
       "head_section": "Drug-target interactions and drug efficacy"
     },
     {
-      "id": "p_cacf8a2e",
+      "id": "p_489963ab",
       "text": "Core pharmacophore anchor model screening of FDA drugs to identify candidate dengue virus NS3 protease inhibitors [31].",
       "coords": [],
       "refs": [
@@ -394,7 +394,7 @@
       "head_section": "Drug-target interactions and drug efficacy"
     },
     {
-      "id": "p_7978132c",
+      "id": "p_6865fa97",
       "text": "Dependency-based deep neural network model for drug-drug interaction feature extraction form Drug Bank [32].",
       "coords": [],
       "refs": [
@@ -409,7 +409,7 @@
       "head_section": "Drug-target interactions and drug efficacy"
     },
     {
-      "id": "p_463f7716",
+      "id": "p_0e98b2c4",
       "text": "Prediction of human transcriptional target genes using open chromatin regions, ChIP-seq data and transcription factor binding sites [33].",
       "coords": [],
       "refs": [
@@ -424,7 +424,7 @@
       "head_section": "Gene expression and regulation"
     },
     {
-      "id": "p_c4f98ab9",
+      "id": "p_e960dc48",
       "text": "Identification of phased secondary small interfering RNAs and miRNAs targeting PHAS loci in Panax notoginseng [34].",
       "coords": [],
       "refs": [
@@ -439,7 +439,7 @@
       "head_section": "Gene expression and regulation"
     },
     {
-      "id": "p_cec3d310",
+      "id": "p_f8a33919",
       "text": "Identification candidate tissue-specific circRNAs using bi-clustering of RNA-Seq-derived expression profiles [35].",
       "coords": [],
       "refs": [
@@ -454,7 +454,7 @@
       "head_section": "Gene expression and regulation"
     },
     {
-      "id": "p_32c8a53e",
+      "id": "p_a953f610",
       "text": "Multi-factor analysis of differential co-expression of breast cancer microarray data; identified differentially co-expressed sets containing ESR1 and CXCL13 [36]. Random Forest approach that uses motif combinations in prediction of cell-type-specific transcription factor binding sites [37].",
       "coords": [],
       "refs": [
@@ -476,7 +476,7 @@
       "head_section": "Gene expression and regulation"
     },
     {
-      "id": "p_d3bff5e3",
+      "id": "p_7b6b9d1a",
       "text": "Discriminant filter bank approach for extracting EEG signal features using common spatial patterns; low misclassification rate [38].",
       "coords": [],
       "refs": [
@@ -491,7 +491,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_5484e17f",
+      "id": "p_75bbdc08",
       "text": "MatQuantify is a software for assessment of fluorescence microscopy images of mitotic spindles and their architecture changes [39].",
       "coords": [],
       "refs": [
@@ -506,7 +506,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_5105aa6f",
+      "id": "p_a40d4a9c",
       "text": "Phytoplankton and zooplankton image classification using a non-linear multiple kernel learning approach [40].",
       "coords": [],
       "refs": [
@@ -521,7 +521,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_6f2511d6",
+      "id": "p_f700554a",
       "text": "Immuno-informatics Computational methodology pipeline to process, predict and analyze potential T cell epitopes using influenza A, dengue, West Nile hepatitis A and HIV-1 virus sequence data [41].",
       "coords": [],
       "refs": [
@@ -536,7 +536,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_1a9b9706",
+      "id": "p_f31b5848",
       "text": "NetCTL-bases predictions of HLA-A2, -A3 and -B7 supertype-restricted Zaire ebolavirus T cell epitope canidates [42].",
       "coords": [],
       "refs": [
@@ -551,7 +551,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_cf4737bb",
+      "id": "p_12ed162e",
       "text": "Agent based-model to simulate citrus-derived flavones as vaccine adjuvants against human papilloma virus 16; mouse in vivo result confirmation [43].",
       "coords": [],
       "refs": [
@@ -566,7 +566,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_8dc822eb",
+      "id": "p_d0ad2a90",
       "text": "Investigation of differences in cellular A-to-I RNA editing activities upon infection with influenza A virus H1N1 and H3N2 [44].",
       "coords": [],
       "refs": [
@@ -581,7 +581,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_307f93b9",
+      "id": "p_fbb3894e",
       "text": "RNA-Seq based analysis of differential innate immune response of RNA-Seq human cells infected with H1N1,H3N1, H5N1, HALo mutant and H7N9 and chicken and quail cells infected with H5N1 and H5N2 [45].",
       "coords": [],
       "refs": [
@@ -596,7 +596,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_bb96f4ec",
+      "id": "p_32f8dc61",
       "text": "Cellular RNA editing analysis of C. albicans infected human epithelial cell lines and mouse in vivo infected tongue and kidney tissues [46].",
       "coords": [],
       "refs": [
@@ -611,7 +611,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_7e6033a0",
+      "id": "p_861b400b",
       "text": "Meta-genomics 16sPIP analysis pipeline for classification of 16S rDNA NGS data and screening of 346 clinically relevant pathogens [47].",
       "coords": [],
       "refs": [
@@ -626,7 +626,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_93c573e7",
+      "id": "p_ab1f930c",
       "text": "CoMet binning workflow was used to assess contig coverage in combination with GC content for automated binning of a single and multi-strain metagenomic samples [48].",
       "coords": [],
       "refs": [
@@ -641,7 +641,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_54babba5",
+      "id": "p_f813f007",
       "text": "Metagenomic and -transcriptomic analysis of oolong teas to identify dominant microbial species and their anti-microbial peptides [49].",
       "coords": [],
       "refs": [
@@ -656,7 +656,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_ab06f4e7",
+      "id": "p_69561223",
       "text": "Computational pipeline ezTree infers marker genes and maximum likelihood phylogenetic trees from uncultivated prokaryotic genomes [50].",
       "coords": [],
       "refs": [
@@ -671,7 +671,7 @@
       "head_section": "Imaging"
     },
     {
-      "id": "p_825ac622",
+      "id": "p_e6299560",
       "text": "GTZ is a fast and lossless compression tool for cloud computing of FASTQ files; data transmission can overlap with compression; [51].",
       "coords": [],
       "refs": [
@@ -686,7 +686,7 @@
       "head_section": "NGS genomics and transcript-omics"
     },
     {
-      "id": "p_ac777e10",
+      "id": "p_2e555ff1",
       "text": "Coverage-dependent (from RNA sample concentration) RNA-Seq approach using a Bayesian method that infers the posterior distribution of a true gene count [52].",
       "coords": [],
       "refs": [
@@ -701,7 +701,7 @@
       "head_section": "NGS genomics and transcript-omics"
     },
     {
-      "id": "p_214f6ff8",
+      "id": "p_a626ac26",
       "text": "GT-WGS is a distributed whole-genome computing system based on Amazon Web Service cloud computing platform [53].",
       "coords": [],
       "refs": [
@@ -716,7 +716,7 @@
       "head_section": "NGS genomics and transcript-omics"
     },
     {
-      "id": "p_cd3bbd7d",
+      "id": "p_76fb9541",
       "text": "Pan-genome tool PGAP-X is a cross-platform software to analyze and visualize genome structure dynamics and and gene content [54].",
       "coords": [],
       "refs": [
@@ -731,7 +731,7 @@
       "head_section": "NGS genomics and transcript-omics"
     },
     {
-      "id": "p_b1b46ba6",
+      "id": "p_c8b85c93",
       "text": "Pará rubber (H. brasiliensis) genome transcriptome database [55].",
       "coords": [],
       "refs": [
@@ -746,7 +746,7 @@
       "head_section": "NGS genomics and transcript-omics"
     },
     {
-      "id": "p_4304ca92",
+      "id": "p_79bac605",
       "text": "InfAcrOnt tool can calculate similarities between terms across different ontologies and support the identifcation of novel relationships [56].",
       "coords": [],
       "refs": [
@@ -761,7 +761,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_80e47450",
+      "id": "p_52bd7116",
       "text": "CroGO2 is an iterative ranking-based method that measures similarities of cross-categories GO terms using GO term level and interaction information in gene co-function networks [57].",
       "coords": [],
       "refs": [
@@ -776,7 +776,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_3fc22f0c",
+      "id": "p_3df88a8c",
       "text": "Ontology of Chinese Medicine for Rheumatism represents 26 anti-rheumatism Chinese drugs together with their chemical ingredients, adverse effects and related information [58].",
       "coords": [],
       "refs": [
@@ -791,7 +791,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_77222c8c",
+      "id": "p_9eeaeeb5",
       "text": "Post-translational modification sites MDD-Carb is a tool for prediction of carbonylation sites utilizes maximal dependence decomposition and profile hidden Markov models [59].",
       "coords": [],
       "refs": [
@@ -806,7 +806,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_33e2c2ba",
+      "id": "p_a00d7ad8",
       "text": "SUCCESS is a SVM-based tool that predicts succinylation sites using structural and evolutionary information of amino acids [60].",
       "coords": [],
       "refs": [
@@ -821,7 +821,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_4be3bab4",
+      "id": "p_3d4aa4db",
       "text": "CruxPTM is a platform for structure-based analysis post-translational modifications in context of PPI and drug binding [61].",
       "coords": [],
       "refs": [
@@ -836,7 +836,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_0a62167f",
+      "id": "p_fa621cd6",
       "text": "Structural bio-informatics Molecular dynamics analysis of charge states of balanol analogues that are ATP competitive inhibitors but nonselective for protein kinases A and C [62].",
       "coords": [],
       "refs": [
@@ -851,7 +851,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_d2f9cecc",
+      "id": "p_5629a287",
       "text": "DeepSacon tool is a sparse autoencoder-based deep neural network to predict solvent accessibility and contact numbers [63].",
       "coords": [],
       "refs": [
@@ -866,7 +866,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_6a76627e",
+      "id": "p_646f1297",
       "text": "R3D-BLAST2 is an improved search tool for similar RNA 3D substructures that can handle mmCIF files [64].",
       "coords": [],
       "refs": [
@@ -881,14 +881,14 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_37b8f46a",
+      "id": "p_deda9a3e",
       "text": "inverse as well as direct co-morbidities between Alzheimer's disease, glioblastoma and lung cancer. Saman Halgamuge (The Australian National University) and Mindy Shi (University of North Carolina at Charlotte) offered in their presentations an impressive demonstration of deep learning applications. Saman Halgamuge showed in his keynote successful applications of unsupervised deep learning in the areas of direct drug-brain interactions, drug repositioning and multi-electrode array workflow applications for screening pharmacological compounds. Mindy Shi utilized deep learning to construct predictive models for quantitative trait locus network analysis using genomic and interactome data.",
       "coords": [],
       "refs": [],
       "head_section": "Ontologies"
     },
     {
-      "id": "p_8925f8f2",
+      "id": "p_c06bb29f",
       "text": "The Annual General Meeting of APBioNet on September 20th was opened with the President's Report. Among the reporting items was a new simplified membership fee structure with details available at APBioNet website [2], and plans to utilize BioRxiv preprint server [3] and its feature to transfer manuscripts to partnering journals for article submissions related to InCoB or InSyB (International Symposium of Bioinformatics). The winner of the bid for InCoB2018, Shandar Ahmad, introduced next year's conference venue at Jawaharlal Nehru University, New Delhi [4]. Jim Hogan (Queensland University of Technology) presented an Expression of Interest (EOI) to host InCoB2019 or InCoB2020 at Gold Coast, Australia. Parties interested in hosting InCoB or InSyB as stand-alone, joint or back-toback events are encouraged to submit an EOI through APBioNet's website [5].",
       "coords": [],
       "refs": [
@@ -910,7 +910,7 @@
       "head_section": "Ontologies"
     },
     {
-      "id": "p_76b61e16",
+      "id": "p_97b73d9c",
       "text": "In total 152 manuscripts were submitted through Easy-Chair conference management system [6] for consideration for publication as InCoB2017 supplement articles in Bioinformatics, BMC Genomics, BMC Bioinformatics, BMC Systems Biology, BMC Medical Genomics, IEEE/ ACM Transactions on Computational Biology and Bioinformatics (TCBB), Journal of Bioinformatics and Computational Biology (JBCB) or PeerJ. After peer review by at least two reviewers of the Program Committee comprising 121 members, supported by 27 external sub-reviewers (Additional file 1), 65 (42.7%) manuscripts were provisionally accepted in revised form before the conference, pending final editorial approval. Fifty-seven articles are published in InCoB2017 supplement issues of BMC Bioinformatics (22) BMC Medical Genomics (7), BMC Systems Biology (14) and BMC Genomics (14). Eight articles will appear in PeerJ (1), JBCB (3), TCBB (3) and Bioinformatics (1). Best Paper Awards in the categories Gold, Silver and Bronze were given to authors of 28 manuscripts (Additional file 2). The articles included in the four BMC supplement issues are briefly summarized in Table 1 according to 12 topic groups arranged in alphabetical order.",
       "coords": [],
       "refs": [
@@ -946,7 +946,7 @@
       "head_section": "Manuscript submission and review"
     },
     {
-      "id": "p_dd4405d0",
+      "id": "p_1a886c1d",
       "text": "The potpourri of bioinformatics research output showcased at InCoB2017 reflects APBioNet's goal to cater to a diverse range of practitioners and developers in the field. One of the highly cited articles of the InCoB conference series is an evaluation of human protein-protein interaction data in the public domain by Mathivanan et al. [7] with an average of ten citations per year. The paper was presented at InCoB2006 in New Delhi where next year's conference will be held.",
       "coords": [],
       "refs": [
@@ -961,69 +961,69 @@
       "head_section": "Conclusion"
     },
     {
-      "id": "p_37bf221a",
+      "id": "p_6bf78746",
       "text": "Additional file 1: List of InCoB2017 Reviewers. (PDF 52 kb) Additional file 2: InCoB2017 Best Paper Awards. (PDF 73 kb) Center, National Institute of Advanced Industrial Science and Technology, Tokyo 135-0064, Japan. 5 School of Data Sciences, Perdana University, 43400 Serdang, Malaysia. 6 Department of Chemistry and Biomolecular Sciences, Macquarie University, Sydney, NSW 2109, Australia.",
       "coords": [],
       "refs": [],
       "head_section": "Additional files"
     },
     {
-      "id": "p_2f983ceb",
+      "id": "p_125265e4",
       "text": "Published: 19 January 2018",
       "coords": [],
       "refs": [],
       "head_section": "Additional files"
     },
     {
-      "id": "p_f95bead9",
+      "id": "p_3768e1b4",
       "text": "We thank all reviewers and volunteering students and staff of Graduate School at Shenzen, Tsinghua University for their time and effort. We also thank Precision Medicine Research Center of Taihe Hospital (Hubei), School of Public Health (Shenzhen) at Sun Yat-sen University, School of Electrical and Information Engineering at Anhui University of Technology and International Society for Computational Biology for supporting InCoB2017.",
       "coords": [],
       "refs": [],
       "head_section": "Acknowledgements"
     },
     {
-      "id": "p_4a8eb56b",
+      "id": "p_96992f0d",
       "text": "The publication charge for this article was funded by APBioNet Ltd., Singapore. The funder had no role in the decision to publish or preparation of the manuscript.",
       "coords": [],
       "refs": [],
       "head_section": "Funding"
     },
     {
-      "id": "p_57bf785d",
+      "id": "p_5eacb6df",
       "text": "Not applicable.",
       "coords": [],
       "refs": [],
       "head_section": "Availability of data and materials"
     },
     {
-      "id": "p_bc10d348",
+      "id": "p_916dc2ab",
       "text": "This article has been published as part of BMC Genomics Volume 19 Supplement 1, 2018: 16th International Conference on Bioinformatics (InCoB 2017): Genomics. The full contents of the supplement are available online at https://bmcgenomics.biomedcentral.com/articles/supplements/ volume-19-supplement-1.",
       "coords": [],
       "refs": [],
       "head_section": "About this supplement"
     },
     {
-      "id": "p_61bb8ece",
+      "id": "p_a75d9a7e",
       "text": "Authors' contributions CS and SR wrote manuscript. JL and LM organized the conference. CS, PH, MFS and SR managed reviewer assignments and communication with authors. All authors read and approved the final manuscript.",
       "coords": [],
       "refs": []
     },
     {
-      "id": "p_d059f461",
+      "id": "p_533b3450",
       "text": "Not applicable.",
       "coords": [],
       "refs": [],
       "head_section": "Ethics approval and consent to participate"
     },
     {
-      "id": "p_279a0958",
+      "id": "p_54908161",
       "text": "Competing interests CS, PH and MFS are elected office bearers of APBioNet. SR is a member of the Board of Directors of APBioNet Ltd., Singapore. All other authors have declared that no competing interests exist.",
       "coords": [],
       "refs": [],
       "head_section": "Consent for publication Not applicable."
     },
     {
-      "id": "p_e01d3ada",
+      "id": "p_55e5edc8",
       "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
       "coords": [],
       "refs": [],

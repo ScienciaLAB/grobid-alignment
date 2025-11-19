@@ -1,19 +1,14 @@
-## Results of a Pilot Investigation
+## ABSTRAIT
 
-Stephen L. Aita,*† PhD, Rohan Muchintala,‡ MPH, Advith Suresh,‡ MD, MS, Suraj Patel,‡ MPH, Benjamin Schuler,§ MS, ATC, and Jonathan D. Lichtenstein,*‡||¶ PsyD, MBA
-*Investigation performed at Dartmouth College, Hanover, New Hampshire, USA*
 **Background:** Considering the multifaceted consequences of improperly managed sport-related concussions (SRCs) in American football, identifying efficacious prevention measures for enhancing player safety is crucial.
 **Purpose:** To investigate the association of primary prevention measures (no-tackle practices and using a mobile tackling dummy in practice) with the frequency of SRCs within college football programs in the United States.
 **Study Design:** Descriptive epidemiology study.
 **Methods:** In this pilot study, we analyzed the frequency of new SRCs recorded during various settings (total, in preseason, in season, in practice, and game) across 14 seasons (2007-2019 and 2021) for Dartmouth College and across 7 seasons (2013-2019) for the 7 other teams in the Ivy League men's athletic football conference. Trends between seasons and the number of SRCs sustained were examined using correlations and basic descriptive statistics. We also examined SRC frequency in relation to primary prevention measures (no-tackle practices, use of mobile tackling dummies during practice) in the Dartmouth College football program, and we compared SRCs with regard to the no-tackle practice policy in the other Ivy League teams.
 **Results:** There was a statistically significant reduction in the number of SRCs over the seasons studied, with the strongest finding observed for Dartmouth College in-game SRCs ($r = -0.52; P = .029$). Relatedly, the strongest between-season effect was seen for the Dartmouth College practice policy on in-game SRCs ($\eta^2 = 0.510; P = .01$). The use of mobile tackling dummies was found to be independently associated (adjusting for no-tackle practice) with a lower number total ($\beta = -0.53; P = .049$), in-season ($\beta = -0.63; P = .023$), and in-game ($\beta = -0.79; P = .003$) SRCs. While seasons with the no-tackle practice were not meaningfully associated with SRCs for Dartmouth College, stronger trends were observed in the other Ivy League teams, such that seasons with this policy were associated with lower SRC prevalence.
 **Conclusion:** Our data indicate that the use of the mobile tackling dummy in practice was related to the reduced number of SRCs sustained at multiple settings during the football season. To a lesser extent, the no-tackle practice policy was also associated with a reduced number of SRCs.
-**Keywords:** college football; head injury; prevention; sports medicine; sport-related concussion
+
 Concussion is a public health concern, with approximately 3.8 million occurring in the United States every year.⁹ As a brain injury, concussions can acutely disrupt several areas of functioning—including physiological, cognitive, academic, vestibular, oculomotor, sleep, social, and
 emotional domains.¹⁴ When not properly treated, concussions can have chronic implications in both the medical and economic realms.⁵,¹⁰ Indeed, delay of evidence-based treatment/management of concussion may result in a prolonged course of recovery from the complex multidomain sequela (ie, postconcussion syndrome).⁶ The rate of post-concussion syndrome can vary from 40% to 80% in the weeks after injury, 50% up to 3 months after injury, and 10% to 15% at 12 months after injury and beyond.¹,³ To illustrate economic ramifications, health care utilization
-The Orthopaedic Journal of Sports Medicine, 12(2), 23259671241228316
-DOI: 10.1177/23259671241228316
-© The Author(s) 2024
 costs within the Veterans Health Administration system among veterans with history of traumatic brain injury in the year 2009 were 4 times higher than those without.¹⁸ Moreover, base rates of psychiatric (89%) and complex pain syndromes (70%) were considerable among veterans with traumatic brain injury, and, predictably, the financial burden was highest among them.¹⁸ In this context, head injury prevention efforts are crucial.
 In football, sport-related concussion (SRC) is one of the most common injuries.¹¹ Increased attention has also been devoted to head impact exposure in football, not just concussion, as repeated head impacts may influence long-term brain health.¹² More recent empirical evidence indicates a robust positive association between higher postconcussion symptom burden in the acute injury period and slower functional recovery.⁸ To this end, research on acute impact and recovery has fueled policy changes to improve player safety¹⁶,¹⁷,¹⁹; nonetheless, these measures have yielded variable results. Not surprisingly, the frequency and intensity of college football practices are positively associated with odds of head impact and subsequent SRC such that athletes who are exposed to frequent sessions with intense physical contact are at an increased risk for these adverse health outcomes.¹⁶ The follow-up empirical investigation of the effect of reduced practice sessions in the National Collegiate Athletic Association (NCAA) Division I football teams provided mixed results regarding mitigating head impact burden but highlighted additional parameters of importance: duration and physical intensity of practice sessions.¹⁷ Other studies have observed promising trends of reduced physical impact and resultant SRCs through practice and in-game policy changes in youth and collegiate football, such as implementing safe tackling techniques in practices (ie, vertical, head-up tackling style) using tackle dummies¹⁵ and modifying kickoff return rules.¹⁹
 In 2016, all Ivy League football programs agreed to eliminate player-on-player tackling during practice to reduce head injuries during in-season practices.² One Ivy League program, Dartmouth College, banned player-on-player tackling in 2010 as part of a primary prevention (ie, interventions, in this context, to prevent a play from sustaining an SRC) approach to player safety. In 2015, the Dartmouth Big Green Football Team introduced a mobile tackling dummy (Mobile Virtual Player [MVP] | Drive; MVP Robotics) into their practice routine. Using a tackling dummy that moves is purportedly designed to
@@ -34,6 +29,8 @@ We studied SRCs within and across men's football seasons for the Ivy League coll
 ## Outcome Measures
 
 The primary unit of analysis (dependent variable) was the number of SRCs sustained. We examined the SRCs
+<sup>a</sup>SRC, sports-related concussion. Dashes indicate areas where data were not available.
+<sup>b</sup>For convenience and to facilitate comparison of data from the 7 other Ivy League teams to those of Dartmouth College, the frequency of SRCs was formatted as mean ± SD.
 sustained during the following settings: total (preseason practice + regular-season total), in-preseason (preseason practice), in-season (regular season competition + practice), in-practice (regular season practice), and in-game (regular-season competition).
 To explore the effects of specific practice policies on the number of SRCs sustained within a particular outcome setting (eg, total, in-season, in-game), the seasons were also coded for whether the practice was no-tackle (±tackling) and/or whether mobile tackling dummies were used (±dummies). Dartmouth College implemented no-tackle practices starting in 2010; the other Ivy League teams did so starting in 2016. Dartmouth College added mobile tackling dummies in 2015. No information on using the mobile tackling dummy from other schools was available. Across all analyses, a number of SRCs were analyzed within each outcome setting.
 
@@ -52,19 +49,20 @@ We hypothesized that the frequency of SRCs would be lower during the seasons whe
 
 ## Dartmouth College
 
-Table 1 presents basic descriptive information for the number of SRCs sustained in each outcome setting across the 2007-2021 seasons for Dartmouth College. The number of SRCs for Dartmouth College ranged from 2 to 12 across the 14 seasons analyzed. Correlation analysis showed strong trends of a negative association between season and total (*r* = −0.355, in-season (*r* = −0.416), and in-game (*r* = −0.517) SRCs, such that as the seasons progressed, the frequency of SRCs in each of these settings tended to decline (see Table 2 for all *r* values and Figure 1A for graphical representation of this trend for total SRCs).
-ªSRC, sports-related concussion.
-ᵇP < .05.
-ᶜP < .01.
-ᵈP < .001.
-ᵉP < .10.
+Table 1 presents basic descriptive information for the number of SRCs sustained in each outcome setting across the 2007-2021 seasons for Dartmouth College. The number of SRCs for Dartmouth College ranged from 2 to 12 across the 14 seasons analyzed. Correlation analysis showed strong trends of a negative association between season and total (*r* = -0.355, in-season (*r* = -0.416), and in-game (*r* = -0.517) SRCs, such that as the seasons progressed, the frequency of SRCs in each of these settings tended to decline (see Table 2 for all *r* values and Figure 1A for graphical representation of this trend for total SRCs).
+<sup>a</sup>SRC, sports-related concussion.
+<sup>b</sup>P < .05.
+<sup>c</sup>P < .01.
+<sup>d</sup>P < .001.
+<sup>e</sup>P < .10.
 Because of limited statistical power (n = 14 seasons for analysis), the only association that reached statistical significance was for in-game SRCs (P = .029). Nevertheless, these associations fell well above the Ferguson⁷ criteria
 for a practically significant effect and were broadly of moderate strength.
 Table 3 presents descriptive and comparative data for SRCs in Dartmouth College as a function of the primary
-ªBold *P* values indicate statistical significance (*P* < .05). SRC, sports-related concussion.
-ᵇSeasons for practice policy: a = 2007-2009 (n = 3); b = 2010-2014 (n = 5); and c = 2015-2019 and 2021 (n = 6).
+<sup>a</sup>Bold P values indicate statistical significance (P < .05). SRC, sports-related concussion.
+
+<sup>b</sup>Seasons for practice policy: a = 2007-2009 (n = 3); b = 2010-2014 (n = 5); and c = 2015-2019 and 2021 (n = 6).
 prevention policy in use. Analysis indicated a significant effect of year on in-game SRCs ($\eta^2$ = 0.510; *P* = .010). In-season SRCs trended toward significance ($\eta^2$ = 0.327; *P* = .057), and this model, along with total SRCs ($\eta^2$ = 0.241), produced practically significant effects (ie, those that are considered clinically meaningful according to the Ferguson criteria⁷). Pairwise comparisons showed that the policy of –tackling/+dummies yielded significantly lower in-season and in-game SRCs versus –tackling/dummies (*P* = .032 and *P* = .004, respectively). Total SRCs trended toward significance (*P* = .066), with a weaker trend of lower SRCs with –tackling/+dummies versus +tackling/–dummies regarding total (*P* = .080), in-season (*P* = .080), and in-game (*P* = .067) SRCs.
-Table 4 presents multivariable generalized linear models testing the relative associations of no-tackle practices and mobile tackling dummy use with SRC frequency. These revealed incremental validity in the latter versus the former variable. That is, the no-tackle practice was not significant in any model, whereas the mobile tackling dummy was significantly and independently predictive of total ($\beta$ = –0.53; *P* = .049), in-season ($\beta$ = –0.63; *P* = .023), and in-game ($\beta$ = –0.79; *P* = .003) SRCs. The no-tackle practice yielded a practically significant effect in predicting lower in-game SRCs when adjusting for mobile tackling dummy use, although this was nonsignificant ($\beta$ = –0.26; *P* = .150). Notably, the variance of SRCs accounted for in these models ($R^2$ = 0.24, 0.33, and 0.51, respectively) was well above what may be considered practically
+Table 4 presents multivariable generalized linear models testing the relative associations of no-tackle practices and mobile tackling dummy use with SRC frequency. These revealed incremental validity in the latter versus the former variable. That is, the no-tackle practice was not significant in any model, whereas the mobile tackling dummy was significantly and independently predictive of total (β = –0.53; *P* = .049), in-season (β = –0.63; *P* = .023), and in-game (β = –0.79; *P* = .003) SRCs. The no-tackle practice yielded a practically significant effect in predicting lower in-game SRCs when adjusting for mobile tackling dummy use, although this was nonsignificant (β = –0.26; *P* = .150). Notably, the variance of SRCs accounted for in these models ($R^2$ = 0.24, 0.33, and 0.51, respectively) was well above what may be considered practically
 significant, suggesting that these effects go beyond statistical significance in their potential for observable impact in clinical practice.⁷
 
 
@@ -102,26 +100,3 @@ was observed in the rest of the Ivy League. Significantly, the addition of a mob
 ## ACKNOWLEDGMENT
 
 The authors acknowledge Carolyn McGovern and Robin Harris at the Ivy League, along with Doug Wiebe from the Ivy League–Big Ten Epidemiology of Concussion Study group, for providing some of the data for this study. The findings and conclusions in this presentation are those of the authors and do not necessarily represent the views of Dartmouth College Athletics, the Ivy League, or the Ivy League–Big Ten Epidemiology of Concussion Study. Finally, the authors acknowledge Coach Buddy Teevens, who pioneered the no-tackle approach to football practice and continued to innovate primary prevention in concussion with the development of the mobile tackling dummy. His work in injury prevention leaves his unquestioned legacy as one of the greatest ambassadors for football and player safety.
-
-
-## REFERENCES
-
-1. Alves W. Natural history of post-concussive signs and symptoms. *Physical Medicine and Rehabilitation: State of the Arts Reviews*. 1992;6:21-32.
-2. Belson K. Ivy League moves to eliminate tackling at football practices. *New York Times*. Published March 1, 2016. Accessed July 28, 2023. https://www.nytimes.com/2016/03/02/sports/ncaa-football/ivy-league-moves-to-eliminate-tackling-at-practices.html
-3. Binder LM, Rohling ML, Larrabee GJ. A review of mild head trauma. Part I: meta-analytic review of neuropsychological studies. *J Clin Exp Neuropsychol*. 1997;19(3):421-431.
-4. Bookbinder HA, Houston MN, Peck KY, et al. Factors associated with delayed concussion reporting by United States Service Academy cadets. *J Athl Train*. 2020;55(8):843-849.
-5. Corwin DJ, Master CL, Grady MF, Zonfrillo MR. The economic burden of pediatric postconcussive syndrome. *Clin J Sport Med*. 2020;30(5):E154-E155.
-6. Dhandapani TPM, Garg I, Tara A, et al. Role of the treatment of post-concussion syndrome in preventing long-term sequelae like depression: a systematic review of the randomized controlled trials. *Cureus*. 2021;13(9):e18212.
-7. Ferguson CJ. An effect size primer: a guide for clinicians and researchers. *Prof Psychol Res Pr*. 2009;40(5):532-538.
-8. Iverson GL, Terry DP, Maxwell B, Zafonte R, Berkner PD, Cook NE. Greater acute concussion symptoms are associated with longer recovery times in NCAA Division III collegiate athletes. *Front Neurol*. 2022;12:801607.
-9. Langlois JA, Rutland-Brown W, Wald MM. The epidemiology and impact of traumatic brain injury: a brief overview. *J Head Trauma Rehabil*. 2006;21(5):375-378.
-10. Leddy JJ, Baker JG, Willer B. Active rehabilitation of concussion and post-concussion syndrome. *Phys Med Rehabil Clin N Am*. 2016;27(2):437-454.
-11. McCrory P, Meeuwisse WH, Aubry M, et al. Consensus statement on concussion in sport: the 4th International Conference on Concussion in Sport held in Zurich, November 2012. *Br J Sports Med*. 2013;47(5):250-258.
-12. Mez J, Daneshvar DH, Kiernan PT, et al. Clinicopathological evaluation of chronic traumatic encephalopathy in players of American football. *JAMA*. 2017;318(4):360-370.
-13. Putukian M, D'Alonzo BA, Campbell-McGovern CS, Wiebe DJ. The Ivy League–Big Ten Epidemiology of Concussion Study: a report on methods and first findings. *Am J Sports Med*. 2019;47(5):1236-1247.
-14. Reynolds E, Collins MW, Mucha A, Troutman-Ensecki C. Establishing a clinical service for the management of sports-related concussions. *Neurosurgery*. 2014;75(suppl):S71-S81.
-15. Schussler E, Jagacinski RJ, White SE, Chaudhari AM, Buford JA, Onate JA. The effect of tackling training on head accelerations in youth American football. *Int J Sports Phys Ther*. 2018;13(2):229.
-16. Stemper BD, Shah AS, Harezlak J, et al. Repetitive head impact exposure in college football following an NCAA rule change to eliminate two-a-day preseason practices: a study from the NCAA-DoD CARE Consortium. *Ann Biomed Eng*. 2019;47(10):2073-2085.
-17. Stemper BD, Shah AS, Mihalik JP, et al. Head impact exposure in college football after a reduction in preseason practices. *Med Sci Sports Exerc*. 2020;52(7):1629-1638.
-18. Taylor BC, Hagel EM, Carlson KF, et al. Prevalence and costs of co-occurring traumatic brain injury with and without psychiatric disturbance and pain among Afghanistan and Iraq War Veteran V.A. users. *Med Care*. 2012;50(4):342-346.
-19. Wiebe DJ, D'Alonzo BA, Harris R, Putukian M, Campbell-McGovern C. Association between the experimental kickoff rule and concussion rates in Ivy League football. *JAMA*. 2018;320(19):2035-2036.

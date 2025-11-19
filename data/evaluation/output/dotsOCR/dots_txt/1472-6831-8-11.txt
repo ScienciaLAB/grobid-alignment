@@ -1,17 +1,3 @@
-## UNKNOWN
-
-Research article
-Open Access
-Marylee J van der Meulen*¹,², Mike T John³, Machiel Naeije¹ and Frank Lobbezoo¹
-Address: ¹Department of Oral Function, Academic Centre for Dentistry Amsterdam (ACTA), Louwesweg 1, 1066 EA, Amsterdam, The Netherlands, ²Centre for Special Dental Care (SBT), Amsterdam, The Netherlands and ³Department of Prosthodontics and Material Science, University of Leipzig, Germany
-Email: Marylee J van der Meulen* - mvdmeulen@acta.nl; Mike T John - Mike.John@medizin.uni-leipzig.de; Machiel Naeije - M.Naeije@acta.nl; Frank Lobbezoo - F.Lobbezoo@acta.nl
-Published: 11 April 2008
-Received: 9 November 2007
-BMC Oral Health 2008, 8:11 doi:10.1186/1472-6831-8-11
-Accepted: 11 April 2008
-This article is available from: http://www.biomedcentral.com/1472-6831/8/11
-© 2008 van der Meulen et al; licensee BioMed Central Ltd.
-This is an Open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/2.0), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.
 
 
 ## Abstract
@@ -52,17 +38,17 @@ In order to study the reliability and construct validity of the OHIP-NL, a conve
 Oral Function, ACTA, with complaints concerning their dentures or other problems with missing teeth. The purpose of the referral was either to repair or replace their dental provisions and/or to undergo implant surgery. All patients signed a statement of informed consent. Immediately after the patients registered at the clinic, they were sent the OHIP-NL and a dental complaints questionnaire, concerning measures that were used to assess the construct validity of the OHIP-NL. They completed both questionnaires at home and returned them by mail.
 
 
-## Internal consistency
+## **Internal consistency**
 
-Internal consistency of the total OHIP-NL as well as of its seven constituent domains was assessed by calculating Cronbach's alphas. According to Bland & Altman [20], Cronbach's alphas of 0.70 - 0.80 are considered satisfactory for a reliable comparison between groups. However, for clinical purposes, a minimum of 0.90 is required, while values of at least 0.95 are considered desirable [20]. In addition, inter-item correlations were calculated, as to register a possible increase of the Cronbach's alphas due to the length of the questionnaire [21]. According to Clark & Watson [22], a mean inter-item correlation of 0.15 - 0.20 is desirable for scales that measure broad characteristics, while values of 0.40-0.50 are required for scales tapping narrower ones, which is the case in the present study.
+Internal consistency of the total OHIP-NL as well as of its seven constituent domains was assessed by calculating Cronbach's alphas. According to Bland & Altman [20], Cronbach's alphas of 0.70 – 0.80 are considered satisfactory for a reliable comparison between groups. However, for clinical purposes, a minimum of 0.90 is required, while values of at least 0.95 are considered desirable [20]. In addition, inter-item correlations were calculated, as to register a possible increase of the Cronbach's alphas due to the length of the questionnaire [21]. According to Clark & Watson [22], a mean inter-item correlation of 0.15 – 0.20 is desirable for scales that measure broad characteristics, while values of 0.40–0.50 are required for scales tapping narrower ones, which is the case in the present study.
 
 
-## Test-retest reliability
+## **Test-retest reliability**
 
 A convenience sub-sample of 41 consecutive patients received a second OHIP-NL immediately after their first completed questionnaire was received by mail. The interval between the first and second instrument administration was one to two weeks. Test-retest reliability of the OHIP-NL and of its seven domains was assessed by calculating intraclass correlation coefficients (ICCs). ICC values were based on the outcome of a one-way repeated measures ANOVA [23] and on the mean differences between the two trials. Following the method of Bland & Altman [24], which involves the computation of the standard deviation of the differences between the measures at the two time points, limits of agreement around the mean difference were calculated as 1.96 times the standard deviation of the differences. Hence, the limits of agreement represent the test-retest differences that can be expected for 95% of the individuals in the sample. ICCs were interpreted according to Fleiss [25]: ICC < 0.40 = poor reliability; ICC ≥ 0.40 but ICC ≤ 0.75 = fair to good reliability; and ICC > 0.75 = excellent reliability.
 
 
-## Construct validity
+## **Construct validity**
 
 In order to establish construct validity of the OHIP-NL, aspects of both convergent validity and group validity were investigated. For convergent validity, the relationships were examined between OHIP-NL scores and other measures that are assumed to be derived from the same
 construct. Variables used for this analysis were self-reported oral health status, and complaints-related disability. It was hypothesized that low oral status and high complaints-related disability would be associated with high scores on the OHIP-NL. For group validity, OHIP-NL scores were compared between groups of patients who either had or didn't have certain dental conditions that have shown to be related to oral health-related quality of life [12, 13, 17, 26]. It was expected that a high number of missing teeth, having a partial or full denture, and more burning mouth- and other dental complaints, would be related to high OHIP-NL scores. Using the statistical software package STATA 9.0 (StataCorp. 2005, Stata Statistical Software, College Station, TX, USA) and with the probability of a type I error set at the 0.05 level, ANOVA was used for convergent and group validity; omega2 was calculated to measure the strength of the associations [27]. Omega2 < 0.01 is considered to be a small, 0.06 a medium, and 0.14 a large association; effect size of 0.10 is considered to be small, 0.25 medium and 0.40 large. Associations were examined between the mean total OHIP-NL score and:
@@ -113,41 +99,6 @@ The OHIP-NL offers patients a possibility to describe in detail how their dental
 ## Authors' contributions
 
 MM carried out the study and wrote the major part of the paper. MJ initiated the study and did the statistical analyses. MN and FL contributed significantly to improve the design and interpretations of this manuscript. All authors read and approved the final manuscript.
-
-
-## References
-
-1. Locker D: **Measuring oral health: a conceptual framework. Community Dent Health** 1988, 5:3-18.
-2. Reisine ST, Fertig J, Weber J, Leder S: **Impact of dental conditions on patients' quality of life. Community Dent Oral Epidemiol** 1989, 17:7-10.
-3. Cushing AM, Sheiman A, Maizels J: **Developing socio-dental indicators-the social impact of dental disease. Community Dent Health** 1986, 4:3-17.
-4. Leao A, Sheiham A: **The development of a socio-dental measure of dental impacts on daily living. Community Dent Health** 1996, 13:22-26.
-5. Slade GD, Spencer J: **Development and evaluation of the Oral Health Impact Profile. Community Dent Health** 1994, 11:3-11.
-6. World Health Organization: **International classification of impairments, disabilities and handicaps: a manual of classification** Geneva, Switzerland: World Health Organization; 1980.
-7. Locker D, Slade G: **Oral health and the quality of life among older adults: the oral health impact profile. J Can Dent Assoc** 1993, 59:830-833. 837-838, 844
-8. Slade GD: **Assessing change in quality of life using the Oral Health Impact Profile. Community Dent Oral Epidemiol** 1998, 26:52-61.
-9. Allen PF, McMillan AS: **The impact of tooth loss in a denture wearing population: an assessment using the Oral health Impact Profile. Community Dent Health** 1999, 16:176-180.
-10. Allen PF, McMillan AS, Locker D: **An assessment of sensitivity to change of the Oral Health Impact Profile in a clinical trial. Community Dent Oral Epidemiol** 2001, 29:175-182.
-11. Jones JA, Kressin NR, Miller DR, Orner MB, Avron G: **Comparison of patient-based oral health outcome measures. Qual LifeRes** 2004, 13:975-985.
-12. Bae KH, Kim C, Paik DI, Kim JB: **A comparison of oral health related quality of life between complete and partial removable denture-wearing older adults in Korea. J Oral Rehabil** 2006, 33:317-322.
-13. John MT, Patrick DL, Slade PDL: **The German version of the Oral Health Impact Profile – translation and psychometric properties. Eur J Oral Sci** 2002, 110:425-433.
-14. Wong MCM, Lo ECM, McMillan AS: **Validation of a Chinese version of the Oral Health Impact Profile (OHIP). Community Dent Oral Epidemiol** 2002, 30:423-431.
-15. Larsson P, List Th, Lundström I, Marcusson A, Ohrbach R: **Reliability and validity of a Swedish version of the Oral health Impact profile (OHIP-S). Acta Odontol Scand** 2004, 62:147-152.
-16. Segu M, Collesano V, Lobbia S, Rezzani C: **Cross-cultural validation of a short form of the Oral health Impact Profile for temporomandibular disorders. Community Dent Oral Epidemiol** 2005, 33:125-130.
-17. Szentpétery A, Szabó G, Marada G, Szántó I, John MT: **The Hungarian version of the Oral health Impact Profile. Eur J Oral Sci** 2006, 114:197-203.
-18. Guillemin F, Bombardier C, Beaton D: **Cross-cultural adaptation of health-related quality of life measures: Literature review and proposed guidelines. J Clin Epidemiol** 1993, 46:1417-1432.
-19. Beaton DE, Bombardier C, Guillemin F, Ferraz MB: **Guidelines for the process of cross-cultural adaptation of self-report measures. Spine** 2000, 25:3186-3191.
-20. Bland JM, Altman DG: **Cronbach's alpha. BMJ** 1997, 314:572.
-21. Streiner DL: **Starting at the beginning: an introduction to Coefficient Alpha and internal consistency. J Pers Assess** 2003, 80(1):99-103.
-22. Clark LA, Watson D: **Constructing validity: Basic issues in objective scale development. Psychol Assess** 1995, 7:309-319.
-23. Shrout PE, Fleiss JL: **Intraclass correlations: uses in assessing rater reliability. Psychol Bull** 1979, 86:420-428.
-24. Bland JM, Altman DG: **Statistical methods for assessing agreement between two methods of clinical measurement. Lancet** 1986, 1:307-311.
-25. Fleiss JL: **The Design and Analysis of Clinical Experiments** New York, NY: Wiley; 1986.
-26. Åström AN, Haugejorden O, Skaret E, Trovik TA, Klock KS: **Oral impacts on daily performance in Norwegian adults: the influence of age, number of missing teeth, and sociodemographic factors. Eur J Oral Sci** 2006, 114:115-121.
-27. Ender PhD: **Statistical Computing and Consulting** UCLA Academic Technology Services. ender@ucla.edu
-28. van der Meulen MJ, Lobbezoo F, Aartman IH, Naeije M: **Self-reported oral parafunctions and pain intensity in temporomandibular disorder patients. J Orofac Pain** 2006, 20:31-35.
-29. Slade GD: **Derivation and validation of a short-form oral health impact profile. Community Dent Oral Epidemiol** 1997, 25:284-29.
-30. John MT, Hujoel P, Miglioretti DL, LeResche L, Koepsell TD, Michealis W: **Dimensions of oral-health-related quality of life. J Dent Res** 2004, 83:956-960.
-31. John MT, Miglioretti DL, LeResche L, Koepsell TD, Hujoel P, Michealis W: **German short forms of the Oral Health Impact Profile. Community Dent Oral Epidemiol** 2006, 34:277-288.
 
 
 ## Pre-publication history

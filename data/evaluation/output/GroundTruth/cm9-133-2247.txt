@@ -1,8 +1,0 @@
-## Declaration of patient consent
-The authors certify that they have obtained all appropriate patient consent forms. In the form the patients have given their consent for their images and other clinical information to be reported in the journal. The patients understand that their names and initials will not be published and due efforts will be made to conceal their identity, but anonymity cannot be guaranteed.
-
-## Funding
-The study was supported by a grant from the Natural Science Foundation of Hunan Province (No. 2020JJ4875).
-
-## Conflicts of interest
-None.
