@@ -17,8 +17,13 @@ def process_grobid_json(input_dir, output_dir):
         except Exception as e:
             print(f"Error reading {filename}: {e}")
             continue
-
         sections = {}
+        # Extract abstract if available
+        abstract_list = data.get("biblio", {}).get("abstract", [])
+        if abstract_list:
+            abstract_texts = [item.get("text", "").strip() for item in abstract_list if item.get("text", "").strip()]
+            if abstract_texts:
+                sections["Abstract"] = abstract_texts
         if "body_text" in data:
             for paragraph in data["body_text"]:
                 text = paragraph.get("text", "").strip()
