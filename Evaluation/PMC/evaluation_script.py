@@ -219,13 +219,14 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir,out_file):
     logger.info(f" Average time per document: {format_seconds(avg_time)} ({avg_time:.2f} seconds)")
     logger.info("=======================================")
 
-    results_file = os.path.join(out_dir, out_file)
-    try:
-        with open(results_file, "w", encoding="utf-8") as f:
-            json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
-        logger.info(f"✅ Results saved to {results_file}")
-    except Exception as e:
-        logger.error(f"❌ Error saving results to {results_file}: {e}")
+    if out_file and out_dir:
+        results_file = os.path.join(out_dir, out_file)
+        try:
+            with open(results_file, "w", encoding="utf-8") as f:
+                json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
+            logger.info(f"✅ Results saved to {results_file}")
+        except Exception as e:
+            logger.error(f"❌ Error saving results to {results_file}: {e}")
 
     logger.info("\n--- Evaluation Summary ---")
     logger.info(json.dumps(agg, indent=2))
