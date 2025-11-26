@@ -22,10 +22,6 @@ def is_not_real_text(tag):
     - figure
     - table, table-wrap, rows, cells
     - captions
-    - supplementary materials
-    - boxed sidebars
-    - permissions block
-    — anything that should NOT appear in the final text
     """
     bad_tags = {
         "fig",
@@ -40,11 +36,6 @@ def is_not_real_text(tag):
         "caption",
         "graphic",
         "media",
-        "supplementary-material",
-        "boxed-text",
-        "permissions",
-        "attrib",
-        "label"
     }
     parent = tag.parent
     while parent:
@@ -91,7 +82,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
     # REMOVE unwanted structures BEFORE processing anything
-    for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table", "boxed-text", "supplementary-material"]):
+    for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table"]):
         tag.decompose()
 
     # Extract abstract (NEW)
@@ -144,7 +135,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     body_text = "\n".join(parts)
     body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
 
-    return abstract_text + body_text  # NEW: prepend abstract
+    return abstract_text + body_text  
 
 
 def extract_all(input_dir: str, output_dir: str):

@@ -10,10 +10,11 @@ The main objective is to evaluate how well GROBID performs when extracting struc
 python download_process_data.py
 
 ###  Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/output/GroundTruth
+python extract_txt.py ../../../data/evaluation/pmc_oa/nxml ../../../data/evaluation/output/GroundTruth
+
 ###  Run grobid inference
 python run_grobid_inference.py \
-  --input ../../../data/evaluation/pmc_oa/pdf \
+  --input ../../../data/evaluation/pmc_oa/pdfs \
   --output ../../../data/evaluation/output/grobid/grobid_output \
   --threads 3
 
@@ -21,25 +22,27 @@ python run_grobid_inference.py \
 python run_dotsOCR_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
   --output_dir ../../../data/evaluation/output/dotsOCR/dotsocr_output \
-  --endpoint https://sana-khamaassi--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
+  --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
   --prompt_mode prompt_layout_all_en \
   --num_threads 64 \
   --output_format json_content \
-  --csv_output ../../../data/evaluation/inference/dotsocr_results.csv
+  --csv_output ../../../data/evaluation/inference/dotsocr_results.csv 
+  --threads 3
+
 ###  Run olmocr to process pdfs
 python run_olmoocr_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs \
   --output_dir ../../../data/evaluation/output/olmoCR/olmocr_output \
-  --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run \
+  --endpoint https://sana-khamassi5678--olmocr-v2-inference-upload.modal.run \
   --csv_output ../../../data/evaluation/inference/olmocr_results.csv \
   --num_threads 3
 ###  Run docling to process pdfs
 python run_granite_docling_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs \
   --output_dir ../../../data/evaluation/output/docling/docling_output \
-  --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
+  --endpoint https://sana-khamassi5678--docling-serve-modal-docling-serve-fas-691afb.modal.run/v1/convert/file \
   --csv_output ../../../data/evaluation/inference/docling_results.csv \
-  --num_threads 3
+  --num_threads 10
 ###  Run qwen to process pdfs
 python run_qwen_inference.py \
   --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
@@ -68,16 +71,16 @@ python convert_olmocr_output.py \
   --output ../../../data/evaluation/output/olmoCR/olmocr_txt
 
 ###  Evaluate GROBID vs. PMC
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --out_file=grobid_eval.json
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --output ../../data/evaluation/output/eval_results/grobid_eval.json
 
 ###  Evaluate dotsocr text
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/dotsOCR/dots_txt --out_file=dotsOcr_eval.json
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/dotsOCR/dots_txt --output ../../data/evaluation/output/eval_results/dotsOcr_eval.json
 
 ###  Evaluate docling text
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/docling/docling_txt --out_file=docling_eval.json
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/docling/docling_txt--output ../../data/evaluation/output/eval_results/docling_eval.json
 
 ###  Evaluate olmocr text
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/olmoCR/olmocr_txt --out_file=olmocr_eval.json
+python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/olmoCR/olmocr_txt --output ../../data/evaluation/output/eval_results/olmocr_eval.json
 
 
 
@@ -118,20 +121,20 @@ This project uses the following environment variables:
 
 | Variable        | Description                              | Example Value                        |
 |-----------------|------------------------------------------|--------------------------------------|
-| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space              |
+| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space        |
 
 
 
 
 
 ## total runtime and avg rutime inference using diffrent models  
-| Model    | GPU        | Documents | Avg Runtime per Document  | Total Cost (USD) | Avg Cost per Document   | Cost per million document
-|----------|------------|-----------|---------------------------|-------------------|------------------------|
-| DotsOCR  | A100-40GB  | 10        | 31.5s                     | $0.218562         | $0.0218562             |
-| OlmoOCR  | A100-40GB  | 10        | 50s                       | $0.592682         | $0.059268              |
-| Docling  | A100-40GB  | 10        | 21s                       | $0.122770         | $0.012277              |
-| GROBID   | A100-40G   | 10        | 4.9s                      | N/A               | N/A                    |
-| Qwen.    | A100-40GB  | 10        | 4m 52s (292s)             | 1.583722          | $0.158372              |
+| Model   | GPU       | Documents | Avg Runtime per Document  | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
+| ------- | --------- | --------- | --------------------------| -------------- | ---------------- | --------------------- |
+| DotsOCR | A100-40GB | 1943      | -----                     | ------------   | $0.218562        | $0.0218562            |
+| OlmoOCR | A100-40GB | 1943      | -----                     | ----------     | $0.592682        | $0.059268             |
+| Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003             |
+| GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
+| Qwen.   | A100-40GB | 1943      | -----                     | -------------- | 1.583722         | $0.158372             |
 
 
 
@@ -139,16 +142,18 @@ This project uses the following environment variables:
 
 --- Evaluation Summary ---
 
-| Metric                                  | GROBID          | DotsOCR         | Docling         | Olmocr.              |
-|-----------------------------------------|-----------------|-----------------|-----------------|----------------------|
-| Avg NED (Higher is better)              | 0.7546375920    | 0.72310257544   | 0.75463759204   | 0.7075618006         |  
-| Avg BLEU (Higher is better)             | 0.8227828015    | 0.73581016944   | 0.827349573     | 0.7820561754         |
-| Avg ROUGE-L (Higher is better)          | 0.9252399419    | 0.84904072214   | 0.9309331975    | 0.8990157000         |
-| Avg Exact Match (Higher is better)      | 0.0             | 0.0             | 0.0             | 0.0                  |
-| Avg Reading Order (Higher is better)    | 0.9989473684    | 0.9094735330    | 0.99894736842   | 0.99894736842        |
-| Documents Evaluated                     | 10              | 10              | 10              | 10                   |
-| Documents Failed                        | 0               | 0               | 0               | 0                    |
-| Total Docs Found                        | 10              | 10              | 10              | 10                   |
+| Metric                           | docling  | grobid  | olmocr |
+|----------------------------------|----------|---------|--------|
+| Avg NED (Higher is better)       | 0.7716   | 0.7627  |        |
+| Avg Precision (Higher is better) | 0.8580   | 0.8678  |        |
+| Avg Recall (Higher is better)    | 0.9037   | 0.9288  |        |
+| Avg F1 (Higher is better)        | 0.8773   | 0.8945  |        |
+| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  |        |
+| Avg Reading Order (Higher better)| 0.2961   | 0.5192  |        |
+| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  |        |
+| Documents Evaluated              | 1943     | 1943    |        |
+| Documents Failed                 | 0        | 0       |        |
+| Total Docs Found                 | 1943     | 1943    |        |
 
 
 
