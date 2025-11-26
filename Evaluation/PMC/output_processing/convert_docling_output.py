@@ -6,6 +6,12 @@ def extract_docling_sections(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
 
+    ABSTRACT_LABELS = {
+        "ABSTRACT", "ABSTRACT.", 
+        "INTRODUCTION", "INTRO","1. Introduction","I NTRODUCTION","1 Introduction"
+ 
+    }
+
     for filename in os.listdir(input_dir):
         if not filename.endswith(".json"):
             continue
@@ -21,11 +27,9 @@ def extract_docling_sections(input_dir, output_dir):
             print(f"Error reading {filename}: {e}")
             continue
 
-        texts = data.get("texts", [])
-        groups = data.get("groups", [])
         body = data.get("body", {})
 
-        # a dictionary to dereference "#/texts/10" → texts[10]
+        # dereference
         def get_ref(obj):
             if "$ref" not in obj:
                 return None
@@ -35,57 +39,78 @@ def extract_docling_sections(input_dir, output_dir):
             index = int(parts[2])
             return data[array_name][index]
 
-        # Collect all items in reading order
+        # reading-order items
         ordered_items = []
         for child in body.get("children", []):
             item = get_ref(child)
-            if item is None:
-                continue
-            ordered_items.append(item)
+            if item:
+                ordered_items.append(item)
 
-        # Extract sections
+        # detect  ABSTRACT section 
+        abstract_start_index = None
+        for i, item in enumerate(ordered_items):
+            if item.get("label") == "section_header":
+                txt = (item.get("orig") or "").strip().upper()
+                if txt in ABSTRACT_LABELS:
+                    abstract_start_index = i
+                    break
+
+        # If abstract exists ignore everything before it
+        if abstract_start_index is not None:
+            items = ordered_items[abstract_start_index:]  
+        else:
+            items = ordered_items[:]  
+
         sections = {}
-        current_section = "UNKNOWN"
+        current_section = ""
+        found_section_headers = False
+        raw_no_section_paragraphs = []
 
-        for item in ordered_items:
+        for item in items:
             label = item.get("label", "")
-            layer = item.get("content_layer", "")
             text = (item.get("orig") or "").strip()
 
             if not text:
                 continue
 
-            # Ignore headers/footers completely
+            # skip headers/footers
             if label in ["page_header", "page_footer"]:
                 continue
 
+            # SECTION HEADER
             if label == "section_header":
-                clean_title = text.strip()
-                if clean_title.upper() in ["REFERENCES", "RÉFÉRENCES"]:
+                found_section_headers = True
+                clean = text.strip()
+
+                # skip REFERENCES
+                if clean.upper() in ["REFERENCES", "RÉFÉRENCES"]:
                     current_section = "SKIP_REFERENCES"
                     continue
 
-                current_section = clean_title
+                current_section = clean
                 sections.setdefault(current_section, [])
                 continue
 
-            # NORMAL TEXT PARAGRAPHS
+            # NORMAL TEXT
             if label == "text":
                 if current_section == "SKIP_REFERENCES":
                     continue
-                sections.setdefault(current_section, []).append(text)
+
+                if not found_section_headers:
+                    raw_no_section_paragraphs.append(text)
+                else:
+                    sections.setdefault(current_section, []).append(text)
                 continue
 
-            continue
-
-
-        output_lines = []
-        for head, paras in sections.items():
-            output_lines.append(f"## {head}\n")
-            output_lines.append("\n".join(paras))
-            output_lines.append("\n")
-
-        full_text = "\n".join(output_lines).strip()
+        if found_section_headers:
+            output_lines = []
+            for head, paras in sections.items():
+                output_lines.append(f"## {head}\n")
+                output_lines.append("\n".join(paras))
+                output_lines.append("\n")
+            full_text = "\n".join(output_lines).strip()
+        else:
+            full_text = "\n".join(raw_no_section_paragraphs).strip()
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
         with open(output_path, "w", encoding="utf-8") as out:
@@ -98,7 +123,7 @@ def extract_docling_sections(input_dir, output_dir):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Extract section titles and paragraph text from Docling JSON files."
+        description="Extract section titles and paragraph text from Docling JSON files with abstract trimming."
     )
     parser.add_argument("--input", "-i", required=True, help="Input JSON directory")
     parser.add_argument("--output", "-o", required=True, help="Output TXT directory")
