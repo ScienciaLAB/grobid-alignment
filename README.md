@@ -15,11 +15,14 @@ cd grobid-alignment
 git submodule update --init --recursive
 ```
 
-## Models 
-
-We plan to focus on these models
+## Inference
 
 - QWEN 2.5 VL
 - MinerU
 - Docling granite 285M
 - dot.ocr
+
+## Equations and table extraction
+
+- Equation extraction: [readme.md](data/equations/readme.md)
+- Table extraction: [readme.md](data/tables/readme.md)
