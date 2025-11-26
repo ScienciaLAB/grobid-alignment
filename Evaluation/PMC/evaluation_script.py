@@ -136,7 +136,7 @@ def evaluate_single_file(args):
         return None, name
 
 # Folder Evaluation 
-def evaluate_text_folders(gt_dir, pred_dir, out_dir, out_file):
+def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger = logging.getLogger(__name__)
     start_time = time.perf_counter()
 
@@ -173,8 +173,7 @@ def evaluate_text_folders(gt_dir, pred_dir, out_dir, out_file):
     agg["n_docs_failed"] = len(failed_files)
     agg["total_docs"] = len(common)
 
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, out_file), "w", encoding="utf-8") as f:
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
 
     logger.info("Evaluation completed.")
@@ -187,9 +186,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Evaluate text extraction outputs.")
     parser.add_argument("xml_txt_dir", help="Directory with GT text files")
     parser.add_argument("grobid_txt_dir", help="Directory with predicted text files")
-    parser.add_argument("--out_dir", required=True, help="Directory to save evaluation results")
-    parser.add_argument("--out_file", required=True, help="Name of the output JSON file")
+    parser.add_argument(
+        "--output",
+        required=True,
+        help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory."
+    )
     args = parser.parse_args()
+    log_dir = os.path.dirname(args.output) or "."
 
     logger = setup_logging(args.out_dir)
-    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, args.out_dir, args.out_file)
+    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, args.output)
