@@ -130,11 +130,11 @@ This project uses the following environment variables:
 ## total runtime and avg rutime inference using diffrent models  
 | Model   | GPU       | Documents | Avg Runtime per Document  | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
 | ------- | --------- | --------- | --------------------------| -------------- | ---------------- | --------------------- |
-| DotsOCR | A100-40GB | 1943      | -----                     | ------------   | $0.218562        | $0.0218562            |
-| OlmoOCR | A100-40GB | 1943      | -----                     | ----------     | $0.592682        | $0.059268             |
-| Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003             |
+| DotsOCR | A100-40GB | 1943      | -----                     | ------------   | ---------        | ----------            |
+| OlmoOCR | A100-40GB | 1943      | -----                     | 05:56:00s      | $14,32           | $0.05926              |
+| Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003                |
 | GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
-| Qwen.   | A100-40GB | 1943      | -----                     | -------------- | 1.583722         | $0.158372             |
+| Qwen.   | A100-40GB | 1943      | -----                     | -------------- | --------         | ---------             |
 
 
 
