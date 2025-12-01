@@ -1,6 +1,6 @@
 [submodule "lm-inference"]
 	path = lm-inference
-	url = https://github.com/sciencialab/lm-inference.git
+	url = https://github.com/sciencialab/lm-inference
 
 [submodule "grobid-alignment-data"]
 	path = data
