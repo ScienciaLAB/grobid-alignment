@@ -193,6 +193,5 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
-
-    logger = setup_logging(args.out_dir)
+    logger = setup_logging(log_dir)
     evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, args.output)
