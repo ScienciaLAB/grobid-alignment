@@ -3,10 +3,11 @@ import re
 import argparse
 
 REFERENCES_TITLES = {"references", "références"}
+START_SECTIONS = {"abstract", "introduction"}
 
 def clean_paragraph(text):
-    text = re.sub(r"\[[0-9,\-\s]+\]", "", text)  
-    text = re.sub(r"[*_`]", "", text)           
+    text = re.sub(r"\[[0-9,\-\s]+\]", "", text)
+    text = re.sub(r"[*_`]", "", text)
     return text.strip()
 
 def is_section_heading(line):
@@ -17,6 +18,26 @@ def is_section_heading(line):
     if len(line.split()) > 15:
         return False
     return line[0].isupper() and not line.endswith(".") and not line.startswith("|")
+
+# --- NEW: robust detection of Abstract/Introduction variants ---
+def is_start_heading(line):
+    text = line.strip()
+    compact = re.sub(r"\s+", "", text).lower()
+
+    # Direct matches ("abstract", "introduction", "intro")
+    if compact in {"abstract", "introduction", "intro"}:
+        return True
+
+    # Numbered introduction forms: "1. Introduction", "1 Introduction"
+    if re.match(r"^\d+\.?\s*(introduction|intro)\b[:\-\.]?$", text, flags=re.I):
+        return True
+
+    # Punctuation variations: "INTRODUCTION:", "INTRODUCTION -"
+    if re.match(r"^(introduction|intro)\b[:\-\.]?$", text, flags=re.I):
+        return True
+
+    return False
+
 
 def process_olmocr_md(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
@@ -29,8 +50,13 @@ def process_olmocr_md(input_dir, output_dir):
         with open(path, "r", encoding="utf-8") as f:
             lines = f.readlines()
 
+        # --- UPDATED: use robust start detection ---
+        has_start_section = any(is_start_heading(line) for line in lines)
+
         sections = {}
+        raw_paragraphs = []
         current_section = None
+        skip_until_start = has_start_section
         skip_mode = False
         in_html_table = False
 
@@ -39,20 +65,17 @@ def process_olmocr_md(input_dir, output_dir):
             if not line:
                 continue
 
-            #  Skip OLMOCR image-
-            if re.match(r"^\([a-z]\)", line.lower()):     # (a), (b), (c)...
+            # Skip OLMOCR noise
+            if re.match(r"^\([a-z]\)", line.lower()):
                 continue
-            if re.search(r"\bpixel\b", line.lower()):     # Pixel Pixel ...
+            if re.search(r"\bpixel\b", line.lower()):
                 continue
-            if re.search(r"\bdeg\b", line.lower()):       # 28.3 deg
+            if re.search(r"\bdeg\b", line.lower()):
                 continue
-         
-
-            # Skip Markdown images 
             if line.startswith("!"):
                 continue
 
-            #  Skip HTML tables 
+            # HTML tables
             if "<table" in line.lower():
                 in_html_table = True
                 continue
@@ -62,33 +85,48 @@ def process_olmocr_md(input_dir, output_dir):
             if in_html_table:
                 continue
 
-            #  Skip Markdown tables 
+            # Markdown tables
             if line.startswith("|") or line.startswith(":-") or line.startswith("---"):
                 continue
 
-            #  References section 
+            # References block
             if line.lower() in REFERENCES_TITLES:
                 skip_mode = True
                 continue
             if skip_mode:
                 continue
 
-            #  Detect headings 
+            # --- UPDATED: skip until real INTRO/ABSTRACT detected ---
+            if skip_until_start:
+                if is_start_heading(line):
+                    skip_until_start = False
+                    current_section = line
+                    sections.setdefault(current_section, [])
+                continue
+
+            # Section heading
             if is_section_heading(line):
                 current_section = line
                 sections.setdefault(current_section, [])
                 continue
 
-            #  Default title 
-            if current_section is None:
-                current_section = "Unknown Section"
-                sections.setdefault(current_section, [])
-
             clean = clean_paragraph(line)
-            if clean:
-                sections[current_section].append(clean)
+            if not clean:
+                continue
 
+            # Append paragraph
+            if current_section:
+                sections[current_section].append(clean)
+            else:
+                raw_paragraphs.append(clean)
+
+        # Build output
         out_lines = []
+
+        if raw_paragraphs:
+            out_lines.append("\n".join(raw_paragraphs))
+            out_lines.append("\n")
+
         for head, paras in sections.items():
             out_lines.append(f"## {head}\n")
             out_lines.append("\n".join(paras))
