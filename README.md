@@ -22,5 +22,5 @@ The [inference](modal-inference/README.md) is performed through modal.com.
 
 ## Equations and table extraction
 
-- Equation extraction: [readme.md](data/equations/readme.md)
-- Table extraction: [readme.md](data/tables/readme.md)
+- Equation extraction: [readme.md](docs/equations/readme.md)
+- Table extraction: [readme.md](docs/tables/readme.md)
