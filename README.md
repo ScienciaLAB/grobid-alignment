@@ -18,7 +18,7 @@ git submodule update --init --recursive
 
 ## Inference
 
-The [inference](modal-inference/README.md) is performed through modal.com. 
+The [inference](lm-inference/README.md) is performed through modal.com. 
 
 ## Equations and table extraction
 
