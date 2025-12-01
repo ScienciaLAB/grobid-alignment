@@ -20,7 +20,7 @@ python run_grobid_inference.py \
 
 ###  Run dotsocr to process pdfs
 python run_dotsOCR_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs  \
   --output_dir ../../../data/evaluation/output/dotsOCR/dotsocr_output \
   --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
   --prompt_mode prompt_layout_all_en \
@@ -130,7 +130,7 @@ This project uses the following environment variables:
 ## total runtime and avg rutime inference using diffrent models  
 | Model   | GPU       | Documents | Avg Runtime per Document  | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
 | ------- | --------- | --------- | --------------------------| -------------- | ---------------- | --------------------- |
-| DotsOCR | A100-40GB | 1943      | -----                     | ------------   | ---------        | ----------            |
+| DotsOCR | A100-40GB | 1943      | -----                     | 06:45:00s.     | $15              | ----------            |
 | OlmoOCR | A100-40GB | 1943      | -----                     | 05:56:00s      | $14,32           | $0.05926              |
 | Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003                |
 | GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
@@ -144,16 +144,16 @@ This project uses the following environment variables:
 
 | Metric                           | docling  | grobid  | olmocr |
 |----------------------------------|----------|---------|--------|
-| Avg NED (Higher is better)       | 0.7716   | 0.7627  |        |
-| Avg Precision (Higher is better) | 0.8580   | 0.8678  |        |
-| Avg Recall (Higher is better)    | 0.9037   | 0.9288  |        |
-| Avg F1 (Higher is better)        | 0.8773   | 0.8945  |        |
-| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  |        |
-| Avg Reading Order (Higher better)| 0.2961   | 0.5192  |        |
-| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  |        |
-| Documents Evaluated              | 1943     | 1943    |        |
-| Documents Failed                 | 0        | 0       |        |
-| Total Docs Found                 | 1943     | 1943    |        |
+| Avg NED (Higher is better)       | 0.7716   | 0.7627  | 0.7847 |
+| Avg Precision (Higher is better) | 0.8580   | 0.8678  | 0.8678 |
+| Avg Recall (Higher is better)    | 0.9037   | 0.9288  | 0.9321 |
+| Avg F1 (Higher is better)        | 0.8773   | 0.8945  | 0.8962 |
+| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  | 0.9131 |
+| Avg Reading Order (Higher better)| 0.2961   | 0.5192  | 0.2909 |
+| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  | 0.8139 |
+| Documents Evaluated              | 1943     | 1943    | 1942   |
+| Documents Failed                 | 0        | 0       |  0     |
+| Total Docs Found                 | 1943     | 1943    | 1942   |
 
 
 
