@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+# Ignore PMC output folders
+Evaluation/PMC/data/output/
+Evaluation/PMC/data/pmc_oa/
+
 # Distribution / packaging
 .Python
 build/
@@ -208,3 +212,5 @@ __marimo__/
 
 .idea
 .claude
+
+**/.DS_Store
