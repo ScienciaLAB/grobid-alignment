@@ -4,6 +4,7 @@ Grobid-alignment is a research project whose goal is to align (fast) grobid outp
 In this project aims at: 
 - Benchmark the performance of grobid and vLLMs on a set of documents: accuracy, throughput, cost
 - Combine the output of grobid and vLLMs to improve the overall accuracy while keeping a good throughput and cost
+- Investigate the use of LLMs for training data generation using fine-tuned adapters
 
 ## Getting started
 
@@ -15,11 +16,11 @@ cd grobid-alignment
 git submodule update --init --recursive
 ```
 
-## Models 
+## Inference
 
-We plan to focus on these models
+The [inference](lm-inference/README.md) is performed through modal.com. 
 
-- QWEN 2.5 VL
-- MinerU
-- Docling granite 285M
-- dot.ocr
+## Equations and table extraction
+
+- Equation extraction: [readme.md](docs/equations/readme.md)
+- Table extraction: [readme.md](docs/tables/readme.md)
