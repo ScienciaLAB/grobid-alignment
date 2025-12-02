@@ -1,3 +1,6 @@
-[submodule "modal-inference"]
-	path = modal-inference
-	url = https://github.com/sciencialab/modal-inference.git
+[submodule "lm-inference"]
+	path = lm-inference
+	url = https://github.com/sciencialab/lm-inference
+[submodule "data"]
+	path = data
+	url = https://github.com/sciencialab/grobid-alignment-data
