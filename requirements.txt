@@ -4,3 +4,9 @@ opencv-python==4.8.1.78
 requests==2.31.0
 numpy==1.24.3
 dataclasses-json==0.6.1
+beautifulsoup4
+tqdm
+rouge-score
+scipy
+python-dotenv
+grobid-client
