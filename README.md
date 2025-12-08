@@ -24,3 +24,6 @@ The [inference](lm-inference/README.md) is performed through modal.com.
 
 - Equation extraction: [readme.md](docs/equations/readme.md)
 - Table extraction: [readme.md](docs/tables/readme.md)
+
+## Evaluation Fulltext extraction 
+- Results [here](docs/evaluation/readme.md)

@@ -104,38 +104,6 @@ python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/
 python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
 
 
-
-
-
-
----
-
-## 🧾 Project Structure
-
-```
-PMC/
-│
-├── data/
-│   ├── pmc_oa/
-│   │   ├── pdfs/                    # Original PDFs
-│   │   └── XMLs/                 # PMC .nxml files (ground truth)
-│   │   └── tar/    
-│   │ 
-│   └── output/
-│       └── grobid_txt/              # extracted text from GROBID JSON outputs
-│       └── txt_from_xml/            # Extracted text from nxml files
-│       └── eval_results/            # contains evaluation results
-│       └── results/grobid/          # contains grobid output inference
-├── scripts/
-│   ├── convert_grobid_output.py          # Extract + group text by section from GROBID JSON
-│   └── extract_txt.py                   # Parse and extract text from PMC .nxml
-│   └── run_grobid_inference.py          # run grobid inference
-│   └── evaluation_script.py          # contains evaluation script
-│   └── download_process_data.py         # file to download the tar folder from pmc_oa, unzip the files and extract the pdf and nxml files
-│
-│
-└──
-```
 ## Environment Variables
 
 This project uses the following environment variables:
@@ -143,65 +111,3 @@ This project uses the following environment variables:
 | Variable        | Description                              | Example Value                        |
 |-----------------|------------------------------------------|--------------------------------------|
 | GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space        |
-
-
-
-## Evaluation metrics
-
-### Performances and costs  
-| Model    | GPU       | Documents | Avg Runtime per Document | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
-|----------|-----------|-----------|--------------------------|------------------|------------------------------|----------------------------------|
-| DotsOCR  | A100-40GB | 10        | 31.5s                    | 0.218562         | 0.021856                     | 21856                            |
-| OlmoOCR  | A100-40GB | 10        | 50s                      | 0.592682         | 0.059268                     | 59268                            |
-| Docling  | A100-40GB | 10        | 21s                      | 0.122770         | 0.012277                     | 12277                            |
-| GROBID   | -         | 10        | 4.9s                     | N/A              | N/A                          |  
-| Qwen.    | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
-
-
-## total runtime and avg rutime inference using diffrent models  
-| Model   | GPU       | Documents | Avg Runtime per Document  | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
-| ------- | --------- | --------- | --------------------------| -------------- | ---------------- | --------------------- |
-| DotsOCR | A100-40GB | 1943      | -----                     | 06:45:00s.     | $15              | ----------            |
-| OlmoOCR | A100-40GB | 1943      | -----                     | 05:56:00s      | $14,32           | $0.05926              |
-| Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003                |
-| GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
-| Qwen.   | A100-40GB | 1943      | -----                     | -------------- | --------         | ---------             |
-
-### Text extraction quality comparison
-
-| Metric                                  | GROBID  | DotsOCR | Docling   | Olmocr  |
-|-----------------------------------------|---------|---------|-----------|---------|
-| Avg NED (Higher is better)              | 0.7596  | 0.7231  | 0.7546    | 0.7075  |  
-| Avg BLEU (Higher is better)             | 0.7957  | 0.7358  | 0.8273    | 0.7820  |
-| Avg ROUGE-L (Higher is better)          | 0.8785  | 0.8490  | 0.9309    | 0.8990  |
-| Avg Exact Match (Higher is better)      | 0.0     | 0.0     | 0.0       | 0.0     |
-| Avg Reading Order (Higher is better)    | 0.9893  | 0.9094  | 0.9989    | 0.9989  |
-| Documents Evaluated                     | 10      | 10      | 10        | 10      |
-
-
---- Evaluation Summary ---
-| Metric                           | docling  | grobid  | olmocr | dotsocr|
-|----------------------------------|----------|---------|--------|--------|
-| Avg NED (Higher is better)       | 0.7716   | 0.7627  | 0.7847 | 0.7051 |
-| Avg Precision (Higher is better) | 0.8580   | 0.8678  | 0.8678 | 0.8166 |
-| Avg Recall (Higher is better)    | 0.9037   | 0.9288  | 0.9321 | 0.9194 |
-| Avg F1 (Higher is better)        | 0.8773   | 0.8945  | 0.8962 | 0.8592 |
-| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  | 0.9131 | 0.8493 |
-| Avg Reading Order (Higher better)| 0.2961   | 0.5192  | 0.2909 | 0.0858 |
-| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  | 0.8139 | 0.7396 |
-| Documents Evaluated              | 1943     | 1943    | 1942   | 1943   |
-| Documents Failed                        | 0       | 0       | 0         | 0       |
-| Total Docs Found                 | 1943     | 1943    | 1942   | 1943   |
-
-
-
-## 📊 Evaluation Charts
-
-### Metrics 
-![Metrics Comparison](./assets/metrics_radar.png)
-
-### Runtime Comparison
-![Runtime Comparison](./assets/runtime_cost.png)
-
-### Cost per 1 million documents
-![Cost per 1 million documents](./assets/cost_per_million.png)
