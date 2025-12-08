@@ -4,12 +4,16 @@ __pycache__/
 *$py.class
 
 # C extensions
-*.so
+*.so 
+
 
 # Ignore PMC output folders
-Evaluation/PMC/data/output/
-Evaluation/PMC/data/pmc_oa/
-
+data/evaluation/output/Grobid/grobid_txt
+data/evaluation/output/docling/docling_txt
+data/evaluation/output/olmoCR/olmocr_txt
+data/evaluation/output/dotsOCR/dotsocr_txt
+data/evaluation/pmc_oa 
+data/evaluation/output/GroundTruth
 # Distribution / packaging
 .Python
 build/

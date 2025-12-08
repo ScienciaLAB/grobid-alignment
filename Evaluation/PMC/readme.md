@@ -14,105 +14,95 @@ python download_process_data.py
 ```
 
 ###  Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/output/GroundTruth
+python extract_txt.py ../../../data/evaluation/pmc_oa/nxml_2000_PMC ../../../data/evaluation/pmc_oa/GT_2000_PMC
+
 
 ### Run GROBID inference
 This script is needed because we measure the execution time at document level
 ```shell
 python run_grobid_inference.py \
-  --input ../../../data/evaluation/pmc_oa/pdf \
-  --output ../../../data/evaluation/output/grobid/grobid_output \
+  --input ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --output ../../../data/evaluation/202512_2000_pmc/output/Grobid/raw \
   --threads 3
 ```
 
 ###  Run dotsocr to process pdfs
 ```shell
 python run_dotsOCR_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
-  --output_dir ../../../data/evaluation/output/dotsOCR/dotsocr_output \
-  --endpoint https://sana-khamaassi--dots-ocr-vllm-official-app-parse-documen-4bd76a.modal.run \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC  \
+  --output_dir ../../../data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
+  --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
   --prompt_mode prompt_layout_all_en \
   --num_threads 64 \
   --output_format json_content \
-  --csv_output ../../../data/evaluation/inference/dotsocr_results.csv
-```
+  --csv_output ../../../data/evaluation/202512_2000_pmc/results/dotsocr_results.csv 
+  --threads 3
+
 ###  Run olmocr to process pdfs
 ```shell
 python run_olmoocr_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
-  --output_dir ../../../data/evaluation/output/olmoCR/olmocr_output \
-  --endpoint https://sana-khamaassi--olmocr-v2-inference-upload.modal.run \
-  --csv_output ../../../data/evaluation/inference/olmocr_results.csv \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --output_dir ../../../data/evaluation/202512_2000_pmc/output/olmoCR/raw \
+  --endpoint https://sana-khamassi5678--olmocr-v2-inference-upload.modal.run \
+  --csv_output ../../../data/evaluation/202512_2000_pmc/results/olmocr_results.csv \
   --num_threads 3
 ```
 ###  Run docling to process pdfs
 ```shell
 python run_granite_docling_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
-  --output_dir ../../../data/evaluation/output/docling/docling_output \
-  --endpoint https://sana-khamaassi--docling-serve-modal-docling-serve-fastap-f4af93.modal.run/v1/convert/file \
-  --csv_output ../../../data/evaluation/inference/docling_results.csv \
-  --num_threads 3
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --output_dir ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
+  --endpoint https://sana-khamassi5678--docling-serve-modal-docling-serve-fas-691afb.modal.run/v1/convert/file \
+  --csv_output ../../../data/evaluation/202512_2000_pmc/results/docling_results.csv \
+  --num_threads 10
 ```
 ###  Run qwen to process pdfs
 ```shell
 python run_qwen_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
-  --output_dir ../../../data/evaluation/output/qwen_output \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --output_dir ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
   --endpoint https://sana-khamaassi--extract-pdf.modal.run \
-  --csv_output ../../../data/evaluation/inference/qwen_results.csv \
+  --csv_output ../../../data/evaluation/202512_2000_pmc/results/qwen_results.csv \
   --num_threads 3
 ```
 
 ###  Extract text from grobid output
 ```shell
 python convert_grobid_output.py \
-  --input ../../../data/evaluation/output/grobid/grobid_output \
-  --output ../../../data/evaluation/output/grobid/grobid_txt
+  --input ../../../data/evaluation/202512_2000_pmc/output/Grobid/raw \
+  --output ../../../data/evaluation/202512_2000_pmc/output/Grobid/txt
 ```
 
 ###  Extract text from docling output
 ```shell
 python convert_docling_output.py \
-  --input ../../../data/evaluation/output/docling/docling_output \
-  --output ../../../data/evaluation/output/docling/docling_txt
-```
+  --input ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
+  --output ../../../data/evaluation/202512_2000_pmc/output/docling/txt
 
 ###  Extract text from dotsocr output
 ```shell
 python convert_dotsOcr_output.py \
-  --input ../../../data/evaluation/output/dotsOCR/dotsocr_output \
-  --output ../../../data/evaluation/output/dotsOCR/dots_txt
+  --input ../../../data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
+  --output ../../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt
 ```
-
 ###  Extract text from olmocr output
 ```shell
 python convert_olmocr_output.py \
-  --input ../../../data/evaluation/output/olmoCR/olmocr_output \
-  --output ../../../data/evaluation/output/olmoCR/olmocr_txt
+  --input ../../../data/evaluation/202512_2000_pmc/output/olmoCR/raw \
+  --output ../../../data/evaluation/202512_2000_pmc/output/olmoCR/txt
 ```
-
 ###  Evaluate GROBID vs. PMC
-
-```shell
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/grobid/grobid_txt --out_file=grobid_eval.json
-```
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/202512_2000_pmc/results/grobid_eval.json
 
 ###  Evaluate dotsocr text
-
-```shell
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/dotsOCR/dots_txt --out_file=dotsOcr_eval.json
-```
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
 
 ###  Evaluate docling text
-```shell
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/docling/docling_txt --out_file=docling_eval.json
-```
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
 
 ###  Evaluate olmocr text
-```shell
-python evaluation_script.py ../../data/evaluation/output/GroundTruth ../../data/evaluation/output/olmoCR/olmocr_txt --out_file=olmocr_eval.json
-```
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
+
 
 
 
@@ -150,9 +140,9 @@ PMC/
 
 This project uses the following environment variables:
 
-| Variable        | Description                              | Example Value                          |
-|-----------------|------------------------------------------|----------------------------------------|
-| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space          |
+| Variable        | Description                              | Example Value                        |
+|-----------------|------------------------------------------|--------------------------------------|
+| GROBID_SERVER   | URL of your running GROBID server        | https://************.hf.space        |
 
 
 
@@ -168,6 +158,15 @@ This project uses the following environment variables:
 | Qwen.    | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
 
 
+## total runtime and avg rutime inference using diffrent models  
+| Model   | GPU       | Documents | Avg Runtime per Document  | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
+| ------- | --------- | --------- | --------------------------| -------------- | ---------------- | --------------------- |
+| DotsOCR | A100-40GB | 1943      | -----                     | 06:45:00s.     | $15              | ----------            |
+| OlmoOCR | A100-40GB | 1943      | -----                     | 05:56:00s      | $14,32           | $0.05926              |
+| Docling | A100-40GB | 1943      | 7.41s                     | 04:07:00s      | $6               | $0.003                |
+| GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
+| Qwen.   | A100-40GB | 1943      | -----                     | -------------- | --------         | ---------             |
+
 ### Text extraction quality comparison
 
 | Metric                                  | GROBID  | DotsOCR | Docling   | Olmocr  |
@@ -178,8 +177,31 @@ This project uses the following environment variables:
 | Avg Exact Match (Higher is better)      | 0.0     | 0.0     | 0.0       | 0.0     |
 | Avg Reading Order (Higher is better)    | 0.9893  | 0.9094  | 0.9989    | 0.9989  |
 | Documents Evaluated                     | 10      | 10      | 10        | 10      |
+
+
+--- Evaluation Summary ---
+| Metric                           | docling  | grobid  | olmocr | dotsocr|
+|----------------------------------|----------|---------|--------|--------|
+| Avg NED (Higher is better)       | 0.7716   | 0.7627  | 0.7847 | 0.7051 |
+| Avg Precision (Higher is better) | 0.8580   | 0.8678  | 0.8678 | 0.8166 |
+| Avg Recall (Higher is better)    | 0.9037   | 0.9288  | 0.9321 | 0.9194 |
+| Avg F1 (Higher is better)        | 0.8773   | 0.8945  | 0.8962 | 0.8592 |
+| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  | 0.9131 | 0.8493 |
+| Avg Reading Order (Higher better)| 0.2961   | 0.5192  | 0.2909 | 0.0858 |
+| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  | 0.8139 | 0.7396 |
+| Documents Evaluated              | 1943     | 1943    | 1942   | 1943   |
 | Documents Failed                        | 0       | 0       | 0         | 0       |
-| Total Docs Found                        | 10      | 10      | 10        | 10      |
+| Total Docs Found                 | 1943     | 1943    | 1942   | 1943   |
 
 
 
+## 📊 Evaluation Charts
+
+### Metrics 
+![Metrics Comparison](./assets/metrics_radar.png)
+
+### Runtime Comparison
+![Runtime Comparison](./assets/runtime_cost.png)
+
+### Cost per 1 million documents
+![Cost per 1 million documents](./assets/cost_per_million.png)
