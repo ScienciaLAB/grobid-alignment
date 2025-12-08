@@ -153,3 +153,13 @@ This project uses the following environment variables:
 
 
 
+## 📊 Evaluation Charts
+
+### Metrics 
+![Metrics Comparison](../../data/evaluation/202512_2000_pmc/results/metrics_radar.png)
+
+### Runtime Comparison
+![Runtime Comparison](../../data/evaluation/202512_2000_pmc/results/runtime_cost.png)
+
+### Runtime Comparison
+![Cost per 1 million documents](../../data/evaluation/202512_2000_pmc/results/cost_per_million.png)
