@@ -71,16 +71,16 @@ python convert_olmocr_output.py \
   --output ../../../data/evaluation/202512_2000_pmc/output/olmoCR/txt
 
 ###  Evaluate GROBID vs. PMC
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/output/eval_results/grobid_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/202512_2000_pmc/results/grobid_eval.json
 
 ###  Evaluate dotsocr text
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/output/eval_results/dotsOcr_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
 
 ###  Evaluate docling text
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../Users/mandamac1/grobid-alignment/data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/output/eval_results/docling_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
 
 ###  Evaluate olmocr text
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/output/eval_results/olmocr_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
 
 
 
@@ -136,24 +136,20 @@ This project uses the following environment variables:
 | GROBID  | cpu       | 1943      | 1.64s                     | 0:53:57        | N/A              | N/A                   |
 | Qwen.   | A100-40GB | 1943      | -----                     | -------------- | --------         | ---------             |
 
-
-
 ## EVALUATION METRICS
-
 --- Evaluation Summary ---
-
-| Metric                           | docling  | grobid  | olmocr |
-|----------------------------------|----------|---------|--------|
-| Avg NED (Higher is better)       | 0.7716   | 0.7627  | 0.7847 |
-| Avg Precision (Higher is better) | 0.8580   | 0.8678  | 0.8678 |
-| Avg Recall (Higher is better)    | 0.9037   | 0.9288  | 0.9321 |
-| Avg F1 (Higher is better)        | 0.8773   | 0.8945  | 0.8962 |
-| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  | 0.9131 |
-| Avg Reading Order (Higher better)| 0.2961   | 0.5192  | 0.2909 |
-| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  | 0.8139 |
-| Documents Evaluated              | 1943     | 1943    | 1942   |
-| Documents Failed                 | 0        | 0       |  0     |
-| Total Docs Found                 | 1943     | 1943    | 1942   |
+| Metric                           | docling  | grobid  | olmocr | dotsocr|
+|----------------------------------|----------|---------|--------|--------|
+| Avg NED (Higher is better)       | 0.7716   | 0.7627  | 0.7847 | 0.7051 |
+| Avg Precision (Higher is better) | 0.8580   | 0.8678  | 0.8678 | 0.8166 |
+| Avg Recall (Higher is better)    | 0.9037   | 0.9288  | 0.9321 | 0.9194 |
+| Avg F1 (Higher is better)        | 0.8773   | 0.8945  | 0.8962 | 0.8592 |
+| Avg ROUGE-L (Higher is better)   | 0.9035   | 0.8983  | 0.9131 | 0.8493 |
+| Avg Reading Order (Higher better)| 0.2961   | 0.5192  | 0.2909 | 0.0858 |
+| Avg Coverage (Higher is better)  | 0.7852   | 0.7875  | 0.8139 | 0.7396 |
+| Documents Evaluated              | 1943     | 1943    | 1942   | 1943   |
+| Documents Failed                 | 0        | 0       |  0     |   0    |
+| Total Docs Found                 | 1943     | 1943    | 1942   | 1943   |
 
 
 
