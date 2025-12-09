@@ -2,7 +2,7 @@ import os
 import csv
 import xml.etree.ElementTree as ET
 
-PMC_DIR = "/Users/mandamac1/Downloads/grobid-alignment/data/evaluation/pmc_oa/nxml_2000_PMC"
+PMC_DIR = "../../../grobid-alignment/data/evaluation/pmc_oa/nxml_2000_PMC"
 OUTPUT_CSV = "pmc_pubnet_dois.csv"
 
 
