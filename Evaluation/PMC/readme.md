@@ -17,7 +17,7 @@ python download_process_data.py
 python extract_txt.py ../../../data/evaluation/pmc_oa/nxml_2000_PMC ../../../data/evaluation/pmc_oa/GT_2000_PMC
 
 
-### Run GROBID inference
+### Run Grobid inference
 This script is needed because we measure the execution time at document level
 ```shell
 python run_grobid_inference.py \
@@ -78,7 +78,7 @@ python convert_grobid_output.py \
 python convert_docling_output.py \
   --input ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
   --output ../../../data/evaluation/202512_2000_pmc/output/docling/txt
-
+```
 ###  Extract text from dotsocr output
 ```shell
 python convert_dotsOcr_output.py \
@@ -91,11 +91,16 @@ python convert_olmocr_output.py \
   --input ../../../data/evaluation/202512_2000_pmc/output/olmoCR/raw \
   --output ../../../data/evaluation/202512_2000_pmc/output/olmoCR/txt
 ```
+
 ###  Evaluate GROBID vs. PMC
+```shell
 python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/202512_2000_pmc/results/grobid_eval.json
+```
 
 ###  Evaluate dotsocr text
+```shell
 python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
+```
 
 ###  Evaluate docling text
 python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
