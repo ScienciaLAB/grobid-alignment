@@ -13,3 +13,4 @@ pylint
 twine
 jupyter
 ruff>=0.0.254
+pre-commit
