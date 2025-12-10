@@ -44,37 +44,6 @@ def is_not_real_text(tag):
         parent = parent.parent
     return False
 
-def extract_abstract(soup) -> str:
-    abstract = soup.find("abstract")
-    if not abstract:
-        return ""
-    parts = ["## Abstract"]
-    secs = abstract.find_all("sec", recursive=False)
-    if secs:
-        for sec in secs:
-            title = sec.find("title", recursive=False)
-            if title:
-                title_txt = normalize_text(title.get_text(" ", strip=True))
-                if title_txt:
-                    parts.append(title_txt)
-
-            for p in sec.find_all("p", recursive=False):
-                if is_not_real_text(p):
-                    continue  # skip figure/table captions
-
-                txt = normalize_text(p.get_text(" ", strip=True))
-                if txt:
-                    parts.append(txt)
-
-        return "\n".join(parts) + "\n\n"
-
-    for p in abstract.find_all("p", recursive=False):
-        txt = normalize_text(p.get_text(" ", strip=True))
-        if txt:
-            parts.append(txt)
-
-    return "\n".join(parts) + "\n\n"
-
 
 
 
@@ -85,14 +54,12 @@ def xml_to_full_body_text(xml_path: str) -> str:
     for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table"]):
         tag.decompose()
 
-    # Extract abstract (NEW)
-    abstract_text = extract_abstract(soup)
 
     parts = []
     body = soup.find("body")
-
     if not body:
-        return abstract_text  # return only abstract if no body exists
+        return ""   
+
     # FIRST: extract top-level paragraphs inside <body>
     for p in body.find_all("p", recursive=False):
         if is_not_real_text(p):
@@ -135,7 +102,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     body_text = "\n".join(parts)
     body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
 
-    return abstract_text + body_text  
+    return  + body_text  
 
 
 def extract_all(input_dir: str, output_dir: str):
