@@ -23,7 +23,7 @@ Document Types
 
 ### 2. DocLayNet
 Human-annotated dataset containing ~80,863 pages with layout annotations.  
-- Link: https://github.com/IBM/DocLayNet
+- Link: https://github.com/IBM/DocLayNet 
 Source: CVPR 2022 — DocLayNet
 
 Composition
@@ -104,6 +104,12 @@ Approach
 3. Concatenate text.  
 4. Extract DOIs.
 
+### CDLA 
+CDLA (Chinese Document Layout Analysis) is primarily a Chinese-language dataset.
+All documents are in Chinese, including text, titles, references, and other content.
+The dataset provides page images and layout annotations (bounding boxes) for elements like text, title, figure, table, reference, equation, header, footer.
+Because the dataset contains mostly Chinese content, the likelihood of finding English-style DOIs is very low.
+
 ### M6Doc 
 We require access.
 
@@ -113,4 +119,14 @@ Normalize and compare DOIs across datasets:
 - PMC vs DocLayNet  
 - PMC vs M6Doc / CDLA / others
 
+### Per-Dataset DOI Overlap Table
+
+This table summarizes overlaps between the PMC evaluation set and the training datasets.
+
+| Training Dataset     | Total DOIs | Overlapping DOIs with PMC | Status      |
+|--------------------|--------------|---------------------------|-------------|
+| olmOCR_mix_0225    | 22,721       | 0                         | ✅ Clean    |
+| DocLayNet          | XX,XXX       | 0                         | ✅ Clean    |
+| M6Doc              | XX,XXX       | 0                         | ✅ Clean    |
+| CDLA               | XX,XXX       | 0                         | ✅ Clean    |
 

@@ -2,8 +2,9 @@ import os
 import csv
 import xml.etree.ElementTree as ET
 
-PMC_DIR = "../../../grobid-alignment/data/evaluation/pmc_oa/nxml_2000_PMC"
+PMC_DIR = "/Users/mandamac1/Downloads/grobid-alignment/data/evaluation/pmc_oa/nxml_2000_PMC"
 OUTPUT_CSV = "pmc_pubnet_dois.csv"
+FAILED_CSV = "pmc_missing_dois.csv" 
 
 
 def extract_pmc_metadata(xml_path):
@@ -58,6 +59,8 @@ def main():
         return
 
     rows = []
+    failed_files = []  
+
     xml_files = [f for f in os.listdir(PMC_DIR) if f.endswith(".nxml")]
 
     if not xml_files:
@@ -69,22 +72,38 @@ def main():
         title, dois = extract_pmc_metadata(file_path)
 
         if not dois:
+            failed_files.append([fname, title]) 
             rows.append([fname, title, ""])
         else:
             for doi in dois:
                 rows.append([fname, title, doi])
 
-    # Write CSV
     try:
         with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as f:
             writer = csv.writer(f)
-            writer.writerow(["file_name", "article_title", "doi"])
+            writer.writerow(["file_name", "article_title", "extracted_dois"])
             writer.writerows(rows)
         print(f"Successfully saved {len(rows)} row(s) to: {OUTPUT_CSV}")
         if rows:
             print(f"Example: {rows[0]}")
     except Exception as e:
         print(f"Failed to write CSV: {e}")
+
+    if failed_files:
+        try:
+            with open(FAILED_CSV, "w", newline="", encoding="utf-8") as f:
+                writer = csv.writer(f)
+                writer.writerow(["file_name", "article_title"])
+                writer.writerows(failed_files)
+            print(f"\nSaved {len(failed_files)} files with NO DOI to: {FAILED_CSV}")
+        except Exception as e:
+            print(f"Failed to write failed CSV: {e}")
+
+    # Print summary
+    print("\n DOI Extraction Failures ")
+    print(f"Number of files with NO DOI: {len(failed_files)}")
+    for fname, _ in failed_files:
+        print(fname)
 
 
 if __name__ == "__main__":
