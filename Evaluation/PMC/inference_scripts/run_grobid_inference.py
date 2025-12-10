@@ -17,20 +17,23 @@ def main():
         description="Run GROBID fulltext processing on a folder of PDFs and measure runtime."
     )
     parser.add_argument(
-        "--input", "-i",
+        "--input",
+        "-i",
         required=True,
-        help="Path to the input directory containing PDF files."
+        help="Path to the input directory containing PDF files.",
     )
     parser.add_argument(
-        "--output", "-o",
+        "--output",
+        "-o",
         required=True,
-        help="Path to the output directory for GROBID results."
+        help="Path to the output directory for GROBID results.",
     )
     parser.add_argument(
-        "--threads", "-n",
+        "--threads",
+        "-n",
         type=int,
         default=2,
-        help="Number of parallel threads for processing (default: 2)."
+        help="Number of parallel threads for processing (default: 2).",
     )
     args = parser.parse_args()
 
@@ -39,8 +42,8 @@ def main():
 
     logging.basicConfig(
         level=logging.INFO,
-        format='%(asctime)s - %(levelname)s - %(message)s',
-        handlers=[logging.StreamHandler()]
+        format="%(asctime)s - %(levelname)s - %(message)s",
+        handlers=[logging.StreamHandler()],
     )
     logger = logging.getLogger(__name__)
 
@@ -56,25 +59,23 @@ def main():
             logger.warning("No PDF files found in the input directory.")
             return
 
-        client = GrobidClient(
-            grobid_server=GROBID_SERVER,
-            timeout=300
-        )
+        client = GrobidClient(grobid_server=GROBID_SERVER, timeout=300)
 
-        logger.info(f"Initialized GROBID client with server: {client.config['grobid_server']}")
+        logger.info(
+            f"Initialized GROBID client with server: {client.config['grobid_server']}"
+        )
         logger.info(f"Found {num_docs} PDF files to process.")
         logger.info(f"Threads: {args.threads}")
 
         # Start timer
         start_time = time.perf_counter()
 
-
         client.process(
             service="processFulltextDocument",
             input_path=args.input,
             output=args.output,
             json_output=True,
-            n=args.threads
+            n=args.threads,
         )
 
         # Stop timer
@@ -85,8 +86,12 @@ def main():
         logger.info("=======================================")
         logger.info(" GROBID processing completed successfully.")
         logger.info(f" Total documents processed: {num_docs}")
-        logger.info(f" Total runtime: {format_seconds(total_time)} ({total_time:.2f} seconds)")
-        logger.info(f" Average time per document: {format_seconds(avg_time)} ({avg_time:.2f} seconds)")
+        logger.info(
+            f" Total runtime: {format_seconds(total_time)} ({total_time:.2f} seconds)"
+        )
+        logger.info(
+            f" Average time per document: {format_seconds(avg_time)} ({avg_time:.2f} seconds)"
+        )
         logger.info("=======================================")
 
     except Exception as e:

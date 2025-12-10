@@ -10,7 +10,7 @@ TARGET_SUBSETS = [
     "headers_footers",
     "long_tiny_text",
     "multi_column",
-    "table_tests"
+    "table_tests",
 ]
 
 seen_urls = set()
@@ -40,11 +40,7 @@ for subset in TARGET_SUBSETS:
             filename = os.path.basename(parsed.path)
             title = filename.replace(".pdf", "").replace("_", " ").strip()
 
-            articles.append({
-                "subset": subset,
-                "title": title,
-                "url": url
-            })
+            articles.append({"subset": subset, "title": title, "url": url})
 
 print(f"\n Extracted {len(articles)} unique articles.")
 

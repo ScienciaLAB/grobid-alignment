@@ -8,12 +8,20 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import argparse
 
 # Arguments
-parser = argparse.ArgumentParser(description="Batch DocLing processor with header cost extraction")
-parser.add_argument("--pdf_folder", type=str, required=True, help="Folder with PDF files")
-parser.add_argument("--output_dir", type=str, required=True, help="Directory to save JSON outputs")
+parser = argparse.ArgumentParser(
+    description="Batch DocLing processor with header cost extraction"
+)
+parser.add_argument(
+    "--pdf_folder", type=str, required=True, help="Folder with PDF files"
+)
+parser.add_argument(
+    "--output_dir", type=str, required=True, help="Directory to save JSON outputs"
+)
 parser.add_argument("--endpoint", type=str, required=True, help="DocLing endpoint URL")
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
-parser.add_argument("--num_threads", type=int, default=3, help="Number of parallel threads")
+parser.add_argument(
+    "--num_threads", type=int, default=3, help="Number of parallel threads"
+)
 args = parser.parse_args()
 
 PDF_FOLDER = args.pdf_folder
@@ -24,12 +32,15 @@ NUM_THREADS = args.num_threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+
 # Helpers
 def format_seconds(seconds):
     return str(timedelta(seconds=int(float(seconds))))
 
+
 def format_usd(amount):
     return f"${float(amount):,.6f}"
+
 
 def load_processed_documents(csv_path):
     """Load already processed files from CSV to resume"""
@@ -41,6 +52,7 @@ def load_processed_documents(csv_path):
                 processed.add(row["document"])
     return processed
 
+
 def append_to_csv(csv_path, row, fieldnames):
     """Append a single row to CSV safely"""
     file_exists = os.path.exists(csv_path)
@@ -50,18 +62,16 @@ def append_to_csv(csv_path, row, fieldnames):
             writer.writeheader()
         writer.writerow(row)
 
+
 # Inference function
 def run_docling(pdf_path):
     doc_name = pdf_path.name
     output_file = Path(OUTPUT_DIR) / f"{pdf_path.stem}.json"
 
     if output_file.exists():
-        try:
-            with open(output_file, "r", encoding="utf-8") as f:
-                resp_json = json.load(f)
-            return doc_name, 0.0, 0.0, True
-        except:
-            pass
+        with open(output_file, "r", encoding="utf-8") as f:
+            resp_json = json.load(f)
+        return doc_name, 0.0, 0.0, True
 
     try:
         with open(pdf_path, "rb") as f:
@@ -70,7 +80,7 @@ def run_docling(pdf_path):
                 "image_export_mode": "placeholder",
                 "to_formats": "json",
                 "do_ocr": "true",
-                "vlm_pipeline_model": "granite_docling"
+                "vlm_pipeline_model": "granite_docling",
             }
             response = requests.post(ENDPOINT, files=files, data=data, timeout=1200)
 
@@ -90,6 +100,7 @@ def run_docling(pdf_path):
     except Exception as e:
         print(f"Request failed for {doc_name}: {e}")
         return doc_name, 0.0, 0.0, False
+
 
 # Batch processing
 pdf_files = sorted(Path(PDF_FOLDER).glob("*.pdf"))
@@ -115,7 +126,7 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
             "document": doc_name,
             "docling_runtime_sec": format_seconds(runtime),
             "docling_cost_usd": format_usd(cost),
-            "docling_success": success
+            "docling_success": success,
         }
         # Append to CSV only if success
         if success:
@@ -128,7 +139,9 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
 
 
 print(f"\nDocLing processing complete! Results saved to {CSV_OUTPUT}")
-print(f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed")
+print(
+    f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed"
+)
 avg_runtime = total_runtime / num_docs if num_docs else 0
 avg_cost = total_cost / num_docs if num_docs else 0
 print(f"Average runtime per document: {format_seconds(avg_runtime)}")

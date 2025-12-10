@@ -5,10 +5,12 @@ import argparse
 REFERENCES_TITLES = {"references", "références"}
 START_SECTIONS = {"abstract", "introduction"}
 
+
 def clean_paragraph(text):
     text = re.sub(r"\[[0-9,\-\s]+\]", "", text)
     text = re.sub(r"[*_`]", "", text)
     return text.strip()
+
 
 def is_section_heading(line):
     if not line:
@@ -18,6 +20,7 @@ def is_section_heading(line):
     if len(line.split()) > 15:
         return False
     return line[0].isupper() and not line.endswith(".") and not line.startswith("|")
+
 
 # --- NEW: robust detection of Abstract/Introduction variants ---
 def is_start_heading(line):
@@ -140,6 +143,7 @@ def process_olmocr_md(input_dir, output_dir):
 
         print(f"Processed → {out_path}")
 
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", "-i", required=True)
@@ -147,6 +151,7 @@ def main():
     args = parser.parse_args()
 
     process_olmocr_md(args.input, args.output)
+
 
 if __name__ == "__main__":
     main()

@@ -4,13 +4,13 @@ import os
 import re
 import json
 import logging
-import time
 import unicodedata
 from difflib import SequenceMatcher
 from rouge_score import rouge_scorer
 from tqdm import tqdm
 from scipy.stats import kendalltau
 from multiprocessing import Pool, cpu_count
+
 
 #  Logging
 def setup_logging(out_dir):
@@ -22,6 +22,7 @@ def setup_logging(out_dir):
     )
     return logging.getLogger(__name__)
 
+
 #  Normalization
 def normalize_text(t: str) -> str:
     t = unicodedata.normalize("NFKC", t)
@@ -30,10 +31,12 @@ def normalize_text(t: str) -> str:
     t = re.sub(r"\(ref\.\s*\d+\)", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
+
 def normalize_section_title(title: str) -> str:
     title = re.sub(r"[\[\]#]", "", title)
     title = re.sub(r"^\s*\d+(\.\d+)*\s*\.\s*", "", title)
     return title.strip().lower()
+
 
 #  Metrics
 def normalized_edit_distance(a: str, b: str) -> float:
@@ -43,6 +46,7 @@ def normalized_edit_distance(a: str, b: str) -> float:
         return SequenceMatcher(None, a, b).ratio()
     except Exception:
         return 0.0
+
 
 def token_precision_recall_f1(gt: str, pred: str):
     gt_tokens = gt.split()
@@ -54,17 +58,24 @@ def token_precision_recall_f1(gt: str, pred: str):
     fn = len(gt_set - pred_set)
     precision = tp / (tp + fp) if tp + fp > 0 else 0.0
     recall = tp / (tp + fn) if tp + fn > 0 else 0.0
-    f1 = (2 * precision * recall / (precision + recall)) if (precision + recall) > 0 else 0.0
+    f1 = (
+        (2 * precision * recall / (precision + recall))
+        if (precision + recall) > 0
+        else 0.0
+    )
     return precision, recall, f1
 
+
 def rouge_l_score(gt: str, pred: str) -> float:
-    rouge = rouge_scorer.RougeScorer(['rougeL'], use_stemmer=True)
+    rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
     return rouge.score(gt, pred)["rougeL"].fmeasure
+
 
 def coverage_lcs(gt: str, pred: str) -> float:
     matcher = SequenceMatcher(None, gt, pred)
     lcs_len = sum(block.size for block in matcher.get_matching_blocks())
     return lcs_len / len(gt) if len(gt) > 0 else 0.0
+
 
 def reading_order_score(gt_text: str, pred_text: str) -> float:
     """
@@ -83,8 +94,13 @@ def reading_order_score(gt_text: str, pred_text: str) -> float:
     all_headings = list(dict.fromkeys(gt_clean + pred_clean))
 
     # Map headings to positions (missing = len(all_headings))
-    gt_positions = [gt_clean.index(h) if h in gt_clean else len(all_headings) for h in all_headings]
-    pred_positions = [pred_clean.index(h) if h in pred_clean else len(all_headings) for h in all_headings]
+    gt_positions = [
+        gt_clean.index(h) if h in gt_clean else len(all_headings) for h in all_headings
+    ]
+    pred_positions = [
+        pred_clean.index(h) if h in pred_clean else len(all_headings)
+        for h in all_headings
+    ]
 
     # If too few matched headings, return 0
     if len(all_headings) < 2:
@@ -95,10 +111,12 @@ def reading_order_score(gt_text: str, pred_text: str) -> float:
         return 0.0
     return tau
 
+
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
     return text.strip()
+
 
 # ---------------- Per Pair Evaluation ----------------
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
@@ -122,6 +140,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "file": file_name,
     }
 
+
 #  Multiprocessing Helper
 def evaluate_single_file(args):
     name, gt_path, pred_path = args
@@ -135,15 +154,22 @@ def evaluate_single_file(args):
     except Exception:
         return None, name
 
+
 # Folder Evaluation
 def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger = logging.getLogger(__name__)
-    start_time = time.perf_counter()
+    # start_time = time.perf_counter()
 
-    gt_files = {os.path.splitext(f)[0]: os.path.join(gt_dir, f)
-                for f in os.listdir(gt_dir) if f.endswith(".txt")}
-    pred_files = {os.path.splitext(f)[0]: os.path.join(pred_dir, f)
-                  for f in os.listdir(pred_dir) if f.endswith(".txt")}
+    gt_files = {
+        os.path.splitext(f)[0]: os.path.join(gt_dir, f)
+        for f in os.listdir(gt_dir)
+        if f.endswith(".txt")
+    }
+    pred_files = {
+        os.path.splitext(f)[0]: os.path.join(pred_dir, f)
+        for f in os.listdir(pred_dir)
+        if f.endswith(".txt")
+    }
 
     common = sorted(set(gt_files) & set(pred_files))
     logger.info(f"Found {len(common)} common files for evaluation.")
@@ -155,7 +181,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
 
     logger.info(f"Using {cpu_count()} CPU cores for parallel evaluation")
     with Pool(cpu_count()) as pool:
-        for metrics, failed in tqdm(pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)):
+        for metrics, failed in tqdm(
+            pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
+        ):
             if failed is not None:
                 failed_files.append(failed)
             else:
@@ -167,7 +195,15 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
 
     agg = {
         key: sum(r[key] for r in all_results) / len(all_results)
-        for key in ["ned", "precision", "recall", "f1", "rouge_l", "reading_order", "coverage"]
+        for key in [
+            "ned",
+            "precision",
+            "recall",
+            "f1",
+            "rouge_l",
+            "reading_order",
+            "coverage",
+        ]
     }
     agg["n_docs"] = len(all_results)
     agg["n_docs_failed"] = len(failed_files)
@@ -179,7 +215,10 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger.info("Evaluation completed.")
     logger.info(json.dumps(agg, indent=2))
     if failed_files:
-        logger.warning(f"Evaluation failed for {len(failed_files)} files: {failed_files}")
+        logger.warning(
+            f"Evaluation failed for {len(failed_files)} files: {failed_files}"
+        )
+
 
 #  Main
 if __name__ == "__main__":
@@ -189,7 +228,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output",
         required=True,
-        help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory."
+        help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory.",
     )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
