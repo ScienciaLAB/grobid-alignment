@@ -3,7 +3,7 @@ import csv
 import os
 from urllib.parse import urlparse
 
-BASE_PATH = "../olmOCR-bench-data/bench_data"
+BASE_PATH = "./olmOCR-bench-data/bench_data"
 
 TARGET_SUBSETS = [
     "arxiv_math",

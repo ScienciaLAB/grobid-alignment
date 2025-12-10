@@ -1,10 +1,4 @@
-# OLMOCR-Bench Article URL Extractor
-
-This folder is designed to **extract scientific article URLs** (mainly from ArXiv) from the *
-*[OLMOCR-Bench](https://huggingface.co/datasets/allenai/olmOCR-bench)** dataset.  
-It focuses on *non-scanned* subsets containing clean, structured academic PDFs suitable for grobid goal.
-
----
+# OLMOCR-Bench
 
 ## Dataset Overview
 
@@ -20,16 +14,13 @@ The `olmOCR-bench/bench_data` directory contains several subsets in `.jsonl` for
 | `old_scans.jsonl`       | Old scanned documents                        | ❌ (ignored) |
 | `old_scans_math.jsonl`  | Old scanned math-heavy documents             | ❌ (ignored) |
 
----
+## Scripts
 
-## Goal
+### extract_article_url.py 
 
-Extract a **clean list of article URLs** and titles from the local `.jsonl` benchmark files.  
-Scanned or redundant entries are filtered out.
----
+Extract a **clean list of article URLs** and titles from the local `.jsonl` benchmark files. Scanned or redundant entries are filtered out.
 
-## How It Works
-
+How does it work: 
 1. The script iterates through the selected `.jsonl` files (except scanned subsets).
 2. It extracts the following fields when available:
     - `subset` (name of the benchmark split)
