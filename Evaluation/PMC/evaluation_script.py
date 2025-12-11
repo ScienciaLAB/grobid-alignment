@@ -158,8 +158,6 @@ def evaluate_single_file(args):
 # Folder Evaluation
 def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger = logging.getLogger(__name__)
-    # start_time = time.perf_counter()
-
     gt_files = {
         os.path.splitext(f)[0]: os.path.join(gt_dir, f)
         for f in os.listdir(gt_dir)
