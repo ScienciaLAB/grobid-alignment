@@ -68,9 +68,12 @@ def run_olmocr(pdf_path):
 
     # Resumable: skip if MD already exists
     if output_file.exists():
-        with open(output_file, "r", encoding="utf-8") as f:
-            _ = f.read()
-        return doc_name, 0.0, 0.0, True
+        try:
+            with open(output_file, "r", encoding="utf-8") as f:
+                _ = f.read()
+            return doc_name, 0.0, 0.0, True
+        except Exception as e:
+            print(f"Warning: Output file {output_file} exists but could not be read ({e}). Reprocessing.")
 
     try:
         with open(pdf_path, "rb") as f:
