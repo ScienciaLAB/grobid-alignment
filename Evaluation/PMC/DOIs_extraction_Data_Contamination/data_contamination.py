@@ -23,14 +23,14 @@ def main():
 
     # Load DOIs
     pmc_dois = load_dois(args.pmc_csv)
-    olmocr_dois = load_dois(args.model_doi_csv)
+    model_dois = load_dois(args.model_doi_csv)
 
     # Compute overlap intersection between dois list
-    overlap = pmc_dois.intersection(olmocr_dois)
+    overlap = pmc_dois.intersection(model_dois)
 
     print(" DOI Contamination Check")
     print(f"Total PMC DOIs: {len(pmc_dois)}")
-    print(f"Total olmOCR DOIs: {len(olmocr_dois)}")
+    print(f"Total model DOIs: {len(model_dois)}")
     print(f"Number of overlapping DOIs: {len(overlap)}")
     if overlap:
         print("\nOverlapping DOIs:")
