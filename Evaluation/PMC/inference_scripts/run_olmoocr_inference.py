@@ -73,7 +73,9 @@ def run_olmocr(pdf_path):
                 _ = f.read()
             return doc_name, 0.0, 0.0, True
         except Exception as e:
-            print(f"Warning: Output file {output_file} exists but could not be read ({e}). Reprocessing.")
+            print(
+                f"Warning: Output file {output_file} exists but could not be read ({e}). Reprocessing."
+            )
 
     try:
         with open(pdf_path, "rb") as f:
