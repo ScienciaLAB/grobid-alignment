@@ -26,4 +26,7 @@ The [inference](lm-inference/README.md) is performed through modal.com.
 - Table extraction: [readme.md](docs/tables/readme.md)
 
 ## Evaluation Fulltext extraction 
-- Results [here](docs/evaluation/readme.md)
+- Results [here](docs/evaluation/readme.md) 
+
+## Dataset documentation used to assess data leakage in the evaluation pipeline
+- The analysis and results are documented here: [Data contamination documentation](docs/data_contamination/readme.md)
