@@ -99,11 +99,11 @@ python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/
 
 ###  Evaluate dotsocr text
 ```shell
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluation/202512_2000_pmc/output/dotsOCR/txt --output ../../data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
 ```
 
 ###  Evaluate docling text
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
 
 ###  Evaluate olmocr text
 python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
