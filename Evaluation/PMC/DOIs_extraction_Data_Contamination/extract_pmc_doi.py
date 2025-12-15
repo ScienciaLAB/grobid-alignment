@@ -1,8 +1,8 @@
+import argparse
 import os
 import csv
 import xml.etree.ElementTree as ET
 
-PMC_DIR = "/Users/mandamac1/Downloads/grobid-alignment/data/evaluation/pmc_oa/nxml_2000_PMC"
 OUTPUT_CSV = "pmc_pubnet_dois.csv"
 FAILED_CSV = "pmc_missing_dois.csv" 
 
@@ -53,58 +53,54 @@ def extract_pmc_metadata(xml_path):
         return "", []
 
 
-def main():
-    if not os.path.isdir(PMC_DIR):
-        print(f"Error: PMC_DIR does not exist: {PMC_DIR}")
-        return
+def main(pmc_dir):
+    if not os.path.isdir(pmc_dir):
+        raise ValueError(f"PMC_DIR does not exist: {pmc_dir}")
 
     rows = []
-    failed_files = []  
+    failed_files = []
 
-    xml_files = [f for f in os.listdir(PMC_DIR) if f.endswith(".nxml")]
-
+    xml_files = [f for f in os.listdir(pmc_dir) if f.endswith(".nxml")]
     if not xml_files:
-        print(f"Warning: No .nxml files found in {PMC_DIR}")
+        print(f"Warning: No .nxml files found in {pmc_dir}")
         return
 
     for fname in xml_files:
-        file_path = os.path.join(PMC_DIR, fname)
+        file_path = os.path.join(pmc_dir, fname)
         title, dois = extract_pmc_metadata(file_path)
 
         if not dois:
-            failed_files.append([fname, title]) 
+            failed_files.append([fname, title])
             rows.append([fname, title, ""])
         else:
             for doi in dois:
                 rows.append([fname, title, doi])
 
-    try:
-        with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as f:
-            writer = csv.writer(f)
-            writer.writerow(["file_name", "article_title", "extracted_dois"])
-            writer.writerows(rows)
-        print(f"Successfully saved {len(rows)} row(s) to: {OUTPUT_CSV}")
-        if rows:
-            print(f"Example: {rows[0]}")
-    except Exception as e:
-        print(f"Failed to write CSV: {e}")
+    with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["file_name", "article_title", "extracted_dois"])
+        writer.writerows(rows)
 
     if failed_files:
-        try:
-            with open(FAILED_CSV, "w", newline="", encoding="utf-8") as f:
-                writer = csv.writer(f)
-                writer.writerow(["file_name", "article_title"])
-                writer.writerows(failed_files)
-            print(f"\nSaved {len(failed_files)} files with NO DOI to: {FAILED_CSV}")
-        except Exception as e:
-            print(f"Failed to write failed CSV: {e}")
+        with open(FAILED_CSV, "w", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            writer.writerow(["file_name", "article_title"])
+            writer.writerows(failed_files)
 
-    # Print summary
-    print("\n DOI Extraction Failures ")
-    print(f"Number of files with NO DOI: {len(failed_files)}")
-    for fname, _ in failed_files:
-        print(fname)
+    print(f"Saved {len(rows)} rows")
+    print(f"Files with no DOI: {len(failed_files)}")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="Extract DOIs from PMC NXML files")
+    parser.add_argument(
+        "--pmc-dir",
+        default=os.environ.get("PMC_DIR"),
+        help="Path to directory containing PMC .nxml files (or set PMC_DIR env var)"
+    )
+    args = parser.parse_args()
+
+    if not args.pmc_dir:
+        parser.error("PMC directory must be provided via --pmc-dir or PMC_DIR env variable")
+
+    main(args.pmc_dir)
