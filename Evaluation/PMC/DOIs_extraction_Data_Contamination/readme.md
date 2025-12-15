@@ -103,6 +103,11 @@ Approach
 2. Group pages by PDF.  
 3. Concatenate text.  
 4. Extract DOIs.
+Results 
+Scientific pages in TRAIN split: 12230
+Unique scientific PDFs: 857
+Unique DOIs extracted: 235
+(Not all scientific documents contains DOIs)
 
 ### CDLA 
 CDLA (Chinese Document Layout Analysis) is primarily a Chinese-language dataset.
@@ -126,7 +131,7 @@ This table summarizes overlaps between the PMC evaluation set and the training d
 | Training Dataset     | Total DOIs | Overlapping DOIs with PMC | Status      |
 |--------------------|--------------|---------------------------|-------------|
 | olmOCR_mix_0225    | 22,721       | 0                         | ✅ Clean    |
-| DocLayNet          | XX,XXX       | 0                         | ✅ Clean    |
+| DocLayNet          |  228         | 0                         | ✅ Clean    |
 | M6Doc              | XX,XXX       | 0                         | ✅ Clean    |
-| CDLA               | XX,XXX       | 0                         | ✅ Clean    |
+| CDLA               | ------       | ---------                 | --------    |
 
