@@ -95,6 +95,27 @@ def reading_order_score(gt_text: str, pred_text: str) -> float:
         return 0.0
     return tau
 
+
+# paragraph level reading order 
+def split_paragraphs(text: str):
+    paras = re.split(r"\n\s*\n", text)
+    return [
+        normalize_text(p)
+        for p in paras
+        if len(p.strip()) > 50  # ignore headings and noise
+    ]
+def paragraph_lcs_score(gt_text: str, pred_text: str) -> float:
+    gt_paras = split_paragraphs(gt_text)
+    pred_paras = split_paragraphs(pred_text)
+
+    if len(gt_paras) < 2:
+        return 1.0
+
+    matcher = SequenceMatcher(None, gt_paras, pred_paras)
+    lcs_len = sum(block.size for block in matcher.get_matching_blocks())
+
+    return lcs_len / len(gt_paras)
+
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
@@ -109,7 +130,9 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     ned = normalized_edit_distance(gt, pr)
     precision, recall, f1 = token_precision_recall_f1(gt, pr)
     rouge_l = rouge_l_score(gt, pr)
-    ro_score = reading_order_score(gt_text, pred_text)
+    header_re_order = reading_order_score(gt_text, pred_text)
+    para_re_order = paragraph_lcs_score(gt_text, pred_text)
+
     coverage = coverage_lcs(gt, pr)
     return {
         "ned": ned,
@@ -117,7 +140,8 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "recall": recall,
         "f1": f1,
         "rouge_l": rouge_l,
-        "reading_order": ro_score,
+        "header_re_order": header_re_order,
+        "paragraph_re_order": para_re_order,
         "coverage": coverage,
         "file": file_name,
     }
@@ -167,7 +191,7 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
 
     agg = {
         key: sum(r[key] for r in all_results) / len(all_results)
-        for key in ["ned", "precision", "recall", "f1", "rouge_l", "reading_order", "coverage"]
+        for key in ["ned", "precision", "recall", "f1", "rouge_l", "header_re_order","paragraph_re_order", "coverage"]
     }
     agg["n_docs"] = len(all_results)
     agg["n_docs_failed"] = len(failed_files)
