@@ -4,7 +4,6 @@ import os
 import re
 import json
 import logging
-import time
 import unicodedata
 from difflib import SequenceMatcher
 from rouge_score import rouge_scorer
@@ -97,7 +96,7 @@ def header_reading_order_score(gt_text: str, pred_text: str) -> float:
 
 
 ## paragraph level reading order 
-# split txtfiles into pragraphs by header sections
+# split txtfiles into paragraphs by header sections
 def split_paragraphs_by_header(text: str):
     blocks = re.split(r'(## .*?\n)', text)
     paragraphs = []
@@ -117,17 +116,48 @@ def split_paragraphs_by_header(text: str):
 
 
 def paragraph_fingerprint(p: str, n_words=8) -> str:
+    """
+    A fingerprint is defined as the first `n_words` of the paragraph. 
+    This is used to represent the paragraph in a concise way when 
+    comparing paragraph sequences for reading order evaluation.
+
+    Parameters:
+        p (str): The paragraph text.
+        n_words (int, optional): Number of words to include in the fingerprint.
+                                 Defaults to 8.
+    Returns:
+        str: A string containing the first `n_words` of the paragraph.   
+    """
     return " ".join(p.split()[:n_words])
 
 def paragraph_lcs_score(gt_text: str, pred_text: str):
+    """
+    Compute a paragraph-level reading order score between ground-truth and predicted texts.
+
+    The function splits texts into paragraphs, creates fingerprints of each paragraph,
+    and uses the Longest Common Subsequence (LCS) to measure how well the predicted
+    paragraph order matches the ground truth. A length penalty adjusts for differing
+    number of paragraphs.
+
+    Parameters:
+        gt_text (str): Ground-truth text.
+        pred_text (str): Predicted text.
+
+    Returns:
+        Tuple[float, int, int]: 
+            - score (float): Reading order score (0.0 to 1.0).
+            - gt_len (int): Number of paragraphs in ground-truth text.
+            - pred_len (int): Number of paragraphs in predicted text.
+    """
     gt_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(gt_text)]
     pred_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(pred_text)]
     gt_len = len(gt_paras)
     pred_len = len(pred_paras)
-    if gt_len < 2 or pred_len < 2:
-        return 1.0, gt_len, pred_len
-    for par in gt_paras:
-        print(par)
+    if gt_len == 0:
+        return (1.0, gt_len, pred_len) if pred_len == 0 else (0.0, gt_len, pred_len)
+    if pred_len == 0:
+        return 0.0, gt_len, pred_len
+
     matcher = SequenceMatcher(None, gt_paras, pred_paras)
     lcs_len = sum(b.size for b in matcher.get_matching_blocks())
     order_score = lcs_len / gt_len
