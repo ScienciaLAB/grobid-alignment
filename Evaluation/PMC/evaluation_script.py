@@ -65,8 +65,8 @@ def coverage_lcs(gt: str, pred: str) -> float:
     matcher = SequenceMatcher(None, gt, pred)
     lcs_len = sum(block.size for block in matcher.get_matching_blocks())
     return lcs_len / len(gt) if len(gt) > 0 else 0.0
-
-def reading_order_score(gt_text: str, pred_text: str) -> float:
+## Heading level reading order 
+def header_reading_order_score(gt_text: str, pred_text: str) -> float:
     """
     Computes reading order similarity using Kendall tau.
     Handles missing or extra headings by penalizing the score.
@@ -122,20 +122,16 @@ def paragraph_fingerprint(p: str, n_words=8) -> str:
 def paragraph_lcs_score(gt_text: str, pred_text: str):
     gt_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(gt_text)]
     pred_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(pred_text)]
-
     gt_len = len(gt_paras)
     pred_len = len(pred_paras)
-
     if gt_len < 2 or pred_len < 2:
         return 1.0, gt_len, pred_len
     for par in gt_paras:
         print(par)
     matcher = SequenceMatcher(None, gt_paras, pred_paras)
     lcs_len = sum(b.size for b in matcher.get_matching_blocks())
-
     order_score = lcs_len / gt_len
     length_penalty = min(gt_len, pred_len) / max(gt_len, pred_len)
-
     return order_score * length_penalty, gt_len, pred_len
 
 
@@ -145,7 +141,7 @@ def clean_section_titles(text: str) -> str:
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
     return text.strip()
 
-# ---------------- Per Pair Evaluation ----------------
+# Per Pair Evaluation
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     gt_text_raw = clean_section_titles(gt_text)
     pred_text_raw = clean_section_titles(pred_text)
@@ -154,7 +150,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     ned = normalized_edit_distance(gt, pr)
     precision, recall, f1 = token_precision_recall_f1(gt, pr)
     rouge_l = rouge_l_score(gt, pr)
-    header_re_order = reading_order_score(gt_text, pred_text)
+    header_re_order = header_reading_order_score(gt_text, pred_text)
     para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
     print(
     f"[PARA DEBUG] File: {file_name} | "
@@ -192,8 +188,6 @@ def evaluate_single_file(args):
 # Folder Evaluation
 def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger = logging.getLogger(__name__)
-    start_time = time.perf_counter()
-
     gt_files = {os.path.splitext(f)[0]: os.path.join(gt_dir, f)
                 for f in os.listdir(gt_dir) if f.endswith(".txt")}
     pred_files = {os.path.splitext(f)[0]: os.path.join(pred_dir, f)
@@ -201,12 +195,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
 
     common = sorted(set(gt_files) & set(pred_files))
     logger.info(f"Found {len(common)} common files for evaluation.")
-
     tasks = [(name, gt_files[name], pred_files[name]) for name in common]
-
     all_results = []
     failed_files = []
-
     logger.info(f"Using {cpu_count()} CPU cores for parallel evaluation")
     with Pool(cpu_count()) as pool:
         for metrics, failed in tqdm(pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)):
@@ -214,11 +205,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
                 failed_files.append(failed)
             else:
                 all_results.append(metrics)
-
     if not all_results:
         logger.error("No successful evaluations.")
         return
-
     agg = {
         key: sum(r[key] for r in all_results) / len(all_results)
         for key in ["ned", "precision", "recall", "f1", "rouge_l", "header_re_order","paragraph_re_order", "coverage"]
@@ -226,7 +215,6 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
     agg["n_docs"] = len(all_results)
     agg["n_docs_failed"] = len(failed_files)
     agg["total_docs"] = len(common)
-
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
 
@@ -235,7 +223,6 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
     if failed_files:
         logger.warning(f"Evaluation failed for {len(failed_files)} files: {failed_files}")
 
-#  Main
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Evaluate text extraction outputs.")
     parser.add_argument("xml_txt_dir", help="Directory with GT text files")
