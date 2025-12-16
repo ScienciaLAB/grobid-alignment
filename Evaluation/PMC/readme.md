@@ -14,14 +14,14 @@ python download_process_data.py
 ```
 
 ###  Extract text from PMC XMLs (ground truth)
-python extract_txt.py ../../../data/evaluation/pmc_oa/nxml_2000_PMC ../../../data/evaluation/pmc_oa/GT_2000_PMC
+python extract_txt.py ../../../data/evaluation/pmc_oa/XMLs ../../../data/evaluation/pmc_oa/txt
 
 
 ### Run Grobid inference
 This script is needed because we measure the execution time at document level
 ```shell
 python run_grobid_inference.py \
-  --input ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --input ../../../data/evaluation/pmc_oa/pdf \
   --output ../../../data/evaluation/202512_2000_pmc/output/Grobid/raw \
   --threads 3
 ```
@@ -29,7 +29,7 @@ python run_grobid_inference.py \
 ###  Run dotsocr to process pdfs
 ```shell
 python run_dotsOCR_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC  \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf  \
   --output_dir ../../../data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
   --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
   --prompt_mode prompt_layout_all_en \
@@ -41,7 +41,7 @@ python run_dotsOCR_inference.py \
 ###  Run olmocr to process pdfs
 ```shell
 python run_olmoocr_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/202512_2000_pmc/output/olmoCR/raw \
   --endpoint https://sana-khamassi5678--olmocr-v2-inference-upload.modal.run \
   --csv_output ../../../data/evaluation/202512_2000_pmc/results/olmocr_results.csv \
@@ -50,7 +50,7 @@ python run_olmoocr_inference.py \
 ###  Run docling to process pdfs
 ```shell
 python run_granite_docling_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
   --endpoint https://sana-khamassi5678--docling-serve-modal-docling-serve-fas-691afb.modal.run/v1/convert/file \
   --csv_output ../../../data/evaluation/202512_2000_pmc/results/docling_results.csv \
@@ -59,7 +59,7 @@ python run_granite_docling_inference.py \
 ###  Run qwen to process pdfs
 ```shell
 python run_qwen_inference.py \
-  --pdf_folder ../../../data/evaluation/pmc_oa/pdfs_2000_PMC \
+  --pdf_folder ../../../data/evaluation/pmc_oa/pdf \
   --output_dir ../../../data/evaluation/202512_2000_pmc/output/docling/raw \
   --endpoint https://sana-khamaassi--extract-pdf.modal.run \
   --csv_output ../../../data/evaluation/202512_2000_pmc/results/qwen_results.csv \
@@ -94,7 +94,7 @@ python convert_olmocr_output.py \
 
 ###  Evaluate GROBID vs. PMC
 ```shell
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/202512_2000_pmc/results/grobid_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluation/202512_2000_pmc/output/Grobid/txt --output ../../data/evaluation/202512_2000_pmc/results/grobid_eval.json
 ```
 
 ###  Evaluate dotsocr text
@@ -106,7 +106,7 @@ python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluati
 python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluation/202512_2000_pmc/output/docling/txt --output ../../data/evaluation/202512_2000_pmc/results/docling_eval.json
 
 ###  Evaluate olmocr text
-python evaluation_script.py ../../data/evaluation/pmc_oa/GT_2000_PMC ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
+python evaluation_script.py ../../data/evaluation/pmc_oa/txt ../../data/evaluation/202512_2000_pmc/output/olmoCR/txt --output ../../data/evaluation/202512_2000_pmc/results/olmocr_eval.json
 
 
 ## Environment Variables
