@@ -96,25 +96,49 @@ def reading_order_score(gt_text: str, pred_text: str) -> float:
     return tau
 
 
-# paragraph level reading order 
-def split_paragraphs(text: str):
-    paras = re.split(r"\n\s*\n", text)
-    return [
-        normalize_text(p)
-        for p in paras
-        if len(p.strip()) > 50  # ignore headings and noise
-    ]
-def paragraph_lcs_score(gt_text: str, pred_text: str) -> float:
-    gt_paras = split_paragraphs(gt_text)
-    pred_paras = split_paragraphs(pred_text)
+## paragraph level reading order 
+# split txtfiles into pragraphs by header sections
+def split_paragraphs_by_header(text: str):
+    blocks = re.split(r'(## .*?\n)', text)
+    paragraphs = []
+    current = ''
 
-    if len(gt_paras) < 2:
-        return 1.0
+    for b in blocks:
+        if b.startswith('## '):
+            if current.strip():
+                paragraphs.append(current.strip())
+            current = '' 
+        else:
+            current += b  
+    if current.strip():
+        paragraphs.append(current.strip())
+    # Normalize and filter short blocks
+    return [normalize_text(p) for p in paragraphs if len(normalize_text(p)) > 30]
 
+
+def paragraph_fingerprint(p: str, n_words=8) -> str:
+    return " ".join(p.split()[:n_words])
+
+def paragraph_lcs_score(gt_text: str, pred_text: str):
+    gt_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(gt_text)]
+    pred_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(pred_text)]
+
+    gt_len = len(gt_paras)
+    pred_len = len(pred_paras)
+
+    if gt_len < 2 or pred_len < 2:
+        return 1.0, gt_len, pred_len
+    for par in gt_paras:
+        print(par)
     matcher = SequenceMatcher(None, gt_paras, pred_paras)
-    lcs_len = sum(block.size for block in matcher.get_matching_blocks())
+    lcs_len = sum(b.size for b in matcher.get_matching_blocks())
 
-    return lcs_len / len(gt_paras)
+    order_score = lcs_len / gt_len
+    length_penalty = min(gt_len, pred_len) / max(gt_len, pred_len)
+
+    return order_score * length_penalty, gt_len, pred_len
+
+
 
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
@@ -131,7 +155,13 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     precision, recall, f1 = token_precision_recall_f1(gt, pr)
     rouge_l = rouge_l_score(gt, pr)
     header_re_order = reading_order_score(gt_text, pred_text)
-    para_re_order = paragraph_lcs_score(gt_text, pred_text)
+    para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
+    print(
+    f"[PARA DEBUG] File: {file_name} | "
+    f"GT paragraphs: {gt_para_len} | "
+    f"PRED paragraphs: {pred_para_len} | "
+    f"Paragraph order score: {para_re_order:.4f}"
+    )
 
     coverage = coverage_lcs(gt, pr)
     return {
