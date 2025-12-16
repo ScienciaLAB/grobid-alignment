@@ -1,6 +1,5 @@
 import os
 import csv
-import json
 import requests
 from pathlib import Path
 from datetime import timedelta
@@ -10,11 +9,17 @@ import argparse
 
 # Arguments
 parser = argparse.ArgumentParser(description="Batch OlmoOCR processor (resumable)")
-parser.add_argument("--pdf_folder", type=str, required=True, help="Path to folder containing PDF files")
-parser.add_argument("--output_dir", type=str, required=True, help="Directory to save MD outputs")
+parser.add_argument(
+    "--pdf_folder", type=str, required=True, help="Path to folder containing PDF files"
+)
+parser.add_argument(
+    "--output_dir", type=str, required=True, help="Directory to save MD outputs"
+)
 parser.add_argument("--endpoint", type=str, required=True, help="OlmoOCR endpoint URL")
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
-parser.add_argument("--num_threads", type=int, default=3, help="Number of parallel threads")
+parser.add_argument(
+    "--num_threads", type=int, default=3, help="Number of parallel threads"
+)
 args = parser.parse_args()
 
 PDF_FOLDER = args.pdf_folder
@@ -26,13 +31,14 @@ NUM_THREADS = args.num_threads
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
-
 # Helpers
 def format_seconds(seconds):
     return str(timedelta(seconds=int(float(seconds))))
 
+
 def format_usd(amount):
     return f"${float(amount):,.6f}"
+
 
 def load_processed_documents(csv_path):
     """Loads list of already processed documents to resume cleanly."""
@@ -44,6 +50,7 @@ def load_processed_documents(csv_path):
                 processed.add(row["document"])
     return processed
 
+
 def append_to_csv(csv_path, row, fieldnames):
     """Appends a row safely to the CSV, creating header if needed."""
     file_exists = os.path.exists(csv_path)
@@ -54,20 +61,21 @@ def append_to_csv(csv_path, row, fieldnames):
         writer.writerow(row)
 
 
-
 # Inference function
 def run_olmocr(pdf_path):
     doc_name = pdf_path.name
     output_file = Path(OUTPUT_DIR) / f"{pdf_path.stem}.md"
 
-    # Resumable: skip if MD already exists
+    # Resumable: skip if output file already exists and is valid
     if output_file.exists():
         try:
             with open(output_file, "r", encoding="utf-8") as f:
                 _ = f.read()
             return doc_name, 0.0, 0.0, True
-        except:
-            pass  
+        except Exception:
+            print(
+                f"Failed to read existing output file {output_file}, reprocessing it."
+            )
 
     try:
         with open(pdf_path, "rb") as f:
@@ -124,7 +132,7 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
                 "document": doc_name,
                 "olmocr_runtime_sec": format_seconds(runtime),
                 "olmocr_cost_usd": format_usd(cost),
-                "olmocr_success": success
+                "olmocr_success": success,
             }
             append_to_csv(CSV_OUTPUT, row, fieldnames)
 
@@ -135,7 +143,9 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
 
 
 print(f"\nOlmoOCR processing complete! Results saved to {CSV_OUTPUT}")
-print(f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed")
+print(
+    f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed"
+)
 
 avg_runtime = total_runtime / num_docs if num_docs else 0
 avg_cost = total_cost / num_docs if num_docs else 0

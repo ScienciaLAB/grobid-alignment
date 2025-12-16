@@ -16,6 +16,7 @@ def normalize_text(t: str) -> str:
     t = re.sub(r"\s+", " ", t)
     return t.strip()
 
+
 def is_not_real_text(tag):
     """
     Returns True if tag is inside:
@@ -45,8 +46,6 @@ def is_not_real_text(tag):
     return False
 
 
-
-
 def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
@@ -54,11 +53,10 @@ def xml_to_full_body_text(xml_path: str) -> str:
     for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table"]):
         tag.decompose()
 
-
     parts = []
     body = soup.find("body")
     if not body:
-        return ""   
+        return ""
 
     # FIRST: extract top-level paragraphs inside <body>
     for p in body.find_all("p", recursive=False):
@@ -72,7 +70,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     def extract_from_section(sec):
         title = sec.find("title", recursive=False)
         if title:
-            section_title = normalize_text(title.get_text(' ', strip=True))
+            section_title = normalize_text(title.get_text(" ", strip=True))
             parts.append(f"## {section_title}")
         for p in sec.find_all("p", recursive=False):
             if is_not_real_text(p):
@@ -98,11 +96,10 @@ def xml_to_full_body_text(xml_path: str) -> str:
             if txt:
                 parts.append(txt)
 
-
     body_text = "\n".join(parts)
     body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
 
-    return  + body_text  
+    return body_text
 
 
 def extract_all(input_dir: str, output_dir: str):
@@ -134,7 +131,9 @@ if __name__ == "__main__":
         description="Extract full body text + abstract from PMC JATS XML files"
     )
     parser.add_argument("input_dir", help="Path to directory containing XML files")
-    parser.add_argument("output_dir", help="Path to directory where text files will be saved")
+    parser.add_argument(
+        "output_dir", help="Path to directory where text files will be saved"
+    )
 
     args = parser.parse_args()
 
