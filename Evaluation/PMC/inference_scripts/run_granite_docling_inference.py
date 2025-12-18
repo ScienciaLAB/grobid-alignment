@@ -69,8 +69,13 @@ def run_docling(pdf_path):
     output_file = Path(OUTPUT_DIR) / f"{pdf_path.stem}.json"
 
     if output_file.exists():
-        with open(output_file, "r", encoding="utf-8") as f:
-            resp_json = json.load(f)
+        # Testing if the output JSON file is valid and not empty or corrputed
+        try:
+            with open(output_file, "r", encoding="utf-8") as f:
+                json.load(f)
+        except Exception as e:
+            print(f"Failed to load existing JSON for {doc_name}: {e}")
+
         return doc_name, 0.0, 0.0, True
 
     try:
