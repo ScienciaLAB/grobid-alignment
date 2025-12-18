@@ -7,17 +7,34 @@ from pathlib import Path
 from datetime import timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# Arguments 
+# Arguments
 parser = argparse.ArgumentParser(description="Resumable Batch DotsOCR Processor")
-parser.add_argument("--pdf_folder", type=str, required=True, help="Folder with PDF files")
-parser.add_argument("--output_dir", type=str, required=True, help="Directory to save outputs")
+parser.add_argument(
+    "--pdf_folder", type=str, required=True, help="Folder with PDF files"
+)
+parser.add_argument(
+    "--output_dir", type=str, required=True, help="Directory to save outputs"
+)
 parser.add_argument("--endpoint", type=str, required=True, help="DotsOCR endpoint URL")
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
-parser.add_argument("--prompt_mode", type=str, default="prompt_layout_all_en", help="Prompt mode parameter")
-parser.add_argument("--num_threads", type=int, default=8, help="DotsOCR internal threads per PDF")
-parser.add_argument("--threads", type=int, default=4, help="Local parallel threads for processing PDFs")
-parser.add_argument("--output_format", type=str, default="json_content",
-                    help="Output: json_content, markdown_content, text_content")
+parser.add_argument(
+    "--prompt_mode",
+    type=str,
+    default="prompt_layout_all_en",
+    help="Prompt mode parameter",
+)
+parser.add_argument(
+    "--num_threads", type=int, default=8, help="DotsOCR internal threads per PDF"
+)
+parser.add_argument(
+    "--threads", type=int, default=4, help="Local parallel threads for processing PDFs"
+)
+parser.add_argument(
+    "--output_format",
+    type=str,
+    default="json_content",
+    help="Output: json_content, markdown_content, text_content",
+)
 args = parser.parse_args()
 
 PDF_FOLDER = args.pdf_folder
@@ -25,18 +42,21 @@ OUTPUT_DIR = args.output_dir
 ENDPOINT = args.endpoint
 CSV_OUTPUT = args.csv_output
 PROMPT_MODE = args.prompt_mode
-NUM_THREADS = args.num_threads          # for DotsOCR endpoint
-LOCAL_THREADS = args.threads            # for local parallel processing
+NUM_THREADS = args.num_threads  # for DotsOCR endpoint
+LOCAL_THREADS = args.threads  # for local parallel processing
 OUTPUT_FORMAT = args.output_format
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
+
 
 # Helpers
 def format_seconds(seconds):
     return str(timedelta(seconds=int(float(seconds))))
 
+
 def format_usd(amount):
     return f"${float(amount):,.6f}"
+
 
 def load_processed_documents(csv_path):
     """Load already processed PDFs from CSV to allow resumable processing"""
@@ -49,6 +69,7 @@ def load_processed_documents(csv_path):
                     processed.add(row["document"])
     return processed
 
+
 def append_to_csv(csv_path, row, fieldnames):
     """Append a single successful row to CSV safely"""
     exists = os.path.exists(csv_path)
@@ -57,6 +78,7 @@ def append_to_csv(csv_path, row, fieldnames):
         if not exists:
             writer.writeheader()
         writer.writerow(row)
+
 
 # DotsOCR inference
 def run_dotsocr(pdf_path):
@@ -83,7 +105,7 @@ def run_dotsocr(pdf_path):
             data = {
                 "prompt_mode": PROMPT_MODE,
                 "num_threads": NUM_THREADS,
-                "output_format": OUTPUT_FORMAT
+                "output_format": OUTPUT_FORMAT,
             }
 
             response = requests.post(ENDPOINT, files=files, data=data, timeout=1200)
@@ -114,6 +136,7 @@ def run_dotsocr(pdf_path):
         print(f"Request error for {doc_name}: {e}")
         return doc_name, 0.0, 0.0, False
 
+
 # Batch processing logic
 pdf_files = sorted(Path(PDF_FOLDER).glob("*.pdf"))
 processed_files = load_processed_documents(CSV_OUTPUT)
@@ -138,7 +161,7 @@ with ThreadPoolExecutor(max_workers=LOCAL_THREADS) as executor:
             "document": doc_name,
             "modal_runtime_sec": format_seconds(runtime),
             "modal_cost_usd": format_usd(cost),
-            "modal_success": success
+            "modal_success": success,
         }
         # Append to CSV only if successful
         if success:
@@ -153,7 +176,9 @@ avg_runtime = total_runtime / num_docs if num_docs else 0
 avg_cost = total_cost / num_docs if num_docs else 0
 
 print(f"\nDotsOCR processing complete! CSV saved to: {CSV_OUTPUT}")
-print(f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed")
+print(
+    f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed"
+)
 print(f"Average runtime: {format_seconds(avg_runtime)}")
 print(f"Total cost: {format_usd(total_cost)}")
 print(f"Average cost per document: {format_usd(avg_cost)}\n")

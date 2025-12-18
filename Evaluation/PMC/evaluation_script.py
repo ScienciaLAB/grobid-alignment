@@ -11,6 +11,7 @@ from tqdm import tqdm
 from scipy.stats import kendalltau
 from multiprocessing import Pool, cpu_count
 
+
 #  Logging
 def setup_logging(out_dir):
     os.makedirs(out_dir, exist_ok=True)
@@ -21,6 +22,7 @@ def setup_logging(out_dir):
     )
     return logging.getLogger(__name__)
 
+
 #  Normalization
 def normalize_text(t: str) -> str:
     t = unicodedata.normalize("NFKC", t)
@@ -29,10 +31,12 @@ def normalize_text(t: str) -> str:
     t = re.sub(r"\(ref\.\s*\d+\)", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
+
 def normalize_section_title(title: str) -> str:
     title = re.sub(r"[\[\]#]", "", title)
     title = re.sub(r"^\s*\d+(\.\d+)*\s*\.\s*", "", title)
     return title.strip().lower()
+
 
 #  Metrics
 def normalized_edit_distance(a: str, b: str) -> float:
@@ -42,6 +46,7 @@ def normalized_edit_distance(a: str, b: str) -> float:
         return SequenceMatcher(None, a, b).ratio()
     except Exception:
         return 0.0
+
 
 def token_precision_recall_f1(gt: str, pred: str):
     gt_tokens = gt.split()
@@ -53,18 +58,26 @@ def token_precision_recall_f1(gt: str, pred: str):
     fn = len(gt_set - pred_set)
     precision = tp / (tp + fp) if tp + fp > 0 else 0.0
     recall = tp / (tp + fn) if tp + fn > 0 else 0.0
-    f1 = (2 * precision * recall / (precision + recall)) if (precision + recall) > 0 else 0.0
+    f1 = (
+        (2 * precision * recall / (precision + recall))
+        if (precision + recall) > 0
+        else 0.0
+    )
     return precision, recall, f1
 
+
 def rouge_l_score(gt: str, pred: str) -> float:
-    rouge = rouge_scorer.RougeScorer(['rougeL'], use_stemmer=True)
+    rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
     return rouge.score(gt, pred)["rougeL"].fmeasure
+
 
 def coverage_lcs(gt: str, pred: str) -> float:
     matcher = SequenceMatcher(None, gt, pred)
     lcs_len = sum(block.size for block in matcher.get_matching_blocks())
     return lcs_len / len(gt) if len(gt) > 0 else 0.0
-## Heading level reading order 
+
+
+## Heading level reading order
 def header_reading_order_score(gt_text: str, pred_text: str) -> float:
     """
     Computes reading order similarity using Kendall tau.
@@ -82,8 +95,13 @@ def header_reading_order_score(gt_text: str, pred_text: str) -> float:
     all_headings = list(dict.fromkeys(gt_clean + pred_clean))
 
     # Map headings to positions (missing = len(all_headings))
-    gt_positions = [gt_clean.index(h) if h in gt_clean else len(all_headings) for h in all_headings]
-    pred_positions = [pred_clean.index(h) if h in pred_clean else len(all_headings) for h in all_headings]
+    gt_positions = [
+        gt_clean.index(h) if h in gt_clean else len(all_headings) for h in all_headings
+    ]
+    pred_positions = [
+        pred_clean.index(h) if h in pred_clean else len(all_headings)
+        for h in all_headings
+    ]
 
     # If too few matched headings, return 0
     if len(all_headings) < 2:
@@ -95,20 +113,20 @@ def header_reading_order_score(gt_text: str, pred_text: str) -> float:
     return tau
 
 
-## paragraph level reading order 
+## paragraph level reading order
 # split txtfiles into paragraphs by header sections
 def split_paragraphs_by_header(text: str):
-    blocks = re.split(r'(## .*?\n)', text)
+    blocks = re.split(r"(## .*?\n)", text)
     paragraphs = []
-    current = ''
+    current = ""
 
     for b in blocks:
-        if b.startswith('## '):
+        if b.startswith("## "):
             if current.strip():
                 paragraphs.append(current.strip())
-            current = '' 
+            current = ""
         else:
-            current += b  
+            current += b
     if current.strip():
         paragraphs.append(current.strip())
     # Normalize and filter short blocks
@@ -117,8 +135,8 @@ def split_paragraphs_by_header(text: str):
 
 def paragraph_fingerprint(p: str, n_words=8) -> str:
     """
-    A fingerprint is defined as the first `n_words` of the paragraph. 
-    This is used to represent the paragraph in a concise way when 
+    A fingerprint is defined as the first `n_words` of the paragraph.
+    This is used to represent the paragraph in a concise way when
     comparing paragraph sequences for reading order evaluation.
 
     Parameters:
@@ -126,9 +144,10 @@ def paragraph_fingerprint(p: str, n_words=8) -> str:
         n_words (int, optional): Number of words to include in the fingerprint.
                                  Defaults to 8.
     Returns:
-        str: A string containing the first `n_words` of the paragraph.   
+        str: A string containing the first `n_words` of the paragraph.
     """
     return " ".join(p.split()[:n_words])
+
 
 def paragraph_lcs_score(gt_text: str, pred_text: str):
     """
@@ -144,13 +163,15 @@ def paragraph_lcs_score(gt_text: str, pred_text: str):
         pred_text (str): Predicted text.
 
     Returns:
-        Tuple[float, int, int]: 
+        Tuple[float, int, int]:
             - score (float): Reading order score (0.0 to 1.0).
             - gt_len (int): Number of paragraphs in ground-truth text.
             - pred_len (int): Number of paragraphs in predicted text.
     """
     gt_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(gt_text)]
-    pred_paras = [paragraph_fingerprint(p) for p in split_paragraphs_by_header(pred_text)]
+    pred_paras = [
+        paragraph_fingerprint(p) for p in split_paragraphs_by_header(pred_text)
+    ]
     gt_len = len(gt_paras)
     pred_len = len(pred_paras)
     if gt_len == 0:
@@ -165,11 +186,11 @@ def paragraph_lcs_score(gt_text: str, pred_text: str):
     return order_score * length_penalty, gt_len, pred_len
 
 
-
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
     return text.strip()
+
 
 # Per Pair Evaluation
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
@@ -183,10 +204,10 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     header_re_order = header_reading_order_score(gt_text, pred_text)
     para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
     print(
-    f"[PARA DEBUG] File: {file_name} | "
-    f"GT paragraphs: {gt_para_len} | "
-    f"PRED paragraphs: {pred_para_len} | "
-    f"Paragraph order score: {para_re_order:.4f}"
+        f"[PARA DEBUG] File: {file_name} | "
+        f"GT paragraphs: {gt_para_len} | "
+        f"PRED paragraphs: {pred_para_len} | "
+        f"Paragraph order score: {para_re_order:.4f}"
     )
 
     coverage = coverage_lcs(gt, pr)
@@ -202,6 +223,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "file": file_name,
     }
 
+
 #  Multiprocessing Helper
 def evaluate_single_file(args):
     name, gt_path, pred_path = args
@@ -215,43 +237,70 @@ def evaluate_single_file(args):
     except Exception:
         return None, name
 
+
 # Folder Evaluation
 def evaluate_text_folders(gt_dir, pred_dir, output_path):
     logger = logging.getLogger(__name__)
-    gt_files = {os.path.splitext(f)[0]: os.path.join(gt_dir, f)
-                for f in os.listdir(gt_dir) if f.endswith(".txt")}
-    pred_files = {os.path.splitext(f)[0]: os.path.join(pred_dir, f)
-                  for f in os.listdir(pred_dir) if f.endswith(".txt")}
+    gt_files = {
+        os.path.splitext(f)[0]: os.path.join(gt_dir, f)
+        for f in os.listdir(gt_dir)
+        if f.endswith(".txt")
+    }
+    pred_files = {
+        os.path.splitext(f)[0]: os.path.join(pred_dir, f)
+        for f in os.listdir(pred_dir)
+        if f.endswith(".txt")
+    }
 
     common = sorted(set(gt_files) & set(pred_files))
     logger.info(f"Found {len(common)} common files for evaluation.")
+
     tasks = [(name, gt_files[name], pred_files[name]) for name in common]
+
     all_results = []
     failed_files = []
+
     logger.info(f"Using {cpu_count()} CPU cores for parallel evaluation")
     with Pool(cpu_count()) as pool:
-        for metrics, failed in tqdm(pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)):
+        for metrics, failed in tqdm(
+            pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
+        ):
             if failed is not None:
                 failed_files.append(failed)
             else:
                 all_results.append(metrics)
+
     if not all_results:
         logger.error("No successful evaluations.")
         return
+
     agg = {
         key: sum(r[key] for r in all_results) / len(all_results)
-        for key in ["ned", "precision", "recall", "f1", "rouge_l", "header_re_order","paragraph_re_order", "coverage"]
+        for key in [
+            "ned",
+            "precision",
+            "recall",
+            "f1",
+            "rouge_l",
+            "header_re_order",
+            "paragraph_re_order",
+            "coverage",
+        ]
     }
     agg["n_docs"] = len(all_results)
     agg["n_docs_failed"] = len(failed_files)
     agg["total_docs"] = len(common)
+
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump({"aggregate": agg, "per_doc": all_results}, f, indent=2)
 
     logger.info("Evaluation completed.")
     logger.info(json.dumps(agg, indent=2))
     if failed_files:
-        logger.warning(f"Evaluation failed for {len(failed_files)} files: {failed_files}")
+        logger.warning(
+            f"Evaluation failed for {len(failed_files)} files: {failed_files}"
+        )
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Evaluate text extraction outputs.")
@@ -260,7 +309,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output",
         required=True,
-        help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory."
+        help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory.",
     )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."

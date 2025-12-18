@@ -1,8 +1,7 @@
 PyMuPDF==1.23.8
 Pillow==10.1.0
 opencv-python==4.8.1.78
-requests==2.31.0
-numpy==1.24.3
+requests
 dataclasses-json==0.6.1
 beautifulsoup4
 tqdm
@@ -11,3 +10,4 @@ scipy
 python-dotenv
 grobid-client
 matplotlib
+datasets

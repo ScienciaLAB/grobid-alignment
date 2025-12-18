@@ -11,11 +11,13 @@ START_SECTIONS = {
     "1. INTRODUCTION",
     "1 INTRODUCTION",
     "I NTRODUCTION",
-    "1 Introduction"
+    "1 Introduction",
 }
+
 
 def normalize_header(text):
     return re.sub(r"\s+", " ", text.strip()).upper()
+
 
 def process_dotsOcr_json(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
@@ -129,7 +131,6 @@ def process_dotsOcr_json(input_dir, output_dir):
         output_lines = []
 
         for head, paras in sections.items():
-
             if head is None:
                 output_lines.append("\n".join(paras))
                 output_lines.append("\n")

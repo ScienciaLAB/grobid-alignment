@@ -1,0 +1,9 @@
+pre-commit
+pytest
+pytest-cov
+pytest-runner
+pytest-xdist
+pytest-mock
+coverage
+twine
+ruff>=0.0.254

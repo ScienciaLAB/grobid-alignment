@@ -31,7 +31,7 @@ def download_pmc_tar_files(limit=100):
     for i, tar_name in enumerate(links[:limit]):
         url = BASE_URL + tar_name
         save_path = TAR_DIR / tar_name
-        print(f"({i+1}/{min(limit, len(links))}) Downloading: {url}")
+        print(f"({i + 1}/{min(limit, len(links))}) Downloading: {url}")
         try:
             r = requests.get(url, stream=True)
             r.raise_for_status()

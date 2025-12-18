@@ -1,6 +1,5 @@
 import os
 import csv
-import json
 import requests
 from pathlib import Path
 from datetime import timedelta
@@ -9,11 +8,19 @@ import argparse
 
 
 parser = argparse.ArgumentParser(description="Batch Qwen PDF extractor")
-parser.add_argument("--pdf_folder", type=str, required=True, help="Path to folder containing PDF files")
-parser.add_argument("--output_dir", type=str, required=True, help="Directory to save MD outputs")
-parser.add_argument("--endpoint", type=str, required=True, help="Qwen PDF extraction endpoint URL")
+parser.add_argument(
+    "--pdf_folder", type=str, required=True, help="Path to folder containing PDF files"
+)
+parser.add_argument(
+    "--output_dir", type=str, required=True, help="Directory to save MD outputs"
+)
+parser.add_argument(
+    "--endpoint", type=str, required=True, help="Qwen PDF extraction endpoint URL"
+)
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
-parser.add_argument("--num_threads", type=int, default=3, help="Number of parallel threads")
+parser.add_argument(
+    "--num_threads", type=int, default=3, help="Number of parallel threads"
+)
 
 args = parser.parse_args()
 
@@ -25,8 +32,10 @@ NUM_THREADS = args.num_threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+
 def format_seconds(seconds):
     return str(timedelta(seconds=int(seconds)))
+
 
 def format_usd(amount):
     return f"${amount:,.6f}"
@@ -39,7 +48,7 @@ def run_qwen(pdf_path, endpoint=ENDPOINT, save_dir=OUTPUT_DIR):
     try:
         with open(pdf_path, "rb") as f:
             files = {"pdf": (doc_name, f, "application/pdf")}
-            data = {"dpi": "150"}   # Optional client override
+            data = {"dpi": "150"}  # Optional client override
             response = requests.post(endpoint, files=files, data=data, timeout=1200)
 
         if response.status_code != 200:
@@ -69,7 +78,6 @@ def run_qwen(pdf_path, endpoint=ENDPOINT, save_dir=OUTPUT_DIR):
         return doc_name, 0.0, 0.0, False
 
 
-
 pdf_files = sorted(PDF_FOLDER.glob("*.pdf"))
 results = []
 total_runtime = 0.0
@@ -84,18 +92,19 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
     for future in as_completed(futures):
         doc_name, runtime, cost, success = future.result()
 
-        results.append({
-            "document": doc_name,
-            "qwen_runtime_sec": format_seconds(runtime),
-            "qwen_cost_usd": format_usd(cost),
-            "success": success
-        })
+        results.append(
+            {
+                "document": doc_name,
+                "qwen_runtime_sec": format_seconds(runtime),
+                "qwen_cost_usd": format_usd(cost),
+                "success": success,
+            }
+        )
 
         total_runtime += runtime
         total_cost += cost
         if success:
             success_count += 1
-
 
 
 with open(CSV_OUTPUT, "w", newline="", encoding="utf-8") as csvfile:
@@ -109,7 +118,7 @@ num_docs = len(pdf_files)
 avg_runtime = total_runtime / num_docs if num_docs else 0
 avg_cost = total_cost / num_docs if num_docs else 0
 
-print(f"\n✔️ Qwen batch processing complete.")
+print("\n✔️ Qwen batch processing complete.")
 print(f"Documents: {num_docs}")
 print(f"Success:   {success_count}")
 print(f"Failed:    {num_docs - success_count}")
