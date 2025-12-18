@@ -4,7 +4,7 @@ import csv
 import xml.etree.ElementTree as ET
 
 OUTPUT_CSV = "pmc_pubnet_dois.csv"
-FAILED_CSV = "pmc_missing_dois.csv" 
+FAILED_CSV = "pmc_missing_dois.csv"
 
 
 def extract_pmc_metadata(xml_path):
@@ -12,20 +12,24 @@ def extract_pmc_metadata(xml_path):
         tree = ET.parse(xml_path)
         root = tree.getroot()
         namespaces = {}
-        if root.tag.startswith('{'):
-            uri = root.tag.split('}')[0][1:]
-            namespaces['ns'] = uri
+        if root.tag.startswith("{"):
+            uri = root.tag.split("}")[0][1:]
+            namespaces["ns"] = uri
             title_el = root.find(".//ns:article-title", namespaces)
-            doi_elements = root.findall(".//ns:article-id[@pub-id-type='doi']", namespaces)
+            doi_elements = root.findall(
+                ".//ns:article-id[@pub-id-type='doi']", namespaces
+            )
         else:
             title_el = root.find(".//article-title")
             doi_elements = root.findall(".//article-id[@pub-id-type='doi']")
         if (title_el is None or title_el.text is None) and not doi_elements:
             try:
                 title_el = root.find(".//*[local-name()='article-title']")
-                doi_elements = root.findall(".//*[local-name()='article-id'][@pub-id-type='doi']")
+                doi_elements = root.findall(
+                    ".//*[local-name()='article-id'][@pub-id-type='doi']"
+                )
             except Exception:
-                pass  
+                pass
 
         title = ""
         if title_el is not None and title_el.text:
@@ -96,11 +100,13 @@ if __name__ == "__main__":
     parser.add_argument(
         "--pmc-dir",
         default=os.environ.get("PMC_DIR"),
-        help="Path to directory containing PMC .nxml files (or set PMC_DIR env var)"
+        help="Path to directory containing PMC .nxml files (or set PMC_DIR env var)",
     )
     args = parser.parse_args()
 
     if not args.pmc_dir:
-        parser.error("PMC directory must be provided via --pmc-dir or PMC_DIR env variable")
+        parser.error(
+            "PMC directory must be provided via --pmc-dir or PMC_DIR env variable"
+        )
 
     main(args.pmc_dir)
