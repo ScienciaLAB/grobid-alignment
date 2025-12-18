@@ -2,6 +2,7 @@ import os
 import json
 import argparse
 
+
 def process_grobid_json(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
@@ -79,10 +80,18 @@ def main():
     parser = argparse.ArgumentParser(
         description="Convert GROBID JSON outputs to structured text grouped by section."
     )
-    parser.add_argument("--input", "-i", required=True,
-                        help="Path to directory containing GROBID JSON output files.")
-    parser.add_argument("--output", "-o", required=True,
-                        help="Path to directory where structured text files will be saved.")
+    parser.add_argument(
+        "--input",
+        "-i",
+        required=True,
+        help="Path to directory containing GROBID JSON output files.",
+    )
+    parser.add_argument(
+        "--output",
+        "-o",
+        required=True,
+        help="Path to directory where structured text files will be saved.",
+    )
 
     args = parser.parse_args()
     process_grobid_json(args.input, args.output)

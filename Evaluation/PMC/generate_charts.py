@@ -2,16 +2,20 @@ import json
 import os
 import numpy as np
 import matplotlib.pyplot as plt
+import argparse
 
-METRICS = [
-    "ned", "precision", "recall", "f1", "rouge_l",
-    "reading_order", "coverage"
-]
+METRICS = ["ned", "precision", "recall", "f1", "rouge_l", "reading_order", "coverage"]
 
 METRIC_LABELS = [
-    "NED", "Precision", "Recall", "F1", "ROUGE-L",
-    "Reading Order", "Coverage"
+    "NED",
+    "Precision",
+    "Recall",
+    "F1",
+    "ROUGE-L",
+    "Reading Order",
+    "Coverage",
 ]
+
 
 def load_model_results(folder_path):
     results = {}
@@ -23,10 +27,9 @@ def load_model_results(folder_path):
         with open(json_path, "r") as f:
             data = json.load(f)
         agg = data.get("aggregate", {})
-        results[model_name] = [
-            agg.get(metric, 0) for metric in METRICS
-        ]
+        results[model_name] = [agg.get(metric, 0) for metric in METRICS]
     return results
+
 
 def plot_radar_chart(model_results, output_path="metrics_radar.png"):
     labels = METRIC_LABELS
@@ -51,12 +54,13 @@ def plot_radar_chart(model_results, output_path="metrics_radar.png"):
     plt.close()
     return output_path
 
+
 def plot_runtime_cost(models, runtime_hours, cost_usd, output_path="runtime_cost.png"):
     x = np.arange(len(models))
     width = 0.35
     plt.figure(figsize=(12, 6))
-    plt.bar(x - width/2, runtime_hours, width, label="Total Runtime (hrs)")
-    plt.bar(x + width/2, cost_usd, width, label="Total Cost (USD)")
+    plt.bar(x - width / 2, runtime_hours, width, label="Total Runtime (hrs)")
+    plt.bar(x + width / 2, cost_usd, width, label="Total Cost (USD)")
     plt.xlabel("Model")
     plt.ylabel("Value")
     plt.title("Runtime and Cost Comparison Across Models")
@@ -67,12 +71,13 @@ def plot_runtime_cost(models, runtime_hours, cost_usd, output_path="runtime_cost
     plt.close()
     return output_path
 
+
 def plot_cost_per_million(models, avg_cost_per_doc, output_path="cost_per_million.png"):
     # Cost per 1 million documents
     cost_per_million = [c * 1_000_000 for c in avg_cost_per_doc]
     x = np.arange(len(models))
     plt.figure(figsize=(12, 6))
-    plt.bar(x, cost_per_million, color='orange')
+    plt.bar(x, cost_per_million, color="orange")
     plt.xlabel("Model")
     plt.ylabel("Cost per 1 Million Documents (USD)")
     plt.title(" Cost per 1 Million Documents")
@@ -82,15 +87,17 @@ def plot_cost_per_million(models, avg_cost_per_doc, output_path="cost_per_millio
     plt.close()
     return output_path
 
-import argparse
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Generate evaluation charts for OCR models")
+    parser = argparse.ArgumentParser(
+        description="Generate evaluation charts for OCR models"
+    )
     parser.add_argument(
-        "--input_folder", "-i",
+        "--input_folder",
+        "-i",
         type=str,
         required=True,
-        help="Path to the folder containing JSON results"
+        help="Path to the folder containing JSON results",
     )
     args = parser.parse_args()
     input_folder = args.input_folder
@@ -110,4 +117,3 @@ if __name__ == "__main__":
     avg_cost_per_doc = [0.0077, 0.00737, 0.003, 0]
     cost_million_file = plot_cost_per_million(models, avg_cost_per_doc)
     print(f"Cost per million chart saved at: {cost_million_file}")
-
