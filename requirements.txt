@@ -10,3 +10,4 @@ scipy
 python-dotenv
 grobid-client
 matplotlib
+datasets
