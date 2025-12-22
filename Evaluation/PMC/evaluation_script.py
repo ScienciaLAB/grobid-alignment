@@ -12,6 +12,14 @@ from scipy.stats import kendalltau
 from multiprocessing import Pool, cpu_count
 
 
+# Round floats to 4 digits after the decimal point
+def format_floats(d):
+    for k, v in d.items():
+        if isinstance(v, float):
+            d[k] = float(f"{v:.4f}")
+    return d
+
+
 #  Logging
 def setup_logging(out_dir):
     os.makedirs(out_dir, exist_ok=True)
@@ -274,8 +282,11 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
         logger.error("No successful evaluations.")
         return
 
+    all_results = [format_floats(r) for r in all_results]
+
+    # Format aggregated results
     agg = {
-        key: sum(r[key] for r in all_results) / len(all_results)
+        key: float(f"{sum(r[key] for r in all_results) / len(all_results):.4f}")
         for key in [
             "ned",
             "precision",
