@@ -93,9 +93,32 @@ def xml_to_full_body_text(xml_path: str) -> str:
     for sec in body.find_all("sec", recursive=False):
         extract_from_section(sec)
 
+    # Include back-matter sections (e.g., acknowledgments, license, declarations),
+    def extract_back(back):
+        if back is None:
+            return
+        # Skip references entirely
+        for ref in back.find_all("ref-list"):
+            ref.decompose()
+        # Acknowledgments
+        for ack in back.find_all("ack", recursive=False):
+            parts.append("## Acknowledgments")
+            for p in ack.find_all("p", recursive=False):
+                if is_not_real_text(p):
+                    continue
+                txt = normalize_text(p.get_text(" ", strip=True))
+                if txt:
+                    parts.append(txt)
+            parts.append("")
+
+        # Any <sec> in back behaves like body <sec>
+        for sec in back.find_all("sec", recursive=False):
+            extract_from_section(sec)
+
+    back = soup.find("back")
+    extract_back(back)
     body_text = "\n".join(parts)
     body_text = re.sub(r"\n{3,}", "\n\n", body_text).strip()
-
     return body_text
 
 
