@@ -11,4 +11,6 @@ scipy
 python-dotenv
 grobid-client
 matplotlib
-datasets
+datasets 
+marker-pdf
+psutil
