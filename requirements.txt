@@ -12,5 +12,5 @@ python-dotenv
 grobid-client
 matplotlib
 datasets 
-marker-pdf
+marker-pdf==1.8.0
 psutil
