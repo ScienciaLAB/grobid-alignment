@@ -14,3 +14,4 @@ matplotlib
 datasets 
 marker-pdf==1.8.0
 psutil
+rapidfuzz

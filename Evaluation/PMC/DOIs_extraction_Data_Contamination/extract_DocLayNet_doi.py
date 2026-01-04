@@ -6,19 +6,16 @@ from collections import defaultdict
 
 
 DOCLAYNET_ROOT = "DocLayNet"
-DOCLAYNET_EXTRA="DocLayNet_extra"
+DOCLAYNET_EXTRA = "DocLayNet_extra"
 COCO_DIR = os.path.join(DOCLAYNET_ROOT, "COCO")
 JSON_DIR = os.path.join(DOCLAYNET_EXTRA, "JSON")
 OUTPUT_CSV = "doclaynet_dois.csv"
-#only focuses on train split
+# only focuses on train split
 TRAIN_COCO = os.path.join(COCO_DIR, "train.json")
 
 
 # DOI Regex
-DOI_REGEX = re.compile(
-    r'\b10\.\d{4,9}/[-._;()/:A-Z0-9]+\b',
-    re.IGNORECASE
-)
+DOI_REGEX = re.compile(r"\b10\.\d{4,9}/[-._;()/:A-Z0-9]+\b", re.IGNORECASE)
 
 # Select only pages with doc_category as scientific_articles
 scientific_pages = set()
@@ -53,18 +50,11 @@ for page_hash in scientific_pages:
     if not pdf_name:
         continue
 
-    texts = [
-        cell.get("text", "")
-        for cell in page.get("cells", [])
-        if cell.get("text")
-    ]
+    texts = [cell.get("text", "") for cell in page.get("cells", []) if cell.get("text")]
 
     full_text = " ".join(texts)
 
-    pdf_pages[pdf_name].append({
-        "page_no": page_no,
-        "text": full_text
-    })
+    pdf_pages[pdf_name].append({"page_no": page_no, "text": full_text})
 
 print(f"Unique scientific PDFs: {len(pdf_pages)}")
 print(f"Missing JSON pages: {missing_json}")
@@ -86,20 +76,15 @@ for pdf_name, pages in pdf_pages.items():
                 continue
 
             seen.add(key)
-            rows.append({
-                "pdf_filename": pdf_name,
-                "extracted_dois": doi,
-                "page_no": page_no
-            })
+            rows.append(
+                {"pdf_filename": pdf_name, "extracted_dois": doi, "page_no": page_no}
+            )
 
 print(f"Unique DOIs extracted: {len(rows)}")
 
 
 with open(OUTPUT_CSV, "w", newline="", encoding="utf-8") as f:
-    writer = csv.DictWriter(
-        f,
-        fieldnames=["pdf_filename", "extracted_dois", "page_no"]
-    )
+    writer = csv.DictWriter(f, fieldnames=["pdf_filename", "extracted_dois", "page_no"])
     writer.writeheader()
     writer.writerows(rows)
 

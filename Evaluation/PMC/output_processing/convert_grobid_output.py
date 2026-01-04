@@ -2,6 +2,7 @@ import os
 import json
 import argparse
 
+
 def process_grobid_json(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
@@ -20,21 +21,10 @@ def process_grobid_json(input_dir, output_dir):
             print(f"Error reading {filename}: {e}")
             continue
 
-        sections = {}
-        loose_paragraphs = []  # ← paragraphs without a heading
+        output_lines = []
+        current_heading = None
+        paragraph_buffer = []
 
-        # ---- Extract abstract ----
-        abstract_list = data.get("biblio", {}).get("abstract", [])
-        if abstract_list:
-            abstract_texts = [
-                item.get("text", "").strip()
-                for item in abstract_list
-                if item.get("text", "").strip()
-            ]
-            if abstract_texts:
-                sections["Abstract"] = abstract_texts
-
-        # ---- Extract body text ----
         if "body_text" in data:
             for paragraph in data["body_text"]:
                 text = paragraph.get("text", "").strip()
@@ -43,26 +33,24 @@ def process_grobid_json(input_dir, output_dir):
                 if not text:
                     continue
 
-                if head:
-                    # Valid section → group under a heading
-                    sections.setdefault(head, []).append(text)
-                else:
-                    # No heading → store as unstructured
-                    loose_paragraphs.append(text)
+                # If heading changes, flush the buffer first
+                if head != current_heading:
+                    if paragraph_buffer:
+                        for p in paragraph_buffer:
+                            output_lines.append(p)
+                        paragraph_buffer = []
 
-        # ---- Build the output text ----
-        output_lines = []
+                    if head:
+                        output_lines.append(f"## {head}")
+                    current_heading = head
 
-        # Write sections with headings
-        for head, paras in sections.items():
-            output_lines.append(f"## {head}\n")
-            output_lines.append("\n".join(paras))
-            output_lines.append("\n\n")
+                paragraph_buffer.append(text)
 
-        # Write loose paragraphs without headings
-        if loose_paragraphs:
-            output_lines.append("\n".join(loose_paragraphs))
-            output_lines.append("\n")
+            # Flush remaining paragraphs
+            if paragraph_buffer:
+                for p in paragraph_buffer:
+                    output_lines.append(p)
+                    output_lines.append("")
 
         full_text = "\n".join(output_lines).strip()
 
@@ -72,17 +60,25 @@ def process_grobid_json(input_dir, output_dir):
 
         print(f"Saved structured text for '{filename}' → {output_path}")
 
-    print(f"\n All files processed successfully. Total processed: {total_files}")
+    print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 
 def main():
     parser = argparse.ArgumentParser(
         description="Convert GROBID JSON outputs to structured text grouped by section."
     )
-    parser.add_argument("--input", "-i", required=True,
-                        help="Path to directory containing GROBID JSON output files.")
-    parser.add_argument("--output", "-o", required=True,
-                        help="Path to directory where structured text files will be saved.")
+    parser.add_argument(
+        "--input",
+        "-i",
+        required=True,
+        help="Path to directory containing GROBID JSON output files.",
+    )
+    parser.add_argument(
+        "--output",
+        "-o",
+        required=True,
+        help="Path to directory where structured text files will be saved.",
+    )
 
     args = parser.parse_args()
     process_grobid_json(args.input, args.output)
