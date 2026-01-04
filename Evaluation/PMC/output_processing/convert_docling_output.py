@@ -7,16 +7,6 @@ def extract_docling_sections(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
 
-    ABSTRACT_LABELS = {
-        "ABSTRACT",
-        "ABSTRACT.",
-        "INTRODUCTION",
-        "INTRO",
-        "1. Introduction",
-        "I NTRODUCTION",
-        "1 Introduction",
-    }
-
     for filename in os.listdir(input_dir):
         if not filename.endswith(".json"):
             continue
@@ -51,19 +41,6 @@ def extract_docling_sections(input_dir, output_dir):
             if item:
                 ordered_items.append(item)
 
-        # detect  ABSTRACT section
-        abstract_start_index = None
-        for i, item in enumerate(ordered_items):
-            if item.get("label") == "section_header":
-                txt = (item.get("orig") or "").strip().upper()
-                if txt in ABSTRACT_LABELS:
-                    abstract_start_index = i
-                    break
-
-        # If abstract exists ignore everything before it
-        if abstract_start_index is not None:
-            items = ordered_items[abstract_start_index:]
-        else:
             items = ordered_items[:]
 
         sections = {}
@@ -88,7 +65,7 @@ def extract_docling_sections(input_dir, output_dir):
                 clean = text.strip()
 
                 # skip REFERENCES
-                if clean.upper() in ["REFERENCES", "RÉFÉRENCES"]:
+                if clean.upper() in ["REFERENCES", "RÉFÉRENCES", "' REFERENCES"]:
                     current_section = "SKIP_REFERENCES"
                     continue
 

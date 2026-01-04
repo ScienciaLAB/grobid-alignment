@@ -3,7 +3,6 @@ import re
 import argparse
 
 REFERENCES_TITLES = {"references", "références"}
-START_SECTIONS = {"abstract", "introduction"}
 
 
 def clean_paragraph(text):
@@ -22,26 +21,6 @@ def is_section_heading(line):
     return line[0].isupper() and not line.endswith(".") and not line.startswith("|")
 
 
-# --- NEW: robust detection of Abstract/Introduction variants ---
-def is_start_heading(line):
-    text = line.strip()
-    compact = re.sub(r"\s+", "", text).lower()
-
-    # Direct matches ("abstract", "introduction", "intro")
-    if compact in {"abstract", "introduction", "intro"}:
-        return True
-
-    # Numbered introduction forms: "1. Introduction", "1 Introduction"
-    if re.match(r"^\d+\.?\s*(introduction|intro)\b[:\-\.]?$", text, flags=re.I):
-        return True
-
-    # Punctuation variations: "INTRODUCTION:", "INTRODUCTION -"
-    if re.match(r"^(introduction|intro)\b[:\-\.]?$", text, flags=re.I):
-        return True
-
-    return False
-
-
 def process_olmocr_md(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
 
@@ -53,13 +32,9 @@ def process_olmocr_md(input_dir, output_dir):
         with open(path, "r", encoding="utf-8") as f:
             lines = f.readlines()
 
-        # --- UPDATED: use robust start detection ---
-        has_start_section = any(is_start_heading(line) for line in lines)
-
         sections = {}
         raw_paragraphs = []
         current_section = None
-        skip_until_start = has_start_section
         skip_mode = False
         in_html_table = False
 
@@ -97,14 +72,6 @@ def process_olmocr_md(input_dir, output_dir):
                 skip_mode = True
                 continue
             if skip_mode:
-                continue
-
-            # --- UPDATED: skip until real INTRO/ABSTRACT detected ---
-            if skip_until_start:
-                if is_start_heading(line):
-                    skip_until_start = False
-                    current_section = line
-                    sections.setdefault(current_section, [])
                 continue
 
             # Section heading

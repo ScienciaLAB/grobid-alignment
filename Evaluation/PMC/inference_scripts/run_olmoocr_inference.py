@@ -66,7 +66,7 @@ def run_olmocr(pdf_path):
     doc_name = pdf_path.name
     output_file = Path(OUTPUT_DIR) / f"{pdf_path.stem}.md"
 
-    # Resumable: skip if MD already exists
+    # Resumable: skip if output file already exists and is valid
     if output_file.exists():
         try:
             with open(output_file, "r", encoding="utf-8") as f:
