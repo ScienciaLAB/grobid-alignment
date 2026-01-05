@@ -11,4 +11,5 @@ python-dotenv
 grobid-client
 matplotlib
 datasets
-rapidfuzz
+pycocotools 
+numpy
