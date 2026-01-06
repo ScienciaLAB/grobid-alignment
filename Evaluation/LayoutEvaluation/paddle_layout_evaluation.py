@@ -18,7 +18,6 @@ def get_unified_to_doclaynet_map():
     return {
         # --- HEADERS & FOOTERS ---
         "header": 6,
-        "header_image": 6,
         "footer": 5,
         "footer_image": 5,
         "number": 5,
@@ -35,6 +34,7 @@ def get_unified_to_doclaynet_map():
         "figure": 7,
         "chart": 7,  # Map Chart to Picture
         "seal": 7,  # Map Seal to Picture
+        "header_image": 7,
         # --- CAPTIONS ---
         "figure_title": 1,  # Map to Caption
         "table_title": 1,  # Map to Caption
@@ -45,7 +45,7 @@ def get_unified_to_doclaynet_map():
         "formula": 3,
         "formula_number": 3,
         # --- REFERENCES ---
-        "reference": 10,  # DocLayNet usually treats Ref list items as 'Text' or 'List-item'
+        "reference": 4,  # DocLayNet usually treats Ref list items as 'Text' or 'List-item'
         # Since Paddle detects the whole block, mapping to Text is safer.
         # --- FOOTNOTES ---
         "footnote": 2,
@@ -156,6 +156,24 @@ def main():
     coco_eval.evaluate()
     coco_eval.accumulate()
     coco_eval.summarize()
+    # ... after coco_eval.summarize() ...
+
+    print("\nDetailed Performance per Category:")
+    # Get all category IDs from the GT
+    cat_ids = sorted(coco_gt.getCatIds())
+    cats = coco_gt.loadCats(cat_ids)
+
+    # Run evaluation per category
+    for cat in cats:
+        # subset results to this specific category
+        coco_eval_cat = COCOeval(coco_gt, coco_dt, "bbox")
+        coco_eval_cat.params.catIds = [cat["id"]]
+        coco_eval_cat.evaluate()
+        coco_eval_cat.accumulate()
+        # The first element in stats is AP @ IoU=0.50:0.95
+        print(
+            f"Category: {cat['name']:<15} | AP: {coco_eval_cat.eval['precision'][0, :, 0, 0, 2].mean():.3f}"
+        )
 
 
 if __name__ == "__main__":
