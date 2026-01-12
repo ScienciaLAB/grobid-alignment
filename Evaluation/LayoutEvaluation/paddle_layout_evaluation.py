@@ -170,7 +170,6 @@ def main():
         coco_eval_cat.params.catIds = [cat["id"]]
         coco_eval_cat.evaluate()
         coco_eval_cat.accumulate()
-        # The first element in stats is AP @ IoU=0.50:0.95
         print(
             f"Category: {cat['name']:<15} | AP: {coco_eval_cat.eval['precision'][0, :, 0, 0, 2].mean():.3f}"
         )
