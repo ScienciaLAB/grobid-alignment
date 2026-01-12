@@ -11,51 +11,56 @@ import io
 
 def get_ladas_to_doclaynet_map():
     """
-    Mapping LADaS specific classes -> DocLayNet 11 Classes
-
-    DocLayNet IDs:
+    DocLayNet Class IDs:
     1: Caption, 2: Footnote, 3: Formula, 4: List-item,
     5: Page-footer, 6: Page-header, 7: Picture,
     8: Section-header, 9: Table, 10: Text, 11: Title
     """
     return {
-        # --- TEXT (10) ---
-        "MainZone-P": 10,  # Paragraph -> Text
-        "MainZone-Other": 10,  # Miscellaneous text -> Text
-        "MainZone-Entry": 10,  # Index entries -> Text
-        "MainZone-Date": 10,  # Dates -> Text
-        "MainZone-Signature": 10,  # Signatures -> Text
-        "MainZone-Continued": 10,  # "Continued..." -> Text
-        "MarginTextZone-Notes": 10,  # Margin notes -> Text
-        "TitlePageZone-Index": 10,  # Title page content -> Text
-        "DigitizationArtefactZone": None,  # Ignore noise
-        # --- SECTION HEADERS (8) ---
-        "MainZone-Head": 8,
-        # --- TITLES (11) ---
-        "TitlePageZone": 11,  # Main Document Title
-        # --- TABLES (9) ---
+        # --- TABLES---
         "TableZone": 9,
-        # --- PICTURES (7) ---
-        "GraphicZone": 7,
+        # --- FIGURES / PICTURES ---
         "FigureZone": 7,
+        "GraphicZone": 7,
         "GraphicZone-Part": 7,
-        "GraphicZone-TextualContent": 7,  # Content inside graphic -> Picture
-        # --- LISTS (4) ---
-        "MainZone-ListItem": 4,  # List item -> List-item
-        "MainZone-Lg": 4,  # List Group -> List-item
-        # --- FORMULAS (3) ---
+        "GraphicZone-TextualContent": 7,  # Text inside image is part of image
+        "GraphicZone-Decoration": 7,  # Decorative elements -> Picture
+        # --- FORMULAS---
         "GraphicZone-Maths": 3,
-        # --- CAPTIONS (1) ---
-        "TableZone-Head": 1,  # Table Caption
-        "FigureZone-Head": 1,  # Figure Caption
-        "GraphicZone-Head": 1,  # Graphic Caption
-        "GraphicZone-FigDesc": 1,  # Figure Description
-        "CaptionZone": 1,
-        # --- HEADERS (6) & FOOTERS (5) ---
-        "RunningTitleZone": 6,  # Running Title -> Page-header
-        "NumberingZone": 5,  # Page Number -> Page-footer (Standard convention)
-        "FooterZone": 5,
-        "HeaderZone": 6,
+        # --- PARATEXT Dynamic Mapping needed later ---
+        "RunningTitleZone": "DYNAMIC",  # Header or Footer (Check Y coord)
+        "NumberingZone": "DYNAMIC",  # Page Number -> Header or Footer (Check Y coord)
+        # --- CAPTIONS ---
+        "FigureZone-FigDesc": 1,
+        "FigureZone-Head": 1,
+        "GraphicZone-FigDesc": 1,
+        "GraphicZone-Head": 1,
+        "TableZone-Head": 1,
+        "MainZone-Head": 8,  # Section Header
+        "TitlePageZone": 11,  # Main Document Title
+        "TitlePageZone-Index": 10,  # Index -> Text
+        # --- TEXT & LISTS ---
+        "MainZone-P": 10,  # Standard Paragraph
+        "MainZone-Lg": 4,  # List Group
+        "MainZone-ListItem": 4,  # List Item
+        "MainZone-Date": 10,
+        "MainZone-Entry": 10,
+        "MainZone-Form": 10,  # Form fields
+        "MainZone-Other": 10,
+        "MainZone-Signature": 10,
+        "MainZone-Sp": 10,
+        "MainZone-Continued": 10,
+        "MarginTextZone-ManuscriptAddendum": 10,
+        # --- FOOTNOTES ---
+        "MarginTextZone-Notes": 2,
+        "MarginTextZone-ContinuedNotes": 2,
+        # --- IGNORE---
+        "AdvertisementZone": None,
+        "DigitizationArtefactZone": None,
+        "DropCapitalZone": None,
+        "QuireMarksZone": None,
+        "StampZone": None,
+        "StampZone-Sticker": None,
     }
 
 
@@ -96,6 +101,7 @@ def main():
     print(f"Found {len(pred_files)} JSON files. Processing...")
 
     label_map = get_ladas_to_doclaynet_map()
+
     final_results = []
     matched_count = 0
 
@@ -180,7 +186,7 @@ def main():
 
     # Per-Category Eval
     print("\n" + "=" * 50)
-    print(f"{'CATEGORY':<20} | {'AP (IoU=.50:.95)':<20}")
+    print(f"{'CATEGORY':<20} | {'AP (IoU=.50)':<20}")
     print("-" * 50)
 
     cat_ids = sorted(coco_gt.getCatIds())
