@@ -83,21 +83,21 @@ We use the COCO Object Detection Metrics. (We rely on the official COCO API (`py
   <img src="assets/IOU.png" width="500">
 </p>
 
-The following table summarizes the **Average Precision (AP)** scores at IoU = 0.50.
+The following table summarizes the **Mean Average Precision (MAP)** scores at IoU = 0.50.
 
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS|
 | :--- | :---: | :---: | :---: | :---: |
 | **Page-header** | **0.653** | **0.565** | **0.263** | 0.000|
-| **Picture** | **0.583**  | **0.551** | **0.520** | 0.473 |
-| **Text** | 0.725 | **0.518** | **0.475** | 0.572 |
-| **Table** | **0.617** | **0.496** | **0.354** | 0.408 |
-| **Section-header** | **0.688** | **0.430** | **0.342** | 0.372 |
-| **Caption** | **0.591** | **0.388** | **0.306** | 0.457 |
+| **Picture** | **0.583**  | **0.551** | **0.520** | 0.472 |
+| **Text** | 0.725 | **0.518** | **0.475** | 0.580 |
+| **Table** | **0.617** | **0.496** | **0.354** | 0.415 |
+| **Section-header** | **0.688** | **0.430** | **0.342** | 0.379 |
+| **Caption** | **0.591** | **0.388** | **0.306** | 0.462 |
 | **Formula** | **0.401** | **0.290** | **0.307** | 0.462 |
 | **Page-footer** | **0.317** | **0.203** | **0.327** | 0.000 |
 | **Title** | 0.173 | **0.142** | **0.090** | 0.000 |
-| **Footnote** | **0.252** | **0.088** | **0.096** | 0.148 |
-| **List-item** | **0.000** | **0.000** | **0.000** | 0.343 |
+| **Footnote** | **0.252** | **0.088** | **0.096** | 0.151 |
+| **List-item** | **0.000** | **0.000** | **0.000** | 0.342 |
 
 ### Different IOU Analysis (Model-Level)
 
@@ -106,7 +106,7 @@ To better understand the trade-off between detection and localization accuracy, 
 
 | Model | AP @ 0.50 | AP @ 0.75 | AP @ 0.50:0.95 |
 | :--- | :---: | :---: | :---: |
-| **PP-DocLayout-L** | 0.455| 0.202 | 0.236 |
+| PP-DocLayout-L | 0.455| 0.202 | 0.236 |
 | PP-DocLayout-M | 0.334 | 0.157 | 0.180 |
 | PP-DocLayout-S | 0.280 | 0.142 | 0.155 |
 | LADaS | 0.294 | 0.120 | 0.140 |
@@ -129,10 +129,10 @@ To better understand the trade-off between detection and localization accuracy, 
 
 | Model | Avg Time per Image | Throughput |
 | :--- | :---: | :---: |
-| PP-DocLayout-L | **1.1 s** | **0.9 FPS** |
+| PP-DocLayout-L | **0.47 s** | **2.12 FPS** |
 | PP-DocLayout-M | **150 ms** | **6.45 FPS** |
 | PP-DocLayout-S | **60 ms** | **17.46 FPS** |
-| LADaS | **4.4 s** | **0.23 FPS** |
+| LADaS | **1.06 s** | **0.9 FPS** |
 
 ## Interpretation & Analysis
 
@@ -185,17 +185,17 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 **Resolution:** ~707x707 pixels (69% of original)
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | - | - | - | - |
-| **Picture** | - | - | - | - |
-| **Text** | - | - | - | - |
-| **Table** | - | - | - | - |
-| **Section-header** | - | - | - | - |
-| **Caption** | - | - | - | - |
-| **Formula** | - | - | - | - |
-| **Page-footer** | - | - | - | - |
-| **Title** | - | - | - | - |
-| **Footnote** | - | - | - | - |
-| **List-item** | - | - | - | - |
+| **Page-header** | 0.160 | 0.274 | 0.247 | - |
+| **Picture** | 0.570 | 0.533 | 0.515 | - |
+| **Text** | 0.561 | 0.398 | 0.405 | - |
+| **Table** | 0.600 | 0.451 | 0.326 | - |
+| **Section-header** | 0.070 | 0.047 | 0.034 | - |
+| **Caption** | 0.230 | 0.165 | 0.191 | - |
+| **Formula** | 0.230 | 0.161 | 0.155 | - |
+| **Page-footer** | 0.000 | 0.000 | 0.000 | - |
+| **Title** | 0.175 | 0.153 | 0.100 | - |
+| **Footnote** | 0.095 | 0.021 | 0.041 | - |
+| **List-item** | 0.000 | 0.000 | 0.000 | - |
 | **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
 
 ### 2. Very Low Quality Simulation (~36 DPI)
@@ -204,35 +204,23 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | - | - | - | - |
-| **Picture** | - | - | - | - |
-| **Text** | - | - | - | - |
-| **Table** | - | - | - | - |
-| **Section-header** | - | - | - | - |
-| **Caption** | - | - | - | - |
-| **Formula** | - | - | - | - |
-| **Page-footer** | - | - | - | - |
-| **Title** | - | - | - | - |
-| **Footnote** | - | - | - | - |
-| **List-item** | - | - | - | - |
+| **Page-header** | 0.648 | 0.557 | 0.489 | - |
+| **Picture** | 0.532 | 0.466 | 0.497 | - |
+| **Text** | 0.690 | 0.421 | 0.436 | - |
+| **Table** | 0.563 | 0.356 | 0.299 | - |
+| **Section-header** | 0.693 | 0.394 | 0.340 | - |
+| **Caption** | 0.542 | 0.314 | 0.273 | - |
+| **Formula** | 0.411 | 0.271 | 0.319 | - |
+| **Page-footer** | 0.736 | 0.539 | 0.380 | - |
+| **Title** | 0.186 | 0.152 | 0.106 | - |
+| **Footnote** | 0.258 | 0.101 | 0.104 | - |
+| **List-item** | 0.000 | 0.000 | 0.000 | - |
 | **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
 
-### 3. Extreme Degradation (~24 DPI)
+### Visual Analysis per Model
 
-**Resolution:** ~338x338 pixels (33% of original)
-**Scenario:** Unreadable preview / Icon size.
-
-| Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
-| :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | - | - | - | - |
-| **Picture** | - | - | - | - |
-| **Text** | - | - | - | - |
-| **Table** | - | - | - | - |
-| **Section-header** | - | - | - | - |
-| **Caption** | - | - | - | - |
-| **Formula** | - | - | - | - |
-| **Page-footer** | - | - | - | - |
-| **Title** | - | - | - | - |
-| **Footnote** | - | - | - | - |
-| **List-item** | - | - | - | - |
-| **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
+<p align="center">
+  <img src="./assets/chart_PP-DocLayout-L.png" width="600">
+</p>
+    <p align="center">  <img src="./assets/chart_PP-DocLayout-M.png" width="600"/> </p>
+  <p align="center">    <img src="./assets/chart_PP-DocLayout-S.png" width="600"/> </P>
