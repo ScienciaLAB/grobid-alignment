@@ -91,7 +91,6 @@ def main():
     )
 
     args = parser.parse_args()
-
     # LOAD GROUND TRUTH
     print(f"Loading Ground Truth: {args.gt} ...")
     try:
@@ -109,8 +108,6 @@ def main():
         for img in coco_gt.dataset["images"]:
             img["width"] = int(img["width"] * args.resize_gt_dpi)
             img["height"] = int(img["height"] * args.resize_gt_dpi)
-
-        # 3. Refresh COCO Index so it sees the new coordinates
         coco_gt.createIndex()
         print("   Ground Truth resized successfully.")
     # Create filename lookup: "hash.png" -> image_id
