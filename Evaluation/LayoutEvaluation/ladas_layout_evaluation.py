@@ -17,20 +17,20 @@ def get_ladas_to_doclaynet_map():
     8: Section-header, 9: Table, 10: Text, 11: Title
     """
     return {
-        # --- TABLES---
+        # TABLE
         "TableZone": 9,
-        # --- FIGURES / PICTURES ---
+        # Picture
         "FigureZone": 7,
         "GraphicZone": 7,
         "GraphicZone-Part": 7,
         "GraphicZone-TextualContent": 7,  # Text inside image is part of image
-        "GraphicZone-Decoration": 7,  # Decorative elements -> Picture
-        # --- FORMULAS---
+        "GraphicZone-Decoration": 7,
+        # FORMULA
         "GraphicZone-Maths": 3,
-        # --- PARATEXT Dynamic Mapping needed later ---
+        # --- PARATEXT Dynamic Mapping
         "RunningTitleZone": "DYNAMIC",  # Header or Footer (Check Y coord)
         "NumberingZone": "DYNAMIC",  # Page Number -> Header or Footer (Check Y coord)
-        # --- CAPTIONS ---
+        # CAPTIONS
         "FigureZone-FigDesc": 1,
         "FigureZone-Head": 1,
         "GraphicZone-FigDesc": 1,
@@ -38,8 +38,8 @@ def get_ladas_to_doclaynet_map():
         "TableZone-Head": 1,
         "MainZone-Head": 8,  # Section Header
         "TitlePageZone": 11,  # Main Document Title
-        "TitlePageZone-Index": 10,  # Index -> Text
-        # --- TEXT & LISTS ---
+        "TitlePageZone-Index": 10,
+        # Text and list-item
         "MainZone-P": 10,  # Standard Paragraph
         "MainZone-Lg": 4,  # List Group
         "MainZone-ListItem": 4,  # List Item
@@ -51,10 +51,10 @@ def get_ladas_to_doclaynet_map():
         "MainZone-Sp": 10,
         "MainZone-Continued": 10,
         "MarginTextZone-ManuscriptAddendum": 10,
-        # --- FOOTNOTES ---
+        # FOOTNOTES
         "MarginTextZone-Notes": 2,
         "MarginTextZone-ContinuedNotes": 2,
-        # --- IGNORE---
+        #  IGNORE
         "AdvertisementZone": None,
         "DigitizationArtefactZone": None,
         "DropCapitalZone": None,
@@ -72,6 +72,12 @@ def main():
     parser.add_argument(
         "--pred", required=True, help="Path to folder containing LADaS JSON files"
     )
+    parser.add_argument(
+        "--resize-gt-dpi",
+        type=float,
+        default=1.0,
+        help="Factor to shrink GT to match predictions DPI",
+    )
     args = parser.parse_args()
 
     # LOAD GROUND TRUTH
@@ -81,7 +87,18 @@ def main():
     except Exception as e:
         print(f"Error loading GT: {e}")
         return
-
+    if args.resize_gt_dpi != 1.0:
+        print(f"RESIZING GROUND TRUTH BY FACTOR: {args.resize_gt_dpi}")
+        for ann in coco_gt.dataset["annotations"]:
+            # Multiply x, y, w, h by the factor
+            ann["bbox"] = [c * args.resize_gt_dpi for c in ann["bbox"]]
+            # Area is 2D, so multiply by factor squared
+            ann["area"] = ann["area"] * (args.resize_gt_dpi**2)
+        for img in coco_gt.dataset["images"]:
+            img["width"] = int(img["width"] * args.resize_gt_dpi)
+            img["height"] = int(img["height"] * args.resize_gt_dpi)
+        coco_gt.createIndex()
+        print("   Ground Truth resized successfully.")
     hash_to_id = {}
     for img_id in coco_gt.imgs:
         info = coco_gt.imgs[img_id]
