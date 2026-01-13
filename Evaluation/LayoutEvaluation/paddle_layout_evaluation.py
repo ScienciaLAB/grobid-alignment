@@ -52,6 +52,26 @@ def get_unified_to_doclaynet_map():
     }
 
 
+def compute_iou(boxA, boxB):
+    # boxA = [x, y, w, h]
+    # Determine the (x, y)-coordinates of the intersection rectangle
+    xA = max(boxA[0], boxB[0])
+    yA = max(boxA[1], boxB[1])
+    xB = min(boxA[0] + boxA[2], boxB[0] + boxB[2])
+    yB = min(boxA[1] + boxA[3], boxB[1] + boxB[3])
+
+    # Compute the area of intersection rectangle
+    interArea = max(0, xB - xA) * max(0, yB - yA)
+
+    # Compute the area of both the prediction and ground-truth rectangles
+    boxAArea = boxA[2] * boxA[3]
+    boxBArea = boxB[2] * boxB[3]
+
+    # Compute the intersection over union
+    iou = interArea / float(boxAArea + boxBArea - interArea)
+    return iou
+
+
 def main():
     # SETUP ARGUMENTS
     parser = argparse.ArgumentParser(
@@ -63,6 +83,13 @@ def main():
     parser.add_argument(
         "--pred", type=str, required=True, help="Path to root folder of Paddle results"
     )
+    parser.add_argument(
+        "--resize-gt-dpi",
+        type=float,
+        default=1.0,
+        help="Factor to shrink GT to match predictions DPI",
+    )
+
     args = parser.parse_args()
 
     # LOAD GROUND TRUTH
@@ -72,7 +99,20 @@ def main():
     except Exception as e:
         print(f"Error loading GT file: {e}")
         return
+    if args.resize_gt_dpi != 1.0:
+        print(f"RESIZING GROUND TRUTH BY FACTOR: {args.resize_gt_dpi}")
+        for ann in coco_gt.dataset["annotations"]:
+            # Multiply x, y, w, h by the factor
+            ann["bbox"] = [c * args.resize_gt_dpi for c in ann["bbox"]]
+            # Area is 2D, so multiply by factor squared
+            ann["area"] = ann["area"] * (args.resize_gt_dpi**2)
+        for img in coco_gt.dataset["images"]:
+            img["width"] = int(img["width"] * args.resize_gt_dpi)
+            img["height"] = int(img["height"] * args.resize_gt_dpi)
 
+        # 3. Refresh COCO Index so it sees the new coordinates
+        coco_gt.createIndex()
+        print("   Ground Truth resized successfully.")
     # Create filename lookup: "hash.png" -> image_id
     filename_to_id = {}
     for img_id in coco_gt.imgs:
@@ -156,7 +196,6 @@ def main():
     coco_eval.evaluate()
     coco_eval.accumulate()
     coco_eval.summarize()
-    # ... after coco_eval.summarize() ...
 
     print("\nDetailed Performance per Category:")
     # Get all category IDs from the GT
