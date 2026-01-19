@@ -186,6 +186,18 @@ The following confusion matrix illustrates the correlation between the Ground Tr
 - It achieved the highest score of all models on Formulas (0.462), making it the superior choice for technical or scientific document analysis.
 - It scored 0.000 on Headers and Footers.
 
+#### LADaS confusion matrix
+
+The following confusion matrix illustrates the correlation between the Ground Truth classes (Y-axis) and LADaS's raw predicted labels (X-axis). The values represent the percentage of the Ground Truth class predicted as a specific Paddle label.
+
+<p align="center">
+  <img src="./assets/ladas_confusion_matrix.png" width="800">
+</p>
+
+- **The "Page-footers, Page-headers":** Page-r are identified as `NumberingZone` (**67%**) or `RunningTitleZone` (**18%**), Page-headers\*\* are identified as `RunningTitleZone` (**53%**) or `NumberingZone` (**17%**).
+
+- **Title vs. Section-Header :** Both `Title` (**54%**) and `Section-header` (**72%**) map to the same LADaS label: `MainZone-Head`.
+
 ## Evaluation Metrics on Different DPI
 
 To assess the robustness of the models against image degradation we evaluated the models on the DocLayNet validation set processed at lower resolutions.
@@ -209,7 +221,6 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 | **Title** | 0.175 | 0.153 | 0.100 | 0.000 |
 | **Footnote** | 0.095 | 0.021 | 0.041 | 0.071 |
 | **List-item** | 0.000 | 0.000 | 0.000 | 0.297 |
-| **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
 
 ### 2. Very Low Quality Simulation (~36 DPI)
 
@@ -217,18 +228,17 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.648 | 0.557 | 0.489 | - |
-| **Picture** | 0.532 | 0.466 | 0.497 | - |
-| **Text** | 0.690 | 0.421 | 0.436 | - |
-| **Table** | 0.563 | 0.356 | 0.299 | - |
-| **Section-header** | 0.693 | 0.394 | 0.340 | - |
-| **Caption** | 0.542 | 0.314 | 0.273 | - |
-| **Formula** | 0.411 | 0.271 | 0.319 | - |
-| **Page-footer** | 0.736 | 0.539 | 0.380 | - |
-| **Title** | 0.186 | 0.152 | 0.106 | - |
-| **Footnote** | 0.258 | 0.101 | 0.104 | - |
-| **List-item** | 0.000 | 0.000 | 0.000 | - |
-| **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
+| **Page-header** | 0.648 | 0.557 | 0.489 | 0.000 |
+| **Picture** | 0.532 | 0.466 | 0.497 | 0.497 |
+| **Text** | 0.690 | 0.421 | 0.436 | 0.590 |
+| **Table** | 0.563 | 0.356 | 0.299 | 0.398 |
+| **Section-header** | 0.693 | 0.394 | 0.340 | 0.325 |
+| **Caption** | 0.542 | 0.314 | 0.273 | 0.463 |
+| **Formula** | 0.411 | 0.271 | 0.319 | 0.437 |
+| **Page-footer** | 0.736 | 0.539 | 0.380 | 0.000 |
+| **Title** | 0.186 | 0.152 | 0.106 | 0.000 |
+| **Footnote** | 0.258 | 0.101 | 0.104 | 0.106 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.309 |
 
 ### Visual Analysis per Model
 
@@ -237,3 +247,4 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 </p>
     <p align="center">  <img src="./assets/chart_PP-DocLayout-M.png" width="600"/> </p>
   <p align="center">    <img src="./assets/chart_PP-DocLayout-S.png" width="600"/> </P>
+  <p align="center">    <img src="./assets/chart_LADaS.png" width="600"/> </P>
