@@ -14,3 +14,4 @@ datasets
 pycocotools 
 numpy
 opencv-python 
+seaborn==0.13.2
