@@ -16,7 +16,6 @@ We utilize the validation split of the DocLayNet dataset.
 - **Ground Truth:** The official `COCO_val.json` provided by the dataset authors.
 - **Sample Size:** 6,489 images.
 - **Image Resolution:** 1025×1025 pixels
-- **DPI:** 72 DPI
 
 ## Class Mapping
 
@@ -104,16 +103,18 @@ The following table summarizes the **Mean Average Precision (MAP)** scores at Io
 While per-category results are reported at **IoU = 0.50**, the COCO evaluation protocol also measures localization quality at stricter thresholds.\
 To better understand the trade-off between detection and localization accuracy, we report model-level Average Precision at multiple IoU levels.
 
-| Model | AP @ 0.50 | AP @ 0.75 | AP @ 0.50:0.95 |
+| Model | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
 | :--- | :---: | :---: | :---: |
 | PP-DocLayout-L | 0.455| 0.202 | 0.236 |
 | PP-DocLayout-M | 0.334 | 0.157 | 0.180 |
 | PP-DocLayout-S | 0.280 | 0.142 | 0.155 |
 | LADaS | 0.294 | 0.120 | 0.140 |
+| LADaS | 0.294 | 0.120 | 0.140 |
+| Docling (heron) | 0.859 | 0.743 | 0.699 |
 
 | Metric | Meaning |
 | :--- | :--- |
-| **AP @ 0.50:0.95** | Mean Average Precision computed over all 10 IoU thresholds (0.50, 0.55, …, 0.95). |
+| **MAP @ 0.50:0.95** | Mean Average Precision computed over all 10 IoU thresholds (0.50, 0.55, …, 0.95). |
 | **AP @ 0.50** | Average Precision using IoU ≥ 0.50 only (lenient matching). |
 | **AP @ 0.75** | Average Precision using IoU ≥ 0.75 only (stricter localization requirement). |
 
@@ -167,6 +168,18 @@ The Large model demonstrates what is possible with deeper architecture, specific
 - **Structural Understanding:** It dominates in **Table (0.61)** and **Section-header (0.68)** detection. It can distinguish a bold title from a bold sentence, and a complex table from a list, far better than the smaller variants.
 - **Context Awareness:** The jump in **Footnote (0.25)** detection (compared to \<0.10 for others).
 
+#### PP-DocLayout-L confusion matrix
+
+The following confusion matrix illustrates the correlation between the Ground Truth classes (Y-axis) and PaddlePaddle's raw predicted labels (X-axis). The values represent the percentage of the Ground Truth class predicted as a specific Paddle label.
+
+<p align="center">
+  <img src="./assets/confusion_matrix.png" width="800">
+</p>
+
+- **The "List-Item":** The confusion matrix shows 73% of Ground Truth `List-items` are classified as `text`. The detection rate for actual lists is nearly 0%.
+- **The "Number" Ambiguity (Header vs. Footer):** 70% of `Page-footers` are classified as raw label `number`, 12% of `Page-headers` are also classified as raw label `number`.
+- **The "Title" :**  The `Title` class has the highest "MISSING" rate (**34%**). Only **33%** are correctly identified as `doc_title`.
+
 ### LADaS
 
 - The List-Item class (0.343): This is its defining feature. While Paddle models scored 0.00 by grouping lists into text, LADaS successfully identified list items. This capability allowed it to achieve a higher overall average than the Large Paddle model.
@@ -185,17 +198,17 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 **Resolution:** ~707x707 pixels (69% of original)
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.160 | 0.274 | 0.247 | - |
-| **Picture** | 0.570 | 0.533 | 0.515 | - |
-| **Text** | 0.561 | 0.398 | 0.405 | - |
-| **Table** | 0.600 | 0.451 | 0.326 | - |
-| **Section-header** | 0.070 | 0.047 | 0.034 | - |
-| **Caption** | 0.230 | 0.165 | 0.191 | - |
-| **Formula** | 0.230 | 0.161 | 0.155 | - |
-| **Page-footer** | 0.000 | 0.000 | 0.000 | - |
-| **Title** | 0.175 | 0.153 | 0.100 | - |
-| **Footnote** | 0.095 | 0.021 | 0.041 | - |
-| **List-item** | 0.000 | 0.000 | 0.000 | - |
+| **Page-header** | 0.160 | 0.274 | 0.247 | 0.000 |
+| **Picture** | 0.570 | 0.533 | 0.515 | 0.490 |
+| **Text** | 0.561 | 0.398 | 0.405 | 0.562 |
+| **Table** | 0.600 | 0.451 | 0.326 | 0.416 |
+| **Section-header** | 0.070 | 0.047 | 0.034 | 0.171 |
+| **Caption** | 0.230 | 0.165 | 0.191 | 0.352 |
+| **Formula** | 0.230 | 0.161 | 0.155 | 0.429 |
+| **Page-footer** | 0.000 | 0.000 | 0.000 | 0.000 |
+| **Title** | 0.175 | 0.153 | 0.100 | 0.000 |
+| **Footnote** | 0.095 | 0.021 | 0.041 | 0.071 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.297 |
 | **mAP @ 0.50 (Overall)** | **-** | **-** | **-** | **-** |
 
 ### 2. Very Low Quality Simulation (~36 DPI)
