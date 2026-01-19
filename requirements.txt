@@ -13,3 +13,4 @@ matplotlib
 datasets
 pycocotools 
 numpy
+opencv-python 
