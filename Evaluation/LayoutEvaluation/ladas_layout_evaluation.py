@@ -36,8 +36,7 @@ def get_ladas_to_doclaynet_map():
         "GraphicZone-FigDesc": 1,
         "GraphicZone-Head": 1,
         "TableZone-Head": 1,
-        "MainZone-Head": 8,  # Section Header
-        "TitlePageZone": 11,  # Main Document Title
+        "MainZone-Head": "DYNAMIC_TITLE",  # Main Document Title
         "TitlePageZone-Index": 10,
         # Text and list-item
         "MainZone-P": 10,  # Standard Paragraph
@@ -133,7 +132,8 @@ def main():
 
         image_id = hash_to_id[current_hash]
         matched_count += 1
-
+        img_info = coco_gt.imgs[image_id]
+        img_height = img_info["height"]
         try:
             with open(p_file, "r", encoding="utf-8") as f:
                 data = json.load(f)
@@ -144,7 +144,6 @@ def main():
         for item in data:
             raw_label = item.get("name")
 
-            #  Map Class Name to DocLayNet ID
             if raw_label in label_map:
                 category_id = label_map[raw_label]
                 if category_id is None:
@@ -167,8 +166,30 @@ def main():
             # Simple validation to avoid errors
             if w <= 0 or h <= 0:
                 continue
+            mapped_val = category_id  # This currently holds the value from your map
 
-            # 4. Get Score
+            # Handle Headers and Footers
+            if mapped_val == "DYNAMIC":
+                y_center = y1 + (h / 2)
+                if y_center < (img_height * 0.10):
+                    category_id = 6  # Page-header (Top 10%)
+                elif y_center > (img_height * 0.90):
+                    category_id = 5  # Page-footer (Bottom 10%)
+                else:
+                    category_id = 10  # Middle page numbers -> Text
+
+            # Handle Title vs Section-Header
+            elif mapped_val == "DYNAMIC_TITLE":
+                # If MainZone-Head is in top 15% of page -> Title
+                if y1 < (img_height * 0.15):
+                    category_id = 11  # Title
+                else:
+                    category_id = 8  # Section-header
+
+            #  Ensure it is an integer (for normal classes)
+            else:
+                category_id = int(mapped_val)
+            #  Get Score
             score = float(item.get("confidence", 0.0))
 
             final_results.append(
