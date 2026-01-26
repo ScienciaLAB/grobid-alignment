@@ -34,5 +34,12 @@ python paddle_layout_evaluation.py \
 ### LADaS
 
 python ladas_layout_evaluation.py \
---gt "/Users/mandamac1/Downloads/grobid-alignment/data/paddle_LADaS/Doclaynet/GroundTruth/COCO/val.json" \
---pred "/Users/mandamac1/Downloads/grobid-alignment/data/paddle_LADaS/Doclaynet/output/LADaS"
+--gt "../../data/paddle_LADaS/Doclaynet/GroundTruth/COCO/val.json" \
+--pred "../../data/paddle_LADaS/Doclaynet/output/LADaS-36dpi" \
+--resize-gt 0.5
+
+python debug_visua.py \
+--gt "../../data/paddle_LADaS/Doclaynet/GroundTruth/COCO/val.json" \
+--pred_folder "../../data/paddle_LADaS/Doclaynet/output/LADaS" \
+--img_folder "../../data/paddle_LADaS/Doclaynet/PNG_val" \
+--output "my_diagnosis_LADaS"
