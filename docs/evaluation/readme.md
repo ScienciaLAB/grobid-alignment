@@ -28,7 +28,7 @@
 
 | Metric                               | GROBID | DotsOCR | Docling | Olmocr |
 |--------------------------------------|--------|---------|---------|--------|
-| Avg NED (Higher is better)           | 0.7596 | 0.7231  | 0.7546  | 0.7075 |\
+| Avg NED (Higher is better)           | 0.7596 | 0.7231  | 0.7546  | 0.7075 |
 | Avg BLEU (Higher is better)          | 0.7957 | 0.7358  | 0.8273  | 0.7820 |
 | Avg ROUGE-L (Higher is better)       | 0.8785 | 0.8490  | 0.9309  | 0.8990 |
 | Avg Exact Match (Higher is better)   | 0.0    | 0.0     | 0.0     | 0.0    |
@@ -52,6 +52,32 @@
 | Documents Evaluated                               | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
 | Documents Failed                                  | 0       | 0      | 0                     | 0                     | 0      | 0       | 0                     |
 | Total Docs Found                                  | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
+
+
+### 2624 cc-by scholarly articles
+
+| Metric                                             | docling    | grobid    | olmocr   | dotsocr  |
+|----------------------------------------------------|------------|-----------|----------|----------|
+| Avg NED (Higher is better)                         | ------     | 0.6888    | ------   | ------   |
+| Avg Precision (Higher is better)                   | -------    | 0.8925    | ------   | ------   |
+| Avg Recall (Higher is better)                      | -------    | 0.9042    | ------   | ------   |
+| Avg F1 (Higher is better)                          | ------     | 0.8944    | ------   | ------   |
+| Avg ROUGE-L (Higher is better)                     | ------     | 0.8596    | ------   | ------   |
+| Avg Reading Order Header Level(Higher better)      | ------     | 0.2631    | ------   | ------   |
+| Avg Reading Order paragraph Level (Higher better)  | -----      | 0.5918    | ------   | ------   |
+| Avg Coverage (Higher is better)                    | ------     | 0.7442    | ------   | ------   |
+| Documents Evaluated                                | ----       | 443      | ----     | ----     |
+| Documents Failed                                   | --         | 0         | -        | -        |
+| Total Docs Found                                   | -          | 443      | ----     | ----     |
+
+**Data Alignment and Naming Challenges:**
+
+- During the evaluation phase, we encountered problems between the naming conventions of the predicted files (generated from PDFs) and the Ground Truth (XML) files. This resulted in an alignment challenge where corresponding files could not be automatically paired by standard filename matching.
+- Format Inconsistencies: Variations in separators (. vs \_) and prefixes (PMC123 vs 123).
+- Divergent IDs: Many PDFs used Publisher IDs (e.g: nanomaterials-05...) while XMLs used PMC IDs (e.g: 6027332), making automatic matching impossible without an external index.
+- We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files with matching content strings.
+- Successfully Mapped Evaluated: 443 unmatched: 2,181 (Due to divergent naming conventions)
+
 
 ### Metrics
 
