@@ -10,7 +10,8 @@ scipy
 python-dotenv
 grobid-client
 matplotlib
-datasets
+rapidfuzz 
+pypdf 
 pycocotools 
 numpy
 opencv-python 
