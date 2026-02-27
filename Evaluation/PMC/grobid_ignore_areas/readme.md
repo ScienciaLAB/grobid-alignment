@@ -3,7 +3,7 @@
 python grobid_inference.py \
 ../../../data/evaluation/pmc_oa/pdf \
 ../../../data/evaluation/202512_2000_pmc/output/paddle_L_PMC_IGNORED \
---url https://Sanawnaw-grobid-dev-ignore-areas.hf.space \
+--url http://localhost:8070 \
 --output ../../../data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
 --workers 4
 
