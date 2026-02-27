@@ -44,6 +44,7 @@ the [lm-inference](lm-inference/README.md) project.
 - Experiments with [equations](docs/equations/readme.md) and [tables](docs/tables/readme.md) extraction
 - Fulltext extraction results are [here](docs/evaluation/readme.md)
 - [Data contamination analysis](docs/data-contamination.md)
+- [Layout evaluation](docs/layoutDetection/readme.md)
 
 ## Contributing
 

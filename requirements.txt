@@ -11,4 +11,7 @@ python-dotenv
 grobid-client
 matplotlib
 datasets
-rapidfuzz
+pycocotools 
+numpy
+opencv-python 
+seaborn==0.13.2
