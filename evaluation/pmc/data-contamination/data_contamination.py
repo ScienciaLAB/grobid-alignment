@@ -1,9 +1,7 @@
 import pandas as pd
 import argparse
 
-
-def normalize_doi(doi):
-    return doi.strip().lower().rstrip(".;,")
+from grobid_alignment_utils.text_normalization import normalize_doi
 
 
 def load_dois(csv_file):

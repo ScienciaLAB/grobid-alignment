@@ -1,27 +1,8 @@
 import os
 import json
 import argparse
-import re
 
-
-def normalize_header(text: str) -> str:
-    """
-    Normalize section headers to catch variants like:
-    ■ IV. REFERENCES
-    ## 4. References
-    **References**
-    """
-    text = text.strip()
-    text = re.sub(r"[■•▪◦]", "", text)
-    text = re.sub(r"[*#_`]", "", text)
-    text = re.sub(
-        r"^\s*(\(?[IVXLCDM]+\)?\.|\d+(\.\d+)*\.?)\s*",
-        "",
-        text,
-        flags=re.IGNORECASE,
-    )
-    text = re.sub(r"\s+", " ", text).strip().upper()
-    return text
+from grobid_alignment_utils.text_normalization import normalize_header
 
 
 def is_references_header(text: str) -> bool:

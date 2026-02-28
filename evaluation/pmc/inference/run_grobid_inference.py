@@ -2,14 +2,10 @@ import os
 import logging
 import argparse
 import time
-from datetime import timedelta
 from dotenv import load_dotenv
 from grobid_client.grobid_client import GrobidClient
 
-
-def format_seconds(seconds):
-    """Convert seconds to hh:mm:ss format."""
-    return str(timedelta(seconds=int(seconds)))
+from grobid_alignment_utils.formatting import format_seconds
 
 
 def main():

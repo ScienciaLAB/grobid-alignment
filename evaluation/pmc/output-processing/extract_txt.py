@@ -5,16 +5,13 @@ from PMC JATS XML files into simple structured text files.
 
 import os
 import re
-import unicodedata
 import argparse
 from bs4 import BeautifulSoup
 from tqdm import tqdm
 
-
-def normalize_text(t: str) -> str:
-    t = unicodedata.normalize("NFKC", t)
-    t = re.sub(r"\s+", " ", t)
-    return t.strip()
+from grobid_alignment_utils.text_normalization import (
+    normalize_text_light as normalize_text,
+)
 
 
 def is_not_real_text(tag):

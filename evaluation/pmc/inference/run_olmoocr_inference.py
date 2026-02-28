@@ -1,10 +1,11 @@
 import os
-import csv
 import requests
 from pathlib import Path
-from datetime import timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import argparse
+
+from grobid_alignment_utils.formatting import format_seconds, format_usd
+from grobid_alignment_utils.csv_helpers import load_processed_documents, append_to_csv
 
 
 # Arguments
@@ -29,36 +30,6 @@ CSV_OUTPUT = args.csv_output
 NUM_THREADS = args.num_threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-
-# Helpers
-def format_seconds(seconds):
-    return str(timedelta(seconds=int(float(seconds))))
-
-
-def format_usd(amount):
-    return f"${float(amount):,.6f}"
-
-
-def load_processed_documents(csv_path):
-    """Loads list of already processed documents to resume cleanly."""
-    processed = set()
-    if os.path.exists(csv_path):
-        with open(csv_path, "r", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                processed.add(row["document"])
-    return processed
-
-
-def append_to_csv(csv_path, row, fieldnames):
-    """Appends a row safely to the CSV, creating header if needed."""
-    file_exists = os.path.exists(csv_path)
-    with open(csv_path, "a", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        if not file_exists:
-            writer.writeheader()
-        writer.writerow(row)
 
 
 # Inference function

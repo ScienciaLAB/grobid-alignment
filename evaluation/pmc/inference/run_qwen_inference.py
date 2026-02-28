@@ -2,9 +2,10 @@ import os
 import csv
 import requests
 from pathlib import Path
-from datetime import timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import argparse
+
+from grobid_alignment_utils.formatting import format_seconds, format_usd
 
 
 parser = argparse.ArgumentParser(description="Batch Qwen PDF extractor")
@@ -31,14 +32,6 @@ CSV_OUTPUT = args.csv_output
 NUM_THREADS = args.num_threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-
-def format_seconds(seconds):
-    return str(timedelta(seconds=int(seconds)))
-
-
-def format_usd(amount):
-    return f"${amount:,.6f}"
 
 
 def run_qwen(pdf_path, endpoint=ENDPOINT, save_dir=OUTPUT_DIR):
