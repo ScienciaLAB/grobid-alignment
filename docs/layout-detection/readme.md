@@ -173,7 +173,7 @@ The Large model demonstrates what is possible with deeper architecture, specific
 The following confusion matrix illustrates the correlation between the Ground Truth classes (Y-axis) and PaddlePaddle's raw predicted labels (X-axis). The values represent the percentage of the Ground Truth class predicted as a specific Paddle label.
 
 <p align="center">
-  <img src="./assets/confusion_matrix.png" width="800">
+  <img src="./assets/paddle_confusion_matrix.png" width="800">
 </p>
 
 - **The "List-Item":** The confusion matrix shows 73% of Ground Truth `List-items` are classified as `text`. The detection rate for actual lists is nearly 0%.

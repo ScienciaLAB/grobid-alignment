@@ -55,6 +55,15 @@ python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
   -o data/evaluation/202512_2000_pmc/output/Grobid/grobid_txt
 ```
 
+### Evaluate GROBID with ignore areas vs. PMC
+
+```shell
+python evaluation/pmc/evaluation_script.py \
+  data/evaluation/pmc_oa/txt \
+  data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_ignore_areas \
+  --output data/evaluation/202512_2000_pmc/results/grobid_eval_ignore_areas.json
+```
+
 ### Run dotsocr to process pdfs
 
 ```shell
