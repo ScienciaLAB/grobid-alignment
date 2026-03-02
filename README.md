@@ -32,19 +32,28 @@ python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 pip install -r requirements.dev.txt
+pip install -e .
 ```
 
-## Inference
+## Documentation
 
-The vLLM inference is performed through modal.com and the script are available in
-the [lm-inference](lm-inference/README.md) project.
+### Evaluation pipelines
 
-## Evaluation results
+- [PMC fulltext evaluation pipeline](evaluation/pmc/readme.md) — end-to-end guide: data download, inference, output conversion, evaluation
+- [Layout detection evaluation](evaluation/layout-evaluation/readme.md) — PaddleOCR and LADaS evaluation on DocLayNet
+- [OlmOCR-Bench](evaluation/olmo-bench/readme.md) — OlmOCR benchmark dataset and URL extraction
 
-- Experiments with [equations](docs/equations/readme.md) and [tables](docs/tables/readme.md) extraction
-- Fulltext extraction results are [here](docs/evaluation/readme.md)
-- [Data contamination analysis](docs/data-contamination.md)
-- [Layout evaluation](docs/layoutDetection/readme.md)
+### Results and analysis
+
+- [Fulltext extraction results](docs/evaluation/readme.md) — performance tables and charts
+- [Layout detection results](docs/layout-detection/readme.md) — per-category AP scores and confusion matrices
+- [Data contamination analysis](docs/data-contamination.md) — DOI overlap between evaluation and training sets
+- [Equations extraction](docs/equations/readme.md) and [Tables extraction](docs/tables/readme.md) — experimental results
+
+### Inference
+
+- [lm-inference](lm-inference/README.md) — vLLM inference via Modal.com (Docling, DoTS.OCR, OlmoOCR, Qwen)
+- [Evaluation datasets](data/README.md) — data submodule contents
 
 ## Contributing
 
@@ -52,6 +61,6 @@ The code is formatted using Ruff, please make sure your IDE is configured to for
 We ship a pre-commit hook to check the code formatting before each commit, to install it run:
 
 ```shell
-pip install -r requirements.dev.txt 
+pip install -r requirements.dev.txt
 pre-commit install
 ```

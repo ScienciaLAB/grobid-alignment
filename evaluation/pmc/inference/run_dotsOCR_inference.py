@@ -1,11 +1,12 @@
 import json
 import os
-import csv
 import requests
 import argparse
 from pathlib import Path
-from datetime import timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
+
+from grobid_alignment_utils.formatting import format_seconds, format_usd
+from grobid_alignment_utils.csv_helpers import load_processed_documents, append_to_csv
 
 # Arguments
 parser = argparse.ArgumentParser(description="Resumable Batch DotsOCR Processor")
@@ -47,37 +48,6 @@ LOCAL_THREADS = args.threads  # for local parallel processing
 OUTPUT_FORMAT = args.output_format
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
-
-
-# Helpers
-def format_seconds(seconds):
-    return str(timedelta(seconds=int(float(seconds))))
-
-
-def format_usd(amount):
-    return f"${float(amount):,.6f}"
-
-
-def load_processed_documents(csv_path):
-    """Load already processed PDFs from CSV to allow resumable processing"""
-    processed = set()
-    if os.path.exists(csv_path):
-        with open(csv_path, "r", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                if row.get("modal_success", "").lower() == "true":
-                    processed.add(row["document"])
-    return processed
-
-
-def append_to_csv(csv_path, row, fieldnames):
-    """Append a single successful row to CSV safely"""
-    exists = os.path.exists(csv_path)
-    with open(csv_path, "a", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        if not exists:
-            writer.writeheader()
-        writer.writerow(row)
 
 
 # DotsOCR inference

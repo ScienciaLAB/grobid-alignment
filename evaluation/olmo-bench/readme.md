@@ -16,15 +16,16 @@ The `olmOCR-bench/bench_data` directory contains several subsets in `.jsonl` for
 
 ## Scripts
 
-### extract_article_url.py 
+### extract_article_url.py
 
 Extract a **clean list of article URLs** and titles from the local `.jsonl` benchmark files. Scanned or redundant entries are filtered out.
 
-How does it work: 
+How does it work:
+
 1. The script iterates through the selected `.jsonl` files (except scanned subsets).
-2. It extracts the following fields when available:
-    - `subset` (name of the benchmark split)
-    - `title` (article title, if present)
-    - `url` (direct link to the PDF, e.g. `https://arxiv.org/pdf/...`)
-3. Duplicate or invalid URLs are removed.
-4. The clean list is exported to a **CSV** file:   olmocr_articles_urls.csv 
+1. It extracts the following fields when available:
+   - `subset` (name of the benchmark split)
+   - `title` (article title, if present)
+   - `url` (direct link to the PDF, e.g. `https://arxiv.org/pdf/...`)
+1. Duplicate or invalid URLs are removed.
+1. The clean list is exported to a **CSV** file:   olmocr_articles_urls.csv

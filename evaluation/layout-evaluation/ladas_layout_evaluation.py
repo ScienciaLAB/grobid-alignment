@@ -5,8 +5,11 @@ import argparse
 from pathlib import Path
 from pycocotools.coco import COCO
 from pycocotools.cocoeval import COCOeval
-import sys
-import io
+
+from grobid_alignment_utils.coco_eval_helpers import (
+    resize_gt_annotations,
+    per_category_evaluation,
+)
 
 
 def get_ladas_to_doclaynet_map():
@@ -88,15 +91,7 @@ def main():
         return
     if args.resize_gt_dpi != 1.0:
         print(f"RESIZING GROUND TRUTH BY FACTOR: {args.resize_gt_dpi}")
-        for ann in coco_gt.dataset["annotations"]:
-            # Multiply x, y, w, h by the factor
-            ann["bbox"] = [c * args.resize_gt_dpi for c in ann["bbox"]]
-            # Area is 2D, so multiply by factor squared
-            ann["area"] = ann["area"] * (args.resize_gt_dpi**2)
-        for img in coco_gt.dataset["images"]:
-            img["width"] = int(img["width"] * args.resize_gt_dpi)
-            img["height"] = int(img["height"] * args.resize_gt_dpi)
-        coco_gt.createIndex()
+        resize_gt_annotations(coco_gt, args.resize_gt_dpi)
         print("   Ground Truth resized successfully.")
     hash_to_id = {}
     for img_id in coco_gt.imgs:
@@ -226,26 +221,7 @@ def main():
     print("\n" + "=" * 50)
     print(f"{'CATEGORY':<20} | {'AP (IoU=.50)':<20}")
     print("-" * 50)
-
-    cat_ids = sorted(coco_gt.getCatIds())
-    cats = coco_gt.loadCats(cat_ids)
-
-    for cat in cats:
-        coco_eval_cat = COCOeval(coco_gt, coco_dt, "bbox")
-        coco_eval_cat.params.catIds = [cat["id"]]
-
-        text_trap = io.StringIO()
-        sys.stdout = text_trap
-
-        coco_eval_cat.evaluate()
-        coco_eval_cat.accumulate()
-
-        sys.stdout = sys.__stdout__  # Restore output
-
-        if coco_eval_cat.eval["precision"] is not None:
-            ap = coco_eval_cat.eval["precision"][0, :, 0, 0, 2].mean()
-            ap_str = f"{ap:.3f}" if ap > -1 else "0.000"
-            print(f"{cat['name']:<20} | {ap_str:<20}")
+    per_category_evaluation(coco_gt, coco_dt)
 
 
 if __name__ == "__main__":

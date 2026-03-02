@@ -4,12 +4,16 @@ import os
 import re
 import json
 import logging
-import unicodedata
 from difflib import SequenceMatcher
 from rouge_score import rouge_scorer
 from tqdm import tqdm
 from scipy.stats import kendalltau
 from multiprocessing import Pool, cpu_count
+
+from grobid_alignment_utils.text_normalization import (
+    normalize_text_full as normalize_text,
+    normalize_section_title,
+)
 
 
 # Round floats to 4 digits after the decimal point
@@ -29,21 +33,6 @@ def setup_logging(out_dir):
         handlers=[logging.StreamHandler()],
     )
     return logging.getLogger(__name__)
-
-
-#  Normalization
-def normalize_text(t: str) -> str:
-    t = unicodedata.normalize("NFKC", t)
-    t = t.lower()
-    t = re.sub(r"\[\d+(?:,\s*\d+)*\]", "", t)
-    t = re.sub(r"\(ref\.\s*\d+\)", "", t)
-    return re.sub(r"\s+", " ", t).strip()
-
-
-def normalize_section_title(title: str) -> str:
-    title = re.sub(r"[\[\]#]", "", title)
-    title = re.sub(r"^\s*\d+(\.\d+)*\s*\.\s*", "", title)
-    return title.strip().lower()
 
 
 #  Metrics
