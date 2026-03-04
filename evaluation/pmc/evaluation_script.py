@@ -13,6 +13,7 @@ from multiprocessing import Pool, cpu_count
 from grobid_alignment_utils.text_normalization import (
     normalize_text_full as normalize_text,
     normalize_section_title,
+    remove_punctuation,
 )
 
 
@@ -183,6 +184,65 @@ def paragraph_lcs_score(gt_text: str, pred_text: str):
     return order_score * length_penalty, gt_len, pred_len
 
 
+def word_error_rate(gt: str, pred: str) -> float:
+    """
+    Calculate Word Error Rate (WER).
+    WER = (Substitutions + Deletions + Insertions) / Total Words in GT
+    Lower is better. 0 = perfect, 1 = 100% errors.
+    """
+    gt_words = gt.split()
+    pred_words = pred.split()
+
+    if len(gt_words) == 0:
+        return 0.0 if len(pred_words) == 0 else 1.0
+
+    # Use SequenceMatcher to count edits
+    matcher = SequenceMatcher(None, gt_words, pred_words)
+
+    substitutions = 0
+    deletions = 0
+    insertions = 0
+
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "replace":
+            substitutions += max(i2 - i1, j2 - j1)
+        elif tag == "delete":
+            deletions += i2 - i1
+        elif tag == "insert":
+            insertions += j2 - j1
+
+    wer = (substitutions + deletions + insertions) / len(gt_words)
+    return min(wer, 1.0)
+
+
+def character_error_rate(gt: str, pred: str) -> float:
+    """
+    Calculate Character Error Rate (CER).
+    CER = (Substitutions + Deletions + Insertions) / Total Characters in GT
+    Lower is better. 0 = perfect, 1 = 100% errors.
+    """
+    if len(gt) == 0:
+        return 0.0 if len(pred) == 0 else 1.0
+
+    # Use SequenceMatcher to count edits
+    matcher = SequenceMatcher(None, gt, pred)
+
+    substitutions = 0
+    deletions = 0
+    insertions = 0
+
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "replace":
+            substitutions += max(i2 - i1, j2 - j1)
+        elif tag == "delete":
+            deletions += i2 - i1
+        elif tag == "insert":
+            insertions += j2 - j1
+
+    cer = (substitutions + deletions + insertions) / len(gt)
+    return min(cer, 1.0)
+
+
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
@@ -193,6 +253,7 @@ def clean_section_titles(text: str) -> str:
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     gt_text_raw = clean_section_titles(gt_text)
     pred_text_raw = clean_section_titles(pred_text)
+    # standard metrics on the whole text
     gt = normalize_text(gt_text_raw)
     pr = normalize_text(pred_text_raw)
     ned = normalized_edit_distance(gt, pr)
@@ -200,12 +261,22 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     rouge_l = rouge_l_score(gt, pr)
     header_re_order = header_reading_order_score(gt_text, pred_text)
     para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
-    print(
-        f"[PARA DEBUG] File: {file_name} | "
-        f"GT paragraphs: {gt_para_len} | "
-        f"PRED paragraphs: {pred_para_len} | "
-        f"Paragraph order score: {para_re_order:.4f}"
+    # no ponctuation metrics
+    gt_no_punct = remove_punctuation(gt)
+    pr_no_punct = remove_punctuation(pr)
+    ned_no_punct = normalized_edit_distance(gt_no_punct, pr_no_punct)
+    precision_no_punct, recall_no_punct, f1_no_punct = token_precision_recall_f1(
+        gt_no_punct, pr_no_punct
     )
+    # WER and CER
+    wer = word_error_rate(gt, pr)
+    cer = character_error_rate(gt, pr)
+    # print(
+    #     f"[PARA DEBUG] File: {file_name} | "
+    #     f"GT paragraphs: {gt_para_len} | "
+    #     f"PRED paragraphs: {pred_para_len} | "
+    #     f"Paragraph order score: {para_re_order:.4f}"
+    # )
 
     coverage = coverage_lcs(gt, pr)
     return {
@@ -218,6 +289,14 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "paragraph_re_order": para_re_order,
         "coverage": coverage,
         "file": file_name,
+        # No punctuation metrics
+        "ned_no_punct": ned_no_punct,
+        "precision_no_punct": precision_no_punct,
+        "recall_no_punct": recall_no_punct,
+        "f1_no_punct": f1_no_punct,
+        # Error rate metrics
+        "wer": wer,
+        "cer": cer,
     }
 
 
@@ -285,6 +364,14 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
             "header_re_order",
             "paragraph_re_order",
             "coverage",
+            # No punctuation metrics
+            "ned_no_punct",
+            "precision_no_punct",
+            "recall_no_punct",
+            "f1_no_punct",
+            # Error rate metrics
+            "wer",
+            "cer",
         ]
     }
     agg["n_docs"] = len(all_results)
