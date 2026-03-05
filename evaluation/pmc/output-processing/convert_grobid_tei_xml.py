@@ -1,6 +1,5 @@
 import os
 import argparse
-from pathlib import Path
 from lxml import etree
 
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
@@ -56,8 +55,13 @@ def process_directory(input_dir, output_dir):
 
     for f in files:
         in_path = os.path.join(input_dir, f)
-        stem = Path(f).stem
-        stem = Path(stem).stem
+
+        # Remove ALL known suffixes
+        stem = f
+        for suffix in [".xml", ".tei", ".grobid"]:
+            if stem.lower().endswith(suffix):
+                stem = stem[: -len(suffix)]
+
         out_path = os.path.join(output_dir, f"{stem}.txt")
 
         try:
