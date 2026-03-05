@@ -43,3 +43,10 @@ def normalize_header(text: str) -> str:
 def normalize_doi(doi):
     """Normalize a DOI string for comparison."""
     return doi.strip().lower().rstrip(".;,")
+
+
+def remove_punctuation(text: str) -> str:
+    """Remove all punctuation from text."""
+    import string
+
+    return text.translate(str.maketrans("", "", string.punctuation))
