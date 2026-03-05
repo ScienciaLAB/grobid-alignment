@@ -179,6 +179,25 @@ python evaluation/pmc/evaluation_script.py \
   --output data/evaluation/202512_2000_pmc/results/olmocr_eval.json
 ```
 
+### Evaluate grobid table
+
+```shell
+python evaluation/pmc/table_evaluation.py \
+  data/evaluation/pmc_oa/XMLs \
+  data/evaluation/202512_2000_pmc/output/Grobid/Grobid_9a50a78/raw \
+  --output data/evaluation/202512_2000_pmc/results/olmocr_eval.json \ 
+  --workers 6
+```
+
+### Evaluate grobid table ignore areas
+
+```shell
+python evaluation/pmc/table_evaluation.py \data/evaluation/pmc_oa/XMLs \                                   
+data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
+--output data/evaluation/202512_2000_pmc/results/grobid_table_ignore_areas_eval.json \
+--workers 6
+```
+
 ## Environment Variables
 
 This project uses the following environment variables:
