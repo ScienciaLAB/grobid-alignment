@@ -141,7 +141,7 @@ def extract_all(input_dir: str, output_dir: str):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Extract full body text + abstract from PMC JATS XML files"
+        description="Extract full body text from PMC JATS XML files"
     )
     parser.add_argument("input_dir", help="Path to directory containing XML files")
     parser.add_argument(
