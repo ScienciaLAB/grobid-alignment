@@ -315,7 +315,7 @@ def evaluate_single_file(args):
 
 
 # Folder Evaluation
-def evaluate_text_folders(gt_dir, pred_dir, output_path):
+def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
     logger = logging.getLogger(__name__)
     gt_files = {
         os.path.splitext(f)[0]: os.path.join(gt_dir, f)
@@ -327,7 +327,8 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
         for f in os.listdir(pred_dir)
         if f.endswith(".txt")
     }
-
+    if max_workers is None:
+        max_workers = max(1, cpu_count() - 2)  # Leave 2 cores free by default
     common = sorted(set(gt_files) & set(pred_files))
     logger.info(f"Found {len(common)} common files for evaluation.")
 
@@ -336,8 +337,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
     all_results = []
     failed_files = []
 
-    logger.info(f"Using {cpu_count()} CPU cores for parallel evaluation")
-    with Pool(cpu_count()) as pool:
+    logger.info(f"Using {max_workers}/{cpu_count()} CPU cores for evaluation")
+
+    with Pool(max_workers) as pool:
         for metrics, failed in tqdm(
             pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
         ):
@@ -398,7 +400,15 @@ if __name__ == "__main__":
         required=True,
         help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory.",
     )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=None,
+        help="Number of parallel workers (default: CPU count - 2)",
+    )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
     logger = setup_logging(log_dir)
-    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, args.output)
+    evaluate_text_folders(
+        args.xml_txt_dir, args.grobid_txt_dir, args.output, args.workers
+    )
