@@ -52,8 +52,8 @@ pip install -e .
 
 ### Inference
 
-- [lm-inference](lm-inference/README.md) — vLLM inference via Modal.com (Docling, DoTS.OCR, OlmoOCR, Qwen)
-- [Evaluation datasets](data/README.md) — data submodule contents
+- [lm-inference](https://github.com/ScienciaLAB/lm-inference) — vLLM inference via Modal.com (Docling, DoTS.OCR, OlmoOCR, Qwen)
+- [Evaluation datasets](https://github.com/ScienciaLAB/grobid-alignment-data) — data submodule contents
 
 ## Contributing
 
