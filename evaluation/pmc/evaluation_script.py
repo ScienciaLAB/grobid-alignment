@@ -13,7 +13,6 @@ from multiprocessing import Pool, cpu_count
 from grobid_alignment_utils.text_normalization import (
     normalize_text_full as normalize_text,
     normalize_section_title,
-    remove_punctuation,
 )
 
 
@@ -261,13 +260,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     rouge_l = rouge_l_score(gt, pr)
     header_re_order = header_reading_order_score(gt_text, pred_text)
     para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
-    # no ponctuation metrics
-    gt_no_punct = remove_punctuation(gt)
-    pr_no_punct = remove_punctuation(pr)
-    ned_no_punct = normalized_edit_distance(gt_no_punct, pr_no_punct)
-    precision_no_punct, recall_no_punct, f1_no_punct = token_precision_recall_f1(
-        gt_no_punct, pr_no_punct
-    )
+
     # WER and CER
     wer = word_error_rate(gt, pr)
     cer = character_error_rate(gt, pr)
@@ -289,11 +282,6 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "paragraph_re_order": para_re_order,
         "coverage": coverage,
         "file": file_name,
-        # No punctuation metrics
-        "ned_no_punct": ned_no_punct,
-        "precision_no_punct": precision_no_punct,
-        "recall_no_punct": recall_no_punct,
-        "f1_no_punct": f1_no_punct,
         # Error rate metrics
         "wer": wer,
         "cer": cer,
@@ -366,11 +354,6 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
             "header_re_order",
             "paragraph_re_order",
             "coverage",
-            # No punctuation metrics
-            "ned_no_punct",
-            "precision_no_punct",
-            "recall_no_punct",
-            "f1_no_punct",
             # Error rate metrics
             "wer",
             "cer",
