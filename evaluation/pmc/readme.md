@@ -47,7 +47,7 @@ python evaluation/pmc/inference/run_grobid_ignore_areas.py \
   --workers 4
 ```
 
-Convert GROBID TEI XML to text:
+### Convert GROBID TEI XML to text:
 
 ```shell
 python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
@@ -185,7 +185,7 @@ python evaluation/pmc/evaluation_script.py \
 python evaluation/pmc/table_evaluation.py \
   data/evaluation/pmc_oa/XMLs \
   data/evaluation/202512_2000_pmc/output/Grobid/Grobid_9a50a78/raw \
-  --output data/evaluation/202512_2000_pmc/results/olmocr_eval.json \ 
+  --output data/evaluation/202512_2000_pmc/results/grobid_table_eval.json \ 
   --workers 6
 ```
 
@@ -196,6 +196,17 @@ python evaluation/pmc/table_evaluation.py \data/evaluation/pmc_oa/XMLs \
 data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
 --output data/evaluation/202512_2000_pmc/results/grobid_table_ignore_areas_eval.json \
 --workers 6
+```
+
+### Evaluate tables and figures counts accros the GT, grobid and paddle paddle
+
+```shell
+python evaluation/pmc/paddle_eval.py \      
+  data/evaluation/pmc_oa/XMLs \
+  data/evaluation/202512_2000_pmc/output/Grobid/Grobid_9a50a78/raw \
+  data/evaluation/202512_2000_pmc/output/paddle_L_PMC_IGNORED \
+  --output data/evaluation/202512_2000_pmc/results/count_tab_fig_comparison.json \
+  --workers 6
 ```
 
 ## Environment Variables
