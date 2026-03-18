@@ -37,19 +37,21 @@
 
 ### PMC
 
-| Metric                                            | docling | grobid | grobid + paddle paddle | olmocr | dotsocr |
-|---------------------------------------------------|---------|--------|------------------------|--------|---------|
-| Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.772                  | 0.7847 | 0.7051  |
-| Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.8992                 | 0.8678 | 0.8166  |
-| Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9022                 | 0.9321 | 0.9194  |
-| Avg F1 (Higher is better)                         | 0.8773  | 0.8945 | 0.899                  | 0.8962 | 0.8592  |
-| Avg ROUGE-L (Higher is better)                    | 0.9035  | 0.8983 | 0.9238                 | 0.9131 | 0.8493  |
-| Avg Reading Order Header Level(Higher better)     | 0.2961  | 0.5192 | 0.5907                 | 0.2909 | 0.0858  |
-| Avg Reading Order paragraph Level (Higher better) | 0.668   | 0.680  | 0.6052                 | 0.5446 | 0.0858  |
-| Avg Coverage (Higher is better)                   | 0.7852  | 0.7875 | 0.7759                 | 0.8139 | 0.7396  |
-| Documents Evaluated                               | 1943    | 1943   | 1943                   | 1942   | 1943    |
-| Documents Failed                                  | 0       | 0      | 0                      | 0      | 0       |
-| Total Docs Found                                  | 1943    | 1943   | 1943                   | 1942   | 1943    |
+| Metric                                            | docling | grobid | grobid + ignore areas  | grobid - ignore areas  | olmocr | dotsocr |
+|---------------------------------------------------|---------|--------|------------------------|------------------------|--------|---------|
+| Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.7876                 | 0.8216                 | 0.7847 | 0.7051  |
+| Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.9178                 | 0.9163                 | 0.8678 | 0.8166  |
+| Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9003                 | 0.9063                 | 0.9321 | 0.9194  |
+| Avg F1 (Higher is better)                         | 0.8773  | 0.8945 | 0.9079                 | 0.9103                 | 0.8962 | 0.8592  |
+| Avg ROUGE-L (Higher is better)                    | 0.9035  | 0.8983 | 0.934                  | 0.9417                 | 0.9131 | 0.8493  |
+| Avg Reading Order Header Level(Higher better)     | 0.2961  | 0.5192 | 0.5937                 | 0.5899                 | 0.2909 | 0.0858  |
+| Avg Reading Order paragraph Level (Higher better) | 0.668   | 0.680  | 0.6037                 | 0.6062                 | 0.5446 | 0.0858  |
+| Avg Coverage (Higher is better)                   | 0.7852  | 0.7875 | 0.7851                 | 0.8187                 | 0.8139 | 0.7396  |
+| Avg word error rate (Lower is better)             | ------  | 0.1752 | 0.163                  | 0.1487                 | ------ | ------  |
+| Avg character error rate (Lower is better)        | ------  | 0.3379 | 0.3729                 | 0.311                  | ------ | ------  |
+| Documents Evaluated                               | 1943    | 1943   | 1943                   | 1943                   | 1942   | 1943    |
+| Documents Failed                                  | 0       | 0      | 0                      | 0                      | 0      | 0       |
+| Total Docs Found                                  | 1943    | 1943   | 1943                   | 1943                   | 1942   | 1943    |
 
 ### Metrics
 
