@@ -183,6 +183,65 @@ def paragraph_lcs_score(gt_text: str, pred_text: str):
     return order_score * length_penalty, gt_len, pred_len
 
 
+def word_error_rate(gt: str, pred: str) -> float:
+    """
+    Calculate Word Error Rate (WER).
+    WER = (Substitutions + Deletions + Insertions) / Total Words in GT
+    Lower is better. 0 = perfect, 1 = 100% errors.
+    """
+    gt_words = gt.split()
+    pred_words = pred.split()
+
+    if len(gt_words) == 0:
+        return 0.0 if len(pred_words) == 0 else 1.0
+
+    # Use SequenceMatcher to count edits
+    matcher = SequenceMatcher(None, gt_words, pred_words)
+
+    substitutions = 0
+    deletions = 0
+    insertions = 0
+
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "replace":
+            substitutions += max(i2 - i1, j2 - j1)
+        elif tag == "delete":
+            deletions += i2 - i1
+        elif tag == "insert":
+            insertions += j2 - j1
+
+    wer = (substitutions + deletions + insertions) / len(gt_words)
+    return min(wer, 1.0)
+
+
+def character_error_rate(gt: str, pred: str) -> float:
+    """
+    Calculate Character Error Rate (CER).
+    CER = (Substitutions + Deletions + Insertions) / Total Characters in GT
+    Lower is better. 0 = perfect, 1 = 100% errors.
+    """
+    if len(gt) == 0:
+        return 0.0 if len(pred) == 0 else 1.0
+
+    # Use SequenceMatcher to count edits
+    matcher = SequenceMatcher(None, gt, pred)
+
+    substitutions = 0
+    deletions = 0
+    insertions = 0
+
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "replace":
+            substitutions += max(i2 - i1, j2 - j1)
+        elif tag == "delete":
+            deletions += i2 - i1
+        elif tag == "insert":
+            insertions += j2 - j1
+
+    cer = (substitutions + deletions + insertions) / len(gt)
+    return min(cer, 1.0)
+
+
 def clean_section_titles(text: str) -> str:
     text = re.sub(r"^##\s.*$", "", text, flags=re.MULTILINE)
     text = re.sub(r"^\[.*?\]$", "", text, flags=re.MULTILINE)
@@ -193,6 +252,7 @@ def clean_section_titles(text: str) -> str:
 def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     gt_text_raw = clean_section_titles(gt_text)
     pred_text_raw = clean_section_titles(pred_text)
+    # standard metrics on the whole text
     gt = normalize_text(gt_text_raw)
     pr = normalize_text(pred_text_raw)
     ned = normalized_edit_distance(gt, pr)
@@ -200,12 +260,16 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     rouge_l = rouge_l_score(gt, pr)
     header_re_order = header_reading_order_score(gt_text, pred_text)
     para_re_order, gt_para_len, pred_para_len = paragraph_lcs_score(gt_text, pred_text)
-    print(
-        f"[PARA DEBUG] File: {file_name} | "
-        f"GT paragraphs: {gt_para_len} | "
-        f"PRED paragraphs: {pred_para_len} | "
-        f"Paragraph order score: {para_re_order:.4f}"
-    )
+
+    # WER and CER
+    wer = word_error_rate(gt, pr)
+    cer = character_error_rate(gt, pr)
+    # print(
+    #     f"[PARA DEBUG] File: {file_name} | "
+    #     f"GT paragraphs: {gt_para_len} | "
+    #     f"PRED paragraphs: {pred_para_len} | "
+    #     f"Paragraph order score: {para_re_order:.4f}"
+    # )
 
     coverage = coverage_lcs(gt, pr)
     return {
@@ -218,6 +282,9 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
         "paragraph_re_order": para_re_order,
         "coverage": coverage,
         "file": file_name,
+        # Error rate metrics
+        "wer": wer,
+        "cer": cer,
     }
 
 
@@ -236,7 +303,7 @@ def evaluate_single_file(args):
 
 
 # Folder Evaluation
-def evaluate_text_folders(gt_dir, pred_dir, output_path):
+def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
     logger = logging.getLogger(__name__)
     gt_files = {
         os.path.splitext(f)[0]: os.path.join(gt_dir, f)
@@ -248,7 +315,8 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
         for f in os.listdir(pred_dir)
         if f.endswith(".txt")
     }
-
+    if max_workers is None:
+        max_workers = max(1, cpu_count() - 2)  # Leave 2 cores free by default
     common = sorted(set(gt_files) & set(pred_files))
     logger.info(f"Found {len(common)} common files for evaluation.")
 
@@ -257,8 +325,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
     all_results = []
     failed_files = []
 
-    logger.info(f"Using {cpu_count()} CPU cores for parallel evaluation")
-    with Pool(cpu_count()) as pool:
+    logger.info(f"Using {max_workers}/{cpu_count()} CPU cores for evaluation")
+
+    with Pool(max_workers) as pool:
         for metrics, failed in tqdm(
             pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
         ):
@@ -285,6 +354,9 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path):
             "header_re_order",
             "paragraph_re_order",
             "coverage",
+            # Error rate metrics
+            "wer",
+            "cer",
         ]
     }
     agg["n_docs"] = len(all_results)
@@ -311,7 +383,15 @@ if __name__ == "__main__":
         required=True,
         help="Full file path where evaluation results will be saved. Must NOT exist, and must not be a directory.",
     )
+    parser.add_argument(
+        "--workers",
+        type=int,
+        default=None,
+        help="Number of parallel workers (default: CPU count - 2)",
+    )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
     logger = setup_logging(log_dir)
-    evaluate_text_folders(args.xml_txt_dir, args.grobid_txt_dir, args.output)
+    evaluate_text_folders(
+        args.xml_txt_dir, args.grobid_txt_dir, args.output, args.workers
+    )
