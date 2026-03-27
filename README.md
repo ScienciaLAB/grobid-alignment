@@ -37,15 +37,15 @@ pip install -e .
 
 ## Documentation
 
-### Evaluation pipelines
+### Pipelines
 
 - [PMC fulltext evaluation pipeline](evaluation/pmc/readme.md) — end-to-end guide: data download, inference, output conversion, evaluation
 - [Layout detection evaluation](evaluation/layout-evaluation/readme.md) — PaddleOCR and LADaS evaluation on DocLayNet
 - [OlmOCR-Bench](evaluation/olmo-bench/readme.md) — OlmOCR benchmark dataset and URL extraction
 
-### Results and analysis
+### Evaluation results and analysis
 
-- [Fulltext extraction results](docs/evaluation/readme.md) — performance tables and charts
+- [Fulltext Quality results](docs/evaluation/readme.md) — performance tables and charts
 - [Layout detection results](docs/layout-detection/readme.md) — per-category AP scores and confusion matrices
 - [Data contamination analysis](docs/data-contamination.md) — DOI overlap between evaluation and training sets
 - [Equations extraction](docs/equations/readme.md) and [Tables extraction](docs/tables/readme.md) — experimental results

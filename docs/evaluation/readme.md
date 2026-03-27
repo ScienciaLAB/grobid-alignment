@@ -2,6 +2,26 @@
 
 ## Performances and costs
 
+### PMC (Bioinformatics)
+
+| Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
+|---------|-----------|-----------|--------------------------|----------------|------------------|------------------------------|----------------------------------|
+| DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | $0.0077                      | $7700                            |
+| OlmoOCR | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $14,32           | $0.0073                      | $7300                            |
+| Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3000                            |
+| GROBID  | CPUs      | 1943      | 1.64s                    | 0:53:57        | N/A              |                              |                                  |
+| Qwen.   | A100-40GB | 1943      | -----                    | -------------- | --------         |                              |                                  |
+
+### PMC (Computer Science)
+
+| Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
+|---------|-----------|-----------|--------------------------|---------------|------------------|------------------------------|----------------------------------|
+| DotsOCR | A100-40GB | TBC       |                          |               |                  |                              |                                  |
+| OlmoOCR | A100-40GB | TBC       |                          |               |                  |                              |                                  |
+| Docling | A100-40GB | TBC       |                          |               |                  |                              |                                  |
+| GROBID  | CPUs      | TBC       |                          |               |                  |                              |                                  |
+| Qwen.   | A100-40GB | TBC       |                          |               |                  |                              |                                  |
+
 ### Small sample
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
@@ -12,30 +32,9 @@
 | GROBID  | -         | 10        | 4.9s                     | N/A              | N/A                          |                                  |
 | Qwen.   | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
 
-### PMC
-
-| Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg Cost per Document |
-|---------|-----------|-----------|--------------------------|----------------|------------------|-----------------------|
-| DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | ----------            |
-| OlmoOCR | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $14,32           | $0.05926              |
-| Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.003                |
-| GROBID  | CPUs      | 1943      | 1.64s                    | 0:53:57        | N/A              | N/A                   |
-| Qwen.   | A100-40GB | 1943      | -----                    | -------------- | --------         | ---------             |
-
 ## Text extraction quality comparison
 
-### Small sample
-
-| Metric                               | GROBID | DotsOCR | Docling | Olmocr |
-|--------------------------------------|--------|---------|---------|--------|
-| Avg NED (Higher is better)           | 0.7596 | 0.7231  | 0.7546  | 0.7075 |
-| Avg BLEU (Higher is better)          | 0.7957 | 0.7358  | 0.8273  | 0.7820 |
-| Avg ROUGE-L (Higher is better)       | 0.8785 | 0.8490  | 0.9309  | 0.8990 |
-| Avg Exact Match (Higher is better)   | 0.0    | 0.0     | 0.0     | 0.0    |
-| Avg Reading Order (Higher is better) | 0.9893 | 0.9094  | 0.9989  | 0.9989 |
-| Documents Evaluated                  | 10     | 10      | 10      | 10     |
-
-### PMC
+### PMC (Bioinformatics)
 
 | Metric                                            | docling | grobid | grobid + ignore areas | grobid - ignore areas | olmocr | dotsocr | grobid caption merged |
 | ------------------------------------------------- | ------- | ------ | --------------------- | --------------------- | ------ | ------- | --------------------- |
@@ -53,22 +52,32 @@
 | Documents Failed                                  | 0       | 0      | 0                     | 0                     | 0      | 0       | 0                     |
 | Total Docs Found                                  | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
 
+### PMC (Computer Science)
 
-### 2624 cc-by scholarly articles
+| Metric                                             | docling | grobid | olmocr | dotsocr |
+|----------------------------------------------------|---------|--------|--------|---------|
+| Avg NED (Higher is better)                         | TBC     | 0.6888 | TBC    | TBC     |
+| Avg Precision (Higher is better)                   | TBC     | 0.8925 | TBC    | TBC     |
+| Avg Recall (Higher is better)                      | TBC     | 0.9042 | TBC    | TBC     |
+| Avg F1 (Higher is better)                          | TBC     | 0.8944 | TBC    | TBC     |
+| Avg ROUGE-L (Higher is better)                     | TBC     | 0.8596 | TBC    | TBC     |
+| Avg Reading Order Header Level(Higher better)      | TBC     | 0.2631 | TBC    | TBC     |
+| Avg Reading Order paragraph Level (Higher better)  | TBC     | 0.5918 | TBC    | TBC     |
+| Avg Coverage (Higher is better)                    | TBC     | 0.7442 | TBC    | TBC     |
+| Documents Evaluated                                | TBC     | 443    | TBC    | TBC     |
+| Documents Failed                                   | TBC     | 0      | TBC    | TBC     |
+| Total Docs Found                                   | TBC     | 443    | TBC    | TBC     |
 
-| Metric                                             | docling    | grobid    | olmocr   | dotsocr  |
-|----------------------------------------------------|------------|-----------|----------|----------|
-| Avg NED (Higher is better)                         | ------     | 0.6888    | ------   | ------   |
-| Avg Precision (Higher is better)                   | -------    | 0.8925    | ------   | ------   |
-| Avg Recall (Higher is better)                      | -------    | 0.9042    | ------   | ------   |
-| Avg F1 (Higher is better)                          | ------     | 0.8944    | ------   | ------   |
-| Avg ROUGE-L (Higher is better)                     | ------     | 0.8596    | ------   | ------   |
-| Avg Reading Order Header Level(Higher better)      | ------     | 0.2631    | ------   | ------   |
-| Avg Reading Order paragraph Level (Higher better)  | -----      | 0.5918    | ------   | ------   |
-| Avg Coverage (Higher is better)                    | ------     | 0.7442    | ------   | ------   |
-| Documents Evaluated                                | ----       | 443      | ----     | ----     |
-| Documents Failed                                   | --         | 0         | -        | -        |
-| Total Docs Found                                   | -          | 443      | ----     | ----     |
+### Small sample
+
+| Metric                               | GROBID | DotsOCR | Docling | Olmocr |
+|--------------------------------------|--------|---------|---------|--------|
+| Avg NED (Higher is better)           | 0.7596 | 0.7231  | 0.7546  | 0.7075 |
+| Avg BLEU (Higher is better)          | 0.7957 | 0.7358  | 0.8273  | 0.7820 |
+| Avg ROUGE-L (Higher is better)       | 0.8785 | 0.8490  | 0.9309  | 0.8990 |
+| Avg Exact Match (Higher is better)   | 0.0    | 0.0     | 0.0     | 0.0    |
+| Avg Reading Order (Higher is better) | 0.9893 | 0.9094  | 0.9989  | 0.9989 |
+| Documents Evaluated                  | 10     | 10      | 10      | 10     |
 
 **Data Alignment and Naming Challenges:**
 
@@ -77,7 +86,6 @@
 - Divergent IDs: Many PDFs used Publisher IDs (e.g: nanomaterials-05...) while XMLs used PMC IDs (e.g: 6027332), making automatic matching impossible without an external index.
 - We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files with matching content strings.
 - Successfully Mapped Evaluated: 443 unmatched: 2,181 (Due to divergent naming conventions)
-
 
 ### Metrics
 
