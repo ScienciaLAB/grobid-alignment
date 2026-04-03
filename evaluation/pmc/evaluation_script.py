@@ -320,7 +320,8 @@ def evaluate_single_file(args):
             pred_text = f2.read()
         metrics = evaluate_pair(gt_text, pred_text, file_name=name)
         return metrics, None
-    except Exception:
+    except Exception as e:
+        logging.getLogger(__name__).error(f"Error evaluating {name}: {e}")
         return None, name
 
 
