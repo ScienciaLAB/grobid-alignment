@@ -34,12 +34,12 @@ python evaluation/pmc/inference/run_grobid_inference.py \
   --threads 3
 ```
 
-### Run Grobid with ignore areas
+### Run GROBID with typed areas
 
-Uses PaddleOCR layout detection to identify and ignore tables, figures, equations, headers, and footers before GROBID processing.
+Sends pre-prepared JSON areas (tables, figures, equations, headers, footers) to GROBID via the `typedAreas` parameter. The areas can come from PaddleOCR layout detection, caption merging, or any other source.
 
 ```shell
-python evaluation/pmc/inference/run_grobid_ignore_areas.py \
+python evaluation/pmc/inference/run_grobid_typed_areas.py \
   data/evaluation/pmc_oa/pdf \
   data/evaluation/202512_2000_pmc/output/paddle_L_PMC_IGNORED \
   --url http://localhost:8070 \
@@ -55,7 +55,7 @@ python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
   -o data/evaluation/202512_2000_pmc/output/Grobid/grobid_txt
 ```
 
-### Evaluate GROBID with ignore areas vs. PMC
+### Evaluate GROBID with paratext vs. PMC
 
 ```shell
 python evaluation/pmc/evaluation_script.py \
@@ -63,6 +63,46 @@ python evaluation/pmc/evaluation_script.py \
   data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_ignore_areas \
   --output data/evaluation/202512_2000_pmc/results/grobid_eval_ignore_areas.json
 ```
+
+### Run GROBID with caption merging (distance strategy)
+
+Uses the caption merging script to link captions to figures/tables, then sends the merged areas to GROBID.
+This combines paratext detection with caption-to-figure/table linking for better area coverage.
+
+```shell
+# 1. Run PaddleOCR layout detection
+python -m local.paddle_inference_batch data/evaluation/pmc_oa/pdf \
+  -o data/evaluation/202512_2000_pmc/output/paddle_L_PMC \
+  --model-name PP-DocLayout-L --cleanup-images
+
+# 2. Merge captions with figures/tables using distance strategy
+python -m local.caption_merging \
+  data/evaluation/202512_2000_pmc/output/paddle_L_PMC \
+  -o data/evaluation/202512_2000_pmc/output/paddle_L_PMC_caption_merged
+
+# 3. Send to GROBID with merged typed areas
+python evaluation/pmc/inference/run_grobid_typed_areas.py \
+  data/evaluation/pmc_oa/pdf \
+  data/evaluation/202512_2000_pmc/output/paddle_L_PMC_caption_merged \
+  --url http://localhost:8070 \
+  --output data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_caption_merged \
+  --workers 4
+
+# 4. Convert to text
+python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
+  -i data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_caption_merged \
+  -o data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_caption_merged
+
+# 5. Evaluate
+python evaluation/pmc/evaluation_script.py \
+  data/evaluation/pmc_oa/txt \
+  data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_caption_merged \
+  --output data/evaluation/202512_2000_pmc/results/grobid_caption_merged_eval.json
+```
+
+Results: NED 0.8299, F1 0.9130 (see `data/evaluation/202512_2000_pmc/results/grobid_no_ignore_areas_caption_eval.json`)
+
+______________________________________________________________________
 
 ### Run dotsocr to process pdfs
 
@@ -189,7 +229,7 @@ python evaluation/pmc/table_evaluation.py \
   --workers 6
 ```
 
-### Evaluate grobid table ignore areas
+### Evaluate grobid table paratext
 
 ```shell
 python evaluation/pmc/table_evaluation.py \data/evaluation/pmc_oa/XMLs \                                   

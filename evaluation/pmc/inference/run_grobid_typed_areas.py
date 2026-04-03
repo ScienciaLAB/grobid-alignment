@@ -78,6 +78,11 @@ def main():
     parser.add_argument(
         "--workers", "-w", type=int, default=4, help="Number of parallel threads"
     )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Reprocess all files even if output already exists",
+    )
 
     args = parser.parse_args()
 
@@ -86,9 +91,28 @@ def main():
 
     # List all PDFs
     pdf_files = sorted(list(Path(args.pdf_dir).glob("*.pdf")))
+    print(f"Found {len(pdf_files)} PDFs.")
+
+    # Skip already-processed files unless --force
+    if not args.force:
+        skipped = []
+        remaining = []
+        for p in pdf_files:
+            if Path(args.output, f"{p.stem}.tei.xml").exists():
+                skipped.append(p)
+            else:
+                remaining.append(p)
+        if skipped:
+            print(
+                f"Skipping {len(skipped)} already-processed files (use --force to reprocess)"
+            )
+        pdf_files = remaining
+
     total_files = len(pdf_files)
 
-    print(f"Found {total_files} PDFs.")
+    if not pdf_files:
+        print("Nothing to process.")
+        return
     print(f"Reading JSONs from: {args.json_dir}")
     print(f"Sending to: {args.url}")
     print("-" * 50)

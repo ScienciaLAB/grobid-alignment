@@ -2,6 +2,8 @@ import os
 import logging
 import argparse
 import time
+import tempfile
+from pathlib import Path
 from dotenv import load_dotenv
 from grobid_client.grobid_client import GrobidClient
 
@@ -31,6 +33,11 @@ def main():
         default=2,
         help="Number of parallel threads for processing (default: 2).",
     )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Reprocess all files even if output already exists.",
+    )
     args = parser.parse_args()
 
     load_dotenv()
@@ -49,11 +56,39 @@ def main():
         os.makedirs(args.output, exist_ok=True)
 
         # Count number of PDFs
-        pdf_files = [f for f in os.listdir(args.input) if f.lower().endswith(".pdf")]
-        num_docs = len(pdf_files)
-        if num_docs == 0:
+        input_path = Path(args.input)
+        output_path = Path(args.output)
+        pdf_files = sorted(input_path.glob("*.pdf"))
+        num_total = len(pdf_files)
+        if num_total == 0:
             logger.warning("No PDF files found in the input directory.")
             return
+
+        # Skip already-processed files unless --force
+        input_dir_to_use = args.input
+        tmp_dir = None
+        if not args.force:
+            remaining = [
+                p for p in pdf_files if not (output_path / f"{p.stem}.json").exists()
+            ]
+            skipped = num_total - len(remaining)
+            if skipped:
+                logger.info(
+                    f"Skipping {skipped} already-processed files "
+                    f"(use --force to reprocess)"
+                )
+            if not remaining:
+                logger.info("Nothing to process.")
+                return
+            if skipped > 0:
+                # Create temp dir with symlinks to unprocessed PDFs
+                tmp_dir = tempfile.mkdtemp(prefix="grobid_input_")
+                for p in remaining:
+                    os.symlink(p.resolve(), os.path.join(tmp_dir, p.name))
+                input_dir_to_use = tmp_dir
+            pdf_files = remaining
+
+        num_docs = len(pdf_files)
 
         client = GrobidClient(grobid_server=GROBID_SERVER, timeout=300)
 
@@ -68,11 +103,17 @@ def main():
 
         client.process(
             service="processFulltextDocument",
-            input_path=args.input,
+            input_path=input_dir_to_use,
             output=args.output,
             json_output=True,
             n=args.threads,
         )
+
+        # Clean up temp dir
+        if tmp_dir:
+            import shutil
+
+            shutil.rmtree(tmp_dir, ignore_errors=True)
 
         # Stop timer
         end_time = time.perf_counter()
