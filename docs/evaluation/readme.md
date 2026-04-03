@@ -54,21 +54,21 @@
 
 ### PMC (Computer Science)
 
-| Metric                                            | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | olmocr | dotsocr |
-|---------------------------------------------------|---------|--------|-----------------------------------------------------------------------|--------|---------|
-| Avg NED (Higher is better)                        | TBC     | 0.6888 | 0.6838                                                                | TBC    | TBC     |
-| Avg Precision (Higher is better)                  | TBC     | 0.8925 | 0.9344                                                                | TBC    | TBC     |
-| Avg Recall (Higher is better)                     | TBC     | 0.9042 | 0.8952                                                                | TBC    | TBC     |
-| Avg F1 (Higher is better)                         | TBC     | 0.8944 | 0.9120                                                                | TBC    | TBC     |
-| Avg ROUGE-L (Higher is better)                    | TBC     | 0.8596 | 0.8574                                                                | TBC    | TBC     |
-| Avg Reading Order Header Level (Higher better)    | TBC     | 0.2631 | 0.6709                                                                | TBC    | TBC     |
-| Avg Reading Order paragraph Level (Higher better) | TBC     | 0.5918 | 0.6288                                                                | TBC    | TBC     |
-| Avg Coverage (Higher is better)                   | TBC     | 0.7442 | 0.7365                                                                | TBC    | TBC     |
-| Avg word error rate (Lower is better)             | TBC     | ------ | 0.3590                                                                | TBC    | TBC     |
-| Avg character error rate (Lower is better)        | TBC     | ------ | 0.6049                                                                | TBC    | TBC     |
-| Documents Evaluated                               | TBC     | 443    | 2595                                                                  | TBC    | TBC     |
-| Documents Failed                                  | TBC     | 0      | 0                                                                     | TBC    | TBC     |
-| Total Docs Found                                  | TBC     | 443    | 2595                                                                  | TBC    | TBC     |
+| Metric | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | grobid + predetected zones: figure, table (caption merged, distance) | olmocr | dotsocr |
+|---|---|---|---|---|---|---|
+| Avg NED (Higher is better) | TBC | 0.6888 | 0.6838 | 0.6836 | TBC | TBC |
+| Avg Precision (Higher is better) | TBC | 0.8925 | 0.9344 | 0.9344 | TBC | TBC |
+| Avg Recall (Higher is better) | TBC | 0.9042 | 0.8952 | 0.8947 | TBC | TBC |
+| Avg F1 (Higher is better) | TBC | 0.8944 | 0.9120 | 0.9118 | TBC | TBC |
+| Avg ROUGE-L (Higher is better) | TBC | 0.8596 | 0.8574 | 0.8574 | TBC | TBC |
+| Avg Reading Order Header Level (Higher better) | TBC | 0.2631 | 0.6709 | 0.6705 | TBC | TBC |
+| Avg Reading Order paragraph Level (Higher better) | TBC | 0.5918 | 0.6288 | 0.6286 | TBC | TBC |
+| Avg Coverage (Higher is better) | TBC | 0.7442 | 0.7365 | 0.7357 | TBC | TBC |
+| Avg word error rate (Lower is better) | TBC | ------ | 0.3590 | 0.3587 | TBC | TBC |
+| Avg character error rate (Lower is better) | TBC | ------ | 0.6049 | 0.6048 | TBC | TBC |
+| Documents Evaluated | TBC | 443 | 2595 | 2595 | TBC | TBC |
+| Documents Failed | TBC | 0 | 0 | 0 | TBC | TBC |
+| Total Docs Found | TBC | 443 | 2595 | 2595 | TBC | TBC |
 
 ### Small sample
 
