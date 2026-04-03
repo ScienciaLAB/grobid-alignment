@@ -37,7 +37,7 @@
 ### PMC (Bioinformatics)
 
 | Metric                                            | docling | grobid | grobid + ignore areas | grobid - ignore areas | olmocr | dotsocr | grobid caption merged |
-| ------------------------------------------------- | ------- | ------ | --------------------- | --------------------- | ------ | ------- | --------------------- |
+|---------------------------------------------------|---------|--------|-----------------------|-----------------------|--------|---------|-----------------------|
 | Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.7876                | 0.8216                | 0.7847 | 0.7051  | 0.8299                |
 | Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.9178                | 0.9163                | 0.8678 | 0.8166  | 0.9216                |
 | Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9003                | 0.9063                | 0.9321 | 0.9194  | 0.9066                |
@@ -54,21 +54,21 @@
 
 ### PMC (Computer Science)
 
-| Metric | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | olmocr | dotsocr |
-|---|---|---|---|---|---|
-| Avg NED (Higher is better) | TBC | 0.6888 | 0.6838 | TBC | TBC |
-| Avg Precision (Higher is better) | TBC | 0.8925 | 0.9344 | TBC | TBC |
-| Avg Recall (Higher is better) | TBC | 0.9042 | 0.8952 | TBC | TBC |
-| Avg F1 (Higher is better) | TBC | 0.8944 | 0.9120 | TBC | TBC |
-| Avg ROUGE-L (Higher is better) | TBC | 0.8596 | 0.8574 | TBC | TBC |
-| Avg Reading Order Header Level (Higher better) | TBC | 0.2631 | 0.6709 | TBC | TBC |
-| Avg Reading Order paragraph Level (Higher better) | TBC | 0.5918 | 0.6288 | TBC | TBC |
-| Avg Coverage (Higher is better) | TBC | 0.7442 | 0.7365 | TBC | TBC |
-| Avg word error rate (Lower is better) | TBC | ------ | 0.3590 | TBC | TBC |
-| Avg character error rate (Lower is better) | TBC | ------ | 0.6049 | TBC | TBC |
-| Documents Evaluated | TBC | 443 | 2595 | TBC | TBC |
-| Documents Failed | TBC | 0 | 0 | TBC | TBC |
-| Total Docs Found | TBC | 443 | 2595 | TBC | TBC |
+| Metric                                            | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | olmocr | dotsocr |
+|---------------------------------------------------|---------|--------|-----------------------------------------------------------------------|--------|---------|
+| Avg NED (Higher is better)                        | TBC     | 0.6888 | 0.6838                                                                | TBC    | TBC     |
+| Avg Precision (Higher is better)                  | TBC     | 0.8925 | 0.9344                                                                | TBC    | TBC     |
+| Avg Recall (Higher is better)                     | TBC     | 0.9042 | 0.8952                                                                | TBC    | TBC     |
+| Avg F1 (Higher is better)                         | TBC     | 0.8944 | 0.9120                                                                | TBC    | TBC     |
+| Avg ROUGE-L (Higher is better)                    | TBC     | 0.8596 | 0.8574                                                                | TBC    | TBC     |
+| Avg Reading Order Header Level (Higher better)    | TBC     | 0.2631 | 0.6709                                                                | TBC    | TBC     |
+| Avg Reading Order paragraph Level (Higher better) | TBC     | 0.5918 | 0.6288                                                                | TBC    | TBC     |
+| Avg Coverage (Higher is better)                   | TBC     | 0.7442 | 0.7365                                                                | TBC    | TBC     |
+| Avg word error rate (Lower is better)             | TBC     | ------ | 0.3590                                                                | TBC    | TBC     |
+| Avg character error rate (Lower is better)        | TBC     | ------ | 0.6049                                                                | TBC    | TBC     |
+| Documents Evaluated                               | TBC     | 443    | 2595                                                                  | TBC    | TBC     |
+| Documents Failed                                  | TBC     | 0      | 0                                                                     | TBC    | TBC     |
+| Total Docs Found                                  | TBC     | 443    | 2595                                                                  | TBC    | TBC     |
 
 ### Small sample
 
@@ -83,10 +83,14 @@
 
 **Data Alignment and Naming Challenges:**
 
-- During the evaluation phase, we encountered problems between the naming conventions of the predicted files (generated from PDFs) and the Ground Truth (XML) files. This resulted in an alignment challenge where corresponding files could not be automatically paired by standard filename matching.
+- During the evaluation phase, we encountered problems between the naming conventions of the predicted files (generated
+  from PDFs) and the Ground Truth (XML) files. This resulted in an alignment challenge where corresponding files could
+  not be automatically paired by standard filename matching.
 - Format Inconsistencies: Variations in separators (. vs \_) and prefixes (PMC123 vs 123).
-- Divergent IDs: Many PDFs used Publisher IDs (e.g: nanomaterials-05...) while XMLs used PMC IDs (e.g: 6027332), making automatic matching impossible without an external index.
-- We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files with matching content strings.
+- Divergent IDs: Many PDFs used Publisher IDs (e.g: nanomaterials-05...) while XMLs used PMC IDs (e.g: 6027332), making
+  automatic matching impossible without an external index.
+- We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files
+  with matching content strings.
 - Successfully Mapped Evaluated: 443 unmatched: 2,181 (Due to divergent naming conventions)
 
 ### Metrics
