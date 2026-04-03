@@ -37,8 +37,8 @@
 
 ### PMC
 
-| Metric                                            | docling | grobid | grobid + ignore areas | grobid - ignore areas | olmocr | dotsocr | grobid caption merged |
-| ------------------------------------------------- | ------- | ------ | --------------------- | --------------------- | ------ | ------- | --------------------- |
+| Metric                                            | docling | grobid | grobid + predetected zones: figure, table, paratext | grobid + predetected zones: figure, table | olmocr | dotsocr | grobid + predetected zones: figure, table, paratext (caption merged) |
+| ------------------------------------------------- | ------- | ------ | ------------------------------------------------ | ---------------------------------------- | ------ | ------- | ------------------------------------------------------------------- |
 | Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.7876                | 0.8216                | 0.7847 | 0.7051  | 0.8299                |
 | Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.9178                | 0.9163                | 0.8678 | 0.8166  | 0.9216                |
 | Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9003                | 0.9063                | 0.9321 | 0.9194  | 0.9066                |
@@ -52,6 +52,12 @@
 | Documents Evaluated                               | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
 | Documents Failed                                  | 0       | 0      | 0                     | 0                     | 0      | 0       | 0                     |
 | Total Docs Found                                  | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
+
+**Column notes:**
+
+- **grobid + predetected zones: figure, table, paratext**: GROBID with PaddleOCR predetected zones (figures, tables, and paratext: headers, footers, equations) sent via `typedAreas`
+- **grobid + predetected zones: figure, table**: GROBID with post-processed zones containing only figures and tables (no paratext) sent via `typedAreas`
+- **grobid + predetected zones: figure, table, paratext (caption merged)**: GROBID with caption merging (distance strategy) — captions are linked to their parent figures/tables and bounding boxes are merged before sending to GROBID via `typedAreas`. Best overall results (NED 0.8299, F1 0.9130)
 
 ### Metrics
 
