@@ -22,7 +22,7 @@ def convert_json(input_dir, output_dir):
                 targets = ["equation", "headnote", "footer"]
 
                 if current_type in targets:
-                    item["type"] = "ignore"
+                    item["type"] = "paratext"
 
             # Save to output folder
             output_file = os.path.join(output_dir, json_file.name)
