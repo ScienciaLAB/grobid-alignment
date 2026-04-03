@@ -37,27 +37,27 @@
 
 ### PMC
 
-| Metric                                            | docling | grobid | grobid + predetected zones: figure, table, paratext | grobid + predetected zones: figure, table | olmocr | dotsocr | grobid + predetected zones: figure, table, paratext (caption merged) |
-| ------------------------------------------------- | ------- | ------ | ------------------------------------------------ | ---------------------------------------- | ------ | ------- | ------------------------------------------------------------------- |
-| Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.7876                | 0.8216                | 0.7847 | 0.7051  | 0.8299                |
-| Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.9178                | 0.9163                | 0.8678 | 0.8166  | 0.9216                |
-| Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9003                | 0.9063                | 0.9321 | 0.9194  | 0.9066                |
-| Avg F1 (Higher is better)                         | 0.8773  | 0.8945 | 0.9079                | 0.9103                | 0.8962 | 0.8592  | 0.9130                |
-| Avg ROUGE-L (Higher is better)                    | 0.9035  | 0.8983 | 0.9340                | 0.9417                | 0.9131 | 0.8493  | 0.9452                |
-| Avg Reading Order Header Level (Higher better)    | 0.2961  | 0.5192 | 0.5937                | 0.5899                | 0.2909 | 0.0858  | 0.6002                |
-| Avg Reading Order paragraph Level (Higher better) | 0.6680  | 0.6800 | 0.6037                | 0.6062                | 0.5446 | 0.0858  | 0.6081                |
-| Avg Coverage (Higher is better)                   | 0.7852  | 0.7875 | 0.7851                | 0.8187                | 0.8139 | 0.7396  | 0.8248                |
-| Avg word error rate (Lower is better)             | ------  | 0.1752 | 0.1630                | 0.1487                | ------ | ------  | 0.1420                |
-| Avg character error rate (Lower is better)        | ------  | 0.3379 | 0.3729                | 0.3110                | ------ | ------  | 0.2952                |
-| Documents Evaluated                               | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
-| Documents Failed                                  | 0       | 0      | 0                     | 0                     | 0      | 0       | 0                     |
-| Total Docs Found                                  | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                  |
+| Metric                                            | docling | grobid | grobid + predetected zones: figure, table, paratext | grobid + predetected zones: figure, table | olmocr | dotsocr | grobid + predetected zones: figure, table (with captions) |
+| ------------------------------------------------- | ------- | ------ | ------------------------------------------------ | ---------------------------------------- | ------ | ------- |-----------------------------------------------------------|
+| Avg NED (Higher is better)                        | 0.7716  | 0.7627 | 0.7876                | 0.8216                | 0.7847 | 0.7051  | 0.8299                                                    |
+| Avg Precision (Higher is better)                  | 0.8580  | 0.8678 | 0.9178                | 0.9163                | 0.8678 | 0.8166  | 0.9216                                                    |
+| Avg Recall (Higher is better)                     | 0.9037  | 0.9288 | 0.9003                | 0.9063                | 0.9321 | 0.9194  | 0.9066                                                    |
+| Avg F1 (Higher is better)                         | 0.8773  | 0.8945 | 0.9079                | 0.9103                | 0.8962 | 0.8592  | 0.9130                                                    |
+| Avg ROUGE-L (Higher is better)                    | 0.9035  | 0.8983 | 0.9340                | 0.9417                | 0.9131 | 0.8493  | 0.9452                                                    |
+| Avg Reading Order Header Level (Higher better)    | 0.2961  | 0.5192 | 0.5937                | 0.5899                | 0.2909 | 0.0858  | 0.6002                                                    |
+| Avg Reading Order paragraph Level (Higher better) | 0.6680  | 0.6800 | 0.6037                | 0.6062                | 0.5446 | 0.0858  | 0.6081                                                    |
+| Avg Coverage (Higher is better)                   | 0.7852  | 0.7875 | 0.7851                | 0.8187                | 0.8139 | 0.7396  | 0.8248                                                    |
+| Avg word error rate (Lower is better)             | ------  | 0.1752 | 0.1630                | 0.1487                | ------ | ------  | 0.1420                                                    |
+| Avg character error rate (Lower is better)        | ------  | 0.3379 | 0.3729                | 0.3110                | ------ | ------  | 0.2952                                                    |
+| Documents Evaluated                               | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                                                      |
+| Documents Failed                                  | 0       | 0      | 0                     | 0                     | 0      | 0       | 0                                                         |
+| Total Docs Found                                  | 1943    | 1943   | 1943                  | 1943                  | 1942   | 1943    | 1943                                                      |
 
 **Column notes:**
 
 - **grobid + predetected zones: figure, table, paratext**: GROBID with PaddleOCR predetected zones (figures, tables, and paratext: headers, footers, equations) sent via `typedAreas`
 - **grobid + predetected zones: figure, table**: GROBID with post-processed zones containing only figures and tables (no paratext) sent via `typedAreas`
-- **grobid + predetected zones: figure, table, paratext (caption merged)**: GROBID with caption merging (distance strategy) — captions are linked to their parent figures/tables and bounding boxes are merged before sending to GROBID via `typedAreas`. Best overall results (NED 0.8299, F1 0.9130)
+- **grobid + predetected zones: figure, table (with captions)**: GROBID with caption merging (distance strategy) — captions are linked to their parent figures/tables and bounding boxes are merged before sending to GROBID via `typedAreas`. Best overall results (NED 0.8299, F1 0.9130)
 
 ### Metrics
 
