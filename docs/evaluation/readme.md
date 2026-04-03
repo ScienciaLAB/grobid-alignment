@@ -54,19 +54,21 @@
 
 ### PMC (Computer Science)
 
-| Metric                                             | docling | grobid | olmocr | dotsocr |
-|----------------------------------------------------|---------|--------|--------|---------|
-| Avg NED (Higher is better)                         | TBC     | 0.6888 | TBC    | TBC     |
-| Avg Precision (Higher is better)                   | TBC     | 0.8925 | TBC    | TBC     |
-| Avg Recall (Higher is better)                      | TBC     | 0.9042 | TBC    | TBC     |
-| Avg F1 (Higher is better)                          | TBC     | 0.8944 | TBC    | TBC     |
-| Avg ROUGE-L (Higher is better)                     | TBC     | 0.8596 | TBC    | TBC     |
-| Avg Reading Order Header Level(Higher better)      | TBC     | 0.2631 | TBC    | TBC     |
-| Avg Reading Order paragraph Level (Higher better)  | TBC     | 0.5918 | TBC    | TBC     |
-| Avg Coverage (Higher is better)                    | TBC     | 0.7442 | TBC    | TBC     |
-| Documents Evaluated                                | TBC     | 443    | TBC    | TBC     |
-| Documents Failed                                   | TBC     | 0      | TBC    | TBC     |
-| Total Docs Found                                   | TBC     | 443    | TBC    | TBC     |
+| Metric | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | olmocr | dotsocr |
+|---|---|---|---|---|---|
+| Avg NED (Higher is better) | TBC | 0.6888 | 0.6838 | TBC | TBC |
+| Avg Precision (Higher is better) | TBC | 0.8925 | 0.9344 | TBC | TBC |
+| Avg Recall (Higher is better) | TBC | 0.9042 | 0.8952 | TBC | TBC |
+| Avg F1 (Higher is better) | TBC | 0.8944 | 0.9120 | TBC | TBC |
+| Avg ROUGE-L (Higher is better) | TBC | 0.8596 | 0.8574 | TBC | TBC |
+| Avg Reading Order Header Level (Higher better) | TBC | 0.2631 | 0.6709 | TBC | TBC |
+| Avg Reading Order paragraph Level (Higher better) | TBC | 0.5918 | 0.6288 | TBC | TBC |
+| Avg Coverage (Higher is better) | TBC | 0.7442 | 0.7365 | TBC | TBC |
+| Avg word error rate (Lower is better) | TBC | ------ | 0.3590 | TBC | TBC |
+| Avg character error rate (Lower is better) | TBC | ------ | 0.6049 | TBC | TBC |
+| Documents Evaluated | TBC | 443 | 2595 | TBC | TBC |
+| Documents Failed | TBC | 0 | 0 | TBC | TBC |
+| Total Docs Found | TBC | 443 | 2595 | TBC | TBC |
 
 ### Small sample
 
