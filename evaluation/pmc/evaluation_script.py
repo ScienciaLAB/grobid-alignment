@@ -83,9 +83,16 @@ def rouge_l_score(gt: str, pred: str) -> float:
 
 
 def coverage_lcs(gt: str, pred: str) -> float:
-    matcher = SequenceMatcher(None, gt, pred)
-    lcs_len = sum(block.size for block in matcher.get_matching_blocks())
-    return lcs_len / len(gt) if len(gt) > 0 else 0.0
+    if len(gt) == 0:
+        return 0.0
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import LCSseq
+
+        lcs_len = LCSseq.similarity(gt, pred)
+    else:
+        matcher = SequenceMatcher(None, gt, pred)
+        lcs_len = sum(block.size for block in matcher.get_matching_blocks())
+    return lcs_len / len(gt)
 
 
 ## Heading level reading order
