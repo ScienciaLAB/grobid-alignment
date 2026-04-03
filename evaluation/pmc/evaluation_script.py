@@ -15,6 +15,16 @@ from grobid_alignment_utils.text_normalization import (
     normalize_section_title,
 )
 
+# Per-process cached RougeScorer, initialized once per worker
+_rouge = None
+_use_rapidfuzz = False
+
+
+def _init_worker(use_rapidfuzz=False):
+    global _rouge, _use_rapidfuzz
+    _rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
+    _use_rapidfuzz = use_rapidfuzz
+
 
 # Round floats to 4 digits after the decimal point
 def format_floats(d):
@@ -40,6 +50,10 @@ def normalized_edit_distance(a: str, b: str) -> float:
     if not a and not b:
         return 1.0
     try:
+        if _use_rapidfuzz:
+            from rapidfuzz import fuzz
+
+            return fuzz.ratio(a, b) / 100.0
         return SequenceMatcher(None, a, b).ratio()
     except Exception:
         return 0.0
@@ -64,8 +78,8 @@ def token_precision_recall_f1(gt: str, pred: str):
 
 
 def rouge_l_score(gt: str, pred: str) -> float:
-    rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
-    return rouge.score(gt, pred)["rougeL"].fmeasure
+    scorer = _rouge or rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
+    return scorer.score(gt, pred)["rougeL"].fmeasure
 
 
 def coverage_lcs(gt: str, pred: str) -> float:
@@ -195,14 +209,18 @@ def word_error_rate(gt: str, pred: str) -> float:
     if len(gt_words) == 0:
         return 0.0 if len(pred_words) == 0 else 1.0
 
-    # Use SequenceMatcher to count edits
-    matcher = SequenceMatcher(None, gt_words, pred_words)
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import Levenshtein
+
+        opcodes = Levenshtein.opcodes(gt_words, pred_words)
+    else:
+        opcodes = SequenceMatcher(None, gt_words, pred_words).get_opcodes()
 
     substitutions = 0
     deletions = 0
     insertions = 0
 
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+    for tag, i1, i2, j1, j2 in opcodes:
         if tag == "replace":
             substitutions += max(i2 - i1, j2 - j1)
         elif tag == "delete":
@@ -223,14 +241,18 @@ def character_error_rate(gt: str, pred: str) -> float:
     if len(gt) == 0:
         return 0.0 if len(pred) == 0 else 1.0
 
-    # Use SequenceMatcher to count edits
-    matcher = SequenceMatcher(None, gt, pred)
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import Levenshtein
+
+        opcodes = Levenshtein.opcodes(gt, pred)
+    else:
+        opcodes = SequenceMatcher(None, gt, pred).get_opcodes()
 
     substitutions = 0
     deletions = 0
     insertions = 0
 
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+    for tag, i1, i2, j1, j2 in opcodes:
         if tag == "replace":
             substitutions += max(i2 - i1, j2 - j1)
         elif tag == "delete":
@@ -303,7 +325,9 @@ def evaluate_single_file(args):
 
 
 # Folder Evaluation
-def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
+def evaluate_text_folders(
+    gt_dir, pred_dir, output_path, max_workers=None, use_rapidfuzz=False
+):
     logger = logging.getLogger(__name__)
     gt_files = {
         os.path.splitext(f)[0]: os.path.join(gt_dir, f)
@@ -325,9 +349,11 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
     all_results = []
     failed_files = []
 
+    if use_rapidfuzz:
+        logger.info("Using rapidfuzz for faster computation")
     logger.info(f"Using {max_workers}/{cpu_count()} CPU cores for evaluation")
 
-    with Pool(max_workers) as pool:
+    with Pool(max_workers, initializer=_init_worker, initargs=(use_rapidfuzz,)) as pool:
         for metrics, failed in tqdm(
             pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
         ):
@@ -389,9 +415,18 @@ if __name__ == "__main__":
         default=None,
         help="Number of parallel workers (default: CPU count - 2)",
     )
+    parser.add_argument(
+        "--fast",
+        action="store_true",
+        help="Use rapidfuzz for faster metric computation (results may differ slightly)",
+    )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
     logger = setup_logging(log_dir)
     evaluate_text_folders(
-        args.xml_txt_dir, args.grobid_txt_dir, args.output, args.workers
+        args.xml_txt_dir,
+        args.grobid_txt_dir,
+        args.output,
+        args.workers,
+        use_rapidfuzz=args.fast,
     )
