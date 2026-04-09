@@ -53,20 +53,20 @@
 
 ### PMC (Computer Science)
 
-| Metric | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | grobid + predetected zones: figure, table (caption merged, distance) | olmocr | dotsocr |
-|---|---|---|---|---|---|---|
-| Avg NED (Higher is better) | 0.6129 | 0.6615 | 0.6838 | 0.6836 | 0.6952 | TBC |
-| Avg Precision (Higher is better) | 0.8765 | 0.8904 | 0.9344 | 0.9344 | 0.856 | TBC |
-| Avg Recall (Higher is better) | 0.8978 |  0.909 | 0.8952 | 0.8947 | 0.9183 | TBC |
-| Avg F1 (Higher is better) | 0.8831 | 0.8965 | 0.9120 | 0.9118 | 0.883 | TBC |
-| Avg ROUGE-L (Higher is better) | 0.8272 | 0.8444 | 0.8574 | 0.8574 | 0.9019 | TBC |
-| Avg Reading Order Header Level (Higher better) | 0.4341 | 0.4414 | 0.6709 | 0.6705 | -0.4301 | TBC |
-| Avg Reading Order paragraph Level (Higher better) | 0.6383 | 0.637 | 0.6288 | 0.6286 |  0.0809 | TBC |
-| Avg Coverage (Higher is better) | 0.6775 | 0.7344 | 0.7365 | 0.7357 | 0.7338 | TBC |
-| Avg word error rate (Lower is better) | 0.4379 | 0.4034 | 0.3590 | 0.3587 | 0.2506 | TBC |
-| Avg character error rate (Lower is better) | 0.7261 | 0.6562 | 0.6049 | 0.6048 | 0.5643 | TBC |
-| Documents Evaluated | 2595 | 2595 | 2595 | 2595 | 2595 | TBC |
-| Documents Failed | 0 | 0 | 0 | 0 | 0 | TBC |
+| Metric | docling | grobid | grobid + predetected zones: figure, table (caption merged, threshold) | grobid + predetected zones: figure, table (caption merged, distance) | olmocr | dotsocr | grobid v0.8.2 |
+|---|---|---|---|---|---|---|--- |
+| Avg NED (Higher is better) | 0.6129 | 0.6615 | 0.6838 | 0.6836 | 0.6952 | TBC | 0.6653 |
+| Avg Precision (Higher is better) | 0.8765 | 0.8904 | 0.9344 | 0.9344 | 0.856 | TBC | 0.8934|
+| Avg Recall (Higher is better) | 0.8978 |  0.909 | 0.8952 | 0.8947 | 0.9183 | TBC | 0.9105|
+| Avg F1 (Higher is better) | 0.8831 | 0.8965 | 0.9120 | 0.9118 | 0.883 | TBC | 0.8991 |
+| Avg ROUGE-L (Higher is better) | 0.8272 | 0.8444 | 0.8574 | 0.8574 | 0.9019 | TBC | 0.8474 |
+| Avg Reading Order Header Level (Higher better) | 0.4341 | 0.4414 | 0.6709 | 0.6705 | -0.4301 | TBC |0.4436 |
+| Avg Reading Order paragraph Level (Higher better) | 0.6383 | 0.637 | 0.6288 | 0.6286 |  0.0809 | TBC |0.6488 |
+| Avg Coverage (Higher is better) | 0.6775 | 0.7344 | 0.7365 | 0.7357 | 0.7338 | TBC | 0.7377 |
+| Avg word error rate (Lower is better) | 0.4379 | 0.4034 | 0.3590 | 0.3587 | 0.2506 | TBC | 0.398 |
+| Avg character error rate (Lower is better) | 0.7261 | 0.6562 | 0.6049 | 0.6048 | 0.5643 | TBC | 0.6521|
+| Documents Evaluated | 2595 | 2595 | 2595 | 2595 | 2595 | TBC | 2595 |
+| Documents Failed | 0 | 0 | 0 | 0 | 0 | TBC | 0 |
 
 ### Small sample
 
