@@ -287,10 +287,11 @@ def compute_statistics(papers: list[PaperMeta]) -> dict:
 
 
 def run_bertopic(papers: list[PaperMeta], name: str, output_dir: Path) -> dict:
-    """Run BERTopic on abstracts for unsupervised topic/domain discovery."""
+    """Run BERTopic on abstracts"""
     try:
         from bertopic import BERTopic
         from sentence_transformers import SentenceTransformer
+        from sklearn.feature_extraction.text import CountVectorizer
     except ImportError:
         log.error(
             "BERTopic / sentence-transformers not installed. "
@@ -299,13 +300,9 @@ def run_bertopic(papers: list[PaperMeta], name: str, output_dir: Path) -> dict:
         return {}
 
     docs = []
-    doc_meta = []
     for p in papers:
         if p.abstract and len(p.abstract) > 100:
             docs.append(p.abstract)
-            doc_meta.append(
-                {"year": p.year, "journal": p.journal, "filename": p.filename}
-            )
 
     log.info("Running BERTopic on %d abstracts for %s ...", len(docs), name)
 
@@ -315,8 +312,16 @@ def run_bertopic(papers: list[PaperMeta], name: str, output_dir: Path) -> dict:
 
     embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
 
+    # CountVectorizer with stop words to remove generic words from topic representation
+    vectorizer_model = CountVectorizer(
+        stop_words="english",
+        min_df=2,
+        ngram_range=(1, 2),
+    )
+
     topic_model = BERTopic(
         embedding_model=embedding_model,
+        vectorizer_model=vectorizer_model,
         nr_topics="auto",
         top_n_words=10,
         verbose=True,
@@ -351,28 +356,11 @@ def run_bertopic(papers: list[PaperMeta], name: str, output_dir: Path) -> dict:
             }
         )
 
-    result = {
+    return {
         "num_topics": n_topics,
         "num_outliers": n_outliers,
         "top_20_topics": topic_summary,
     }
-
-    # Topics over time
-    valid_years = [m["year"] for m in doc_meta if m["year"] is not None]
-    if len(valid_years) > len(docs) * 0.8:
-        try:
-            timestamps = [str(m["year"]) if m["year"] else "unknown" for m in doc_meta]
-            topics_over_time = topic_model.topics_over_time(
-                docs, timestamps, nr_bins=15
-            )
-            topics_over_time.to_csv(
-                output_dir / f"{name}_bertopic_topics_over_time.csv", index=False
-            )
-            log.info("Saved topics-over-time CSV")
-        except Exception as exc:
-            log.warning("Could not compute topics over time: %s", exc)
-
-    return result
 
 
 # KeyBERT
@@ -413,36 +401,10 @@ def run_keybert(papers: list[PaperMeta], name: str, output_dir: Path) -> dict:
         except Exception:
             continue
 
-    keybert_top = all_keywords.most_common(100)
-
-    # Compare with JATS keywords
-    jats_kws = set()
-    for p in papers:
-        for kw in p.keywords:
-            jats_kws.add(kw.lower())
-
-    keybert_kws = set(kw for kw, _ in keybert_top)
-    overlap = jats_kws & keybert_kws
-
-    result = {
-        "top_100_keywords": keybert_top,
-        "comparison_with_jats": {
-            "jats_unique": len(jats_kws),
-            "keybert_top100_unique": len(keybert_kws),
-            "overlap_count": len(overlap),
-            "overlap_keywords": sorted(overlap)[:50],
-        },
+    log.info("KeyBERT done. Extracted %d unique keywords", len(all_keywords))
+    return {
+        "top_100_keywords": all_keywords.most_common(100),
     }
-
-    log.info(
-        "KeyBERT done. Overlap with JATS: %d/%d shared",
-        len(overlap),
-        len(keybert_kws),
-    )
-    return result
-
-
-# ---------------------------------------------------------------------------
 
 
 def generate_report(stats: dict, name: str, output_dir: Path):
@@ -551,17 +513,6 @@ def generate_report(stats: dict, name: str, output_dir: Path):
         lines.append("|------|---------|------:|")
         for i, (k, c) in enumerate(kb["top_100_keywords"][:50], 1):
             lines.append(f"| {i} | {k} | {c} |")
-        lines.append("")
-
-        comp = kb["comparison_with_jats"]
-        lines.append("### KeyBERT vs JATS Keywords Overlap\n")
-        lines.append(f"- JATS unique keywords: {comp['jats_unique']}")
-        lines.append(f"- KeyBERT top-100 unique: {comp['keybert_top100_unique']}")
-        lines.append(f"- Shared: **{comp['overlap_count']}**")
-        if comp["overlap_keywords"]:
-            lines.append(
-                f"- Sample overlap: {', '.join(comp['overlap_keywords'][:20])}"
-            )
         lines.append("")
 
     report_path = output_dir / f"{name}_report.md"
