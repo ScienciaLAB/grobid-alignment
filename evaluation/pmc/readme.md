@@ -249,6 +249,16 @@ python evaluation/pmc/paddle_eval.py \
   --workers 6
 ```
 
+### Extarct statistics from pmc xml files
+
+```shell
+    python evaluation/pmc/corpus_statistics/compute_corpus_statistics.py \
+    --xml-dir data/evaluation/pmc_oa/XMLs \
+    --name PMC_OA \
+    --output-dir evaluation/pmc/corpus_statistics/results/
+
+```
+
 ## Environment Variables
 
 This project uses the following environment variables:
