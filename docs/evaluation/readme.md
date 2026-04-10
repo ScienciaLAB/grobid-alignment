@@ -6,9 +6,9 @@
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|----------------|------------------|------------------------------|----------------------------------|
-| DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | $0.0077                      | $7700                            |
-| OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $14,32           | $0.0073                      | $7300                            |
-| Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3000                            |
+| DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | $0.0077                      | $7,720.00                            |
+| OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $14,32           | $0.0073                      | $7,370.00                            |
+| Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3,090.00                            |
 | Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | N/A              |                              |                                  |
 | Qwen.   | A100-40GB | 1943      | -----                    | -------------- | --------         |                              |                                  |
 
@@ -16,9 +16,9 @@
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|---------------|------------------|------------------------------|----------------------------------|
-| DotsOCR | A100-40GB | 2595      | -                        | -             | $36.24           | $0.01397                     | $13,971.10                       |
-| OlmoOCR | A100-40GB | 2595      | -                        | -             | $33.27           | $0.01282                     | $12,823.12                       |
-| Docling | A100-40GB | 2595      | -                        | -             | $9.46            | $0.00365                     | $3,645.47                        |
+| DotsOCR | A100-40GB | 2595      | 14.96 seconds            | 10:47:11      | $36.24           | $0.01397                     | $13,971.10                       |
+| OlmoOCR | A100-40GB | 2595      | 13.54 seconds            | 09:45:23      | $33.27           | $0.01282                     | $12,823.12                       |
+| Docling | A100-40GB | 2595      | 6.96 seconds             | 05:01:00      | $9.46            | $0.00365                     | $3,645.47                        |
 | Grobid  | CPUs      | 2595      | 1.96 seconds             | 01:24:44      | -                | -                            | -                                |
 
 ### Small sample
@@ -54,18 +54,18 @@
 
 | Metric                                            | Docling | OlmOCR  | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
 |---------------------------------------------------|---------|---------|---------|---------------|------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Avg NED (Higher is better)                        | 0.6129  | 0.6952  | TBC     | 0.6653        | 0.6615     | 0.6838                                                                    | 0.6836                                                                   |
-| Avg Precision (Higher is better)                  | 0.8765  | 0.856   | TBC     | 0.8934        | 0.8904     | 0.9344                                                                    | 0.9344                                                                   |
-| Avg Recall (Higher is better)                     | 0.8978  | 0.9183  | TBC     | 0.9105        | 0.909      | 0.8952                                                                    | 0.8947                                                                   |
-| Avg F1 (Higher is better)                         | 0.8831  | 0.883   | TBC     | 0.8991        | 0.8965     | 0.9120                                                                    | 0.9118                                                                   |
-| Avg ROUGE-L (Higher is better)                    | 0.8272  | 0.9019  | TBC     | 0.8474        | 0.8444     | 0.8574                                                                    | 0.8574                                                                   |
-| Avg Reading Order Header Level (Higher better)    | 0.4341  | -0.4301 | TBC     | 0.4436        | 0.4414     | 0.6709                                                                    | 0.6705                                                                   |
-| Avg Reading Order paragraph Level (Higher better) | 0.6383  | 0.0809  | TBC     | 0.6488        | 0.637      | 0.6288                                                                    | 0.6286                                                                   |
-| Avg Coverage (Higher is better)                   | 0.6775  | 0.7338  | TBC     | 0.7377        | 0.7344     | 0.7365                                                                    | 0.7357                                                                   |
-| Avg word error rate (Lower is better)             | 0.4379  | 0.2506  | TBC     | 0.398         | 0.4034     | 0.3590                                                                    | 0.3587                                                                   |
-| Avg character error rate (Lower is better)        | 0.7261  | 0.5643  | TBC     | 0.6521        | 0.6562     | 0.6049                                                                    | 0.6048                                                                   |
-| Documents Evaluated                               | 2595    | 2595    | TBC     | 2595          | 2595       | 2595                                                                      | 2595                                                                     |
-| Documents Failed                                  | 0       | 0       | TBC     | 0             | 0          | 0                                                                         | 0                                                                        |
+| Avg NED (Higher is better)                        | 0.6129  | 0.6952  | 0.5406     | 0.6653        | 0.6615     | 0.6838                                                                    | 0.6836                                                                   |
+| Avg Precision (Higher is better)                  | 0.8765  | 0.856   | 0.8262     | 0.8934        | 0.8904     | 0.9344                                                                    | 0.9344                                                                   |
+| Avg Recall (Higher is better)                     | 0.8978  | 0.9183  | 0.8933     | 0.9105        | 0.909      | 0.8952                                                                    | 0.8947                                                                   |
+| Avg F1 (Higher is better)                         | 0.8831  | 0.883   | 0.8514     | 0.8991        | 0.8965     | 0.9120                                                                    | 0.9118                                                                   |
+| Avg ROUGE-L (Higher is better)                    | 0.8272  | 0.9019  | 0.7599    | 0.8474        | 0.8444     | 0.8574                                                                    | 0.8574                                                                   |
+| Avg Reading Order Header Level (Higher better)    | 0.4341  | -0.4301 | 0.2231     | 0.4436        | 0.4414     | 0.6709                                                                    | 0.6705                                                                   |
+| Avg Reading Order paragraph Level (Higher better) | 0.6383  | 0.0809  |  0.5992     | 0.6488        | 0.637      | 0.6288                                                                    | 0.6286                                                                   |
+| Avg Coverage (Higher is better)                   | 0.6775  | 0.7338  | 0.5618    | 0.7377        | 0.7344     | 0.7365                                                                    | 0.7357                                                                   |
+| Avg word error rate (Lower is better)             | 0.4379  | 0.2506  | 0.5468     | 0.398         | 0.4034     | 0.3590                                                                    | 0.3587                                                                   |
+| Avg character error rate (Lower is better)        | 0.7261  | 0.5643  | 0.7398    | 0.6521        | 0.6562     | 0.6049                                                                    | 0.6048                                                                   |
+| Documents Evaluated                               | 2595    | 2595    | 2595     | 2595          | 2595       | 2595                                                                      | 2595                                                                     |
+| Documents Failed                                  | 0       | 0       | 0     | 0             | 0          | 0                                                                         | 0                                                                        |
 
 ### Small sample
 
