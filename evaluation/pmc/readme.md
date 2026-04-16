@@ -259,6 +259,14 @@ python evaluation/pmc/paddle_eval.py \
 
 ```
 
+### Generate charts from json statistics output file
+
+```shell
+python evaluation/pmc/corpus_statistics/visualization.py \
+  --stats-json evaluation/pmc/corpus_statistics/results/PMC_CS_statistics.json \
+  --output-dir evaluation/pmc/corpus_statistics/results/figures/
+```
+
 ## Environment Variables
 
 This project uses the following environment variables:
