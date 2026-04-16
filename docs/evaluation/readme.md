@@ -36,16 +36,16 @@
 
 | Metric                                            | Docling | OlmOCR | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext| Grobid dev + predetected zones: figure, table  | Grobid dev + predetected zones: figure, table (caption merged, threshold) |
 |---------------------------------------------------|---------|--------|---------|---------------|------------|---------------------------|---------------------------|---------------------------|
-| Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7876                    | 0.8217                    | 0.8300                    |
-| Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8817     | 0.9178                    | 0.8993                    | 0.9059                    |
-| Avg Recall (Higher is better)                     | 0.903  | 0.9189 | 0.9173  | 0.9229        | 0.9251     | 0.9003                    | 0.9246                    | 0.9229                   |
-| Avg F1 (Higher is better)                         | 0.8886  | 0.8561 | 0.8853  | 0.9006        | 0.9013     | 0.9079                    | 0.9108                    | 0.9134                    |
-| Avg ROUGE-L (Higher is better)                    | 0.9105  | 0.8906 | 0.8656  | 0.9282        | 0.8983     | 0.9340                    | 0.9297                    | 0.9359                   |
-| Avg Reading Order Header Level (Higher better)    | 0.4241  | 0.1747 | 0.2073  | 0.4484        | 0.5192     | 0.5937                    | 0.5702                    | 0.5755                    |
-| Avg Reading Order paragraph Level (Higher better) | 0.6264  | 0.4427 | 0.6401  | 0.6725        | 0.6800     | 0.6037                    | 0.6817                    | 0.6839                    |
-| Avg Coverage (Higher is better)                   |   0.8087 | 0.8275 | 0.7396  | 0.8332        | 0.7875     | 0.7851                    | 0.8458                    | 0.8471                    |
-| Avg word error rate (Lower is better)             | 0.1995  | 0.2747 | 0.3418  | 0.1898        | 0.1752     | 0.1630                    | 0.1873                    | 0.1735               |
-| Avg character error rate (Lower is better)        | 0.3465  | 0.4163 | 0.4726  | 0.3307        | 0.3379     | 0.3729                    | 0.3232                    | 0.3039                   |
+| Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7853                    | 0.8217                    | 0.8300                    |
+| Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8817     | 0.9017                    | 0.8993                    | 0.9059                    |
+| Avg Recall (Higher is better)                     | 0.903  | 0.9189 | 0.9173  | 0.9229        | 0.9251     |  0.917                    | 0.9246                    | 0.9229                   |
+| Avg F1 (Higher is better)                         | 0.8886  | 0.8561 | 0.8853  | 0.9006        | 0.9013     | 0.9083                    | 0.9108                    | 0.9134                    |
+| Avg ROUGE-L (Higher is better)                    | 0.9105  | 0.8906 | 0.8656  | 0.9282        | 0.8983     | 0.9247                    | 0.9297                    | 0.9359                   |
+| Avg Reading Order Header Level (Higher better)    | 0.4241  | 0.1747 | 0.2073  | 0.4484        | 0.5192     | 0.569                    | 0.5702                    | 0.5755                    |
+| Avg Reading Order paragraph Level (Higher better) | 0.6264  | 0.4427 | 0.6401  | 0.6725        | 0.6800     | 0.6781                    | 0.6817                    | 0.6839                    |
+| Avg Coverage (Higher is better)                   |   0.8087 | 0.8275 | 0.7396  | 0.8332        | 0.7875     | 0.804                    | 0.8458                    | 0.8471                    |
+| Avg word error rate (Lower is better)             | 0.1995  | 0.2747 | 0.3418  | 0.1898        | 0.1752     | 0.1951                    | 0.1873                    | 0.1735               |
+| Avg character error rate (Lower is better)        | 0.3465  | 0.4163 | 0.4726  | 0.3307        | 0.3379     | 0.3873                    | 0.3232                    | 0.3039                   |
 | Documents Evaluated                               | 1943    | 1942   | 1943    | 1943          | 1943       | 1943                      | 1943                      | 1943                      |
 | Documents Failed                                  | 0       | 0      | 0       | 0             | 0          | 0                         | 0                         | 0                         |
 
