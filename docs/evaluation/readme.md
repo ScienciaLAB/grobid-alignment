@@ -9,10 +9,9 @@
 | DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | $0.0077                      | $7,720.00                            |
 | OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $14,32           | $0.0073                      | $7,370.00                            |
 | Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3,090.00                            |
-| Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | N/A              |                              |                                  |
-| Qwen.   | A100-40GB | 1943      | -----                    | -------------- | --------         |                              |                                  |
+| Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | N/A              | -                            | -                                |
 
-### PMC (Computer Science)
+### PMC (Material science)
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|---------------|------------------|------------------------------|----------------------------------|
@@ -35,12 +34,12 @@
 
 ### PMC (Bioinformatics)
 
-| Metric                                            | Docling | OlmOCR | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + ignore areas | Grobid dev - ignore areas | Grobid dev caption merged |
+| Metric                                            | Docling | OlmOCR | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext| Grobid dev + predetected zones: figure, table  | Grobid dev + predetected zones: figure, table (caption merged, threshold) |
 |---------------------------------------------------|---------|--------|---------|---------------|------------|---------------------------|---------------------------|---------------------------|
-| Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.7627     | 0.7876                    | 0.8216                    | 0.8299                    |
-| Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8678     | 0.9178                    | 0.9163                    | 0.9216                    |
-| Avg Recall (Higher is better)                     | 0.903  | 0.9189 | 0.9173  | 0.9229        | 0.9288     | 0.9003                    | 0.9063                    | 0.9066                    |
-| Avg F1 (Higher is better)                         | 0.8886  | 0.8561 | 0.8853  | 0.9006        | 0.8945     | 0.9079                    | 0.9103                    | 0.9130                    |
+| Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7876                    | 0.8216                    | 0.8299                    |
+| Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8817     | 0.9178                    | 0.9163                    | 0.9216                    |
+| Avg Recall (Higher is better)                     | 0.903  | 0.9189 | 0.9173  | 0.9229        | 0.9251     | 0.9003                    | 0.9063                    | 0.9066                    |
+| Avg F1 (Higher is better)                         | 0.8886  | 0.8561 | 0.8853  | 0.9006        | 0.9013     | 0.9079                    | 0.9103                    | 0.9130                    |
 | Avg ROUGE-L (Higher is better)                    | 0.9105  | 0.8906 | 0.8656  | 0.9282        | 0.8983     | 0.9340                    | 0.9417                    | 0.9452                    |
 | Avg Reading Order Header Level (Higher better)    | 0.4241  | 0.1747 | 0.2073  | 0.4484        | 0.5192     | 0.5937                    | 0.5899                    | 0.6002                    |
 | Avg Reading Order paragraph Level (Higher better) | 0.6264  | 0.4427 | 0.6401  | 0.6725        | 0.6800     | 0.6037                    | 0.6062                    | 0.6081                    |
@@ -50,22 +49,22 @@
 | Documents Evaluated                               | 1943    | 1942   | 1943    | 1943          | 1943       | 1943                      | 1943                      | 1943                      |
 | Documents Failed                                  | 0       | 0      | 0       | 0             | 0          | 0                         | 0                         | 0                         |
 
-### PMC (Computer Science)
+### PMC (Material science)
 
-| Metric                                            | Docling | OlmOCR  | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
-|---------------------------------------------------|---------|---------|---------|---------------|------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Avg NED (Higher is better)                        | 0.6129  | 0.5657  | 0.5406     | 0.6653        | 0.6615     | 0.6838                                                                    | 0.6836                                                                   |
-| Avg Precision (Higher is better)                  | 0.8765  |  0.6391   | 0.8262     | 0.8934        | 0.8904     | 0.9344                                                                    | 0.9344                                                                   |
-| Avg Recall (Higher is better)                     | 0.8978  |  0.8967  | 0.8933     | 0.9105        | 0.909      | 0.8952                                                                    | 0.8947                                                                   |
-| Avg F1 (Higher is better)                         | 0.8831  | 0.7369   | 0.8514     | 0.8991        | 0.8965     | 0.9120                                                                    | 0.9118                                                                   |
-| Avg ROUGE-L (Higher is better)                    | 0.8272  | 0.7763  | 0.7599    | 0.8474        | 0.8444     | 0.8574                                                                    | 0.8574                                                                   |
-| Avg Reading Order Header Level (Higher better)    | 0.4341  | 0.4101 | 0.2231     | 0.4436        | 0.4414     | 0.6709                                                                    | 0.6705                                                                   |
-| Avg Reading Order paragraph Level (Higher better) | 0.6383  | 0.5892  |  0.5992     | 0.6488        | 0.637      | 0.6288                                                                    | 0.6286                                                                   |
-| Avg Coverage (Higher is better)                   | 0.6775  | 0.6595  | 0.5618    | 0.7377        | 0.7344     | 0.7365                                                                    | 0.7357                                                                   |
-| Avg word error rate (Lower is better)             | 0.4379  | 0.5435  | 0.5468     | 0.398         | 0.4034     | 0.3590                                                                    | 0.3587                                                                   |
-| Avg character error rate (Lower is better)        | 0.7261  | 0.7987  | 0.7398    | 0.6521        | 0.6562     | 0.6049                                                                    | 0.6048                                                                   |
-| Documents Evaluated                               | 2595    | 2595    | 2595     | 2595          | 2595       | 2595                                                                      | 2595                                                                     |
-| Documents Failed                                  | 0       | 0       | 0     | 0             | 0          | 0                                                                         | 0                                                                        |
+| Metric                                            | Docling | OlmOCR  | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext | Grobid dev + predetected zones: figure, table| Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
+|---------------------------------------------------|---------|---------|---------|---------------|------------|------|-----|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| Avg NED (Higher is better)                        | 0.6129  | 0.5657  | 0.5406     | 0.6653     | 0.6615 | TBC  | TBC   | 0.6838                                                                    | 0.6836                                                                   |
+| Avg Precision (Higher is better)                  | 0.8765  |  0.6391   | 0.8262     | 0.8934        | 0.8904  | TBC | TBC  | 0.9344                                                                    | 0.9344                                                                   |
+| Avg Recall (Higher is better)                     | 0.8978  |  0.8967  | 0.8933     | 0.9105        | 0.909 | TBC | TBC    | 0.8952                                                                    | 0.8947                                                                   |
+| Avg F1 (Higher is better)                         | 0.8831  | 0.7369   | 0.8514     | 0.8991        | 0.8965  | TBC | TBC  | 0.9120                                                                    | 0.9118                                                                   |
+| Avg ROUGE-L (Higher is better)                    | 0.8272  | 0.7763  | 0.7599    | 0.8474        | 0.8444  | TBC | TBC   | 0.8574                                                                    | 0.8574                                                                   |
+| Avg Reading Order Header Level (Higher better)    | 0.4341  | 0.4101 | 0.2231     | 0.4436        | 0.4414  | TBC | TBC   | 0.6709                                                                    | 0.6705                                                                   |
+| Avg Reading Order paragraph Level (Higher better) | 0.6383  | 0.5892  |  0.5992     | 0.6488        | 0.637   | TBC | TBC  | 0.6288                                                                    | 0.6286                                                                   |
+| Avg Coverage (Higher is better)                   | 0.6775  | 0.6595  | 0.5618    | 0.7377        | 0.7344 | TBC  | TBC  | 0.7365                                                                    | 0.7357                                                                   |
+| Avg word error rate (Lower is better)             | 0.4379  | 0.5435  | 0.5468     | 0.398         | 0.4034 | TBC | TBC   | 0.3590                                                                    | 0.3587                                                                   |
+| Avg character error rate (Lower is better)        | 0.7261  | 0.7987  | 0.7398    | 0.6521        | 0.6562  | TBC | TBC  | 0.6049                                                                    | 0.6048                                                                   |
+| Documents Evaluated                               | 2595    | 2595    | 2595     | 2595          | 2595   | TBC  | TBC  | 2595                                                                      | 2595                                                                     |
+| Documents Failed                                  | 0       | 0       | 0     | 0             | 0    | TBC | TBC     | 0                                                                         | 0                                                                        |
 
 ### Small sample
 
