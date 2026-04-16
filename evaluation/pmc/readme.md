@@ -249,6 +249,24 @@ python evaluation/pmc/paddle_eval.py \
   --workers 6
 ```
 
+### Extarct statistics from pmc xml files
+
+```shell
+    python evaluation/pmc/corpus_statistics/compute_corpus_statistics.py \
+    --xml-dir data/evaluation/pmc_oa/XMLs \
+    --name PMC_OA \
+    --output-dir evaluation/pmc/corpus_statistics/results/
+
+```
+
+### Generate charts from json statistics output file
+
+```shell
+python evaluation/pmc/corpus_statistics/visualization.py \
+  --stats-json evaluation/pmc/corpus_statistics/results/PMC_CS_statistics.json \
+  --output-dir evaluation/pmc/corpus_statistics/results/figures/
+```
+
 ## Environment Variables
 
 This project uses the following environment variables:

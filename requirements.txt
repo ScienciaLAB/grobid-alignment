@@ -13,6 +13,10 @@ matplotlib
 rapidfuzz 
 pypdf 
 pycocotools 
-numpy
 opencv-python 
 seaborn==0.13.2
+numpy>=1.24
+langdetect>=1.0.9
+bertopic>=0.16
+keybert>=0.8
+sentence-transformers>=2.2

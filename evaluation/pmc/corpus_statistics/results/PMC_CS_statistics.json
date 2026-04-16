@@ -1,0 +1,1035 @@
+{
+  "total_papers": 2595,
+  "year_distribution": {
+    "2010": 2,
+    "2011": 6,
+    "2012": 18,
+    "2013": 30,
+    "2014": 31,
+    "2015": 65,
+    "2016": 78,
+    "2017": 120,
+    "2018": 143,
+    "2019": 190,
+    "2020": 324,
+    "2021": 480,
+    "2022": 422,
+    "2023": 310,
+    "2024": 177,
+    "2025": 198,
+    "2026": 1
+  },
+  "journal_distribution": {
+    "unique_count": 34,
+    "top_20": [
+      [
+        "Nanomaterials",
+        2396
+      ],
+      [
+        "Materials",
+        59
+      ],
+      [
+        "Molecules",
+        26
+      ],
+      [
+        "Frontiers in Chemistry",
+        21
+      ],
+      [
+        "Sensors (Basel, Switzerland)",
+        11
+      ],
+      [
+        "Polymers",
+        11
+      ],
+      [
+        "Frontiers in Batteries and Electrochemistry",
+        11
+      ],
+      [
+        "Frontiers in Materials",
+        9
+      ],
+      [
+        "Membranes",
+        6
+      ],
+      [
+        "Frontiers in Bioengineering and Biotechnology",
+        6
+      ],
+      [
+        "Micromachines",
+        4
+      ],
+      [
+        "Biosensors",
+        3
+      ],
+      [
+        "Frontiers in Physics",
+        3
+      ],
+      [
+        "Diagnostics",
+        3
+      ],
+      [
+        "International Journal of Molecular Sciences",
+        2
+      ],
+      [
+        "Entropy",
+        2
+      ],
+      [
+        "Frontiers in Energy Research",
+        2
+      ],
+      [
+        "Frontiers in Photonics",
+        2
+      ],
+      [
+        "Foods",
+        2
+      ],
+      [
+        "Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry",
+        2
+      ]
+    ],
+    "full": [
+      [
+        "Nanomaterials",
+        2396
+      ],
+      [
+        "Materials",
+        59
+      ],
+      [
+        "Molecules",
+        26
+      ],
+      [
+        "Frontiers in Chemistry",
+        21
+      ],
+      [
+        "Sensors (Basel, Switzerland)",
+        11
+      ],
+      [
+        "Polymers",
+        11
+      ],
+      [
+        "Frontiers in Batteries and Electrochemistry",
+        11
+      ],
+      [
+        "Frontiers in Materials",
+        9
+      ],
+      [
+        "Membranes",
+        6
+      ],
+      [
+        "Frontiers in Bioengineering and Biotechnology",
+        6
+      ],
+      [
+        "Micromachines",
+        4
+      ],
+      [
+        "Biosensors",
+        3
+      ],
+      [
+        "Frontiers in Physics",
+        3
+      ],
+      [
+        "Diagnostics",
+        3
+      ],
+      [
+        "International Journal of Molecular Sciences",
+        2
+      ],
+      [
+        "Entropy",
+        2
+      ],
+      [
+        "Frontiers in Energy Research",
+        2
+      ],
+      [
+        "Frontiers in Photonics",
+        2
+      ],
+      [
+        "Foods",
+        2
+      ],
+      [
+        "Molecules : A Journal of Synthetic Chemistry and Natural Product Chemistry",
+        2
+      ],
+      [
+        "Frontiers in Chemical Engineering",
+        1
+      ],
+      [
+        "Frontiers in Environmental Engineering",
+        1
+      ],
+      [
+        "Frontiers in Immunology",
+        1
+      ],
+      [
+        "Frontiers in Mechanical Engineering",
+        1
+      ],
+      [
+        "Frontiers in Nanotechnology",
+        1
+      ],
+      [
+        "Frontiers in Neuroinformatics",
+        1
+      ],
+      [
+        "Frontiers in Psychology",
+        1
+      ],
+      [
+        "SOIL",
+        1
+      ],
+      [
+        "Vision",
+        1
+      ],
+      [
+        "Cancers",
+        1
+      ],
+      [
+        "Gels",
+        1
+      ],
+      [
+        "Pharmaceutics",
+        1
+      ],
+      [
+        "International Journal of Environmental Research and Public Health",
+        1
+      ],
+      [
+        "Batteries",
+        1
+      ]
+    ]
+  },
+  "publisher_distribution": {
+    "unique_count": 3,
+    "top_15": [
+      [
+        "Multidisciplinary Digital Publishing Institute  (MDPI)",
+        2532
+      ],
+      [
+        "Frontiers Media S.A.",
+        61
+      ],
+      [
+        "Copernicus Publications",
+        1
+      ]
+    ],
+    "full": [
+      [
+        "Multidisciplinary Digital Publishing Institute  (MDPI)",
+        2532
+      ],
+      [
+        "Frontiers Media S.A.",
+        61
+      ],
+      [
+        "Copernicus Publications",
+        1
+      ]
+    ]
+  },
+  "language_distribution": {
+    "resolved": [
+      [
+        "en",
+        2595
+      ]
+    ],
+    "from_xml_lang": [
+      [
+        "en",
+        2586
+      ]
+    ],
+    "from_langdetect": [
+      [
+        "en",
+        9
+      ]
+    ],
+    "missing_count": 0
+  },
+  "article_type_distribution": [
+    [
+      "research-article",
+      1442
+    ],
+    [
+      "review-article",
+      747
+    ],
+    [
+      "editorial",
+      340
+    ],
+    [
+      "correction",
+      36
+    ],
+    [
+      "retraction",
+      10
+    ],
+    [
+      "brief-report",
+      5
+    ],
+    [
+      "other",
+      4
+    ],
+    [
+      "letter",
+      3
+    ],
+    [
+      "reply",
+      2
+    ],
+    [
+      "discussion",
+      2
+    ],
+    [
+      "addendum",
+      2
+    ],
+    [
+      "methods-article",
+      1
+    ]
+  ],
+  "subject_distribution": [
+    [
+      "Article",
+      1369
+    ],
+    [
+      "Review",
+      739
+    ],
+    [
+      "Editorial",
+      338
+    ],
+    [
+      "Communication",
+      45
+    ],
+    [
+      "Correction",
+      30
+    ],
+    [
+      "Original Research",
+      27
+    ],
+    [
+      "Chemistry",
+      21
+    ],
+    [
+      "Retraction",
+      10
+    ],
+    [
+      "Batteries and Electrochemistry",
+      10
+    ],
+    [
+      "Materials",
+      9
+    ],
+    [
+      "Perspective",
+      8
+    ],
+    [
+      "Bioengineering and Biotechnology",
+      6
+    ],
+    [
+      "Erratum",
+      6
+    ],
+    [
+      "Mini Review",
+      5
+    ],
+    [
+      "Comment",
+      3
+    ],
+    [
+      "Physics",
+      3
+    ],
+    [
+      "Systematic Review",
+      3
+    ],
+    [
+      "Reply",
+      2
+    ],
+    [
+      "Energy Research",
+      2
+    ],
+    [
+      "Photonics",
+      2
+    ],
+    [
+      "Addendum",
+      2
+    ],
+    [
+      "Field Grand Challenge",
+      1
+    ],
+    [
+      "Specialty Grand Challenge",
+      1
+    ],
+    [
+      "Chemical Engineering",
+      1
+    ],
+    [
+      "Environmental Engineering",
+      1
+    ],
+    [
+      "Immunology",
+      1
+    ],
+    [
+      "Mechanical Engineering",
+      1
+    ],
+    [
+      "Nanotechnology",
+      1
+    ],
+    [
+      "Neuroscience",
+      1
+    ],
+    [
+      "Methods",
+      1
+    ]
+  ],
+  "jats_keywords": {
+    "papers_with_keywords": 2220,
+    "papers_without_keywords": 375,
+    "unique_count": 7532,
+    "top_50": [
+      [
+        "nanoparticles",
+        124
+      ],
+      [
+        "nanomaterials",
+        123
+      ],
+      [
+        "graphene",
+        86
+      ],
+      [
+        "drug delivery",
+        57
+      ],
+      [
+        "carbon nanotubes",
+        48
+      ],
+      [
+        "electrospinning",
+        39
+      ],
+      [
+        "nanocomposites",
+        37
+      ],
+      [
+        "gold nanoparticles",
+        34
+      ],
+      [
+        "nanoparticle",
+        32
+      ],
+      [
+        "nanocomposite",
+        32
+      ],
+      [
+        "photocatalysis",
+        32
+      ],
+      [
+        "nanotechnology",
+        30
+      ],
+      [
+        "silver nanoparticles",
+        30
+      ],
+      [
+        "quantum dots",
+        30
+      ],
+      [
+        "perovskite",
+        30
+      ],
+      [
+        "graphene oxide",
+        30
+      ],
+      [
+        "adsorption",
+        29
+      ],
+      [
+        "self-assembly",
+        26
+      ],
+      [
+        "nanomaterial",
+        25
+      ],
+      [
+        "mechanical properties",
+        24
+      ],
+      [
+        "toxicity",
+        23
+      ],
+      [
+        "nanostructures",
+        22
+      ],
+      [
+        "magnetic nanoparticles",
+        22
+      ],
+      [
+        "catalysis",
+        21
+      ],
+      [
+        "biomedical applications",
+        20
+      ],
+      [
+        "biocompatibility",
+        19
+      ],
+      [
+        "tissue engineering",
+        19
+      ],
+      [
+        "synthesis",
+        19
+      ],
+      [
+        "solar cells",
+        19
+      ],
+      [
+        "nanowires",
+        19
+      ],
+      [
+        "nanomedicine",
+        19
+      ],
+      [
+        "carbon nanotube",
+        18
+      ],
+      [
+        "sensors",
+        18
+      ],
+      [
+        "sers",
+        17
+      ],
+      [
+        "metal-organic framework",
+        17
+      ],
+      [
+        "nanofibers",
+        16
+      ],
+      [
+        "photoluminescence",
+        15
+      ],
+      [
+        "cytotoxicity",
+        15
+      ],
+      [
+        "metal–organic framework",
+        15
+      ],
+      [
+        "optical properties",
+        15
+      ],
+      [
+        "energy storage",
+        15
+      ],
+      [
+        "perovskite solar cells",
+        14
+      ],
+      [
+        "supercapacitors",
+        14
+      ],
+      [
+        "density functional theory",
+        14
+      ],
+      [
+        "chitosan",
+        14
+      ],
+      [
+        "cancer therapy",
+        14
+      ],
+      [
+        "stability",
+        14
+      ],
+      [
+        "dft",
+        14
+      ],
+      [
+        "photodynamic therapy",
+        14
+      ],
+      [
+        "molecular dynamics",
+        14
+      ]
+    ]
+  },
+  "abstract_coverage": {
+    "papers_with_abstract": 2212,
+    "papers_without_abstract": 383,
+    "length_stats": {
+      "min": 340,
+      "max": 3057,
+      "mean": 1239,
+      "median": 1223
+    }
+  },
+  "bertopic": {
+    "num_topics": 21,
+    "num_outliers": 536,
+    "top_20_topics": [
+      {
+        "topic_id": 0,
+        "count": 416,
+        "name": "0_nanoparticles_nanomaterials_drug_cancer",
+        "top_words": [
+          "nanoparticles",
+          "nanomaterials",
+          "drug",
+          "cancer",
+          "nps",
+          "delivery",
+          "review",
+          "toxicity",
+          "cell",
+          "based"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "count": 152,
+        "name": "1_optical_solar_light_quantum",
+        "top_words": [
+          "optical",
+          "solar",
+          "light",
+          "quantum",
+          "laser",
+          "surface",
+          "plasmonic",
+          "nm",
+          "structures",
+          "high"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "count": 133,
+        "name": "2_magnetic_topological_properties_spin",
+        "top_words": [
+          "magnetic",
+          "topological",
+          "properties",
+          "spin",
+          "phase",
+          "field",
+          "electronic",
+          "energy",
+          "materials",
+          "temperature"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "count": 107,
+        "name": "3_mof_mofs_organic_adsorption",
+        "top_words": [
+          "mof",
+          "mofs",
+          "organic",
+          "adsorption",
+          "metal",
+          "metal organic",
+          "water",
+          "removal",
+          "materials",
+          "adsorbent"
+        ]
+      },
+      {
+        "topic_id": 4,
+        "count": 104,
+        "name": "4_graphene_properties_graphene oxide_raman",
+        "top_words": [
+          "graphene",
+          "properties",
+          "graphene oxide",
+          "raman",
+          "adsorption",
+          "frequency",
+          "oxide",
+          "based",
+          "surface",
+          "layer"
+        ]
+      },
+      {
+        "topic_id": 5,
+        "count": 92,
+        "name": "5_tio2_photocatalytic_catalytic_surface",
+        "top_words": [
+          "tio2",
+          "photocatalytic",
+          "catalytic",
+          "surface",
+          "activity",
+          "catalysts",
+          "degradation",
+          "light",
+          "titanium",
+          "electron"
+        ]
+      },
+      {
+        "topic_id": 6,
+        "count": 83,
+        "name": "6_perovskite_solar_solar cells_cells",
+        "top_words": [
+          "perovskite",
+          "solar",
+          "solar cells",
+          "cells",
+          "perovskites",
+          "pscs",
+          "halide",
+          "efficiency",
+          "solar cell",
+          "layer"
+        ]
+      },
+      {
+        "topic_id": 7,
+        "count": 70,
+        "name": "7_zno_gas_sensors_oxide",
+        "top_words": [
+          "zno",
+          "gas",
+          "sensors",
+          "oxide",
+          "sensing",
+          "zinc",
+          "gas sensors",
+          "nanowires",
+          "zinc oxide",
+          "gas sensing"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "count": 67,
+        "name": "8_piezoelectric_epoxy_composites_mechanical",
+        "top_words": [
+          "piezoelectric",
+          "epoxy",
+          "composites",
+          "mechanical",
+          "electrical",
+          "carbon",
+          "properties",
+          "composite",
+          "polymer",
+          "flexible"
+        ]
+      },
+      {
+        "topic_id": 9,
+        "count": 58,
+        "name": "9_batteries_lithium_ion_li",
+        "top_words": [
+          "batteries",
+          "lithium",
+          "ion",
+          "li",
+          "capacity",
+          "anode",
+          "ion batteries",
+          "lithium ion",
+          "battery",
+          "mah"
+        ]
+      },
+      {
+        "topic_id": 10,
+        "count": 43,
+        "name": "10_bone_dental_dentistry_calcium",
+        "top_words": [
+          "bone",
+          "dental",
+          "dentistry",
+          "calcium",
+          "hydroxyapatite",
+          "tissue",
+          "properties",
+          "oral",
+          "implants",
+          "materials"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "count": 42,
+        "name": "11_nanofibers_electrospinning_electrospun_fibers",
+        "top_words": [
+          "nanofibers",
+          "electrospinning",
+          "electrospun",
+          "fibers",
+          "tissue",
+          "fiber",
+          "nanofiber",
+          "nanofibrous",
+          "scaffolds",
+          "tissue engineering"
+        ]
+      },
+      {
+        "topic_id": 12,
+        "count": 42,
+        "name": "12_nanofluids_heat_thermal_heat transfer",
+        "top_words": [
+          "nanofluids",
+          "heat",
+          "thermal",
+          "heat transfer",
+          "conductivity",
+          "transfer",
+          "fluid",
+          "thermal conductivity",
+          "fluids",
+          "nanofluid"
+        ]
+      },
+      {
+        "topic_id": 13,
+        "count": 41,
+        "name": "13_intermetallic_al_aluminum_hardness",
+        "top_words": [
+          "intermetallic",
+          "al",
+          "aluminum",
+          "hardness",
+          "alloys",
+          "wear",
+          "intermetallic compound",
+          "powder",
+          "ti",
+          "phase"
+        ]
+      },
+      {
+        "topic_id": 14,
+        "count": 39,
+        "name": "14_magnetic_nanoparticles_mnps_hyperthermia",
+        "top_words": [
+          "magnetic",
+          "nanoparticles",
+          "mnps",
+          "hyperthermia",
+          "magnetic nanoparticles",
+          "iron oxide",
+          "iron",
+          "magnetic field",
+          "field",
+          "heating"
+        ]
+      },
+      {
+        "topic_id": 15,
+        "count": 38,
+        "name": "15_electrochemical_detection_sensor_sensing",
+        "top_words": [
+          "electrochemical",
+          "detection",
+          "sensor",
+          "sensing",
+          "carbon",
+          "glucose",
+          "sensors",
+          "nanomaterials",
+          "electrode",
+          "sensitivity"
+        ]
+      },
+      {
+        "topic_id": 16,
+        "count": 36,
+        "name": "16_capacitance_electrode_energy_electrochemical",
+        "top_words": [
+          "capacitance",
+          "electrode",
+          "energy",
+          "electrochemical",
+          "supercapacitors",
+          "electrodes",
+          "energy storage",
+          "storage",
+          "high",
+          "electrolyte"
+        ]
+      },
+      {
+        "topic_id": 17,
+        "count": 32,
+        "name": "17_cellulose_lignin_cnc_nanocellulose",
+        "top_words": [
+          "cellulose",
+          "lignin",
+          "cnc",
+          "nanocellulose",
+          "properties",
+          "materials",
+          "applications",
+          "sustainable",
+          "films",
+          "cellulose nanocrystals"
+        ]
+      },
+      {
+        "topic_id": 18,
+        "count": 29,
+        "name": "18_silica_particle_microparticles_nanoparticles",
+        "top_words": [
+          "silica",
+          "particle",
+          "microparticles",
+          "nanoparticles",
+          "silica nanoparticles",
+          "properties",
+          "particles",
+          "size",
+          "fibers",
+          "assembly"
+        ]
+      },
+      {
+        "topic_id": 19,
+        "count": 28,
+        "name": "19_nanotubes_carbon_swcnts_carbon nanotubes",
+        "top_words": [
+          "nanotubes",
+          "carbon",
+          "swcnts",
+          "carbon nanotubes",
+          "cnt",
+          "filled",
+          "tube",
+          "nanotube",
+          "catalyst",
+          "doping"
+        ]
+      }
+    ]
+  },
+  "keybert": {
+    "top_100_keywords": []
+  }
+}
