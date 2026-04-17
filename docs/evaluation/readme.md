@@ -7,7 +7,7 @@
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|----------------|------------------|------------------------------|----------------------------------|
 | DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $15              | $0.0077                      | $7,720.00                            |
-| OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $21,46           | $0.0073                      | $7,370.00                            |
+| OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $21,46           | $0.01105                      | $11,050.00                            |
 | Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3,090.00                            |
 | Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | -                | -                            | -                                |
 
