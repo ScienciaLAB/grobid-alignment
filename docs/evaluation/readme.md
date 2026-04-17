@@ -1,5 +1,17 @@
 # Evaluation metrics
 
+## Overview
+
+This evaluation compares document parsing models across two PMC datasets: **Bioinformatics** (1,943 documents) and **Material Science** (2,595 documents).
+
+**Models evaluated:**
+
+- **DotsOCR** (A100-40GB)
+- **OlmOCR** (A100-40GB)
+- **Docling** (A100-40GB)
+- **Grobid v0.8.2** (CPU)
+- **Grobid dev v0.8.3-SNAPSHOT** (CPU)
+
 ## Performances and costs
 
 ### PMC (Bioinformatics)
@@ -29,6 +41,16 @@
 | Docling | A100-40GB | 10        | 21s                      | 0.122770         | 0.012277                     | 12277                            |
 | Grobid  | -         | 10        | 4.9s                     | N/A              | N/A                          |                                  |
 | Qwen.   | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
+
+### Cost & Runtime Visualization
+
+<div align="center">
+
+| Runtime Comparison | Total Cost | Cost per 1 million documents |
+|:------------------:|:----------:|:---------------:|
+| ![Runtime](images/runtime_comparison.png) | ![Cost](images/cost_comparison.png) | ![Cost per Million](images/cost_per_million.png) |
+
+</div>
 
 ## Text extraction quality comparison
 
@@ -77,6 +99,35 @@
 | Avg Reading Order (Higher is better) | 0.9989  | 0.9094  | 0.9893 | 0.9989 |
 | Documents Evaluated                  | 10      | 10      | 10     | 10     |
 
+### Quality Metrics Visualization
+
+<div align="center">
+
+#### PMC Bioinformatics
+
+| Radar Chart | Metric Comparison |
+|:-----------:|:-----------------:|
+| ![Radar Bio](images/radar_bio.png) | ![Metrics Bio](images/metrics_bar_bio.png) |
+
+#### PMC Material Science
+
+| Radar Chart | Metric Comparison |
+|:-----------:|:-----------------:|
+| ![Radar Mat](images/radar_mat.png) | ![Metrics Mat](images/metrics_bar_mat.png) |
+
+</div>
+
+### Grobid Version Comparison (v0.8.2 vs dev)
+
+#### Radar Comparison
+
+<div align="center">
+
+| PMC Bioinformatics | PMC Material Science |
+|:------------------:|:--------------------:|
+| ![Grobid Radar Bio](images/grobid_radar_bio.png) | ![Grobid Radar Mat](images/grobid_radar_mat.png) |
+
+</div>
 **Data Alignment and Naming Challenges:**
 
 - During the evaluation phase, we encountered problems between the naming conventions of the predicted files (generated
@@ -88,15 +139,3 @@
 - We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files
   with matching content strings.
 - Successfully Mapped Evaluated: 443 unmatched: 2,181 (Due to divergent naming conventions)
-
-### Metrics
-
-![Metrics Comparison](images/metrics_radar.png)
-
-### Runtime Comparison
-
-![Runtime Comparison](images/runtime_cost.png)
-
-### Cost per 1 million documents
-
-![Cost per 1 million documents](images/cost_per_million.png)
