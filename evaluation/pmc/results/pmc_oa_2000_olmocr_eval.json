@@ -11,7 +11,7 @@
     "wer": 0.2747,
     "cer": 0.4163,
     "n_docs": 1942,
-    "n_docs_failed": 0,
+    "n_docs_failed": 1,
     "total_docs": 1942
   },
   "per_doc": [
