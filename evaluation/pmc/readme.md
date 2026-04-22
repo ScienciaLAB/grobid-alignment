@@ -183,7 +183,7 @@ python evaluation/pmc/output-processing/convert_olmocr_output.py \
   --output data/evaluation/202512_2000_pmc/output/olmoCR/txt
 ```
 
-### Process txt files of the models to get rid of heading section(authors, title, etc)
+### Process txt files of the models to get rid of heading sections (authors, title, etc.)
 
 ```shell
  python evaluation/pmc/output-processing/txt_files_processing.py --gt_dir data/evaluation/PMC_CS/txt --model_dir data/evaluation/PMC_CS/output/docling/txt   
