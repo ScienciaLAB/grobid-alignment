@@ -1,0 +1,9405 @@
+{
+  "total_papers": 1943,
+  "year_distribution": {
+    "1961": 1,
+    "1989": 1,
+    "1997": 1,
+    "1998": 1,
+    "2002": 2,
+    "2003": 2,
+    "2004": 3,
+    "2005": 1,
+    "2006": 13,
+    "2007": 50,
+    "2008": 75,
+    "2009": 152,
+    "2010": 656,
+    "2011": 985
+  },
+  "journal_distribution": {
+    "unique_count": 1933,
+    "top_20": [
+      [
+        "Annals of Botany",
+        2
+      ],
+      [
+        "Clinical Trials (London, England)",
+        2
+      ],
+      [
+        "Frontiers in Psychiatry",
+        2
+      ],
+      [
+        "International Journal of Alzheimer's Disease",
+        2
+      ],
+      [
+        "Journal of Comparative Physiology. B, Biochemical, Systemic, and Environmental Physiology",
+        2
+      ],
+      [
+        "Journal of Ethnobiology and Ethnomedicine",
+        2
+      ],
+      [
+        "Journal of the Korean Society of Coloproctology",
+        2
+      ],
+      [
+        "Journal of NeuroEngineering and Rehabilitation",
+        2
+      ],
+      [
+        "Journal of Orthopaedic Surgery and Research",
+        2
+      ],
+      [
+        "Neural Development",
+        2
+      ],
+      [
+        "The AAPS Journal",
+        1
+      ],
+      [
+        "ACS Chemical Neuroscience",
+        1
+      ],
+      [
+        "AIDS and Behavior",
+        1
+      ],
+      [
+        "AIDS Care",
+        1
+      ],
+      [
+        "AIDS Research and Therapy",
+        1
+      ],
+      [
+        "AIDS Research and Treatment",
+        1
+      ],
+      [
+        "Ajob Neuroscience",
+        1
+      ],
+      [
+        "AMIA Summits on Translational Science Proceedings",
+        1
+      ],
+      [
+        "Apmis",
+        1
+      ],
+      [
+        "ASN NEURO",
+        1
+      ]
+    ],
+    "full": [
+      [
+        "Annals of Botany",
+        2
+      ],
+      [
+        "Clinical Trials (London, England)",
+        2
+      ],
+      [
+        "Frontiers in Psychiatry",
+        2
+      ],
+      [
+        "International Journal of Alzheimer's Disease",
+        2
+      ],
+      [
+        "Journal of Comparative Physiology. B, Biochemical, Systemic, and Environmental Physiology",
+        2
+      ],
+      [
+        "Journal of Ethnobiology and Ethnomedicine",
+        2
+      ],
+      [
+        "Journal of the Korean Society of Coloproctology",
+        2
+      ],
+      [
+        "Journal of NeuroEngineering and Rehabilitation",
+        2
+      ],
+      [
+        "Journal of Orthopaedic Surgery and Research",
+        2
+      ],
+      [
+        "Neural Development",
+        2
+      ],
+      [
+        "The AAPS Journal",
+        1
+      ],
+      [
+        "ACS Chemical Neuroscience",
+        1
+      ],
+      [
+        "AIDS and Behavior",
+        1
+      ],
+      [
+        "AIDS Care",
+        1
+      ],
+      [
+        "AIDS Research and Therapy",
+        1
+      ],
+      [
+        "AIDS Research and Treatment",
+        1
+      ],
+      [
+        "Ajob Neuroscience",
+        1
+      ],
+      [
+        "AMIA Summits on Translational Science Proceedings",
+        1
+      ],
+      [
+        "Apmis",
+        1
+      ],
+      [
+        "ASN NEURO",
+        1
+      ],
+      [
+        "Abdominal Imaging",
+        1
+      ],
+      [
+        "Academic Emergency Medicine",
+        1
+      ],
+      [
+        "Accounts of Chemical Research",
+        1
+      ],
+      [
+        "Accident; Analysis and Prevention",
+        1
+      ],
+      [
+        "Acta Anaesthesiologica Scandinavica",
+        1
+      ],
+      [
+        "Acta Biotheoretica",
+        1
+      ],
+      [
+        "Acta Crystallographica Section D: Biological Crystallography",
+        1
+      ],
+      [
+        "Acta Crystallographica Section E: Structure Reports Online",
+        1
+      ],
+      [
+        "Acta Crystallographica Section F: Structural Biology and Crystallization Communications",
+        1
+      ],
+      [
+        "Acta Diabetologica",
+        1
+      ],
+      [
+        "Acta Histochemica et Cytochemica",
+        1
+      ],
+      [
+        "Acta Materialia",
+        1
+      ],
+      [
+        "Acta Neuropathologica",
+        1
+      ],
+      [
+        "Acta Obstetricia et Gynecologica Scandinavica",
+        1
+      ],
+      [
+        "Acta Oncologica (Stockholm, Sweden)",
+        1
+      ],
+      [
+        "Acta Orthopaedica",
+        1
+      ],
+      [
+        "Acta Oto-Laryngologica",
+        1
+      ],
+      [
+        "Acta Paediatrica (Oslo, Norway : 1992)",
+        1
+      ],
+      [
+        "Acta Physiologica (Oxford, England)",
+        1
+      ],
+      [
+        "Acta Psychiatrica Scandinavica",
+        1
+      ],
+      [
+        "Acta Psychologica",
+        1
+      ],
+      [
+        "Acta Radiologica (Stockholm, Sweden : 1987)",
+        1
+      ],
+      [
+        "Acta Theriologica",
+        1
+      ],
+      [
+        "Acta Tropica",
+        1
+      ],
+      [
+        "Acta Veterinaria Scandinavica",
+        1
+      ],
+      [
+        "Acupuncture in Medicine",
+        1
+      ],
+      [
+        "Addiction Biology",
+        1
+      ],
+      [
+        "Addiction (Abingdon, England)",
+        1
+      ],
+      [
+        "Administration and Policy in Mental Health",
+        1
+      ],
+      [
+        "Advances in Bioinformatics",
+        1
+      ],
+      [
+        "Advances in Cognitive Psychology",
+        1
+      ],
+      [
+        "Advances in Enzyme Regulation",
+        1
+      ],
+      [
+        "Advances in Health Sciences Education",
+        1
+      ],
+      [
+        "Advances in Hematology",
+        1
+      ],
+      [
+        "Advanced Materials (Deerfield Beach, Fla.)",
+        1
+      ],
+      [
+        "Advances in Pharmacological Sciences",
+        1
+      ],
+      [
+        "Advances in Physiotherapy",
+        1
+      ],
+      [
+        "Aesthetic Plastic Surgery",
+        1
+      ],
+      [
+        "Age",
+        1
+      ],
+      [
+        "Ageing International",
+        1
+      ],
+      [
+        "Ageing and Society",
+        1
+      ],
+      [
+        "Aging Cell",
+        1
+      ],
+      [
+        "The Aging Male",
+        1
+      ],
+      [
+        "Aging & Mental Health",
+        1
+      ],
+      [
+        "Air Quality, Atmosphere, & Health",
+        1
+      ],
+      [
+        "Alcohol and Alcoholism (Oxford, Oxfordshire)",
+        1
+      ],
+      [
+        "Algorithms for Molecular Biology : AMB",
+        1
+      ],
+      [
+        "Alimentary Pharmacology & Therapeutics",
+        1
+      ],
+      [
+        "Allergy",
+        1
+      ],
+      [
+        "Allergy, Asthma, and Clinical Immunology : Official Journal of the Canadian Society of Allergy and Clinical Immunology",
+        1
+      ],
+      [
+        "Allergy, Asthma & Immunology Research",
+        1
+      ],
+      [
+        "Alzheimer's Research & Therapy",
+        1
+      ],
+      [
+        "American Heart Journal",
+        1
+      ],
+      [
+        "The American Journal of Bioethics",
+        1
+      ],
+      [
+        "The American Journal of Cardiology",
+        1
+      ],
+      [
+        "The American Journal of Clinical Nutrition",
+        1
+      ],
+      [
+        "American Journal of Community Psychology",
+        1
+      ],
+      [
+        "American Journal of Epidemiology",
+        1
+      ],
+      [
+        "American Journal of Human Biology",
+        1
+      ],
+      [
+        "American Journal of Kidney Diseases",
+        1
+      ],
+      [
+        "American Journal of Medical Genetics",
+        1
+      ],
+      [
+        "American Journal of Obstetrics and Gynecology",
+        1
+      ],
+      [
+        "The American Journal of Pathology",
+        1
+      ],
+      [
+        "American Journal of Physiology - Heart and Circulatory Physiology",
+        1
+      ],
+      [
+        "American Journal of Physiology - Renal Physiology",
+        1
+      ],
+      [
+        "American Journal of Transplantation",
+        1
+      ],
+      [
+        "The American Sociologist",
+        1
+      ],
+      [
+        "Ambio",
+        1
+      ],
+      [
+        "Amino Acids",
+        1
+      ],
+      [
+        "Amphibian and Reptile Conservation",
+        1
+      ],
+      [
+        "Amyloid",
+        1
+      ],
+      [
+        "Anaesthesia",
+        1
+      ],
+      [
+        "Analytical and Bioanalytical Chemistry",
+        1
+      ],
+      [
+        "Analytical Biochemistry",
+        1
+      ],
+      [
+        "Analytical Chemistry",
+        1
+      ],
+      [
+        "Analytical Chemistry Insights",
+        1
+      ],
+      [
+        "Analytical Letters",
+        1
+      ],
+      [
+        "Anatomy & Cell Biology",
+        1
+      ],
+      [
+        "Anemia",
+        1
+      ],
+      [
+        "Anesthesiology Research and Practice",
+        1
+      ],
+      [
+        "Angewandte Chemie (International Ed. in English)",
+        1
+      ],
+      [
+        "Angiogenesis",
+        1
+      ],
+      [
+        "Animal Behaviour",
+        1
+      ],
+      [
+        "Animal Cognition",
+        1
+      ],
+      [
+        "Animal Genetics",
+        1
+      ],
+      [
+        "Animal",
+        1
+      ],
+      [
+        "Annals of Behavioral Medicine",
+        1
+      ],
+      [
+        "Annals of Biomedical Engineering",
+        1
+      ],
+      [
+        "Annali Di Chimica",
+        1
+      ],
+      [
+        "Annals of Clinical Biochemistry",
+        1
+      ],
+      [
+        "Annals of Clinical Microbiology and Antimicrobials",
+        1
+      ],
+      [
+        "Annals of Dyslexia",
+        1
+      ],
+      [
+        "Annals of Emergency Medicine",
+        1
+      ],
+      [
+        "Annals of Epidemiology",
+        1
+      ],
+      [
+        "Annals of General Hospital Psychiatry",
+        1
+      ],
+      [
+        "Annals of General Psychiatry",
+        1
+      ],
+      [
+        "Annals of Human Biology",
+        1
+      ],
+      [
+        "Annals of Human Genetics",
+        1
+      ],
+      [
+        "Annals of Medicine",
+        1
+      ],
+      [
+        "Annals of Microbiology",
+        1
+      ],
+      [
+        "Annals of the New York Academy of Sciences",
+        1
+      ],
+      [
+        "Annals of Neurology",
+        1
+      ],
+      [
+        "Annals of Nuclear Medicine",
+        1
+      ],
+      [
+        "Annals of Occupational Hygiene",
+        1
+      ],
+      [
+        "Annals of Oncology",
+        1
+      ],
+      [
+        "Annals of the Rheumatic Diseases",
+        1
+      ],
+      [
+        "Annals of Surgical Innovation and Research",
+        1
+      ],
+      [
+        "Annals of Surgical Oncology",
+        1
+      ],
+      [
+        "Annals of Tropical Medicine and Parasitology",
+        1
+      ],
+      [
+        "Annals of Tropical Paediatrics",
+        1
+      ],
+      [
+        "Antimicrobial Agents and Chemotherapy",
+        1
+      ],
+      [
+        "Antonie Van Leeuwenhoek",
+        1
+      ],
+      [
+        "AoB Plants",
+        1
+      ],
+      [
+        "Aphasiology",
+        1
+      ],
+      [
+        "Apoptosis",
+        1
+      ],
+      [
+        "Applied Biochemistry and Biotechnology",
+        1
+      ],
+      [
+        "Applied Cognitive Psychology",
+        1
+      ],
+      [
+        "Applied and Environmental Microbiology",
+        1
+      ],
+      [
+        "Applied Magnetic Resonance",
+        1
+      ],
+      [
+        "Applied Microbiology and Biotechnology",
+        1
+      ],
+      [
+        "Applied Psychophysiology and Biofeedback",
+        1
+      ],
+      [
+        "Applied Radiation and Isotopes",
+        1
+      ],
+      [
+        "Applied Research in Quality of Life",
+        1
+      ],
+      [
+        "Archives of Biochemistry and Biophysics",
+        1
+      ],
+      [
+        "Archives of Disease in Childhood",
+        1
+      ],
+      [
+        "Archives of Disease in Childhood. Fetal and Neonatal Edition",
+        1
+      ],
+      [
+        "Archives of Drug Information",
+        1
+      ],
+      [
+        "Archives of Environmental Contamination and Toxicology",
+        1
+      ],
+      [
+        "Archives of Gynecology and Obstetrics",
+        1
+      ],
+      [
+        "Archivum Immunologiae et Therapiae Experimentalis",
+        1
+      ],
+      [
+        "Archives of Microbiology",
+        1
+      ],
+      [
+        "Archives of Oral Biology",
+        1
+      ],
+      [
+        "Archives of Orthopaedic and Trauma Surgery",
+        1
+      ],
+      [
+        "Archives of Sexual Behavior",
+        1
+      ],
+      [
+        "Archives of Toxicology",
+        1
+      ],
+      [
+        "Archives of Virology",
+        1
+      ],
+      [
+        "Archives of Women's Mental Health",
+        1
+      ],
+      [
+        "Archaea",
+        1
+      ],
+      [
+        "Artery Research",
+        1
+      ],
+      [
+        "Arthritis Care & Research",
+        1
+      ],
+      [
+        "Arthritis Research & Therapy",
+        1
+      ],
+      [
+        "Arthritis and Rheumatism",
+        1
+      ],
+      [
+        "Arthropod Structure & Development",
+        1
+      ],
+      [
+        "Artificial Intelligence",
+        1
+      ],
+      [
+        "Asia Pacific Family Medicine",
+        1
+      ],
+      [
+        "Asian Spine Journal",
+        1
+      ],
+      [
+        "Atherosclerosis",
+        1
+      ],
+      [
+        "Attention Deficit and Hyperactivity Disorders",
+        1
+      ],
+      [
+        "Attention, Perception & Psychophysics",
+        1
+      ],
+      [
+        "Audiology & Neurotology",
+        1
+      ],
+      [
+        "Australia and New Zealand Health Policy",
+        1
+      ],
+      [
+        "Australasian Physical & Engineering Sciences in Medicine",
+        1
+      ],
+      [
+        "Autoimmunity Reviews",
+        1
+      ],
+      [
+        "Autoimmune Diseases",
+        1
+      ],
+      [
+        "Autoimmunity",
+        1
+      ],
+      [
+        "Automated Experimentation",
+        1
+      ],
+      [
+        "Autonomic Neuroscience",
+        1
+      ],
+      [
+        "Avian Pathology",
+        1
+      ],
+      [
+        "Bjog",
+        1
+      ],
+      [
+        "BMC Anesthesiology",
+        1
+      ],
+      [
+        "BMC Biochemistry",
+        1
+      ],
+      [
+        "BMC Bioinformatics",
+        1
+      ],
+      [
+        "BMC Biology",
+        1
+      ],
+      [
+        "BMC Biophysics",
+        1
+      ],
+      [
+        "BMC Biotechnology",
+        1
+      ],
+      [
+        "BMC Blood Disorders",
+        1
+      ],
+      [
+        "BMC Cancer",
+        1
+      ],
+      [
+        "BMC Cardiovascular Disorders",
+        1
+      ],
+      [
+        "BMC Cell Biology",
+        1
+      ],
+      [
+        "BMC Chemical Biology",
+        1
+      ],
+      [
+        "BMC Clinical Pathology",
+        1
+      ],
+      [
+        "BMC Clinical Pharmacology",
+        1
+      ],
+      [
+        "BMC Complementary and Alternative Medicine",
+        1
+      ],
+      [
+        "BMC Dermatology",
+        1
+      ],
+      [
+        "BMC Developmental Biology",
+        1
+      ],
+      [
+        "BMC Ear, Nose, and Throat Disorders",
+        1
+      ],
+      [
+        "BMC Ecology",
+        1
+      ],
+      [
+        "BMC Emergency Medicine",
+        1
+      ],
+      [
+        "BMC Endocrine Disorders",
+        1
+      ],
+      [
+        "BMC Evolutionary Biology",
+        1
+      ],
+      [
+        "BMC Family Practice",
+        1
+      ],
+      [
+        "BMC Gastroenterology",
+        1
+      ],
+      [
+        "BMC Genetics",
+        1
+      ],
+      [
+        "BMC Genomics",
+        1
+      ],
+      [
+        "BMC Geriatrics",
+        1
+      ],
+      [
+        "BMC Health Services Research",
+        1
+      ],
+      [
+        "BMC Immunology",
+        1
+      ],
+      [
+        "BMC Infectious Diseases",
+        1
+      ],
+      [
+        "BMC International Health and Human Rights",
+        1
+      ],
+      [
+        "BMC Medicine",
+        1
+      ],
+      [
+        "BMC Medical Education",
+        1
+      ],
+      [
+        "BMC Medical Ethics",
+        1
+      ],
+      [
+        "BMC Medical Genetics",
+        1
+      ],
+      [
+        "BMC Medical Genomics",
+        1
+      ],
+      [
+        "BMC Medical Imaging",
+        1
+      ],
+      [
+        "BMC Medical Physics",
+        1
+      ],
+      [
+        "BMC Medical Research Methodology",
+        1
+      ],
+      [
+        "BMC Microbiology",
+        1
+      ],
+      [
+        "BMC Molecular Biology",
+        1
+      ],
+      [
+        "BMC Musculoskeletal Disorders",
+        1
+      ],
+      [
+        "BMC Nephrology",
+        1
+      ],
+      [
+        "BMC Neurology",
+        1
+      ],
+      [
+        "BMC Nuclear Medicine",
+        1
+      ],
+      [
+        "BMC Nursing",
+        1
+      ],
+      [
+        "BMC Ophthalmology",
+        1
+      ],
+      [
+        "BMC Oral Health",
+        1
+      ],
+      [
+        "BMC Palliative Care",
+        1
+      ],
+      [
+        "BMC Pediatrics",
+        1
+      ],
+      [
+        "BMC Pharmacology",
+        1
+      ],
+      [
+        "BMC Physiology",
+        1
+      ],
+      [
+        "BMC Plant Biology",
+        1
+      ],
+      [
+        "BMC Pregnancy and Childbirth",
+        1
+      ],
+      [
+        "BMC Psychiatry",
+        1
+      ],
+      [
+        "BMC Public Health",
+        1
+      ],
+      [
+        "BMC Pulmonary Medicine",
+        1
+      ],
+      [
+        "BMC Research Notes",
+        1
+      ],
+      [
+        "BMC Structural Biology",
+        1
+      ],
+      [
+        "BMC Surgery",
+        1
+      ],
+      [
+        "BMC Systems Biology",
+        1
+      ],
+      [
+        "BMC Urology",
+        1
+      ],
+      [
+        "BMC Veterinary Research",
+        1
+      ],
+      [
+        "BMC Women's Health",
+        1
+      ],
+      [
+        "BMJ : British Medical Journal",
+        1
+      ],
+      [
+        "BMJ Quality & Safety in Health Care",
+        1
+      ],
+      [
+        "Basic & Clinical Pharmacology & Toxicology",
+        1
+      ],
+      [
+        "Basic Research in Cardiology",
+        1
+      ],
+      [
+        "Behavioral and Brain Functions : BBF",
+        1
+      ],
+      [
+        "Behavioural Brain Research",
+        1
+      ],
+      [
+        "Behavioral Ecology",
+        1
+      ],
+      [
+        "Behavioral Ecology and Sociobiology",
+        1
+      ],
+      [
+        "Behavior Genetics",
+        1
+      ],
+      [
+        "Behavioral Neuroscience",
+        1
+      ],
+      [
+        "Behavioural Processes",
+        1
+      ],
+      [
+        "Behavior Research Methods",
+        1
+      ],
+      [
+        "Behaviour Research and Therapy",
+        1
+      ],
+      [
+        "Beilstein Journal of Organic Chemistry",
+        1
+      ],
+      [
+        "Best Practice & Research. Clinical Endocrinology & Metabolism",
+        1
+      ],
+      [
+        "Best Practice & Research. Clinical Rheumatology",
+        1
+      ],
+      [
+        "BioData Mining",
+        1
+      ],
+      [
+        "Bioanalytical Reviews",
+        1
+      ],
+      [
+        "Biocatalysis and Biotransformation",
+        1
+      ],
+      [
+        "Biochemical Genetics",
+        1
+      ],
+      [
+        "Biochemical Journal",
+        1
+      ],
+      [
+        "Biochemistry and Molecular Biology Education",
+        1
+      ],
+      [
+        "Biochemical Pharmacology",
+        1
+      ],
+      [
+        "Biochemistry Research International",
+        1
+      ],
+      [
+        "Biochemistry",
+        1
+      ],
+      [
+        "Biochimica et Biophysica Acta",
+        1
+      ],
+      [
+        "Biochimie",
+        1
+      ],
+      [
+        "Bioconjugate Chemistry",
+        1
+      ],
+      [
+        "Biodegradation",
+        1
+      ],
+      [
+        "Bioelectrochemistry (Amsterdam, Netherlands)",
+        1
+      ],
+      [
+        "Bioessays",
+        1
+      ],
+      [
+        "Bioethics",
+        1
+      ],
+      [
+        "Biogerontology",
+        1
+      ],
+      [
+        "Bioinformatics and Biology Insights",
+        1
+      ],
+      [
+        "Bioinformatics",
+        1
+      ],
+      [
+        "Bioinformation",
+        1
+      ],
+      [
+        "Bioinorganic Chemistry and Applications",
+        1
+      ],
+      [
+        "Biological Chemistry",
+        1
+      ],
+      [
+        "Biological Conservation",
+        1
+      ],
+      [
+        "Biological Cybernetics",
+        1
+      ],
+      [
+        "Biology Direct",
+        1
+      ],
+      [
+        "Biology & Philosophy",
+        1
+      ],
+      [
+        "Biological Procedures Online",
+        1
+      ],
+      [
+        "Biological Psychiatry",
+        1
+      ],
+      [
+        "Biological Psychology",
+        1
+      ],
+      [
+        "Biological Reviews of the Cambridge Philosophical Society",
+        1
+      ],
+      [
+        "Biology of Sex Differences",
+        1
+      ],
+      [
+        "Biological Trace Element Research",
+        1
+      ],
+      [
+        "Biologics : Targets & Therapy",
+        1
+      ],
+      [
+        "Biometrical Journal. Biometrische Zeitschrift",
+        1
+      ],
+      [
+        "Biomacromolecules",
+        1
+      ],
+      [
+        "Biomagnetic Research and Technology",
+        1
+      ],
+      [
+        "Biomarker Insights",
+        1
+      ],
+      [
+        "Biomarkers",
+        1
+      ],
+      [
+        "Biomaterials",
+        1
+      ],
+      [
+        "Biomechanics and Modeling in Mechanobiology",
+        1
+      ],
+      [
+        "Biomedical Digital Libraries",
+        1
+      ],
+      [
+        "BioMedical Engineering OnLine",
+        1
+      ],
+      [
+        "Biomedical Imaging and Intervention Journal",
+        1
+      ],
+      [
+        "Biomedical Microdevices",
+        1
+      ],
+      [
+        "Biomedical Optics Express",
+        1
+      ],
+      [
+        "Biometals",
+        1
+      ],
+      [
+        "Biomolecular Nmr Assignments",
+        1
+      ],
+      [
+        "Biophysical Chemistry",
+        1
+      ],
+      [
+        "Biophysical Journal",
+        1
+      ],
+      [
+        "Biophysical Reviews",
+        1
+      ],
+      [
+        "Biopolymers",
+        1
+      ],
+      [
+        "Bioprocess and Biosystems Engineering",
+        1
+      ],
+      [
+        "Biopsychosocial Medicine",
+        1
+      ],
+      [
+        "Bioresource Technology",
+        1
+      ],
+      [
+        "Bioscience Reports",
+        1
+      ],
+      [
+        "Biostatistics (Oxford, England)",
+        1
+      ],
+      [
+        "Biotechnology and Applied Biochemistry",
+        1
+      ],
+      [
+        "Biotechnology and Bioengineering",
+        1
+      ],
+      [
+        "Biotechnology for Biofuels",
+        1
+      ],
+      [
+        "Biotechnology Journal",
+        1
+      ],
+      [
+        "Biotechnology Letters",
+        1
+      ],
+      [
+        "Biotechnology Research International",
+        1
+      ],
+      [
+        "Birth Defects Research. Part B, Developmental and Reproductive Toxicology",
+        1
+      ],
+      [
+        "Blood",
+        1
+      ],
+      [
+        "Blood Pressure",
+        1
+      ],
+      [
+        "Bone",
+        1
+      ],
+      [
+        "Bone Marrow Transplantation",
+        1
+      ],
+      [
+        "BJA: British Journal of Anaesthesia",
+        1
+      ],
+      [
+        "British Journal of Cancer",
+        1
+      ],
+      [
+        "British Journal of Clinical Pharmacology",
+        1
+      ],
+      [
+        "The British Journal of Dermatology",
+        1
+      ],
+      [
+        "British Journal of Haematology",
+        1
+      ],
+      [
+        "British Journal of Neurosurgery",
+        1
+      ],
+      [
+        "The British Journal of Nutrition",
+        1
+      ],
+      [
+        "The British Journal of Ophthalmology",
+        1
+      ],
+      [
+        "British Journal of Pharmacology",
+        1
+      ],
+      [
+        "British Journal of Sports Medicine",
+        1
+      ],
+      [
+        "Brain",
+        1
+      ],
+      [
+        "Brain, Behavior, and Immunity",
+        1
+      ],
+      [
+        "Brain Cell Biology",
+        1
+      ],
+      [
+        "Brain and Cognition",
+        1
+      ],
+      [
+        "Brain Imaging and Behavior",
+        1
+      ],
+      [
+        "Brain Injury",
+        1
+      ],
+      [
+        "Brain Pathology (Zurich, Switzerland)",
+        1
+      ],
+      [
+        "Brain Research",
+        1
+      ],
+      [
+        "Brain Structure & Function",
+        1
+      ],
+      [
+        "Brain Topography",
+        1
+      ],
+      [
+        "Breast (Edinburgh, Scotland)",
+        1
+      ],
+      [
+        "Breast Cancer : Basic and Clinical Research",
+        1
+      ],
+      [
+        "Breast Cancer (Tokyo, Japan)",
+        1
+      ],
+      [
+        "Breast Cancer Research : BCR",
+        1
+      ],
+      [
+        "Breast Cancer Research and Treatment",
+        1
+      ],
+      [
+        "Briefings in Functional Genomics and Proteomics",
+        1
+      ],
+      [
+        "Bulletin of Environmental Contamination and Toxicology",
+        1
+      ],
+      [
+        "Bulletin of the History of Medicine",
+        1
+      ],
+      [
+        "Bulletin of Mathematical Biology",
+        1
+      ],
+      [
+        "CNS & Neurological Disorders Drug Targets",
+        1
+      ],
+      [
+        "CNS Neuroscience & Therapeutics",
+        1
+      ],
+      [
+        "COPD",
+        1
+      ],
+      [
+        "The California Journal of Emergency Medicine",
+        1
+      ],
+      [
+        "Calcified Tissue International",
+        1
+      ],
+      [
+        "Canadian Journal of Anaesthesia",
+        1
+      ],
+      [
+        "Cancer",
+        1
+      ],
+      [
+        "Cancer Causes & Control",
+        1
+      ],
+      [
+        "Cancer Cell",
+        1
+      ],
+      [
+        "Cancer Cell International",
+        1
+      ],
+      [
+        "Cancer Chemotherapy and Pharmacology",
+        1
+      ],
+      [
+        "Cancer Gene Therapy",
+        1
+      ],
+      [
+        "Cancer Immunology, Immunotherapy",
+        1
+      ],
+      [
+        "Cancer Investigation",
+        1
+      ],
+      [
+        "Cancer Letters",
+        1
+      ],
+      [
+        "Cancer Management and Research",
+        1
+      ],
+      [
+        "Cancer Metastasis Reviews",
+        1
+      ],
+      [
+        "Cancer Microenvironment",
+        1
+      ],
+      [
+        "Cancer Research and Treatment : Official Journal of Korean Cancer Association",
+        1
+      ],
+      [
+        "Carbohydrate Research",
+        1
+      ],
+      [
+        "Carcinogenesis",
+        1
+      ],
+      [
+        "Cardiology Research and Practice",
+        1
+      ],
+      [
+        "Cardiovascular Diabetology",
+        1
+      ],
+      [
+        "Cardiovascular Engineering (Dordrecht, Netherlands)",
+        1
+      ],
+      [
+        "Cardiovascular Engineering and Technology",
+        1
+      ],
+      [
+        "Cardiovascular & Hematological Agents in Medicinal Chemistry",
+        1
+      ],
+      [
+        "Cardiovascular and Interventional Radiology",
+        1
+      ],
+      [
+        "Cardiovascular Research",
+        1
+      ],
+      [
+        "Cardiovascular Therapeutics",
+        1
+      ],
+      [
+        "Cardiovascular Toxicology",
+        1
+      ],
+      [
+        "Cardiovascular Ultrasound",
+        1
+      ],
+      [
+        "Caries Research",
+        1
+      ],
+      [
+        "Case Reports in Dermatology",
+        1
+      ],
+      [
+        "Case Reports in Gastroenterology",
+        1
+      ],
+      [
+        "Case Reports in Neurology",
+        1
+      ],
+      [
+        "Case Reports in Oncology",
+        1
+      ],
+      [
+        "Case Reports in Medicine",
+        1
+      ],
+      [
+        "Case Reports in Ophthalmology",
+        1
+      ],
+      [
+        "Cases Journal",
+        1
+      ],
+      [
+        "Cell",
+        1
+      ],
+      [
+        "Cell Biochemistry and Biophysics",
+        1
+      ],
+      [
+        "Cell Biology and Toxicology",
+        1
+      ],
+      [
+        "Cell & Bioscience",
+        1
+      ],
+      [
+        "Cell Calcium",
+        1
+      ],
+      [
+        "Cell & Chromosome",
+        1
+      ],
+      [
+        "Cell Communication & Adhesion",
+        1
+      ],
+      [
+        "Cell Communication and Signaling : CCS",
+        1
+      ],
+      [
+        "Cell Death & Disease",
+        1
+      ],
+      [
+        "Cell Division",
+        1
+      ],
+      [
+        "Cellular Immunology",
+        1
+      ],
+      [
+        "Cell Metabolism",
+        1
+      ],
+      [
+        "Cellular Microbiology",
+        1
+      ],
+      [
+        "Cellular and Molecular Bioengineering",
+        1
+      ],
+      [
+        "Cellular and Molecular Life Sciences",
+        1
+      ],
+      [
+        "Cellular and Molecular Neurobiology",
+        1
+      ],
+      [
+        "Cell Motility and the Cytoskeleton",
+        1
+      ],
+      [
+        "Cellular Oncology (Dordrecht)",
+        1
+      ],
+      [
+        "Cell Proliferation",
+        1
+      ],
+      [
+        "Cellular Signalling",
+        1
+      ],
+      [
+        "Cell Stem Cell",
+        1
+      ],
+      [
+        "Cell and Tissue Banking",
+        1
+      ],
+      [
+        "Cell and Tissue Research",
+        1
+      ],
+      [
+        "Cells, Tissues, Organs",
+        1
+      ],
+      [
+        "Cephalalgia",
+        1
+      ],
+      [
+        "Cerebral Cortex (New York, NY)",
+        1
+      ],
+      [
+        "Cerebellum (London, England)",
+        1
+      ],
+      [
+        "Cerebrospinal Fluid Research",
+        1
+      ],
+      [
+        "Cerebrovascular Diseases (Basel, Switzerland)",
+        1
+      ],
+      [
+        "Chemmedchem",
+        1
+      ],
+      [
+        "Chemistry & Biology",
+        1
+      ],
+      [
+        "Chemical Biology & Drug Design",
+        1
+      ],
+      [
+        "Chemistry Central Journal",
+        1
+      ],
+      [
+        "Chemical Geology",
+        1
+      ],
+      [
+        "Chemistry of Materials",
+        1
+      ],
+      [
+        "Chemical Physics",
+        1
+      ],
+      [
+        "Chemistry and Physics of Lipids",
+        1
+      ],
+      [
+        "Chemical Research in Toxicology",
+        1
+      ],
+      [
+        "Chemical Reviews",
+        1
+      ],
+      [
+        "Chemical Senses",
+        1
+      ],
+      [
+        "Chemistry (Weinheim an Der Bergstrasse, Germany)",
+        1
+      ],
+      [
+        "Chemoecology",
+        1
+      ],
+      [
+        "Chemosensory Perception",
+        1
+      ],
+      [
+        "Chemphyschem",
+        1
+      ],
+      [
+        "Chest",
+        1
+      ],
+      [
+        "Child and Adolescent Psychiatry and Mental Health",
+        1
+      ],
+      [
+        "Child & Adolescent Social Work Journal",
+        1
+      ],
+      [
+        "Child",
+        1
+      ],
+      [
+        "Child Development",
+        1
+      ],
+      [
+        "Child Indicators Research",
+        1
+      ],
+      [
+        "Child Psychiatry and Human Development",
+        1
+      ],
+      [
+        "Child & Youth Care Forum",
+        1
+      ],
+      [
+        "Child's Nervous System",
+        1
+      ],
+      [
+        "Chinese Medicine",
+        1
+      ],
+      [
+        "Chirality",
+        1
+      ],
+      [
+        "Chiropractic & Manual Therapies",
+        1
+      ],
+      [
+        "Chiropractic & Osteopathy",
+        1
+      ],
+      [
+        "Cholesterol",
+        1
+      ],
+      [
+        "Chromatographia",
+        1
+      ],
+      [
+        "Chromosoma",
+        1
+      ],
+      [
+        "Chromosome Research",
+        1
+      ],
+      [
+        "Climacteric",
+        1
+      ],
+      [
+        "Clinical Anatomy (New York, N.y.)",
+        1
+      ],
+      [
+        "Clinical Autonomic Research",
+        1
+      ],
+      [
+        "Clinics in Chest Medicine",
+        1
+      ],
+      [
+        "Clinical Child and Family Psychology Review",
+        1
+      ],
+      [
+        "Clinical, Cosmetic and Investigational Dermatology",
+        1
+      ],
+      [
+        "Clinical and Developmental Immunology",
+        1
+      ],
+      [
+        "Clinical Endocrinology",
+        1
+      ],
+      [
+        "Clinical Epidemiology",
+        1
+      ],
+      [
+        "Clinical Epigenetics",
+        1
+      ],
+      [
+        "Clinical Ethics",
+        1
+      ],
+      [
+        "Clinical and Experimental Allergy",
+        1
+      ],
+      [
+        "Clinical and Experimental Gastroenterology",
+        1
+      ],
+      [
+        "Clinical and Experimental Hypertension",
+        1
+      ],
+      [
+        "Clinical and Experimental Medicine",
+        1
+      ],
+      [
+        "Clinical & Experimental Metastasis",
+        1
+      ],
+      [
+        "Clinical and Experimental Nephrology",
+        1
+      ],
+      [
+        "Clinical and Experimental Otorhinolaryngology",
+        1
+      ],
+      [
+        "Clinical and Experimental Pharmacology & Physiology",
+        1
+      ],
+      [
+        "Clinical Immunology (Orlando, Fla.)",
+        1
+      ],
+      [
+        "Clinical Interventions in Aging",
+        1
+      ],
+      [
+        "Clinical and Laboratory Haematology",
+        1
+      ],
+      [
+        "Clinical medicine. Cardiology",
+        1
+      ],
+      [
+        "Clinical Medicine. Circulatory, Respiratory and Pulmonary Medicine",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Arthritis and Musculoskeletal Disorders",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Cardiology",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Case Reports",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Circulatory, Respiratory and Pulmonary Medicine",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Oncology",
+        1
+      ],
+      [
+        "Clinical Medicine Insights. Pathology",
+        1
+      ],
+      [
+        "Clinical Medicine. Oncology",
+        1
+      ],
+      [
+        "Clinical Medicine. Pathology",
+        1
+      ],
+      [
+        "Clinical and Molecular Allergy : CMA",
+        1
+      ],
+      [
+        "Clinical Neurophysiology",
+        1
+      ],
+      [
+        "The Clinical Neuropsychologist",
+        1
+      ],
+      [
+        "Clinical Neuroradiology",
+        1
+      ],
+      [
+        "Clinical Oncology (Royal College of Radiologists (Great Britain)",
+        1
+      ],
+      [
+        "Clinical Ophthalmology (Auckland, N.Z.)",
+        1
+      ],
+      [
+        "Clinical Oral Investigations",
+        1
+      ],
+      [
+        "Clinical Orthopaedics and Related Research",
+        1
+      ],
+      [
+        "Clinics in Orthopedic Surgery",
+        1
+      ],
+      [
+        "Clinical Physiology and Functional Imaging",
+        1
+      ],
+      [
+        "Clinical Practice and Epidemiology in Mental Health : CP & EMH",
+        1
+      ],
+      [
+        "Clinical Proteomics",
+        1
+      ],
+      [
+        "Clinical Psychology Review",
+        1
+      ],
+      [
+        "Clinical Rehabilitation",
+        1
+      ],
+      [
+        "Clinical Research in Cardiology",
+        1
+      ],
+      [
+        "Clinical Reviews in Allergy & Immunology",
+        1
+      ],
+      [
+        "Clinical Rheumatology",
+        1
+      ],
+      [
+        "Clinical Science (London, England : 1979)",
+        1
+      ],
+      [
+        "Clinical Social Work Journal",
+        1
+      ],
+      [
+        "Clinical Toxicology (Philadelphia, Pa.)",
+        1
+      ],
+      [
+        "Clinical and Vaccine Immunology : CVI",
+        1
+      ],
+      [
+        "Clinics",
+        1
+      ],
+      [
+        "Cognitive, Affective & Behavioral Neuroscience",
+        1
+      ],
+      [
+        "Cognitive Behaviour Therapy",
+        1
+      ],
+      [
+        "Cognitive Development",
+        1
+      ],
+      [
+        "Cognition & Emotion",
+        1
+      ],
+      [
+        "Cognitive Neurodynamics",
+        1
+      ],
+      [
+        "Cognitive Neuropsychology",
+        1
+      ],
+      [
+        "Cognitive Neuroscience",
+        1
+      ],
+      [
+        "Cognitive Processing",
+        1
+      ],
+      [
+        "Cognitive Psychology",
+        1
+      ],
+      [
+        "Cognitive Computation",
+        1
+      ],
+      [
+        "Cognitive Therapy and Research",
+        1
+      ],
+      [
+        "Cognition",
+        1
+      ],
+      [
+        "Colloid and Polymer Science",
+        1
+      ],
+      [
+        "Colloids and Surfaces. A, Physicochemical and Engineering Aspects",
+        1
+      ],
+      [
+        "Colorectal Disease",
+        1
+      ],
+      [
+        "Combinatorial Chemistry & High Throughput Screening",
+        1
+      ],
+      [
+        "Community Dentistry and Oral Epidemiology",
+        1
+      ],
+      [
+        "Community Mental Health Journal",
+        1
+      ],
+      [
+        "Comparative and Functional Genomics",
+        1
+      ],
+      [
+        "Comparative Hepatology",
+        1
+      ],
+      [
+        "Complementary Therapies in Clinical Practice",
+        1
+      ],
+      [
+        "Complementary Therapies in Medicine",
+        1
+      ],
+      [
+        "Computers & Geosciences",
+        1
+      ],
+      [
+        "Computers & Graphics",
+        1
+      ],
+      [
+        "Computational Intelligence and Neuroscience",
+        1
+      ],
+      [
+        "Computational and Mathematical Methods in Medicine",
+        1
+      ],
+      [
+        "Computer Physics Communications",
+        1
+      ],
+      [
+        "Conflict and Health",
+        1
+      ],
+      [
+        "Connective Tissue Research",
+        1
+      ],
+      [
+        "Consciousness and Cognition",
+        1
+      ],
+      [
+        "Conservation Biology",
+        1
+      ],
+      [
+        "Contemporary Clinical Trials",
+        1
+      ],
+      [
+        "Contemporary Family Therapy",
+        1
+      ],
+      [
+        "Core Evidence",
+        1
+      ],
+      [
+        "Cortex; a Journal Devoted to the Study of the Nervous System and Behavior",
+        1
+      ],
+      [
+        "Cost Effectiveness and Resource Allocation : C/E",
+        1
+      ],
+      [
+        "Cough (London, England)",
+        1
+      ],
+      [
+        "Criminology & Criminal Justice",
+        1
+      ],
+      [
+        "Critical Care",
+        1
+      ],
+      [
+        "Critical Care Research and Practice",
+        1
+      ],
+      [
+        "Critical Public Health",
+        1
+      ],
+      [
+        "Critical Reviews in Biochemistry and Molecular Biology",
+        1
+      ],
+      [
+        "Critical Reviews in Toxicology",
+        1
+      ],
+      [
+        "Critical Ultrasound Journal",
+        1
+      ],
+      [
+        "Crystal Growth & Design",
+        1
+      ],
+      [
+        "Culture, Health & Sexuality",
+        1
+      ],
+      [
+        "Current Allergy and Asthma Reports",
+        1
+      ],
+      [
+        "Current Alzheimer Research",
+        1
+      ],
+      [
+        "Current Atherosclerosis Reports",
+        1
+      ],
+      [
+        "Current Bladder Dysfunction Reports",
+        1
+      ],
+      [
+        "Current Breast Cancer Reports",
+        1
+      ],
+      [
+        "Current Cardiology Reports",
+        1
+      ],
+      [
+        "Current Cardiology Reviews",
+        1
+      ],
+      [
+        "Current Cardiovascular Imaging Reports",
+        1
+      ],
+      [
+        "Current Cardiovascular Risk Reports",
+        1
+      ],
+      [
+        "Current Chemical Genomics",
+        1
+      ],
+      [
+        "Current Clinical Pharmacology",
+        1
+      ],
+      [
+        "Current Colorectal Cancer Reports",
+        1
+      ],
+      [
+        "Current Controlled Trials in Cardiovascular Medicine",
+        1
+      ],
+      [
+        "Current Diabetes Reports",
+        1
+      ],
+      [
+        "Current Diabetes Reviews",
+        1
+      ],
+      [
+        "Current Directions in Psychological Science",
+        1
+      ],
+      [
+        "Current Drug Discovery Technologies",
+        1
+      ],
+      [
+        "Current Drug Metabolism",
+        1
+      ],
+      [
+        "Current Eye Research",
+        1
+      ],
+      [
+        "Current Fungal Infection Reports",
+        1
+      ],
+      [
+        "Current Gastroenterology Reports",
+        1
+      ],
+      [
+        "Current Gene Therapy",
+        1
+      ],
+      [
+        "Current Genetics",
+        1
+      ],
+      [
+        "Current Genomics",
+        1
+      ],
+      [
+        "Current Gerontology and Geriatrics Research",
+        1
+      ],
+      [
+        "Current HIV/AIDS Reports",
+        1
+      ],
+      [
+        "Current Heart Failure Reports",
+        1
+      ],
+      [
+        "Current Hematologic Malignancy Reports",
+        1
+      ],
+      [
+        "Current Hepatitis Reports",
+        1
+      ],
+      [
+        "Current Hypertension Reports",
+        1
+      ],
+      [
+        "Current Infectious Disease Reports",
+        1
+      ],
+      [
+        "Current Medicinal Chemistry",
+        1
+      ],
+      [
+        "Current Microbiology",
+        1
+      ],
+      [
+        "Current Neurology and Neuroscience Reports",
+        1
+      ],
+      [
+        "Current Neuropharmacology",
+        1
+      ],
+      [
+        "Current Oncology",
+        1
+      ],
+      [
+        "Current Oncology Reports",
+        1
+      ],
+      [
+        "Current Opinion in Cell Biology",
+        1
+      ],
+      [
+        "Current Opinion in Chemical Biology",
+        1
+      ],
+      [
+        "Current Opinion in Genetics & Development",
+        1
+      ],
+      [
+        "Current Opinion in Immunology",
+        1
+      ],
+      [
+        "Current Opinion in Microbiology",
+        1
+      ],
+      [
+        "Current Opinion in Pharmacology",
+        1
+      ],
+      [
+        "Current Opinion in Structural Biology",
+        1
+      ],
+      [
+        "Current Osteoporosis Reports",
+        1
+      ],
+      [
+        "Current Pain and Headache Reports",
+        1
+      ],
+      [
+        "Current Pharmaceutical Design",
+        1
+      ],
+      [
+        "Current Psychiatry Reports",
+        1
+      ],
+      [
+        "Current Psychology (New Brunswick, N.j.)",
+        1
+      ],
+      [
+        "Current Reviews in Musculoskeletal Medicine",
+        1
+      ],
+      [
+        "Current Rheumatology Reports",
+        1
+      ],
+      [
+        "Current Treatment Options in Cardiovascular Medicine",
+        1
+      ],
+      [
+        "Current Treatment Options in Neurology",
+        1
+      ],
+      [
+        "Current Treatment Options in Oncology",
+        1
+      ],
+      [
+        "Current Urology Reports",
+        1
+      ],
+      [
+        "Cutaneous and Ocular Toxicology",
+        1
+      ],
+      [
+        "Cytogenetic and Genome Research",
+        1
+      ],
+      [
+        "CytoJournal",
+        1
+      ],
+      [
+        "Cytokine",
+        1
+      ],
+      [
+        "Cytokine & Growth Factor Reviews",
+        1
+      ],
+      [
+        "Cytometry",
+        1
+      ],
+      [
+        "Cytopathology",
+        1
+      ],
+      [
+        "Cytoskeleton (Hoboken, N.j.)",
+        1
+      ],
+      [
+        "Cytotechnology",
+        1
+      ],
+      [
+        "DNA Repair",
+        1
+      ],
+      [
+        "DNA Research: An International Journal for Rapid Publication of Reports on Genes and Genomes",
+        1
+      ],
+      [
+        "Database: The Journal of Biological Databases and Curation",
+        1
+      ],
+      [
+        "Deep-Sea Research. Part Ii, Topical Studies in Oceanography",
+        1
+      ],
+      [
+        "Dementia and Geriatric Cognitive Disorders",
+        1
+      ],
+      [
+        "Demography",
+        1
+      ],
+      [
+        "Depression and Anxiety",
+        1
+      ],
+      [
+        "Depression Research and Treatment",
+        1
+      ],
+      [
+        "Dermato-endocrinology",
+        1
+      ],
+      [
+        "Dermatology Research and Practice",
+        1
+      ],
+      [
+        "Developmental Biology",
+        1
+      ],
+      [
+        "Developmental Cell",
+        1
+      ],
+      [
+        "Developmental Dynamics",
+        1
+      ],
+      [
+        "Development Genes and Evolution",
+        1
+      ],
+      [
+        "Developmental Immunology",
+        1
+      ],
+      [
+        "Developmental Medicine and Child Neurology",
+        1
+      ],
+      [
+        "Developmental Psychobiology",
+        1
+      ],
+      [
+        "Developmental Science",
+        1
+      ],
+      [
+        "Diabetic Medicine",
+        1
+      ],
+      [
+        "Diabetes/Metabolism Research and Reviews",
+        1
+      ],
+      [
+        "Diabetes, Metabolic Syndrome and Obesity: Targets and Therapy",
+        1
+      ],
+      [
+        "Diabetes, Obesity & Metabolism",
+        1
+      ],
+      [
+        "Diabetes Research and Clinical Practice",
+        1
+      ],
+      [
+        "Diabetes Therapy",
+        1
+      ],
+      [
+        "Diabetology & Metabolic Syndrome",
+        1
+      ],
+      [
+        "Diabetologia",
+        1
+      ],
+      [
+        "Diagnostic Pathology",
+        1
+      ],
+      [
+        "Diagnostic and Therapeutic Endoscopy",
+        1
+      ],
+      [
+        "Differentiation; Research in Biological Diversity",
+        1
+      ],
+      [
+        "Digestive Diseases and Sciences",
+        1
+      ],
+      [
+        "Diseases of the Colon and Rectum",
+        1
+      ],
+      [
+        "Disability and Rehabilitation",
+        1
+      ],
+      [
+        "Documenta Ophthalmologica. Advances in Ophthalmology",
+        1
+      ],
+      [
+        "Domestic Animal Endocrinology",
+        1
+      ],
+      [
+        "Drug Delivery",
+        1
+      ],
+      [
+        "Drug Delivery and Translational Research",
+        1
+      ],
+      [
+        "Drug Design, Development and Therapy",
+        1
+      ],
+      [
+        "Drug Development and Industrial Pharmacy",
+        1
+      ],
+      [
+        "Drug Development Research",
+        1
+      ],
+      [
+        "Drug Discovery Today",
+        1
+      ],
+      [
+        "Drug, Healthcare and Patient Safety",
+        1
+      ],
+      [
+        "Dynamic Medicine : DM",
+        1
+      ],
+      [
+        "Dysphagia",
+        1
+      ],
+      [
+        "The EMBO Journal",
+        1
+      ],
+      [
+        "EMBO Molecular Medicine",
+        1
+      ],
+      [
+        "EMBO Reports",
+        1
+      ],
+      [
+        "The Epma Journal",
+        1
+      ],
+      [
+        "EURASIP Journal on Bioinformatics and Systems Biology",
+        1
+      ],
+      [
+        "Early Human Development",
+        1
+      ],
+      [
+        "Ecography",
+        1
+      ],
+      [
+        "Ecohealth",
+        1
+      ],
+      [
+        "Ecological Economics",
+        1
+      ],
+      [
+        "Economic Botany",
+        1
+      ],
+      [
+        "The Economic History Review",
+        1
+      ],
+      [
+        "Economic Modelling",
+        1
+      ],
+      [
+        "Ecotoxicology (London, England)",
+        1
+      ],
+      [
+        "Electrolytes & Blood Pressure : E & BP",
+        1
+      ],
+      [
+        "Electromagnetic Biology and Medicine",
+        1
+      ],
+      [
+        "Electrophoresis",
+        1
+      ],
+      [
+        "Emergency Medicine Journal : EMJ",
+        1
+      ],
+      [
+        "Emergency Radiology",
+        1
+      ],
+      [
+        "Emerging Themes in Epidemiology",
+        1
+      ],
+      [
+        "Emotion (Washington, D.C.)",
+        1
+      ],
+      [
+        "Endocrine Pathology",
+        1
+      ],
+      [
+        "Endocrine-Related Cancer",
+        1
+      ],
+      [
+        "Endocrinology",
+        1
+      ],
+      [
+        "Endothelium",
+        1
+      ],
+      [
+        "Energy & Fuels",
+        1
+      ],
+      [
+        "Energy Policy",
+        1
+      ],
+      [
+        "Engineering Fracture Mechanics",
+        1
+      ],
+      [
+        "Environmental Chemistry Letters",
+        1
+      ],
+      [
+        "Environmental Health",
+        1
+      ],
+      [
+        "Environmental Health Perspectives",
+        1
+      ],
+      [
+        "Environmental Health and Preventive Medicine",
+        1
+      ],
+      [
+        "Environmental Management",
+        1
+      ],
+      [
+        "Environmental Microbiology",
+        1
+      ],
+      [
+        "Environmental Microbiology Reports",
+        1
+      ],
+      [
+        "Environmental and Molecular Mutagenesis",
+        1
+      ],
+      [
+        "Environmental Monitoring and Assessment",
+        1
+      ],
+      [
+        "Environmental Research",
+        1
+      ],
+      [
+        "Environmental Science and Pollution Research International",
+        1
+      ],
+      [
+        "Environmental Science & Technology",
+        1
+      ],
+      [
+        "Enzyme and Microbial Technology",
+        1
+      ],
+      [
+        "Enzyme Research",
+        1
+      ],
+      [
+        "Epidemics",
+        1
+      ],
+      [
+        "Epidemiology and Health",
+        1
+      ],
+      [
+        "Epidemiology and Infection",
+        1
+      ],
+      [
+        "Epidemiologic Perspectives & Innovations : EP+I",
+        1
+      ],
+      [
+        "Epidemiologic Reviews",
+        1
+      ],
+      [
+        "Epilepsia",
+        1
+      ],
+      [
+        "Epilepsy Research",
+        1
+      ],
+      [
+        "Eplasty",
+        1
+      ],
+      [
+        "Ethik in Der Medizin",
+        1
+      ],
+      [
+        "Eukaryotic Cell",
+        1
+      ],
+      [
+        "European Addiction Research",
+        1
+      ],
+      [
+        "European Biophysics Journal",
+        1
+      ],
+      [
+        "European Child & Adolescent Psychiatry",
+        1
+      ],
+      [
+        "European Heart Journal",
+        1
+      ],
+      [
+        "European Journal of Ageing",
+        1
+      ],
+      [
+        "European Journal of Cancer",
+        1
+      ],
+      [
+        "European Journal of Cancer Care",
+        1
+      ],
+      [
+        "European Journal of Cardio-Thoracic Surgery",
+        1
+      ],
+      [
+        "European Journal of Cardiovascular Nursing",
+        1
+      ],
+      [
+        "European Journal of Clinical Investigation",
+        1
+      ],
+      [
+        "European Journal of Clinical Microbiology & Infectious Diseases",
+        1
+      ],
+      [
+        "European Journal of Clinical Nutrition",
+        1
+      ],
+      [
+        "European Journal of Clinical Pharmacology",
+        1
+      ],
+      [
+        "The European Journal of Cognitive Psychology",
+        1
+      ],
+      [
+        "European Journal of Dentistry",
+        1
+      ],
+      [
+        "The European Journal of Developmental Psychology",
+        1
+      ],
+      [
+        "European Journal of Drug Metabolism and Pharmacokinetics",
+        1
+      ],
+      [
+        "European Journal of Echocardiography",
+        1
+      ],
+      [
+        "European Journal of Endocrinology",
+        1
+      ],
+      [
+        "European Journal of Epidemiology",
+        1
+      ],
+      [
+        "The European Journal of General Practice",
+        1
+      ],
+      [
+        "The European Journal of Health Economics",
+        1
+      ],
+      [
+        "European Journal of Heart Failure",
+        1
+      ],
+      [
+        "European Journal of Immunology",
+        1
+      ],
+      [
+        "European Journal of Medicinal Chemistry",
+        1
+      ],
+      [
+        "European Journal of Medical Genetics",
+        1
+      ],
+      [
+        "The European Journal of Neuroscience",
+        1
+      ],
+      [
+        "European Journal of Nuclear Medicine and Molecular Imaging",
+        1
+      ],
+      [
+        "European Journal of Nutrition",
+        1
+      ],
+      [
+        "European Journal of Oncology Nursing",
+        1
+      ],
+      [
+        "European Journal of Operational Research",
+        1
+      ],
+      [
+        "The European Journal of Orthodontics",
+        1
+      ],
+      [
+        "European Journal of Pain (London, England)",
+        1
+      ],
+      [
+        "European Journal of Pediatrics",
+        1
+      ],
+      [
+        "European Journal of Pharmaceutical Sciences",
+        1
+      ],
+      [
+        "European Journal of Pharmacology",
+        1
+      ],
+      [
+        "European Journal of Plastic Surgery",
+        1
+      ],
+      [
+        "European Journal of Population",
+        1
+      ],
+      [
+        "European Journal of Protistology",
+        1
+      ],
+      [
+        "The European Journal of Public Health",
+        1
+      ],
+      [
+        "European Neuropsychopharmacology",
+        1
+      ],
+      [
+        "The European Physical Journal. E, Soft Matter",
+        1
+      ],
+      [
+        "European Radiology",
+        1
+      ],
+      [
+        "European Review of Aging and Physical Activity",
+        1
+      ],
+      [
+        "European Spine Journal",
+        1
+      ],
+      [
+        "Europace",
+        1
+      ],
+      [
+        "Evaluation and Program Planning",
+        1
+      ],
+      [
+        "Evidence-based Complementary and Alternative Medicine : eCAM",
+        1
+      ],
+      [
+        "EvoDevo",
+        1
+      ],
+      [
+        "Evolutionary Applications",
+        1
+      ],
+      [
+        "Evolutionary Bioinformatics Online",
+        1
+      ],
+      [
+        "Evolutionary Biology",
+        1
+      ],
+      [
+        "Evolution & Development",
+        1
+      ],
+      [
+        "Evolutionary Intelligence",
+        1
+      ],
+      [
+        "Evolution; International Journal of Organic Evolution",
+        1
+      ],
+      [
+        "Experimental & Applied Acarology",
+        1
+      ],
+      [
+        "Experimental Biology and Medicine (Maywood, N.j.)",
+        1
+      ],
+      [
+        "Experimental Brain Research. Experimentelle Hirnforschung. Experimentation Cerebrale",
+        1
+      ],
+      [
+        "Experimental Cell Research",
+        1
+      ],
+      [
+        "Experimental Dermatology",
+        1
+      ],
+      [
+        "Experimental Diabetes Research",
+        1
+      ],
+      [
+        "Experimental Eye Research",
+        1
+      ],
+      [
+        "Experimental Gerontology",
+        1
+      ],
+      [
+        "Experimental Hematology",
+        1
+      ],
+      [
+        "Experimental Lung Research",
+        1
+      ],
+      [
+        "Experimental Neurology",
+        1
+      ],
+      [
+        "Experimental Parasitology",
+        1
+      ],
+      [
+        "Experimental Physiology",
+        1
+      ],
+      [
+        "Experimental & Translational Stroke Medicine",
+        1
+      ],
+      [
+        "Expert Reviews in Molecular Medicine",
+        1
+      ],
+      [
+        "Extremophiles",
+        1
+      ],
+      [
+        "F1000 Biology Reports",
+        1
+      ],
+      [
+        "F1000 Medicine Reports",
+        1
+      ],
+      [
+        "The Febs Journal",
+        1
+      ],
+      [
+        "Fems Immunology and Medical Microbiology",
+        1
+      ],
+      [
+        "Fems Microbiology Ecology",
+        1
+      ],
+      [
+        "Fems Microbiology Letters",
+        1
+      ],
+      [
+        "Fems Microbiology Reviews",
+        1
+      ],
+      [
+        "Fems Yeast Research",
+        1
+      ],
+      [
+        "Familial Cancer",
+        1
+      ],
+      [
+        "Family Practice",
+        1
+      ],
+      [
+        "Fibrogenesis & Tissue Repair",
+        1
+      ],
+      [
+        "Filaria Journal",
+        1
+      ],
+      [
+        "Fish Physiology and Biochemistry",
+        1
+      ],
+      [
+        "Folia Microbiologica",
+        1
+      ],
+      [
+        "Food Additives & Contaminants. Part A, Chemistry, Analysis, Control, Exposure & Risk Assessment",
+        1
+      ],
+      [
+        "Food Biophysics",
+        1
+      ],
+      [
+        "Food and Chemical Toxicology",
+        1
+      ],
+      [
+        "Food and Environmental Virology",
+        1
+      ],
+      [
+        "Food & Nutrition Research",
+        1
+      ],
+      [
+        "Forest Ecology and Management",
+        1
+      ],
+      [
+        "Forensic Science International",
+        1
+      ],
+      [
+        "Forensic Science International. Genetics",
+        1
+      ],
+      [
+        "Forensic Science, Medicine, and Pathology",
+        1
+      ],
+      [
+        "Free Radical Biology & Medicine",
+        1
+      ],
+      [
+        "Free Radical Research",
+        1
+      ],
+      [
+        "Freshwater Biology",
+        1
+      ],
+      [
+        "Frontiers in Aging Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Behavioral Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Cellular Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Computational Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Evolutionary Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Human Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Integrative Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Molecular Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Neural Circuits",
+        1
+      ],
+      [
+        "Frontiers in Neuroanatomy",
+        1
+      ],
+      [
+        "Frontiers in Neuroenergetics",
+        1
+      ],
+      [
+        "Frontiers in Neuroengineering",
+        1
+      ],
+      [
+        "Frontiers in Neuroinformatics",
+        1
+      ],
+      [
+        "Frontiers in Neurology",
+        1
+      ],
+      [
+        "Frontiers in Neurorobotics",
+        1
+      ],
+      [
+        "Frontiers in Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Pharmacology",
+        1
+      ],
+      [
+        "Frontiers in Physiology",
+        1
+      ],
+      [
+        "Frontiers in Psychology",
+        1
+      ],
+      [
+        "Frontiers in Synaptic Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Systems Neuroscience",
+        1
+      ],
+      [
+        "Frontiers in Zoology",
+        1
+      ],
+      [
+        "Frontline Gastroenterology",
+        1
+      ],
+      [
+        "Functional & Integrative Genomics",
+        1
+      ],
+      [
+        "Fungal Genetics and Biology",
+        1
+      ],
+      [
+        "Gait & Posture",
+        1
+      ],
+      [
+        "Gastric Cancer",
+        1
+      ],
+      [
+        "Gene",
+        1
+      ],
+      [
+        "Gene Expression Patterns",
+        1
+      ],
+      [
+        "Gene Regulation and Systems Biology",
+        1
+      ],
+      [
+        "Gene Therapy",
+        1
+      ],
+      [
+        "Genes, Brain, and Behavior",
+        1
+      ],
+      [
+        "Genes & Cancer",
+        1
+      ],
+      [
+        "Genes to Cells",
+        1
+      ],
+      [
+        "Genes, Chromosomes & Cancer",
+        1
+      ],
+      [
+        "Genes and Immunity",
+        1
+      ],
+      [
+        "Genes & Nutrition",
+        1
+      ],
+      [
+        "Genetic Epidemiology",
+        1
+      ],
+      [
+        "Genetics and Molecular Biology",
+        1
+      ],
+      [
+        "Genetical Research",
+        1
+      ],
+      [
+        "Genetics, Selection, Evolution : GSE",
+        1
+      ],
+      [
+        "Genetic Vaccines and Therapy",
+        1
+      ],
+      [
+        "Genetica",
+        1
+      ],
+      [
+        "Genetics",
+        1
+      ],
+      [
+        "Genome Biology",
+        1
+      ],
+      [
+        "Genome Biology and Evolution",
+        1
+      ],
+      [
+        "Genome Integrity",
+        1
+      ],
+      [
+        "Genomics",
+        1
+      ],
+      [
+        "Geochemical Transactions",
+        1
+      ],
+      [
+        "Geomorphology (Amsterdam, Netherlands)",
+        1
+      ],
+      [
+        "GMS German Medical Science",
+        1
+      ],
+      [
+        "Glia",
+        1
+      ],
+      [
+        "Global Health Action",
+        1
+      ],
+      [
+        "Global Health Promotion",
+        1
+      ],
+      [
+        "Global Public Health",
+        1
+      ],
+      [
+        "Globalization and Health",
+        1
+      ],
+      [
+        "Glycobiology",
+        1
+      ],
+      [
+        "Graefe's Archive for Clinical and Experimental Ophthalmology",
+        1
+      ],
+      [
+        "Growth Factors (Chur, Switzerland)",
+        1
+      ],
+      [
+        "Gut",
+        1
+      ],
+      [
+        "Gut Pathogens",
+        1
+      ],
+      [
+        "Hec Forum",
+        1
+      ],
+      [
+        "HPB Surgery",
+        1
+      ],
+      [
+        "HSS Journal",
+        1
+      ],
+      [
+        "Haemophilia",
+        1
+      ],
+      [
+        "Hand (New York, N.Y.)",
+        1
+      ],
+      [
+        "Harm Reduction Journal",
+        1
+      ],
+      [
+        "Head & Face Medicine",
+        1
+      ],
+      [
+        "Head & Neck",
+        1
+      ],
+      [
+        "Head & Neck Oncology",
+        1
+      ],
+      [
+        "Head and Neck Pathology",
+        1
+      ],
+      [
+        "Health (London, England : 1997)",
+        1
+      ],
+      [
+        "Health Care Analysis",
+        1
+      ],
+      [
+        "Health Care Management Science",
+        1
+      ],
+      [
+        "Health Education Research",
+        1
+      ],
+      [
+        "Health Expectations",
+        1
+      ],
+      [
+        "Health Policy and Planning",
+        1
+      ],
+      [
+        "Health Promotion International",
+        1
+      ],
+      [
+        "Health and Quality of Life Outcomes",
+        1
+      ],
+      [
+        "Health Research Policy and Systems",
+        1
+      ],
+      [
+        "Health Services Research",
+        1
+      ],
+      [
+        "Hearing Research",
+        1
+      ],
+      [
+        "Heart",
+        1
+      ],
+      [
+        "Heart Failure Reviews",
+        1
+      ],
+      [
+        "Heart Rhythm",
+        1
+      ],
+      [
+        "Heart and Vessels",
+        1
+      ],
+      [
+        "Helicobacter",
+        1
+      ],
+      [
+        "Hematology (Amsterdam, Netherlands)",
+        1
+      ],
+      [
+        "Hemoglobin",
+        1
+      ],
+      [
+        "Hepatitis Research and Treatment",
+        1
+      ],
+      [
+        "Hepatology International",
+        1
+      ],
+      [
+        "Hepatology (Baltimore, Md.)",
+        1
+      ],
+      [
+        "Hereditary Cancer in Clinical Practice",
+        1
+      ],
+      [
+        "Hernia",
+        1
+      ],
+      [
+        "Herpesviridae",
+        1
+      ],
+      [
+        "Hippocampus",
+        1
+      ],
+      [
+        "Historical Journal (Cambridge, England)",
+        1
+      ],
+      [
+        "Histochemistry and Cell Biology",
+        1
+      ],
+      [
+        "Histopathology",
+        1
+      ],
+      [
+        "Hormones & Cancer",
+        1
+      ],
+      [
+        "The HUGO Journal",
+        1
+      ],
+      [
+        "Human Brain Mapping",
+        1
+      ],
+      [
+        "Human Cell",
+        1
+      ],
+      [
+        "Human Ecology",
+        1
+      ],
+      [
+        "Human & Experimental Toxicology",
+        1
+      ],
+      [
+        "Human Genetics",
+        1
+      ],
+      [
+        "Human Genomics and Proteomics : HGP",
+        1
+      ],
+      [
+        "Human Heredity",
+        1
+      ],
+      [
+        "Human Immunology",
+        1
+      ],
+      [
+        "Human Molecular Genetics",
+        1
+      ],
+      [
+        "Human Movement Science",
+        1
+      ],
+      [
+        "Human Mutation",
+        1
+      ],
+      [
+        "Human Nature (Hawthorne, N.y.)",
+        1
+      ],
+      [
+        "Human Pathology",
+        1
+      ],
+      [
+        "Human Psychopharmacology",
+        1
+      ],
+      [
+        "Human Reproduction (Oxford, England)",
+        1
+      ],
+      [
+        "Human Reproduction Update",
+        1
+      ],
+      [
+        "Human Resources for Health",
+        1
+      ],
+      [
+        "Hypertension in Pregnancy",
+        1
+      ],
+      [
+        "ISRN Obstetrics and Gynecology",
+        1
+      ],
+      [
+        "Immunity & Ageing : I & A",
+        1
+      ],
+      [
+        "Immune Network",
+        1
+      ],
+      [
+        "Immunity",
+        1
+      ],
+      [
+        "Immunobiology",
+        1
+      ],
+      [
+        "Immunological Investigations",
+        1
+      ],
+      [
+        "Immunology Letters",
+        1
+      ],
+      [
+        "Immunology",
+        1
+      ],
+      [
+        "Immunome Research",
+        1
+      ],
+      [
+        "Implementation Science : IS",
+        1
+      ],
+      [
+        "In Vitro Cellular & Developmental Biology. Animal",
+        1
+      ],
+      [
+        "In Vitro Cellular & Developmental Biology",
+        1
+      ],
+      [
+        "Indian Journal of Dermatology",
+        1
+      ],
+      [
+        "The Indian Journal of Medical Research",
+        1
+      ],
+      [
+        "Indian Journal of Nephrology",
+        1
+      ],
+      [
+        "Indian Journal of Pediatrics",
+        1
+      ],
+      [
+        "The Indian journal of surgery",
+        1
+      ],
+      [
+        "Information Retrieval",
+        1
+      ],
+      [
+        "Information Services & Use",
+        1
+      ],
+      [
+        "Infant Behavior & Development",
+        1
+      ],
+      [
+        "Infectious Agents and Cancer",
+        1
+      ],
+      [
+        "Infectious Diseases in Obstetrics and Gynecology",
+        1
+      ],
+      [
+        "Infection and drug resistance",
+        1
+      ],
+      [
+        "Infection, Genetics and Evolution",
+        1
+      ],
+      [
+        "Infection and Immunity",
+        1
+      ],
+      [
+        "Infection",
+        1
+      ],
+      [
+        "Inflammatory Bowel Diseases",
+        1
+      ],
+      [
+        "Inflammation Research",
+        1
+      ],
+      [
+        "Inflammation",
+        1
+      ],
+      [
+        "Influenza and Other Respiratory Viruses",
+        1
+      ],
+      [
+        "Inhalation Toxicology",
+        1
+      ],
+      [
+        "Injury Prevention",
+        1
+      ],
+      [
+        "Injury",
+        1
+      ],
+      [
+        "Inorganic Chemistry",
+        1
+      ],
+      [
+        "Insect Molecular Biology",
+        1
+      ],
+      [
+        "Insectes Sociaux",
+        1
+      ],
+      [
+        "International Archives of Medicine",
+        1
+      ],
+      [
+        "International Archives of Occupational and Environmental Health",
+        1
+      ],
+      [
+        "International Breastfeeding Journal",
+        1
+      ],
+      [
+        "International Dairy Journal",
+        1
+      ],
+      [
+        "International Endodontic Journal",
+        1
+      ],
+      [
+        "International Health",
+        1
+      ],
+      [
+        "International Immunology",
+        1
+      ],
+      [
+        "International Journal of Analytical Chemistry",
+        1
+      ],
+      [
+        "International Journal of Andrology",
+        1
+      ],
+      [
+        "International Journal of Audiology",
+        1
+      ],
+      [
+        "International Journal of Behavioral Medicine",
+        1
+      ],
+      [
+        "The International Journal of Behavioral Nutrition and Physical Activity",
+        1
+      ],
+      [
+        "The International Journal of Biochemistry & Cell Biology",
+        1
+      ],
+      [
+        "International Journal of Biological Sciences",
+        1
+      ],
+      [
+        "International Journal of Biomaterials",
+        1
+      ],
+      [
+        "International Journal of Biomedical Imaging",
+        1
+      ],
+      [
+        "International Journal of Biometeorology",
+        1
+      ],
+      [
+        "International Journal of Cancer. Journal International du Cancer",
+        1
+      ],
+      [
+        "International Journal of Cardiology",
+        1
+      ],
+      [
+        "The International Journal of Cardiovascular Imaging",
+        1
+      ],
+      [
+        "International Journal of Cell Biology",
+        1
+      ],
+      [
+        "International Journal of Chronic Obstructive Pulmonary Disease",
+        1
+      ],
+      [
+        "International Journal of Clinical Pharmacy",
+        1
+      ],
+      [
+        "International Journal of Clinical Practice",
+        1
+      ],
+      [
+        "International Journal of Dentistry",
+        1
+      ],
+      [
+        "International Journal of Emergency Medicine",
+        1
+      ],
+      [
+        "International Journal of Endocrinology",
+        1
+      ],
+      [
+        "International Journal of Environmental Research and Public Health",
+        1
+      ],
+      [
+        "International Journal for Equity in Health",
+        1
+      ],
+      [
+        "International Journal of Evolutionary Biology",
+        1
+      ],
+      [
+        "International Journal of Experimental Pathology",
+        1
+      ],
+      [
+        "International Journal of Fatigue",
+        1
+      ],
+      [
+        "International Journal of General Medicine",
+        1
+      ],
+      [
+        "International Journal of Gynaecology and Obstetrics",
+        1
+      ],
+      [
+        "International Journal of Health Care Finance and Economics",
+        1
+      ],
+      [
+        "International Journal of Health Geographics",
+        1
+      ],
+      [
+        "International Journal of Hematology",
+        1
+      ],
+      [
+        "International Journal of Hypertension",
+        1
+      ],
+      [
+        "International Journal of Hyperthermia",
+        1
+      ],
+      [
+        "International Journal of Immunogenetics",
+        1
+      ],
+      [
+        "International Journal of Impotence Research",
+        1
+      ],
+      [
+        "International Journal of Infectious Diseases",
+        1
+      ],
+      [
+        "International Journal of Inflammation",
+        1
+      ],
+      [
+        "International Journal for Ion Mobility Spectrometry",
+        1
+      ],
+      [
+        "International Journal of Laboratory Hematology",
+        1
+      ],
+      [
+        "International Journal of Language & Communication Disorders",
+        1
+      ],
+      [
+        "International Journal of Law and Psychiatry",
+        1
+      ],
+      [
+        "International Journal of Legal Medicine",
+        1
+      ],
+      [
+        "International Journal of Mental Health and Addiction",
+        1
+      ],
+      [
+        "International Journal of Mental Health Systems",
+        1
+      ],
+      [
+        "International Journal of Methods in Psychiatric Research",
+        1
+      ],
+      [
+        "International Journal of Microbiology",
+        1
+      ],
+      [
+        "International Journal of Molecular Imaging",
+        1
+      ],
+      [
+        "International Journal of Molecular Sciences",
+        1
+      ],
+      [
+        "International Journal of Nanomedicine",
+        1
+      ],
+      [
+        "International Journal of Nephrology",
+        1
+      ],
+      [
+        "International journal of nephrology and renovascular disease",
+        1
+      ],
+      [
+        "The International Journal of Neuropsychopharmacology",
+        1
+      ],
+      [
+        "The International Journal of Neuroscience",
+        1
+      ],
+      [
+        "International Journal of Nursing Studies",
+        1
+      ],
+      [
+        "International Journal of Obesity (2005)",
+        1
+      ],
+      [
+        "International Journal of Otolaryngology",
+        1
+      ],
+      [
+        "International Journal for Parasitology",
+        1
+      ],
+      [
+        "International Journal of Pediatrics",
+        1
+      ],
+      [
+        "International Journal of Pediatric Otorhinolaryngology",
+        1
+      ],
+      [
+        "International Journal of Peptides",
+        1
+      ],
+      [
+        "International Journal of Peptide Research and Therapeutics",
+        1
+      ],
+      [
+        "International Journal of Plant Genomics",
+        1
+      ],
+      [
+        "International Journal of Primatology",
+        1
+      ],
+      [
+        "International Journal of Prisoner Health",
+        1
+      ],
+      [
+        "International Journal of Psychophysiology",
+        1
+      ],
+      [
+        "International Journal of Public Health",
+        1
+      ],
+      [
+        "International Journal for Quality in Health Care",
+        1
+      ],
+      [
+        "International Journal of Qualitative Studies on Health and Well-being",
+        1
+      ],
+      [
+        "International Journal of Radiation Biology",
+        1
+      ],
+      [
+        "International Journal of Radiation Oncology, Biology, Physics",
+        1
+      ],
+      [
+        "International Journal of Rheumatology",
+        1
+      ],
+      [
+        "International Journal of Systematic and Evolutionary Microbiology",
+        1
+      ],
+      [
+        "International Journal of Technology Assessment in Health Care",
+        1
+      ],
+      [
+        "International Journal of Telemedicine and Applications",
+        1
+      ],
+      [
+        "International Journal of Urology",
+        1
+      ],
+      [
+        "International Journal of Vascular Medicine",
+        1
+      ],
+      [
+        "International Journal of Women's Health",
+        1
+      ],
+      [
+        "International Neurourology Journal",
+        1
+      ],
+      [
+        "International Ophthalmology",
+        1
+      ],
+      [
+        "International Orthopaedics",
+        1
+      ],
+      [
+        "International Psychogeriatrics / Ipa",
+        1
+      ],
+      [
+        "International Review of Psychiatry (Abingdon, England)",
+        1
+      ],
+      [
+        "International Seminars in Surgical Oncology : ISSO",
+        1
+      ],
+      [
+        "International Urogynecology Journal and Pelvic Floor Dysfunction",
+        1
+      ],
+      [
+        "International Urology and Nephrology",
+        1
+      ],
+      [
+        "International Wound Journal",
+        1
+      ],
+      [
+        "Integrative and Comparative Biology",
+        1
+      ],
+      [
+        "Integrative Medicine Insights",
+        1
+      ],
+      [
+        "Integrative Psychological & Behavioral Science",
+        1
+      ],
+      [
+        "Intelligence",
+        1
+      ],
+      [
+        "Interdisciplinary Toxicology",
+        1
+      ],
+      [
+        "Internal and Emergency Medicine",
+        1
+      ],
+      [
+        "Invertebrate Neuroscience",
+        1
+      ],
+      [
+        "Invertebrate Biology",
+        1
+      ],
+      [
+        "Investigational New Drugs",
+        1
+      ],
+      [
+        "Investigative Genetics",
+        1
+      ],
+      [
+        "Irish Journal of Medical Science",
+        1
+      ],
+      [
+        "Irish Veterinary Journal",
+        1
+      ],
+      [
+        "Iranian Journal of Nursing and Midwifery Research",
+        1
+      ],
+      [
+        "Issues in Comprehensive Pediatric Nursing",
+        1
+      ],
+      [
+        "JRSM Short Reports",
+        1
+      ],
+      [
+        "Journal of Abnormal Child Psychology",
+        1
+      ],
+      [
+        "Journal of Abnormal Psychology",
+        1
+      ],
+      [
+        "Journal of Adolescence",
+        1
+      ],
+      [
+        "The Journal of Adolescent Health",
+        1
+      ],
+      [
+        "Journal of Adult Development",
+        1
+      ],
+      [
+        "Journal of Advanced Nursing",
+        1
+      ],
+      [
+        "The Journal of Advanced Prosthodontics",
+        1
+      ],
+      [
+        "Journal of Aerosol Science",
+        1
+      ],
+      [
+        "Journal of Aging Research",
+        1
+      ],
+      [
+        "Journal of Aging Studies",
+        1
+      ],
+      [
+        "Journal of Agricultural and Food Chemistry",
+        1
+      ],
+      [
+        "Journal of Allergy",
+        1
+      ],
+      [
+        "The Journal of Allergy and Clinical Immunology",
+        1
+      ],
+      [
+        "Journal of the American Academy of Child and Adolescent Psychiatry",
+        1
+      ],
+      [
+        "Journal of the American Academy of Nurse Practitioners",
+        1
+      ],
+      [
+        "Journal of the American Chemical Society",
+        1
+      ],
+      [
+        "Journal of the American Dietetic Association",
+        1
+      ],
+      [
+        "Journal of the American Medical Informatics Association : JAMIA",
+        1
+      ],
+      [
+        "Journal of the American Oil Chemists' Society",
+        1
+      ],
+      [
+        "Journal of the American Society for Mass Spectrometry",
+        1
+      ],
+      [
+        "Journal of Anatomy",
+        1
+      ],
+      [
+        "Journal of Angiogenesis Research",
+        1
+      ],
+      [
+        "The Journal of Animal Ecology",
+        1
+      ],
+      [
+        "Journal of Antimicrobial Chemotherapy",
+        1
+      ],
+      [
+        "Journal of Anxiety Disorders",
+        1
+      ],
+      [
+        "Journal of Applied Crystallography",
+        1
+      ],
+      [
+        "The Journal of Applied Ecology",
+        1
+      ],
+      [
+        "Journal of Applied Genetics",
+        1
+      ],
+      [
+        "Journal of Applied Microbiology",
+        1
+      ],
+      [
+        "Journal of Assisted Reproduction and Genetics",
+        1
+      ],
+      [
+        "JARO: Journal of the Association for Research in Otolaryngology",
+        1
+      ],
+      [
+        "The Journal of Asthma",
+        1
+      ],
+      [
+        "Journal of Asthma and Allergy",
+        1
+      ],
+      [
+        "Journal of Autism and Developmental Disorders",
+        1
+      ],
+      [
+        "Journal of Autoimmune Diseases",
+        1
+      ],
+      [
+        "Journal of Automated Methods and Management in Chemistry",
+        1
+      ],
+      [
+        "The Journal of Automatic Chemistry",
+        1
+      ],
+      [
+        "Journal of Bacteriology",
+        1
+      ],
+      [
+        "Journal of Basic Microbiology",
+        1
+      ],
+      [
+        "The Journal of Behavioral Health Services & Research",
+        1
+      ],
+      [
+        "Journal of Behavioral Medicine",
+        1
+      ],
+      [
+        "Journal of Behavior Therapy and Experimental Psychiatry",
+        1
+      ],
+      [
+        "Journal of Bioenergetics and Biomembranes",
+        1
+      ],
+      [
+        "Journal of Bioethical Inquiry",
+        1
+      ],
+      [
+        "Journal of Biogeography",
+        1
+      ],
+      [
+        "Journal of Biology",
+        1
+      ],
+      [
+        "Journal of Biological Dynamics",
+        1
+      ],
+      [
+        "Journal of Biological Engineering",
+        1
+      ],
+      [
+        "Journal of Biological Physics",
+        1
+      ],
+      [
+        "Journal of Biomechanics",
+        1
+      ],
+      [
+        "Journal of Biomedical Discovery and Collaboration",
+        1
+      ],
+      [
+        "Journal of Biomedical Science",
+        1
+      ],
+      [
+        "Journal of Biomolecular Nmr",
+        1
+      ],
+      [
+        "Journal of Biophysics",
+        1
+      ],
+      [
+        "The Journal of Biophysical and Biochemical Cytology",
+        1
+      ],
+      [
+        "Journal of Biotechnology",
+        1
+      ],
+      [
+        "Journal of Brachial Plexus and Peripheral Nerve Injury",
+        1
+      ],
+      [
+        "Journal of Burns and Wounds",
+        1
+      ],
+      [
+        "Journal of Business and Psychology",
+        1
+      ],
+      [
+        "Journal of Cachexia, Sarcopenia and Muscle",
+        1
+      ],
+      [
+        "Journal of Cancer",
+        1
+      ],
+      [
+        "Journal of Cancer Education",
+        1
+      ],
+      [
+        "Journal of Cancer Epidemiology",
+        1
+      ],
+      [
+        "Journal of Cancer Research and Clinical Oncology",
+        1
+      ],
+      [
+        "Journal of Cancer Survivorship",
+        1
+      ],
+      [
+        "Journal of Cardiac Failure",
+        1
+      ],
+      [
+        "Journal of Cardiothoracic Surgery",
+        1
+      ],
+      [
+        "Journal of Cardiovascular Electrophysiology",
+        1
+      ],
+      [
+        "Journal of Cardiovascular Magnetic Resonance",
+        1
+      ],
+      [
+        "Journal of Cardiovascular Translational Research",
+        1
+      ],
+      [
+        "Journal of Cardiovascular Ultrasound",
+        1
+      ],
+      [
+        "Journal of Cellular Biochemistry",
+        1
+      ],
+      [
+        "The Journal of Cell Biology",
+        1
+      ],
+      [
+        "Journal of Cell Communication and Signaling",
+        1
+      ],
+      [
+        "Journal of Cellular and Molecular Medicine",
+        1
+      ],
+      [
+        "Journal of Cellular Physiology",
+        1
+      ],
+      [
+        "Journal of Chemical Ecology",
+        1
+      ],
+      [
+        "Journal of Chemical Education",
+        1
+      ],
+      [
+        "Journal of Chemical Information and Modeling",
+        1
+      ],
+      [
+        "Journal of Chemical Theory and Computation",
+        1
+      ],
+      [
+        "Journal of Cheminformatics",
+        1
+      ],
+      [
+        "Journal of Child and Family Studies",
+        1
+      ],
+      [
+        "Journal of Children's Orthopaedics",
+        1
+      ],
+      [
+        "Journal of Child Psychology and Psychiatry, and Allied Disciplines",
+        1
+      ],
+      [
+        "Journal of Chromatography. B, Analytical Technologies in the Biomedical and Life Sciences",
+        1
+      ],
+      [
+        "Journal of Circadian Rhythms",
+        1
+      ],
+      [
+        "Journal of Clinical Biochemistry and Nutrition",
+        1
+      ],
+      [
+        "Journal of Clinical Densitometry",
+        1
+      ],
+      [
+        "Journal of Clinical and Experimental Neuropsychology",
+        1
+      ],
+      [
+        "Journal of Clinical Immunology",
+        1
+      ],
+      [
+        "Journal of Clinical Medicine Research",
+        1
+      ],
+      [
+        "Journal of Clinical Monitoring and Computing",
+        1
+      ],
+      [
+        "Journal of Clinical Pathology",
+        1
+      ],
+      [
+        "Journal of Clinical Psychology in Medical Settings",
+        1
+      ],
+      [
+        "Journal of Clinical Research in Pediatric Endocrinology",
+        1
+      ],
+      [
+        "Journal of Clinical Virology",
+        1
+      ],
+      [
+        "Journal of Combinatorial Chemistry",
+        1
+      ],
+      [
+        "Journal of Communication Disorders",
+        1
+      ],
+      [
+        "Journal of Community Genetics",
+        1
+      ],
+      [
+        "Journal of Community Health",
+        1
+      ],
+      [
+        "The Journal of Comparative Neurology",
+        1
+      ],
+      [
+        "Journal of Comparative Physiology. A, Neuroethology, Sensory, Neural, and Behavioral Physiology",
+        1
+      ],
+      [
+        "Journal of Computer-Aided Molecular Design",
+        1
+      ],
+      [
+        "Journal of Computational Neuroscience",
+        1
+      ],
+      [
+        "Journal of Consulting and Clinical Psychology",
+        1
+      ],
+      [
+        "Journal of Controlled Release",
+        1
+      ],
+      [
+        "Journal of Cosmetic and Laser Therapy",
+        1
+      ],
+      [
+        "Journal of Critical Care",
+        1
+      ],
+      [
+        "Journal of Cross-Cultural Gerontology",
+        1
+      ],
+      [
+        "The Journal of Deaf Studies and Deaf Education",
+        1
+      ],
+      [
+        "Journal of Dental Biomechanics",
+        1
+      ],
+      [
+        "Journal of Developmental and Physical Disabilities",
+        1
+      ],
+      [
+        "Journal of Digital Imaging",
+        1
+      ],
+      [
+        "Journal of Drug Delivery",
+        1
+      ],
+      [
+        "The Journal of Ecology",
+        1
+      ],
+      [
+        "Journal of Emergencies, Trauma and Shock",
+        1
+      ],
+      [
+        "The Journal of Endocrinology",
+        1
+      ],
+      [
+        "Journal of Environmental Psychology",
+        1
+      ],
+      [
+        "Journal of Environmental and Public Health",
+        1
+      ],
+      [
+        "Journal of Epidemiology and Community Health",
+        1
+      ],
+      [
+        "Journal of Ethnopharmacology",
+        1
+      ],
+      [
+        "Journal of Evaluation in Clinical Practice",
+        1
+      ],
+      [
+        "Journal of Evolutionary Biology",
+        1
+      ],
+      [
+        "Journal of Experimental Botany",
+        1
+      ],
+      [
+        "Journal of Experimental Child Psychology",
+        1
+      ],
+      [
+        "Journal of Experimental & Clinical Assisted Reproduction",
+        1
+      ],
+      [
+        "Journal of Experimental & Clinical Cancer Research : CR",
+        1
+      ],
+      [
+        "Journal of Experimental Criminology",
+        1
+      ],
+      [
+        "The Journal of Experimental Medicine",
+        1
+      ],
+      [
+        "Journal of Experimental Psychology. Animal Behavior Processes",
+        1
+      ],
+      [
+        "Journal of Experimental Psychology. Applied",
+        1
+      ],
+      [
+        "Journal of Experimental Psychology. General",
+        1
+      ],
+      [
+        "Journal of Experimental Psychology. Human Perception and Performance",
+        1
+      ],
+      [
+        "Journal of Exposure Science & Environmental Epidemiology",
+        1
+      ],
+      [
+        "Journal of Family and Economic Issues",
+        1
+      ],
+      [
+        "Journal of Family Violence",
+        1
+      ],
+      [
+        "Journal of Feline Medicine and Surgery",
+        1
+      ],
+      [
+        "Journal of Fish Biology",
+        1
+      ],
+      [
+        "Journal of Fluency Disorders",
+        1
+      ],
+      [
+        "Journal of Fluorine Chemistry",
+        1
+      ],
+      [
+        "Journal of Fluorescence",
+        1
+      ],
+      [
+        "Journal of Food Science and Technology",
+        1
+      ],
+      [
+        "Journal of Foot and Ankle Research",
+        1
+      ],
+      [
+        "The Journal of Forensic Psychiatry & Psychology",
+        1
+      ],
+      [
+        "Journal of Gambling Studies",
+        1
+      ],
+      [
+        "Journal of Gastroenterology",
+        1
+      ],
+      [
+        "Journal of Gastrointestinal Cancer",
+        1
+      ],
+      [
+        "Journal of General Internal Medicine",
+        1
+      ],
+      [
+        "The Journal of General Physiology",
+        1
+      ],
+      [
+        "The Journal of General Virology",
+        1
+      ],
+      [
+        "The Journal of Gene Medicine",
+        1
+      ],
+      [
+        "Journal of Genetic Counseling",
+        1
+      ],
+      [
+        "The Journals of Gerontology Series A: Biological Sciences and Medical Sciences",
+        1
+      ],
+      [
+        "The Journals of Gerontology Series B: Psychological Sciences and Social Sciences",
+        1
+      ],
+      [
+        "Journal of Gynecologic Oncology",
+        1
+      ],
+      [
+        "The Journal of Headache and Pain",
+        1
+      ],
+      [
+        "Journal of Health, Population, and Nutrition",
+        1
+      ],
+      [
+        "Journal of Health Services Research & Policy",
+        1
+      ],
+      [
+        "The Journal of Heart and Lung Transplantation",
+        1
+      ],
+      [
+        "Journal of Helminthology",
+        1
+      ],
+      [
+        "Journal of Hematology & Oncology",
+        1
+      ],
+      [
+        "Journal of Hematopathology",
+        1
+      ],
+      [
+        "Journal of Hepato-Biliary-Pancreatic Sciences",
+        1
+      ],
+      [
+        "Journal of Hepato-Biliary-Pancreatic Surgery",
+        1
+      ],
+      [
+        "Journal of Hepatology",
+        1
+      ],
+      [
+        "Journal of Heredity",
+        1
+      ],
+      [
+        "Journal of Histotechnology",
+        1
+      ],
+      [
+        "Journal of Human Hypertension",
+        1
+      ],
+      [
+        "Journal of Immune Based Therapies and Vaccines",
+        1
+      ],
+      [
+        "Journal of Immunoassay & Immunochemistry",
+        1
+      ],
+      [
+        "Journal of Immunological Methods",
+        1
+      ],
+      [
+        "Journal of Immunotoxicology",
+        1
+      ],
+      [
+        "Journal of Industrial Microbiology & Biotechnology",
+        1
+      ],
+      [
+        "Journal of Indian Society of Periodontology",
+        1
+      ],
+      [
+        "The Journal of Infection",
+        1
+      ],
+      [
+        "The Journal of Infectious Diseases",
+        1
+      ],
+      [
+        "Journal of Inflammation (London, England)",
+        1
+      ],
+      [
+        "Journal of Inherited Metabolic Disease",
+        1
+      ],
+      [
+        "Journal of Innate Immunity",
+        1
+      ],
+      [
+        "Journal of Inorganic Biochemistry",
+        1
+      ],
+      [
+        "Journal of Insect Behavior",
+        1
+      ],
+      [
+        "Journal of Insect Physiology",
+        1
+      ],
+      [
+        "Journal of Insect Science",
+        1
+      ],
+      [
+        "Journal of the International AIDS Society",
+        1
+      ],
+      [
+        "Journal of the International Society of Sports Nutrition",
+        1
+      ],
+      [
+        "Journal of Intellectual Disability Research",
+        1
+      ],
+      [
+        "Journal of Interprofessional Care",
+        1
+      ],
+      [
+        "Journal of Interventional Cardiac Electrophysiology",
+        1
+      ],
+      [
+        "Journal of Invertebrate Pathology",
+        1
+      ],
+      [
+        "The Journal of Legal History",
+        1
+      ],
+      [
+        "Journal of Lipids",
+        1
+      ],
+      [
+        "Journal of Liquid Chromatography & Related Technologies",
+        1
+      ],
+      [
+        "Journal of Mammary Gland Biology and Neoplasia",
+        1
+      ],
+      [
+        "Journal of Materials Science. Materials in Medicine",
+        1
+      ],
+      [
+        "The Journal of Maternal-Fetal & Neonatal Medicine",
+        1
+      ],
+      [
+        "Journal of Mathematical Biology",
+        1
+      ],
+      [
+        "Journal of Medical Case Reports",
+        1
+      ],
+      [
+        "Journal of Medicinal Chemistry",
+        1
+      ],
+      [
+        "Journal of Medical Engineering & Technology",
+        1
+      ],
+      [
+        "Journal of Medical Ethics",
+        1
+      ],
+      [
+        "Journal of Medical Genetics",
+        1
+      ],
+      [
+        "The Journal of Medical Humanities",
+        1
+      ],
+      [
+        "Journal of Medicine and Life",
+        1
+      ],
+      [
+        "Journal of Medical Microbiology",
+        1
+      ],
+      [
+        "Journal of Medical Screening",
+        1
+      ],
+      [
+        "Journal of Medical Systems",
+        1
+      ],
+      [
+        "Journal of Medical Toxicology",
+        1
+      ],
+      [
+        "Journal of Medical Virology",
+        1
+      ],
+      [
+        "The Journal of Membrane Biology",
+        1
+      ],
+      [
+        "Journal of Microscopy",
+        1
+      ],
+      [
+        "Journal of Modern Optics",
+        1
+      ],
+      [
+        "Journal of Molecular Biology",
+        1
+      ],
+      [
+        "Journal of Molecular and Cellular Cardiology",
+        1
+      ],
+      [
+        "Journal of Molecular Endocrinology",
+        1
+      ],
+      [
+        "Journal of Molecular Evolution",
+        1
+      ],
+      [
+        "Journal of Molecular and Genetic Medicine : An International Journal of Biomedical Research",
+        1
+      ],
+      [
+        "Journal of Molecular Graphics & Modelling",
+        1
+      ],
+      [
+        "Journal of Molecular Histology",
+        1
+      ],
+      [
+        "Journal of Molecular Medicine (Berlin, Germany)",
+        1
+      ],
+      [
+        "Journal of Molecular Microbiology and Biotechnology",
+        1
+      ],
+      [
+        "Journal of Molecular Modeling",
+        1
+      ],
+      [
+        "Journal of Molecular Signaling",
+        1
+      ],
+      [
+        "Journal of Multidisciplinary Healthcare",
+        1
+      ],
+      [
+        "Journal of Muscle Research and Cell Motility",
+        1
+      ],
+      [
+        "Journal of Nanobiotechnology",
+        1
+      ],
+      [
+        "Journal of Nanoparticle Research",
+        1
+      ],
+      [
+        "Journal of Natural Medicines",
+        1
+      ],
+      [
+        "Journal of Natural Products",
+        1
+      ],
+      [
+        "JNCI Journal of the National Cancer Institute",
+        1
+      ],
+      [
+        "Journal of Negative Results in Biomedicine",
+        1
+      ],
+      [
+        "Journal of Neural Transmission",
+        1
+      ],
+      [
+        "Journal of Neural Transplantation",
+        1
+      ],
+      [
+        "Journal of Neural Transplantation & Plasticity",
+        1
+      ],
+      [
+        "Journal of Neurochemistry",
+        1
+      ],
+      [
+        "Journal of Neurodevelopmental Disorders",
+        1
+      ],
+      [
+        "Journal of Neuroendocrinology",
+        1
+      ],
+      [
+        "Journal of Neurogenetics",
+        1
+      ],
+      [
+        "Journal of Neuroimmune Pharmacology",
+        1
+      ],
+      [
+        "Journal of Neuroinflammation",
+        1
+      ],
+      [
+        "Journal of Neurology, Neurosurgery, and Psychiatry",
+        1
+      ],
+      [
+        "Journal of the Neurological Sciences",
+        1
+      ],
+      [
+        "Journal of Neuro-Oncology",
+        1
+      ],
+      [
+        "Journal of Neuroscience Research",
+        1
+      ],
+      [
+        "Journal of Neurovirology",
+        1
+      ],
+      [
+        "Journal of Nonverbal Behavior",
+        1
+      ],
+      [
+        "Journal of Nucleic Acids",
+        1
+      ],
+      [
+        "The Journal of Nutrition",
+        1
+      ],
+      [
+        "Journal of Nutritional & Environmental Medicine / Bsnm, British Society for Nutritional Medicine ; Aaem, American Academy of Environmental Medicine ; Bsaem, British Society for Allergy and Environmental Medicine ; Acnem, the Australian ..",
+        1
+      ],
+      [
+        "Journal of Nutrition and Metabolism",
+        1
+      ],
+      [
+        "Journal of Nutrigenetics and Nutrigenomics",
+        1
+      ],
+      [
+        "Journal of Obesity",
+        1
+      ],
+      [
+        "Journal of Occupational Medicine and Toxicology (London, England)",
+        1
+      ],
+      [
+        "Journal of Occupational Rehabilitation",
+        1
+      ],
+      [
+        "Journal of Oncology",
+        1
+      ],
+      [
+        "Journal of Ophthalmic Inflammation and Infection",
+        1
+      ],
+      [
+        "Journal of Oral Microbiology",
+        1
+      ],
+      [
+        "Journal of Orthopaedic Research",
+        1
+      ],
+      [
+        "Journal of Orthopaedic Science",
+        1
+      ],
+      [
+        "Journal of Orthopaedics and Traumatology : Official Journal of the Italian Society of Orthopaedics and Traumatology",
+        1
+      ],
+      [
+        "Journal of Osteoporosis",
+        1
+      ],
+      [
+        "Journal of Ovarian Research",
+        1
+      ],
+      [
+        "The Journal of Pain",
+        1
+      ],
+      [
+        "Journal of Pain Research",
+        1
+      ],
+      [
+        "Journal of Parallel and Distributed Computing",
+        1
+      ],
+      [
+        "Journal of Parasitology Research",
+        1
+      ],
+      [
+        "The Journal of Pathology",
+        1
+      ],
+      [
+        "The Journal of Pediatrics",
+        1
+      ],
+      [
+        "Journal of Pediatric Psychology",
+        1
+      ],
+      [
+        "Journal of Perinatology",
+        1
+      ],
+      [
+        "Journal of Periodontal & Implant Science",
+        1
+      ],
+      [
+        "Journal of Pest Science",
+        1
+      ],
+      [
+        "Journal of Pharmaceutical and Biomedical Analysis",
+        1
+      ],
+      [
+        "Journal of Pharmaceutical Innovation",
+        1
+      ],
+      [
+        "Journal of Pharmacokinetics and Pharmacodynamics",
+        1
+      ],
+      [
+        "Journal of Pharmacology & Pharmacotherapeutics",
+        1
+      ],
+      [
+        "Journal of Photochemistry and Photobiology. A, Chemistry",
+        1
+      ],
+      [
+        "The Journal of Physical Chemistry. a",
+        1
+      ],
+      [
+        "The Journal of Physical Chemistry. B",
+        1
+      ],
+      [
+        "The Journal of Physical Chemistry. C, Nanomaterials and Interfaces",
+        1
+      ],
+      [
+        "The Journal of Physiology",
+        1
+      ],
+      [
+        "Journal of Physiology, Paris",
+        1
+      ],
+      [
+        "Journal of Plankton Research",
+        1
+      ],
+      [
+        "Journal of Plant Growth Regulation",
+        1
+      ],
+      [
+        "Journal of Plant Research",
+        1
+      ],
+      [
+        "Journal of Plastic Surgery and Hand Surgery",
+        1
+      ],
+      [
+        "Journal of Population Ageing",
+        1
+      ],
+      [
+        "The Journal of Positive Psychology",
+        1
+      ],
+      [
+        "Journal of Power Sources",
+        1
+      ],
+      [
+        "The Journal of Primary Prevention",
+        1
+      ],
+      [
+        "Journal of Proteomics",
+        1
+      ],
+      [
+        "Journal of Psychiatric Research",
+        1
+      ],
+      [
+        "Journal of Psycholinguistic Research",
+        1
+      ],
+      [
+        "Journal of Psychopathology and Behavioral Assessment",
+        1
+      ],
+      [
+        "Journal of Psychopharmacology (Oxford, England)",
+        1
+      ],
+      [
+        "Journal of Psychosomatic Obstetrics and Gynaecology",
+        1
+      ],
+      [
+        "Journal of Psychosomatic Research",
+        1
+      ],
+      [
+        "Journal of Public Health (Oxford, England)",
+        1
+      ],
+      [
+        "Journal of Quantitative Criminology",
+        1
+      ],
+      [
+        "Journal of RNAi and Gene Silencing : An International Journal of RNA and Gene Targeting Research",
+        1
+      ],
+      [
+        "Journal of the Royal Society Interface",
+        1
+      ],
+      [
+        "Journal of the Royal Statistical Society. Series B, Statistical Methodology",
+        1
+      ],
+      [
+        "Journal of Rational-Emotive and Cognitive-Behavior Therapy",
+        1
+      ],
+      [
+        "Journal of Receptor and Signal Transduction Research",
+        1
+      ],
+      [
+        "Journal of Reproductive Immunology",
+        1
+      ],
+      [
+        "Journal of Research in Medical Sciences : The Official Journal of Isfahan University of Medical Sciences",
+        1
+      ],
+      [
+        "Journal of Robotic Surgery",
+        1
+      ],
+      [
+        "The Journal of Sexual Medicine",
+        1
+      ],
+      [
+        "Journal of Signal Transduction",
+        1
+      ],
+      [
+        "Journal of Skin Cancer",
+        1
+      ],
+      [
+        "Journal of Social Policy",
+        1
+      ],
+      [
+        "The Journal of Steroid Biochemistry and Molecular Biology",
+        1
+      ],
+      [
+        "Journal of Structural Biology",
+        1
+      ],
+      [
+        "Journal of Structural and Functional Genomics",
+        1
+      ],
+      [
+        "Journal of Synchrotron Radiation",
+        1
+      ],
+      [
+        "Journal of Telemedicine and Telecare",
+        1
+      ],
+      [
+        "Journal of Theoretical Biology",
+        1
+      ],
+      [
+        "The Journal of Thoracic and Cardiovascular Surgery",
+        1
+      ],
+      [
+        "Journal of Thrombosis and Haemostasis",
+        1
+      ],
+      [
+        "Journal of Thrombosis and Thrombolysis",
+        1
+      ],
+      [
+        "Journal of Thyroid Research",
+        1
+      ],
+      [
+        "Journal of Tissue Engineering and Regenerative Medicine",
+        1
+      ],
+      [
+        "Journal of Toxicology",
+        1
+      ],
+      [
+        "Journal of Toxicology and Environmental Health. Part B, Critical Reviews",
+        1
+      ],
+      [
+        "Journal of Translational Medicine",
+        1
+      ],
+      [
+        "Journal of Trauma Management & Outcomes",
+        1
+      ],
+      [
+        "Journal of Traumatic Stress",
+        1
+      ],
+      [
+        "Journal of Urban Health : Bulletin of the New York Academy of Medicine",
+        1
+      ],
+      [
+        "Journal of Vascular Research",
+        1
+      ],
+      [
+        "Journal of Vascular Surgery",
+        1
+      ],
+      [
+        "Journal of Venom Research",
+        1
+      ],
+      [
+        "Journal of Veterinary Internal Medicine",
+        1
+      ],
+      [
+        "Journal of Viral Hepatitis",
+        1
+      ],
+      [
+        "Journal of Virology",
+        1
+      ],
+      [
+        "Journal of Virological Methods",
+        1
+      ],
+      [
+        "Journal of Visualized Experiments : JoVE",
+        1
+      ],
+      [
+        "Journal of Youth and Adolescence",
+        1
+      ],
+      [
+        "Journal of Zoology (London, England : 1987)",
+        1
+      ],
+      [
+        "Japanese Journal of Clinical Oncology",
+        1
+      ],
+      [
+        "Kinetoplastid Biology and Disease",
+        1
+      ],
+      [
+        "The Knee",
+        1
+      ],
+      [
+        "Knee Surgery, Sports Traumatology, Arthroscopy",
+        1
+      ],
+      [
+        "Korean Circulation Journal",
+        1
+      ],
+      [
+        "The Korean Journal of Laboratory Medicine",
+        1
+      ],
+      [
+        "Korean Journal of Ophthalmology : KJO",
+        1
+      ],
+      [
+        "The Korean Journal of Pain",
+        1
+      ],
+      [
+        "Korean Journal of Pediatrics",
+        1
+      ],
+      [
+        "Korean Journal of Urology",
+        1
+      ],
+      [
+        "Laboratory Animals",
+        1
+      ],
+      [
+        "Laboratory Investigation; a Journal of Technical Methods and Pathology",
+        1
+      ],
+      [
+        "Lancet",
+        1
+      ],
+      [
+        "The Lancet Infectious Diseases",
+        1
+      ],
+      [
+        "Lancet Neurology",
+        1
+      ],
+      [
+        "The Lancet Oncology",
+        1
+      ],
+      [
+        "Language and Cognitive Processes",
+        1
+      ],
+      [
+        "Langenbeck's Archives of Surgery",
+        1
+      ],
+      [
+        "Langmuir",
+        1
+      ],
+      [
+        "Lasers in Medical Science",
+        1
+      ],
+      [
+        "Laterality",
+        1
+      ],
+      [
+        "Law and Human Behavior",
+        1
+      ],
+      [
+        "Letters in Applied Microbiology",
+        1
+      ],
+      [
+        "Leukemia & Lymphoma",
+        1
+      ],
+      [
+        "Leukemia Research",
+        1
+      ],
+      [
+        "Leukemia",
+        1
+      ],
+      [
+        "The Libyan Journal of Medicine",
+        1
+      ],
+      [
+        "Lifetime Data Analysis",
+        1
+      ],
+      [
+        "Lingua. International Review of General Linguistics. Revue Internationale De Linguistique Generale",
+        1
+      ],
+      [
+        "Lipids",
+        1
+      ],
+      [
+        "Lipids in Health and Disease",
+        1
+      ],
+      [
+        "Liver International",
+        1
+      ],
+      [
+        "Lung",
+        1
+      ],
+      [
+        "Lupus",
+        1
+      ],
+      [
+        "Magma (New York, N.y.)",
+        1
+      ],
+      [
+        "Macromolecules",
+        1
+      ],
+      [
+        "Magnetic Resonance in Medicine",
+        1
+      ],
+      [
+        "Malaria Journal",
+        1
+      ],
+      [
+        "Mammalian Genome",
+        1
+      ],
+      [
+        "Manual Therapy",
+        1
+      ],
+      [
+        "Marine Biotechnology (New York, N.y.)",
+        1
+      ],
+      [
+        "Marine Drugs",
+        1
+      ],
+      [
+        "Maternal and Child Health Journal",
+        1
+      ],
+      [
+        "Mathematical and Computer Modelling of Dynamical Systems",
+        1
+      ],
+      [
+        "Mathematical Medicine and Biology",
+        1
+      ],
+      [
+        "Matrix Biology",
+        1
+      ],
+      [
+        "Mechanisms of Development",
+        1
+      ],
+      [
+        "Medical Anthropology Quarterly",
+        1
+      ],
+      [
+        "Medical & Biological Engineering & Computing",
+        1
+      ],
+      [
+        "Medicinal Chemistry Research",
+        1
+      ],
+      [
+        "Medical Education Online",
+        1
+      ],
+      [
+        "Medical Engineering & Physics",
+        1
+      ],
+      [
+        "Medicine, Health Care, and Philosophy",
+        1
+      ],
+      [
+        "Medical History",
+        1
+      ],
+      [
+        "Medical Image Analysis",
+        1
+      ],
+      [
+        "Medical Immunology",
+        1
+      ],
+      [
+        "Medical Law Review",
+        1
+      ],
+      [
+        "Medical Microbiology and Immunology",
+        1
+      ],
+      [
+        "Medical Mycology",
+        1
+      ],
+      [
+        "Medical Oncology (Northwood, London, England)",
+        1
+      ],
+      [
+        "Medicine Studies",
+        1
+      ],
+      [
+        "Mediators of Inflammation",
+        1
+      ],
+      [
+        "Mediterranean Journal of Hematology and Infectious Diseases",
+        1
+      ],
+      [
+        "Memory & Cognition",
+        1
+      ],
+      [
+        "Memory (Hove, England)",
+        1
+      ],
+      [
+        "Metal-Based Drugs",
+        1
+      ],
+      [
+        "Metabolic Brain Disease",
+        1
+      ],
+      [
+        "Metabolism",
+        1
+      ],
+      [
+        "Metabolomics",
+        1
+      ],
+      [
+        "Methods (San Diego, Calif.)",
+        1
+      ],
+      [
+        "Microbial Biotechnology",
+        1
+      ],
+      [
+        "Microbial Cell Factories",
+        1
+      ],
+      [
+        "Microbial Ecology",
+        1
+      ],
+      [
+        "Microbial Ecology in Health and Disease",
+        1
+      ],
+      [
+        "Microbial Pathogenesis",
+        1
+      ],
+      [
+        "Microbes and Infection / Institut Pasteur",
+        1
+      ],
+      [
+        "Microbiology",
+        1
+      ],
+      [
+        "Microelectronic Engineering",
+        1
+      ],
+      [
+        "Microfluidics and Nanofluidics",
+        1
+      ],
+      [
+        "Microvascular Research",
+        1
+      ],
+      [
+        "Midwifery",
+        1
+      ],
+      [
+        "Mikrochimica Acta",
+        1
+      ],
+      [
+        "Mind, Brain and Education",
+        1
+      ],
+      [
+        "Mindfulness",
+        1
+      ],
+      [
+        "Minerva",
+        1
+      ],
+      [
+        "Mitochondrion",
+        1
+      ],
+      [
+        "Mobile DNA",
+        1
+      ],
+      [
+        "Modern Rheumatology",
+        1
+      ],
+      [
+        "Molecular Autism",
+        1
+      ],
+      [
+        "Molecular Biology and Evolution",
+        1
+      ],
+      [
+        "Molecular Biology Reports",
+        1
+      ],
+      [
+        "Molecular Biotechnology",
+        1
+      ],
+      [
+        "Molecular Brain",
+        1
+      ],
+      [
+        "Molecular Cancer",
+        1
+      ],
+      [
+        "Molecular Cell",
+        1
+      ],
+      [
+        "Molecular and Cellular Biochemistry",
+        1
+      ],
+      [
+        "Molecular and Cellular Biology",
+        1
+      ],
+      [
+        "Molecular and Cellular Endocrinology",
+        1
+      ],
+      [
+        "Molecular and Cellular Neurosciences",
+        1
+      ],
+      [
+        "Molecular Cytogenetics",
+        1
+      ],
+      [
+        "Molecular Diversity",
+        1
+      ],
+      [
+        "Molecular Ecology",
+        1
+      ],
+      [
+        "Molecular Ecology Notes",
+        1
+      ],
+      [
+        "Molecular Genetics and Genomics",
+        1
+      ],
+      [
+        "Molecular Genetics and Metabolism",
+        1
+      ],
+      [
+        "Molecular Human Reproduction",
+        1
+      ],
+      [
+        "Molecular Imaging and Biology",
+        1
+      ],
+      [
+        "Molecular Immunology",
+        1
+      ],
+      [
+        "Molecular Membrane Biology",
+        1
+      ],
+      [
+        "Molecular Microbiology",
+        1
+      ],
+      [
+        "Molecular Neurobiology",
+        1
+      ],
+      [
+        "Molecular Neurodegeneration",
+        1
+      ],
+      [
+        "Molecular Pain",
+        1
+      ],
+      [
+        "Molecular Pharmaceutics",
+        1
+      ],
+      [
+        "Molecular Phylogenetics and Evolution",
+        1
+      ],
+      [
+        "Molecular Plant",
+        1
+      ],
+      [
+        "Molecular Psychiatry",
+        1
+      ],
+      [
+        "Molecular Simulation",
+        1
+      ],
+      [
+        "Molecular Vision",
+        1
+      ],
+      [
+        "Motivation and Emotion",
+        1
+      ],
+      [
+        "Movement Disorders",
+        1
+      ],
+      [
+        "Mucosal Immunology",
+        1
+      ],
+      [
+        "Multiple Sclerosis (Houndmills, Basingstoke, England)",
+        1
+      ],
+      [
+        "Multimedia Tools and Applications",
+        1
+      ],
+      [
+        "Muscle & Nerve",
+        1
+      ],
+      [
+        "Mutagenesis",
+        1
+      ],
+      [
+        "Mutation Research",
+        1
+      ],
+      [
+        "Mycopathologia",
+        1
+      ],
+      [
+        "Mycorrhiza",
+        1
+      ],
+      [
+        "Ndt & E International",
+        1
+      ],
+      [
+        "NDT Plus",
+        1
+      ],
+      [
+        "Nmr in Biomedicine",
+        1
+      ],
+      [
+        "Ntm",
+        1
+      ],
+      [
+        "New Zealand Veterinary Journal",
+        1
+      ],
+      [
+        "Nanoethics",
+        1
+      ],
+      [
+        "Nanoscale Research Letters",
+        1
+      ],
+      [
+        "Natural Computing",
+        1
+      ],
+      [
+        "Natural Medicines",
+        1
+      ],
+      [
+        "Die Naturwissenschaften",
+        1
+      ],
+      [
+        "Naunyn-Schmiedeberg's Archives of Pharmacology",
+        1
+      ],
+      [
+        "Nephrology Dialysis Transplantation",
+        1
+      ],
+      [
+        "Nephron. Physiology",
+        1
+      ],
+      [
+        "Netherlands Heart Journal",
+        1
+      ],
+      [
+        "Neural Computing & Applications",
+        1
+      ],
+      [
+        "Neural Networks",
+        1
+      ],
+      [
+        "Neural Plasticity",
+        1
+      ],
+      [
+        "Neuro-Oncology",
+        1
+      ],
+      [
+        "Neurobiology of Learning and Memory",
+        1
+      ],
+      [
+        "Neurochemical Research",
+        1
+      ],
+      [
+        "Neurocritical Care",
+        1
+      ],
+      [
+        "Neurogenetics",
+        1
+      ],
+      [
+        "Neuroimage",
+        1
+      ],
+      [
+        "Neuroinformatics",
+        1
+      ],
+      [
+        "Neurology Research International",
+        1
+      ],
+      [
+        "Neurological Sciences",
+        1
+      ],
+      [
+        "Neuromolecular Medicine",
+        1
+      ],
+      [
+        "Neuron",
+        1
+      ],
+      [
+        "Neuropathology and Applied Neurobiology",
+        1
+      ],
+      [
+        "Neuropharmacology",
+        1
+      ],
+      [
+        "Neuropsychiatric Disease and Treatment",
+        1
+      ],
+      [
+        "Neuropsychological Rehabilitation",
+        1
+      ],
+      [
+        "Neuropsychology Review",
+        1
+      ],
+      [
+        "Neuropsychologia",
+        1
+      ],
+      [
+        "Neuropsychology",
+        1
+      ],
+      [
+        "Neuroradiology",
+        1
+      ],
+      [
+        "Neuroscience and Biobehavioral Reviews",
+        1
+      ],
+      [
+        "Neuroscience",
+        1
+      ],
+      [
+        "Neurosurgical Review",
+        1
+      ],
+      [
+        "Neurotherapeutics",
+        1
+      ],
+      [
+        "The New Phytologist",
+        1
+      ],
+      [
+        "Nicotine & Tobacco Research",
+        1
+      ],
+      [
+        "Nitric Oxide",
+        1
+      ],
+      [
+        "Nonlinear Biomedical Physics",
+        1
+      ],
+      [
+        "Nuclear Instruments & Methods in Physics Research. Section A, Accelerators, Spectrometers, Detectors and Associated Equipment",
+        1
+      ],
+      [
+        "Nuclear Medicine and Molecular Imaging",
+        1
+      ],
+      [
+        "Nuclear Receptor",
+        1
+      ],
+      [
+        "Nuclear Receptor Signaling",
+        1
+      ],
+      [
+        "Nucleic Acids Research",
+        1
+      ],
+      [
+        "Nucleosides, Nucleotides & Nucleic Acids",
+        1
+      ],
+      [
+        "Nutrition Journal",
+        1
+      ],
+      [
+        "Nutrition & Metabolism",
+        1
+      ],
+      [
+        "Nutrition, Metabolism, and Cardiovascular Diseases",
+        1
+      ],
+      [
+        "Nutritional Neuroscience",
+        1
+      ],
+      [
+        "Nutrition Research and Practice",
+        1
+      ],
+      [
+        "Nutrition (Burbank, Los Angeles County, Calif.)",
+        1
+      ],
+      [
+        "Obesity Surgery",
+        1
+      ],
+      [
+        "Obstetrics and Gynecology International",
+        1
+      ],
+      [
+        "Occupational and Environmental Medicine",
+        1
+      ],
+      [
+        "Occupational Medicine (Oxford, England)",
+        1
+      ],
+      [
+        "Ocular Immunology and Inflammation",
+        1
+      ],
+      [
+        "Oecologia",
+        1
+      ],
+      [
+        "OncoTargets and therapy",
+        1
+      ],
+      [
+        "Oncogene",
+        1
+      ],
+      [
+        "The Open AIDS Journal",
+        1
+      ],
+      [
+        "The Open Biochemistry Journal",
+        1
+      ],
+      [
+        "The Open Biomedical Engineering Journal",
+        1
+      ],
+      [
+        "The Open Cardiovascular Medicine Journal",
+        1
+      ],
+      [
+        "Open Clinical Cancer Journal",
+        1
+      ],
+      [
+        "The Open Dentistry Journal",
+        1
+      ],
+      [
+        "The Open Medicinal Chemistry Journal",
+        1
+      ],
+      [
+        "The Open Medical Informatics Journal",
+        1
+      ],
+      [
+        "The Open Neuroimaging Journal",
+        1
+      ],
+      [
+        "The Open Neurology Journal",
+        1
+      ],
+      [
+        "The Open Nursing Journal",
+        1
+      ],
+      [
+        "The Open Ophthalmology Journal",
+        1
+      ],
+      [
+        "The Open Orthopaedics Journal",
+        1
+      ],
+      [
+        "The Open Rheumatology Journal",
+        1
+      ],
+      [
+        "The Open Virology Journal",
+        1
+      ],
+      [
+        "Ophthalmic Epidemiology",
+        1
+      ],
+      [
+        "Ophthalmic Genetics",
+        1
+      ],
+      [
+        "Oral Diseases",
+        1
+      ],
+      [
+        "Oral and Maxillofacial Surgery",
+        1
+      ],
+      [
+        "Oral Oncology",
+        1
+      ],
+      [
+        "Organometallics",
+        1
+      ],
+      [
+        "Origins of Life and Evolution of the Biosphere",
+        1
+      ],
+      [
+        "Orphanet Journal of Rare Diseases",
+        1
+      ],
+      [
+        "Osteoarthritis and Cartilage",
+        1
+      ],
+      [
+        "Osteopathic Medicine and Primary Care",
+        1
+      ],
+      [
+        "Osteoporosis International",
+        1
+      ],
+      [
+        "Otolaryngology--Head and Neck Surgery",
+        1
+      ],
+      [
+        "Oxidative Medicine and Cellular Longevity",
+        1
+      ],
+      [
+        "PLoS Biology",
+        1
+      ],
+      [
+        "PLoS Computational Biology",
+        1
+      ],
+      [
+        "PLoS Genetics",
+        1
+      ],
+      [
+        "PLoS Medicine",
+        1
+      ],
+      [
+        "PLoS Neglected Tropical Diseases",
+        1
+      ],
+      [
+        "PLoS ONE",
+        1
+      ],
+      [
+        "PLoS Pathogens",
+        1
+      ],
+      [
+        "PMC Biophysics",
+        1
+      ],
+      [
+        "PPAR Research",
+        1
+      ],
+      [
+        "Paediatric and Perinatal Epidemiology",
+        1
+      ],
+      [
+        "Pain",
+        1
+      ],
+      [
+        "Pain Medicine (Malden, Mass.)",
+        1
+      ],
+      [
+        "Palaeogeography, Palaeoclimatology, Palaeoecology",
+        1
+      ],
+      [
+        "Palliative Medicine",
+        1
+      ],
+      [
+        "The Pan African Medical Journal",
+        1
+      ],
+      [
+        "Parasites & Vectors",
+        1
+      ],
+      [
+        "Parasite Immunology",
+        1
+      ],
+      [
+        "Parasitology International",
+        1
+      ],
+      [
+        "Parasitology Research",
+        1
+      ],
+      [
+        "Parasitology",
+        1
+      ],
+      [
+        "Parkinson's Disease",
+        1
+      ],
+      [
+        "Pastoral Psychology",
+        1
+      ],
+      [
+        "PathoGenetics",
+        1
+      ],
+      [
+        "Pathology International",
+        1
+      ],
+      [
+        "Pathology Oncology Research",
+        1
+      ],
+      [
+        "Pathology Research International",
+        1
+      ],
+      [
+        "Patient Education and Counseling",
+        1
+      ],
+      [
+        "Patient preference and adherence",
+        1
+      ],
+      [
+        "Patient Safety in Surgery",
+        1
+      ],
+      [
+        "Pediatric Allergy and Immunology",
+        1
+      ],
+      [
+        "Pediatric Cardiology",
+        1
+      ],
+      [
+        "Pediatric Pulmonology",
+        1
+      ],
+      [
+        "Pediatric Reports",
+        1
+      ],
+      [
+        "Pediatric Rheumatology Online Journal",
+        1
+      ],
+      [
+        "Pediatric Surgery International",
+        1
+      ],
+      [
+        "Peptides",
+        1
+      ],
+      [
+        "Persoonia : Molecular Phylogeny and Evolution of Fungi",
+        1
+      ],
+      [
+        "Perspectives in Medicinal Chemistry",
+        1
+      ],
+      [
+        "Perspectives on Sexual and Reproductive Health",
+        1
+      ],
+      [
+        "Pest Management Science",
+        1
+      ],
+      [
+        "Pflugers Archiv",
+        1
+      ],
+      [
+        "Pharmaceutical Research",
+        1
+      ],
+      [
+        "Pharmaceutical Statistics",
+        1
+      ],
+      [
+        "Pharmacy World & Science",
+        1
+      ],
+      [
+        "The Pharmacogenomics Journal",
+        1
+      ],
+      [
+        "Pharmacology, Biochemistry, and Behavior",
+        1
+      ],
+      [
+        "Pharmacological Research",
+        1
+      ],
+      [
+        "Philosophy, Ethics, and Humanities in Medicine : PEHM",
+        1
+      ],
+      [
+        "Philosophical Transactions of the Royal Society B: Biological Sciences",
+        1
+      ],
+      [
+        "Philosophical transactions. Series A, Mathematical, physical, and engineering sciences",
+        1
+      ],
+      [
+        "Photosynthesis Research",
+        1
+      ],
+      [
+        "Physiology & Behavior",
+        1
+      ],
+      [
+        "Phytochemistry Reviews",
+        1
+      ],
+      [
+        "Pigment Cell & Melanoma Research",
+        1
+      ],
+      [
+        "Pituitary",
+        1
+      ],
+      [
+        "Placenta",
+        1
+      ],
+      [
+        "Plant Biotechnology Journal",
+        1
+      ],
+      [
+        "The Plant Cell",
+        1
+      ],
+      [
+        "Plant, Cell & Environment",
+        1
+      ],
+      [
+        "Plant and Cell Physiology",
+        1
+      ],
+      [
+        "Plant Cell Reports",
+        1
+      ],
+      [
+        "Plant Foods for Human Nutrition (Dordrecht, Netherlands)",
+        1
+      ],
+      [
+        "The Plant Journal",
+        1
+      ],
+      [
+        "Plant Molecular Biology",
+        1
+      ],
+      [
+        "Plant Physiology",
+        1
+      ],
+      [
+        "Plant Science (Shannon, Ireland)",
+        1
+      ],
+      [
+        "Planta",
+        1
+      ],
+      [
+        "Plasmonics (Norwell, Mass.)",
+        1
+      ],
+      [
+        "Poiesis & Praxis",
+        1
+      ],
+      [
+        "Polymer-Plastics Technology and Engineering",
+        1
+      ],
+      [
+        "Population and Environment",
+        1
+      ],
+      [
+        "Population Health Metrics",
+        1
+      ],
+      [
+        "Population Research and Policy Review",
+        1
+      ],
+      [
+        "Population Studies",
+        1
+      ],
+      [
+        "Postgraduate Medical Journal",
+        1
+      ],
+      [
+        "Prenatal Diagnosis",
+        1
+      ],
+      [
+        "Preventive Medicine",
+        1
+      ],
+      [
+        "Prevention Science",
+        1
+      ],
+      [
+        "Preventive Veterinary Medicine",
+        1
+      ],
+      [
+        "Primates; Journal of Primatology",
+        1
+      ],
+      [
+        "Probiotics and Antimicrobial Proteins",
+        1
+      ],
+      [
+        "Proceedings of the Royal Society B: Biological Sciences",
+        1
+      ],
+      [
+        "Proceedings of the Japan Academy. Series B, Physical and Biological Sciences",
+        1
+      ],
+      [
+        "Progress in Biophysics and Molecular Biology",
+        1
+      ],
+      [
+        "Progress in Brain Research",
+        1
+      ],
+      [
+        "Progress in Lipid Research",
+        1
+      ],
+      [
+        "Progress in Palliative Care",
+        1
+      ],
+      [
+        "Prostaglandins, Leukotrienes, and Essential Fatty Acids",
+        1
+      ],
+      [
+        "The Prostate",
+        1
+      ],
+      [
+        "Prostate Cancer and Prostatic Diseases",
+        1
+      ],
+      [
+        "Protein Engineering, Design and Selection",
+        1
+      ],
+      [
+        "Protein Expression and Purification",
+        1
+      ],
+      [
+        "The Protein Journal",
+        1
+      ],
+      [
+        "Protein Science : A Publication of the Protein Society",
+        1
+      ],
+      [
+        "Proteins",
+        1
+      ],
+      [
+        "Proteome Science",
+        1
+      ],
+      [
+        "Proteomics",
+        1
+      ],
+      [
+        "Proteomics. Clinical Applications",
+        1
+      ],
+      [
+        "Protoplasma",
+        1
+      ],
+      [
+        "The Psychiatric Clinics of North America",
+        1
+      ],
+      [
+        "The Psychiatric Quarterly",
+        1
+      ],
+      [
+        "Psychiatry Investigation",
+        1
+      ],
+      [
+        "Psychiatry Research",
+        1
+      ],
+      [
+        "Psychoanalytic Psychotherapy",
+        1
+      ],
+      [
+        "Psychological Bulletin",
+        1
+      ],
+      [
+        "Psychology, Health & Medicine",
+        1
+      ],
+      [
+        "Psychological Injury and Law",
+        1
+      ],
+      [
+        "Psychological Medicine",
+        1
+      ],
+      [
+        "Psychological Research",
+        1
+      ],
+      [
+        "Psychological Review",
+        1
+      ],
+      [
+        "Psychological Science",
+        1
+      ],
+      [
+        "Psychometrika",
+        1
+      ],
+      [
+        "Psychonomic Bulletin & Review",
+        1
+      ],
+      [
+        "Psychoneuroendocrinology",
+        1
+      ],
+      [
+        "Psychopharmacology",
+        1
+      ],
+      [
+        "Psychophysiology",
+        1
+      ],
+      [
+        "GMS Psycho-Social-Medicine",
+        1
+      ],
+      [
+        "Psychotherapy and Psychosomatics",
+        1
+      ],
+      [
+        "Psychotherapy Research",
+        1
+      ],
+      [
+        "Public Health Ethics",
+        1
+      ],
+      [
+        "Public Health Genomics",
+        1
+      ],
+      [
+        "Public Health Nutrition",
+        1
+      ],
+      [
+        "Pulmonary Medicine",
+        1
+      ],
+      [
+        "Purinergic Signalling",
+        1
+      ],
+      [
+        "QJM: An International Journal of Medicine",
+        1
+      ],
+      [
+        "Quarterly Journal of Experimental Psychology (2006)",
+        1
+      ],
+      [
+        "Quality & Quantity",
+        1
+      ],
+      [
+        "Quality & Safety in Health Care",
+        1
+      ],
+      [
+        "Quaternary Geochronology",
+        1
+      ],
+      [
+        "Quaternary International",
+        1
+      ],
+      [
+        "Quaternary Science Reviews",
+        1
+      ],
+      [
+        "Radiation and Environmental Biophysics",
+        1
+      ],
+      [
+        "Radiation Oncology (London, England)",
+        1
+      ],
+      [
+        "Radiation Protection Dosimetry",
+        1
+      ],
+      [
+        "Rapid Communications in Mass Spectrometry",
+        1
+      ],
+      [
+        "Rare Tumors",
+        1
+      ],
+      [
+        "Reading and Writing",
+        1
+      ],
+      [
+        "Redox Report",
+        1
+      ],
+      [
+        "Renal Failure",
+        1
+      ],
+      [
+        "Reproductive Biology and Endocrinology : RB&E",
+        1
+      ],
+      [
+        "Reproductive Health",
+        1
+      ],
+      [
+        "Reproduction (Cambridge, England)",
+        1
+      ],
+      [
+        "Research in Developmental Disabilities",
+        1
+      ],
+      [
+        "Research in Microbiology",
+        1
+      ],
+      [
+        "Research in Veterinary Science",
+        1
+      ],
+      [
+        "Respiratory Physiology & Neurobiology",
+        1
+      ],
+      [
+        "Respiratory Research",
+        1
+      ],
+      [
+        "Resuscitation",
+        1
+      ],
+      [
+        "Retrovirology",
+        1
+      ],
+      [
+        "Reviews in Endocrine & Metabolic Disorders",
+        1
+      ],
+      [
+        "Rheumatology International",
+        1
+      ],
+      [
+        "Rheumatology (Oxford, England)",
+        1
+      ],
+      [
+        "SAR and QSAR in Environmental Research",
+        1
+      ],
+      [
+        "Saline Systems",
+        1
+      ],
+      [
+        "Sarcoma",
+        1
+      ],
+      [
+        "Scandinavian Journal of Clinical and Laboratory Investigation",
+        1
+      ],
+      [
+        "Scandinavian Journal of Food &#x0026; Nutrition",
+        1
+      ],
+      [
+        "Scandinavian Journal of Gastroenterology",
+        1
+      ],
+      [
+        "Scandinavian Journal of Immunology",
+        1
+      ],
+      [
+        "Scandinavian Journal of Medicine & Science in Sports",
+        1
+      ],
+      [
+        "Scandinavian Journal of Public Health",
+        1
+      ],
+      [
+        "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+        1
+      ],
+      [
+        "Schizophrenia Bulletin",
+        1
+      ],
+      [
+        "Schizophrenia Research",
+        1
+      ],
+      [
+        "School Mental Health",
+        1
+      ],
+      [
+        "Scientia Pharmaceutica",
+        1
+      ],
+      [
+        "Scientometrics",
+        1
+      ],
+      [
+        "Scoliosis",
+        1
+      ],
+      [
+        "Seminars in Cell & Developmental Biology",
+        1
+      ],
+      [
+        "Seminars in Immunopathology",
+        1
+      ],
+      [
+        "Sexual Abuse",
+        1
+      ],
+      [
+        "Sexual Development",
+        1
+      ],
+      [
+        "Sexuality and Disability",
+        1
+      ],
+      [
+        "Sexual Plant Reproduction",
+        1
+      ],
+      [
+        "Sexuality Research & Social Policy",
+        1
+      ],
+      [
+        "Sex Roles",
+        1
+      ],
+      [
+        "Sexually Transmitted Infections",
+        1
+      ],
+      [
+        "Silence",
+        1
+      ],
+      [
+        "Skeletal Radiology",
+        1
+      ],
+      [
+        "Sleep & Breathing = Schlaf & Atmung",
+        1
+      ],
+      [
+        "Social Cognitive and Affective Neuroscience",
+        1
+      ],
+      [
+        "Social History of Medicine",
+        1
+      ],
+      [
+        "Social Indicators Research",
+        1
+      ],
+      [
+        "Social Neuroscience",
+        1
+      ],
+      [
+        "Social Psychiatry and Psychiatric Epidemiology",
+        1
+      ],
+      [
+        "Social Science & Medicine (1982)",
+        1
+      ],
+      [
+        "Sociology of Health & Illness",
+        1
+      ],
+      [
+        "Soil Biology & Biochemistry",
+        1
+      ],
+      [
+        "Somatosensory & Motor Research",
+        1
+      ],
+      [
+        "Sozial- Und Praventivmedizin",
+        1
+      ],
+      [
+        "Sports Medicine, Arthroscopy, Rehabilitation, Therapy & Technology: SMARTT",
+        1
+      ],
+      [
+        "Standards in Genomic Sciences",
+        1
+      ],
+      [
+        "Statistics in Medicine",
+        1
+      ],
+      [
+        "Stem Cell Reviews",
+        1
+      ],
+      [
+        "Stem Cells (Dayton, Ohio)",
+        1
+      ],
+      [
+        "Stem Cells International",
+        1
+      ],
+      [
+        "Steroids",
+        1
+      ],
+      [
+        "Strategies in Trauma and Limb Reconstruction",
+        1
+      ],
+      [
+        "Stress (Amsterdam, Netherlands)",
+        1
+      ],
+      [
+        "Stroke Research and Treatment",
+        1
+      ],
+      [
+        "Studies in Mycology",
+        1
+      ],
+      [
+        "Substance Abuse Treatment, Prevention, and Policy",
+        1
+      ],
+      [
+        "Substance Use & Misuse",
+        1
+      ],
+      [
+        "Summit on Translational Bioinformatics",
+        1
+      ],
+      [
+        "Supportive Care in Cancer",
+        1
+      ],
+      [
+        "Surface Science",
+        1
+      ],
+      [
+        "Surgical Endoscopy",
+        1
+      ],
+      [
+        "Surgical and Radiologic Anatomy",
+        1
+      ],
+      [
+        "Synapse (New York, N.y.)",
+        1
+      ],
+      [
+        "Synthetic Communications",
+        1
+      ],
+      [
+        "Synthetic Metals",
+        1
+      ],
+      [
+        "Systematic Biology",
+        1
+      ],
+      [
+        "Systems and Synthetic Biology",
+        1
+      ],
+      [
+        "Targeted Oncology",
+        1
+      ],
+      [
+        "Techniques in Coloproctology",
+        1
+      ],
+      [
+        "Tetrahedron",
+        1
+      ],
+      [
+        "TAG. Theoretical and Applied Genetics. Theoretische Und Angewandte Genetik",
+        1
+      ],
+      [
+        "Theoretical Biology & Medical Modelling",
+        1
+      ],
+      [
+        "Theoretical Chemistry Accounts",
+        1
+      ],
+      [
+        "Theoretical Medicine and Bioethics",
+        1
+      ],
+      [
+        "Theoretical Population Biology",
+        1
+      ],
+      [
+        "Theory in Biosciences",
+        1
+      ],
+      [
+        "Therapeutics and Clinical Risk Management",
+        1
+      ],
+      [
+        "Theranostics",
+        1
+      ],
+      [
+        "Theriogenology",
+        1
+      ],
+      [
+        "Thin Solid Films",
+        1
+      ],
+      [
+        "Thoracic Surgical Science",
+        1
+      ],
+      [
+        "Thorax",
+        1
+      ],
+      [
+        "Thrombosis Journal",
+        1
+      ],
+      [
+        "Thyroid Research",
+        1
+      ],
+      [
+        "Tissue Antigens",
+        1
+      ],
+      [
+        "Tobacco Control",
+        1
+      ],
+      [
+        "Tobacco Induced Diseases",
+        1
+      ],
+      [
+        "Toxicology Letters",
+        1
+      ],
+      [
+        "Toxicology Mechanisms and Methods",
+        1
+      ],
+      [
+        "Toxicological Sciences",
+        1
+      ],
+      [
+        "Toxicon",
+        1
+      ],
+      [
+        "Traffic (Copenhagen, Denmark)",
+        1
+      ],
+      [
+        "Transfusion Medicine (Oxford, England)",
+        1
+      ],
+      [
+        "Transfusion",
+        1
+      ],
+      [
+        "Transgenic Research",
+        1
+      ],
+      [
+        "Translational Behavioral Medicine",
+        1
+      ],
+      [
+        "Translational Oncogenomics",
+        1
+      ],
+      [
+        "Translational Stroke Research",
+        1
+      ],
+      [
+        "Transplant Infectious Disease",
+        1
+      ],
+      [
+        "Transplant International",
+        1
+      ],
+      [
+        "Travel Medicine and Infectious Disease",
+        1
+      ],
+      [
+        "Trends in Biochemical Sciences",
+        1
+      ],
+      [
+        "Trends in Biotechnology",
+        1
+      ],
+      [
+        "Trends in Cardiovascular Medicine",
+        1
+      ],
+      [
+        "Trends in Cognitive Sciences",
+        1
+      ],
+      [
+        "Trends in Ecology & Evolution",
+        1
+      ],
+      [
+        "Trends in Endocrinology and Metabolism",
+        1
+      ],
+      [
+        "Trends in Genetics",
+        1
+      ],
+      [
+        "Trends in Immunology",
+        1
+      ],
+      [
+        "Trends in Microbiology",
+        1
+      ],
+      [
+        "Trends in Molecular Medicine",
+        1
+      ],
+      [
+        "Trends in Neurosciences",
+        1
+      ],
+      [
+        "Trends in Parasitology",
+        1
+      ],
+      [
+        "Trends in Pharmacological Sciences",
+        1
+      ],
+      [
+        "Trials",
+        1
+      ],
+      [
+        "Tropical Animal Health and Production",
+        1
+      ],
+      [
+        "Tropical Doctor",
+        1
+      ],
+      [
+        "Tropical Medicine & International Health",
+        1
+      ],
+      [
+        "Tropical Plant Biology",
+        1
+      ],
+      [
+        "Tuberculosis (Edinburgh, Scotland)",
+        1
+      ],
+      [
+        "Tumour Biology",
+        1
+      ],
+      [
+        "The Ulster Medical Journal",
+        1
+      ],
+      [
+        "Ultramicroscopy",
+        1
+      ],
+      [
+        "Ultrasound in Medicine & Biology",
+        1
+      ],
+      [
+        "Updates in Surgery",
+        1
+      ],
+      [
+        "Upsala Journal of Medical Sciences",
+        1
+      ],
+      [
+        "Urological Research",
+        1
+      ],
+      [
+        "Vaccine",
+        1
+      ],
+      [
+        "Vascular Cell",
+        1
+      ],
+      [
+        "Vascular Health and Risk Management",
+        1
+      ],
+      [
+        "Veterinary Immunology and Immunopathology",
+        1
+      ],
+      [
+        "Veterinary Medicine International",
+        1
+      ],
+      [
+        "Veterinary Parasitology",
+        1
+      ],
+      [
+        "Veterinary Research",
+        1
+      ],
+      [
+        "Veterinary Research Communications",
+        1
+      ],
+      [
+        "Virchows Archiv",
+        1
+      ],
+      [
+        "Virology Journal",
+        1
+      ],
+      [
+        "Virology",
+        1
+      ],
+      [
+        "Virus Genes",
+        1
+      ],
+      [
+        "Visual Cognition",
+        1
+      ],
+      [
+        "Vision Research",
+        1
+      ],
+      [
+        "Vox Sanguinis",
+        1
+      ],
+      [
+        "Vulnerable Children and Youth Studies",
+        1
+      ],
+      [
+        "Water, Air, and Soil Pollution",
+        1
+      ],
+      [
+        "Water Research",
+        1
+      ],
+      [
+        "Western Journal of Emergency Medicine",
+        1
+      ],
+      [
+        "The World Journal of Biological Psychiatry",
+        1
+      ],
+      [
+        "World Journal of Emergency Surgery : WJES",
+        1
+      ],
+      [
+        "World Journal of Microbiology & Biotechnology",
+        1
+      ],
+      [
+        "World Journal of Surgery",
+        1
+      ],
+      [
+        "World Journal of Surgical Oncology",
+        1
+      ],
+      [
+        "World Journal of Urology",
+        1
+      ],
+      [
+        "The Yale Journal of Biology and Medicine",
+        1
+      ],
+      [
+        "Yeast (Chichester, England)",
+        1
+      ],
+      [
+        "Zeitschrift Fur Gesundheitswissenschaften",
+        1
+      ],
+      [
+        "Zeitschrift Fur Psychologie",
+        1
+      ],
+      [
+        "Zoomorphology",
+        1
+      ],
+      [
+        "eHealth International",
+        1
+      ]
+    ]
+  },
+  "publisher_distribution": {
+    "unique_count": 221,
+    "top_15": [
+      [
+        "BioMed Central",
+        229
+      ],
+      [
+        "Springer-Verlag",
+        200
+      ],
+      [
+        "Blackwell Publishing Ltd",
+        125
+      ],
+      [
+        "Springer US",
+        120
+      ],
+      [
+        "Elsevier",
+        87
+      ],
+      [
+        "Springer Netherlands",
+        85
+      ],
+      [
+        "Informa Healthcare",
+        75
+      ],
+      [
+        "Oxford University Press",
+        73
+      ],
+      [
+        "Hindawi Publishing Corporation",
+        67
+      ],
+      [
+        "Taylor & Francis",
+        44
+      ],
+      [
+        "Wiley Subscription Services, Inc., A Wiley Company",
+        43
+      ],
+      [
+        "Academic Press",
+        39
+      ],
+      [
+        "Pergamon Press",
+        30
+      ],
+      [
+        "American Chemical Society",
+        26
+      ],
+      [
+        "Current Science Inc.",
+        26
+      ]
+    ],
+    "full": [
+      [
+        "BioMed Central",
+        229
+      ],
+      [
+        "Springer-Verlag",
+        200
+      ],
+      [
+        "Blackwell Publishing Ltd",
+        125
+      ],
+      [
+        "Springer US",
+        120
+      ],
+      [
+        "Elsevier",
+        87
+      ],
+      [
+        "Springer Netherlands",
+        85
+      ],
+      [
+        "Informa Healthcare",
+        75
+      ],
+      [
+        "Oxford University Press",
+        73
+      ],
+      [
+        "Hindawi Publishing Corporation",
+        67
+      ],
+      [
+        "Taylor & Francis",
+        44
+      ],
+      [
+        "Wiley Subscription Services, Inc., A Wiley Company",
+        43
+      ],
+      [
+        "Academic Press",
+        39
+      ],
+      [
+        "Pergamon Press",
+        30
+      ],
+      [
+        "American Chemical Society",
+        26
+      ],
+      [
+        "Current Science Inc.",
+        26
+      ],
+      [
+        "Dove Medical Press",
+        25
+      ],
+      [
+        "Elsevier Science",
+        24
+      ],
+      [
+        "BMJ Group",
+        23
+      ],
+      [
+        "Frontiers Research Foundation",
+        23
+      ],
+      [
+        "S. Karger AG",
+        21
+      ],
+      [
+        "SAGE-Hindawi Access to Research",
+        21
+      ],
+      [
+        "Nature Publishing Group",
+        21
+      ],
+      [
+        "Libertas Academica",
+        19
+      ],
+      [
+        "Blackwell Publishing Inc",
+        18
+      ],
+      [
+        "Springer Japan",
+        16
+      ],
+      [
+        "Bentham Open",
+        16
+      ],
+      [
+        "WILEY-VCH Verlag",
+        15
+      ],
+      [
+        "Cambridge University Press",
+        15
+      ],
+      [
+        "John Wiley & Sons, Ltd.",
+        14
+      ],
+      [
+        "Humana Press Inc",
+        13
+      ],
+      [
+        "SAGE Publications",
+        13
+      ],
+      [
+        "Bentham Science Publishers Ltd.",
+        12
+      ],
+      [
+        "American Psychological Association",
+        11
+      ],
+      [
+        "Springer Milan",
+        9
+      ],
+      [
+        "Springer Vienna",
+        9
+      ],
+      [
+        "Royal Society of Medicine Press",
+        9
+      ],
+      [
+        "American Society for Microbiology",
+        8
+      ],
+      [
+        "Cell Press",
+        8
+      ],
+      [
+        "SP Birkhäuser Verlag Basel",
+        7
+      ],
+      [
+        "Elsevier/North-Holland Biomedical Press",
+        7
+      ],
+      [
+        "Medknow Publications",
+        7
+      ],
+      [
+        "Churchill Livingstone",
+        7
+      ],
+      [
+        "Public Library of Science",
+        7
+      ],
+      [
+        "W.B. Saunders",
+        6
+      ],
+      [
+        "Maney Publishing",
+        6
+      ],
+      [
+        "Elsevier Science Ltd",
+        6
+      ],
+      [
+        "CoAction Publishing",
+        6
+      ],
+      [
+        "International Union of Crystallography",
+        5
+      ],
+      [
+        "North Holland Publishing",
+        5
+      ],
+      [
+        "Mosby",
+        5
+      ],
+      [
+        "Elsevier Science Publishers",
+        5
+      ],
+      [
+        "Portland Press Ltd.",
+        4
+      ],
+      [
+        "Society for General Microbiology",
+        4
+      ],
+      [
+        "The Rockefeller University Press",
+        4
+      ],
+      [
+        "Editions Scientifiques Elsevier",
+        3
+      ],
+      [
+        "Elsevier Science B.V",
+        3
+      ],
+      [
+        "Bentham Science Publishers Ltd",
+        3
+      ],
+      [
+        "North-Holland Pub. Co",
+        3
+      ],
+      [
+        "Butterworth-Heinemann",
+        3
+      ],
+      [
+        "BioScientifica",
+        3
+      ],
+      [
+        "Elsevier/North-Holland",
+        3
+      ],
+      [
+        "German Medical Science GMS Publishing House",
+        3
+      ],
+      [
+        "Ivyspring International Publisher",
+        3
+      ],
+      [
+        "Elsevier Sequoia",
+        3
+      ],
+      [
+        "Library Publishing Media",
+        3
+      ],
+      [
+        "The Royal Society",
+        3
+      ],
+      [
+        "Elsevier Trends Journals",
+        3
+      ],
+      [
+        "American Medical Informatics Association",
+        2
+      ],
+      [
+        "American Society for Nutrition",
+        2
+      ],
+      [
+        "American Physiological Society",
+        2
+      ],
+      [
+        "John Wiley & Sons, Inc.",
+        2
+      ],
+      [
+        "Elsevier Science Ireland",
+        2
+      ],
+      [
+        "Urban and Vogel",
+        2
+      ],
+      [
+        "Elsevier Science Inc",
+        2
+      ],
+      [
+        "Ablex",
+        2
+      ],
+      [
+        "Elsevier Science Ltd.",
+        2
+      ],
+      [
+        "Landes Bioscience",
+        2
+      ],
+      [
+        "Elsevier Scientific Publishers",
+        2
+      ],
+      [
+        "Society for Endocrinology",
+        2
+      ],
+      [
+        "Open Science Company, LLC",
+        2
+      ],
+      [
+        "Elsevier Science Inc.",
+        2
+      ],
+      [
+        "Faculty of 1000 Ltd",
+        2
+      ],
+      [
+        "W B Saunders",
+        2
+      ],
+      [
+        "Molecular Diversity Preservation International (MDPI)",
+        2
+      ],
+      [
+        "Blackwell Publishing Asia",
+        2
+      ],
+      [
+        "Humana Press",
+        2
+      ],
+      [
+        "Elsevier Scientific Publishing",
+        2
+      ],
+      [
+        "The Korean Society of Coloproctology",
+        2
+      ],
+      [
+        "Medknow Publications Pvt Ltd",
+        2
+      ],
+      [
+        "Mosby-Year Book",
+        2
+      ],
+      [
+        "Lancet Pub. Group",
+        2
+      ],
+      [
+        "PAGEPress Publications",
+        2
+      ],
+      [
+        "American Society of Plant Biologists",
+        2
+      ],
+      [
+        "Pergamon",
+        2
+      ],
+      [
+        "American Society for Neurochemistry",
+        1
+      ],
+      [
+        "Japan Society of Histochemistry and Cytochemistry",
+        1
+      ],
+      [
+        "University of Finance and Management in Warsaw",
+        1
+      ],
+      [
+        "The Korean Academy of Asthma, Allergy and Clinical Immunology; The Korean Academy of Pediatric Allergy and Respiratory Disease",
+        1
+      ],
+      [
+        "Excerpta Medica",
+        1
+      ],
+      [
+        "American Society for Investigative Pathology",
+        1
+      ],
+      [
+        "Amphibian and Reptile Conservation",
+        1
+      ],
+      [
+        "Korean Association of Anatomists",
+        1
+      ],
+      [
+        "Korean Society of Spine Surgery",
+        1
+      ],
+      [
+        "BMJ Publishing Group Ltd.",
+        1
+      ],
+      [
+        "Elsevier Scientific Pub. Co.",
+        1
+      ],
+      [
+        "Beilstein-Institut",
+        1
+      ],
+      [
+        "Elsevier Pub. Co",
+        1
+      ],
+      [
+        "Biomedical Informatics",
+        1
+      ],
+      [
+        "Walter de Gruyter",
+        1
+      ],
+      [
+        "Applied Science Publishers [etc.]",
+        1
+      ],
+      [
+        "Butterworth-Heinemann In Association With The Biological Engineering Society",
+        1
+      ],
+      [
+        "Department of Biomedical Imaging, Faculty of Medicine, University of Malaya, Malaysia",
+        1
+      ],
+      [
+        "Optical Society of America",
+        1
+      ],
+      [
+        "The Biophysical Society",
+        1
+      ],
+      [
+        "Elsevier Applied Science, Elsevier Science Pub. Co",
+        1
+      ],
+      [
+        "American Society of Hematology",
+        1
+      ],
+      [
+        "The Johns Hopkins University Press",
+        1
+      ],
+      [
+        "California Chapter of the American Academy of Emergency Medicine",
+        1
+      ],
+      [
+        "Korean Cancer Association",
+        1
+      ],
+      [
+        "Elsevier Science Ireland Ltd",
+        1
+      ],
+      [
+        "American College of Chest Physicians",
+        1
+      ],
+      [
+        "Elsevier Health Sciences Division",
+        1
+      ],
+      [
+        "Korean Society of Otorhinolaryngology-Head and Neck Surgery",
+        1
+      ],
+      [
+        "The Korean Orthopaedic Association",
+        1
+      ],
+      [
+        "Sage",
+        1
+      ],
+      [
+        "Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo",
+        1
+      ],
+      [
+        "Psychology Press",
+        1
+      ],
+      [
+        "Masson",
+        1
+      ],
+      [
+        "Multimed Inc.",
+        1
+      ],
+      [
+        "Current Biology",
+        1
+      ],
+      [
+        "Wiley-Liss, Inc.",
+        1
+      ],
+      [
+        "Springer Healthcare Communications",
+        1
+      ],
+      [
+        "Elsevier Science Ltd. ;",
+        1
+      ],
+      [
+        "Butterworths",
+        1
+      ],
+      [
+        "The Korean Society of Electrolyte Metabolism",
+        1
+      ],
+      [
+        "Endocrine Society",
+        1
+      ],
+      [
+        "Butterworths [etc.]",
+        1
+      ],
+      [
+        "National Institute of Environmental Health Sciences",
+        1
+      ],
+      [
+        "Korean Society of Epidemiology",
+        1
+      ],
+      [
+        "Dental Investigations Society",
+        1
+      ],
+      [
+        "Saunders",
+        1
+      ],
+      [
+        "Gustav Fischer Verlag",
+        1
+      ],
+      [
+        "Società Italiana di Fisica",
+        1
+      ],
+      [
+        "Elsevier Scientific Pub. Co.]",
+        1
+      ],
+      [
+        "Elsevier Sciencem",
+        1
+      ],
+      [
+        "Sociedade Brasileira de Genética",
+        1
+      ],
+      [
+        "Genetics Society of America",
+        1
+      ],
+      [
+        "North-Holland Pub. Co.",
+        1
+      ],
+      [
+        "International Scholarly Research Network",
+        1
+      ],
+      [
+        "The Korean Association of Immunologists",
+        1
+      ],
+      [
+        "IOS Press",
+        1
+      ],
+      [
+        "Elsevier Applied Science",
+        1
+      ],
+      [
+        "IPC Science and Technology Press",
+        1
+      ],
+      [
+        "Korean Continence Society",
+        1
+      ],
+      [
+        "Slovak Toxicology Society SETOX",
+        1
+      ],
+      [
+        "The Korean Academy of Prosthodontics",
+        1
+      ],
+      [
+        "Jai Press",
+        1
+      ],
+      [
+        "American Dietetic Association",
+        1
+      ],
+      [
+        "University of Illinois at Chicago Library",
+        1
+      ],
+      [
+        "Korean Society of Echocardiography",
+        1
+      ],
+      [
+        "American Chemical Society and Division of Chemical Education, Inc.",
+        1
+      ],
+      [
+        "the Society for Free Radical Research Japan",
+        1
+      ],
+      [
+        "Elmer Press",
+        1
+      ],
+      [
+        "Galenos Publishing",
+        1
+      ],
+      [
+        "The Sims Institute Press Ltd.",
+        1
+      ],
+      [
+        "WB Saunders Co.",
+        1
+      ],
+      [
+        "Elsevier Sequoia Sa",
+        1
+      ],
+      [
+        "Asian Society of Gynecologic Oncology; Korean Society of Gynecologic Oncology and Colposcopy",
+        1
+      ],
+      [
+        "International Centre for Diarrhoeal Disease Research, Bangladesh",
+        1
+      ],
+      [
+        "Elsevier.",
+        1
+      ],
+      [
+        "University of Wisconsin Library",
+        1
+      ],
+      [
+        "Carol Davila University Press",
+        1
+      ],
+      [
+        "Elsevier Science, Inc",
+        1
+      ],
+      [
+        "American Chemical Society and American Society of Pharmacognosy",
+        1
+      ],
+      [
+        "Korean Academy of Periodontology",
+        1
+      ],
+      [
+        "MyJove Corporation",
+        1
+      ],
+      [
+        "The Korean Society of Cardiology",
+        1
+      ],
+      [
+        "The Korean Society for Laboratory Medicine",
+        1
+      ],
+      [
+        "The Korean Ophthalmological Society",
+        1
+      ],
+      [
+        "The Korean Pain Society",
+        1
+      ],
+      [
+        "The Korean Pediatric Society",
+        1
+      ],
+      [
+        "The Korean Urological Association",
+        1
+      ],
+      [
+        "Lancet Publishing Group",
+        1
+      ],
+      [
+        "Elsevier Science, The Lancet Pub. Group",
+        1
+      ],
+      [
+        "Molecular Diversity Preservation International",
+        1
+      ],
+      [
+        "SP Birkhäuser Verlag Boston",
+        1
+      ],
+      [
+        "Medical Education Online",
+        1
+      ],
+      [
+        "Medical History",
+        1
+      ],
+      [
+        "Università Cattolica del Sacro Cuore",
+        1
+      ],
+      [
+        "Molecular Vision",
+        1
+      ],
+      [
+        "Bohn Stafleu van Loghum",
+        1
+      ],
+      [
+        "North-Holland",
+        1
+      ],
+      [
+        "The Nuclear Receptor Signaling Atlas",
+        1
+      ],
+      [
+        "The Korean Nutrition Society and the Korean Society of Community Nutrition",
+        1
+      ],
+      [
+        "W.B. Saunders For The Osteoarthritis Research Society",
+        1
+      ],
+      [
+        "African Field Epidemiology Network",
+        1
+      ],
+      [
+        "Nationaal Herbarium Nederland & Centraallbureau voor Schimmelcultures",
+        1
+      ],
+      [
+        "The Royal Society Publishing",
+        1
+      ],
+      [
+        "Elsevier Scientific Publishers Ireland Ltd",
+        1
+      ],
+      [
+        "Taylor & Francis Group, LLC",
+        1
+      ],
+      [
+        "The Japan Academy",
+        1
+      ],
+      [
+        "Korean Neuropsychiatric Association",
+        1
+      ],
+      [
+        "British Veterinary Association",
+        1
+      ],
+      [
+        "Elsevier/north-Holland Biomedical Press",
+        1
+      ],
+      [
+        "Österreichische Apotheker-Verlagsgesellschaft",
+        1
+      ],
+      [
+        "Kluwer Academic Publishers-Plenum Publishers",
+        1
+      ],
+      [
+        "BMJ Publishing Group",
+        1
+      ],
+      [
+        "Birkhäuser-Verlag",
+        1
+      ],
+      [
+        "Michigan State University",
+        1
+      ],
+      [
+        "CBS Fungal Biodiversity Centre",
+        1
+      ],
+      [
+        "Taylor & Francis Group",
+        1
+      ],
+      [
+        "Elsevier Sequoia]",
+        1
+      ],
+      [
+        "Elsevier Science Publishing",
+        1
+      ],
+      [
+        "Elsevier Science Pub. Co",
+        1
+      ],
+      [
+        "Elsevier Applied Science Publishing",
+        1
+      ],
+      [
+        "Published By Elsevier In Association With The International Union Of Pharmacology",
+        1
+      ],
+      [
+        "The Ulster Medical Society",
+        1
+      ],
+      [
+        "Elsevier Scientific",
+        1
+      ],
+      [
+        "Department of Emergency Medicine, University of California, Irvine School of Medicine",
+        1
+      ],
+      [
+        "YJBM",
+        1
+      ],
+      [
+        "Hogrefe Publishing",
+        1
+      ]
+    ]
+  },
+  "language_distribution": {
+    "resolved": [
+      [
+        "en",
+        1911
+      ],
+      [
+        "(unknown)",
+        31
+      ],
+      [
+        "fr",
+        1
+      ]
+    ],
+    "from_xml_lang": [
+      [
+        "en",
+        115
+      ],
+      [
+        "fr",
+        1
+      ]
+    ],
+    "from_langdetect": [
+      [
+        "en",
+        1796
+      ]
+    ],
+    "missing_count": 31
+  },
+  "article_type_distribution": [
+    [
+      "research-article",
+      1641
+    ],
+    [
+      "review-article",
+      244
+    ],
+    [
+      "case-report",
+      58
+    ]
+  ],
+  "subject_distribution": [
+    [
+      "Article",
+      508
+    ],
+    [
+      "Research Article",
+      197
+    ],
+    [
+      "Original Article",
+      161
+    ],
+    [
+      "Research",
+      112
+    ],
+    [
+      "Review",
+      99
+    ],
+    [
+      "Original Paper",
+      98
+    ],
+    [
+      "Original Articles",
+      90
+    ],
+    [
+      "Review Article",
+      65
+    ],
+    [
+      "Original Research",
+      56
+    ],
+    [
+      "Case Report",
+      53
+    ],
+    [
+      "Articles",
+      39
+    ],
+    [
+      "1506",
+      24
+    ],
+    [
+      "Neuroscience",
+      19
+    ],
+    [
+      "Research Paper",
+      18
+    ],
+    [
+      "Research Articles",
+      14
+    ],
+    [
+      "Short Communication",
+      9
+    ],
+    [
+      "Original Contribution",
+      9
+    ],
+    [
+      "Research Papers",
+      8
+    ],
+    [
+      "Reviews",
+      8
+    ],
+    [
+      "Regular Article",
+      7
+    ],
+    [
+      "Short Report",
+      7
+    ],
+    [
+      "Original Investigation",
+      7
+    ],
+    [
+      "Research Report",
+      7
+    ],
+    [
+      "Study Protocol",
+      6
+    ],
+    [
+      "Original Papers",
+      5
+    ],
+    [
+      "Commentary",
+      5
+    ],
+    [
+      "Review Articles",
+      5
+    ],
+    [
+      "Published: May 2011",
+      5
+    ],
+    [
+      "Biology",
+      5
+    ],
+    [
+      "Clinical Investigation",
+      4
+    ]
+  ],
+  "jats_keywords": {
+    "papers_with_keywords": 1382,
+    "papers_without_keywords": 561,
+    "unique_count": 6474,
+    "top_50": [
+      [
+        "inflammation",
+        25
+      ],
+      [
+        "children",
+        14
+      ],
+      [
+        "cancer",
+        14
+      ],
+      [
+        "depression",
+        13
+      ],
+      [
+        "epidemiology",
+        12
+      ],
+      [
+        "prognosis",
+        11
+      ],
+      [
+        "oxidative stress",
+        11
+      ],
+      [
+        "magnetic resonance imaging",
+        11
+      ],
+      [
+        "anxiety",
+        11
+      ],
+      [
+        "gene expression",
+        10
+      ],
+      [
+        "evolution",
+        10
+      ],
+      [
+        "breast cancer",
+        10
+      ],
+      [
+        "attention",
+        10
+      ],
+      [
+        "hippocampus",
+        9
+      ],
+      [
+        "treatment",
+        9
+      ],
+      [
+        "learning",
+        9
+      ],
+      [
+        "hiv",
+        9
+      ],
+      [
+        "aging",
+        9
+      ],
+      [
+        "genetics",
+        9
+      ],
+      [
+        "mri",
+        9
+      ],
+      [
+        "memory",
+        8
+      ],
+      [
+        "emotion",
+        8
+      ],
+      [
+        "hypertension",
+        8
+      ],
+      [
+        "development",
+        8
+      ],
+      [
+        "calcium",
+        7
+      ],
+      [
+        "quality of life",
+        7
+      ],
+      [
+        "asthma",
+        7
+      ],
+      [
+        "obesity",
+        7
+      ],
+      [
+        "microarray",
+        7
+      ],
+      [
+        "apoptosis",
+        7
+      ],
+      [
+        "drosophila",
+        7
+      ],
+      [
+        "ultrasound",
+        7
+      ],
+      [
+        "alzheimer’s disease",
+        7
+      ],
+      [
+        "metastasis",
+        7
+      ],
+      [
+        "stress",
+        7
+      ],
+      [
+        "aggregation",
+        6
+      ],
+      [
+        "diabetes",
+        6
+      ],
+      [
+        "adolescents",
+        6
+      ],
+      [
+        "pregnancy",
+        6
+      ],
+      [
+        "risk factors",
+        6
+      ],
+      [
+        "heart failure",
+        6
+      ],
+      [
+        "chemotherapy",
+        6
+      ],
+      [
+        "malaria",
+        6
+      ],
+      [
+        "personality",
+        6
+      ],
+      [
+        "mass spectrometry",
+        6
+      ],
+      [
+        "fmri",
+        6
+      ],
+      [
+        "systematic review",
+        6
+      ],
+      [
+        "adolescence",
+        6
+      ],
+      [
+        "blood pressure",
+        5
+      ],
+      [
+        "dopamine",
+        5
+      ]
+    ]
+  },
+  "abstract_coverage": {
+    "papers_with_abstract": 1911,
+    "papers_without_abstract": 32,
+    "length_stats": {
+      "min": 18,
+      "max": 4980,
+      "mean": 1435,
+      "median": 1411
+    }
+  },
+  "bertopic": {
+    "num_topics": 13,
+    "num_outliers": 581,
+    "top_20_topics": [
+      {
+        "topic_id": 0,
+        "count": 453,
+        "name": "0_health_study_results_patients",
+        "top_words": [
+          "health",
+          "study",
+          "results",
+          "patients",
+          "care",
+          "research",
+          "women",
+          "data",
+          "children",
+          "participants"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "count": 341,
+        "name": "1_species_protein_data_using",
+        "top_words": [
+          "species",
+          "protein",
+          "data",
+          "using",
+          "results",
+          "proteins",
+          "used",
+          "different",
+          "high",
+          "genes"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "count": 107,
+        "name": "2_bone_patients_pain_joint",
+        "top_words": [
+          "bone",
+          "patients",
+          "pain",
+          "joint",
+          "results",
+          "cells",
+          "study",
+          "using",
+          "treatment",
+          "surgery"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "count": 67,
+        "name": "3_genome_chromosome_dna_genetic",
+        "top_words": [
+          "genome",
+          "chromosome",
+          "dna",
+          "genetic",
+          "genomic",
+          "gene",
+          "genes",
+          "association",
+          "nuclear",
+          "model"
+        ]
+      },
+      {
+        "topic_id": 4,
+        "count": 60,
+        "name": "4_mitochondrial_receptor_protein_fat",
+        "top_words": [
+          "mitochondrial",
+          "receptor",
+          "protein",
+          "fat",
+          "hdl",
+          "insulin",
+          "levels",
+          "mitochondria",
+          "function",
+          "cells"
+        ]
+      },
+      {
+        "topic_id": 5,
+        "count": 57,
+        "name": "5_cancer_patients_survival_radiotherapy",
+        "top_words": [
+          "cancer",
+          "patients",
+          "survival",
+          "radiotherapy",
+          "tumor",
+          "treatment",
+          "carcinoma",
+          "year",
+          "dose",
+          "cases"
+        ]
+      },
+      {
+        "topic_id": 6,
+        "count": 52,
+        "name": "6_cells_immune_cell_il",
+        "top_words": [
+          "cells",
+          "immune",
+          "cell",
+          "il",
+          "cd4",
+          "cd8",
+          "mice",
+          "responses",
+          "expression",
+          "human"
+        ]
+      },
+      {
+        "topic_id": 7,
+        "count": 51,
+        "name": "7_patients_cardiac_heart_pressure",
+        "top_words": [
+          "patients",
+          "cardiac",
+          "heart",
+          "pressure",
+          "coronary",
+          "ventricular",
+          "aortic",
+          "3d",
+          "valve",
+          "imaging"
+        ]
+      },
+      {
+        "topic_id": 8,
+        "count": 36,
+        "name": "8_synaptic_neurons_disease_glutamate",
+        "top_words": [
+          "synaptic",
+          "neurons",
+          "disease",
+          "glutamate",
+          "alzheimer",
+          "proteins",
+          "protein",
+          "cells",
+          "alzheimer disease",
+          "neuronal"
+        ]
+      },
+      {
+        "topic_id": 9,
+        "count": 31,
+        "name": "9_cancer_expression_cells_prostate",
+        "top_words": [
+          "cancer",
+          "expression",
+          "cells",
+          "prostate",
+          "cell",
+          "egfr",
+          "stem",
+          "tumor",
+          "breast",
+          "prostate cancer"
+        ]
+      },
+      {
+        "topic_id": 10,
+        "count": 26,
+        "name": "10_infection_virus_influenza_infected",
+        "top_words": [
+          "infection",
+          "virus",
+          "influenza",
+          "infected",
+          "strains",
+          "parasite",
+          "disease",
+          "rapid",
+          "trypanosome",
+          "viruses"
+        ]
+      },
+      {
+        "topic_id": 11,
+        "count": 25,
+        "name": "11_patients_plasma_serum_dialysis",
+        "top_words": [
+          "patients",
+          "plasma",
+          "serum",
+          "dialysis",
+          "phosphate",
+          "levels",
+          "vitamin",
+          "ml",
+          "renal",
+          "results"
+        ]
+      },
+      {
+        "topic_id": 12,
+        "count": 22,
+        "name": "12_surgery_patients_hernia_complications",
+        "top_words": [
+          "surgery",
+          "patients",
+          "hernia",
+          "complications",
+          "portal",
+          "technique",
+          "pain",
+          "surgical",
+          "chronic pain",
+          "anesthesia"
+        ]
+      }
+    ]
+  },
+  "keybert": {
+    "top_100_keywords": []
+  }
+}
