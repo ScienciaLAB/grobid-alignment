@@ -4,9 +4,9 @@ import argparse
 
 from grobid_alignment_utils.text_normalization import normalize_header
 
-# Headers to exclude: metadata sidebar, backmatter, and references.
+# Headers to exclude: metadata(keywords), abstract and references.
 # Compared against normalize_header() output (uppercase, stripped of numbering/markers).
-EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "Abstract"}
+EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "ABSTRACT"}
 
 
 def is_excluded_header(text: str) -> bool:
@@ -56,8 +56,8 @@ def process_dotsOcr_json(input_dir, output_dir):
                     continue
 
                 # Strip markdown heading markers (e.g. "# ", "## ", "### ")
-                clean_title = text.lstrip("# ").strip()
-                current_section = clean_title
+                clean_header = text.lstrip("# ").strip()
+                current_section = clean_header
                 in_excluded_section = False
                 sections.setdefault(current_section, [])
                 continue
