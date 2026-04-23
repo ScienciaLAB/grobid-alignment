@@ -50,8 +50,6 @@ def setup_logging(out_dir):
 def normalized_similarity(a: str, b: str) -> float:
     """
     Normalized Similarity using Levenshtein distance.
-    Formula: 1 - (raw_distance / max(len(a), len(b)))
-
     Returns:
         1.0 = identical (HIGHER is better ↑)
         0.0 = completely different
@@ -69,7 +67,6 @@ def normalized_similarity(a: str, b: str) -> float:
 def normalized_edit_distance(a: str, b: str) -> float:
     """
     Normalized Edit Distance using Levenshtein distance.
-    Formula: raw_distance / max(len(a), len(b))
 
     Returns:
         0.0 = identical (LOWER is better ↓)
