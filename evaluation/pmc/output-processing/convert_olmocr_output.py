@@ -91,7 +91,7 @@ def is_markdown_table_line(line: str) -> bool:
     return False
 
 
-def process_olmOcr_md(input_dir, output_dir):
+def process_olmocr_md(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
 
@@ -225,7 +225,7 @@ def main():
     parser.add_argument("--output", "-o", required=True, help="Output TXT directory")
     args = parser.parse_args()
 
-    process_olmOcr_md(args.input, args.output)
+    process_olmocr_md(args.input, args.output)
 
 
 if __name__ == "__main__":
