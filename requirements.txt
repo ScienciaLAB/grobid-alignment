@@ -20,3 +20,4 @@ langdetect>=1.0.9
 bertopic>=0.16
 keybert>=0.8
 sentence-transformers>=2.2
+rapidfuzz>=3.0.0
