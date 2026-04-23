@@ -37,7 +37,8 @@ def extract_tei_text(xml_path):
             "and not(ancestor::tei:formula)]",
             namespaces=NS,
         ):
-            text = "".join(p.itertext()).strip()
+            text = " ".join(p.itertext()).strip()
+            text = " ".join(text.split())
             if text:
                 output_lines.append(text)
                 output_lines.append("")
@@ -63,6 +64,8 @@ def extract_tei_text(xml_path):
             heading = None
             if head is not None:
                 heading = "".join(head.itertext()).strip()
+                if heading.lower() in SKIP_SECTIONS:
+                    continue
                 output_lines.append(f"## {heading}")
 
             for p in div.xpath(
@@ -71,7 +74,8 @@ def extract_tei_text(xml_path):
                 "and not(ancestor::tei:formula)]",
                 namespaces=NS,
             ):
-                text = "".join(p.itertext()).strip()
+                text = " ".join(p.itertext()).strip()
+                text = " ".join(text.split())
                 if text:
                     output_lines.append(text)
                     output_lines.append("")
