@@ -1,20 +1,15 @@
 import os
 import argparse
 import re
-import sys
 
-# Add the parent directory to sys.path so we can import grobid_alignment_utils
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../..")))
 from grobid_alignment_utils.text_normalization import normalize_header
 
 EXCLUDED_HEADERS = {
     "REFERENCES",
     "KEYWORDS",
-    "KEY WORDS",
     "ABSTRACT",
     "AUTHORS",
     "AUTHOR",
-    "Keywords:",
 }
 
 
@@ -197,13 +192,13 @@ def process_olmOcr_md(input_dir, output_dir):
                     is_hdr = True
 
             if is_hdr:
-                clean_title = new_lines[0].lstrip("# ").strip()
-                if is_excluded_header(clean_title):
+                clean_header = re.sub(r"^#+\s*", "", new_lines[0]).strip()
+                if is_excluded_header(clean_header):
                     in_excluded_section = True
                     continue
                 else:
                     in_excluded_section = False
-                    output_lines.append(f"## {clean_title}")
+                    output_lines.append(f"## {clean_header}")
                     output_lines.append("")
             else:
                 if in_excluded_section:
