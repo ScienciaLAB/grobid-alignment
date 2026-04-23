@@ -4,6 +4,7 @@ import os
 import re
 import json
 import logging
+from rapidfuzz.distance import Levenshtein
 from difflib import SequenceMatcher
 from rouge_score import rouge_scorer
 from tqdm import tqdm
@@ -46,17 +47,43 @@ def setup_logging(out_dir):
 
 
 #  Metrics
-def normalized_edit_distance(a: str, b: str) -> float:
+def normalized_similarity(a: str, b: str) -> float:
+    """
+    Normalized Similarity using Levenshtein distance.
+    Formula: 1 - (raw_distance / max(len(a), len(b)))
+
+    Returns:
+        1.0 = identical (HIGHER is better ↑)
+        0.0 = completely different
+    """
     if not a and not b:
         return 1.0
+    if not a or not b:
+        return 0.0
     try:
-        if _use_rapidfuzz:
-            from rapidfuzz import fuzz
-
-            return fuzz.ratio(a, b) / 100.0
-        return SequenceMatcher(None, a, b).ratio()
+        return Levenshtein.normalized_similarity(a, b)
     except Exception:
         return 0.0
+
+
+def normalized_edit_distance(a: str, b: str) -> float:
+    """
+    Normalized Edit Distance using Levenshtein distance.
+    Formula: raw_distance / max(len(a), len(b))
+
+    Returns:
+        0.0 = identical (LOWER is better ↓)
+        1.0 = completely different
+    """
+    if not a and not b:
+        return 0.0
+    if not a or not b:
+        return 1.0
+
+    try:
+        return Levenshtein.normalized_distance(a, b)
+    except Exception:
+        return 1.0
 
 
 def token_precision_recall_f1(gt: str, pred: str):
@@ -284,6 +311,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     # standard metrics on the whole text
     gt = normalize_text(gt_text_raw)
     pr = normalize_text(pred_text_raw)
+    sim = normalized_similarity(gt, pr)
     ned = normalized_edit_distance(gt, pr)
     precision, recall, f1 = token_precision_recall_f1(gt, pr)
     rouge_l = rouge_l_score(gt, pr)
@@ -302,6 +330,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
 
     coverage = coverage_lcs(gt, pr)
     return {
+        "normalized_similarity": sim,
         "ned": ned,
         "precision": precision,
         "recall": recall,
@@ -380,6 +409,7 @@ def evaluate_text_folders(
     agg = {
         key: float(f"{sum(r[key] for r in all_results) / len(all_results):.4f}")
         for key in [
+            "normalized_similarity",
             "ned",
             "precision",
             "recall",
