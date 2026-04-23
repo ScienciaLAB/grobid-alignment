@@ -44,7 +44,7 @@ PMC_BIO_DATA = {
         0.1995,
         0.3465,
     ],
-    "OlmOCR": [
+    "olmOCR": [
         0.7806,
         0.8159,
         0.9189,
@@ -56,7 +56,7 @@ PMC_BIO_DATA = {
         0.2747,
         0.4163,
     ],
-    "DotsOCR": [
+    "dots.ocr": [
         0.7151,
         0.8619,
         0.9173,
@@ -107,7 +107,7 @@ PMC_MAT_DATA = {
         0.4379,
         0.7261,
     ],
-    "OlmOCR": [
+    "olmOCR": [
         0.5657,
         0.6391,
         0.8967,
@@ -119,7 +119,7 @@ PMC_MAT_DATA = {
         0.5435,
         0.7987,
     ],
-    "DotsOCR": [
+    "dots.ocr": [
         0.5406,
         0.8262,
         0.8933,
@@ -216,7 +216,7 @@ GROBID_MAT = {
 # Runtime / cost  (Bioinformatics | Material Science)
 RUNTIME_DATA = {
     "dataset": ["PMC Bioinformatics", "PMC Material Science"],
-    "models": ["DotsOCR", "OlmOCR", "Docling", "Grobid"],
+    "models": ["dots.ocr", "olmOCR", "Docling", "Grobid"],
     # Total runtime in hours
     "runtime_bio": [6.75, 5.933, 4.117, 0.899],
     "runtime_mat": [10.786, 9.756, 5.017, 1.412],

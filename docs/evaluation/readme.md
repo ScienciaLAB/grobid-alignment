@@ -6,8 +6,8 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 **Models evaluated:**
 
-- **DotsOCR** (A100-40GB)
-- **OlmOCR** (A100-40GB)
+- **dots.ocr** (A100-40GB)
+- **olmOCR** (A100-40GB)
 - **Docling** (A100-40GB)
 - **Grobid v0.8.2** (CPU)
 - **Grobid dev v0.8.3-SNAPSHOT** (CPU)
@@ -18,7 +18,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|----------------|------------------|------------------------------|----------------------------------|
-| DotsOCR | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $25.84            | $0.0133                      | $13,300                            |
+| dots.ocr | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $25.84           | $0.0133                      | $13,300                            |
 | OlmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $21.46           | $0.01105                      | $11,050.00                            |
 | Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3,090.00                            |
 | Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | -                | -                            | -                                |
@@ -27,8 +27,8 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|---------------|------------------|------------------------------|----------------------------------|
-| DotsOCR | A100-40GB | 2595      | 14.96 seconds            | 10:47:11      | $36.24           | $0.01397                     | $13,971.10                       |
-| OlmoOCR | A100-40GB | 2595      | 13.54 seconds            | 09:45:23      | $33.27           | $0.01282                     | $12,823.12                       |
+| dots.ocr | A100-40GB | 2595      | 14.96 seconds            | 10:47:11      | $36.24           | $0.01397                     | $13,971.10                       |
+| olmOCR | A100-40GB | 2595      | 13.54 seconds            | 09:45:23      | $33.27           | $0.01282                     | $12,823.12                       |
 | Docling | A100-40GB | 2595      | 6.96 seconds             | 05:01:00      | $9.46            | $0.00365                     | $3,645.47                        |
 | Grobid  | CPUs      | 2595      | 1.96 seconds             | 01:24:44      | -                | -                            | -                                |
 
@@ -36,8 +36,8 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Model   | GPU       | Documents | Avg Runtime per Document | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
 |---------|-----------|-----------|--------------------------|------------------|------------------------------|----------------------------------|
-| DotsOCR | A100-40GB | 10        | 31.5s                    | 0.218562         | 0.021856                     | 21856                            |
-| OlmoOCR | A100-40GB | 10        | 50s                      | 0.592682         | 0.059268                     | 59268                            |
+| dots.ocr | A100-40GB | 10        | 31.5s                    | 0.218562         | 0.021856                     | 21856                            |
+| olmOCR | A100-40GB | 10        | 50s                      | 0.592682         | 0.059268                     | 59268                            |
 | Docling | A100-40GB | 10        | 21s                      | 0.122770         | 0.012277                     | 12277                            |
 | Grobid  | -         | 10        | 4.9s                     | N/A              | N/A                          |                                  |
 | Qwen.   | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
@@ -56,7 +56,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 ### PMC (Bioinformatics)
 
-| Metric                                            | Docling | OlmOCR | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext| Grobid dev + predetected zones: figure, table  | Grobid dev + predetected zones: figure, table (caption merged, threshold) |
+| Metric                                            | Docling | olmOCR | dots.ocr | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext| Grobid dev + predetected zones: figure, table  | Grobid dev + predetected zones: figure, table (caption merged, threshold) |
 |---------------------------------------------------|---------|--------|---------|---------------|------------|---------------------------|---------------------------|---------------------------|
 | Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7853                    | 0.8217                    | 0.8300                    |
 | Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8817     | 0.9017                    | 0.8993                    | 0.9059                    |
@@ -73,7 +73,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 ### PMC (Material science)
 
-| Metric                                            | Docling | OlmOCR  | DotsOCR | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext | Grobid dev + predetected zones: figure, table| Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
+| Metric                                            | Docling | olmOCR  | dots.ocr | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext | Grobid dev + predetected zones: figure, table| Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
 |---------------------------------------------------|---------|---------|---------|---------------|------------|------|-----|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Avg NED (Higher is better)                        | 0.6129  | 0.5657  | 0.5406     | 0.6653     | 0.6615 | TBC  | TBC   | 0.6838                                                                    | 0.6836                                                                   |
 | Avg Precision (Higher is better)                  | 0.8765  |  0.6391   | 0.8262     | 0.8934        | 0.8904  | TBC | TBC  | 0.9344                                                                    | 0.9344                                                                   |
@@ -90,7 +90,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 ### Small sample
 
-| Metric                               | Docling | DotsOCR | Grobid | Olmocr |
+| Metric                               | Docling | dots.ocr | Grobid | olmOCR |
 |--------------------------------------|---------|---------|--------|--------|
 | Avg NED (Higher is better)           | 0.7546  | 0.7231  | 0.7596 | 0.7075 |
 | Avg BLEU (Higher is better)          | 0.8273  | 0.7358  | 0.7957 | 0.7820 |
