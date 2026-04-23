@@ -58,7 +58,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Metric                                            | Docling | olmOCR | dots.ocr | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext| Grobid dev + predetected zones: figure, table  | Grobid dev + predetected zones: figure, table (caption merged, threshold) |
 |---------------------------------------------------|---------|--------|---------|---------------|------------|---------------------------|---------------------------|---------------------------|
-| Avg NED (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7853                    | 0.8217                    | 0.8300                    |
+| Avg similarity ratio (Higher is better)                        | 0.7942  | 0.7806 | 0.7151  | 0.8159        | 0.8222     | 0.7853                    | 0.8217                    | 0.8300                    |
 | Avg Precision (Higher is better)                  | 0.8788  | 0.8159 | 0.8619  | 0.8824        | 0.8817     | 0.9017                    | 0.8993                    | 0.9059                    |
 | Avg Recall (Higher is better)                     | 0.903  | 0.9189 | 0.9173  | 0.9229        | 0.9251     |  0.917                    | 0.9246                    | 0.9229                   |
 | Avg F1 (Higher is better)                         | 0.8886  | 0.8561 | 0.8853  | 0.9006        | 0.9013     | 0.9083                    | 0.9108                    | 0.9134                    |
@@ -75,7 +75,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Metric                                            | Docling | olmOCR  | dots.ocr | Grobid v0.8.2 | Grobid dev | Grobid dev + predetected zones: figure, table, paratext | Grobid dev + predetected zones: figure, table| Grobid dev + predetected zones: figure, table (caption merged, threshold) | Grobid dev + predetected zones: figure, table (caption merged, distance) |
 |---------------------------------------------------|---------|---------|---------|---------------|------------|------|-----|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Avg NED (Higher is better)                        | 0.6129  | 0.5657  | 0.5406     | 0.6653     | 0.6615 | TBC  | TBC   | 0.6838                                                                    | 0.6836                                                                   |
+| Avg similarity ratio (Higher is better)                        | 0.6129  | 0.5657  | 0.5406     | 0.6653     | 0.6615 | TBC  | TBC   | 0.6838                                                                    | 0.6836                                                                   |
 | Avg Precision (Higher is better)                  | 0.8765  |  0.6391   | 0.8262     | 0.8934        | 0.8904  | TBC | TBC  | 0.9344                                                                    | 0.9344                                                                   |
 | Avg Recall (Higher is better)                     | 0.8978  |  0.8967  | 0.8933     | 0.9105        | 0.909 | TBC | TBC    | 0.8952                                                                    | 0.8947                                                                   |
 | Avg F1 (Higher is better)                         | 0.8831  | 0.7369   | 0.8514     | 0.8991        | 0.8965  | TBC | TBC  | 0.9120                                                                    | 0.9118                                                                   |
@@ -92,7 +92,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 
 | Metric                               | Docling | dots.ocr | Grobid | olmOCR |
 |--------------------------------------|---------|---------|--------|--------|
-| Avg NED (Higher is better)           | 0.7546  | 0.7231  | 0.7596 | 0.7075 |
+| Avg similarity ratio (Higher is better)           | 0.7546  | 0.7231  | 0.7596 | 0.7075 |
 | Avg BLEU (Higher is better)          | 0.8273  | 0.7358  | 0.7957 | 0.7820 |
 | Avg ROUGE-L (Higher is better)       | 0.9309  | 0.8490  | 0.8785 | 0.8990 |
 | Avg Exact Match (Higher is better)   | 0.0     | 0.0     | 0.0    | 0.0    |
