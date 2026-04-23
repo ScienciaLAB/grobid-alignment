@@ -4,6 +4,11 @@ from lxml import etree
 
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 
+# Sections to skip entirely
+SKIP_SECTIONS = {
+    "references",
+}
+
 
 def extract_tei_text(xml_path):
     parser = etree.XMLParser(remove_blank_text=True)
@@ -12,14 +17,20 @@ def extract_tei_text(xml_path):
 
     output_lines = []
 
-    # ===== BODY =====
+    #  BODY
     for div in root.xpath("//tei:text/tei:body//tei:div", namespaces=NS):
         head = div.find("tei:head", namespaces=NS)
+        skip_this_div = False
+        heading = None
         if head is not None:
             heading = "".join(head.itertext()).strip()
-            if heading.lower() not in ("references", "bibliography"):
-                output_lines.append(f"## {heading}")
+            if heading.lower() in SKIP_SECTIONS:
+                skip_this_div = True  # skip heading + paragraphs
 
+        if skip_this_div:
+            continue
+        if heading is not None:
+            output_lines.append(f"## {heading}")
         for p in div.xpath(
             ".//tei:p[not(ancestor::tei:figure) "
             "and not(ancestor::tei:table) "
@@ -31,7 +42,7 @@ def extract_tei_text(xml_path):
                 output_lines.append(text)
                 output_lines.append("")
 
-    # ===== BACK =====
+    #  BACK
     back = root.find(".//tei:text/tei:back", namespaces=NS)
     if back is not None:
         # Get ALL divs in back (including nested)
@@ -39,17 +50,17 @@ def extract_tei_text(xml_path):
             div_type = div.get("type", "").lower()
 
             # Skip references
-            if div_type == "references":
+            if div_type in SKIP_SECTIONS:
                 continue
 
             # Skip listOrg (just org IDs)
-            if (
-                div.get("{http://www.tei-c.org/ns/1.0}type") == "funding"
-                and div.tag == "{http://www.tei-c.org/ns/1.0}listOrg"
-            ):
-                continue
+            if div_type == "funding":
+                list_org = div.find(".//{http://www.tei-c.org/ns/1.0}listOrg")
+                if list_org is not None:
+                    continue
 
             head = div.find("tei:head", namespaces=NS)
+            heading = None
             if head is not None:
                 heading = "".join(head.itertext()).strip()
                 output_lines.append(f"## {heading}")
