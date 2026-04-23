@@ -37,6 +37,7 @@ def normalize_header(text: str) -> str:
         flags=re.IGNORECASE,
     )
     text = re.sub(r"\s+", " ", text).strip().upper()
+    text = text.rstrip(":")
     return text
 
 

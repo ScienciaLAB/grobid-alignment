@@ -4,12 +4,17 @@ import argparse
 
 from grobid_alignment_utils.text_normalization import normalize_header
 
+# Headers to exclude: metadata(keywords), abstract and references.
+# Compared against normalize_header() output (uppercase, stripped of numbering/markers).
+EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "ABSTRACT"}
 
-def is_references_header(text: str) -> bool:
+
+def is_excluded_header(text: str) -> bool:
     """
-    Returns True if the header corresponds to a References section
+    Returns True if the header should be excluded from output
+    (references,keywords).
     """
-    return normalize_header(text) == "REFERENCES"
+    return normalize_header(text) in EXCLUDED_HEADERS
 
 
 def process_dotsOcr_json(input_dir, output_dir):
@@ -32,24 +37,35 @@ def process_dotsOcr_json(input_dir, output_dir):
 
         sections = {}
         current_section = None
-        stop_extraction = False
+        in_excluded_section = False
+
         for block in data:
             category = block.get("category", "").strip()
             text = block.get("text", "").strip()
 
-            if not text or stop_extraction:
+            if not text:
+                continue
+
+            # Skip non-body categories entirely
+            if category not in ("Section-header", "Text"):
                 continue
 
             if category == "Section-header":
-                if is_references_header(text):
-                    stop_extraction = True
+                if is_excluded_header(text):
+                    in_excluded_section = True
                     continue
 
-                clean_title = text.lstrip("# ").strip()
-                current_section = clean_title
+                # Strip markdown heading markers (e.g. "# ", "## ", "### ")
+                clean_header = text.lstrip("# ").strip()
+                current_section = clean_header
+                in_excluded_section = False
                 sections.setdefault(current_section, [])
                 continue
+
             if category == "Text":
+                # Skip text belonging to an excluded section
+                if in_excluded_section:
+                    continue
                 sections.setdefault(current_section, []).append(text)
                 continue
 

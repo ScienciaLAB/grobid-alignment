@@ -4,7 +4,18 @@ import numpy as np
 import matplotlib.pyplot as plt
 import argparse
 
-METRICS = ["ned", "precision", "recall", "f1", "rouge_l", "reading_order", "coverage"]
+METRICS = [
+    "ned",
+    "precision",
+    "recall",
+    "f1",
+    "rouge_l",
+    "header_re_order",
+    "paragraph_re_order",
+    "coverage",
+    "wer",
+    "cer",
+]
 
 METRIC_LABELS = [
     "NED",
@@ -12,9 +23,408 @@ METRIC_LABELS = [
     "Recall",
     "F1",
     "ROUGE-L",
-    "Reading Order",
+    "Reading Order\n(Header)",
+    "Reading Order\n(Paragraph)",
     "Coverage",
+    "WER",
+    "CER",
 ]
+
+# Data
+PMC_BIO_DATA = {
+    "Docling": [
+        0.7942,
+        0.8788,
+        0.9030,
+        0.8886,
+        0.9105,
+        0.4241,
+        0.6264,
+        0.8087,
+        0.1995,
+        0.3465,
+    ],
+    "olmOCR": [
+        0.7806,
+        0.8159,
+        0.9189,
+        0.8561,
+        0.8906,
+        0.1747,
+        0.4427,
+        0.8275,
+        0.2747,
+        0.4163,
+    ],
+    "dots.ocr": [
+        0.7151,
+        0.8619,
+        0.9173,
+        0.8853,
+        0.8656,
+        0.2073,
+        0.6401,
+        0.7396,
+        0.3418,
+        0.4726,
+    ],
+    "Grobid dev": [
+        0.8222,
+        0.8817,
+        0.9251,
+        0.9013,
+        0.9306,
+        0.4246,
+        0.6846,
+        0.8416,
+        0.1847,
+        0.3198,
+    ],
+    "Grobid dev\n+zones(merged,thresh)": [
+        0.8300,
+        0.9059,
+        0.9229,
+        0.9134,
+        0.9359,
+        0.5755,
+        0.6839,
+        0.8471,
+        0.1735,
+        0.3039,
+    ],
+}
+
+PMC_MAT_DATA = {
+    "Docling": [
+        0.6129,
+        0.8765,
+        0.8978,
+        0.8831,
+        0.8272,
+        0.4341,
+        0.6383,
+        0.6775,
+        0.4379,
+        0.7261,
+    ],
+    "olmOCR": [
+        0.5657,
+        0.6391,
+        0.8967,
+        0.7369,
+        0.7763,
+        0.4101,
+        0.5892,
+        0.6595,
+        0.5435,
+        0.7987,
+    ],
+    "dots.ocr": [
+        0.5406,
+        0.8262,
+        0.8933,
+        0.8514,
+        0.7599,
+        0.2231,
+        0.5992,
+        0.5618,
+        0.5468,
+        0.7398,
+    ],
+    "Grobid dev": [
+        0.6615,
+        0.8904,
+        0.9090,
+        0.8965,
+        0.8444,
+        0.4414,
+        0.6370,
+        0.7344,
+        0.4034,
+        0.6562,
+    ],
+    "Grobid dev\n+zones(merged,thresh)": [
+        0.6838,
+        0.9344,
+        0.8952,
+        0.9120,
+        0.8574,
+        0.6709,
+        0.6288,
+        0.7365,
+        0.3590,
+        0.6049,
+    ],
+}
+
+#  Grobid-only comparison (v0.8.2 vs dev)
+
+GROBID_BIO = {
+    "Grobid v0.8.2": [
+        0.8159,
+        0.8824,
+        0.9229,
+        0.9006,
+        0.9282,
+        0.4484,
+        0.6725,
+        0.8332,
+        0.1898,
+        0.3307,
+    ],
+    "Grobid dev": [
+        0.8222,
+        0.8817,
+        0.9251,
+        0.9013,
+        0.9306,
+        0.4246,
+        0.6846,
+        0.8416,
+        0.1847,
+        0.3198,
+    ],
+}
+
+GROBID_MAT = {
+    "Grobid v0.8.2": [
+        0.6653,
+        0.8934,
+        0.9105,
+        0.8991,
+        0.8474,
+        0.4436,
+        0.6488,
+        0.7377,
+        0.3980,
+        0.6521,
+    ],
+    "Grobid dev": [
+        0.6615,
+        0.8904,
+        0.9090,
+        0.8965,
+        0.8444,
+        0.4414,
+        0.6370,
+        0.7344,
+        0.4034,
+        0.6562,
+    ],
+}
+
+# Runtime / cost  (Bioinformatics | Material Science)
+RUNTIME_DATA = {
+    "dataset": ["PMC Bioinformatics", "PMC Material Science"],
+    "models": ["dots.ocr", "olmOCR", "Docling", "Grobid"],
+    # Total runtime in hours
+    "runtime_bio": [6.75, 5.933, 4.117, 0.899],
+    "runtime_mat": [10.786, 9.756, 5.017, 1.412],
+    # Total cost USD
+    "cost_bio": [25.84, 21.46, 6.00, 0],
+    "cost_mat": [36.24, 33.27, 9.46, 0],
+    # Avg cost per doc USD
+    "avg_bio": [0.0133, 0.01105, 0.00309, 0],
+    "avg_mat": [0.01397, 0.01282, 0.00365, 0],
+}
+
+
+COLORS = [
+    "#1f77b4",
+    "#ff7f0e",
+    "#2ca02c",
+    "#d62728",
+    "#9467bd",
+    "#8c564b",
+    "#e377c2",
+    "#7f7f7f",
+    "#bcbd22",
+    "#17becf",
+]
+
+
+def _radar(ax, angles, values, label, color, alpha=0.15):
+    closed = values + values[:1]
+    ax.plot(angles, closed, color=color, linewidth=1.8, label=label)
+    ax.fill(angles, closed, color=color, alpha=alpha)
+
+
+def radar_chart(data: dict, title: str, output_path: str):
+    """Radar chart with WER/CER flipped so outward = better."""
+    labels = METRIC_LABELS
+    n = len(labels)
+    angles = np.linspace(0, 2 * np.pi, n, endpoint=False).tolist()
+    angles += angles[:1]
+
+    fig, ax = plt.subplots(figsize=(9, 9), subplot_kw=dict(polar=True))
+
+    for idx, (model, raw_values) in enumerate(data.items()):
+        # Flip lower-is-better metrics (WER index=8, CER index=9)
+        values = list(raw_values)
+        for i in [8, 9]:
+            values[i] = 1.0 - values[i]  # now higher = better
+        color = COLORS[idx % len(COLORS)]
+        _radar(ax, angles, values, model, color)
+
+    ax.set_xticks(angles[:-1])
+    ax.set_xticklabels(labels, size=9)
+    ax.set_ylim(0, 1)
+    ax.set_title(title, size=14, pad=20)
+    ax.legend(loc="upper right", bbox_to_anchor=(1.45, 1.15), fontsize=8)
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.close()
+    print(f"Saved: {output_path}")
+
+
+#  BAR CHARTS
+
+
+def plot_grouped_runtime(data: dict, output_path: str):
+    models = data["models"]
+    datasets = data["dataset"]
+    runtimes = [data["runtime_bio"], data["runtime_mat"]]
+
+    x = np.arange(len(models))
+    width = 0.35
+    fig, ax = plt.subplots(figsize=(10, 5))
+
+    for i, (ds, rt) in enumerate(zip(datasets, runtimes)):
+        ax.bar(
+            x + i * width - width / 2, rt, width, label=ds, color=COLORS[i], alpha=0.85
+        )
+
+    ax.set_xlabel("Model")
+    ax.set_ylabel("Total Runtime (hours)")
+    ax.set_title("Total Runtime per Dataset")
+    ax.set_xticks(x)
+    ax.set_xticklabels(models)
+    ax.legend()
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.close()
+    print(f"Saved: {output_path}")
+
+
+def plot_grouped_cost(data: dict, output_path: str):
+    models = data["models"]
+    datasets = data["dataset"]
+    costs = [data["cost_bio"], data["cost_mat"]]
+
+    x = np.arange(len(models))
+    width = 0.35
+    fig, ax = plt.subplots(figsize=(10, 5))
+
+    for i, (ds, cost) in enumerate(zip(datasets, costs)):
+        ax.bar(
+            x + i * width - width / 2,
+            cost,
+            width,
+            label=ds,
+            color=COLORS[i],
+            alpha=0.85,
+        )
+
+    ax.set_xlabel("Model")
+    ax.set_ylabel("Total Cost (USD)")
+    ax.set_title("Total Cost per Dataset")
+    ax.set_xticks(x)
+    ax.set_xticklabels(models)
+    ax.legend()
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.close()
+    print(f"Saved: {output_path}")
+
+
+def plot_cost_per_million(data: dict, output_path: str):
+    models = data["models"]
+    datasets = data["dataset"]
+    avgs = [data["avg_bio"], data["avg_mat"]]
+
+    x = np.arange(len(models))
+    width = 0.35
+    fig, ax = plt.subplots(figsize=(10, 5))
+
+    for i, (ds, avg) in enumerate(zip(datasets, avgs)):
+        per_million = [c * 1_000_000 for c in avg]
+        bars = ax.bar(
+            x + i * width - width / 2,
+            per_million,
+            width,
+            label=ds,
+            color=COLORS[i],
+            alpha=0.85,
+        )
+        # annotate
+        for bar, val in zip(bars, per_million):
+            if val > 0:
+                ax.text(
+                    bar.get_x() + bar.get_width() / 2,
+                    bar.get_height() + 100,
+                    f"${val:,.0f}",
+                    ha="center",
+                    va="bottom",
+                    fontsize=8,
+                )
+
+    ax.set_xlabel("Model")
+    ax.set_ylabel("Cost per 1 Million Documents (USD)")
+    ax.set_title("Cost per 1 Million Documents — PMC Datasets")
+    ax.set_xticks(x)
+    ax.set_xticklabels(models)
+    ax.legend()
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.close()
+    print(f"Saved: {output_path}")
+
+
+def plot_metric_bars(data: dict, dataset_name: str, output_path: str):
+    """Bar chart for every metric, grouped by model."""
+    # Use only first 8 metrics (exclude WER/CER — separate chart)
+    metric_indices = list(range(8))
+    metric_names = [METRIC_LABELS[i].replace("\n", " ") for i in metric_indices]
+    models = list(data.keys())
+    n_models = len(models)
+    n_metrics = len(metric_indices)
+
+    x = np.arange(n_metrics)
+    width = 0.8 / n_models
+
+    fig, ax = plt.subplots(figsize=(14, 6))
+    for i, (model, values) in enumerate(data.items()):
+        vals = [values[j] for j in metric_indices]
+        offset = (i - n_models / 2 + 0.5) * width
+        ax.bar(
+            x + offset,
+            vals,
+            width,
+            label=model,
+            color=COLORS[i % len(COLORS)],
+            alpha=0.85,
+        )
+
+    ax.set_xlabel("Metric")
+    ax.set_ylabel("Score")
+    ax.set_title(f"Metric Comparison — {dataset_name}")
+    ax.set_xticks(x)
+    ax.set_xticklabels(metric_names, rotation=20, ha="right")
+    ax.set_ylim(0, 1.05)
+    ax.legend(fontsize=7, ncol=2)
+    plt.tight_layout()
+    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.close()
+    print(f"Saved: {output_path}")
+
+
+def plot_grobid_radar(bio_data: dict, mat_data: dict, out_bio: str, out_mat: str):
+    """Radar charts for Grobid-only, one per dataset."""
+    radar_chart(bio_data, "Grobid Versions — PMC Bioinformatics", out_bio)
+    radar_chart(mat_data, "Grobid Versions — PMC Material Science", out_mat)
+
+
+# load from JSON folder
 
 
 def load_model_results(folder_path):
@@ -23,97 +433,50 @@ def load_model_results(folder_path):
         if not filename.endswith(".json"):
             continue
         model_name = os.path.splitext(filename)[0]
-        json_path = os.path.join(folder_path, filename)
-        with open(json_path, "r") as f:
+        with open(os.path.join(folder_path, filename)) as f:
             data = json.load(f)
         agg = data.get("aggregate", {})
-        results[model_name] = [agg.get(metric, 0) for metric in METRICS]
+        results[model_name] = [agg.get(m, 0) for m in METRICS]
     return results
 
 
-def plot_radar_chart(model_results, output_path="metrics_radar.png"):
-    labels = METRIC_LABELS
-    num_vars = len(labels)
-    angles = np.linspace(0, 2 * np.pi, num_vars, endpoint=False).tolist()
-    angles += angles[:1]
-
-    def close_data(data):
-        return data + data[:1]
-
-    plt.figure(figsize=(8, 8))
-    ax = plt.subplot(111, polar=True)
-    for model_name, values in model_results.items():
-        ax.plot(angles, close_data(values), label=model_name)
-        ax.fill(angles, close_data(values), alpha=0.1)
-    ax.set_xticks(angles[:-1])
-    ax.set_xticklabels(labels)
-    ax.set_title("Model Evaluation Comparison", fontsize=16)
-    plt.legend(loc="upper right", bbox_to_anchor=(1.3, 1.1))
-    plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight")
-    plt.close()
-    return output_path
-
-
-def plot_runtime_cost(models, runtime_hours, cost_usd, output_path="runtime_cost.png"):
-    x = np.arange(len(models))
-    width = 0.35
-    plt.figure(figsize=(12, 6))
-    plt.bar(x - width / 2, runtime_hours, width, label="Total Runtime (hrs)")
-    plt.bar(x + width / 2, cost_usd, width, label="Total Cost (USD)")
-    plt.xlabel("Model")
-    plt.ylabel("Value")
-    plt.title("Runtime and Cost Comparison Across Models")
-    plt.xticks(x, models)
-    plt.legend()
-    plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight")
-    plt.close()
-    return output_path
-
-
-def plot_cost_per_million(models, avg_cost_per_doc, output_path="cost_per_million.png"):
-    # Cost per 1 million documents
-    cost_per_million = [c * 1_000_000 for c in avg_cost_per_doc]
-    x = np.arange(len(models))
-    plt.figure(figsize=(12, 6))
-    plt.bar(x, cost_per_million, color="orange")
-    plt.xlabel("Model")
-    plt.ylabel("Cost per 1 Million Documents (USD)")
-    plt.title(" Cost per 1 Million Documents")
-    plt.xticks(x, models)
-    plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight")
-    plt.close()
-    return output_path
-
-
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(
-        description="Generate evaluation charts for OCR models"
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--output_dir", "-o", default="images", help="Directory to save charts"
     )
     parser.add_argument(
         "--input_folder",
         "-i",
-        type=str,
-        required=True,
-        help="Path to the folder containing JSON results",
+        default=None,
+        help="(Optional) JSON results folder to override hardcoded data",
     )
     args = parser.parse_args()
-    input_folder = args.input_folder
 
-    results = load_model_results(input_folder)
+    os.makedirs(args.output_dir, exist_ok=True)
 
-    radar_file = plot_radar_chart(results)
-    print(f"Radar chart saved at: {radar_file}")
+    def out(name):
+        return os.path.join(args.output_dir, name)
 
-    models = ["DotsOCR", "OlmoOCR", "Docling", "GROBID"]
-    runtime_hours = [6.45, 5.56, 4.07, 0.53]
-    cost_usd = [15, 14.32, 6, 0]
+    #  Radar charts
+    radar_chart(
+        PMC_BIO_DATA, "PMC Bioinformatics — Model Comparison", out("radar_bio.png")
+    )
+    radar_chart(
+        PMC_MAT_DATA, "PMC Material Science — Model Comparison", out("radar_mat.png")
+    )
 
-    runtime_file = plot_runtime_cost(models, runtime_hours, cost_usd)
-    print(f"Runtime chart saved at: {runtime_file}")
+    #  Metric bar charts
+    plot_metric_bars(PMC_BIO_DATA, "PMC Bioinformatics", out("metrics_bar_bio.png"))
+    plot_metric_bars(PMC_MAT_DATA, "PMC Material Science", out("metrics_bar_mat.png"))
 
-    avg_cost_per_doc = [0.0077, 0.00737, 0.003, 0]
-    cost_million_file = plot_cost_per_million(models, avg_cost_per_doc)
-    print(f"Cost per million chart saved at: {cost_million_file}")
+    #  Runtime / Cost charts (both datasets side by side)
+    plot_grouped_runtime(RUNTIME_DATA, out("runtime_comparison.png"))
+    plot_grouped_cost(RUNTIME_DATA, out("cost_comparison.png"))
+    plot_cost_per_million(RUNTIME_DATA, out("cost_per_million.png"))
+
+    # ── Grobid-only comparison charts
+
+    plot_grobid_radar(
+        GROBID_BIO, GROBID_MAT, out("grobid_radar_bio.png"), out("grobid_radar_mat.png")
+    )

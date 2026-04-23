@@ -4,6 +4,7 @@ import os
 import re
 import json
 import logging
+from rapidfuzz.distance import Levenshtein
 from difflib import SequenceMatcher
 from rouge_score import rouge_scorer
 from tqdm import tqdm
@@ -14,6 +15,16 @@ from grobid_alignment_utils.text_normalization import (
     normalize_text_full as normalize_text,
     normalize_section_title,
 )
+
+# Per-process cached RougeScorer, initialized once per worker
+_rouge = None
+_use_rapidfuzz = False
+
+
+def _init_worker(use_rapidfuzz=False):
+    global _rouge, _use_rapidfuzz
+    _rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
+    _use_rapidfuzz = use_rapidfuzz
 
 
 # Round floats to 4 digits after the decimal point
@@ -36,13 +47,40 @@ def setup_logging(out_dir):
 
 
 #  Metrics
-def normalized_edit_distance(a: str, b: str) -> float:
+def normalized_similarity(a: str, b: str) -> float:
+    """
+    Normalized Similarity using Levenshtein distance.
+    Returns:
+        1.0 = identical (HIGHER is better ↑)
+        0.0 = completely different
+    """
     if not a and not b:
         return 1.0
+    if not a or not b:
+        return 0.0
     try:
-        return SequenceMatcher(None, a, b).ratio()
+        return Levenshtein.normalized_similarity(a, b)
     except Exception:
         return 0.0
+
+
+def normalized_edit_distance(a: str, b: str) -> float:
+    """
+    Normalized Edit Distance using Levenshtein distance.
+
+    Returns:
+        0.0 = identical (LOWER is better ↓)
+        1.0 = completely different
+    """
+    if not a and not b:
+        return 0.0
+    if not a or not b:
+        return 1.0
+
+    try:
+        return Levenshtein.normalized_distance(a, b)
+    except Exception:
+        return 1.0
 
 
 def token_precision_recall_f1(gt: str, pred: str):
@@ -64,14 +102,21 @@ def token_precision_recall_f1(gt: str, pred: str):
 
 
 def rouge_l_score(gt: str, pred: str) -> float:
-    rouge = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
-    return rouge.score(gt, pred)["rougeL"].fmeasure
+    scorer = _rouge or rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
+    return scorer.score(gt, pred)["rougeL"].fmeasure
 
 
 def coverage_lcs(gt: str, pred: str) -> float:
-    matcher = SequenceMatcher(None, gt, pred)
-    lcs_len = sum(block.size for block in matcher.get_matching_blocks())
-    return lcs_len / len(gt) if len(gt) > 0 else 0.0
+    if len(gt) == 0:
+        return 0.0
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import LCSseq
+
+        lcs_len = LCSseq.similarity(gt, pred)
+    else:
+        matcher = SequenceMatcher(None, gt, pred)
+        lcs_len = sum(block.size for block in matcher.get_matching_blocks())
+    return lcs_len / len(gt)
 
 
 ## Heading level reading order
@@ -195,14 +240,18 @@ def word_error_rate(gt: str, pred: str) -> float:
     if len(gt_words) == 0:
         return 0.0 if len(pred_words) == 0 else 1.0
 
-    # Use SequenceMatcher to count edits
-    matcher = SequenceMatcher(None, gt_words, pred_words)
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import Levenshtein
+
+        opcodes = Levenshtein.opcodes(gt_words, pred_words)
+    else:
+        opcodes = SequenceMatcher(None, gt_words, pred_words).get_opcodes()
 
     substitutions = 0
     deletions = 0
     insertions = 0
 
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+    for tag, i1, i2, j1, j2 in opcodes:
         if tag == "replace":
             substitutions += max(i2 - i1, j2 - j1)
         elif tag == "delete":
@@ -223,14 +272,18 @@ def character_error_rate(gt: str, pred: str) -> float:
     if len(gt) == 0:
         return 0.0 if len(pred) == 0 else 1.0
 
-    # Use SequenceMatcher to count edits
-    matcher = SequenceMatcher(None, gt, pred)
+    if _use_rapidfuzz:
+        from rapidfuzz.distance import Levenshtein
+
+        opcodes = Levenshtein.opcodes(gt, pred)
+    else:
+        opcodes = SequenceMatcher(None, gt, pred).get_opcodes()
 
     substitutions = 0
     deletions = 0
     insertions = 0
 
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+    for tag, i1, i2, j1, j2 in opcodes:
         if tag == "replace":
             substitutions += max(i2 - i1, j2 - j1)
         elif tag == "delete":
@@ -255,6 +308,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
     # standard metrics on the whole text
     gt = normalize_text(gt_text_raw)
     pr = normalize_text(pred_text_raw)
+    sim = normalized_similarity(gt, pr)
     ned = normalized_edit_distance(gt, pr)
     precision, recall, f1 = token_precision_recall_f1(gt, pr)
     rouge_l = rouge_l_score(gt, pr)
@@ -273,6 +327,7 @@ def evaluate_pair(gt_text: str, pred_text: str, file_name: str = "unknown"):
 
     coverage = coverage_lcs(gt, pr)
     return {
+        "normalized_similarity": sim,
         "ned": ned,
         "precision": precision,
         "recall": recall,
@@ -298,12 +353,15 @@ def evaluate_single_file(args):
             pred_text = f2.read()
         metrics = evaluate_pair(gt_text, pred_text, file_name=name)
         return metrics, None
-    except Exception:
+    except Exception as e:
+        logging.getLogger(__name__).error(f"Error evaluating {name}: {e}")
         return None, name
 
 
 # Folder Evaluation
-def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
+def evaluate_text_folders(
+    gt_dir, pred_dir, output_path, max_workers=None, use_rapidfuzz=False
+):
     logger = logging.getLogger(__name__)
     gt_files = {
         os.path.splitext(f)[0]: os.path.join(gt_dir, f)
@@ -325,9 +383,11 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
     all_results = []
     failed_files = []
 
+    if use_rapidfuzz:
+        logger.info("Using rapidfuzz for faster computation")
     logger.info(f"Using {max_workers}/{cpu_count()} CPU cores for evaluation")
 
-    with Pool(max_workers) as pool:
+    with Pool(max_workers, initializer=_init_worker, initargs=(use_rapidfuzz,)) as pool:
         for metrics, failed in tqdm(
             pool.imap_unordered(evaluate_single_file, tasks), total=len(tasks)
         ):
@@ -346,6 +406,7 @@ def evaluate_text_folders(gt_dir, pred_dir, output_path, max_workers=None):
     agg = {
         key: float(f"{sum(r[key] for r in all_results) / len(all_results):.4f}")
         for key in [
+            "normalized_similarity",
             "ned",
             "precision",
             "recall",
@@ -389,9 +450,18 @@ if __name__ == "__main__":
         default=None,
         help="Number of parallel workers (default: CPU count - 2)",
     )
+    parser.add_argument(
+        "--fast",
+        action="store_true",
+        help="Use rapidfuzz for faster metric computation (results may differ slightly)",
+    )
     args = parser.parse_args()
     log_dir = os.path.dirname(args.output) or "."
     logger = setup_logging(log_dir)
     evaluate_text_folders(
-        args.xml_txt_dir, args.grobid_txt_dir, args.output, args.workers
+        args.xml_txt_dir,
+        args.grobid_txt_dir,
+        args.output,
+        args.workers,
+        use_rapidfuzz=args.fast,
     )
