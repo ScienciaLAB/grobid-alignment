@@ -21,7 +21,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 | dots.ocr | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $25.84           | $0.0133                      | $13,300                            |
 | olmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $21.46           | $0.01105                      | $11,050.00                            |
 | Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.0030                      | $3,090.00                            |
-| Grobid  | CPUs      | 1943      | 1.64s                    | 0:53:57        | -                | -                            | -                                |
+| Grobid  | CPU(15 cores)      | 1943      | 1.64s                    | 0:53:57        | $0.813               | $0.000419                            | $419                                |
 
 ### PMC (Material science)
 
@@ -30,7 +30,7 @@ This evaluation compares document parsing models across two PMC datasets: **Bioi
 | dots.ocr | A100-40GB | 2595      | 14.96 seconds            | 10:47:11      | $36.24           | $0.01397                     | $13,971.10                       |
 | olmOCR | A100-40GB | 2595      | 13.54 seconds            | 09:45:23      | $33.27           | $0.01282                     | $12,823.12                       |
 | Docling | A100-40GB | 2595      | 6.96 seconds             | 05:01:00      | $9.46            | $0.00365                     | $3,645.47                        |
-| Grobid  | CPUs      | 2595      | 1.96 seconds             | 01:24:44      | -                | -                            | -                                |
+| Grobid  | CPU(15 cores)      | 2595      | 1.96 seconds             | 01:24:44      | $1.299                | $0.000501                            | $501                                |
 
 ### Small sample
 
