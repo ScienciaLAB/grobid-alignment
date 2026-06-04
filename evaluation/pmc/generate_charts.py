@@ -26,8 +26,8 @@ METRIC_LABELS = [
     "Reading Order\n(Header)",
     "Reading Order\n(Paragraph)",
     "Coverage",
-    "WER",
-    "CER",
+    "WER (↓)",
+    "CER (↓)",
 ]
 
 # Data
@@ -221,11 +221,11 @@ RUNTIME_DATA = {
     "runtime_bio": [6.75, 5.933, 4.117, 0.899],
     "runtime_mat": [10.786, 9.756, 5.017, 1.412],
     # Total cost USD
-    "cost_bio": [25.84, 21.46, 6.00, 0],
-    "cost_mat": [36.24, 33.27, 9.46, 0],
+    "cost_bio": [25.84, 21.46, 6.00, 0.813],
+    "cost_mat": [36.24, 33.27, 9.46, 1.299],
     # Avg cost per doc USD
-    "avg_bio": [0.0133, 0.01105, 0.00309, 0],
-    "avg_mat": [0.01397, 0.01282, 0.00365, 0],
+    "avg_bio": [0.0133, 0.01105, 0.00309, 0.000419],
+    "avg_mat": [0.01397, 0.01282, 0.00365, 0.000501],
 }
 
 
@@ -243,9 +243,9 @@ COLORS = [
 ]
 
 
-def _radar(ax, angles, values, label, color, alpha=0.15):
+def _radar(ax, angles, values, label, color, alpha=0.18):
     closed = values + values[:1]
-    ax.plot(angles, closed, color=color, linewidth=1.8, label=label)
+    ax.plot(angles, closed, color=color, linewidth=2.2, label=label)
     ax.fill(angles, closed, color=color, alpha=alpha)
 
 
@@ -256,7 +256,7 @@ def radar_chart(data: dict, title: str, output_path: str):
     angles = np.linspace(0, 2 * np.pi, n, endpoint=False).tolist()
     angles += angles[:1]
 
-    fig, ax = plt.subplots(figsize=(9, 9), subplot_kw=dict(polar=True))
+    fig, ax = plt.subplots(figsize=(9.5, 9.5), subplot_kw=dict(polar=True))
 
     for idx, (model, raw_values) in enumerate(data.items()):
         # Flip lower-is-better metrics (WER index=8, CER index=9)
@@ -267,10 +267,27 @@ def radar_chart(data: dict, title: str, output_path: str):
         _radar(ax, angles, values, model, color)
 
     ax.set_xticks(angles[:-1])
-    ax.set_xticklabels(labels, size=9)
+    ax.set_xticklabels(labels, size=10)
+    ax.tick_params(axis="x", pad=16)
     ax.set_ylim(0, 1)
-    ax.set_title(title, size=14, pad=20)
-    ax.legend(loc="upper right", bbox_to_anchor=(1.45, 1.15), fontsize=8)
+    ax.set_yticks(np.linspace(0.2, 1.0, 5))
+    ax.set_yticklabels([f"{v:.1f}" for v in np.linspace(0.2, 1.0, 5)], size=8)
+    ax.grid(color="#b0b0b0", alpha=0.35, linewidth=0.8)
+    ax.spines["polar"].set_color("#999999")
+    ax.spines["polar"].set_alpha(0.6)
+    ax.set_facecolor("#fafafa")
+
+    for label, angle in zip(ax.get_xticklabels(), angles[:-1]):
+        angle_deg = np.degrees(angle)
+        label.set_rotation(angle_deg)
+        label.set_rotation_mode("anchor")
+        if 90 < angle_deg < 270:
+            label.set_horizontalalignment("right")
+        else:
+            label.set_horizontalalignment("left")
+
+    ax.set_title(title, size=14, pad=24)
+    ax.legend(loc="upper right", bbox_to_anchor=(1.5, 1.15), fontsize=8, frameon=False)
     plt.tight_layout()
     plt.savefig(output_path, bbox_inches="tight", dpi=150)
     plt.close()
@@ -290,9 +307,10 @@ def plot_grouped_runtime(data: dict, output_path: str):
     fig, ax = plt.subplots(figsize=(10, 5))
 
     for i, (ds, rt) in enumerate(zip(datasets, runtimes)):
-        ax.bar(
+        bars = ax.bar(
             x + i * width - width / 2, rt, width, label=ds, color=COLORS[i], alpha=0.85
         )
+        ax.bar_label(bars, padding=2, fmt="%.2f", fontsize=8)
 
     ax.set_xlabel("Model")
     ax.set_ylabel("Total Runtime (hours)")
@@ -316,7 +334,7 @@ def plot_grouped_cost(data: dict, output_path: str):
     fig, ax = plt.subplots(figsize=(10, 5))
 
     for i, (ds, cost) in enumerate(zip(datasets, costs)):
-        ax.bar(
+        bars = ax.bar(
             x + i * width - width / 2,
             cost,
             width,
@@ -324,6 +342,7 @@ def plot_grouped_cost(data: dict, output_path: str):
             color=COLORS[i],
             alpha=0.85,
         )
+        ax.bar_label(bars, padding=2, fmt="$%.2f", fontsize=8)
 
     ax.set_xlabel("Model")
     ax.set_ylabel("Total Cost (USD)")
