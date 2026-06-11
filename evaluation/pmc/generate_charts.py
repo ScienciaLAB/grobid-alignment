@@ -5,10 +5,7 @@ import matplotlib.pyplot as plt
 import argparse
 
 METRICS = [
-    "ned",
-    "precision",
-    "recall",
-    "f1",
+    "normalized_similarity",
     "rouge_l",
     "header_re_order",
     "paragraph_re_order",
@@ -18,25 +15,19 @@ METRICS = [
 ]
 
 METRIC_LABELS = [
-    "NED",
-    "Precision",
-    "Recall",
-    "F1",
+    "Normalized Similarity",
     "ROUGE-L",
     "Reading Order\n(Header)",
     "Reading Order\n(Paragraph)",
     "Coverage",
-    "WER (↓)",
-    "CER (↓)",
+    "WER",
+    "CER",
 ]
 
 # Data
 PMC_BIO_DATA = {
     "Docling": [
         0.7942,
-        0.8788,
-        0.9030,
-        0.8886,
         0.9105,
         0.4241,
         0.6264,
@@ -46,9 +37,6 @@ PMC_BIO_DATA = {
     ],
     "olmOCR": [
         0.7806,
-        0.8159,
-        0.9189,
-        0.8561,
         0.8906,
         0.1747,
         0.4427,
@@ -58,9 +46,6 @@ PMC_BIO_DATA = {
     ],
     "dots.ocr": [
         0.7151,
-        0.8619,
-        0.9173,
-        0.8853,
         0.8656,
         0.2073,
         0.6401,
@@ -68,11 +53,8 @@ PMC_BIO_DATA = {
         0.3418,
         0.4726,
     ],
-    "Grobid dev": [
+    "Grobid": [
         0.8222,
-        0.8817,
-        0.9251,
-        0.9013,
         0.9306,
         0.4246,
         0.6846,
@@ -80,11 +62,8 @@ PMC_BIO_DATA = {
         0.1847,
         0.3198,
     ],
-    "Grobid dev\n+zones(merged,thresh)": [
+    "Hybrid pipeline": [
         0.8300,
-        0.9059,
-        0.9229,
-        0.9134,
         0.9359,
         0.5755,
         0.6839,
@@ -97,9 +76,6 @@ PMC_BIO_DATA = {
 PMC_MAT_DATA = {
     "Docling": [
         0.6129,
-        0.8765,
-        0.8978,
-        0.8831,
         0.8272,
         0.4341,
         0.6383,
@@ -109,9 +85,6 @@ PMC_MAT_DATA = {
     ],
     "olmOCR": [
         0.5657,
-        0.6391,
-        0.8967,
-        0.7369,
         0.7763,
         0.4101,
         0.5892,
@@ -121,9 +94,6 @@ PMC_MAT_DATA = {
     ],
     "dots.ocr": [
         0.5406,
-        0.8262,
-        0.8933,
-        0.8514,
         0.7599,
         0.2231,
         0.5992,
@@ -131,11 +101,8 @@ PMC_MAT_DATA = {
         0.5468,
         0.7398,
     ],
-    "Grobid dev": [
+    "Grobid": [
         0.6615,
-        0.8904,
-        0.9090,
-        0.8965,
         0.8444,
         0.4414,
         0.6370,
@@ -143,11 +110,8 @@ PMC_MAT_DATA = {
         0.4034,
         0.6562,
     ],
-    "Grobid dev\n+zones(merged,thresh)": [
+    "Hybrid pipeline": [
         0.6838,
-        0.9344,
-        0.8952,
-        0.9120,
         0.8574,
         0.6709,
         0.6288,
@@ -162,9 +126,6 @@ PMC_MAT_DATA = {
 GROBID_BIO = {
     "Grobid v0.8.2": [
         0.8159,
-        0.8824,
-        0.9229,
-        0.9006,
         0.9282,
         0.4484,
         0.6725,
@@ -174,9 +135,6 @@ GROBID_BIO = {
     ],
     "Grobid dev": [
         0.8222,
-        0.8817,
-        0.9251,
-        0.9013,
         0.9306,
         0.4246,
         0.6846,
@@ -189,9 +147,6 @@ GROBID_BIO = {
 GROBID_MAT = {
     "Grobid v0.8.2": [
         0.6653,
-        0.8934,
-        0.9105,
-        0.8991,
         0.8474,
         0.4436,
         0.6488,
@@ -201,9 +156,6 @@ GROBID_MAT = {
     ],
     "Grobid dev": [
         0.6615,
-        0.8904,
-        0.9090,
-        0.8965,
         0.8444,
         0.4414,
         0.6370,
@@ -242,10 +194,20 @@ COLORS = [
     "#17becf",
 ]
 
+BAR_COLORS = [
+    "#a559aa",  # Purple
+    "#59a89c",  # Teal
+    "#f0c571",  # Gold
+    "#e02b35",  # Red
+    "#082a54",  # Dark Blue
+]
 
-def _radar(ax, angles, values, label, color, alpha=0.18):
+OUTPUT_DPI = 300
+
+
+def _radar(ax, angles, values, label, color, alpha=0.03):
     closed = values + values[:1]
-    ax.plot(angles, closed, color=color, linewidth=2.2, label=label)
+    ax.plot(angles, closed, color=color, linewidth=2.3, label=label)
     ax.fill(angles, closed, color=color, alpha=alpha)
 
 
@@ -256,22 +218,22 @@ def radar_chart(data: dict, title: str, output_path: str):
     angles = np.linspace(0, 2 * np.pi, n, endpoint=False).tolist()
     angles += angles[:1]
 
-    fig, ax = plt.subplots(figsize=(9.5, 9.5), subplot_kw=dict(polar=True))
+    fig, ax = plt.subplots(figsize=(13, 13), subplot_kw=dict(polar=True))
 
     for idx, (model, raw_values) in enumerate(data.items()):
-        # Flip lower-is-better metrics (WER index=8, CER index=9)
+        # Flip lower-is-better metrics (WER index=5, CER index=6)
         values = list(raw_values)
-        for i in [8, 9]:
+        for i in [5, 6]:
             values[i] = 1.0 - values[i]  # now higher = better
-        color = COLORS[idx % len(COLORS)]
+        color = BAR_COLORS[idx % len(BAR_COLORS)]
         _radar(ax, angles, values, model, color)
 
     ax.set_xticks(angles[:-1])
-    ax.set_xticklabels(labels, size=10)
-    ax.tick_params(axis="x", pad=16)
+    ax.set_xticklabels(labels, size=24)
+    ax.tick_params(axis="x", pad=28)
     ax.set_ylim(0, 1)
     ax.set_yticks(np.linspace(0.2, 1.0, 5))
-    ax.set_yticklabels([f"{v:.1f}" for v in np.linspace(0.2, 1.0, 5)], size=8)
+    ax.set_yticklabels([f"{v:.1f}" for v in np.linspace(0.2, 1.0, 5)], size=16)
     ax.grid(color="#b0b0b0", alpha=0.35, linewidth=0.8)
     ax.spines["polar"].set_color("#999999")
     ax.spines["polar"].set_alpha(0.6)
@@ -286,10 +248,15 @@ def radar_chart(data: dict, title: str, output_path: str):
         else:
             label.set_horizontalalignment("left")
 
-    ax.set_title(title, size=14, pad=24)
-    ax.legend(loc="upper right", bbox_to_anchor=(1.5, 1.15), fontsize=8, frameon=False)
+    ax.set_title(title, size=28, pad=35)
+    ax.legend(
+        loc="lower left",
+        bbox_to_anchor=(1.15, 0.0),
+        fontsize=16,
+        frameon=False,
+    )
     plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.savefig(output_path, bbox_inches="tight", dpi=OUTPUT_DPI)
     plt.close()
     print(f"Saved: {output_path}")
 
@@ -303,23 +270,29 @@ def plot_grouped_runtime(data: dict, output_path: str):
     runtimes = [data["runtime_bio"], data["runtime_mat"]]
 
     x = np.arange(len(models))
-    width = 0.35
-    fig, ax = plt.subplots(figsize=(10, 5))
+    width = 0.40
+    fig, ax = plt.subplots(figsize=(14, 9))
 
     for i, (ds, rt) in enumerate(zip(datasets, runtimes)):
         bars = ax.bar(
-            x + i * width - width / 2, rt, width, label=ds, color=COLORS[i], alpha=0.85
+            x + i * width - width / 2,
+            rt,
+            width,
+            label=ds,
+            color=BAR_COLORS[i % len(BAR_COLORS)],
+            alpha=0.9,
         )
-        ax.bar_label(bars, padding=2, fmt="%.2f", fontsize=8)
+        ax.bar_label(bars, padding=2, fmt="%.2f", fontsize=22)
 
-    ax.set_xlabel("Model")
-    ax.set_ylabel("Total Runtime (hours)")
-    ax.set_title("Total Runtime per Dataset")
+    ax.set_xlabel("Model", fontsize=28)
+    ax.set_ylabel("Total Runtime (hours)", fontsize=28)
+    ax.set_title("Total Runtime per Dataset", fontsize=32, pad=15)
     ax.set_xticks(x)
-    ax.set_xticklabels(models)
-    ax.legend()
+    ax.set_xticklabels(models, fontsize=24)
+    ax.tick_params(axis="y", labelsize=24)
+    ax.legend(fontsize=20)
     plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.savefig(output_path, bbox_inches="tight", dpi=OUTPUT_DPI)
     plt.close()
     print(f"Saved: {output_path}")
 
@@ -330,8 +303,8 @@ def plot_grouped_cost(data: dict, output_path: str):
     costs = [data["cost_bio"], data["cost_mat"]]
 
     x = np.arange(len(models))
-    width = 0.35
-    fig, ax = plt.subplots(figsize=(10, 5))
+    width = 0.40
+    fig, ax = plt.subplots(figsize=(14, 9))
 
     for i, (ds, cost) in enumerate(zip(datasets, costs)):
         bars = ax.bar(
@@ -339,19 +312,20 @@ def plot_grouped_cost(data: dict, output_path: str):
             cost,
             width,
             label=ds,
-            color=COLORS[i],
-            alpha=0.85,
+            color=BAR_COLORS[i % len(BAR_COLORS)],
+            alpha=0.9,
         )
-        ax.bar_label(bars, padding=2, fmt="$%.2f", fontsize=8)
+        ax.bar_label(bars, padding=2, fmt="$%.2f", fontsize=22)
 
-    ax.set_xlabel("Model")
-    ax.set_ylabel("Total Cost (USD)")
-    ax.set_title("Total Cost per Dataset")
+    ax.set_xlabel("Model", fontsize=28)
+    ax.set_ylabel("Total Cost (USD)", fontsize=28)
+    ax.set_title("Total Cost per Dataset", fontsize=32, pad=15)
     ax.set_xticks(x)
-    ax.set_xticklabels(models)
-    ax.legend()
+    ax.set_xticklabels(models, fontsize=24)
+    ax.tick_params(axis="y", labelsize=24)
+    ax.legend(fontsize=20)
     plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.savefig(output_path, bbox_inches="tight", dpi=OUTPUT_DPI)
     plt.close()
     print(f"Saved: {output_path}")
 
@@ -362,8 +336,8 @@ def plot_cost_per_million(data: dict, output_path: str):
     avgs = [data["avg_bio"], data["avg_mat"]]
 
     x = np.arange(len(models))
-    width = 0.35
-    fig, ax = plt.subplots(figsize=(10, 5))
+    width = 0.40
+    fig, ax = plt.subplots(figsize=(14, 9))
 
     for i, (ds, avg) in enumerate(zip(datasets, avgs)):
         per_million = [c * 1_000_000 for c in avg]
@@ -372,8 +346,8 @@ def plot_cost_per_million(data: dict, output_path: str):
             per_million,
             width,
             label=ds,
-            color=COLORS[i],
-            alpha=0.85,
+            color=BAR_COLORS[i % len(BAR_COLORS)],
+            alpha=0.9,
         )
         # annotate
         for bar, val in zip(bars, per_million):
@@ -384,55 +358,61 @@ def plot_cost_per_million(data: dict, output_path: str):
                     f"${val:,.0f}",
                     ha="center",
                     va="bottom",
-                    fontsize=8,
+                    fontsize=22,
                 )
 
-    ax.set_xlabel("Model")
-    ax.set_ylabel("Cost per 1 Million Documents (USD)")
-    ax.set_title("Cost per 1 Million Documents — PMC Datasets")
+    ax.set_xlabel("Model", fontsize=28)
+    ax.set_ylabel("Cost per 1 Million Documents (USD)", fontsize=28)
+    ax.set_title("Cost per 1 Million Documents — PMC Datasets", fontsize=32, pad=15)
     ax.set_xticks(x)
-    ax.set_xticklabels(models)
-    ax.legend()
+    ax.set_xticklabels(models, fontsize=24)
+    ax.tick_params(axis="y", labelsize=24)
+    ax.legend(fontsize=20)
     plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.savefig(output_path, bbox_inches="tight", dpi=OUTPUT_DPI)
     plt.close()
     print(f"Saved: {output_path}")
 
 
 def plot_metric_bars(data: dict, dataset_name: str, output_path: str):
     """Bar chart for every metric, grouped by model."""
-    # Use only first 8 metrics (exclude WER/CER — separate chart)
-    metric_indices = list(range(8))
+    # Use only first 5 metrics (exclude WER/CER — separate chart)
+    metric_indices = list(range(5))
     metric_names = [METRIC_LABELS[i].replace("\n", " ") for i in metric_indices]
     models = list(data.keys())
     n_models = len(models)
     n_metrics = len(metric_indices)
 
     x = np.arange(n_metrics)
-    width = 0.8 / n_models
+    width = 0.9 / n_models
 
-    fig, ax = plt.subplots(figsize=(14, 6))
+    fig, ax = plt.subplots(figsize=(22, 8))
     for i, (model, values) in enumerate(data.items()):
         vals = [values[j] for j in metric_indices]
         offset = (i - n_models / 2 + 0.5) * width
-        ax.bar(
+        bars = ax.bar(
             x + offset,
             vals,
             width,
             label=model,
-            color=COLORS[i % len(COLORS)],
-            alpha=0.85,
+            color=BAR_COLORS[i % len(BAR_COLORS)],
+            alpha=0.9,
         )
+        ax.bar_label(bars, padding=2, fmt="%.2f", fontsize=18)
 
-    ax.set_xlabel("Metric")
-    ax.set_ylabel("Score")
-    ax.set_title(f"Metric Comparison — {dataset_name}")
+    ax.set_xlabel("Metric", fontsize=28)
+    ax.set_ylabel("Score", fontsize=28)
+    ax.set_title(f"Metric Comparison — {dataset_name}", fontsize=32, pad=90)
     ax.set_xticks(x)
-    ax.set_xticklabels(metric_names, rotation=20, ha="right")
-    ax.set_ylim(0, 1.05)
-    ax.legend(fontsize=7, ncol=2)
+    ax.set_xticklabels(metric_names, rotation=20, ha="right", fontsize=24)
+    ax.tick_params(axis="y", labelsize=24)
+    ax.set_ylim(0, 1.1)
+    ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
+    ax.legend(
+        fontsize=20, ncol=n_models, loc="lower center", bbox_to_anchor=(0.5, 1.02)
+    )
     plt.tight_layout()
-    plt.savefig(output_path, bbox_inches="tight", dpi=150)
+    plt.savefig(output_path, bbox_inches="tight", dpi=OUTPUT_DPI)
     plt.close()
     print(f"Saved: {output_path}")
 
@@ -497,5 +477,8 @@ if __name__ == "__main__":
     # ── Grobid-only comparison charts
 
     plot_grobid_radar(
-        GROBID_BIO, GROBID_MAT, out("grobid_radar_bio.png"), out("grobid_radar_mat.png")
+        GROBID_BIO,
+        GROBID_MAT,
+        out("grobid_radar_bio.png"),
+        out("grobid_radar_mat.png"),
     )
