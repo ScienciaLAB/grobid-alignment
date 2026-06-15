@@ -63,13 +63,14 @@ Here is exactly how to map your console output to the `results.csv` format:
 
 ### Results (ICDAR)
 
+#### Old tei Results
+
 | Metric | Value |
 | :--- | :--- |
 | **F-score** | 0.1573 |
 | **GriTS_Top** | 0.5699 |
 | **GriTS_Con** | 0.4973 |
 | **TEDS** | 0.4711 |
-*Note: Your console outputs GriTS and TEDS averaged over the tables it actually found, while the paper reports End-to-End scores (penalizing for missed tables).*
 
 **Mapped to `results.csv` Format:**
 
@@ -78,7 +79,14 @@ Dataset,Model,Raw,Topology,Content,TEDS
 ICDAR,grobid,0.16,0.13,0.12,0.11
 ```
 
-### Results (BRGM )
+#### New TEI Results
+
+No predictions to evaluate.
+Got empty predictions.json file
+
+### Results (BRGM)
+
+#### Old tei Results Results
 
 | Metric | Value |
 | :--- | :--- |
@@ -93,3 +101,12 @@ ICDAR,grobid,0.16,0.13,0.12,0.11
 Dataset,Model,Raw,Topology,Content,TEDS
 BRGM,grobid,0.15,0.09,0.07,0.06
 ```
+
+#### New TEI Results
+
+| Metric | Value |
+| :--- | :--- |
+| **F-score** | 0.0608 |
+| **GriTS_Top** | 0.8572 |
+| **GriTS_Con** | 0.6801 |
+| **TEDS** | 0.5092 |
