@@ -106,7 +106,7 @@ BRGM,grobid,0.15,0.09,0.07,0.06
 
 | Metric | Value |
 | :--- | :--- |
-| **F-score** | 0.0608 |
+| **F-score** | 0.0773 |
 | **GriTS_Top** | 0.8572 |
 | **GriTS_Con** | 0.6801 |
 | **TEDS** | 0.5092 |
