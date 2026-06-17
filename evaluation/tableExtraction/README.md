@@ -63,50 +63,108 @@ Here is exactly how to map your console output to the `results.csv` format:
 
 ### Results (ICDAR)
 
-#### Old tei Results
+#### Bbox mode Results
 
 | Metric | Value |
 | :--- | :--- |
-| **F-score** | 0.1573 |
-| **GriTS_Top** | 0.5699 |
-| **GriTS_Con** | 0.4973 |
-| **TEDS** | 0.4711 |
+| **Ground truths** | 156 |
+| **Precision** |  0.8750 |
+| **Recall** | 0.1795 |
+| **F-score** | 0.2979|
+| **EPrecision** | 0.7655 |
+| **ERecall** | 0.1570 |
+| **EF-score** | 0.2606 |
+| **EPrecision5** | 0.7290 |
+| **ERecall5** | 0.1495 |
+| **EF5-score** | 0.2482 |
+| **GriTS_Top** | 0.7827 |
+| **GriTS_Con** | 0.6667 |
+| **TEDS** | 0.6164 |
+
+#### Token mode Results
+
+| Metric | Value |
+| :--- | :--- |
+| **Ground truths** | 156
+| **Precision** |  0.6250 |
+| **Recall** | 0.1282 |
+| **F-score** | 0.2128|
+| **EPrecision** | 0.5226 |
+| **ERecall** | 0.1072 |
+| **EF-score** | 0.1779 |
+| **EPrecision5** | 0.4461 |
+| **ERecall5** | 0.0915 |
+| **EF5-score** | 0.1519 |
+| **GriTS_Top** | 0.7827 |
+| **GriTS_Con** | 0.6667 |
+| **TEDS** | 0.6164 |
 
 **Mapped to `results.csv` Format:**
 
 ```csv
 Dataset,Model,Raw,Topology,Content,TEDS
-ICDAR,grobid,0.16,0.13,0.12,0.11
+ICDAR,grobid,0.30,0.78,0.67,0.62
 ```
 
-#### New TEI Results
+#### Old results in results.csv
 
-No predictions to evaluate.
-Got empty predictions.json file
+| Metric | Value |
+| :--- | :--- |
+| **F-score** | 0.16|
+| **GriTS_Top** | 0.13 |
+| **GriTS_Con** | 0.12 |
+| **TEDS** | 0.11 |
 
 ### Results (BRGM)
 
-#### Old tei Results Results
+#### Bbox mode Results
 
 | Metric | Value |
 | :--- | :--- |
-| **F-score** | 0.2118 |
-| **GriTS_Top** | 0.0601 |
-| **GriTS_Con** | 0.0232 |
-| **TEDS** | 0.0323 |
+| **Ground truths** | 346
+| **Precision** |  0.9446 |
+| **Recall** | 0.7399 |
+| **F-score** | 0.8298|
+| **EPrecision** | 0.6112 |
+| **ERecall** | 0.4787 |
+| **EF-score** | 0.5369 |
+| **EPrecision5** | 0.4919 |
+| **ERecall5** | 0.3853 |
+| **EF5-score** | 0.4321 |
+| **GriTS_Top** | 0.7803 |
+| **GriTS_Con** | 0.6852 |
+| **TEDS** | 0.6120 |
+
+#### Token mode Results
+
+| Metric | Value |
+| :--- | :--- |
+| **Ground truths** | 346
+| **Precision** |  0.7011 |
+| **Recall** | 0.5491 |
+| **F-score** | 0.6159|
+| **EPrecision** | 0.4651 |
+| **ERecall** | 0.3643 |
+| **EF-score** | 0.4086 |
+| **EPrecision5** | 0.3201 |
+| **ERecall5** | 0.2507 |
+| **EF5-score** | 0.2812 |
+| **GriTS_Top** | 0.7825 |
+| **GriTS_Con** | 0.6891 |
+| **TEDS** | 0.6154 |
 
 **Mapped to `results.csv` Format:**
 
 ```csv
 Dataset,Model,Raw,Topology,Content,TEDS
-BRGM,grobid,0.15,0.09,0.07,0.06
+BRGM,grobid,0.83,0.78,0.69,0.61
 ```
 
-#### New TEI Results
+#### Old results in results.csv
 
 | Metric | Value |
 | :--- | :--- |
-| **F-score** | 0.0773 |
-| **GriTS_Top** | 0.8572 |
-| **GriTS_Con** | 0.6801 |
-| **TEDS** | 0.5092 |
+| **F-score** | 0.15|
+| **GriTS_Top** | 0.09 |
+| **GriTS_Con** | 0.07 |
+| **TEDS** | 0.06 |
