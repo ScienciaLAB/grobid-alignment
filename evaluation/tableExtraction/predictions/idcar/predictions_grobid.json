@@ -1,4 +1,242 @@
 {
+  "eu-027_2.jpg": {
+    "boxes": [
+      [
+        98.05118970023989,
+        187.45916925013958,
+        574.4510445574826,
+        586.9294088301323
+      ]
+    ],
+    "html": [
+      "<table coords=\"[98.05118970023989, 187.45916925013958, 574.4510445574826, 586.9294088301323]\"><tr><td>Variable</td><td>Mean</td><td colspan=\"2\">Std. Dev. Min</td><td>Max</td></tr><tr><td>Age</td><td>50.8</td><td>15.9</td><td>21</td><td>90</td></tr><tr><td>Men</td><td>0.47</td><td>0.50</td><td>0</td><td>1</td></tr><tr><td>East</td><td>0.28</td><td>0.45</td><td>0</td><td>1</td></tr><tr><td>Rural</td><td>0.15</td><td>0.36</td><td>0</td><td>1</td></tr><tr><td>Married</td><td>0.57</td><td>0.50</td><td>0</td><td>1</td></tr><tr><td>Single</td><td>0.21</td><td>0.40</td><td>0</td><td>1</td></tr><tr><td>Divorced</td><td>0.13</td><td>0.33</td><td>0</td><td>1</td></tr><tr><td>Widowed</td><td>0.08</td><td>0.26</td><td>0</td><td>1</td></tr><tr><td>Separated</td><td>0.03</td><td>0.16</td><td>0</td><td>1</td></tr><tr><td>Partner</td><td>0.65</td><td>0.48</td><td>0</td><td>1</td></tr><tr><td>Employed</td><td>0.55</td><td>0.50</td><td>0</td><td>1</td></tr><tr><td>Fulltime</td><td>0.34</td><td>0.47</td><td>0</td><td>1</td></tr><tr><td>Parttime</td><td>0.20</td><td>0.40</td><td>0</td><td>1</td></tr><tr><td>Unemployed</td><td>0.08</td><td>0.28</td><td>0</td><td>1</td></tr><tr><td>Homemaker</td><td>0.19</td><td>0.40</td><td>0</td><td>1</td></tr><tr><td>Retired</td><td>0.28</td><td>0.45</td><td>0</td><td>1</td></tr><tr><td>Household size</td><td>2.43</td><td>1.22</td><td>1</td><td>9</td></tr><tr><td>Households with children</td><td>0.37</td><td>0.48</td><td>0</td><td>1</td></tr><tr><td>Number of children</td><td>1.67</td><td>1.38</td><td>0</td><td>8</td></tr><tr><td>Lower secondary education</td><td>0.08</td><td>0.27</td><td>0</td><td>1</td></tr><tr><td>Upper secondary education</td><td>0.60</td><td>0.49</td><td>0</td><td>1</td></tr><tr><td>Post secondary, non tert. education</td><td>0.12</td><td>0.33</td><td>0</td><td>1</td></tr><tr><td>First stage tertiary education</td><td>0.17</td><td>0.38</td><td>0</td><td>1</td></tr><tr><td>Other education</td><td>0.03</td><td>0.17</td><td>0</td><td>1</td></tr><tr><td>Household income (Euro/month)</td><td>2,127</td><td>1,389</td><td>22</td><td>22,500</td></tr><tr><td>Gross wealth -end of 2007 (Euro)</td><td>187,281</td><td>384,198</td><td>0</td><td>7,720,000</td></tr><tr><td colspan=\"2\">Gross financial wealth -end of 2007 (Euro) 38,855</td><td>114,128</td><td>0</td><td>2,870,000</td></tr></table>"
+    ]
+  },
+  "eu-025_1.jpg": {
+    "boxes": [
+      [
+        99.44514285714286,
+        200.9075630252101,
+        608.7232857142858,
+        287.29411764705884
+      ],
+      [
+        99.44514285714286,
+        375.7647058823529,
+        608.7232857142858,
+        645.4789915966387
+      ],
+      [
+        99.44514285714286,
+        734.1512605042017,
+        608.7232857142858,
+        867.9495798319327
+      ]
+    ],
+    "html": [
+      "<table coords=\"[99.44514285714286, 200.9075630252101, 608.7232857142858, 287.29411764705884]\"><tr><td /><td colspan=\"3\">How healthy do you think you are?</td></tr><tr><td>Gender</td><td>Very healthy</td><td>Quite healthy</td><td>Unhealthy</td></tr><tr><td>Male</td><td>36</td><td>102</td><td>16</td></tr><tr><td>Female</td><td>33</td><td>270</td><td>32</td></tr></table>",
+      "<table coords=\"[99.44514285714286, 375.7647058823529, 608.7232857142858, 645.4789915966387]\"><tr><td /><td colspan=\"3\">How often do you have these symptoms</td></tr><tr><td>Psychosomatic Symptoms</td><td>At least every week</td><td>About every month</td><td>Rarely/Never</td></tr><tr><td>Headache</td><td>239</td><td>119</td><td>128</td></tr><tr><td>Stomach-ache</td><td>78</td><td>120</td><td>284</td></tr><tr><td>Back-ache</td><td>139</td><td>126</td><td>219</td></tr><tr><td>Neck and shoulder pain</td><td>146</td><td>99</td><td>241</td></tr><tr><td>Feeling low and down</td><td>221</td><td>131</td><td>131</td></tr><tr><td>Feeling nervous</td><td>303</td><td>108</td><td>71</td></tr><tr><td>Tired and exhausted</td><td>377</td><td>63</td><td>47</td></tr><tr><td>Sleep problems</td><td>130</td><td>48</td><td>308</td></tr><tr><td>Feeling dizzy</td><td>123</td><td>69</td><td>293</td></tr></table>",
+      "<table coords=\"[99.44514285714286, 734.1512605042017, 608.7232857142858, 867.9495798319327]\"><tr><td>Psychosomatic</td><td colspan=\"3\">How often have you taken medicine or tablets?</td></tr><tr><td>Symptoms</td><td>No</td><td>Occasionally</td><td>Frequently</td></tr><tr><td>Headache</td><td>228</td><td>163</td><td>99</td></tr><tr><td>Stomach-ache</td><td>421</td><td>49</td><td>16</td></tr><tr><td>Sleeping Difficulties</td><td>458</td><td>16</td><td>7</td></tr><tr><td>Nervousness</td><td>449</td><td>20</td><td>14</td></tr></table>"
+    ]
+  },
+  "eu-025_2.jpg": {
+    "boxes": [
+      [
+        99.44514285714286,
+        140.4033613445378,
+        608.7232857142858,
+        463.56302521008405
+      ],
+      [
+        99.44514285714286,
+        548.4033613445379,
+        605.6975714285715,
+        871.781512605042
+      ]
+    ],
+    "html": [
+      "<table coords=\"[99.44514285714286, 140.4033613445378, 608.7232857142858, 463.56302521008405]\"><tr><td /><td>Gender</td><td /></tr><tr><td>Illnesses</td><td>Male</td><td>Female</td></tr><tr><td>Allergy problems</td><td>25</td><td>68</td></tr><tr><td>Anxiety disorder</td><td>17</td><td>64</td></tr><tr><td>Asthma</td><td>6</td><td>25</td></tr><tr><td>Chronic fatigue syndrome</td><td>5</td><td>14</td></tr><tr><td>Depression</td><td>20</td><td>28</td></tr><tr><td>Diabetes</td><td>1</td><td>0</td></tr><tr><td>Sexually transmitted diseases</td><td>3</td><td>4</td></tr><tr><td>Substance abuse problem</td><td>5</td><td>5</td></tr><tr><td>Back pain</td><td>46</td><td>156</td></tr><tr><td>Broken bone/fracture</td><td>7</td><td>5</td></tr><tr><td>Bronchitis/ear or sinus infection</td><td>23</td><td>81</td></tr><tr><td>Endometriosis</td><td>0</td><td>6</td></tr></table>",
+      "<table coords=\"[99.44514285714286, 548.4033613445379, 605.6975714285715, 871.781512605042]\"><tr><td /><td /><td>Course Year</td><td /></tr><tr><td>Illnesses</td><td>1st year</td><td>2nd year</td><td>3rd-5th year</td></tr><tr><td>Allergy problems</td><td>23</td><td>55</td><td>15</td></tr><tr><td>Anxiety disorder</td><td>22</td><td>42</td><td>17</td></tr><tr><td>Asthma</td><td>9</td><td>17</td><td>5</td></tr><tr><td>Chronic fatigue syndrome</td><td>6</td><td>4</td><td>9</td></tr><tr><td>Depression</td><td>19</td><td>24</td><td>5</td></tr><tr><td>Diabetes</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Sexually transmitted diseases</td><td>2</td><td>4</td><td>1</td></tr><tr><td>Substance abuse problem</td><td>2</td><td>8</td><td>0</td></tr><tr><td>Back pain</td><td>68</td><td>109</td><td>25</td></tr><tr><td>Broken bone/fracture</td><td>5</td><td>6</td><td>1</td></tr><tr><td>Bronchitis/ear or sinus infection</td><td>38</td><td>50</td><td>16</td></tr><tr><td>Endometriosis</td><td>2</td><td>3</td><td>1</td></tr></table>"
+    ]
+  },
+  "us-020_1.jpg": {
+    "boxes": [
+      [
+        48.19882352941176,
+        134.6590909090909,
+        700.2470588235295,
+        805.9469696969696
+      ]
+    ],
+    "html": [
+      "<table coords=\"[48.19882352941176, 134.6590909090909, 700.2470588235295, 805.9469696969696]\"><tr><td /><td>Percentage of</td><td /><td /><td /><td /><td>Combined weighted school</td></tr><tr><td>Education system</td><td>international desired population coverage</td><td>National desired population overall exclusion rate</td><td>Weighted school participation rate before substitution</td><td>Weighted school participation rate after substitution</td><td>Weighted student response rate</td><td>participation and student response rate</td></tr><tr><td>Australia</td><td>100</td><td>4</td><td>96</td><td>98</td><td>95</td><td>93</td></tr><tr><td>Austria</td><td>100</td><td>5</td><td>100</td><td>100</td><td>98</td><td>98</td></tr><tr><td>Azerbaijan</td><td>100</td><td>7</td><td>84</td><td>100</td><td>100</td><td>100</td></tr><tr><td>Belgium (French)-BEL</td><td>100</td><td>6</td><td>77</td><td>85</td><td>97</td><td>82</td></tr><tr><td>Bulgaria</td><td>100</td><td>3</td><td>97</td><td>100</td><td>95</td><td>95</td></tr><tr><td>Canada</td><td>100</td><td>10</td><td>98</td><td>98</td><td>96</td><td>94</td></tr><tr><td>Chinese Taipei-CHN</td><td>100</td><td>1</td><td>100</td><td>100</td><td>99</td><td>99</td></tr><tr><td>Colombia</td><td>100</td><td>2</td><td>89</td><td>99</td><td>97</td><td>95</td></tr><tr><td>Croatia</td><td>100</td><td>8</td><td>99</td><td>100</td><td>95</td><td>95</td></tr><tr><td>Czech Republic</td><td>100</td><td>5</td><td>90</td><td>99</td><td>94</td><td>94</td></tr><tr><td>Denmark</td><td>100</td><td>7</td><td>87</td><td>98</td><td>97</td><td>95</td></tr><tr><td>England-GBR</td><td>100</td><td>2</td><td>73</td><td>87</td><td>94</td><td>82</td></tr><tr><td>Finland</td><td>100</td><td>3</td><td>97</td><td>99</td><td>96</td><td>95</td></tr><tr><td>France</td><td>100</td><td>5</td><td>98</td><td>100</td><td>98</td><td>97</td></tr><tr><td>Georgia</td><td>92</td><td>5</td><td>97</td><td>98</td><td>98</td><td>96</td></tr><tr><td>Germany</td><td>100</td><td>2</td><td>96</td><td>99</td><td>96</td><td>95</td></tr><tr><td>Hong Kong-CHN</td><td>100</td><td>12</td><td>86</td><td>88</td><td>94</td><td>83</td></tr><tr><td>Hungary</td><td>100</td><td>4</td><td>98</td><td>99</td><td>97</td><td>96</td></tr><tr><td>Indonesia</td><td>100</td><td>3</td><td>100</td><td>100</td><td>97</td><td>97</td></tr><tr><td>Iran, Islamic Rep. Of</td><td>100</td><td>5</td><td>100</td><td>100</td><td>99</td><td>99</td></tr><tr><td>Ireland</td><td>100</td><td>3</td><td>98</td><td>100</td><td>95</td><td>95</td></tr><tr><td>Israel</td><td>100</td><td>25</td><td>98</td><td>99</td><td>94</td><td>93</td></tr><tr><td>Italy</td><td>100</td><td>4</td><td>81</td><td>98</td><td>96</td><td>95</td></tr><tr><td>Lithuania</td><td>93</td><td>6</td><td>94</td><td>100</td><td>94</td><td>94</td></tr><tr><td>Malta</td><td>100</td><td>4</td><td>100</td><td>100</td><td>95</td><td>95</td></tr><tr><td>Morocco</td><td>100</td><td>2</td><td>99</td><td>99</td><td>96</td><td>95</td></tr><tr><td>Netherlands</td><td>100</td><td>4</td><td>68</td><td>92</td><td>97</td><td>89</td></tr><tr><td>New Zealand</td><td>100</td><td>3</td><td>93</td><td>99</td><td>94</td><td>93</td></tr><tr><td>Northern Ireland-GBR</td><td>100</td><td>4</td><td>62</td><td>85</td><td>93</td><td>79</td></tr><tr><td>Norway</td><td>100</td><td>4</td><td>57</td><td>83</td><td>86</td><td>71</td></tr><tr><td>Oman</td><td>100</td><td>2</td><td>98</td><td>98</td><td>98</td><td>96</td></tr><tr><td>Poland</td><td>100</td><td>4</td><td>100</td><td>100</td><td>96</td><td>96</td></tr><tr><td>Portugal</td><td>100</td><td>3</td><td>87</td><td>99</td><td>95</td><td>93</td></tr><tr><td>Qatar</td><td>100</td><td>6</td><td>100</td><td>100</td><td>99</td><td>99</td></tr><tr><td>Romania</td><td>100</td><td>4</td><td>99</td><td>100</td><td>97</td><td>97</td></tr><tr><td>Russian Federation</td><td>100</td><td>5</td><td>100</td><td>100</td><td>98</td><td>98</td></tr><tr><td>Saudi Arabia</td><td>100</td><td>2</td><td>95</td><td>100</td><td>98</td><td>98</td></tr><tr><td>Singapore</td><td>100</td><td>6</td><td>100</td><td>100</td><td>96</td><td>96</td></tr><tr><td>Slovak Republic</td><td>100</td><td>5</td><td>95</td><td>99</td><td>97</td><td>96</td></tr><tr><td>Slovenia</td><td>100</td><td>3</td><td>96</td><td>97</td><td>97</td><td>95</td></tr><tr><td>Spain</td><td>100</td><td>5</td><td>96</td><td>99</td><td>97</td><td>96</td></tr><tr><td>Sweden</td><td>100</td><td>4</td><td>97</td><td>99</td><td>92</td><td>91</td></tr><tr><td>Trinidad and Tobago</td><td>100</td><td>1</td><td>99</td><td>99</td><td>96</td><td>95</td></tr><tr><td>United Arab Emirates</td><td>100</td><td>3</td><td>100</td><td>100</td><td>97</td><td>97</td></tr><tr><td>United States</td><td>100</td><td>7</td><td>80</td><td>85</td><td>96</td><td>81</td></tr></table>"
+    ]
+  },
+  "us-020_2.jpg": {
+    "boxes": [
+      [
+        70.93411764705883,
+        134.64646464646464,
+        722.9949836601306,
+        300.8459595959596
+      ]
+    ],
+    "html": [
+      "<table coords=\"[70.93411764705883, 134.64646464646464, 722.9949836601306, 300.8459595959596]\"><tr><td /><td>Percentage of</td><td /><td /><td /><td /><td>Combined weighted school</td></tr><tr><td>Benchmarking education systems</td><td>international desired population coverage</td><td>National desired population overall exclusion rate</td><td>Weighted school participation rate before substitution</td><td>Weighted school participation rate after substitution</td><td>Weighted student response rate</td><td>participation and student response rate</td></tr><tr><td>Alberta-CAN</td><td>100</td><td>7</td><td>97</td><td>99</td><td>95</td><td>94</td></tr><tr><td>Ontario-CAN</td><td>100</td><td>8</td><td>99</td><td>99</td><td>96</td><td>95</td></tr><tr><td>Quebec-CAN</td><td>100</td><td>4</td><td>95</td><td>96</td><td>96</td><td>92</td></tr><tr><td>Maltese-MLT</td><td>100</td><td>4</td><td>100</td><td>100</td><td>94</td><td>94</td></tr><tr><td>Andalusia-ESP</td><td>100</td><td>5</td><td>99</td><td>99</td><td>97</td><td>96</td></tr><tr><td>Abu Dhabi-UAE</td><td>100</td><td>3</td><td>99</td><td>99</td><td>97</td><td>96</td></tr><tr><td>Dubai-UAE</td><td>100</td><td>5</td><td>99</td><td>99</td><td>96</td><td>94</td></tr><tr><td>Florida-USA</td><td>89</td><td>13</td><td>96</td><td>96</td><td>95</td><td>91</td></tr></table>"
+    ]
+  },
+  "us-020_3.jpg": {
+    "boxes": [
+      [
+        48.19882352941176,
+        118.68686868686869,
+        698.4156045751635,
+        778.2323232323232
+      ]
+    ],
+    "html": [
+      "<table coords=\"[48.19882352941176, 118.68686868686869, 698.4156045751635, 778.2323232323232]\"><tr><td /><td /><td /><td>Schools</td><td /><td /><td>Sampled</td><td /></tr><tr><td /><td /><td>Eligible schools</td><td>in original</td><td /><td>Total</td><td>students in</td><td /></tr><tr><td /><td>Schools in</td><td>in original</td><td>sample that</td><td>Substitute</td><td>schools that</td><td>participating</td><td>Students</td></tr><tr><td>Education system</td><td>original sample</td><td>sample</td><td>participated</td><td>schools</td><td>participated</td><td>schools</td><td>assessed</td></tr><tr><td>Australia</td><td>290</td><td>284</td><td>275</td><td>5</td><td>280</td><td>6,709</td><td>6,126</td></tr><tr><td>Austria</td><td>160</td><td>158</td><td>158</td><td>0</td><td>158</td><td>4,976</td><td>4,670</td></tr><tr><td>Azerbaijan</td><td>170</td><td>169</td><td>142</td><td>27</td><td>169</td><td>5,098</td><td>4,881</td></tr><tr><td>Belgium (French)-BEL</td><td>150</td><td>150</td><td>115</td><td>12</td><td>127</td><td>3,910</td><td>3,727</td></tr><tr><td>Bulgaria</td><td>150</td><td>147</td><td>142</td><td>5</td><td>147</td><td>5,725</td><td>5,261</td></tr><tr><td>Canada</td><td>1,142</td><td>1,125</td><td>1,106</td><td>5</td><td>1,111</td><td>25,707</td><td>23,206</td></tr><tr><td>Chinese Taipei-CHN</td><td>150</td><td>150</td><td>150</td><td>0</td><td>150</td><td>4,376</td><td>4,293</td></tr><tr><td>Colombia</td><td>157</td><td>152</td><td>131</td><td>19</td><td>150</td><td>4,309</td><td>3,966</td></tr><tr><td>Croatia</td><td>152</td><td>152</td><td>150</td><td>2</td><td>152</td><td>5,097</td><td>4,587</td></tr><tr><td>Czech Republic</td><td>180</td><td>178</td><td>161</td><td>16</td><td>177</td><td>4,895</td><td>4,556</td></tr><tr><td>Denmark</td><td>240</td><td>236</td><td>207</td><td>25</td><td>232</td><td>4,994</td><td>4,594</td></tr><tr><td>England-GBR</td><td>150</td><td>148</td><td>109</td><td>20</td><td>129</td><td>4,243</td><td>3,927</td></tr><tr><td>Finland</td><td>150</td><td>146</td><td>141</td><td>4</td><td>145</td><td>4,914</td><td>4,640</td></tr><tr><td>France</td><td>175</td><td>175</td><td>170</td><td>4</td><td>174</td><td>4,638</td><td>4,438</td></tr><tr><td>Georgia</td><td>180</td><td>177</td><td>172</td><td>1</td><td>173</td><td>4,958</td><td>4,796</td></tr><tr><td>Germany</td><td>200</td><td>199</td><td>190</td><td>7</td><td>197</td><td>4,229</td><td>4,000</td></tr><tr><td>Hong Kong-CHN</td><td>154</td><td>150</td><td>130</td><td>2</td><td>132</td><td>4,189</td><td>3,875</td></tr><tr><td>Hungary</td><td>150</td><td>150</td><td>146</td><td>3</td><td>149</td><td>5,488</td><td>5,204</td></tr><tr><td>Indonesia</td><td>158</td><td>158</td><td>158</td><td>0</td><td>158</td><td>5,049</td><td>4,791</td></tr><tr><td>Iran, Islamic Rep. Of</td><td>250</td><td>244</td><td>244</td><td>0</td><td>244</td><td>5,932</td><td>5,758</td></tr><tr><td>Ireland</td><td>152</td><td>151</td><td>148</td><td>3</td><td>151</td><td>4,849</td><td>4,524</td></tr><tr><td>Israel</td><td>153</td><td>153</td><td>150</td><td>2</td><td>152</td><td>4,579</td><td>4,186</td></tr><tr><td>Italy</td><td>205</td><td>205</td><td>166</td><td>36</td><td>202</td><td>4,529</td><td>4,189</td></tr><tr><td>Lithuania</td><td>160</td><td>154</td><td>145</td><td>9</td><td>154</td><td>5,140</td><td>4,661</td></tr><tr><td>Malta</td><td>99</td><td>96</td><td>96</td><td>0</td><td>96</td><td>3,958</td><td>3,598</td></tr><tr><td>Morocco</td><td>289</td><td>287</td><td>284</td><td>0</td><td>284</td><td>8,381</td><td>7,805</td></tr><tr><td>Netherlands</td><td>151</td><td>151</td><td>97</td><td>41</td><td>138</td><td>4,179</td><td>3,995</td></tr><tr><td>New Zealand</td><td>201</td><td>199</td><td>180</td><td>12</td><td>192</td><td>6,192</td><td>5,644</td></tr><tr><td>Northern Ireland-GBR</td><td>160</td><td>160</td><td>100</td><td>36</td><td>136</td><td>3,942</td><td>3,586</td></tr><tr><td>Norway</td><td>150</td><td>145</td><td>85</td><td>35</td><td>120</td><td>3,921</td><td>3,190</td></tr><tr><td>Oman</td><td>338</td><td>333</td><td>327</td><td>0</td><td>327</td><td>10,840</td><td>10,394</td></tr><tr><td>Poland</td><td>150</td><td>150</td><td>150</td><td>0</td><td>150</td><td>5,316</td><td>5,005</td></tr><tr><td>Portugal</td><td>150</td><td>150</td><td>133</td><td>15</td><td>148</td><td>4,428</td><td>4,085</td></tr><tr><td>Qatar</td><td>175</td><td>167</td><td>166</td><td>0</td><td>166</td><td>4,394</td><td>4,120</td></tr><tr><td>Romania</td><td>150</td><td>148</td><td>147</td><td>1</td><td>148</td><td>4,879</td><td>4,665</td></tr><tr><td>Russian Federation</td><td>202</td><td>202</td><td>202</td><td>0</td><td>202</td><td>4,693</td><td>4,461</td></tr><tr><td>Saudi Arabia</td><td>175</td><td>171</td><td>163</td><td>8</td><td>171</td><td>4,625</td><td>4,507</td></tr><tr><td>Singapore</td><td>176</td><td>176</td><td>176</td><td>0</td><td>176</td><td>6,687</td><td>6,367</td></tr><tr><td>Slovak Republic</td><td>200</td><td>198</td><td>187</td><td>10</td><td>197</td><td>5,933</td><td>5,630</td></tr><tr><td>Slovenia</td><td>202</td><td>201</td><td>193</td><td>2</td><td>195</td><td>4,674</td><td>4,512</td></tr><tr><td>Spain</td><td>314</td><td>314</td><td>308</td><td>4</td><td>312</td><td>9,223</td><td>8,580</td></tr><tr><td>Sweden</td><td>161</td><td>153</td><td>148</td><td>4</td><td>152</td><td>5,209</td><td>4,622</td></tr><tr><td>Trinidad and Tobago</td><td>150</td><td>150</td><td>149</td><td>0</td><td>149</td><td>4,190</td><td>3,948</td></tr><tr><td>United Arab Emirates</td><td>478</td><td>460</td><td>458</td><td>0</td><td>458</td><td>15,372</td><td>14,618</td></tr><tr><td>United States</td><td>450</td><td>437</td><td>349</td><td>21</td><td>370</td><td>14,253</td><td>12,726</td></tr></table>"
+    ]
+  },
+  "us-020_4.jpg": {
+    "boxes": [
+      [
+        70.93411764705883,
+        118.68686868686869,
+        721.1508986928104,
+        273.1439393939394
+      ]
+    ],
+    "html": [
+      "<table coords=\"[70.93411764705883, 118.68686868686869, 721.1508986928104, 273.1439393939394]\"><tr><td /><td /><td /><td>Schools</td><td /><td /><td>Sampled</td><td /></tr><tr><td /><td /><td>Eligible schools</td><td>in original</td><td /><td>Total</td><td>students in</td><td /></tr><tr><td>Benchmarking</td><td>Schools in</td><td>in original</td><td>sample that</td><td>Substitute</td><td>schools that</td><td>participating</td><td>Students</td></tr><tr><td>education systems</td><td>original sample</td><td>sample</td><td>participated</td><td>schools</td><td>participated</td><td>schools</td><td>assessed</td></tr><tr><td>Alberta-CAN</td><td>150</td><td>147</td><td>143</td><td>2</td><td>145</td><td>4,292</td><td>3,789</td></tr><tr><td>Ontario-CAN</td><td>200</td><td>191</td><td>188</td><td>1</td><td>189</td><td>4,932</td><td>4,561</td></tr><tr><td>Quebec-CAN</td><td>200</td><td>197</td><td>189</td><td>1</td><td>190</td><td>4,529</td><td>4,244</td></tr><tr><td>Maltese-MLT</td><td>99</td><td>95</td><td>95</td><td>0</td><td>95</td><td>3,942</td><td>3,548</td></tr><tr><td>Andalusia-ESP</td><td>150</td><td>150</td><td>149</td><td>0</td><td>149</td><td>4,652</td><td>4,333</td></tr><tr><td>Abu Dhabi-UAE</td><td>168</td><td>165</td><td>164</td><td>0</td><td>164</td><td>4,308</td><td>4,146</td></tr><tr><td>Dubai-UAE</td><td>152</td><td>139</td><td>138</td><td>0</td><td>138</td><td>6,497</td><td>6,061</td></tr><tr><td>Florida-USA</td><td>81</td><td>80</td><td>77</td><td>0</td><td>77</td><td>3,052</td><td>2,598</td></tr></table>"
+    ]
+  },
+  "eu-007_0.jpg": {
+    "boxes": [
+      [
+        128.86411764705883,
+        113.05225653206651,
+        554.2642352941177,
+        188.85985748218528
+      ]
+    ],
+    "html": [
+      "<table coords=\"[128.86411764705883, 113.05225653206651, 554.2642352941177, 188.85985748218528]\"><tr><td /><td>Up-market</td><td>Medium</td><td>Down-market</td></tr><tr><td>Procter &amp; Gamble</td><td>Ariel</td><td>Vizir</td><td>Bonux</td></tr><tr><td>Lever</td><td>Skip</td><td>Omo</td><td>Persil</td></tr><tr><td>Henkel</td><td>Le Chat</td><td>Super Croix</td><td /></tr><tr><td>Colgate-Palmolive</td><td>Dash</td><td>Axion</td><td>Gama</td></tr></table>"
+    ]
+  },
+  "eu-007_1.jpg": {
+    "boxes": [
+      [
+        114.73599999999999,
+        771.7339667458432,
+        585.2771764705883,
+        814.5249406175772
+      ]
+    ],
+    "html": [
+      "<table coords=\"[114.73599999999999, 771.7339667458432, 585.2771764705883, 814.5249406175772]\"><tr><td>Years</td><td>1990</td><td>1992</td><td>1993</td><td>1994</td><td>1995</td><td>1996</td></tr><tr><td>Budget Coefficient for Coffee,</td><td>0.323</td><td>0.272</td><td>0.265</td><td colspan=\"2\">0.290 0.340</td><td>0.346</td></tr><tr><td>Tea, Herb Tea</td><td /><td /><td /><td /><td /><td /></tr></table>"
+    ]
+  },
+  "eu-007_2.jpg": {
+    "boxes": [
+      [
+        125.28752941176471,
+        265.6888361045131,
+        565.2672941176471,
+        293.4679334916865
+      ],
+      [
+        109.32952941176472,
+        605.4513064133016,
+        555.5237647058824,
+        823.064133016627
+      ]
+    ],
+    "html": [
+      "<table coords=\"[125.28752941176471, 265.6888361045131, 565.2672941176471, 293.4679334916865]\"><tr><td>Product</td><td>Roast coffee</td><td>Instant Coffee</td></tr><tr><td>Turnover in FFr. millions</td><td>7,581</td><td>2,517</td></tr></table>",
+      "<table coords=\"[109.32952941176472, 605.4513064133016, 555.5237647058824, 823.064133016627]\"><tr><td>Maison du Caf\u00e9</td><td>14.9%</td><td>16.5%</td></tr><tr><td>(Douwe Egberts)</td><td /><td /></tr><tr><td>Carte Noire</td><td>17.0%</td><td>16.5%</td></tr><tr><td>(K-J-S)</td><td /><td /></tr><tr><td>Jacques Vabre</td><td>14.2%</td><td>13.8%</td></tr><tr><td>(K-J-S)</td><td /><td /></tr><tr><td>Grand M\u00e8re</td><td>13.2%</td><td>13.2%</td></tr><tr><td>(K-J-S)</td><td /><td /></tr><tr><td>Lavazza</td><td>7.0%</td><td>6.2%</td></tr><tr><td>Segafredo</td><td>5.8%</td><td>5.4%</td></tr><tr><td>Legal</td><td>5.6%</td><td>4.5%</td></tr><tr><td>Malongo</td><td>3.0%</td><td>3.1%</td></tr><tr><td>Own Brands and First Price Products</td><td>15.9%</td><td>17.3%</td></tr><tr><td>Other Brands</td><td>3.3%</td><td>3.4%</td></tr></table>"
+    ]
+  },
+  "eu-007_4.jpg": {
+    "boxes": [
+      [
+        193.88435294117645,
+        112.76722090261282,
+        511.51152941176474,
+        140.54631828978623
+      ],
+      [
+        112.02682352941177,
+        474.8812351543943,
+        579.7043529411765,
+        798.1235154394299
+      ]
+    ],
+    "html": [
+      "<table coords=\"[193.88435294117645, 112.76722090261282, 511.51152941176474, 140.54631828978623]\"><tr><td>Products</td><td colspan=\"2\">Butter Margarine</td><td>Low fat products</td></tr><tr><td>Turnover Ffr. m.</td><td>6028</td><td>1385</td><td>836</td></tr></table>",
+      "<table coords=\"[112.02682352941177, 474.8812351543943, 579.7043529411765, 798.1235154394299]\"><tr><td>Groups</td><td>Butter</td><td>Margarine</td><td>Low fat products</td></tr><tr><td>Astra Calv\u00e9</td><td>Total: 0%</td><td>Total: 47%</td><td>Total: 39%</td></tr><tr><td /><td /><td>(Fruit d'or, Plantafin,</td><td>Fruit d'or (8.4%)</td></tr><tr><td /><td /><td>Equilibre, Effi, Astra, ...)</td><td>Effi (10.5%)</td></tr><tr><td /><td /><td /><td>Plantafin (20.1%)</td></tr><tr><td>Besnier</td><td>Total: 18.1%</td><td>Total: 0%</td><td>Total: 9.5%</td></tr><tr><td /><td>Bfpridel (4.4%)</td><td /><td>Brid\u00e9light (5.6%)</td></tr><tr><td /><td>Pr\u00e9sident (13.5%)</td><td /><td>Brid\u00e9lice (3.2%)</td></tr><tr><td /><td /><td /><td>Pr\u00e9sident (0.7%)</td></tr><tr><td>Cema</td><td /><td>Primev\u00e8re (1.3%)</td><td /></tr><tr><td>CLE</td><td>Elles  \u00a7 Vire (6.7%)</td><td /><td /></tr><tr><td>La\u00efta</td><td>Paysan Breton (6.3%)</td><td /><td /></tr><tr><td>Vedial</td><td>Total: 0%</td><td>Total: 19%</td><td>Total: 34.8%</td></tr><tr><td /><td /><td>(Prima, St Hubert 41, Le</td><td>Prima (3.3%)</td></tr><tr><td /><td /><td>Fleurier,Mr Tournesol,</td><td>St Hubert 41 (18.7%)</td></tr><tr><td /><td /><td>Tournolive...)</td><td>Le Fleurier (12.8%)</td></tr><tr><td>Own brands</td><td>26.9%</td><td>19.4%</td><td>7%</td></tr><tr><td>Others</td><td>42.2%</td><td>13.3%</td><td>9.7%</td></tr></table>"
+    ]
+  },
+  "us-025_1.jpg": {
+    "boxes": [
+      [
+        56.838235294117645,
+        140.0252525252525,
+        703.632091503268,
+        320.30303030303025
+      ],
+      [
+        56.838235294117645,
+        438.0050505050505,
+        729.2850816993464,
+        664.5075757575758
+      ]
+    ],
+    "html": [
+      "<table coords=\"[56.838235294117645, 140.0252525252525, 703.632091503268, 320.30303030303025]\"><tr><td /><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td></tr><tr><td>Sex</td><td /><td /><td /><td /><td /><td /></tr><tr><td>Female</td><td>200,915</td><td>103.1</td><td>(102.7-103.6)</td><td>82,595</td><td>42.6</td><td>(42.3-42.9)</td></tr><tr><td>Male</td><td>224,510</td><td>176.5</td><td>(175.7-177.2)</td><td>54,524</td><td>43.9</td><td>(43.5-44.3)</td></tr><tr><td>Race</td><td /><td /><td /><td /><td /><td /></tr><tr><td>American Indian/Alaska Native</td><td>1,880</td><td>97.4</td><td>(92.8-102.0)</td><td>548</td><td>29.4</td><td>(26.9-32.0)</td></tr><tr><td>Asian/ Paciic Islander</td><td>7,570</td><td>77.1</td><td>(75.4-78.9)</td><td>3,662</td><td>37.0</td><td>(35.8-38.2)</td></tr><tr><td>Black</td><td>44,530</td><td>161.6</td><td>(160.1-163.1)</td><td>17,045</td><td>61.6</td><td>(60.7-62.6)</td></tr><tr><td>White</td><td>371,445</td><td>134.2</td><td>(133.8-134.6)</td><td>115,864</td><td>41.7</td><td>(41.5-42.0)</td></tr><tr><td>Ethnicity</td><td /><td /><td /><td /><td /><td /></tr><tr><td>Hispanic</td><td>20,939</td><td>106.4</td><td>(104.9-107.8)</td><td>7,005</td><td>34.2</td><td>(33.4-35.0)</td></tr><tr><td>Non-Hispanic</td><td>403,588</td><td>136.8</td><td>(136.4-137.3)</td><td>129,892</td><td>44.0</td><td>(43.8-44.3)</td></tr><tr><td>total</td><td>425,425</td><td>135.0</td><td>(134.6-135.4)</td><td>137,119</td><td>43.6</td><td>(43.3-43.8)</td></tr></table>",
+      "<table coords=\"[56.838235294117645, 438.0050505050505, 729.2850816993464, 664.5075757575758]\"><tr><td /><td /><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td></tr><tr><td>Women</td><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr><tr><td>45-54</td><td>47</td><td>21.8</td><td>(16.0-29.0)</td><td>91</td><td>8.7</td><td>(7.0-10.6)</td><td>1,564</td><td>56.0</td><td>(53.2-58.8)</td><td>4,316</td><td>24.1</td><td>(23.4-24.8)</td></tr><tr><td>55-64</td><td>116</td><td>85.5</td><td>(69.9-101.0)</td><td>224</td><td>31.9</td><td>(27.7-36.1)</td><td>2,636</td><td>147.8</td><td>(142.1-153.4)</td><td>10,137</td><td>73.8</td><td>(72.3-75.2)</td></tr><tr><td>65-74</td><td>164</td><td>234.9</td><td>(199.0-270.9)</td><td>527</td><td>132.2</td><td>(120.9-143.5)</td><td>3,859</td><td>367.2</td><td>(355.6-378.8)</td><td>19,287</td><td>221.0</td><td>(217.9-224.1)</td></tr><tr><td>75-84</td><td>242</td><td>654.1</td><td>(571.7-736.5)</td><td>1,056</td><td>448.6</td><td>(421.5-475.7)</td><td>6,114</td><td>940.8</td><td>(917.3-964.4)</td><td>50,538</td><td>740.4</td><td>(733.9-746.8)</td></tr><tr><td>\u226585</td><td colspan=\"9\">208 1,271.7 (1,098.9-1,444.5) 1,331 1,665.5 (1,576.0-1,754.9) 7,111 2,599.5 (2,539.1-2,660.0)</td><td colspan=\"3\">89,442 2,761.6 (2,743.6-2,779.7)</td></tr><tr><td>total</td><td>777</td><td>163.8</td><td>(152.3-175.3)</td><td>3,229</td><td colspan=\"6\">130.9 (126.3-135.4) 21,284 324.9 (320.6-329.3) 173,720</td><td colspan=\"2\">344.3 (342.6-345.9)</td></tr><tr><td>Men</td><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr><tr><td>45-54</td><td>164</td><td>81.0</td><td>(68.6-93.4)</td><td>374</td><td>39.9</td><td>(35.8-43.9)</td><td>3,140</td><td>130.9</td><td>(126.3-135.5)</td><td>15,294</td><td>86.2</td><td>(84.8-87.5)</td></tr><tr><td>55-64</td><td>241</td><td>191.7</td><td>(167.5-215.9)</td><td>690</td><td>114.0</td><td>(105.5-122.5)</td><td>4,890</td><td>340.1</td><td>(330.6-349.7)</td><td>27,772</td><td>212.7</td><td>(210.2-215.2)</td></tr><tr><td>65-74</td><td>256</td><td>424.4</td><td>(372.4-476.4)</td><td>858</td><td>261.7</td><td>(244.2-279.2)</td><td>5,300</td><td>704.9</td><td>(685.9-723.9)</td><td>36,434</td><td>483.8</td><td>(478.9-488.8)</td></tr><tr><td>75-84</td><td>248</td><td colspan=\"2\">900.6 (788.5-1,012.7)</td><td>1,191</td><td>736.4</td><td>(694.6-778.2)</td><td colspan=\"3\">5,384 1,456.9 (1,418.0-1,495.8)</td><td colspan=\"3\">60,452 1,275.5 (1,265.3-1,285.7)</td></tr><tr><td>\u226585</td><td colspan=\"9\">113 1,441.7 (1,175.9-1,707.5) 1,045 2,169.9 (2,038.3-2,301.5) 2,973 2,656.7 (2,561.2-2,752.2)</td><td colspan=\"3\">51,632 3,396.0 (3,366.7-3,425.3)</td></tr><tr><td>total</td><td>1,022</td><td>241.1</td><td>(226.</td><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr></table>"
+    ]
+  },
+  "us-025_2.jpg": {
+    "boxes": [
+      [
+        46.4052614379085,
+        375.65656565656565,
+        713.193545751634,
+        561.1363636363636
+      ],
+      [
+        46.41789215686274,
+        677.310606060606,
+        713.0419771241831,
+        785.0883838383838
+      ],
+      [
+        46.41789215686274,
+        124.02777777777777,
+        715.9975653594771,
+        261.5025252525253
+      ]
+    ],
+    "html": [
+      "<table coords=\"[46.4052614379085, 375.65656565656565, 713.193545751634, 561.1363636363636]\"><tr><td /><td /><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td></tr><tr><td>Women</td><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr><tr><td>45-54</td><td>19</td><td>-</td><td>-</td><td>109</td><td>10.4</td><td>(8.4-12.3)</td><td>875</td><td>31.3</td><td>(29.3-33.4)</td><td>1,856</td><td>10.4</td><td>(9.9-10.8)</td></tr><tr><td>55-64</td><td>22</td><td>16.2</td><td>(10.2-24.5)</td><td>202</td><td>28.8</td><td>(24.8-32.7)</td><td>1,090</td><td>61.1</td><td>(57.5-64.7)</td><td>3,307</td><td>24.1</td><td>(23.2-24.9)</td></tr><tr><td>65-74</td><td>55</td><td>78.8</td><td>(59.4-102.5)</td><td>322</td><td>80.8</td><td>(72.0-89.6)</td><td>1,565</td><td>148.9</td><td>(141.5-156.3)</td><td>6,918</td><td>79.3</td><td>(77.4-81.1)</td></tr><tr><td>75-84</td><td>99</td><td>267.6</td><td>(217.5-325.8)</td><td>669</td><td>284.2</td><td>(262.7-305.7)</td><td>2,701</td><td>415.6</td><td>(400.0-431.3)</td><td>21,943</td><td>321.5</td><td>(317.2-325.7)</td></tr><tr><td>\u226585</td><td>106</td><td>648.1</td><td>(524.7-771.5)</td><td>621</td><td>777.0</td><td>(715.9-838.2)</td><td colspan=\"6\">2,901 1,060.5 (1,021.9-1,099.1) 35,698 1,102.2 (1,090.8-1,113.7)</td></tr><tr><td>total</td><td>301</td><td>63.4</td><td>(56.3-70.6)</td><td>1,923</td><td>77.9</td><td>(74.5-81.4)</td><td>9,132</td><td colspan=\"2\">139.4 (136.5-142.3)</td><td>69,722</td><td>138.2</td><td>(137.1-139.2)</td></tr><tr><td>Men</td><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr><tr><td>45-54</td><td>33</td><td>16.3</td><td>(11.2-22.9)</td><td>126</td><td>13.4</td><td>(11.1-15.8)</td><td>1,044</td><td>43.5</td><td>(40.9-46.2)</td><td>2,279</td><td>12.8</td><td>(12.3-13.4)</td></tr><tr><td>55-64</td><td>44</td><td>35.0</td><td>(25.4-47.0)</td><td>220</td><td>36.3</td><td>(31.5-41.1)</td><td>1,523</td><td>105.9</td><td>(100.6-111.3)</td><td>4,110</td><td>31.5</td><td>(30.5-32.4)</td></tr><tr><td>65-74</td><td>50</td><td>82.9</td><td>(61.5-109.3)</td><td>357</td><td>108.9</td><td>(97.6-120.2)</td><td>1,644</td><td>218.7</td><td>(208.1-229.2)</td><td>7,312</td><td>97.1</td><td>(94.9-99.3)</td></tr><tr><td>75-84</td><td>48</td><td>174.3</td><td>(128.5-231.1)</td><td>477</td><td>294.9</td><td>(268.5-321.4)</td><td>1,741</td><td>471.1</td><td>(449.0-493.2)</td><td>16,041</td><td>338.5</td><td>(333.2-343.7)</td></tr><tr><td>\u226585</td><td>27</td><td>344.5</td><td>(227.0-501.2)</td><td>417</td><td>865.9</td><td>(782.8-949.0)</td><td>987</td><td>882.0</td><td>(827.0-937.0)</td><td>14,311</td><td>941.3</td><td>(925.9-956.7)</td></tr><tr><td>total</td><td>202</td><td>47.6</td><td>(41.1-54.2)</td><td>1,597</td><td>76.7</td><td>(73.0-80.5)</td><td>6,939</td><td colspan=\"2\">136.9 (133.7-140.1)</td><td>44,053</td><td>98.8</td><td>(97.9-99.7)</td></tr></table>",
+      "<table coords=\"[46.41789215686274, 677.310606060606, 713.0419771241831, 785.0883838383838]\"><tr><td /><td /><td colspan=\"2\">Hispanic</td><td /><td colspan=\"2\">non-Hispanic</td><td /><td colspan=\"2\">Hispanic</td><td /><td colspan=\"2\">non-Hispanic</td></tr><tr><td /><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td></tr><tr><td>45-54</td><td>263</td><td>11.8</td><td>(10.4-13.2)</td><td>2,590</td><td>13.1</td><td>(12.6-13.6)</td><td>389</td><td>17.0</td><td>(15.3-18.7)</td><td>3,080</td><td>16.2</td><td>(15.6-16.8)</td></tr><tr><td>55-64</td><td>368</td><td>27.8</td><td>(25.0-30.7)</td><td>4,243</td><td>28.2</td><td>(27.4-29.1)</td><td>501</td><td>41.1</td><td>(37.5-44.8)</td><td>5,380</td><td>38.4</td><td>(37.4-39.4)</td></tr><tr><td>65-74</td><td>584</td><td>76.9</td><td>(70.7-83.2)</td><td>8,256</td><td>87.0</td><td>(85.1-88.9)</td><td>617</td><td colspan=\"2\">100.1 (92.2-108.0)</td><td>8,723</td><td colspan=\"2\">108.3 (106.0-110.6)</td></tr><tr><td>75-84</td><td>1,087</td><td colspan=\"2\">240.6 (226.3-254.9)</td><td>24,285</td><td>332.8</td><td>(328.6-337.0)</td><td>926</td><td colspan=\"2\">292.8 (273.9-311.6)</td><td>17,350</td><td colspan=\"2\">348.2 (343.1-353.4)</td></tr><tr><td>\u226585</td><td>1,240</td><td colspan=\"2\">742.9 (701.6-784.3)</td><td colspan=\"3\">38,056 1,105.8 (1,094.6-1,116.9)</td><td>516</td><td colspan=\"2\">581.9 (531.7-632.1)</td><td>15,203</td><td colspan=\"2\">950.4 (935.3-965.5)</td></tr><tr><td>total</td><td>3,542</td><td>71.8</td><td>(69.5-74.2)</td><td>77,430</td><td>140.7</td><td>(139.7-141.7)</td><td>2,949</td><td>65.2</td><td>(62.8-67.5)</td><td>49,736</td><td colspan=\"2\">104.4 (103.5-105.3)</td></tr></table>",
+      "<table coords=\"[46.41789215686274, 124.02777777777777, 715.9975653594771, 261.5025252525253]\"><tr><td /><td /><td /><td colspan=\"2\">Women</td><td /><td /><td /><td /><td /><td>Men</td><td /><td /></tr><tr><td /><td /><td colspan=\"2\">Hispanic</td><td /><td colspan=\"2\">non-Hispanic</td><td /><td colspan=\"2\">Hispanic</td><td /><td colspan=\"2\">non-Hispanic</td></tr><tr><td /><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate</td><td>(95% CI)</td></tr><tr><td>45-54</td><td>345</td><td>15.5</td><td>(13.8-17.1)</td><td>5,663</td><td>28.7</td><td>(27.9-29.4)</td><td>1,205</td><td>52.7</td><td>(49.7-55.7)</td><td>17,707</td><td>93.2</td><td>(91.8-94.6)</td></tr><tr><td>55-64</td><td>806</td><td>60.9</td><td>(56.7-65.1)</td><td>12,273</td><td>81.6</td><td>(80.2-83.0)</td><td>1,906</td><td>156.5</td><td>(149.5-163.6)</td><td>31,564</td><td>225.4</td><td>(222.9-227.8)</td></tr><tr><td>65-74</td><td colspan=\"2\">1,512 199.2</td><td>(189.2-209.2)</td><td>22,270</td><td>234.7</td><td>(231.6-237.8)</td><td>2,430</td><td>394.1</td><td>(378.5-409.8)</td><td>40,266</td><td>500.0</td><td>(495.1-504.9)</td></tr><tr><td>75-84</td><td colspan=\"2\">3,012 666.6</td><td>(642.8-690.4)</td><td>54,839</td><td>751.6</td><td>(745.3-757.9)</td><td colspan=\"3\">3,235 1,022.8 (987.6-1,058.1)</td><td colspan=\"3\">63,916 1,282.9 (1,273.0-1,292.9)</td></tr><tr><td>\u226585</td><td colspan=\"12\">3,694 2,213.2 (2,141.8-2,284.5) 94,269 2,739.1 (2,721.6-2,756.6) 2,176 2,453.9 (2,350.8-2,557.0) 53,499 3,344.5 (3,316.2-3,372.9)</td></tr><tr><td>total</td><td colspan=\"2\">9,369 190.0</td><td colspan=\"2\">(186.2-193.9) 189,314</td><td>344.1</td><td colspan=\"3\">(342.5-345.6) 10,952 242.0</td><td colspan=\"4\">(237.5-246.5) 206,952 434.4 (432.5-436.2)</td></tr></table>"
+    ]
+  },
+  "us-025_3.jpg": {
+    "boxes": [
+      [
+        56.3582679738562,
+        153.96464646464648,
+        373.8440196078431,
+        866.439393939394
+      ]
+    ],
+    "html": [
+      "<table coords=\"[56.3582679738562, 153.96464646464648, 373.8440196078431, 866.439393939394]\"><tr><td /><td>no.</td><td>Rate</td><td>(95% CI)</td><td>no.</td><td>Rate (95% CI)</td></tr><tr><td>District of Columbia</td><td colspan=\"3\">1,144 193.5 (182.2-204.8)</td><td colspan=\"2\">221 37.6 (32.6-42.6)</td></tr><tr><td>New York</td><td colspan=\"3\">39,385 181.2 (179.4-183.0)</td><td colspan=\"2\">6,398 29.7 (29.0-30.5)</td></tr><tr><td>Oklahoma</td><td colspan=\"3\">6,930 177.4 (173.2-181.6)</td><td colspan=\"2\">2,085 53.3 (51.0-55.6)</td></tr><tr><td>Tennessee</td><td colspan=\"3\">10,602 167.8 (164.6-171.0)</td><td colspan=\"2\">3,407 54.6 (52.8-56.5)</td></tr><tr><td>Rhode Island</td><td colspan=\"3\">2,187 162.4 (155.5-169.3)</td><td colspan=\"2\">421 31.4 (28.4-34.5)</td></tr><tr><td>Arkansas</td><td colspan=\"3\">5,100 160.1 (155.7-164.5)</td><td colspan=\"2\">1,884 58.8 (56.1-61.4)</td></tr><tr><td>West Virginia</td><td colspan=\"3\">3,548 158.7 (153.4-163.9)</td><td colspan=\"2\">1,072 47.6 (44.7-50.5)</td></tr><tr><td>Michigan</td><td colspan=\"3\">16,782 156.6 (154.2-158.9)</td><td colspan=\"2\">4,752 44.5 (43.3-45.8)</td></tr><tr><td>Missouri</td><td colspan=\"3\">10,206 155.2 (152.2-158.2)</td><td colspan=\"2\">3,247 49.4 (47.7-51.1)</td></tr><tr><td>Ohio</td><td colspan=\"3\">19,820 154.0 (151.8-156.1)</td><td colspan=\"2\">5,828 45.2 (44.1-46.4)</td></tr><tr><td>Kentucky</td><td colspan=\"3\">6,530 148.6 (145.0-152.2)</td><td colspan=\"2\">2,197 50.5 (48.3-52.6)</td></tr><tr><td>Mississippi</td><td colspan=\"3\">4,354 146.7 (142.4-151.1)</td><td colspan=\"2\">1,585 53.7 (51.1-56.4)</td></tr><tr><td>Maryland</td><td colspan=\"3\">7,744 141.7 (138.5-144.9)</td><td colspan=\"2\">2,365 43.6 (41.8-45.4)</td></tr><tr><td>Iowa</td><td colspan=\"3\">5,469 141.6 (137.7-145.4)</td><td colspan=\"2\">1,718 42.9 (40.8-45.0)</td></tr><tr><td>New Jersey</td><td colspan=\"3\">13,684 141.2 (138.8-143.6)</td><td colspan=\"2\">3,468 35.9 (34.7-37.1)</td></tr><tr><td>Delaware</td><td colspan=\"3\">1,305 140.8 (133.2-148.5)</td><td colspan=\"2\">384 41.8 (37.6-46.0)</td></tr><tr><td>South Dakota</td><td colspan=\"3\">1,397 140.0 (132.6-147.5)</td><td colspan=\"2\">442 42.4 (38.4-46.4)</td></tr><tr><td>Indiana</td><td colspan=\"3\">9,210 139.7 (136.8-142.5)</td><td colspan=\"2\">3,238 49.1 (47.4-50.8)</td></tr><tr><td>California</td><td colspan=\"5\">46,584 139.0 (137.7-140.2) 15,039 44.9 (44.2-45.6)</td></tr><tr><td>Louisiana</td><td colspan=\"3\">5,919 138.3 (134.7-141.8)</td><td colspan=\"2\">2,195 52.1 (49.9-54.3)</td></tr><tr><td>Pennsylvania</td><td colspan=\"3\">22,030 136.0 (134.2-137.8)</td><td colspan=\"2\">7,151 43.6 (42.6-44.6)</td></tr><tr><td>Illinois</td><td colspan=\"3\">17,747 134.8 (132.8-136.8)</td><td colspan=\"2\">5,989 45.4 (44.3-46.6)</td></tr><tr><td>North Dakota</td><td colspan=\"3\">1,115 133.7 (125.7-141.8)</td><td colspan=\"2\">428 49.2 (44.5-54.0)</td></tr><tr><td>Texas</td><td colspan=\"3\">25,933 132.2 (130.6-133.8)</td><td colspan=\"2\">9,366 48.3 (47.3-49.3)</td></tr><tr><td>Florida</td><td colspan=\"3\">32,868 129.2 (127.8-130.6)</td><td colspan=\"2\">8,925 35.3 (34.5-36.0)</td></tr><tr><td>North Carolina</td><td colspan=\"3\">11,173 126.1 (123.8-128.5)</td><td colspan=\"2\">4,572 52.4 (50.9-53.9)</td></tr><tr><td>Vermont</td><td colspan=\"3\">880 124.5 (116.2-132.8)</td><td colspan=\"2\">264 37.8 (33.2-42.4)</td></tr><tr><td>Alabama</td><td colspan=\"3\">6,038 121.7 (118.6-124.8)</td><td colspan=\"2\">2,740 55.5 (53.4-57.6)</td></tr><tr><td>Arizona</td><td colspan=\"3\">7,806 120.8 (118.1-123.5)</td><td colspan=\"2\">2,226 34.5 (33.1-36.0)</td></tr><tr><td>Nevada</td><td colspan=\"3\">2,649 119.5 (114.9-124.1)</td><td colspan=\"2\">847 39.7 (37.0-42.4)</td></tr><tr><td>South Carolina</td><td colspan=\"3\">5,398 119.2 (116.0-122.4)</td><td colspan=\"2\">2,291 51.6 (49.5-53.8)</td></tr><tr><td>New Hampshire</td><td colspan=\"3\">1,629 116.3 (110.6-121.9)</td><td colspan=\"2\">494 35.4 (32.3-38.6)</td></tr><tr><td>Virginia</td><td colspan=\"3\">8,486 115.6 (113.1-118.0)</td><td colspan=\"2\">3,523 49.0 (47.3-50.6)</td></tr><tr><td>Washington</td><td colspan=\"3\">7,303 114.7 (112.1-117.4)</td><td colspan=\"2\">2,725 42.9 (41.3-44.6)</td></tr><tr><td>New Mexico</td><td colspan=\"3\">2,277 114.6 (109.9-119.3)</td><td colspan=\"2\">739 37.5 (34.8-40.2)</td></tr><tr><td>Kansas</td><td colspan=\"3\">3,565 114.1 (110.3-117.8)</td><td colspan=\"2\">1,489 46.7 (44.3-49.1)</td></tr><tr><td>Wisconsin</td><td colspan=\"3\">7,183 113.9 (111.3-116.6)</td><td colspan=\"2\">2,829 44.3 (42.7-46.0)</td></tr><tr><td>Maine</td><td colspan=\"3\">1,816 112.2 (107.0-117.4)</td><td colspan=\"2\">670 41.3 (38.2-44.5)</td></tr><tr><td>Idaho</td><td colspan=\"3\">1,565 110.2 (104.7-115.7)</td><td colspan=\"2\">725 51.6 (47.9-55.4)</td></tr><tr><td>Connecticut</td><td colspan=\"3\">4,630 110.0 (106.8-113.2)</td><td colspan=\"2\">1,547 36.5 (34.6-38.3)</td></tr><tr><td>Georgia</td><td colspan=\"3\">8,371 108.7 (106.4-111.1)</td><td colspan=\"2\">3,889 51.4 (49.8-53.1)</td></tr><tr><td>Wyoming</td><td colspan=\"3\">561 107.1 (98.2-116.1)</td><td colspan=\"2\">236 45.4 (39.6-51.3)</td></tr><tr><td>Massachusetts</td><td colspan=\"3\">8,015 105.6 (103.3-108.0)</td><td colspan=\"2\">2,880 37.7 (36.3-39.0)</td></tr><tr><td>Oregon</td><td colspan=\"3\">4,070 99.2 (96.1-102.3)</td><td colspan=\"2\">1,978 48.0 (45.9-50.1)</td></tr><tr><td>Montana</td><td colspan=\"3\">1,093 99.0 (93.0-104.9)</td><td colspan=\"2\">461 41.2 (37.4-44.9)</td></tr><tr><td>Colorado</td><td colspan=\"3\">3,922 96.3 (93.2-99.3)</td><td colspan=\"2\">1,532 38.7 (36.7-40.6)</td></tr><tr><td>Nebraska</td><td colspan=\"3\">1,861 89.9 (85.8-94.0)</td><td colspan=\"2\">922 43.9 (41.0-46.7)</td></tr><tr><td>Alaska</td><td colspan=\"3\">351 87.4 (77.7-97.2)</td><td colspan=\"2\">177 46.8 (39.5-54.1)</td></tr><tr><td>Hawaii</td><td colspan=\"3\">1,298 85.2 (80.5-89.9)</td><td colspan=\"2\">665 43.2 (39.9-46.5)</td></tr><tr><td>Minnesota</td><td colspan=\"3\">4,430 79.7 (77.3-82.0)</td><td colspan=\"2\">2,219 39.3 (37.7-41.0)</td></tr><tr><td>Utah</td><td colspan=\"3\">1,462 77.5 (73.5-81.5)</td><td colspan=\"2\">674 36.2 (33.5-38.9)</td></tr></table>"
+    ]
+  },
   "eu-006_1.jpg": {
     "boxes": [
       [
@@ -38,8 +276,47 @@
       "<table coords=\"[50.52287581699346, 70.11363636363636, 713.7492973856208, 406.7676767676768]\"><tr><td>Variable</td><td>Assumption</td></tr><tr><td>Demographic assumptions</td><td /></tr><tr><td>18-to 24-year-old population</td><td>Census Bureau projection: average annual growth rate of 0.1%</td></tr><tr><td>25-to 29-year-old population</td><td>Census Bureau projection: average annual growth rate of 0.6%</td></tr><tr><td>30-to 34-year-old population</td><td>Census Bureau projection: average annual growth rate of 1.3%</td></tr><tr><td>35-to 44-year-old population</td><td>Census Bureau projection: average annual growth rate of 0.6%</td></tr><tr><td>Economic assumptions</td><td /></tr><tr><td>Disposable income per capita in</td><td>Annual percent changes range between -1.9% and 2.2%</td></tr><tr><td>constant dollars</td><td>with an annual growth rate of 1.4%</td></tr><tr><td>Education revenue receipts from state</td><td>Annual percent changes range between -2.4% and 2.3%</td></tr><tr><td>sources per capita in constant dollars</td><td>with an annual growth rate of 1.3%</td></tr><tr><td>Inflation rate</td><td>Inflation rate ranges between 1.0% and 2.0%</td></tr><tr><td>Unemployment rate (men)</td><td /></tr><tr><td>Ages 18 and 19</td><td>Remains between 17.7% and 26.8%</td></tr><tr><td>Ages 20 to 24</td><td>Remains between 10.8% and 15.6%</td></tr><tr><td>Age 25 and over</td><td>Remains between 5.3% and 7.9%</td></tr><tr><td>Unemployment rate (women)</td><td /></tr><tr><td>Ages 18 and 19</td><td>Remains between 14.3% and 19.6%</td></tr><tr><td>Ages 20 to 24</td><td>Remains between 9.3% and 13.1%</td></tr><tr><td>Age 25 and over</td><td>Remains between 5.0% and 7.3%</td></tr></table>"
     ]
   },
+  "us-019_2.jpg": {
+    "boxes": [
+      [
+        55.84040849673203,
+        83.14393939393939,
+        724.8138071895424,
+        493.5479797979798
+      ]
+    ],
+    "html": [
+      "<table coords=\"[55.84040849673203, 83.14393939393939, 724.8138071895424, 493.5479797979798]\"><tr><td /><td /><td /><td /><td /><td colspan=\"2\">Lead time (years)</td><td /><td /><td /><td /></tr><tr><td>Statistic</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td colspan=\"11\">Prekindergarten-12 enrollment Prekindergarten-8 enrollment 9-12 enrollment High school graduates Total enrollment Men Women 4-year institutions 2-year institutions White Black or African American Hispanic or Latino Asian/Pacific Islander American Indian/Alaska Native Nonresident alien Prekindergarten-12 enrollment Prekindergarten-8 enrollment 9-12 enrollment High school graduates Elementary and secondary teachers Total current expenditures -Public elementary and secondary schools 3.4 4.6 3.7 7.2 7.7 10.6 9.3 9.4 8.1 6.3 3.5 4.9 4.1 8.0 9.2 12.1 10.6 10.4 10.2 7.9 3.0 3.8 2.3 4.3 2.8 5.8 5.7 6.1 1.3 1.3 0.9 0.9 1.6 2.8 5.0 6.2 4.9 4.8 1.6 1.6 1.7 2.6 3.6 4.7 5.3 6.2 7.6 9.4 11.7 13.1 1.7 3.0 4.2 5.5 6.3 7.0 8.1 9.8 11.7 13.3 1.8 2.6 3.7 4.3 4.6 5.6 7.2 9.0 11.7 12.9 1.8 3.0 4.0 5.4 6.0 7.0 8.5 10.6 13.1 14.8 2.2 3.2 4.2 4.8 5.0 5.0 5.9 7.1 9.4 10.1 1.1 2.4 3.9 5.5 6.7 7.4 ----4.2 8.8 12.5 15.8 19.0 20.5 ----4.2 8.6 12.1 15.5 18.9 22.1 ----2.6 5.0 5.7 7.0 6.0 4.7 ----5.2 4.1 5.6 3.3 2.4 5.0 ----2.7 4.8 7.8 9.5 7.3 2.1 ---0.3 0.6 0.8 1.1 1.3 1.4 1.6 1.9 2.3 2.6 0.3 0.6 1.0 1.3 1.4 1.6 1.9 2.4 2.8 3.3 0.4 0.7 0.9 1.1 1.2 1.5 1.8 2.2 2.4 2.5 1.0 1.0 1.5 1.6 1.5 2.0 2.7 3.7 4.3 4.3 0.8 1.4 1.7 2.2 2.8 3.4 3.9 4.3 5.0 5.9 1.3 2.1 2.0 2.1 2.6 3.3 3.9 4.1 4.0 4.0 Current expenditures per pupil in fall enrollment 1.3 2.1 2.0 2.0 2.9 3.6 4.3 4.6 5.2 5.2</td></tr></table>"
+    ]
+  },
+  "us-019_3.jpg": {
+    "boxes": [
+      [
+        45.382173202614375,
+        66.83080808080808,
+        719.2941830065358,
+        295.61868686868684
+      ],
+      [
+        45.40743464052288,
+        430.719696969697,
+        718.6500163398692,
+        575.719696969697
+      ]
+    ],
+    "html": [
+      "<table coords=\"[45.382173202614375, 66.83080808080808, 719.2941830065358, 295.61868686868684]\"><tr><td /><td /><td>Year of data</td><td /><td /></tr><tr><td>Source</td><td>2007-08</td><td>2008-09</td><td>2009-10</td><td>2010-11</td></tr><tr><td /><td /><td colspan=\"2\">Enrollment, in thousands</td><td /></tr><tr><td>Actual</td><td>49,293</td><td>49,266</td><td>49,373</td><td>49,484</td></tr><tr><td /><td /><td colspan=\"2\">Projected enrollment, in thousands</td><td /></tr><tr><td>Projections of Education Statistics to 2017</td><td>49,644</td><td>49,825</td><td>50,067</td><td>50,353</td></tr><tr><td>Projections of Education Statistics to 2018</td><td>49,470</td><td>49,623</td><td>49,788</td><td>50,034</td></tr><tr><td>Projections of Education Statistics to 2019</td><td>\u2020</td><td>49,265</td><td>49,312</td><td>49,386</td></tr><tr><td>Projections of Education Statistics to 2020</td><td>\u2020</td><td>\u2020</td><td>49,282</td><td>49,306</td></tr><tr><td /><td /><td colspan=\"2\">Percentage difference between actual and projected values</td><td /></tr><tr><td>Projections of Education Statistics to 2017</td><td>0.7</td><td>1.1</td><td>1.4</td><td>1.8</td></tr><tr><td>Projections of Education Statistics to 2018</td><td>0.4</td><td>0.7</td><td>0.8</td><td>1.1</td></tr><tr><td>Projections of Education Statistics to 2019</td><td>\u2020</td><td>#</td><td>-0.1</td><td>-0.2</td></tr><tr><td>Projections of Education Statistics to 2020</td><td>\u2020</td><td>\u2020</td><td>-0.2</td><td>-0.4</td></tr></table>",
+      "<table coords=\"[45.40743464052288, 430.719696969697, 718.6500163398692, 575.719696969697]\"><tr><td /><td /><td>Lead time (years)</td><td /><td /></tr><tr><td>Source</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td /><td colspan=\"3\">Absolute value of percentage difference between actual and projected values</td><td /></tr><tr><td>Projections of Education Statistics to 2017</td><td>\u2020</td><td>0.7</td><td>1.1</td><td>1.4</td></tr><tr><td>Projections of Education Statistics to 2018</td><td>0.4</td><td>0.7</td><td>0.8</td><td>1.1</td></tr><tr><td>Projections of Education Statistics to 2019</td><td>#</td><td>0.1</td><td>0.2</td><td>\u2020</td></tr><tr><td>Projections of Education Statistics to 2020</td><td>0.2</td><td>0.4</td><td>\u2020</td><td>\u2020</td></tr><tr><td /><td /><td colspan=\"2\">Mean absolute percentage error</td><td /></tr><tr><td>Example</td><td>0.2</td><td>0.5</td><td>0.7</td><td>1.3</td></tr></table>"
+    ]
+  },
   "us-001_0.jpg": {
     "boxes": [
+      [
+        66.9301797385621,
+        322.6515151515151,
+        701.9522058823529,
+        419.5833333333333
+      ],
       [
         66.9301797385621,
         341.47727272727275,
@@ -48,11 +325,18 @@
       ]
     ],
     "html": [
+      "<table coords=\"[66.9301797385621, 322.6515151515151, 701.9522058823529, 419.5833333333333]\"><tr><td>(Numbers in thousands)</td><td /><td /><td /><td /><td /><td /><td /><td /><td /><td /></tr><tr><td colspan=\"2\">All ages ............ 291,099</td><td>*****</td><td>100.0</td><td colspan=\"2\">(X) 303,858</td><td>*****</td><td>100.0</td><td colspan=\"2\">(X) **12,760</td><td>(X)</td></tr><tr><td>With a disability ............</td><td>54,425</td><td>894</td><td>18.7</td><td>0.3</td><td>56,672</td><td>905</td><td>18.7</td><td>0.3</td><td>*2,247</td><td>-</td></tr><tr><td>Severe disability ..........</td><td>34,947</td><td>601</td><td>12.0</td><td>0.2</td><td>38,284</td><td>654</td><td>12.6</td><td>0.2</td><td>*3,337</td><td>*0.6</td></tr></table>",
       "<table coords=\"[66.9301797385621, 341.47727272727275, 701.9522058823529, 719.4570707070707]\"><tr><td /><td /><td>2005</td><td /><td /><td /><td>2010</td><td /><td /><td colspan=\"2\">Difference</td></tr><tr><td>Category</td><td colspan=\"2\">Number Margin of</td><td /><td>Margin of</td><td /><td>Margin of</td><td /><td>Margin of</td><td /><td /></tr><tr><td /><td /><td>error (\u00b1)</td><td>Percent</td><td>error (\u00b1)</td><td>Number</td><td>error (\u00b1)</td><td>Percent</td><td>error (\u00b1)</td><td>Number</td><td>Percent</td></tr><tr><td /><td /><td /><td /><td /><td /><td /><td>100.0</td><td colspan=\"2\">(X) *11,469</td><td>(X)</td></tr><tr><td>Needed personal assistance ..</td><td>10,996</td><td>336</td><td>4.1</td><td>0.1</td><td>12,349</td><td>386</td><td>4.4</td><td>0.1</td><td>*1,353</td><td>*0.3</td></tr><tr><td colspan=\"11\">Aged 21 to 64 ....... 170,349 With a disability ............ 28,141 Employed ............... 12,838 Severe disability ........... 18,705 Employed ............. 5,738 Nonsevere disability ........ 9,436 Employed ............. 7,100 No disability ............... 142,208 Employed ............... 118,707 Aged 65 and older ..... 35,028 With a disability ............ 18,132 Severe disability ........... 12,942 49,069 Severe disability .......... 32,771 Difficulty seeing ............ 7,793 Severe ................. 1,783 Difficulty hearing ........... 7,809 -0.3Aged 15 and older. . . . 230,391 185 100.0 (X) 177,295 193 100.0 (X) *6,945 (X) 622 16.5 0.4 29,479 705 16.6 0.4 *1,338 0.1 495 45.6 1.2 12,115 432 41.1 1.0 *-723 *-4.5 469 11.0 0.3 20,286 566 11.4 0.3 *1,581 *0.5 277 30.7 1.2 5,570 261 27.5 1.0 -167 *-3.2 403 5.5 0.2 9,193 374 5.2 0.2 -243 *-0.4 356 75.2 1.6 6,544 311 71.2 1.6 *-556 *-4.1 636 83.5 0.4 147,816 733 83.4 0.4 *5,607 -0.1 678 83.5 0.3 116,881 862 79.1 0.4 *-1,826 *-4.4 ***** 100.0 (X) 38,599 ***** 100.0 (X) **3,571 (X) 324 51.8 0.9 19,234 327 49.8 0.8 *1,102 *-1.9 273 36.9 0.8 14,138 276 36.6 0.7 *1,196 ***** 100.0 (X) 241,682 ***** 100.0 (X) **11,291 (X) 794 21.3 0.3 51,454 838 21.3 0.3 *2,385 -567 14.2 0.2 35,683 631 14.8 0.3 *2,912 *0.5 350 3.4 0.2 8,077 354 3.3 0.1 284 -129 0.8 0.1 2,010 139 0.8 0.1 *228 0.1 325 3.4 0.1 7,572 320 3.1 0.1 -237 *-0.3 Severe ................. 993 103 0.4 -1,096 122 0.5 0.1 103 -</td></tr></table>"
     ]
   },
   "us-001_2.jpg": {
     "boxes": [
+      [
+        104.7718137254902,
+        137.75252525252526,
+        611.3520588235294,
+        175.5176767676768
+      ],
       [
         66.05866013071895,
         121.40151515151516,
@@ -61,6 +345,7 @@
       ]
     ],
     "html": [
+      "<table coords=\"[104.7718137254902, 137.75252525252526, 611.3520588235294, 175.5176767676768]\"><tr><td>Category</td><td>2005</td><td>2010</td></tr><tr><td>Difference</td><td /><td /></tr></table>",
       "<table coords=\"[66.05866013071895, 121.40151515151516, 703.4552614379085, 323.56060606060606]\"><tr><td>Female ................ White alone ............ Not Hispanic .......... Black alone ............ Not Hispanic .......... Asian Alone ............ Not Hispanic .......... Hispanic or Latino .......</td><td>.6 17.9 19.0 17.9 18.1 23.2 23.3 14.5 14.6 18.4 2005 error (\u00b1) 0.3 0.4 0.3 0.3 0.4 0.7 0.7 1.3 1.3 0.9 0.1Age-adjusted disability rate 18.1 0.3 *-0.5 18.7 0.3 18.7 0.3 -17.6 0.4 -0.3 17.3 0.4 17.4 0.4 0.2 18.3 0.4 *-0.7 20.1 0.3 19.8 0.4 -0.2 17.4 0.3 *-0.5 18.6 0.3 18.5 0.3 -17.6 0.4 -0.4 19.7 0.4 19.8 0.4 0.1 22.2 0.7 -1.0 20.4 0.7 20.3 0.7 -0.2 22.3 0.7 *-1.0 20.7 0.7 20.7 0.7 -14.5 1.1 -12.4 1.2 13.0 1.0 0.6 14.4 1.1 -0.2 12.5 1.2 13.0 1.1 0.5 17.8 0.7 -0.6 13.1 0.7 13.2 0.6 Unadjusted disability rate 2010 error (\u00b1) error (\u00b1) Estimate error (\u00b1) Estimate Estimate Margin of Margin of Margin of Estimate Margin of Difference</td></tr></table>"
     ]
   }
