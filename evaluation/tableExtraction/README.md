@@ -103,7 +103,7 @@ Here is exactly how to map your console output to the `results.csv` format:
 
 ```csv
 Dataset,Model,Raw,Topology,Content,TEDS
-ICDAR,grobid,0.30,0.78,0.67,0.62
+ICDAR,grobid,0.16,0.13,0.12,0.11 
 ```
 
 #### Old results in results.csv
@@ -157,7 +157,7 @@ ICDAR,grobid,0.30,0.78,0.67,0.62
 
 ```csv
 Dataset,Model,Raw,Topology,Content,TEDS
-BRGM,grobid,0.83,0.78,0.69,0.61
+BRGM,grobid,0.15,0.09,0.07,0.06
 ```
 
 #### Old results in results.csv
