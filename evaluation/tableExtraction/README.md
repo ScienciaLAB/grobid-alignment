@@ -168,3 +168,39 @@ BRGM,grobid,0.15,0.09,0.07,0.06
 | **GriTS_Top** | 0.09 |
 | **GriTS_Con** | 0.07 |
 | **TEDS** | 0.06 |
+
+### Results (Pubtables)
+
+#### Bbox mode Results
+
+| Metric | Value |
+| :--- | :--- |
+| **Ground truths** | 55990 |
+| **Precision** |  0.9609 |
+| **Recall** | 0.6399 |
+| **F-score** | 0.7682|
+| **EPrecision** | 0.8892 |
+| **ERecall** | 0.5922 |
+| **EF-score** | 0.7109 |
+| **EPrecision5** | 0.8634 |
+| **ERecall5** | 0.5749 |
+| **EF5-score** | 0.6902 |
+| **GriTS_Top** | 0.8811 |
+| **GriTS_Con** | 0.7591 |
+| **TEDS** | 0.7112 |
+
+**Mapped to `results.csv` Format:**
+
+```csv
+Dataset,Model,Raw,Topology,Content,TEDS
+PUB,grobid,0.67,0.59,0.51,0.47
+```
+
+#### Old results in results.csv
+
+| Metric | Value |
+| :--- | :--- |
+| **F-score** | 0.67|
+| **GriTS_Top** | 0.59 |
+| **GriTS_Con** | 0.51 |
+| **TEDS** | 0.47 |
