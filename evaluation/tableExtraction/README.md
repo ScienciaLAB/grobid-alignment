@@ -204,3 +204,39 @@ PUB,grobid,0.67,0.59,0.51,0.47
 | **GriTS_Top** | 0.59 |
 | **GriTS_Con** | 0.51 |
 | **TEDS** | 0.47 |
+
+### Results (Table arxiv)
+
+#### Bbox mode Results
+
+| Metric | Value |
+| :--- | :--- |
+| **Ground truths** | 6308 |
+| **Precision** |  0.8763 |
+| **Recall** | 0.3448 |
+| **F-score** | 0.4949|
+| **EPrecision** | 0.6653 |
+| **ERecall** | 0.2618 |
+| **EF-score** | 0.3757 |
+| **EPrecision5** | 0.5834 |
+| **ERecall5** | 0.2296 |
+| **EF5-score** | 0.3295 |
+| **GriTS_Top** | 0.8244 |
+| **GriTS_Con** | 0.6260 |
+| **TEDS** | 0.5497 |
+
+**Mapped to `results.csv` Format:**
+
+```csv
+Dataset,Model,Raw,Topology,Content,TEDS
+ARX,grobid,0.43,0.39,0.31,0.28
+```
+
+#### Old results in results.csv
+
+| Metric | Value |
+| :--- | :--- |
+| **F-score** | 0.43|
+| **GriTS_Top** | 0.39 |
+| **GriTS_Con** | 0.31 |
+| **TEDS** | 0.28 |
