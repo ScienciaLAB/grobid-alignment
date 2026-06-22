@@ -225,6 +225,24 @@ PUB,grobid,0.67,0.59,0.51,0.47
 | **GriTS_Con** | 0.6260 |
 | **TEDS** | 0.5497 |
 
+#### token mode Results
+
+| Metric | Value |
+| :--- | :--- |
+| **Ground truths** | 6308 |
+| **Precision** |  0.5161 |
+| **Recall** | 0.2031 |
+| **F-score** | 0.2915|
+| **EPrecision** | 0.3525 |
+| **ERecall** | 0.1387 |
+| **EF-score** | 0.1990 |
+| **EPrecision5** | 0.2419 |
+| **ERecall5** | 0.0952 |
+| **EF5-score** | 0.1366 |
+| **GriTS_Top** | 0.8275 |
+| **GriTS_Con** | 0.6328 |
+| **TEDS** | 0.5556 |
+
 **Mapped to `results.csv` Format:**
 
 ```csv
