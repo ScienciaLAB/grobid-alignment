@@ -12,9 +12,33 @@ ______________________________________________________________________
 
 ## 1. How to Run the Evaluation (Step-by-Step)
 
-Here are the exact commands to evaluate a dataset (e.g., `idcar` using the `tei_xml` outputs):
+Before running the evaluation, please ensure the initial environment setup.
+
+### Initial Setup and Prerequisites
+
+1. **Download the Ground Truth Datasets**:
+   After cloning the repository, you must download the ground truth datasets and place them in the `data/` folder.
+
+   - Rename the dataset directories accordingly: `pub`, `arx`, `brgm`, and `idcar`.
+   - Ensure that each dataset folder contains the following subfolders: `test`, `html`, `word`, `pdfs`, `images`.
+
+1. **Update the Evaluation Script Path**:
+   The author of the benchmark hardcoded their local path in the evaluation script. You must modify it to match your system.
+
+   - Open `src/evaluation/run_eval.sh`.
+   - Find the line with `DATA="..."` and change it to the actual path where your ground truth data is stored.
+
+1. **Download Missing Models**:
+   The pre-trained model weights are required but not included. Download the following files and place them inside the `configs/` folder:
+
+   - [pubtables1m_structure_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/main/pubtables1m_structure_detr_r18.pth)
+   - [pubtables1m_detection_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/ecadece25c0addadaa68b50cfff4a87b98b4c602/pubtables1m_detection_detr_r18.pth)
+
+______________________________________________________________________
 
 ### Step 1: Convert XML to Predictions JSON
+
+Once the setup is complete, you can generate the predictions.
 
 ```bash
 cd ../Evaluation/tableExtraction/table-extraction-benchmark
@@ -30,7 +54,6 @@ python src/inference/external_models/generate_grobid_pred.py \
 ### Step 2: Run the Evaluation
 
 ```bash
-
 # Make sure the results directory exists
 mkdir -p /Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
 
@@ -42,7 +65,7 @@ mkdir -p /Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/
   /grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
 ```
 
-*(You can change `token` to `bbox` depending on which evaluation mode you want to run).*
+*(You can change `token` to `bbox` depending on which evaluation mode you want to run, and `idcar` to whichever dataset you are evaluating).*
 
 ______________________________________________________________________
 
