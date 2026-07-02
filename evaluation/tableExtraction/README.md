@@ -69,7 +69,33 @@ mkdir -p /Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/
 
 ______________________________________________________________________
 
-## 2. Results
+## 2. Explanation of Evaluation Metrics
+
+The metrics in the evaluation results are derived from the framework established in the paper *"Benchmarking Table Extraction from Heterogeneous Scientific Documents."* They evaluate three specific sub-tasks: Table Detection (TD), Table Structure Recognition (TSR), and the End-to-End Extraction pipeline.
+
+### Table Detection (TD) Metrics
+
+These measure how well the tool found the physical location of the table on the page using bounding boxes.
+
+- **Precision / Recall / F-score**: Standard metrics where a "correct" match is defined by an Intersection-over-Union (IoU) of > 0.5 between the predicted box and the ground truth.
+- **EPrecision / ERecall / EF-score**: These are "Expected" metrics. Unlike standard metrics that use a binary "pass/fail" at a 0.5 threshold, these are stricter. They incorporate the actual Jaccard index (IoU) to reward boxes that align perfectly with the borders and penalize those that are slightly off, even if they technically "passed" the 0.5 threshold.
+- **EPrecision5 / ERecall5 / EF5-score**: These represent the Expected metrics ($E\_{0.5}$) specifically calculated starting from an IoU threshold of 0.5. They are even more rigorous than standard scores because they emphasize high-precision bounding box alignment.
+
+### Table Structure Recognition (TSR) Metrics
+
+These evaluate if the internal "grid" (rows and columns) and the text inside the cells were captured correctly.
+
+- **GriTS_Top (Topology)**: Measures the correctness of the table's shape—whether the tool correctly identified the number of rows, columns, and which cells span multiple rows or columns.
+- **GriTS_Con (Content)**: Measures the textual accuracy within the cells, comparing the extracted strings to the ground truth using a longest common subsequence approach.
+- **TEDS (Tree Edit Distance-based Similarity)**: Treats the table as an HTML tree and calculates the "edit distance" (insertions, deletions, or changes) required to transform the predicted table into the ground truth. It is sensitive to both structural and content errors.
+
+### End-to-End Extraction (TE) Integration
+
+The researchers propose a method to propagate detection errors into the structure score (e.g., $P\_{TSR}$, $R\_{TSR}$). This integrates both table detection and structure recognition to evaluate the full end-to-end pipeline.
+
+______________________________________________________________________
+
+## 3. Results
 
 When we run the evaluation, the output displayed more detailed metrics. However, the benchmark paper's `results.csv` uses a different naming convention.
 
@@ -102,39 +128,23 @@ Here is exactly how we map the output to the `results.csv` format:
 
 ### Results (BRGM)
 
-| Metric | Plain GROBID | GROBID + PaddlePaddle (Bbox) | GROBID + PaddlePaddle (Token) |
-| :--- | :--- | :--- | :--- |
-| **Ground truths** | - | 346 | 346 |
-| **Precision** | - | 0.9446 | 0.7011 |
-| **Recall** | - | 0.7399 | 0.5491 |
-| **F-score** | 0.15 | 0.8298 | 0.6159 |
-| **EPrecision** | - | 0.6112 | 0.4651 |
-| **ERecall** | - | 0.4787 | 0.3643 |
-| **EF-score** | - | 0.5369 | 0.4086 |
-| **EPrecision5** | - | 0.4919 | 0.3201 |
-| **ERecall5** | - | 0.3853 | 0.2507 |
-| **EF5-score** | - | 0.4321 | 0.2812 |
-| **GriTS_Top** | 0.09 | 0.7803 | 0.7825 |
-| **GriTS_Con** | 0.07 | 0.6852 | 0.6891 |
-| **TEDS** | 0.06 | 0.6120 | 0.6154 |
+| Metric | Plain GROBID (Bbox) | GROBID + PaddlePaddle (Bbox) | GROBID + PaddlePaddle (Token) | best tool(Docling)
+| :--- | :--- | :--- | :--- | :---- |
+| **Ground truths** | 346 | 346 | 346 | - |
+| **Precision** | 0.2307 | 0.9446 | 0.7011 | - |
+| **Recall** |  0.1219 | 0.7399 | 0.5491 |-|
+| **F-score** | 0.159 | 0.8298 | 0.6159 |-|
+| **EPrecision** |  0.1630 | 0.6112 | 0.4651 |-|
+| **ERecall** | 0.0861 | 0.4787 | 0.3643 |-|
+| **EF-score** | 0.1127 | 0.5369 | 0.4086 |-|
+| **EPrecision5** | 0.1163 | 0.4919 | 0.3201 |-|
+| **ERecall5** | 0.0614 | 0.3853 | 0.2507 |-|
+| **EF5-score** | 0.0804 | 0.4321 | 0.2812 |-|
+| **GriTS_Top** | 0.2654 | 0.7803 | 0.7825 |-|
+| **GriTS_Con** | 0.2055 | 0.6852 | 0.6891 |-|
+| **TEDS** | 0.1593 | 0.6120 | 0.6154 |-|
 
 ### Results (Pubtables)
-
-| Metric | Plain GROBID | GROBID + PaddlePaddle (Bbox) | GROBID + PaddlePaddle (Token) |
-| :--- | :--- | :--- | :--- |
-| **Ground truths** | - | 55990 | - |
-| **Precision** | - | 0.9609 | - |
-| **Recall** | - | 0.6399 | - |
-| **F-score** | 0.67 | 0.7682 | - |
-| **EPrecision** | - | 0.8892 | - |
-| **ERecall** | - | 0.5922 | - |
-| **EF-score** | - | 0.7109 | - |
-| **EPrecision5** | - | 0.8634 | - |
-| **ERecall5** | - | 0.5749 | - |
-| **EF5-score** | - | 0.6902 | - |
-| **GriTS_Top** | 0.59 | 0.8811 | - |
-| **GriTS_Con** | 0.51 | 0.7591 | - |
-| **TEDS** | 0.47 | 0.7112 | - |
 
 ### Results (Table arxiv)
 
