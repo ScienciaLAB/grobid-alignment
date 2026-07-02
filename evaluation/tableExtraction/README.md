@@ -146,6 +146,22 @@ Here is exactly how we map the output to the `results.csv` format:
 
 ### Results (Pubtables)
 
+| Metric | Plain GROBID | GROBID + PaddlePaddle (Bbox) | GROBID + PaddlePaddle (Token) |
+| :--- | :--- | :--- | :--- |
+| **Ground truths** | - | 55990 | 55990 |
+| **Precision** | - | 0.9609 | 0.8899|
+| **Recall** | - | 0.6399 | 0.5926|
+| **F-score** | 0.67 | 0.7682 | 0.7115|
+| **EPrecision** | - | 0.8892 | 0.6816 |
+| **ERecall** | - | 0.5922 | 0.4539 |
+| **EF-score** | - | 0.7109 | 0.5449 |
+| **EPrecision5** | - | 0.8634 | 0.5952 |
+| **ERecall5** | - | 0.5749 | 0.3964 |
+| **EF5-score** | - | 0.6902 | 0.4758 |
+| **GriTS_Top** | 0.59 | 0.8811 | 0.8831 |
+| **GriTS_Con** | 0.51 | 0.7591 | 0.7634 |
+| **TEDS** | 0.47 | 0.7112 | 0.7152 |
+
 ### Results (Table arxiv)
 
 | Metric | Plain GROBID | GROBID + PaddlePaddle (Bbox) | GROBID + PaddlePaddle (Token) |
