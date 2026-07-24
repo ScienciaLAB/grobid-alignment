@@ -7,6 +7,42 @@ name = "grobid-alignment-utils"
 version = "0.1.0"
 description = "Shared utilities for the grobid-alignment project"
 requires-python = ">=3.11"
+dependencies = [
+    "PyMuPDF==1.23.8",
+    "Pillow==10.1.0",
+    "opencv-python==4.8.1.78",
+    "requests==2.31.0",
+    "dataclasses-json==0.6.1",
+    "seaborn==0.13.2",
+    "beautifulsoup4",
+    "tqdm",
+    "rouge-score",
+    "scipy",
+    "python-dotenv",
+    "grobid-client",
+    "matplotlib",
+    "pypdf",
+    "pycocotools",
+    "numpy>=1.24",
+    "rapidfuzz>=3.0.0",
+    "langdetect>=1.0.9",
+    "bertopic>=0.16",
+    "keybert>=0.8",
+    "sentence-transformers>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pre-commit",
+    "pytest",
+    "pytest-cov",
+    "pytest-runner",
+    "pytest-xdist",
+    "pytest-mock",
+    "coverage",
+    "twine",
+    "ruff<0.16.0",
+]
 
 [tool.setuptools.packages.find]
 include = ["grobid_alignment_utils*"]

@@ -30,9 +30,7 @@ Create your python local environment and install the dependencies with:
 ```shell
 python -m venv venv
 source venv/bin/activate
-pip install -r requirements.txt
-pip install -r requirements.dev.txt
-pip install -e .
+pip install -e ".[dev]"
 ```
 
 ## Documentation
@@ -61,6 +59,6 @@ The code is formatted using Ruff, please make sure your IDE is configured to for
 We ship a pre-commit hook to check the code formatting before each commit, to install it run:
 
 ```shell
-pip install -r requirements.dev.txt
+pip install -e ".[dev]"
 pre-commit install
 ```
