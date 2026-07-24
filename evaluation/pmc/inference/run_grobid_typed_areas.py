@@ -29,7 +29,22 @@ def process_document(pdf_path, json_dir, output_dir, api_url):
 
     endpoint = f"{api_url.rstrip('/')}/api/processFulltextDocument"
 
-    data = {"consolidateHeader": "0", "segmentSentences": "0"}
+    data = {
+        "consolidateHeader": "0",
+        "segmentSentences": "0",
+        "teiCoordinates": [
+            "persName",
+            "figure",
+            "table",
+            "ref",
+            "biblStruct",
+            "formula",
+            "s",
+            "note",
+            "title",
+            "affiliation",
+        ],
+    }
 
     if typed_areas_param:
         data["typedAreas"] = typed_areas_param
