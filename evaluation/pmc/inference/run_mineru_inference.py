@@ -1,0 +1,141 @@
+import json
+import os
+import requests
+import argparse
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+from grobid_alignment_utils.formatting import format_seconds, format_usd
+from grobid_alignment_utils.csv_helpers import load_processed_documents, append_to_csv
+
+# Arguments
+parser = argparse.ArgumentParser(description="Resumable Batch MinerU 2.5 Processor")
+parser.add_argument(
+    "--pdf_folder", type=str, required=True, help="Folder with PDF files"
+)
+parser.add_argument(
+    "--output_dir", type=str, required=True, help="Directory to save outputs"
+)
+parser.add_argument("--endpoint", type=str, required=True, help="MinerU endpoint URL")
+parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
+parser.add_argument(
+    "--output_format",
+    type=str,
+    default="markdown_content",
+    choices=["markdown_content", "json_content", "middle_json"],
+    help="Output: markdown_content (.md), json_content or middle_json (.json)",
+)
+parser.add_argument(
+    "--lang", type=str, default="ch", help="MinerU OCR language hint (default: ch)"
+)
+parser.add_argument(
+    "--threads", type=int, default=4, help="Local parallel threads for processing PDFs"
+)
+args = parser.parse_args()
+
+PDF_FOLDER = args.pdf_folder
+OUTPUT_DIR = args.output_dir
+ENDPOINT = args.endpoint
+CSV_OUTPUT = args.csv_output
+OUTPUT_FORMAT = args.output_format
+LANG = args.lang
+LOCAL_THREADS = args.threads
+
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+
+# MinerU inference
+def run_mineru(pdf_path):
+    doc_name = pdf_path.name
+
+    # Determine output extension
+    ext = ".md" if OUTPUT_FORMAT == "markdown_content" else ".json"
+    output_file = Path(OUTPUT_DIR) / f"{pdf_path.stem}{ext}"
+
+    # Skip if output already exists
+    if output_file.exists():
+        print(f"[SKIP] {doc_name} (output exists)")
+        return doc_name, 0.0, 0.0, True
+
+    try:
+        with open(pdf_path, "rb") as f:
+            files = {"file": (doc_name, f, "application/pdf")}
+            data = {
+                "output_format": OUTPUT_FORMAT,
+                "lang": LANG,
+            }
+
+            response = requests.post(ENDPOINT, files=files, data=data, timeout=1200)
+
+        if response.status_code != 200:
+            print(f"MinerU failed for {doc_name}: {response.text}")
+            return doc_name, 0.0, 0.0, False
+
+        resp_json = response.json()
+        cost_info = resp_json.get("cost_info", {})
+        runtime = float(cost_info.get("duration_seconds", 0.0))
+        cost = float(cost_info.get("cost_usd", 0.0))
+        result = resp_json.get("result", {})
+
+        # Save the output immediately
+        if OUTPUT_FORMAT == "markdown_content":
+            if isinstance(result, (dict, list)):
+                result = json.dumps(result, indent=2)
+            with open(output_file, "w", encoding="utf-8") as out_f:
+                out_f.write(result)
+        else:
+            with open(output_file, "w", encoding="utf-8") as out_f:
+                json.dump(result, out_f, indent=2)
+
+        return doc_name, runtime, cost, True
+
+    except Exception as e:
+        print(f"Request error for {doc_name}: {e}")
+        return doc_name, 0.0, 0.0, False
+
+
+# Batch processing logic
+pdf_files = sorted(Path(PDF_FOLDER).glob("*.pdf"))
+processed_files = load_processed_documents(CSV_OUTPUT)
+to_process = [pdf for pdf in pdf_files if pdf.name not in processed_files]
+num_docs = len(to_process)
+
+print(f"\n>>> Processing {num_docs} documents with {LOCAL_THREADS} local threads...\n")
+
+fieldnames = ["document", "modal_runtime_sec", "modal_cost_usd", "modal_success"]
+
+total_runtime = 0.0
+total_cost = 0.0
+success_count = 0
+
+with ThreadPoolExecutor(max_workers=LOCAL_THREADS) as executor:
+    future_map = {executor.submit(run_mineru, pdf): pdf for pdf in to_process}
+
+    for future in as_completed(future_map):
+        doc_name, runtime, cost, success = future.result()
+
+        row = {
+            "document": doc_name,
+            "modal_runtime_sec": format_seconds(runtime),
+            "modal_cost_usd": format_usd(cost),
+            "modal_success": success,
+        }
+        # Append to CSV only if successful
+        if success:
+            append_to_csv(CSV_OUTPUT, row, fieldnames)
+
+        total_runtime += runtime
+        total_cost += cost
+        if success:
+            success_count += 1
+
+avg_runtime = total_runtime / num_docs if num_docs else 0
+avg_cost = total_cost / num_docs if num_docs else 0
+
+print(f"\nMinerU processing complete! CSV saved to: {CSV_OUTPUT}")
+print(
+    f"Processed {num_docs} documents: {success_count} succeeded, {num_docs - success_count} failed"
+)
+print(f"Average runtime: {format_seconds(avg_runtime)}")
+print(f"Total cost: {format_usd(total_cost)}")
+print(f"Average cost per document: {format_usd(avg_cost)}\n")
