@@ -112,10 +112,10 @@ python evaluation/pmc/inference/run_dotsOCR_inference.py \
   --output_dir data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
   --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
   --prompt_mode prompt_layout_all_en \
-  --num_threads 64 \
+  --page_threads 64 \
   --output_format json_content \
   --csv_output data/evaluation/202512_2000_pmc/results/dotsocr_results.csv \
-  --threads 3
+  --threads 4
 ```
 
 ### Run olmocr to process pdfs
@@ -126,7 +126,7 @@ python evaluation/pmc/inference/run_olmoocr_inference.py \
   --output_dir data/evaluation/202512_2000_pmc/output/olmoCR/raw \
   --endpoint https://sana-khamassi5678--olmocr-v2-inference-upload.modal.run \
   --csv_output data/evaluation/202512_2000_pmc/results/olmocr_results.csv \
-  --num_threads 3
+  --threads 4
 ```
 
 ### Run docling to process pdfs
@@ -137,7 +137,7 @@ python evaluation/pmc/inference/run_granite_docling_inference.py \
   --output_dir data/evaluation/202512_2000_pmc/output/docling/raw \
   --endpoint https://sana-khamassi5678--docling-serve-modal-docling-serve-fas-691afb.modal.run/v1/convert/file \
   --csv_output data/evaluation/202512_2000_pmc/results/docling_results.csv \
-  --num_threads 10
+  --threads 4
 ```
 
 ### Run qwen to process pdfs
@@ -148,7 +148,7 @@ python evaluation/pmc/inference/run_qwen_inference.py \
   --output_dir data/evaluation/202512_2000_pmc/output/qwen/raw \
   --endpoint https://sana-khamaassi--extract-pdf.modal.run \
   --csv_output data/evaluation/202512_2000_pmc/results/qwen_results.csv \
-  --num_threads 3
+  --threads 4
 ```
 
 ### Extract text from grobid output

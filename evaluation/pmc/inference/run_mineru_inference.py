@@ -102,7 +102,7 @@ num_docs = len(to_process)
 
 print(f"\n>>> Processing {num_docs} documents with {LOCAL_THREADS} local threads...\n")
 
-fieldnames = ["document", "modal_runtime_sec", "modal_cost_usd", "modal_success"]
+fieldnames = ["document", "runtime_sec", "cost_usd", "success"]
 
 total_runtime = 0.0
 total_cost = 0.0
@@ -116,9 +116,9 @@ with ThreadPoolExecutor(max_workers=LOCAL_THREADS) as executor:
 
         row = {
             "document": doc_name,
-            "modal_runtime_sec": format_seconds(runtime),
-            "modal_cost_usd": format_usd(cost),
-            "modal_success": success,
+            "runtime_sec": format_seconds(runtime),
+            "cost_usd": format_usd(cost),
+            "success": success,
         }
         # Append to CSV only if successful
         if success:
