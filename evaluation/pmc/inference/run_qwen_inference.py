@@ -20,7 +20,10 @@ parser.add_argument(
 )
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
 parser.add_argument(
-    "--num_threads", type=int, default=3, help="Number of parallel threads"
+    "--threads",
+    type=int,
+    default=4,
+    help="Local parallel threads for processing PDFs",
 )
 
 args = parser.parse_args()
@@ -29,7 +32,7 @@ PDF_FOLDER = Path(args.pdf_folder)
 OUTPUT_DIR = Path(args.output_dir)
 ENDPOINT = args.endpoint
 CSV_OUTPUT = args.csv_output
-NUM_THREADS = args.num_threads
+NUM_THREADS = args.threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -88,8 +91,8 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
         results.append(
             {
                 "document": doc_name,
-                "qwen_runtime_sec": format_seconds(runtime),
-                "qwen_cost_usd": format_usd(cost),
+                "runtime_sec": format_seconds(runtime),
+                "cost_usd": format_usd(cost),
                 "success": success,
             }
         )
@@ -101,7 +104,7 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
 
 
 with open(CSV_OUTPUT, "w", newline="", encoding="utf-8") as csvfile:
-    fieldnames = ["document", "qwen_runtime_sec", "qwen_cost_usd", "success"]
+    fieldnames = ["document", "runtime_sec", "cost_usd", "success"]
     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
     writer.writeheader()
     for row in results:

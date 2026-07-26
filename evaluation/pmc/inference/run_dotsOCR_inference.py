@@ -25,7 +25,10 @@ parser.add_argument(
     help="Prompt mode parameter",
 )
 parser.add_argument(
-    "--num_threads", type=int, default=8, help="DotsOCR internal threads per PDF"
+    "--page_threads",
+    type=int,
+    default=8,
+    help="DotsOCR internal per-PDF page threads (sent to the endpoint)",
 )
 parser.add_argument(
     "--threads", type=int, default=4, help="Local parallel threads for processing PDFs"
@@ -43,7 +46,7 @@ OUTPUT_DIR = args.output_dir
 ENDPOINT = args.endpoint
 CSV_OUTPUT = args.csv_output
 PROMPT_MODE = args.prompt_mode
-NUM_THREADS = args.num_threads  # for DotsOCR endpoint
+PAGE_THREADS = args.page_threads  # DotsOCR internal per-PDF page threads
 LOCAL_THREADS = args.threads  # for local parallel processing
 OUTPUT_FORMAT = args.output_format
 
@@ -74,7 +77,7 @@ def run_dotsocr(pdf_path):
             files = {"file": (doc_name, f, "application/pdf")}
             data = {
                 "prompt_mode": PROMPT_MODE,
-                "num_threads": NUM_THREADS,
+                "num_threads": PAGE_THREADS,
                 "output_format": OUTPUT_FORMAT,
             }
 
@@ -115,7 +118,7 @@ num_docs = len(to_process)
 
 print(f"\n>>> Processing {num_docs} documents with {LOCAL_THREADS} local threads...\n")
 
-fieldnames = ["document", "modal_runtime_sec", "modal_cost_usd", "modal_success"]
+fieldnames = ["document", "runtime_sec", "cost_usd", "success"]
 
 total_runtime = 0.0
 total_cost = 0.0
@@ -129,9 +132,9 @@ with ThreadPoolExecutor(max_workers=LOCAL_THREADS) as executor:
 
         row = {
             "document": doc_name,
-            "modal_runtime_sec": format_seconds(runtime),
-            "modal_cost_usd": format_usd(cost),
-            "modal_success": success,
+            "runtime_sec": format_seconds(runtime),
+            "cost_usd": format_usd(cost),
+            "success": success,
         }
         # Append to CSV only if successful
         if success:

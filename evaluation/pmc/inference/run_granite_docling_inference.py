@@ -21,7 +21,10 @@ parser.add_argument(
 parser.add_argument("--endpoint", type=str, required=True, help="DocLing endpoint URL")
 parser.add_argument("--csv_output", type=str, required=True, help="Output CSV filename")
 parser.add_argument(
-    "--num_threads", type=int, default=3, help="Number of parallel threads"
+    "--threads",
+    type=int,
+    default=4,
+    help="Local parallel threads for processing PDFs",
 )
 args = parser.parse_args()
 
@@ -29,7 +32,7 @@ PDF_FOLDER = args.pdf_folder
 OUTPUT_DIR = args.output_dir
 ENDPOINT = args.endpoint
 CSV_OUTPUT = args.csv_output
-NUM_THREADS = args.num_threads
+NUM_THREADS = args.threads
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -86,7 +89,7 @@ num_docs = len(to_process)
 
 print(f"\n>>> Processing {num_docs} documents with {NUM_THREADS} threads...\n")
 
-fieldnames = ["document", "docling_runtime_sec", "docling_cost_usd", "docling_success"]
+fieldnames = ["document", "runtime_sec", "cost_usd", "success"]
 
 total_runtime = 0.0
 total_cost = 0.0
@@ -100,9 +103,9 @@ with ThreadPoolExecutor(max_workers=NUM_THREADS) as executor:
 
         row = {
             "document": doc_name,
-            "docling_runtime_sec": format_seconds(runtime),
-            "docling_cost_usd": format_usd(cost),
-            "docling_success": success,
+            "runtime_sec": format_seconds(runtime),
+            "cost_usd": format_usd(cost),
+            "success": success,
         }
         # Append to CSV only if success
         if success:
