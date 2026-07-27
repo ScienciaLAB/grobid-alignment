@@ -59,7 +59,9 @@ def normalized_similarity(a: str, b: str) -> float:
     if not a or not b:
         return 0.0
     try:
-        return Levenshtein.normalized_similarity(a, b)
+        if _use_rapidfuzz:
+            return Levenshtein.normalized_similarity(a, b)
+        return SequenceMatcher(None, a, b).ratio()
     except Exception:
         return 0.0
 
@@ -78,7 +80,9 @@ def normalized_edit_distance(a: str, b: str) -> float:
         return 1.0
 
     try:
-        return Levenshtein.normalized_distance(a, b)
+        if _use_rapidfuzz:
+            return Levenshtein.normalized_distance(a, b)
+        return 1.0 - SequenceMatcher(None, a, b).ratio()
     except Exception:
         return 1.0
 
