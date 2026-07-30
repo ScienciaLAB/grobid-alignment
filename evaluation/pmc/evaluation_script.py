@@ -68,7 +68,10 @@ def normalized_similarity(a: str, b: str) -> float:
 
 def normalized_edit_distance(a: str, b: str) -> float:
     """
-    Normalized Edit Distance using Levenshtein distance.
+    Normalized distance = 1 - normalized_similarity, i.e. the complement of the
+    similarity above. rapidfuzz path: Levenshtein.normalized_distance. stdlib
+    path: 1 - SequenceMatcher.ratio() (NOT an edit distance — same measure as
+    normalized_similarity, just flipped).
 
     Returns:
         0.0 = identical (LOWER is better ↓)
