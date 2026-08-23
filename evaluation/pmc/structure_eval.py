@@ -75,12 +75,22 @@ def parse(text):
     return sections
 
 
+POS_EPS = 0.01        # tie-breaker: prefer the positionally closer candidate among equals
+
+
 def _match(a, b, thr, scorer=fuzz.ratio):
-    """1-to-1 Hungarian matching of lists a, b on scorer similarity; returns {ia: ib}."""
+    """1-to-1 Hungarian matching of lists a, b on scorer similarity; returns {ia: ib}.
+
+    Ties (e.g. duplicate section titles such as repeated "Results") are broken
+    by relative position in the document: cost = (1 - sim) + POS_EPS * |pos_a - pos_b|.
+    """
     if not a or not b:
         return {}
     sim = process.cdist(a, b, scorer=scorer, workers=1) / 100.0
-    rows, cols = linear_sum_assignment(-sim)
+    pa = np.arange(len(a)) / max(1, len(a) - 1)
+    pb = np.arange(len(b)) / max(1, len(b) - 1)
+    cost = (1.0 - sim) + POS_EPS * np.abs(pa[:, None] - pb[None, :])
+    rows, cols = linear_sum_assignment(cost)
     return {int(i): int(j) for i, j in zip(rows, cols) if sim[i, j] >= thr}
 
 
