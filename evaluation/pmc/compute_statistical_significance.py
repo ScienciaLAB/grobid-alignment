@@ -47,6 +47,20 @@ METRIC_DIRECTION = {
     "cer": "lower",
 }
 
+# Section-aware structural metrics produced by structure_eval.py
+# (selected with --metric-set structure). All are scores (higher is better).
+STRUCTURE_METRIC_DIRECTION = {
+    "sec_precision": "higher",
+    "sec_recall": "higher",
+    "sec_f1": "higher",
+    "sec_order_tau": "higher",
+    "para_assign_acc": "higher",
+    "para_within_tau": "higher",
+    "para_precision": "higher",
+    "para_recall": "higher",
+}
+STRUCTURE_PRIMARY_METRIC = "sec_f1"
+
 # The metric used to rank systems in the report summary.
 PRIMARY_METRIC = "normalized_similarity"
 
@@ -71,7 +85,7 @@ def parse_dataset_and_system(filename):
         return None, None
     # Drop the redundant "eval" token wherever it sits so that e.g.
     # "grobid_eval_dev" and "grobid_dev" collapse to the same system name.
-    parts = [p for p in stem.split("_") if p and p != "eval"]
+    parts = [p for p in stem.split("_") if p and p not in ("eval", "struct")]
     system = "_".join(parts) if parts else "unknown"
     return dataset, system
 
@@ -351,7 +365,20 @@ def main():
         default=os.path.join(os.path.dirname(__file__), "statistics"),
         help="Directory to write the descriptive/pairwise JSON and reports.",
     )
+    parser.add_argument(
+        "--metric-set",
+        choices=["lexical", "structure"],
+        default="lexical",
+        help="'lexical' = the evaluation_script.py metrics (default); "
+        "'structure' = the structure_eval.py metrics (per-document null values, "
+        "i.e. undefined tau/accuracy, are skipped pairwise).",
+    )
     args = parser.parse_args()
+
+    global METRIC_DIRECTION, PRIMARY_METRIC
+    if args.metric_set == "structure":
+        METRIC_DIRECTION = STRUCTURE_METRIC_DIRECTION
+        PRIMARY_METRIC = STRUCTURE_PRIMARY_METRIC
 
     os.makedirs(args.out_dir, exist_ok=True)
     datasets = load_results(args.results_dir)
