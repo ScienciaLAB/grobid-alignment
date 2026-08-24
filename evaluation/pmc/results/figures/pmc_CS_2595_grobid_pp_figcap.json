@@ -1,0 +1,46 @@
+{
+  "label": "CHEM/PHYS \u2014 GROBID+PP",
+  "documents": 2595,
+  "tei_figures": 5711,
+  "by_kind": {
+    "all": {
+      "gold_figures": 19415,
+      "recall@0.70": 0.1041,
+      "recall@0.90": 0.0905,
+      "caption_fidelity_matched": 0.4846,
+      "mean_sim_all": 0.1382
+    },
+    "figure": {
+      "gold_figures": 19121,
+      "recall@0.70": 0.1034,
+      "recall@0.90": 0.0896,
+      "caption_fidelity_matched": 0.482,
+      "mean_sim_all": 0.1373
+    },
+    "scheme": {
+      "gold_figures": 294,
+      "recall@0.70": 0.1497,
+      "recall@0.90": 0.1497,
+      "caption_fidelity_matched": 0.6409,
+      "mean_sim_all": 0.194
+    }
+  },
+  "prf": {
+    "0.70": {
+      "tp": 2022,
+      "fp": 3689,
+      "fn": 17393,
+      "precision": 0.3541,
+      "recall": 0.1041,
+      "f1": 0.1609
+    },
+    "0.90": {
+      "tp": 1757,
+      "fp": 3954,
+      "fn": 17658,
+      "precision": 0.3077,
+      "recall": 0.0905,
+      "f1": 0.1399
+    }
+  }
+}
