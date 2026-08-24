@@ -1,0 +1,42 @@
+{
+  "a": "GROBID",
+  "b": "GROBID+PP",
+  "jats": "data/sources/PMC_2595_chem_phy/jats",
+  "n_pairs": 2222,
+  "metrics": {
+    "caption_similarity": {
+      "n_pairs": 2222,
+      "mean_diff": -0.0302,
+      "std_diff": 0.0821,
+      "t_stat": -17.3166,
+      "t_pvalue": 4.0814543135464217e-63,
+      "wilcoxon_stat": 210155.0,
+      "wilcoxon_pvalue": 4.736243369236474e-63,
+      "cohen_dz": -0.3674,
+      "mean_GROBID": 0.9282,
+      "mean_GROBID+PP": 0.9584,
+      "ci95_mean_diff": [
+        -0.0336,
+        -0.0268
+      ],
+      "significant_uncorrected": true
+    },
+    "caption_recall70": {
+      "n_pairs": 2222,
+      "mean_diff": -0.0356,
+      "std_diff": 0.0957,
+      "t_stat": -17.5428,
+      "t_pvalue": 1.259249425256419e-64,
+      "wilcoxon_stat": 20091.5,
+      "wilcoxon_pvalue": 6.054370046004612e-65,
+      "cohen_dz": -0.3722,
+      "mean_GROBID": 0.9408,
+      "mean_GROBID+PP": 0.9764,
+      "ci95_mean_diff": [
+        -0.0396,
+        -0.0316
+      ],
+      "significant_uncorrected": true
+    }
+  }
+}

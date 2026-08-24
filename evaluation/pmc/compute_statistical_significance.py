@@ -113,7 +113,9 @@ def load_results(results_dir):
             if key is None:
                 continue
             metrics = {
-                m: float(row[m]) for m in METRIC_DIRECTION if m in row and row[m] is not None
+                m: float(row[m])
+                for m in METRIC_DIRECTION
+                if m in row and row[m] is not None
             }
             # Two on-disk formats store the same stdlib similarity
             # (`SequenceMatcher.ratio()`) under different keys:
@@ -128,7 +130,9 @@ def load_results(results_dir):
             by_file[key] = metrics
         if system in datasets[dataset]:
             # Two files map to the same system name; keep the first, warn.
-            print(f"[warn] duplicate system '{system}' in {dataset} from {path}, skipping")
+            print(
+                f"[warn] duplicate system '{system}' in {dataset} from {path}, skipping"
+            )
             continue
         datasets[dataset][system] = by_file
     return datasets
@@ -237,8 +241,16 @@ def pairwise_stats(systems):
         raw_t, raw_w = [], []
         for a, b in combinations(names, 2):
             common = sorted(set(systems[a]) & set(systems[b]))
-            a_vals = [systems[a][f][metric] for f in common if metric in systems[a][f] and metric in systems[b][f]]
-            b_vals = [systems[b][f][metric] for f in common if metric in systems[a][f] and metric in systems[b][f]]
+            a_vals = [
+                systems[a][f][metric]
+                for f in common
+                if metric in systems[a][f] and metric in systems[b][f]
+            ]
+            b_vals = [
+                systems[b][f][metric]
+                for f in common
+                if metric in systems[a][f] and metric in systems[b][f]
+            ]
             if len(a_vals) < 2:
                 continue
             comp = paired_comparison(a_vals, b_vals)
@@ -291,7 +303,9 @@ def build_report(dataset, desc, pairwise):
     lines.append("")
 
     # Descriptive table for the primary metric.
-    lines.append(f"## Ranking by {PRIMARY_METRIC} {_arrow(PRIMARY_METRIC)} (mean ± 95% CI)")
+    lines.append(
+        f"## Ranking by {PRIMARY_METRIC} {_arrow(PRIMARY_METRIC)} (mean ± 95% CI)"
+    )
     lines.append("")
     lines.append("| Rank | System | n | mean | 95% CI | std |")
     lines.append("|---|---|---|---|---|---|")
@@ -327,14 +341,18 @@ def build_report(dataset, desc, pairwise):
     lines.append("")
 
     # Pairwise significance on the primary metric.
-    lines.append(f"## Pairwise significance on {PRIMARY_METRIC} (paired, Holm-corrected)")
+    lines.append(
+        f"## Pairwise significance on {PRIMARY_METRIC} (paired, Holm-corrected)"
+    )
     lines.append("")
     lines.append(
         "Wilcoxon signed-rank on the documents both systems processed. "
         f"`sig` = Holm-adjusted p < {ALPHA}."
     )
     lines.append("")
-    lines.append("| A | B | n | mean(A−B) | Cohen dz | t p (Holm) | Wilcoxon p (Holm) | sig | better |")
+    lines.append(
+        "| A | B | n | mean(A−B) | Cohen dz | t p (Holm) | Wilcoxon p (Holm) | sig | better |"
+    )
     lines.append("|---|---|---|---|---|---|---|---|---|")
     for key, comp in pairwise[PRIMARY_METRIC].items():
         lines.append(

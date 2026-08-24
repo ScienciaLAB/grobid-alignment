@@ -23,6 +23,7 @@ Usage:
         --b  <label>=<tei_dir>[:suffix] \
         [--json OUT]
 """
+
 import os, sys, argparse, json
 from statistics import mean
 import numpy as np
@@ -34,7 +35,9 @@ from figure_caption_evaluation import jats_figs, tei_figs, match  # type: ignore
 
 # import paired_comparison from the sibling stats module (has a hyphen-free name)
 _spec = importlib.util.spec_from_file_location(
-    "css", os.path.join(os.path.dirname(__file__), "compute_statistical_significance.py"))
+    "css",
+    os.path.join(os.path.dirname(__file__), "compute_statistical_significance.py"),
+)
 _css = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_css)
 paired_comparison = _css.paired_comparison
@@ -44,8 +47,10 @@ ALPHA = _css.ALPHA
 def per_doc_metrics(jats_dir, tei_dir, suffix):
     """{doc_id: {caption_similarity, caption_recall70}} over docs with >=1 gold fig."""
     out = {}
-    files = sorted(_glob.glob(os.path.join(jats_dir, "*.nxml")) +
-                   _glob.glob(os.path.join(jats_dir, "*.xml")))
+    files = sorted(
+        _glob.glob(os.path.join(jats_dir, "*.nxml"))
+        + _glob.glob(os.path.join(jats_dir, "*.xml"))
+    )
     for jats in files:
         base = os.path.splitext(os.path.basename(jats))[0]
         tei = os.path.join(tei_dir, base + suffix)
@@ -85,7 +90,9 @@ def parse_sys(spec):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--jats", required=True)
     ap.add_argument("--a", required=True, help="label=tei_dir[:suffix] (baseline)")
     ap.add_argument("--b", required=True, help="label=tei_dir[:suffix]")
@@ -100,11 +107,21 @@ def main():
 
     print(f"# Figure-caption significance: {la}  vs  {lb}")
     print(f"  jats            : {args.jats}")
-    print(f"  docs (>=1 fig) A : {len(A)}   B : {len(B)}   paired common : {len(common)}")
-    print(f"  {'metric':20} {'mean '+la:>16} {'mean '+lb:>16} {'diff(A-B)':>10} "
-          f"{'wilcoxon p':>12} {'cohen dz':>9} {'95% CI diff':>18}")
+    print(
+        f"  docs (>=1 fig) A : {len(A)}   B : {len(B)}   paired common : {len(common)}"
+    )
+    print(
+        f"  {'metric':20} {'mean ' + la:>16} {'mean ' + lb:>16} {'diff(A-B)':>10} "
+        f"{'wilcoxon p':>12} {'cohen dz':>9} {'95% CI diff':>18}"
+    )
 
-    results = {"a": la, "b": lb, "jats": args.jats, "n_pairs": len(common), "metrics": {}}
+    results = {
+        "a": la,
+        "b": lb,
+        "jats": args.jats,
+        "n_pairs": len(common),
+        "metrics": {},
+    }
     for metric in ("caption_similarity", "caption_recall70"):
         a_vals = [A[f][metric] for f in common]
         b_vals = [B[f][metric] for f in common]
@@ -112,12 +129,17 @@ def main():
         ci = bootstrap_ci_meandiff(np.asarray(a_vals) - np.asarray(b_vals))
         ma, mb = mean(a_vals), mean(b_vals)
         sig = "SIG" if comp["wilcoxon_pvalue"] < ALPHA else "ns"
-        print(f"  {metric:20} {ma:16.4f} {mb:16.4f} {comp['mean_diff']:10.4f} "
-              f"{comp['wilcoxon_pvalue']:12.2e} {comp['cohen_dz']:9.3f} "
-              f"[{ci[0]:.4f}, {ci[1]:.4f}] {sig}")
+        print(
+            f"  {metric:20} {ma:16.4f} {mb:16.4f} {comp['mean_diff']:10.4f} "
+            f"{comp['wilcoxon_pvalue']:12.2e} {comp['cohen_dz']:9.3f} "
+            f"[{ci[0]:.4f}, {ci[1]:.4f}] {sig}"
+        )
         results["metrics"][metric] = {
-            **comp, f"mean_{la}": round(ma, 4), f"mean_{lb}": round(mb, 4),
-            "ci95_mean_diff": ci, "significant_uncorrected": bool(comp["wilcoxon_pvalue"] < ALPHA),
+            **comp,
+            f"mean_{la}": round(ma, 4),
+            f"mean_{lb}": round(mb, 4),
+            "ci95_mean_diff": ci,
+            "significant_uncorrected": bool(comp["wilcoxon_pvalue"] < ALPHA),
         }
 
     if args.json:

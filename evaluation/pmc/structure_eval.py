@@ -24,6 +24,7 @@ Raw counts are emitted so any aggregate can be recomputed.
 Usage:
   python evaluation/pmc/structure_eval.py <gold_dir> <pred_dir> --out <json> [--workers N]
 """
+
 import argparse
 import json
 import math
@@ -42,19 +43,30 @@ from grobid_alignment_utils.text_normalization import (  # noqa: E402
     normalize_text_full,
 )
 
-SEC_THR = 0.80        # title similarity to accept a section match
-PARA_THR = 0.70       # prefix similarity to accept a paragraph match
-PARA_PREFIX = 200     # normalised characters used to match paragraphs
-MIN_PARA_CHARS = 30   # blocks shorter than this are ignored (as in evaluation_script)
+SEC_THR = 0.80  # title similarity to accept a section match
+PARA_THR = 0.70  # prefix similarity to accept a paragraph match
+PARA_PREFIX = 200  # normalised characters used to match paragraphs
+MIN_PARA_CHARS = 30  # blocks shorter than this are ignored (as in evaluation_script)
 
 METRICS = [
-    "sec_precision", "sec_recall", "sec_f1", "sec_order_tau",
-    "para_assign_acc", "para_within_tau", "para_precision", "para_recall",
+    "sec_precision",
+    "sec_recall",
+    "sec_f1",
+    "sec_order_tau",
+    "para_assign_acc",
+    "para_within_tau",
+    "para_precision",
+    "para_recall",
 ]
 COUNTS = [
-    "n_gold_sections", "n_pred_sections", "n_matched_sections",
-    "n_gold_paragraphs", "n_pred_paragraphs", "n_matched_paragraphs",
-    "n_assignable_paragraphs", "n_correctly_placed",
+    "n_gold_sections",
+    "n_pred_sections",
+    "n_matched_sections",
+    "n_gold_paragraphs",
+    "n_pred_paragraphs",
+    "n_matched_paragraphs",
+    "n_assignable_paragraphs",
+    "n_correctly_placed",
 ]
 
 
@@ -75,7 +87,7 @@ def parse(text):
     return sections
 
 
-POS_EPS = 0.01        # tie-breaker: prefer the positionally closer candidate among equals
+POS_EPS = 0.01  # tie-breaker: prefer the positionally closer candidate among equals
 
 
 def _match(a, b, thr, scorer=fuzz.ratio):
@@ -111,7 +123,9 @@ def evaluate(gold_text, pred_text):
     # sections (title '') match each other iff both exist
     g_titled = [i for i, t in enumerate(g_titles) if t]
     p_titled = [i for i, t in enumerate(p_titles) if t]
-    m = _match([g_titles[i] for i in g_titled], [p_titles[i] for i in p_titled], SEC_THR)
+    m = _match(
+        [g_titles[i] for i in g_titled], [p_titles[i] for i in p_titled], SEC_THR
+    )
     sec_map = {g_titled[i]: p_titled[j] for i, j in m.items()}
     if "" in g_titles and "" in p_titles:
         sec_map[g_titles.index("")] = p_titles.index("")
@@ -123,9 +137,17 @@ def evaluate(gold_text, pred_text):
     sec_tau = _tau(gi, [sec_map[i] for i in gi])
 
     # --- paragraphs ---------------------------------------------------------
-    g_paras = [(si, pi, para) for si, (_, ps) in enumerate(g) for pi, para in enumerate(ps)]
-    p_paras = [(si, pi, para) for si, (_, ps) in enumerate(p) for pi, para in enumerate(ps)]
-    pm = _match([x[2][:PARA_PREFIX] for x in g_paras], [x[2][:PARA_PREFIX] for x in p_paras], PARA_THR)
+    g_paras = [
+        (si, pi, para) for si, (_, ps) in enumerate(g) for pi, para in enumerate(ps)
+    ]
+    p_paras = [
+        (si, pi, para) for si, (_, ps) in enumerate(p) for pi, para in enumerate(ps)
+    ]
+    pm = _match(
+        [x[2][:PARA_PREFIX] for x in g_paras],
+        [x[2][:PARA_PREFIX] for x in p_paras],
+        PARA_THR,
+    )
     n_gp, n_pp, n_mp = len(g_paras), len(p_paras), len(pm)
     para_p = n_mp / n_pp if n_pp else (1.0 if n_gp == 0 else 0.0)
     para_r = n_mp / n_gp if n_gp else (1.0 if n_pp == 0 else 0.0)
@@ -152,20 +174,32 @@ def evaluate(gold_text, pred_text):
     within_tau = w_sum / w_tot if w_tot else float("nan")
 
     return {
-        "sec_precision": sec_p, "sec_recall": sec_r, "sec_f1": sec_f1,
-        "sec_order_tau": sec_tau, "para_assign_acc": assign_acc,
-        "para_within_tau": within_tau, "para_precision": para_p, "para_recall": para_r,
-        "n_gold_sections": n_gs, "n_pred_sections": n_ps, "n_matched_sections": n_ms,
-        "n_gold_paragraphs": n_gp, "n_pred_paragraphs": n_pp, "n_matched_paragraphs": n_mp,
-        "n_assignable_paragraphs": assignable, "n_correctly_placed": correct,
+        "sec_precision": sec_p,
+        "sec_recall": sec_r,
+        "sec_f1": sec_f1,
+        "sec_order_tau": sec_tau,
+        "para_assign_acc": assign_acc,
+        "para_within_tau": within_tau,
+        "para_precision": para_p,
+        "para_recall": para_r,
+        "n_gold_sections": n_gs,
+        "n_pred_sections": n_ps,
+        "n_matched_sections": n_ms,
+        "n_gold_paragraphs": n_gp,
+        "n_pred_paragraphs": n_pp,
+        "n_matched_paragraphs": n_mp,
+        "n_assignable_paragraphs": assignable,
+        "n_correctly_placed": correct,
     }
 
 
 def _one(task):
     name, gpath, ppath = task
     try:
-        with open(gpath, encoding="utf-8", errors="replace") as f1, \
-             open(ppath, encoding="utf-8", errors="replace") as f2:
+        with (
+            open(gpath, encoding="utf-8", errors="replace") as f1,
+            open(ppath, encoding="utf-8", errors="replace") as f2,
+        ):
             r = evaluate(f1.read(), f2.read())
         r["file"] = name
         return r, None
@@ -174,8 +208,16 @@ def _one(task):
 
 
 def evaluate_dirs(gold_dir, pred_dir, workers=None):
-    gf = {os.path.splitext(f)[0]: os.path.join(gold_dir, f) for f in os.listdir(gold_dir) if f.endswith(".txt")}
-    pf = {os.path.splitext(f)[0]: os.path.join(pred_dir, f) for f in os.listdir(pred_dir) if f.endswith(".txt")}
+    gf = {
+        os.path.splitext(f)[0]: os.path.join(gold_dir, f)
+        for f in os.listdir(gold_dir)
+        if f.endswith(".txt")
+    }
+    pf = {
+        os.path.splitext(f)[0]: os.path.join(pred_dir, f)
+        for f in os.listdir(pred_dir)
+        if f.endswith(".txt")
+    }
     common = sorted(set(gf) & set(pf))
     tasks = [(n, gf[n], pf[n]) for n in common]
     workers = workers or max(1, cpu_count() - 2)
@@ -203,7 +245,9 @@ def evaluate_dirs(gold_dir, pred_dir, workers=None):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("gold_dir")
     ap.add_argument("pred_dir")
     ap.add_argument("--out", required=True)
