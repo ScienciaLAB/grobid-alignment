@@ -32,7 +32,7 @@ def extract_tei_text(xml_path):
         if heading is not None:
             output_lines.append(f"## {heading}")
         for p in div.xpath(
-            ".//tei:p[not(ancestor::tei:figure) "
+            "tei:p[not(ancestor::tei:figure) "
             "and not(ancestor::tei:table) "
             "and not(ancestor::tei:formula)]",
             namespaces=NS,
@@ -69,7 +69,7 @@ def extract_tei_text(xml_path):
                 output_lines.append(f"## {heading}")
 
             for p in div.xpath(
-                ".//tei:p[not(ancestor::tei:figure) "
+                "tei:p[not(ancestor::tei:figure) "
                 "and not(ancestor::tei:table) "
                 "and not(ancestor::tei:formula)]",
                 namespaces=NS,

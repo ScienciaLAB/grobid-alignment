@@ -151,12 +151,20 @@ python evaluation/pmc/inference/run_qwen_inference.py \
   --threads 4
 ```
 
-### Extract text from grobid output
+### Extract text from grobid output (TEI — the only supported path)
+
+Both plain GROBID and GROBID+PP outputs are projected from their TEI-XML with
+the same converter, so the two systems are always compared through identical
+projection rules (the former JSON path, `convert_grobid_output.py`, merged
+consecutive same-headed sections, dropped empty parent sections and excluded
+back matter — it has been removed; see `docs/evaluation_audit.md`). Run GROBID
+with `evaluation/pmc/inference/run_grobid_tei.py` (plain) or
+`run_grobid_typed_areas.py` (GROBID+PP), then:
 
 ```shell
-python evaluation/pmc/output-processing/convert_grobid_output.py \
-  --input data/evaluation/202512_2000_pmc/output/Grobid/raw \
-  --output data/evaluation/202512_2000_pmc/output/Grobid/txt
+python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
+  -i data/fulltext-evaluation/<corpus>/output/<Grobid|Grobid+PP>/raw \
+  -o data/fulltext-evaluation/<corpus>/output/<Grobid|Grobid+PP>/txt
 ```
 
 ### Extract text from docling output
