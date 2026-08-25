@@ -218,3 +218,6 @@ __marimo__/
 .claude
 
 **/.DS_Store
+# pdfalto build artifacts: the binaries themselves live in the GROBID branch
+# (grobidOrg/grobid pr/pdfalto-discard-clipped-text), not here
+pdfalto-bin-*.zip
