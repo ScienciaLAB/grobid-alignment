@@ -181,3 +181,53 @@ figure F1.
 the paired significance tests must be re-run for those rows. Directions and
 conclusions are unchanged, but the significance markers should be regenerated
 rather than carried over.
+
+## Body-text impact (Bioinformatics) -- a large gain, not a wash
+
+Materials body text was flat under grouped masks. Bioinformatics improves on
+every metric, and the margin over plain GROBID roughly triples:
+
+| metric | plain GROBID | +PP per-panel | +PP grouped | new vs GROBID | old vs GROBID |
+|---|---:|---:|---:|---:|---:|
+| NS | 0.8963 | 0.9024 | **0.9210** | +0.0247 | +0.0061 |
+| WER | 0.1671 | 0.1542 | **0.1327** | -0.0344 | -0.0129 |
+| Sec F1 | 0.8560 | 0.8604 | **0.8675** | +0.0115 | +0.0044 |
+| Sec tau | 0.9872 | 0.9870 | 0.9875 | +0.0003 | -0.0002 |
+| P->S | 0.9610 | 0.9647 | **0.9708** | +0.0098 | +0.0037 |
+| Para P | 0.8462 | 0.8448 | **0.8807** | **+0.0345** | -0.0014 |
+| Para R | 0.8856 | 0.8885 | **0.9038** | +0.0182 | +0.0029 |
+
+Paragraph precision flips from a loss (currently carrying "ns" in Table 2) to a
+clear win.
+
+The mechanism is the one the paper already describes for Materials, now acting
+on Bioinformatics: with per-panel masks a caption competed among the panels of
+its own figure, so it frequently escaped masking and surfaced in the body as a
+spurious paragraph -- precisely what depresses paragraph precision. Grouping
+places the caption inside a single merged region where it is withheld.
+
+One root cause was therefore damaging both the figure metric and the body text
+on Bioinformatics, and the single fix addresses both. Materials gains less
+because its over-segmentation was milder relative to its figure count (41.5%
+captionless against Bio's 57.3%).
+
+## Consolidated: what changes in the paper
+
+| corpus | metric | in submission | now |
+|---|---|---:|---:|
+| Bio | figure F1 (honest) | .405 (loss) | **.771** (win) |
+| Bio | NS | 0.9024 | **0.9210** |
+| Bio | Para P | 0.8448 (loss, ns) | **0.8807** (win) |
+| Materials | figure F1 (honest) | .688 (loss) | **.898** (win) |
+| Materials | body text | -- | unchanged |
+
+Outstanding before submission:
+1. Re-run the paired significance tests for both +PP rows.
+2. Rewrite section 6: the corpus split it is built around is gone, and its
+   stated mechanism for Bio is contradicted by the data.
+3. Update the contribution bullet ("helps figures on one corpus but not the
+   other") and the Conclusion ("corpus-dependent figure gains").
+4. Decide whether the reconciliation goes upstream into GROBID rather than
+   remaining a pipeline stage.
+5. Keep the caveat that without gold coordinates none of this measures
+   localisation.
