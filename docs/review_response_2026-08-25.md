@@ -94,13 +94,18 @@ section detection … on both corpora") is scoped to *plain GROBID*, and is true
   figure count still differs in 93 / 334, leaving **150 of 4,538 (3.3%)** with
   no detectable effect at all. Those cannot be distinguished from documents with
   nothing to mask without the original masks.
-- **The masks are not preserved.** Only the *raw* detector output survives
-  (`202603_.../output/paddle/raw`, labels `text`/`image`/`chart`/…). The mapped
-  `figure`/`table`/`paratext` JSONs actually sent to GROBID are gone, and the Bio
-  corpus has no detector output on disk at all. This is a genuine
-  reproducibility gap, and it interacts with the silent-fallback bug: we cannot
-  currently prove no run was degraded. **Recommend:** have the REST layer return
-  accepted/rejected box counts, and archive the masks for the camera-ready.
+- **~~The masks are not preserved.~~ Closed 2026-08-26.** As written this was
+  true of the *superseded* runs: only the raw detector output survived for
+  Materials, nothing for Bio, and the mapped `figure`/`table`/`paratext` JSONs
+  actually sent to GROBID were gone — which, with the silent-fallback bug, made
+  it impossible to prove no run had been degraded. It no longer applies to the
+  reported results. The re-run regenerated the Bio detector output from scratch,
+  and the caption-anchored masks for both corpora (2,595 + 1,943 files) are now
+  committed alongside the TEI they produced (`data` `61f41f9c9`), so what was
+  POSTed to GROBID is inspectable. The old per-figure-box masks remain lost and
+  back no reported number. **Still recommended:** have the REST layer return
+  accepted/rejected box counts (todo A17), so a future run cannot degrade
+  silently in the first place.
 
 ## 5. Where I would not simply concede
 
