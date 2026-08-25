@@ -1,0 +1,118 @@
+# Fixing the figure result: caption-anchored masks + typed/native reconciliation
+
+Date: 2026-08-25. Follows `review_response_2026-08-25.md`, which established that
+the figure metric hid captionless output and that GROBID+PP lost on both corpora
+under an honest precision denominator.
+
+## Summary
+
+Materials Science, tau 0.70, precision over **all** emitted non-table figures:
+
+| configuration | figures | captionless | P | R | **F1** |
+|---|---:|---:|---:|---:|---:|
+| GROBID+PP, per-panel masks (as submitted) | 35,600 | 41.5% | .532 | .975 | **.688** |
+| GROBID+PP, caption-anchored masks | 23,782 | 12.6% | .793 | .971 | **.873** |
+| GROBID+PP, + typed/native reconciliation | 22,573 | 7.9% | .835 | .971 | **.898** |
+| plain GROBID (reference) | 21,452 | 2.9% | .846 | .934 | **.888** |
+
+The Materials figure result survives the honest denominator: **.898 against .888**.
+Recall is unchanged across both fixes (18,850 TPs throughout) -- everything
+removed was a duplicate or a spurious region, not a figure.
+
+Bioinformatics is still running (the detector had to be re-run from scratch).
+
+## Two defects, two fixes
+
+### 1. The masks were per-panel, not per-figure
+
+`DistanceMerger` iterates over *figure boxes* and gives each the nearest free
+caption, so every panel of a composite figure survives as its own region. A
+six-panel "Figure 3" became six regions, one holding the caption and five
+reaching GROBID as captionless figure areas.
+
+`GroupingMerger` inverts the anchoring: each box is assigned to its nearest
+caption, and boxes sharing a caption merge with it into one region. Boxes with
+no caption are kept, so uncaptioned artwork is not lost. Two pre-filters from
+GROBID PR #1297 (`VectorGraphicBoxCalculator.kt`) -- minimum box area and
+removal of contained boxes -- make keeping them safe.
+
+Region count against gold, 2,222 Materials documents with gold figure counts
+(19,417 figures, 8.74/doc):
+
+| | per doc | ratio | MAE | exactly right |
+|---|---:|---:|---:|---:|
+| DistanceMerger | 14.87 | 1.70 | 6.13 | 6.3% |
+| GroupingMerger | 9.22 | 1.06 | 0.70 | 65.0% |
+
+### 2. Typed and native figures were both emitted
+
+`FullTextParser` appends typed-area figures to the annex list without checking
+them against the figures the native path already put in `<body>`: 3,139 native
+against 20,643 typed on Materials. Only one of a pair can win the one-to-one
+caption match, so the other is a pure false positive.
+
+**The obvious rule is wrong.** Dropping the native copy whenever a typed copy
+covers it costs 821 true positives (R .971 -> .929, F1 .873 -> .864): the native
+path frequently holds the caption while its typed twin is the captionless one.
+Keeping whichever copy has a caption leaves recall untouched.
+
+Implemented as `evaluation/pmc/output-processing/reconcile_typed_figures.py`.
+It belongs in GROBID -- the duplicate should never be emitted -- and that is the
+upstream follow-up.
+
+## Where the ideas came from
+
+Both upstream drafts are unmerged and were mined for ideas, not cited as
+solutions:
+
+| idea | source | outcome |
+|---|---|---|
+| minimum box area (3,000) | PR #1297 | used |
+| containment removal | PR #1297 | used; largest gain after caption anchoring |
+| avoid L-shape merges | PR #1297 | tested, **not needed** (see below) |
+| group sub-figures under one caption | PR #963 | the core fix |
+| main-area / outside-ratio filter | PR #1297 | not yet tested |
+
+The L-shape guard was measured rather than assumed. Merged regions have median
+fill 0.89; 2.2% fall below 0.5. But text boxes captured by figure regions move
+only 0.04% -> 0.05%, so loose merges do not swallow body text and no guard was
+added.
+
+## Independent confirmation from DocLayNet
+
+The obvious worry about merging panels is that it might fight the annotation
+convention the detector was trained on. Checked against DocLayNet v1.1 val,
+reading only the annotation columns (no images, no 28 GB download):
+
+| category | pages | Pictures | Captions | P/C |
+|---|---:|---:|---:|---:|
+| **scientific_articles** | 944 | 388 | 398 | **0.97** |
+| laws_and_regulations | 1,116 | 657 | 723 | 0.91 |
+| financial_reports | 1,745 | 796 | 323 | 2.46 |
+| patents | 497 | 725 | 163 | 4.45 |
+
+For scientific articles DocLayNet is 1:1 Picture-to-Caption, and 217 of 277
+picture-bearing pages carry exactly one Picture. DocLayNet annotates **one
+region per logical figure**, the same convention as JATS.
+
+So the 1.70x over-segmentation is *not* a convention gap -- an earlier
+hypothesis, now rejected. PP-DocLayout's own 23-class scheme splits `image` from
+`chart` and fires per visual element, which is simply more granular than either
+reference. Caption-anchored grouping targets the granularity that both gold
+datasets agree on.
+
+## What this does not fix
+
+- **Annex placement.** 94.2% of typed figures still serialise into
+  `<back>`, against 0.7% for plain GROBID. Real output-quality defect, needs a
+  Java change, affects neither the figure metric nor body text.
+- **Localisation.** JATS has no coordinates, so this measures caption recovery
+  and figure-set size, never whether a region is in the right place. DocLayNet
+  could support a real IoU evaluation, but running the detector over it needs
+  the image/PDF payload the disk cannot currently hold (28 GB free, 93% used).
+- **Bioinformatics.** Still running.
+- **Body text.** Merged regions withhold a different token set from the fulltext
+  CRF, so NS/WER/structure must be regenerated. In progress. The text-capture
+  proxy suggests the effect is small, but that proxy is weak (it judges the
+  detector's figure boxes using the detector's own text boxes) and is not a
+  substitute for the measurement.
