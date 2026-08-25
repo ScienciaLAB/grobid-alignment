@@ -47,6 +47,20 @@ METRIC_DIRECTION = {
     "cer": "lower",
 }
 
+# Section-aware structural metrics produced by structure_eval.py
+# (selected with --metric-set structure). All are scores (higher is better).
+STRUCTURE_METRIC_DIRECTION = {
+    "sec_precision": "higher",
+    "sec_recall": "higher",
+    "sec_f1": "higher",
+    "sec_order_tau": "higher",
+    "para_assign_acc": "higher",
+    "para_within_tau": "higher",
+    "para_precision": "higher",
+    "para_recall": "higher",
+}
+STRUCTURE_PRIMARY_METRIC = "sec_f1"
+
 # The metric used to rank systems in the report summary.
 PRIMARY_METRIC = "normalized_similarity"
 
@@ -71,7 +85,7 @@ def parse_dataset_and_system(filename):
         return None, None
     # Drop the redundant "eval" token wherever it sits so that e.g.
     # "grobid_eval_dev" and "grobid_dev" collapse to the same system name.
-    parts = [p for p in stem.split("_") if p and p != "eval"]
+    parts = [p for p in stem.split("_") if p and p not in ("eval", "struct")]
     system = "_".join(parts) if parts else "unknown"
     return dataset, system
 
@@ -99,7 +113,9 @@ def load_results(results_dir):
             if key is None:
                 continue
             metrics = {
-                m: float(row[m]) for m in METRIC_DIRECTION if m in row and row[m] is not None
+                m: float(row[m])
+                for m in METRIC_DIRECTION
+                if m in row and row[m] is not None
             }
             # Two on-disk formats store the same stdlib similarity
             # (`SequenceMatcher.ratio()`) under different keys:
@@ -114,7 +130,9 @@ def load_results(results_dir):
             by_file[key] = metrics
         if system in datasets[dataset]:
             # Two files map to the same system name; keep the first, warn.
-            print(f"[warn] duplicate system '{system}' in {dataset} from {path}, skipping")
+            print(
+                f"[warn] duplicate system '{system}' in {dataset} from {path}, skipping"
+            )
             continue
         datasets[dataset][system] = by_file
     return datasets
@@ -223,8 +241,16 @@ def pairwise_stats(systems):
         raw_t, raw_w = [], []
         for a, b in combinations(names, 2):
             common = sorted(set(systems[a]) & set(systems[b]))
-            a_vals = [systems[a][f][metric] for f in common if metric in systems[a][f] and metric in systems[b][f]]
-            b_vals = [systems[b][f][metric] for f in common if metric in systems[a][f] and metric in systems[b][f]]
+            a_vals = [
+                systems[a][f][metric]
+                for f in common
+                if metric in systems[a][f] and metric in systems[b][f]
+            ]
+            b_vals = [
+                systems[b][f][metric]
+                for f in common
+                if metric in systems[a][f] and metric in systems[b][f]
+            ]
             if len(a_vals) < 2:
                 continue
             comp = paired_comparison(a_vals, b_vals)
@@ -277,7 +303,9 @@ def build_report(dataset, desc, pairwise):
     lines.append("")
 
     # Descriptive table for the primary metric.
-    lines.append(f"## Ranking by {PRIMARY_METRIC} {_arrow(PRIMARY_METRIC)} (mean ± 95% CI)")
+    lines.append(
+        f"## Ranking by {PRIMARY_METRIC} {_arrow(PRIMARY_METRIC)} (mean ± 95% CI)"
+    )
     lines.append("")
     lines.append("| Rank | System | n | mean | 95% CI | std |")
     lines.append("|---|---|---|---|---|---|")
@@ -313,14 +341,18 @@ def build_report(dataset, desc, pairwise):
     lines.append("")
 
     # Pairwise significance on the primary metric.
-    lines.append(f"## Pairwise significance on {PRIMARY_METRIC} (paired, Holm-corrected)")
+    lines.append(
+        f"## Pairwise significance on {PRIMARY_METRIC} (paired, Holm-corrected)"
+    )
     lines.append("")
     lines.append(
         "Wilcoxon signed-rank on the documents both systems processed. "
         f"`sig` = Holm-adjusted p < {ALPHA}."
     )
     lines.append("")
-    lines.append("| A | B | n | mean(A−B) | Cohen dz | t p (Holm) | Wilcoxon p (Holm) | sig | better |")
+    lines.append(
+        "| A | B | n | mean(A−B) | Cohen dz | t p (Holm) | Wilcoxon p (Holm) | sig | better |"
+    )
     lines.append("|---|---|---|---|---|---|---|---|---|")
     for key, comp in pairwise[PRIMARY_METRIC].items():
         lines.append(
@@ -351,7 +383,20 @@ def main():
         default=os.path.join(os.path.dirname(__file__), "statistics"),
         help="Directory to write the descriptive/pairwise JSON and reports.",
     )
+    parser.add_argument(
+        "--metric-set",
+        choices=["lexical", "structure"],
+        default="lexical",
+        help="'lexical' = the evaluation_script.py metrics (default); "
+        "'structure' = the structure_eval.py metrics (per-document null values, "
+        "i.e. undefined tau/accuracy, are skipped pairwise).",
+    )
     args = parser.parse_args()
+
+    global METRIC_DIRECTION, PRIMARY_METRIC
+    if args.metric_set == "structure":
+        METRIC_DIRECTION = STRUCTURE_METRIC_DIRECTION
+        PRIMARY_METRIC = STRUCTURE_PRIMARY_METRIC
 
     os.makedirs(args.out_dir, exist_ok=True)
     datasets = load_results(args.results_dir)

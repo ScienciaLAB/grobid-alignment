@@ -1,0 +1,46 @@
+{
+  "label": "CHEM/PHYS \u2014 GROBID (clipfix)",
+  "documents": 2595,
+  "tei_figures": 20832,
+  "by_kind": {
+    "all": {
+      "gold_figures": 19415,
+      "recall@0.70": 0.9344,
+      "recall@0.90": 0.8776,
+      "caption_fidelity_matched": 0.9395,
+      "mean_sim_all": 0.9234
+    },
+    "figure": {
+      "gold_figures": 19121,
+      "recall@0.70": 0.9345,
+      "recall@0.90": 0.8773,
+      "caption_fidelity_matched": 0.9394,
+      "mean_sim_all": 0.9233
+    },
+    "scheme": {
+      "gold_figures": 294,
+      "recall@0.70": 0.9252,
+      "recall@0.90": 0.8946,
+      "caption_fidelity_matched": 0.9466,
+      "mean_sim_all": 0.9273
+    }
+  },
+  "prf": {
+    "0.70": {
+      "tp": 18141,
+      "fp": 2691,
+      "fn": 1274,
+      "precision": 0.8708,
+      "recall": 0.9344,
+      "f1": 0.9015
+    },
+    "0.90": {
+      "tp": 17038,
+      "fp": 3794,
+      "fn": 2377,
+      "precision": 0.8179,
+      "recall": 0.8776,
+      "f1": 0.8467
+    }
+  }
+}
