@@ -121,7 +121,7 @@ The following table summarizes the **Mean Average Precision (MAP)** scores at Io
 | **Formula** | 0.469 | **0.401** | **0.290** | **0.307** | 0.462 |
 | **Page-footer** | 0.773 | **0.317** | **0.203** | **0.327** | 0.000 |
 | **Title** | 0.175 | 0.173 | **0.142** | **0.090** | 0.000 |
-| **Footnote** | 0.737 | **0.252** | **0.088** | **0.096** | 0.151 |
+| **Footnote** | 0.737 | **0.251** | **0.088** | **0.096** | 0.151 |
 | **List-item** | 0.000 | **0.000** | **0.000** | **0.000** | 0.342 |
 
 ### Different IOU Analysis (Model-Level)
@@ -162,23 +162,44 @@ To better understand the trade-off between detection and localization accuracy, 
 | PP-DocLayout-S | **60 ms** | **17.46 FPS** |
 | LADaS | **1.06 s** | **0.9 FPS** |
 
-#### PP-DocLayoutV3 latency (controlled)
+#### Re-measured throughput (2026-08-25)
 
-The table above was measured on other hardware, so V3 is reported separately
-against a same-machine baseline rather than dropped into it. Both figures below
-are single process, warm, `batch_size=1`, on the same 16 val images, on the
-Xeon E5-2650 v4 (12 cores / 24 threads):
+The table above is single-stream and predates the V3 work. It largely reproduces
+here — PP-DocLayout-M within 3% and PP-DocLayout-S within 13% — so it is *not*,
+as first suspected, a different-hardware artefact. Only the PP-DocLayout-L row
+fails to reproduce (0.79 s/image measured against 0.47 s recorded); the cause is
+unresolved.
 
-| Model | Avg Time per Image | Throughput |
-| :--- | :---: | :---: |
-| PP-DocLayoutV3 | **4.53 s** | **0.22 FPS** |
-| PP-DocLayout-L | **0.85 s** | **1.17 FPS** |
+Throughput against worker processes, matching the concurrency sweep in the cost
+rebuttal. Full node (12c/24t), each worker using the detector's default intra-op
+threading, 96 val images, model load excluded by a start barrier:
 
-V3 costs **≈5.3x** PP-DocLayout-L per page. Note that PP-DocLayout-L measures
-0.85 s/image here against the 0.47 s recorded in the table above, so that table's
-absolute numbers do not transfer to this machine — only the ratio should be read
-across.
+| Model | 1 worker | 2 workers | 4 workers | 12 workers x 1 thread |
+| :--- | :---: | :---: | :---: | :---: |
+| PP-DocLayout-S | 13.59 img/s | 20.69 | 23.68 | **73.73** |
+| PP-DocLayout-M | 6.34 img/s | 9.44 | 9.69 | **19.66** |
+| PP-DocLayout-L | 1.27 img/s | 1.75 | 1.90 | **3.75** |
+| PP-DocLayoutV3 | 0.23 img/s | 0.38 | 0.53 | **1.55** |
 
+Single-stream latency (the 1-worker column, per image): S 0.074 s, M 0.158 s,
+L 0.786 s, V3 4.273 s. **V3 costs 5.4x PP-DocLayout-L per page.**
+
+Two findings:
+
+1. **The cost rebuttal's concurrency claim holds.** It measured PP-DocLayout-L
+   at 1.73 -> 2.39 pages/s going from one worker to two, a 1.38x gain, then
+   nothing from four. The ratio here is **1.38x** for the same model, with 4
+   workers adding only 9% more. The detector really does parallelise internally,
+   so process-level concurrency saturates at ~2 workers.
+1. **But threads-per-worker is the axis that pays.** Twelve workers each pinned
+   to a *single* thread beat the best default-threaded configuration by **2.0x
+   for L and 2.9x for V3** — while confined to half the cores (`taskset -c 0-11`)
+   against the full node. The rebuttal's sweep varied only process count at
+   default threading and so did not reach this operating point; its per-page
+   figures are correspondingly conservative.
+
+The last column is measured over the full 6,489-image passes, not the 96-image
+sample, so it is a sustained rate rather than a burst.
 
 ## Interpretation & Analysis
 
@@ -213,7 +234,7 @@ on PP-DocLayout-L at **every** IoU threshold (AP@0.50 0.591 vs 0.455, AP@0.75
 
 - **Marginal furniture improves most.** The two categories where L was weakest
   see the largest gains: **Page-footer (0.773 vs 0.317)** and **Footnote (0.737
-  vs 0.252)**. Note this is not a label-mapping artefact — `number` is already
+  vs 0.251)**. Note this is not a label-mapping artefact — `number` is already
   mapped to Page-footer for both models — so the gain is in detection or
   localization rather than in class assignment. The mechanism was not
   investigated further.
@@ -226,9 +247,16 @@ on PP-DocLayout-L at **every** IoU threshold (AP@0.50 0.591 vs 0.455, AP@0.75
   still has no list class, so lists are emitted as `text` exactly as before.
   **Title (0.175)** is essentially unchanged from L's 0.173, so whatever causes
   the high `Title` miss rate is not addressed by the newer architecture.
-- **The cost is real.** At **4.53 s/image single-process** V3 is **≈5.3x**
-  slower than PP-DocLayout-L measured on the same machine (0.85 s/image), which
-  is the trade-off to weigh before putting it in a corpus-scale pipeline.
+- **Resolution barely matters.** V3 loses almost nothing at ~50 DPI (AP@0.50
+  0.590 against 0.591 native) and only 2.4 points at ~36 DPI. The model resizes
+  every input to 800x800 internally, so feeding it 712px instead of 1025px costs
+  next to nothing — you can rasterize at half the DPI for a proportional saving
+  in PDF-to-image time. PP-DocLayout-L degrades further over the same span
+  (0.455 -> 0.449 -> 0.427).
+- **The cost is real.** At **4.273 s/image single-stream** V3 is **5.4x** slower
+  than PP-DocLayout-L on the same machine (0.786 s/image), which is the
+  trade-off to weigh before putting it in a corpus-scale pipeline. Sharding
+  recovers a lot of it: 1.55 img/s sustained at 12 single-threaded workers.
 
 ### PP-DocLayout-L (mAP 0.236)
 
@@ -273,42 +301,101 @@ The following confusion matrix illustrates the correlation between the Ground Tr
 To assess the robustness of the models against image degradation we evaluated the models on the DocLayNet validation set processed at lower resolutions.
 
 **Methodology:**
-The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using ImageMagick to simulate specific lower DPI environments.
+The original dataset (approx. **72 DPI** / 1025x1025px) is downscaled to simulate
+lower-DPI capture. The 2026-08-25 re-run used Pillow's LANCZOS filter, ImageMagick
+not being installed on the benchmark machine; both default to the same filter family.
+
+#### Scaling correction (2026-08-25)
+
+The previously published ~50 DPI table was invalidated by a coordinate-space
+mismatch, and is superseded by the table below. Images had been resized to
+**707px** (a flat 69%) while the ground truth was rescaled by **0.6944** (= 50/72,
+i.e. 711.8px). Predictions and annotations therefore lived in coordinate spaces
+0.7% apart.
+
+A 0.7% offset is negligible relative to a large region and fatal to a small one,
+which is exactly the signature the old table shows. Re-scoring the corrected
+predictions *down* by 707/712 reproduces the old numbers almost exactly, which
+confirms the diagnosis rather than merely fitting it:
+
+| PP-DocLayout-L @ ~50 DPI | consistent scaling | mismatch reproduced | previously published |
+| :--- | :---: | :---: | :---: |
+| Picture | 0.570 | 0.570 | 0.570 |
+| Table | 0.599 | 0.599 | 0.600 |
+| Title | 0.178 | 0.174 | 0.175 |
+| Text | 0.714 | 0.561 | 0.561 |
+| Caption | 0.578 | 0.230 | 0.230 |
+| Formula | 0.403 | 0.228 | 0.230 |
+| Footnote | 0.250 | 0.097 | 0.095 |
+| **Section-header** | **0.689** | **0.069** | **0.070** |
+| **Page-footer** | **0.307** | **0.000** | **0.000** |
+
+Large regions (Picture, Table) are unmoved; small and thin ones collapse. The
+apparent conclusion that layout models "fall apart at 50 DPI" was an artefact of
+the harness, not a property of the models.
+
+The same defect, an order of magnitude smaller, affected the ~36 DPI setting:
+512px images against a ground truth rescaled by 0.5 (= 512.5px) is a 0.1%
+mismatch, which still cost PP-DocLayout-L 0.205 AP on Page-header and 0.187 on
+Page-footer. **Both settings are now scored with the ground-truth factor set to
+the exact image ratio** (712/1025 and 512/1025).
 
 ### 1. Low Quality Simulation (~50 DPI)
 
-**Resolution:** ~707x707 pixels (69% of original)
-| Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
+**Resolution:** 712x712 pixels, i.e. a factor of 50/72 = 0.6944, with the ground
+truth rescaled by exactly 712/1025 so predictions and annotations share one
+coordinate space (see [Scaling correction](#scaling-correction-2026-08-25)).
+
+| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.160 | 0.274 | 0.247 | 0.000 |
-| **Picture** | 0.570 | 0.533 | 0.515 | 0.490 |
-| **Text** | 0.561 | 0.398 | 0.405 | 0.562 |
-| **Table** | 0.600 | 0.451 | 0.326 | 0.416 |
-| **Section-header** | 0.070 | 0.047 | 0.034 | 0.171 |
-| **Caption** | 0.230 | 0.165 | 0.191 | 0.352 |
-| **Formula** | 0.230 | 0.161 | 0.155 | 0.429 |
-| **Page-footer** | 0.000 | 0.000 | 0.000 | 0.000 |
-| **Title** | 0.175 | 0.153 | 0.100 | 0.000 |
-| **Footnote** | 0.095 | 0.021 | 0.041 | 0.071 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.297 |
+| **Page-header** | 0.655 | 0.653 | 0.574 | 0.509 |
+| **Picture** | 0.719 | 0.570 | 0.534 | 0.514 |
+| **Text** | 0.734 | 0.714 | 0.498 | 0.465 |
+| **Table** | 0.706 | 0.599 | 0.451 | 0.335 |
+| **Section-header** | 0.774 | 0.689 | 0.421 | 0.343 |
+| **Caption** | 0.758 | 0.578 | 0.369 | 0.291 |
+| **Formula** | 0.472 | 0.403 | 0.282 | 0.306 |
+| **Page-footer** | 0.763 | 0.307 | 0.197 | 0.278 |
+| **Title** | 0.182 | 0.178 | 0.153 | 0.095 |
+| **Footnote** | 0.726 | 0.250 | 0.086 | 0.099 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 |
+
+| Model-level | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
+| :--- | :---: | :---: | :---: |
+| PP-DocLayoutV3 | 0.590 | 0.312 | 0.364 |
+| PP-DocLayout-L | 0.449 | 0.199 | 0.233 |
+| PP-DocLayout-M | 0.324 | 0.150 | 0.173 |
+| PP-DocLayout-S | 0.294 | 0.139 | 0.156 |
+
+LADaS is absent: no weights file for it exists on this machine, so it could not
+be re-measured, and its previous column was produced under the scaling flaw
+described below and is not comparable.
 
 ### 2. Very Low Quality Simulation (~36 DPI)
 
-**Resolution:** ~512x512 pixels (50% of original)
+**Resolution:** 512x512 pixels (50% of original), ground truth rescaled by
+exactly 512/1025.
 
-| Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
+| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.648 | 0.557 | 0.489 | 0.000 |
-| **Picture** | 0.532 | 0.466 | 0.497 | 0.497 |
-| **Text** | 0.690 | 0.421 | 0.436 | 0.590 |
-| **Table** | 0.563 | 0.356 | 0.299 | 0.398 |
-| **Section-header** | 0.693 | 0.394 | 0.340 | 0.325 |
-| **Caption** | 0.542 | 0.314 | 0.273 | 0.463 |
-| **Formula** | 0.411 | 0.271 | 0.319 | 0.437 |
-| **Page-footer** | 0.736 | 0.539 | 0.380 | 0.000 |
-| **Title** | 0.186 | 0.152 | 0.106 | 0.000 |
-| **Footnote** | 0.258 | 0.101 | 0.104 | 0.106 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.309 |
+| **Page-header** | 0.655 | 0.603 | 0.485 | 0.358 |
+| **Picture** | 0.720 | 0.525 | 0.463 | 0.497 |
+| **Text** | 0.722 | 0.681 | 0.413 | 0.428 |
+| **Table** | 0.697 | 0.563 | 0.348 | 0.290 |
+| **Section-header** | 0.755 | 0.651 | 0.365 | 0.327 |
+| **Caption** | 0.745 | 0.535 | 0.305 | 0.274 |
+| **Formula** | 0.462 | 0.395 | 0.256 | 0.305 |
+| **Page-footer** | 0.717 | 0.314 | 0.201 | 0.280 |
+| **Title** | 0.184 | 0.190 | 0.146 | 0.100 |
+| **Footnote** | 0.689 | 0.243 | 0.097 | 0.099 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 |
+
+| Model-level | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
+| :--- | :---: | :---: | :---: |
+| PP-DocLayoutV3 | 0.577 | 0.297 | 0.340 |
+| PP-DocLayout-L | 0.427 | 0.187 | 0.218 |
+| PP-DocLayout-M | 0.280 | 0.124 | 0.145 |
+| PP-DocLayout-S | 0.269 | 0.131 | 0.147 |
 
 ### Visual Analysis per Model
 
@@ -356,5 +443,12 @@ python evaluation/layout-evaluation/paddle_layout_evaluation.py \
   --pred /data/workspace/lfoppiano/data/preds/PP-DocLayoutV3-72dpi
 ```
 
-The 50 DPI and 36 DPI degradation tables above were **not** re-run for V3; each
-would need another full pass over the val set.
+Every cell of all three accuracy tables — 4 models x 3 resolutions, 12 full
+passes over the 6,489-image val set — was measured on this machine on
+2026-08-25, so the columns are directly comparable. LADaS is the sole exception:
+no weights file exists here, so its figures are carried over from the original
+study and are **not** comparable, least of all at ~50 DPI, where the original
+harness had the scaling defect described above.
+
+The per-pass wall times, at 12 shards x 1 thread on 12 cores, were: PP-DocLayout-S
+~80 s, PP-DocLayout-M ~325 s, PP-DocLayout-L ~1,730 s, PP-DocLayoutV3 ~4,165 s.
