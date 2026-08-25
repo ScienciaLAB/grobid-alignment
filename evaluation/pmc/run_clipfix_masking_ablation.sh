@@ -34,14 +34,22 @@ BIO=data/fulltext-evaluation/202512_PMC_1943_lifescience/output
 MAT_GOLD=data/sources/PMC_2595_chem_phy/txt
 MAT=data/fulltext-evaluation/202603_PMC_2595_chem_phy/output
 
+# Only the plain-GROBID cells are scored here. They isolate the pdfalto clip
+# fix cleanly, which is what the reviewer question asks for ("how much of the
+# gain is the PDF correction rather than the masking?").
+#
+# The +PP cells are deliberately NOT run against output/Grobid+PP*: those were
+# produced with the old per-figure-box masks, which the caption-anchored merger
+# replaces, so scoring them would answer the question for a configuration the
+# paper no longer reports. The masking side of the comparison is
+# (GROBID clipfix) vs (GROBID+PP clipfix, grouped masks), scored by
+# run_grouped_downstream.sh. A true 2x2 with grouped masks would additionally
+# need a no-clipfix GROBID+PP run, i.e. a service restart with the fix off --
+# not worth a third full inference pass for a secondary result.
 run bio "$BIO_GOLD" "$BIO/Grobid/txt"             grobid
 run bio "$BIO_GOLD" "$BIO/Grobid-clipfix/txt"     grobid_clipfix
-run bio "$BIO_GOLD" "$BIO/Grobid+PP/txt"          grobid_pp
-run bio "$BIO_GOLD" "$BIO/Grobid+PP-clipfix/txt"  grobid_pp_clipfix
 
 run mat "$MAT_GOLD" "$MAT/Grobid/txt"             grobid
 run mat "$MAT_GOLD" "$MAT/Grobid-clipfix/txt"     grobid_clipfix
-run mat "$MAT_GOLD" "$MAT/Grobid+PP/txt"          grobid_pp
-run mat "$MAT_GOLD" "$MAT/Grobid+PP-clipfix/txt"  grobid_pp_clipfix
 
 echo "ABLATION COMPLETE"

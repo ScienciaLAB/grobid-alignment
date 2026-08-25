@@ -1,0 +1,66 @@
+{
+  "label": "CHEM/PHYS \u2014 GROBID+PP (grouped masks + reconciled)",
+  "documents": 2595,
+  "tei_figures": 20789,
+  "tei_figures_all": 22573,
+  "tei_figures_captionless": 1784,
+  "by_kind": {
+    "all": {
+      "gold_figures": 19415,
+      "recall@0.70": 0.9709,
+      "recall@0.90": 0.9084,
+      "caption_fidelity_matched": 0.9563,
+      "mean_sim_all": 0.9544
+    },
+    "figure": {
+      "gold_figures": 19121,
+      "recall@0.70": 0.9707,
+      "recall@0.90": 0.9077,
+      "caption_fidelity_matched": 0.956,
+      "mean_sim_all": 0.9541
+    },
+    "scheme": {
+      "gold_figures": 294,
+      "recall@0.70": 0.9864,
+      "recall@0.90": 0.949,
+      "caption_fidelity_matched": 0.9805,
+      "mean_sim_all": 0.9738
+    }
+  },
+  "prf_emitted": {
+    "0.70": {
+      "tp": 18850,
+      "fp": 3723,
+      "fn": 565,
+      "precision": 0.8351,
+      "recall": 0.9709,
+      "f1": 0.8979
+    },
+    "0.90": {
+      "tp": 17636,
+      "fp": 4937,
+      "fn": 1779,
+      "precision": 0.7813,
+      "recall": 0.9084,
+      "f1": 0.84
+    }
+  },
+  "prf_captioned": {
+    "0.70": {
+      "tp": 18850,
+      "fp": 1939,
+      "fn": 565,
+      "precision": 0.9067,
+      "recall": 0.9709,
+      "f1": 0.9377
+    },
+    "0.90": {
+      "tp": 17636,
+      "fp": 3153,
+      "fn": 1779,
+      "precision": 0.8483,
+      "recall": 0.9084,
+      "f1": 0.8773
+    }
+  }
+}
