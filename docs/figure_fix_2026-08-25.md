@@ -119,12 +119,10 @@ datasets agree on.
   and figure-set size, never whether a region is in the right place. DocLayNet
   could support a real IoU evaluation, but running the detector over it needs
   the image/PDF payload the disk cannot currently hold (28 GB free, 93% used).
-- **Bioinformatics.** Still running.
-- **Body text.** Merged regions withhold a different token set from the fulltext
-  CRF, so NS/WER/structure must be regenerated. In progress. The text-capture
-  proxy suggests the effect is small, but that proxy is weak (it judges the
-  detector's figure boxes using the detector's own text boxes) and is not a
-  substitute for the measurement.
+- **Bioinformatics.** Still running: the detector had no output on disk and is
+  being re-run from scratch, then masks, inference, reconciliation and scoring.
+- **Body text.** Measured for Materials Science below; unchanged in substance.
+  Bioinformatics still to come.
 
 ## Body-text impact (Materials Science) -- measured
 
