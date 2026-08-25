@@ -125,3 +125,31 @@ datasets agree on.
   proxy suggests the effect is small, but that proxy is weak (it judges the
   detector's figure boxes using the detector's own text boxes) and is not a
   substitute for the measurement.
+
+## Body-text impact (Materials Science) -- measured
+
+The open risk was that merged regions withhold a different token set from the
+fulltext CRF. Measured on the regenerated output against the same gold:
+
+| metric | per-panel masks | grouped masks | delta |
+|---|---:|---:|---:|
+| NS | 0.9147 | 0.9145 | -0.0002 |
+| WER | 0.1496 | 0.1498 | +0.0002 |
+| Sec F1 | 0.8472 | 0.8478 | +0.0006 |
+| Sec tau | 0.9975 | 0.9974 | -0.0001 |
+| P->S | 0.9782 | 0.9806 | +0.0024 |
+| Para P | 0.8014 | 0.8012 | -0.0002 |
+| Para R | 0.9212 | 0.9146 | **-0.0066** |
+
+Only paragraph recall moves: 555 fewer matched paragraphs, so the larger regions
+do withhold slightly more text. The headline claim is unaffected -- Para R is
+still +0.0965 over plain GROBID (0.9146 vs 0.8181), i.e. the "+0.10, d_z 1.1"
+in the abstract stands.
+
+Net trade: -0.007 paragraph recall and +0.002 paragraph placement for +0.21
+figure F1.
+
+**Follow-up required:** the +PP rows of Table 2 shift in the fourth decimal, so
+the paired significance tests must be re-run for those rows. Directions and
+conclusions are unchanged, but the significance markers should be regenerated
+rather than carried over.
