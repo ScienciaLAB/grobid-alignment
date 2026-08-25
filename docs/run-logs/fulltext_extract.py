@@ -1,4 +1,8 @@
-import sys, os, glob, re, warnings
+import sys
+import os
+import glob
+import re
+import warnings
 
 warnings.filterwarnings("ignore")
 
@@ -54,7 +58,7 @@ def run(tool, pdf_dir, out_dir):
             continue
         try:
             txt = normalize(fn(p))
-        except Exception as e:
+        except Exception:
             txt = ""
         with open(outp, "w", encoding="utf-8") as f:
             f.write(txt)

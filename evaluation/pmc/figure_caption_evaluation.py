@@ -33,7 +33,13 @@ Usage:
         <jats_dir> <tei_dir> [--suffix .grobid.tei.xml] [--label NAME] [--json OUT]
 """
 
-import os, re, sys, glob, html, json, argparse
+import os
+import re
+import sys
+import glob
+import html
+import json
+import argparse
 from difflib import SequenceMatcher
 from statistics import mean
 

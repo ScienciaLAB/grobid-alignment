@@ -9,7 +9,9 @@ Usage:
   run_grobid_tei.py <pdf_dir> <out_dir> [--server http://localhost:8070] [--threads 10]
 """
 
-import argparse, json, os, sys, time
+import argparse
+import json
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 import requests
