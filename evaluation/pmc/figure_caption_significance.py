@@ -24,7 +24,10 @@ Usage:
         [--json OUT]
 """
 
-import os, sys, argparse, json
+import os
+import sys
+import argparse
+import json
 from statistics import mean
 import numpy as np
 

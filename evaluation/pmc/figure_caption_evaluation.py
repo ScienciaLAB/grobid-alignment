@@ -24,7 +24,13 @@ Usage:
         <jats_dir> <tei_dir> [--suffix .grobid.tei.xml] [--label NAME] [--json OUT]
 """
 
-import os, re, sys, glob, html, json, argparse
+import os
+import re
+import sys
+import glob
+import html
+import json
+import argparse
 from difflib import SequenceMatcher
 from statistics import mean
 
@@ -198,7 +204,7 @@ def main():
                 f"{r['recall@0.90']:11.3f} {r['caption_fidelity_matched']:16.3f} "
                 f"{r['mean_sim_all']:13.3f}"
             )
-    print(f"  figure-extraction P/R/F1 (match = caption sim >= tau):")
+    print("  figure-extraction P/R/F1 (match = caption sim >= tau):")
     print(
         f"  {'tau':>5} {'TP':>6} {'FP':>6} {'FN':>6} {'precision':>10} {'recall':>8} {'f1':>7}"
     )
