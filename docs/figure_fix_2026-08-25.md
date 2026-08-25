@@ -19,7 +19,37 @@ The Materials figure result survives the honest denominator: **.898 against .888
 Recall is unchanged across both fixes (18,850 TPs throughout) -- everything
 removed was a duplicate or a spurious region, not a figure.
 
-Bioinformatics is still running (the detector had to be re-run from scratch).
+Bioinformatics, same protocol:
+
+| configuration | figures | captionless | P | R | **F1** |
+|---|---:|---:|---:|---:|---:|
+| GROBID+PP, per-panel masks (as submitted) | 15,689 | 57.3% | .293 | .654 | **.405** |
+| GROBID+PP, caption-anchored masks | 8,902 | 12.1% | .674 | .855 | **.754** |
+| GROBID+PP, + typed/native reconciliation | 8,556 | 8.5% | .702 | .855 | **.771** |
+| plain GROBID (reference) | 7,163 | 10.0% | .711 | .725 | **.718** |
+
+### Both corpora
+
+| corpus | as submitted | fixed | plain GROBID | outcome |
+|---|---:|---:|---:|---|
+| Bioinformatics | .405 | **.771** | .718 | win, +.053 |
+| Materials Science | .688 | **.898** | .888 | win, +.010 |
+
+The submitted paper claimed a Materials win and a Bioinformatics loss on a metric
+that hid captionless output; under the honest denominator it was losing on both.
+It now wins on both.
+
+**The mechanism on Bioinformatics is not the one the paper gives.** Recall moves
+.654 -> .855 while precision only returns to parity with plain GROBID
+(.702 vs .711). Grouping does not merely delete spurious regions -- it makes
+caption *matching* work, because a caption now attaches to one merged region
+instead of competing among the panels of its own figure. Section 6 currently
+explains the Bio result as "an external box can only lose bindings the native
+path gets right", which is the opposite of what the data now shows and must be
+rewritten.
+
+Mask region counts against gold also generalise: Bio produces 3.64 regions/doc
+against 3.62 gold (ratio 1.006), tighter even than Materials' 1.06.
 
 ## Two defects, two fixes
 
