@@ -43,6 +43,24 @@ To perform a fair evaluation, we implement a **Many-to-One Mapping** strategy in
 | `footnote` | **Footnote (2)** | Annotations at the bottom of the text body. |
 | *(No corresponding output)* | **List-item (4)** | **Limitation:** Paddle usually detects lists as `Text`. |
 
+### PP-DocLayoutV3 class mapping
+
+`PP-DocLayoutV3` is an instance-segmentation model with a **25-class** vocabulary,
+not the 23 classes of `PP-DocLayout-{S,M,L}`. Most labels carry over; the
+differences that matter for this evaluation are:
+
+| PP-DocLayoutV3 Label | Mapped DocLayNet Label | Evaluation Notes |
+| :--- | :--- | :--- |
+| `display_formula` | **Formula (3)** | V3 splits the single `formula` class into display and inline. |
+| `inline_formula` | *(Excluded)* | DocLayNet annotates display formulas only, so scoring inline math against it would count every correct detection as a false positive. Immaterial here — it fired **51 times** across all 6,489 pages, as DocLayNet is dominated by business documents rather than mathematical text. |
+| `vision_footnote` | *(Excluded)* | A note attached to a figure or table, which is not DocLayNet's page-bottom `Footnote`. Mapping it to **Footnote (2)** was tested and **hurts**: Footnote AP falls 0.737 → 0.486 and overall AP@0.50 falls 0.591 → 0.568. |
+| `vertical_text`, `reference_content` | **Text (10)** | New in V3; both are running text. |
+
+In total **1.1%** of V3's raw detections (1,063 of 100,522) fall outside the
+mapping and are dropped, 1,012 of them `vision_footnote`. The 23-class models
+have no unmapped labels, so V3's prediction set is filtered slightly more
+aggressively — a caveat on the comparison, though a small one.
+
 ### LADaS class mapping
 
 LADaS uses a different taxonomy (36 classes) focused on historical and complex layouts. We map these to the 11 DocLayNet classes as follows:
@@ -84,19 +102,27 @@ We use the COCO Object Detection Metrics. (We rely on the official COCO API (`py
 
 The following table summarizes the **Mean Average Precision (MAP)** scores at IoU = 0.50.
 
-| Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS|
-| :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | **0.653** | **0.565** | **0.263** | 0.000|
-| **Picture** | **0.583**  | **0.551** | **0.520** | 0.472 |
-| **Text** | 0.725 | **0.518** | **0.475** | 0.580 |
-| **Table** | **0.617** | **0.496** | **0.354** | 0.415 |
-| **Section-header** | **0.688** | **0.430** | **0.342** | 0.379 |
-| **Caption** | **0.591** | **0.388** | **0.306** | 0.462 |
-| **Formula** | **0.401** | **0.290** | **0.307** | 0.462 |
-| **Page-footer** | **0.317** | **0.203** | **0.327** | 0.000 |
-| **Title** | 0.173 | **0.142** | **0.090** | 0.000 |
-| **Footnote** | **0.252** | **0.088** | **0.096** | 0.151 |
-| **List-item** | **0.000** | **0.000** | **0.000** | 0.342 |
+> **PP-DocLayoutV3 run provenance (2026-08-25).** Unlike the other columns, the
+> V3 figures were produced on the Xeon E5-2650 v4 described below, at the
+> dataset's native 1025x1025 (no GT rescaling), over all 6,489 val images with
+> `layout_nms=True` and the model's default score threshold — matching how the
+> `PP-DocLayout-{S,M,L}` predictions were generated. All 6,489 images matched the
+> ground truth and 99,459 mapped detections were scored (against 99,816 GT
+> annotations). See [Reproducing the PP-DocLayoutV3 run](#reproducing-the-pp-doclayoutv3-run).
+
+| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS|
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Page-header** | 0.654 | **0.653** | **0.565** | **0.263** | 0.000|
+| **Picture** | 0.718 | **0.583**  | **0.551** | **0.520** | 0.472 |
+| **Text** | 0.735 | 0.725 | **0.518** | **0.475** | 0.580 |
+| **Table** | 0.704 | **0.617** | **0.496** | **0.354** | 0.415 |
+| **Section-header** | 0.773 | **0.688** | **0.430** | **0.342** | 0.379 |
+| **Caption** | 0.758 | **0.591** | **0.388** | **0.306** | 0.462 |
+| **Formula** | 0.469 | **0.401** | **0.290** | **0.307** | 0.462 |
+| **Page-footer** | 0.773 | **0.317** | **0.203** | **0.327** | 0.000 |
+| **Title** | 0.175 | 0.173 | **0.142** | **0.090** | 0.000 |
+| **Footnote** | 0.737 | **0.252** | **0.088** | **0.096** | 0.151 |
+| **List-item** | 0.000 | **0.000** | **0.000** | **0.000** | 0.342 |
 
 ### Different IOU Analysis (Model-Level)
 
@@ -105,6 +131,7 @@ To better understand the trade-off between detection and localization accuracy, 
 
 | Model | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
 | :--- | :---: | :---: | :---: |
+| PP-DocLayoutV3 | 0.591 | 0.327 | 0.375 |
 | PP-DocLayout-L | 0.455| 0.202 | 0.236 |
 | PP-DocLayout-M | 0.334 | 0.157 | 0.180 |
 | PP-DocLayout-S | 0.280 | 0.142 | 0.155 |
@@ -135,6 +162,24 @@ To better understand the trade-off between detection and localization accuracy, 
 | PP-DocLayout-S | **60 ms** | **17.46 FPS** |
 | LADaS | **1.06 s** | **0.9 FPS** |
 
+#### PP-DocLayoutV3 latency (controlled)
+
+The table above was measured on other hardware, so V3 is reported separately
+against a same-machine baseline rather than dropped into it. Both figures below
+are single process, warm, `batch_size=1`, on the same 16 val images, on the
+Xeon E5-2650 v4 (12 cores / 24 threads):
+
+| Model | Avg Time per Image | Throughput |
+| :--- | :---: | :---: |
+| PP-DocLayoutV3 | **4.53 s** | **0.22 FPS** |
+| PP-DocLayout-L | **0.85 s** | **1.17 FPS** |
+
+V3 costs **≈5.3x** PP-DocLayout-L per page. Note that PP-DocLayout-L measures
+0.85 s/image here against the 0.47 s recorded in the table above, so that table's
+absolute numbers do not transfer to this machine — only the ratio should be read
+across.
+
+
 ## Interpretation & Analysis
 
 The evaluation results highlight a clear distinction between **visual detection capabilities** (tables and pictures) (where all models perform well) and **semantic classification** (where taxonomic mismatches cause failures). The progression from S to L shows that model capacity significantly improves structural understanding.
@@ -159,6 +204,31 @@ The Medium model offers a balance.
 
 - **Strengths:** It shows a clear improvement over S in **Headers (0.56 vs 0.26)** and \*\*Tables (0.49 vs 0.35)
 - **Anomaly:** It scored lower than the S and L models on **Footers (0.20)** and **Formulas (0.29)**.
+
+### PP-DocLayoutV3 (mAP 0.375)
+
+V3 is the strongest Paddle model on this benchmark by a wide margin, improving
+on PP-DocLayout-L at **every** IoU threshold (AP@0.50 0.591 vs 0.455, AP@0.75
+0.327 vs 0.202) and on ten of the eleven categories.
+
+- **Marginal furniture improves most.** The two categories where L was weakest
+  see the largest gains: **Page-footer (0.773 vs 0.317)** and **Footnote (0.737
+  vs 0.252)**. Note this is not a label-mapping artefact — `number` is already
+  mapped to Page-footer for both models — so the gain is in detection or
+  localization rather than in class assignment. The mechanism was not
+  investigated further.
+- **Tighter boxes.** V3 retains **55%** of its AP@0.50 at the stricter IoU
+  threshold (0.327 / 0.591) against **44%** for L (0.202 / 0.455), so it loses
+  proportionally less to the localization requirement. This is consistent with
+  the instance-segmentation formulation, which predicts polygons that are then
+  resolved to rectangles, but this evaluation does not isolate that as the cause.
+- **The two failures are inherited, not new.** **List-item stays at 0.000**: V3
+  still has no list class, so lists are emitted as `text` exactly as before.
+  **Title (0.175)** is essentially unchanged from L's 0.173, so whatever causes
+  the high `Title` miss rate is not addressed by the newer architecture.
+- **The cost is real.** At **4.53 s/image single-process** V3 is **≈5.3x**
+  slower than PP-DocLayout-L measured on the same machine (0.85 s/image), which
+  is the trade-off to weigh before putting it in a corpus-scale pipeline.
 
 ### PP-DocLayout-L (mAP 0.236)
 
@@ -248,3 +318,43 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
     <p align="center">  <img src="./assets/chart_PP-DocLayout-M.png" width="600"/> </p>
   <p align="center">    <img src="./assets/chart_PP-DocLayout-S.png" width="600"/> </P>
   <p align="center">    <img src="./assets/chart_LADaS.png" width="600"/> </P>
+
+## Reproducing the PP-DocLayoutV3 run
+
+DocLayNet is not vendored in this repo. The official core archive is ~30 GB, so
+only the val split is pulled, member-by-member, out of the remote zip over HTTP
+range requests:
+
+```
+https://codait-cos-dax.s3.us.cloud-object-storage.appdomain.cloud/dax-doclaynet/1.0.0/DocLayNet_core.zip
+```
+
+That yields `COCO/val.json` (6,489 images, 1025x1025, 11 categories) and the
+6,489 matching PNGs, held here at `/data/workspace/lfoppiano/data/doclaynet/`.
+
+Inference was sharded across 12 single-threaded processes pinned to 12 cores
+(`taskset -c 0-11`, `cpu_threads=1`), which measured fastest of the configurations
+tried — inverting the usual intuition, since one default-threaded process spreads
+over ~9.4 cores at poor efficiency:
+
+| shards x cpu_threads | aggregate throughput |
+| :--- | :---: |
+| 12 x 1 | **1.45 img/s** |
+| 10 x 1 | 1.29 img/s |
+| 8 x 2 | 1.08 img/s |
+| 6 x 2 | 0.97 img/s |
+| 4 x 3 | 0.71 img/s |
+| 3 x 4 | 0.57 img/s |
+| 2 x 6 | 0.42 img/s |
+
+The full pass took **69 minutes** wall clock (6,489 images, 7.6 s/image per shard,
+1.56 img/s aggregate, zero failures). Scoring is then the standard invocation:
+
+```shell
+python evaluation/layout-evaluation/paddle_layout_evaluation.py \
+  --gt  /data/workspace/lfoppiano/data/doclaynet/COCO/val.json \
+  --pred /data/workspace/lfoppiano/data/preds/PP-DocLayoutV3-72dpi
+```
+
+The 50 DPI and 36 DPI degradation tables above were **not** re-run for V3; each
+would need another full pass over the val set.

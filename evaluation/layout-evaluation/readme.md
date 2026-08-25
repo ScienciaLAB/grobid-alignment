@@ -39,6 +39,18 @@ python evaluation/layout-evaluation/paddle_layout_evaluation.py \
   --resize-gt-dpi 0.6944
 ```
 
+### PP-DocLayoutV3
+
+Run at the dataset's native 1025x1025, so no GT rescaling. `inline_formula` and
+`vision_footnote` are intentionally not scored — see the
+[class mapping notes](../../docs/layout-detection/readme.md#pp-doclayoutv3-class-mapping).
+
+```shell
+python evaluation/layout-evaluation/paddle_layout_evaluation.py \
+  --gt  "/data/workspace/lfoppiano/data/doclaynet/COCO/val.json" \
+  --pred "/data/workspace/lfoppiano/data/preds/PP-DocLayoutV3-72dpi"
+```
+
 ### LADaS
 
 ```shell

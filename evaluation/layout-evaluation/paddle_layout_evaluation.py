@@ -31,6 +31,8 @@ def get_unified_to_doclaynet_map():
         "content": 10,  # Map TOC to Text
         "aside_text": 10,  # Map Sidebar to Text
         "algorithm": 10,  # Map Code to Text
+        "vertical_text": 10,  # PP-DocLayoutV3
+        "reference_content": 10,  # PP-DocLayoutV3, body of a reference block
         # --- IMAGES & FIGURES ---
         "image": 7,  # Map to Picture
         "figure": 7,
@@ -46,6 +48,10 @@ def get_unified_to_doclaynet_map():
         # --- FORMULAS ---
         "formula": 3,
         "formula_number": 3,
+        "display_formula": 3,  # PP-DocLayoutV3 splits `formula` in two
+        # `inline_formula` (PP-DocLayoutV3) is left unmapped on purpose:
+        # DocLayNet only annotates display formulas, so scoring inline math
+        # against it would count every correct detection as a false positive.
         # --- REFERENCES ---
         "reference": 4,  # DocLayNet usually treats Ref list items as 'Text' or 'List-item'
         # Since Paddle detects the whole block, mapping to Text is safer.
