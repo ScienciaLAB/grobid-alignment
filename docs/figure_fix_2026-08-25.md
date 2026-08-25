@@ -60,6 +60,15 @@ Implemented as `evaluation/pmc/output-processing/reconcile_typed_figures.py`.
 It belongs in GROBID -- the duplicate should never be emitted -- and that is the
 upstream follow-up.
 
+### Fairness of the reconciliation
+
+Reconciliation is post-processing applied to our own system, so it was also run
+over plain GROBID to check it is not quietly buying the win. It is a no-op
+there -- **3 figures dropped out of 21,452**, against 1,209 for GROBID+PP --
+because plain GROBID emits no typed/native pairs. Plain GROBID's F1 is .888
+before and after. The comparison in the table above is therefore between two
+systems given identical treatment.
+
 ## Where the ideas came from
 
 Both upstream drafts are unmerged and were mined for ideas, not cited as
