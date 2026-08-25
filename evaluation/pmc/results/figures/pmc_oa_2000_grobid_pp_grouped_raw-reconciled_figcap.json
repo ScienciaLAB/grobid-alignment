@@ -1,9 +1,9 @@
 {
-  "label": "LIFE-SCI GROBID+PP grouped (raw-reconciled)",
+  "label": "LIFE-SCI \u2014 GROBID+PP (grouped masks + reconciled)",
   "documents": 1943,
   "tei_figures": 7826,
-  "tei_figures_all": 8556,
-  "tei_figures_captionless": 730,
+  "tei_figures_all": 8436,
+  "tei_figures_captionless": 610,
   "by_kind": {
     "all": {
       "gold_figures": 7025,
@@ -30,19 +30,19 @@
   "prf_emitted": {
     "0.70": {
       "tp": 6003,
-      "fp": 2553,
+      "fp": 2433,
       "fn": 1022,
-      "precision": 0.7016,
+      "precision": 0.7116,
       "recall": 0.8545,
-      "f1": 0.7706
+      "f1": 0.7765
     },
     "0.90": {
       "tp": 5538,
-      "fp": 3018,
+      "fp": 2898,
       "fn": 1487,
-      "precision": 0.6473,
+      "precision": 0.6565,
       "recall": 0.7883,
-      "f1": 0.7109
+      "f1": 0.7164
     }
   },
   "prf_captioned": {

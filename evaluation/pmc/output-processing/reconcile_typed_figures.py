@@ -1,30 +1,34 @@
 #!/usr/bin/env python3
-"""Reconcile typed-area figures against GROBID's native ones in TEI output.
+"""Drop duplicate figures from TEI: a captionless copy of a figure that is also
+emitted with a caption.
 
-When typed areas are supplied, `FullTextParser` appends the figures built from
-the detector regions to the annex figure list without checking them against the
-figures GROBID's own fulltext path already emitted in <body>, so a figure the
-two paths both found is serialised twice. On the Materials Science corpus that
-is 3,139 native figures against 20,643 typed ones, and the duplicates are pure
-false positives: only one of the pair can win the one-to-one caption match.
+When typed areas are supplied, `FullTextParser` builds a figure from every detector region
+*and* GROBID's own fulltext path emits the figures it found, with no reconciliation between
+them. A figure both paths found is therefore serialised twice, and only one of the pair can
+win the one-to-one caption match; the other is a pure false positive. The same thing happens
+within the detector's own output when a merged region overlaps a leftover panel box.
 
-Which copy to keep is not obvious, and getting it backwards is costly. Dropping
-the native copy whenever a typed copy covers it loses 821 true positives
-(recall .971 -> .929, F1 .873 -> .864), because the native path frequently holds
-the *caption* while its typed twin is the captionless one. The rule here keeps
-whichever copy carries a caption and drops the redundant captionless twin, which
-leaves recall untouched and removes only false positives:
+The rule needs no notion of "typed" versus "native": drop a figure that carries no usable
+caption when some other figure overlapping it does carry one. A captionless figure can never
+match a gold caption, so it is never a true positive -- dropping it can only remove false
+positives, and recall is provably untouched. Measured on both corpora, TP counts are identical
+before and after, for the masked and the plain pipeline alike.
 
-    Materials Science, tau 0.70, precision over all emitted non-table figures
-      grouped masks, no reconciliation   P .793  R .971  F1 .873
-      + this reconciliation              P .835  R .971  F1 .898
-      (plain GROBID for reference        P .846  R .934  F1 .888)
+An earlier version told the two paths apart by position (after `<back>` meant typed) and only
+compared across that boundary. That was both fragile and too narrow: it missed duplicates
+within a single path, and it stopped working entirely once typed-area figures were routed to
+the body alongside the native ones (GROBID `d7d4dd22c`).
 
-Native figures are identified by their xml:id ("fig_N"); typed-area figures are
-serialised without one, in <back>.
+Applied identically to both systems, tau 0.70, precision over all emitted non-table figures:
 
-This belongs in GROBID itself -- the duplicate should never be emitted. Until
-that lands upstream it runs as a pipeline stage over the TEI.
+    Materials Science   GROBID+PP  P .856  R .971  F1 .910   (plain GROBID .848/.934/.889)
+    Bioinformatics      GROBID+PP  P .712  R .855  F1 .776   (plain GROBID .716/.725/.720)
+
+It drops 1,766 figures from GROBID+PP on Materials Science but only 70 from plain GROBID,
+which has few such duplicates to begin with.
+
+This belongs in GROBID itself -- the duplicate should never be emitted. Until that lands
+upstream it runs as a pipeline stage over the TEI.
 
 Usage:
     python reconcile_typed_figures.py -i <tei_dir> -o <out_dir> [--suffix .tei.xml]
@@ -94,33 +98,28 @@ def has_caption(tag):
 
 
 def reconcile(xml):
-    """Drop the captionless copy of any figure emitted by both paths."""
-    back = xml.find("<back")
-    native, typed = [], []
+    """Drop every captionless figure that overlaps a captioned one."""
+    figures = []
     for m in FIGURE_RE.finditer(xml):
         tag = m.group(0)
         if TABLE_FIGURE_RE.match(tag):
             continue
-        entry = (page_boxes(tag), has_caption(tag))
-        if back != -1 and m.start() > back:
-            typed.append(entry)
-        else:
-            native.append(entry)
+        figures.append((m.start(), page_boxes(tag), has_caption(tag)))
 
-    stats = {"dropped_native": 0, "dropped_typed": 0}
+    stats = {"dropped": 0}
 
     def repl(m):
         tag = m.group(0)
         if TABLE_FIGURE_RE.match(tag):
             return tag
-        is_native = back == -1 or m.start() < back
         boxes = page_boxes(tag)
         if not boxes or has_caption(tag):
-            return tag  # never drop a captioned figure
-        others = typed if is_native else native
-        for other_boxes, other_cap in others:
-            if other_cap and same_figure(boxes, other_boxes):
-                stats["dropped_native" if is_native else "dropped_typed"] += 1
+            return tag  # a captioned figure is never dropped
+        for start, other_boxes, other_has_caption in figures:
+            if start == m.start():
+                continue  # itself
+            if other_has_caption and same_figure(boxes, other_boxes):
+                stats["dropped"] += 1
                 return ""
         return tag
 
@@ -137,7 +136,7 @@ def main():
 
     os.makedirs(a.output, exist_ok=True)
     files = sorted(glob.glob(os.path.join(a.input, "*" + a.suffix)))
-    tot = {"dropped_native": 0, "dropped_typed": 0}
+    tot = {"dropped": 0}
     for src in files:
         xml = open(src, encoding="utf-8", errors="replace").read()
         out, stats = reconcile(xml)
@@ -147,8 +146,7 @@ def main():
                   encoding="utf-8") as f:
             f.write(out)
     print(f"{len(files)} files -> {a.output}")
-    print(f"  dropped captionless typed duplicates : {tot['dropped_typed']}")
-    print(f"  dropped captionless native duplicates: {tot['dropped_native']}")
+    print(f"  dropped captionless duplicate figures: {tot['dropped']}")
 
 
 if __name__ == "__main__":

@@ -2,8 +2,8 @@
   "label": "CHEM/PHYS \u2014 GROBID+PP (grouped masks + reconciled)",
   "documents": 2595,
   "tei_figures": 20789,
-  "tei_figures_all": 22573,
-  "tei_figures_captionless": 1784,
+  "tei_figures_all": 22016,
+  "tei_figures_captionless": 1227,
   "by_kind": {
     "all": {
       "gold_figures": 19415,
@@ -30,19 +30,19 @@
   "prf_emitted": {
     "0.70": {
       "tp": 18850,
-      "fp": 3723,
+      "fp": 3166,
       "fn": 565,
-      "precision": 0.8351,
+      "precision": 0.8562,
       "recall": 0.9709,
-      "f1": 0.8979
+      "f1": 0.9099
     },
     "0.90": {
       "tp": 17636,
-      "fp": 4937,
+      "fp": 4380,
       "fn": 1779,
-      "precision": 0.7813,
+      "precision": 0.8011,
       "recall": 0.9084,
-      "f1": 0.84
+      "f1": 0.8513
     }
   },
   "prf_captioned": {
