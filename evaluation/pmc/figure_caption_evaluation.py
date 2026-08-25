@@ -14,6 +14,15 @@ distinct quantities so a low score is never ambiguous:
                 caption text is *when* a figure is paired). Isolates caption-text
                 quality from recovery.
 
+Precision is reported under two denominators, and the distinction matters:
+`prf_emitted` charges every serialised non-table <figure> that matched no gold
+figure as a false positive (captionless ones included) -- this is figure-set
+precision in the usual sense. `prf_captioned` restricts the denominator to
+caption-bearing figures, which conditions on a caption having been attached and
+so measures caption-binding quality only. A system emitting many uncaptioned
+detector boxes scores well on the latter and badly on the former; quoting only
+the latter as "figure-extraction precision" overstates such a system.
+
 Gold <fig> is split into Figure vs Scheme (JATS <label>). TEI <figure
 type="table"> is excluded (tables are evaluated separately, GriTS). Similarity is
 difflib.SequenceMatcher.ratio (Ratcliff-Obershelp) -- the same estimator as the
@@ -66,18 +75,33 @@ def jats_figs(path):
     return figs
 
 
-def tei_figs(path):
+def tei_fig_stats(path):
+    """(caption_texts, n_all_nontable, n_captionless) for one TEI file.
+
+    `caption_texts` holds only figures carrying a usable <figDesc> (>= 10 chars
+    after normalisation) -- those are the only ones that can enter caption
+    matching. `n_all_nontable` counts *every* serialised non-table <figure>,
+    including captionless ones, and is the denominator of the emitted-figure
+    precision (see `evaluate`)."""
     x = open(path, encoding="utf-8", errors="replace").read()
-    out = []
+    caps = []
+    n_all = 0
     for f in re.findall(r"<figure\b.*?</figure>", x, flags=re.S):
         if re.match(r'<figure\b[^>]*type="table"', f):
             continue
+        n_all += 1
         d = re.search(r"<figDesc\b.*?</figDesc>", f, flags=re.S)
         if d:
             c = norm(d.group(0))
             if len(c) >= 10:
-                out.append(c)
-    return out
+                caps.append(c)
+    return caps, n_all, n_all - len(caps)
+
+
+def tei_figs(path):
+    """Caption-bearing figures only (back-compat wrapper used by the paired
+    significance script, which scores recall-side metrics only)."""
+    return tei_fig_stats(path)[0]
 
 
 def match(gold_texts, tei_texts, greedy=False):
@@ -105,7 +129,7 @@ def evaluate(jats_dir, tei_dir, suffix, greedy=False):
         k: dict(n_gold=0, m70=0, m90=0, sims=[], paired=[])
         for k in ("all", "figure", "scheme")
     }
-    n_tei = docs = 0
+    n_tei = n_tei_all = n_captionless = docs = 0
     files = sorted(
         glob.glob(os.path.join(jats_dir, "*.nxml"))
         + glob.glob(os.path.join(jats_dir, "*.xml"))
@@ -117,8 +141,10 @@ def evaluate(jats_dir, tei_dir, suffix, greedy=False):
             continue
         docs += 1
         gold = jats_figs(jats)
-        td = tei_figs(tei)
+        td, td_all, td_none = tei_fig_stats(tei)
         n_tei += len(td)
+        n_tei_all += td_all
+        n_captionless += td_none
         for i, sim in match([g[1] for g in gold], td, greedy=greedy):
             for key in (gold[i][0], "all"):
                 a = agg[key]
@@ -130,7 +156,13 @@ def evaluate(jats_dir, tei_dir, suffix, greedy=False):
                     a["m70"] += 1
                 if sim >= 0.90:
                     a["m90"] += 1
-    out = {"documents": docs, "tei_figures": n_tei, "by_kind": {}}
+    out = {
+        "documents": docs,
+        "tei_figures": n_tei,  # caption-bearing only (matchable)
+        "tei_figures_all": n_tei_all,  # every serialised non-table <figure>
+        "tei_figures_captionless": n_captionless,
+        "by_kind": {},
+    }
     for k, a in agg.items():
         if a["n_gold"]:
             out["by_kind"][k] = {
@@ -143,24 +175,43 @@ def evaluate(jats_dir, tei_dir, suffix, greedy=False):
                 "mean_sim_all": round(mean(a["sims"]), 4) if a["sims"] else 0.0,
             }
     # Detection-style precision/recall/F1 on the combined figure set. A match
-    # (one-to-one, similarity >= tau) is a TP; unmatched gold = FN, unmatched
-    # TEI figure = FP. Precision uses the TEI-figure count as the FP denominator,
-    # which is only defined for the combined ("all") set (TEI figures are not
-    # typed figure/scheme), so PRF is reported for "all" only.
+    # (one-to-one, similarity >= tau) is a TP; unmatched gold = FN. Reported
+    # under TWO precision denominators, because they answer different questions
+    # and only the first is "figure-extraction precision" in the usual sense:
+    #
+    #   prf_emitted   -- FP = every serialised non-table <figure> that is not a
+    #                    TP, captionless ones included. This is the honest
+    #                    figure-set precision: a detector box emitted as a
+    #                    <figure> with no caption is a prediction that matched
+    #                    no gold figure, so it must be charged as a FP.
+    #   prf_captioned -- FP = caption-bearing figures only. This conditions on
+    #                    a caption having been attached and therefore measures
+    #                    "when a figure is emitted WITH a caption, is it the
+    #                    right one" -- caption-binding quality, NOT extraction
+    #                    precision. Reporting it alone hides captionless output
+    #                    entirely (it is neither TP nor FP), which silently
+    #                    rewards a system that emits many uncaptioned boxes.
+    #
+    # Recall is identical under both (the gold set is unchanged).
     allk = agg["all"]
-    out["prf"] = {}
+    out["prf_emitted"] = {}
+    out["prf_captioned"] = {}
     for tau, tp in (("0.70", allk["m70"]), ("0.90", allk["m90"])):
-        prec = tp / n_tei if n_tei else 0.0
         rec = tp / allk["n_gold"] if allk["n_gold"] else 0.0
-        f1 = (2 * prec * rec / (prec + rec)) if (prec + rec) else 0.0
-        out["prf"][tau] = {
-            "tp": tp,
-            "fp": n_tei - tp,
-            "fn": allk["n_gold"] - tp,
-            "precision": round(prec, 4),
-            "recall": round(rec, 4),
-            "f1": round(f1, 4),
-        }
+        for key, denom in (
+            ("prf_emitted", n_tei_all),
+            ("prf_captioned", n_tei),
+        ):
+            prec = tp / denom if denom else 0.0
+            f1 = (2 * prec * rec / (prec + rec)) if (prec + rec) else 0.0
+            out[key][tau] = {
+                "tp": tp,
+                "fp": denom - tp,
+                "fn": allk["n_gold"] - tp,
+                "precision": round(prec, 4),
+                "recall": round(rec, 4),
+                "f1": round(f1, 4),
+            }
     return out
 
 
@@ -189,8 +240,13 @@ def main():
     print(f"# {label}")
     print(f"  documents matched            : {res['documents']}")
     print(
-        f"  TEI <figure> (non-table)     : {res['tei_figures']} "
-        f"({res['tei_figures'] / max(res['documents'], 1):.2f}/doc)"
+        f"  TEI <figure> (non-table)     : {res['tei_figures_all']} "
+        f"({res['tei_figures_all'] / max(res['documents'], 1):.2f}/doc)"
+    )
+    print(
+        f"    of which caption-bearing   : {res['tei_figures']}\n"
+        f"    of which captionless       : {res['tei_figures_captionless']} "
+        f"({100 * res['tei_figures_captionless'] / max(res['tei_figures_all'], 1):.1f}%)"
     )
     print(
         f"  {'kind':7} {'gold':>6} {'recall@.70':>11} {'recall@.90':>11} "
@@ -204,16 +260,22 @@ def main():
                 f"{r['recall@0.90']:11.3f} {r['caption_fidelity_matched']:16.3f} "
                 f"{r['mean_sim_all']:13.3f}"
             )
-    print("  figure-extraction P/R/F1 (match = caption sim >= tau):")
-    print(
-        f"  {'tau':>5} {'TP':>6} {'FP':>6} {'FN':>6} {'precision':>10} {'recall':>8} {'f1':>7}"
-    )
-    for tau in ("0.70", "0.90"):
-        p = res["prf"][tau]
+    for key, title in (
+        ("prf_emitted", "figure-extraction P/R/F1  [FP = ALL emitted non-table figures]"),
+        ("prf_captioned", "caption-binding P/R/F1    [FP = caption-bearing only; "
+                          "captionless output excluded -- not extraction precision]"),
+    ):
+        print(f"  {title}")
         print(
-            f"  {tau:>5} {p['tp']:6d} {p['fp']:6d} {p['fn']:6d} "
-            f"{p['precision']:10.3f} {p['recall']:8.3f} {p['f1']:7.3f}"
+            f"  {'tau':>5} {'TP':>6} {'FP':>6} {'FN':>6} "
+            f"{'precision':>10} {'recall':>8} {'f1':>7}"
         )
+        for tau in ("0.70", "0.90"):
+            p = res[key][tau]
+            print(
+                f"  {tau:>5} {p['tp']:6d} {p['fp']:6d} {p['fn']:6d} "
+                f"{p['precision']:10.3f} {p['recall']:8.3f} {p['f1']:7.3f}"
+            )
     if args.json:
         with open(args.json, "w") as fh:
             json.dump({"label": label, **res}, fh, indent=2)

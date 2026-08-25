@@ -1,0 +1,42 @@
+{
+  "a": "grobid",
+  "b": "grobidpp",
+  "jats": "data/sources/PMC_1943_lifescience/jats",
+  "n_pairs": 1603,
+  "metrics": {
+    "caption_similarity": {
+      "n_pairs": 1603,
+      "mean_diff": -0.1184,
+      "std_diff": 0.2863,
+      "t_stat": -16.5549,
+      "t_pvalue": 6.011365584650997e-57,
+      "wilcoxon_stat": 197864.0,
+      "wilcoxon_pvalue": 1.2416999482033836e-57,
+      "cohen_dz": -0.4135,
+      "mean_grobid": 0.7523,
+      "mean_grobidpp": 0.8706,
+      "ci95_mean_diff": [
+        -0.1325,
+        -0.1047
+      ],
+      "significant_uncorrected": true
+    },
+    "caption_recall70": {
+      "n_pairs": 1603,
+      "mean_diff": -0.1206,
+      "std_diff": 0.3345,
+      "t_stat": -14.4372,
+      "t_pvalue": 1.6525092555273324e-44,
+      "wilcoxon_stat": 74064.0,
+      "wilcoxon_pvalue": 2.1415904837940787e-44,
+      "cohen_dz": -0.3606,
+      "mean_grobid": 0.7356,
+      "mean_grobidpp": 0.8562,
+      "ci95_mean_diff": [
+        -0.1371,
+        -0.1045
+      ],
+      "significant_uncorrected": true
+    }
+  }
+}
