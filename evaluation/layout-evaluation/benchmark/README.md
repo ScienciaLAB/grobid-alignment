@@ -53,15 +53,19 @@ have):
 ```shell
 curl -L -o model-train-test.pt \
   https://github.com/DEFI-COLaF/LADaS/releases/download/2024-10-31/model-train-test.pt
-for i in $(seq 0 3); do
-  python ladas_shard.py $i 4 0 "$DOCLAYNET_PNG" ./preds-ladas model-train-test.pt &
+for i in 0 1 2; do
+  python ladas_shard.py $i 3 4 "$DOCLAYNET_PNG" ./preds-ladas model-train-test.pt &
 done; wait
 ```
 
 Arguments match `run_shard.py` except that the last one is the weights file and
-the third is `torch_threads`. **Pass 0 there** (leave PyTorch's own threading
-alone): unlike the Paddle models, LADaS is 17x slower per image at one thread and
-sharding cannot recover it — 4 workers at default threading is roughly optimal.
+the third is `torch_threads`. **Use 3 workers x 4 threads** — one thread per
+physical core, no oversubscription. Unlike the Paddle models, LADaS is 17x slower
+per image at one thread and sharding cannot recover it, so the 12 x 1 layout that
+is optimal for Paddle is the worst option here (0.35 img/s against 0.87). Leaving
+threading at its default is also worse (0.71), since every worker then claims all
+12 threads. Threading does not affect the detections: the two configurations were
+verified to produce bit-identical output over all three resolutions.
 
 ## 4. Score
 

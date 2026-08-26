@@ -178,17 +178,45 @@ Throughput against worker processes, matching the concurrency sweep in the cost
 rebuttal. Full node (12c/24t), each worker using the detector's default intra-op
 threading, 96 val images, model load excluded by a start barrier:
 
-| Model | 1 worker | 2 workers | 4 workers | 12 workers x 1 thread |
-| :--- | :---: | :---: | :---: | :---: |
-| PP-DocLayout-S | 13.59 img/s | 20.69 | 23.68 | **73.73** |
-| PP-DocLayout-M | 6.34 img/s | 9.44 | 9.69 | **19.66** |
-| PP-DocLayout-L | 1.27 img/s | 1.75 | 1.90 | **3.75** |
-| PP-DocLayoutV3 | 0.23 img/s | 0.38 | 0.53 | **1.55** |
-| LADaS | 0.50 img/s | 0.70 | 0.74 | 0.35 |
+| Model | 1 worker | 2 workers | 4 workers | 12 workers x 1 thread | best measured |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| PP-DocLayout-S | 13.59 img/s | 20.69 | 23.68 | **73.73** | 73.73 (12x1) |
+| PP-DocLayout-M | 6.34 img/s | 9.44 | 9.69 | **19.66** | 19.66 (12x1) |
+| PP-DocLayout-L | 1.27 img/s | 1.75 | 1.90 | **3.75** | 3.75 (12x1) |
+| PP-DocLayoutV3 | 0.23 img/s | 0.38 | 0.53 | **1.55** | 1.55 (12x1) |
+| LADaS | 0.50 img/s | 0.70 | 0.74 | 0.35 | **0.89 (3 workers x 4 threads)** |
 
 Single-stream latency (the 1-worker column, per image): S 0.074 s, M 0.158 s,
-L 0.786 s, V3 4.273 s, LADaS 2.006 s. **V3 costs 5.4x PP-DocLayout-L per page.**
-LADaS measures 2.006 s/image against the 1.06 s recorded in the older table.
+L 0.786 s, V3 4.273 s, LADaS 2.006 s. LADaS measures 2.006 s/image against the
+1.06 s recorded in the older table.
+
+**Two orderings, and they disagree.** Single-stream, LADaS sits between
+PP-DocLayout-L and PP-DocLayoutV3 — 2.6x the cost of L but 2.1x *cheaper* than
+V3. At each model's best configuration the order flips and V3 becomes 1.7x
+faster than LADaS, because the two scale very differently from one process to
+the best configuration: V3 gains **6.8x**, S 5.4x, M 3.1x, L 3.0x, and LADaS
+only **1.8x**. LADaS is the least parallel-scalable model here.
+
+This also softens the headline cost of V3: it is **5.4x PP-DocLayout-L
+single-stream but only 2.4x sustained**, and the sustained figure is the one that
+governs a corpus run.
+
+Per-image cost tracks input resolution more than anything else. Each model runs
+at its own baked-in size, and normalizing by pixels reorders them again:
+
+| Model | input size | µs per kilopixel |
+| :--- | :---: | :---: |
+| PP-DocLayout-S | 480² | 0.32 |
+| PP-DocLayout-M | 640² | 0.39 |
+| LADaS | 1280² | 1.22 |
+| PP-DocLayout-L | 640² | 1.92 |
+| PP-DocLayoutV3 | 800² | 6.68 |
+
+LADaS is cheaper per pixel than PP-DocLayout-L and is expensive only because it
+processes 6.4x the pixels; V3 is by far the least efficient per pixel, so its
+cost is architectural in a way LADaS's is not. Across different architectures
+this is a heuristic rather than a law, but it does suggest LADaS at a smaller
+`imgsz` would be substantially cheaper — untested here.
 
 Three findings:
 
@@ -204,19 +232,43 @@ Three findings:
    default threading and so did not reach this operating point; its per-page
    figures are correspondingly conservative.
 
-1. **LADaS inverts the sharding result, and that is why it was so expensive to
-   evaluate here.** It is the one model where 12 single-threaded workers are
-   *worse* than one default-threaded process — 0.35 img/s against 0.50. Forcing
-   `torch.set_num_threads(1)` raises its per-image cost from 2.0 s to **33.9 s**,
-   a 17x penalty that twelve processes cannot recover. PyTorch's intra-op
-   parallelism is evidently carrying most of the work here, unlike Paddle's, so
-   the configuration that is optimal for every Paddle model is the pessimal one
-   for LADaS. Each LADaS pass took **5.1 hours** as a result, against ~70 minutes
-   for PP-DocLayoutV3; 2-4 workers at default threading would have been right.
+1. **LADaS inverts the sharding result.** It is the one model where 12
+   single-threaded workers are *worse* than a single default-threaded process —
+   0.35 img/s against 0.50. Forcing `torch.set_num_threads(1)` raises its
+   per-image cost from 2.0 s to **33.9 s**, a 17x penalty that twelve processes
+   cannot recover. PyTorch's intra-op parallelism is evidently carrying most of
+   the work here, unlike Paddle's, so the configuration optimal for every Paddle
+   model is the pessimal one for LADaS.
 
-The last column is measured over the full 6,489-image passes, not the 96-image
-sample, so it is a sustained rate rather than a burst — and, per the point above,
-it is the *unfavourable* configuration for LADaS.
+Its own optimum is **3 workers x 4 torch threads**, i.e. one thread per physical
+core with no oversubscription — note that this is *not* the same as "a few
+workers at default threading", where each worker grabs all 12 threads:
+
+| LADaS config | throughput | full pass |
+| :--- | :---: | :---: |
+| **3 x 4 threads** | **0.87 img/s** | **2.0 h** |
+| 4 x 3 threads | 0.72 | 2.5 h |
+| 2 x 6 threads | 0.68 | 2.6 h |
+| 4 x default | 0.71 | 2.5 h |
+| 1 x 12 threads | 0.48 | 3.7 h |
+| 6 x 2 threads | 0.58 | 3.1 h |
+| 8 x default | 0.55 | 3.3 h |
+| 12 x 1 thread | 0.35 | 5.1 h |
+
+Batching does not help: batch 1, 4 and 8 all measure 2.03 s/image, so the model
+is compute-bound rather than dispatch-bound.
+
+**All three LADaS passes were re-run at 3 x 4 to verify this changes only the
+cost, not the result.** The predictions are bit-identical to the 12 x 1 run —
+**324,212 boxes across the three resolutions with zero differences** in count,
+label, coordinate or confidence — and every AP figure is unchanged. Sustained
+rate 0.894 img/s, **2.02 h per pass against 5.1 h, a 2.53x speedup**. The
+accuracy tables in this document are therefore independent of the threading
+configuration, which was verified box-for-box rather than inferred from matching
+scores.
+
+The 12 x 1 column is measured over the full 6,489-image passes rather than the
+96-image sample, so it is a sustained rate rather than a burst.
 
 ## Interpretation & Analysis
 
@@ -271,10 +323,12 @@ on PP-DocLayout-L at **every** IoU threshold (AP@0.50 0.591 vs 0.455, AP@0.75
   next to nothing — you can rasterize at half the DPI for a proportional saving
   in PDF-to-image time. PP-DocLayout-L degrades further over the same span
   (0.455 -> 0.449 -> 0.427).
-- **The cost is real.** At **4.273 s/image single-stream** V3 is **5.4x** slower
-  than PP-DocLayout-L on the same machine (0.786 s/image), which is the
-  trade-off to weigh before putting it in a corpus-scale pipeline. Sharding
-  recovers a lot of it: 1.55 img/s sustained at 12 single-threaded workers.
+- **The cost is real, but smaller than the latency suggests.** At **4.273
+  s/image single-stream** V3 is 5.4x slower than PP-DocLayout-L on the same
+  machine (0.786 s/image). It parallelises far better than L, though, so at each
+  model's best configuration the gap narrows to **2.4x** (1.55 against 3.75
+  img/s) — and that sustained ratio, not the single-stream one, is what governs
+  the cost of a corpus run.
 
 ### PP-DocLayout-L (mAP 0.236)
 
@@ -313,8 +367,10 @@ The following confusion matrix illustrates the correlation between the Ground Tr
 - **It is the most resolution-robust model in the set**, losing only 0.009
   AP@0.50 from native to ~36 DPI (0.300 → 0.297 → 0.291), against 0.014 for
   PP-DocLayoutV3 and 0.028 for PP-DocLayout-L.
-- **It is also the slowest to evaluate**, for a reason that is about threading
-  rather than the model: see the sharding note in the throughput section.
+- **It is the slowest of the five to evaluate at scale** (0.87 img/s at its own
+  optimum, against 1.55 for PP-DocLayoutV3), though it is *faster* than V3
+  single-stream. It scales worst of any model here with added parallelism — see
+  the throughput section.
 
 #### LADaS confusion matrix
 
@@ -494,6 +550,8 @@ document that is *not* a same-machine result is the Docling row of the
 model-level table.
 
 Per-pass wall times at 12 shards x 1 thread on 12 cores: PP-DocLayout-S ~80 s,
-PP-DocLayout-M ~325 s, PP-DocLayout-L ~1,730 s, PP-DocLayoutV3 ~4,165 s,
-LADaS ~18,300 s. LADaS is the outlier because single-threading is pathological
-for it (see the throughput section); do not reuse that configuration for it.
+PP-DocLayout-M ~325 s, PP-DocLayout-L ~1,730 s, PP-DocLayoutV3 ~4,165 s.
+**Run LADaS at 3 workers x 4 threads instead** — ~7,250 s per pass rather than
+~18,300 s, since single-threading is pathological for it (see the throughput
+section). Both configurations were run in full and produce bit-identical
+predictions, so the choice is purely one of cost.
