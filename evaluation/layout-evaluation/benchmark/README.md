@@ -46,6 +46,23 @@ done; wait
 Arguments: `shard_id nshards cpu_threads png_dir out_dir batch_size model_name`.
 Re-running skips images that already have output, so an interrupted pass resumes.
 
+LADaS is a YOLO model, so it uses its own shard runner and needs `ultralytics`
+in a separate environment (it pulls in torch, which the Paddle venv does not
+have):
+
+```shell
+curl -L -o model-train-test.pt \
+  https://github.com/DEFI-COLaF/LADaS/releases/download/2024-10-31/model-train-test.pt
+for i in $(seq 0 3); do
+  python ladas_shard.py $i 4 0 "$DOCLAYNET_PNG" ./preds-ladas model-train-test.pt &
+done; wait
+```
+
+Arguments match `run_shard.py` except that the last one is the weights file and
+the third is `torch_threads`. **Pass 0 there** (leave PyTorch's own threading
+alone): unlike the Paddle models, LADaS is 17x slower per image at one thread and
+sharding cannot recover it — 4 workers at default threading is roughly optimal.
+
 ## 4. Score
 
 ```shell
@@ -56,7 +73,8 @@ python ../paddle_layout_evaluation.py --gt $DOCLAYNET_ROOT/COCO/val.json \
 ## 5. Throughput
 
 ```shell
-python perf_workers.py results.json     # 4 models x 1/2/4 workers
+python perf_workers.py results.json     # 4 Paddle models x 1/2/4 workers
+python perf_ladas.py   ladas.json       # LADaS, same protocol
 ```
 
 Workers are released by a start barrier so model-load time is excluded and all

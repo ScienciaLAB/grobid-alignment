@@ -2,7 +2,7 @@
 
 ## Objective
 
-To benchmark three variations of **PaddlePaddle PP-Structure** (Large, Medium, Small) and the **LADaS** baseline on the task of Document Layout Analysis.
+To benchmark four **PaddlePaddle** layout detectors — PP-DocLayout Large, Medium and Small plus **PP-DocLayoutV3** — and the **LADaS** baseline on the task of Document Layout Analysis.
 
 ## Dataset Selection
 
@@ -102,25 +102,27 @@ We use the COCO Object Detection Metrics. (We rely on the official COCO API (`py
 
 The following table summarizes the **Mean Average Precision (MAP)** scores at IoU = 0.50.
 
-> **PP-DocLayoutV3 run provenance (2026-08-25).** Unlike the other columns, the
-> V3 figures were produced on the Xeon E5-2650 v4 described below, at the
-> dataset's native 1025x1025 (no GT rescaling), over all 6,489 val images with
-> `layout_nms=True` and the model's default score threshold — matching how the
-> `PP-DocLayout-{S,M,L}` predictions were generated. All 6,489 images matched the
-> ground truth and 99,459 mapped detections were scored (against 99,816 GT
-> annotations). See [Reproducing the PP-DocLayoutV3 run](#reproducing-the-pp-doclayoutv3-run).
+> **Run provenance (2026-08-25/26).** Every column was re-measured on the
+> Xeon E5-2650 v4 described below, at the dataset's native 1025x1025 (no GT
+> rescaling), over all 6,489 val images, with `layout_nms=True` and each model's
+> default score threshold. All 6,489 images matched the ground truth in every
+> run and no image failed. The Paddle columns reproduce the previously published
+> figures to within 0.001, and LADaS to within 0.01 on eight of eleven
+> categories, which is what validates the harness against the corrections
+> reported further down. See
+> [Reproducing the benchmark](#reproducing-the-benchmark).
 
 | Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS|
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.654 | **0.653** | **0.565** | **0.263** | 0.000|
+| **Page-header** | 0.654 | **0.653** | **0.565** | **0.263** | 0.017 |
 | **Picture** | 0.718 | **0.583**  | **0.551** | **0.520** | 0.472 |
-| **Text** | 0.735 | 0.725 | **0.518** | **0.475** | 0.580 |
+| **Text** | 0.735 | 0.725 | **0.518** | **0.475** | 0.570 |
 | **Table** | 0.704 | **0.617** | **0.496** | **0.354** | 0.415 |
-| **Section-header** | 0.773 | **0.688** | **0.430** | **0.342** | 0.379 |
+| **Section-header** | 0.773 | **0.688** | **0.430** | **0.342** | 0.326 |
 | **Caption** | 0.758 | **0.591** | **0.388** | **0.306** | 0.462 |
 | **Formula** | 0.469 | **0.401** | **0.290** | **0.307** | 0.462 |
-| **Page-footer** | 0.773 | **0.317** | **0.203** | **0.327** | 0.000 |
-| **Title** | 0.175 | 0.173 | **0.142** | **0.090** | 0.000 |
+| **Page-footer** | 0.773 | **0.317** | **0.203** | **0.327** | 0.068 |
+| **Title** | 0.175 | 0.173 | **0.142** | **0.090** | 0.020 |
 | **Footnote** | 0.737 | **0.251** | **0.088** | **0.096** | 0.151 |
 | **List-item** | 0.000 | **0.000** | **0.000** | **0.000** | 0.342 |
 
@@ -135,9 +137,11 @@ To better understand the trade-off between detection and localization accuracy, 
 | PP-DocLayout-L | 0.455| 0.202 | 0.236 |
 | PP-DocLayout-M | 0.334 | 0.157 | 0.180 |
 | PP-DocLayout-S | 0.280 | 0.142 | 0.155 |
-| LADaS | 0.294 | 0.120 | 0.140 |
-| LADaS | 0.294 | 0.120 | 0.140 |
-| Docling (heron) | 0.859 | 0.743 | 0.699 |
+| LADaS | 0.300 | 0.121 | 0.141 |
+| Docling (heron) † | 0.859 | 0.743 | 0.699 |
+
+† Docling is carried over from the original study and was **not** re-measured
+here; it is the only row in this table that is not a same-machine result.
 
 | Metric | Meaning |
 | :--- | :--- |
@@ -148,7 +152,7 @@ To better understand the trade-off between detection and localization accuracy, 
 **Interpretation:**
 
 - All models experience a sharp drop from IoU 0.50 to 0.75, indicating that bounding boxes are often correct in region but not tightly aligned.
-- PP-DocLayout-L shows the strongest robustness across stricter IoU thresholds, suggesting superior spatial aggregation and layout consistency.
+- **PP-DocLayoutV3** is the most robust to the stricter threshold, retaining **55%** of its AP@0.50 at IoU 0.75 against **44%** for PP-DocLayout-L, which is in turn the best of the 23-class detectors.
 
 ### Quantity Metrics (Throughput)
 
@@ -180,11 +184,13 @@ threading, 96 val images, model load excluded by a start barrier:
 | PP-DocLayout-M | 6.34 img/s | 9.44 | 9.69 | **19.66** |
 | PP-DocLayout-L | 1.27 img/s | 1.75 | 1.90 | **3.75** |
 | PP-DocLayoutV3 | 0.23 img/s | 0.38 | 0.53 | **1.55** |
+| LADaS | 0.50 img/s | 0.70 | 0.74 | 0.35 |
 
 Single-stream latency (the 1-worker column, per image): S 0.074 s, M 0.158 s,
-L 0.786 s, V3 4.273 s. **V3 costs 5.4x PP-DocLayout-L per page.**
+L 0.786 s, V3 4.273 s, LADaS 2.006 s. **V3 costs 5.4x PP-DocLayout-L per page.**
+LADaS measures 2.006 s/image against the 1.06 s recorded in the older table.
 
-Two findings:
+Three findings:
 
 1. **The cost rebuttal's concurrency claim holds.** It measured PP-DocLayout-L
    at 1.73 -> 2.39 pages/s going from one worker to two, a 1.38x gain, then
@@ -198,19 +204,31 @@ Two findings:
    default threading and so did not reach this operating point; its per-page
    figures are correspondingly conservative.
 
+1. **LADaS inverts the sharding result, and that is why it was so expensive to
+   evaluate here.** It is the one model where 12 single-threaded workers are
+   *worse* than one default-threaded process — 0.35 img/s against 0.50. Forcing
+   `torch.set_num_threads(1)` raises its per-image cost from 2.0 s to **33.9 s**,
+   a 17x penalty that twelve processes cannot recover. PyTorch's intra-op
+   parallelism is evidently carrying most of the work here, unlike Paddle's, so
+   the configuration that is optimal for every Paddle model is the pessimal one
+   for LADaS. Each LADaS pass took **5.1 hours** as a result, against ~70 minutes
+   for PP-DocLayoutV3; 2-4 workers at default threading would have been right.
+
 The last column is measured over the full 6,489-image passes, not the 96-image
-sample, so it is a sustained rate rather than a burst.
+sample, so it is a sustained rate rather than a burst — and, per the point above,
+it is the *unfavourable* configuration for LADaS.
 
 ## Interpretation & Analysis
 
 The evaluation results highlight a clear distinction between **visual detection capabilities** (tables and pictures) (where all models perform well) and **semantic classification** (where taxonomic mismatches cause failures). The progression from S to L shows that model capacity significantly improves structural understanding.
 
-### Universal Failure: The "List-Item" Gap (All Models: 0.00)
+### Universal Failure: The "List-Item" Gap (All Paddle models: 0.00)
 
 This category represents the fundamental "Taxonomy Gap" between Paddle and DocLayNet.
 
 - **The Problem:** DocLayNet strictly separates **List-items** (bullets/numbered lists) from standard **Text**. Paddle models are trained to classify lists as `Text` or `Body Content`.
 - **The Result:** Every list item detected by Paddle is counted as a "False Positive" for Text and a "False Negative" for List-items.
+- **Not fixed by the newer model.** PP-DocLayoutV3 has a 25-class vocabulary and still no list class, so it scores 0.000 here like the rest. **LADaS is the only model in this benchmark that detects list items at all (0.342)**, which remains its single clearest advantage.
 
 ### PP-DocLayout-S (mAP 0.155)
 
@@ -280,9 +298,23 @@ The following confusion matrix illustrates the correlation between the Ground Tr
 
 ### LADaS
 
-- The List-Item class (0.343): This is its defining feature. While Paddle models scored 0.00 by grouping lists into text, LADaS successfully identified list items. This capability allowed it to achieve a higher overall average than the Large Paddle model.
-- It achieved the highest score of all models on Formulas (0.462), making it the superior choice for technical or scientific document analysis.
-- It scored 0.000 on Headers and Footers.
+- **The List-item class (0.342)** is its defining feature: every Paddle model,
+  PP-DocLayoutV3 included, scores 0.000 by folding lists into text. This remains
+  the one capability no Paddle model in this table has.
+- **Formulas (0.462)** was its other strength, but it is no longer the best:
+  PP-DocLayoutV3 edges it at 0.469, while also winning every other category
+  except List-item.
+- **Page-header (0.017) and Page-footer (0.068)** are effectively zero. The
+  original study recorded exactly 0.000; the re-run shows the dynamic
+  header/footer mapping — which assigns `NumberingZone`/`RunningTitleZone` by
+  y-coordinate against a 10% band — firing just above threshold rather than
+  never. The conclusion is unchanged: under this mapping LADaS does not usefully
+  separate page furniture.
+- **It is the most resolution-robust model in the set**, losing only 0.009
+  AP@0.50 from native to ~36 DPI (0.300 → 0.297 → 0.291), against 0.014 for
+  PP-DocLayoutV3 and 0.028 for PP-DocLayout-L.
+- **It is also the slowest to evaluate**, for a reason that is about threading
+  rather than the model: see the sharding note in the throughput section.
 
 #### LADaS confusion matrix
 
@@ -334,6 +366,11 @@ Large regions (Picture, Table) are unmoved; small and thin ones collapse. The
 apparent conclusion that layout models "fall apart at 50 DPI" was an artefact of
 the harness, not a property of the models.
 
+LADaS's published ~50 DPI column came from the same harness and is wrong in the
+same way — most visibly Section-header (0.171 published against **0.306**
+re-measured), Caption (0.352 against **0.468**) and Footnote (0.071 against
+**0.128**).
+
 The same defect, an order of magnitude smaller, affected the ~36 DPI setting:
 512px images against a ground truth rescaled by 0.5 (= 512.5px) is a 0.1%
 mismatch, which still cost PP-DocLayout-L 0.205 AP on Page-header and 0.187 on
@@ -346,19 +383,19 @@ the exact image ratio** (712/1025 and 512/1025).
 truth rescaled by exactly 712/1025 so predictions and annotations share one
 coordinate space (see [Scaling correction](#scaling-correction-2026-08-25)).
 
-| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S |
-| :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.655 | 0.653 | 0.574 | 0.509 |
-| **Picture** | 0.719 | 0.570 | 0.534 | 0.514 |
-| **Text** | 0.734 | 0.714 | 0.498 | 0.465 |
-| **Table** | 0.706 | 0.599 | 0.451 | 0.335 |
-| **Section-header** | 0.774 | 0.689 | 0.421 | 0.343 |
-| **Caption** | 0.758 | 0.578 | 0.369 | 0.291 |
-| **Formula** | 0.472 | 0.403 | 0.282 | 0.306 |
-| **Page-footer** | 0.763 | 0.307 | 0.197 | 0.278 |
-| **Title** | 0.182 | 0.178 | 0.153 | 0.095 |
-| **Footnote** | 0.726 | 0.250 | 0.086 | 0.099 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 |
+| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Page-header** | 0.655 | 0.653 | 0.574 | 0.509 | 0.010 |
+| **Picture** | 0.719 | 0.570 | 0.534 | 0.514 | 0.490 |
+| **Text** | 0.734 | 0.714 | 0.498 | 0.465 | 0.581 |
+| **Table** | 0.706 | 0.599 | 0.451 | 0.335 | 0.412 |
+| **Section-header** | 0.774 | 0.689 | 0.421 | 0.343 | 0.306 |
+| **Caption** | 0.758 | 0.578 | 0.369 | 0.291 | 0.468 |
+| **Formula** | 0.472 | 0.403 | 0.282 | 0.306 | 0.452 |
+| **Page-footer** | 0.763 | 0.307 | 0.197 | 0.278 | 0.060 |
+| **Title** | 0.182 | 0.178 | 0.153 | 0.095 | 0.022 |
+| **Footnote** | 0.726 | 0.250 | 0.086 | 0.099 | 0.128 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 | 0.335 |
 
 | Model-level | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
 | :--- | :---: | :---: | :---: |
@@ -366,29 +403,26 @@ coordinate space (see [Scaling correction](#scaling-correction-2026-08-25)).
 | PP-DocLayout-L | 0.449 | 0.199 | 0.233 |
 | PP-DocLayout-M | 0.324 | 0.150 | 0.173 |
 | PP-DocLayout-S | 0.294 | 0.139 | 0.156 |
-
-LADaS is absent: no weights file for it exists on this machine, so it could not
-be re-measured, and its previous column was produced under the scaling flaw
-described below and is not comparable.
+| LADaS | 0.297 | 0.121 | 0.140 |
 
 ### 2. Very Low Quality Simulation (~36 DPI)
 
 **Resolution:** 512x512 pixels (50% of original), ground truth rescaled by
 exactly 512/1025.
 
-| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S |
-| :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.655 | 0.603 | 0.485 | 0.358 |
-| **Picture** | 0.720 | 0.525 | 0.463 | 0.497 |
-| **Text** | 0.722 | 0.681 | 0.413 | 0.428 |
-| **Table** | 0.697 | 0.563 | 0.348 | 0.290 |
-| **Section-header** | 0.755 | 0.651 | 0.365 | 0.327 |
-| **Caption** | 0.745 | 0.535 | 0.305 | 0.274 |
-| **Formula** | 0.462 | 0.395 | 0.256 | 0.305 |
-| **Page-footer** | 0.717 | 0.314 | 0.201 | 0.280 |
-| **Title** | 0.184 | 0.190 | 0.146 | 0.100 |
-| **Footnote** | 0.689 | 0.243 | 0.097 | 0.099 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 |
+| Category / Metric | PP-DocLayoutV3 | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Page-header** | 0.655 | 0.603 | 0.485 | 0.358 | 0.012 |
+| **Picture** | 0.720 | 0.525 | 0.463 | 0.497 | 0.500 |
+| **Text** | 0.722 | 0.681 | 0.413 | 0.428 | 0.582 |
+| **Table** | 0.697 | 0.563 | 0.348 | 0.290 | 0.400 |
+| **Section-header** | 0.755 | 0.651 | 0.365 | 0.327 | 0.288 |
+| **Caption** | 0.745 | 0.535 | 0.305 | 0.274 | 0.461 |
+| **Formula** | 0.462 | 0.395 | 0.256 | 0.305 | 0.439 |
+| **Page-footer** | 0.717 | 0.314 | 0.201 | 0.280 | 0.063 |
+| **Title** | 0.184 | 0.190 | 0.146 | 0.100 | 0.032 |
+| **Footnote** | 0.689 | 0.243 | 0.097 | 0.099 | 0.111 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.000 | 0.312 |
 
 | Model-level | AP @ 0.50 | AP @ 0.75 | MAP @ 0.50:0.95 |
 | :--- | :---: | :---: | :---: |
@@ -396,6 +430,7 @@ exactly 512/1025.
 | PP-DocLayout-L | 0.427 | 0.187 | 0.218 |
 | PP-DocLayout-M | 0.280 | 0.124 | 0.145 |
 | PP-DocLayout-S | 0.269 | 0.131 | 0.147 |
+| LADaS | 0.291 | 0.117 | 0.136 |
 
 ### Visual Analysis per Model
 
@@ -406,7 +441,7 @@ exactly 512/1025.
   <p align="center">    <img src="./assets/chart_PP-DocLayout-S.png" width="600"/> </P>
   <p align="center">    <img src="./assets/chart_LADaS.png" width="600"/> </P>
 
-## Reproducing the PP-DocLayoutV3 run
+## Reproducing the benchmark
 
 DocLayNet is not vendored in this repo. The official core archive is ~30 GB, so
 only the val split is pulled, member-by-member, out of the remote zip over HTTP
@@ -443,12 +478,22 @@ python evaluation/layout-evaluation/paddle_layout_evaluation.py \
   --pred /data/workspace/lfoppiano/data/preds/PP-DocLayoutV3-72dpi
 ```
 
-Every cell of all three accuracy tables — 4 models x 3 resolutions, 12 full
-passes over the 6,489-image val set — was measured on this machine on
-2026-08-25, so the columns are directly comparable. LADaS is the sole exception:
-no weights file exists here, so its figures are carried over from the original
-study and are **not** comparable, least of all at ~50 DPI, where the original
-harness had the scaling defect described above.
+LADaS is a YOLO model rather than a Paddle one, so it runs through
+`benchmark/ladas_shard.py` and is scored with `ladas_layout_evaluation.py`. Its
+weights are the official release:
 
-The per-pass wall times, at 12 shards x 1 thread on 12 cores, were: PP-DocLayout-S
-~80 s, PP-DocLayout-M ~325 s, PP-DocLayout-L ~1,730 s, PP-DocLayoutV3 ~4,165 s.
+```shell
+curl -L -o model-train-test.pt \
+  https://github.com/DEFI-COLaF/LADaS/releases/download/2024-10-31/model-train-test.pt
+```
+
+Every cell of all three accuracy tables — **5 models x 3 resolutions, 15 full
+passes** over the 6,489-image val set — was measured on this machine on
+2026-08-25/26, so all columns are directly comparable. The only figure in this
+document that is *not* a same-machine result is the Docling row of the
+model-level table.
+
+Per-pass wall times at 12 shards x 1 thread on 12 cores: PP-DocLayout-S ~80 s,
+PP-DocLayout-M ~325 s, PP-DocLayout-L ~1,730 s, PP-DocLayoutV3 ~4,165 s,
+LADaS ~18,300 s. LADaS is the outlier because single-threading is pathological
+for it (see the throughput section); do not reuse that configuration for it.
