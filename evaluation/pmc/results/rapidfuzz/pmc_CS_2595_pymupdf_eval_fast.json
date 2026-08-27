@@ -1,7 +1,7 @@
 {
   "aggregate": {
     "normalized_similarity": 0.7573,
-    "normalized_similarity": 0.2427,
+    "ned": 0.2427,
     "precision": 0.7544,
     "recall": 0.9326,
     "f1": 0.8298,
@@ -13,7 +13,6 @@
     "cer": 0.3135,
     "n_docs": 2580,
     "n_docs_failed": 0,
-    "n_docs_timed_out": 15,
     "total_docs": 2595
   },
   "per_doc": [

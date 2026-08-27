@@ -1,7 +1,7 @@
 {
   "aggregate": {
     "normalized_similarity": 0.8305,
-    "normalized_similarity": 0.1695,
+    "ned": 0.1695,
     "precision": 0.8387,
     "recall": 0.905,
     "f1": 0.8687,

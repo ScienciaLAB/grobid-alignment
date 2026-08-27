@@ -62,3 +62,27 @@ chem/phys retained only `txt/`, no TEI, so it is not comparable here.)
 - **Schemes are a minor confound.** JATS labels Schemes as `<fig>`, but they are
   only 49/7025 (life-sci) and 294/19415 (chem/phys) — too few to explain the
   cross-corpus gap.
+
+---
+
+## Which files back the paper (added during the EACL audit)
+
+The results table above predates caption-anchored grouping and the clipped-text
+fix; it is kept for provenance. The figure precision/recall/F1 reported in the
+paper come from the **reconciled**, caption-anchored runs:
+
+    *_grouped_reconciled_figcap.json
+
+Two other bases are present and must not be mixed with them:
+
+- `*_figcap.json` for plain GROBID exists in a pre-clipfix variant (38,900
+  emitted objects, P=0.473) and a clipfix variant (21,452 objects, P=0.846).
+  The paper uses the **clipfix** variant throughout, which is what makes the
+  reconciliation pass remove 70 objects rather than a larger number.
+- Unreconciled runs (`*_grouped_figcap.json`) are the ablation reported in the
+  paper's reconciliation appendix. Recall is identical to the reconciled runs to
+  four decimals; precision is lower.
+
+Reconciliation removes a captionless figure only when it overlaps another
+emitted figure that carries a caption. It is a stage of the pipeline, applied
+identically to both GROBID configurations.
