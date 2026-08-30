@@ -81,14 +81,30 @@ reference implementation catches, and this is **not** an engine effect: recall
 is identical throughout (0.9708 vs 0.9710), and the LS numbers match the paper
 to within 0.005 because LS has far fewer of these duplicates.
 
-Two things are already ruled out. The rules are textually the same
+Three things are ruled out. The rules are textually the same
 (`MIN_CAPTION_CHARS = 10`, `MIN_COVERAGE = 0.5`, the same
-intersection-over-smaller-area test), and the call ordering is right: the pass
+intersection-over-smaller-area test); the call ordering is right, since the pass
 at `FullTextParser:477` runs after `processFigures` for both the body (288) and
-the annex (374), and after the typed-area figures have been merged into those
-lists. The remaining suspect is `Figure.getCoordinates()` not carrying the same
-boxes the TEI writer serialises, so overlapping pairs are missed in Java that
-the script sees in the output. That needs a Java-side debugging session.
+the annex (374) and after the typed-area figures are merged into those lists;
+and the pairwise-versus-union difference, which looked like the answer, is not.
+
+**Tested and falsified.** The script compares the per-page *union* of each
+figure's boxes while the Java compared boxes pairwise, so a typed region between
+two panels can cover neither panel box by half. That was fixed in grobid
+`460a4d522` and the full Materials Science corpus re-run against it. The result
+is byte-identical figure output: 3,213 figures over the first 400 documents
+before and after, and P 0.8126 / R 0.9708 / F1 0.8847 either way. The TEI header
+confirms the new build ran (`revision 0.9.1-25-g460a4d522`); the only
+differences between the two runs are that label and the generation timestamp.
+Figures do carry many boxes (2 to 252, 99% on a single page), so the union is a
+genuine superset of the pairwise test, but on this corpus it admits no pair the
+pairwise test missed.
+
+The fix is kept: it matches the reference implementation's semantics and is
+covered by tests, but it is not the cause of the gap, which remains open. The
+next candidate is the build difference, since the paper's outputs come from
+`e56a51b17` and these from `3613fd1ff`, with `d7d4dd22c` (typed figures routed
+to body versus annex) in between.
 
 Consequence for the paper: none. The printed MS figures are what the shipped
 pipeline produces. Fixing `62335317c` would raise MS GROBID+PP precision toward
