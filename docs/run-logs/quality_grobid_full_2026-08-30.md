@@ -91,14 +91,28 @@ and the pairwise-versus-union difference, which looked like the answer, is not.
 **Tested and falsified.** The script compares the per-page *union* of each
 figure's boxes while the Java compared boxes pairwise, so a typed region between
 two panels can cover neither panel box by half. That was fixed in grobid
-`460a4d522` and the full Materials Science corpus re-run against it. The result
-is byte-identical figure output: 3,213 figures over the first 400 documents
-before and after, and P 0.8126 / R 0.9708 / F1 0.8847 either way. The TEI header
-confirms the new build ran (`revision 0.9.1-25-g460a4d522`); the only
-differences between the two runs are that label and the generation timestamp.
-Figures do carry many boxes (2 to 252, 99% on a single page), so the union is a
-genuine superset of the pairwise test, but on this corpus it admits no pair the
-pairwise test missed.
+`460a4d522` and the full Materials Science corpus re-run against it. Over the
+first 400 documents, `<body>` is identical in **400/400** and the figure count is
+3,213 either way, giving P 0.8126 / R 0.9708 / F1 0.8847 before and after. The
+TEI header confirms the new build ran (`revision 0.9.1-25-g460a4d522`). Figures
+carry many boxes (2 to 252, 99% on a single page), so the union is a genuine
+superset of the pairwise test, but on this corpus it admits no pair the pairwise
+test missed.
+
+Two runs of the same DL configuration are *not* bit-identical overall: `<back>`
+differs in 171 of those 400 documents while `<body>` differs in none. `<back>`
+is produced by the DeLFT models (`reference-segmenter`, `citation`), so this is
+run-to-run non-determinism in neural inference, not an effect of the fix, which
+can only touch figures. It does not reach any reported metric, since the
+evaluation scores `<body>` alone -- but DL runs are not reproducible byte for
+byte, which is worth knowing before anyone diffs two of them.
+
+**The precision gap is a different comparison.** It is not between these two
+runs, which agree, but between either of them and the paper's stored output,
+built at `e56a51b17` with the CRF configuration. That set carries 3,390
+non-table figures over the same 400 documents against our 3,213, and only 4 of
+400 files match after the header. Two variables separate them, build and engine,
+and neither has been isolated.
 
 The fix is kept: it matches the reference implementation's semantics and is
 covered by tests, but it is not the cause of the gap, which remains open. The
