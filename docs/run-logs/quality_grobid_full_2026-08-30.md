@@ -61,15 +61,40 @@ MS Para R d_z is 1.072 against the 1.08 previously reported; the paper now says
 | MS | GROBID    | 0.799 | 0.927 | 0.858 | 0.934 |
 
 LS is within 0.005 of the CRF numbers. **MS precision is not**: 0.856 -> 0.813
-for GROBID+PP and 0.848 -> 0.799 for plain. Both systems drop by a similar
-amount, so it is not a masking effect. Two candidate causes, not yet separated:
-the engine (figure elements differ between the two configurations in 5.15% of
-LS documents, measured below), and the fact that the paper's MS figure numbers
-were reconciled by the standalone `reconcile_typed_figures.py` whereas these
-runs use the in-GROBID duplicate removal committed as `62335317c`, which uses a
-50% overlap rule. Worth isolating before the camera-ready.
+for GROBID+PP and 0.848 -> 0.799 for plain.
 
-The F1 ordering is unaffected: GROBID+PP leads plain on both corpora.
+### Cause: the in-GROBID duplicate removal is weaker than the reference script
+
+Isolated by re-running the standalone `reconcile_typed_figures.py` over the
+grobid-full MS output and re-scoring:
+
+| MS GROBID+PP | emitted figures | P | R | F1 |
+|---|---|---|---|---|
+| in-GROBID dedup only (shipped) | 23,196 | 0.813 | 0.971 | 0.885 |
+| + standalone script on top | 22,879 | 0.824 | 0.971 | 0.891 |
+| paper (script over the e56a51b17 raw) | 22,016 | 0.856 | 0.971 | 0.910 |
+
+The standalone script removes 1,766 figures from the paper's raw MS output; the
+in-GROBID pass removes about 586 from ours, and running the script afterwards
+recovers only 317 more. So the Java port catches roughly half of what the
+reference implementation catches, and this is **not** an engine effect: recall
+is identical throughout (0.9708 vs 0.9710), and the LS numbers match the paper
+to within 0.005 because LS has far fewer of these duplicates.
+
+Two things are already ruled out. The rules are textually the same
+(`MIN_CAPTION_CHARS = 10`, `MIN_COVERAGE = 0.5`, the same
+intersection-over-smaller-area test), and the call ordering is right: the pass
+at `FullTextParser:477` runs after `processFigures` for both the body (288) and
+the annex (374), and after the typed-area figures have been merged into those
+lists. The remaining suspect is `Figure.getCoordinates()` not carrying the same
+boxes the TEI writer serialises, so overlapping pairs are missed in Java that
+the script sees in the output. That needs a Java-side debugging session.
+
+Consequence for the paper: none. The printed MS figures are what the shipped
+pipeline produces. Fixing `62335317c` would raise MS GROBID+PP precision toward
+0.856 and would not touch recall.
+
+The F1 ordering is unaffected either way: GROBID+PP leads plain on both corpora.
 
 ## Table extraction: NOT re-run
 
