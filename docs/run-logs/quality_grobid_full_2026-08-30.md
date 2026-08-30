@@ -107,12 +107,33 @@ can only touch figures. It does not reach any reported metric, since the
 evaluation scores `<body>` alone -- but DL runs are not reproducible byte for
 byte, which is worth knowing before anyone diffs two of them.
 
-**The precision gap is a different comparison.** It is not between these two
-runs, which agree, but between either of them and the paper's stored output,
-built at `e56a51b17` with the CRF configuration. That set carries 3,390
-non-table figures over the same 400 documents against our 3,213, and only 4 of
-400 files match after the header. Two variables separate them, build and engine,
-and neither has been isolated.
+**The precision gap is a different comparison, and it is the build.** It is not
+between these two runs, which agree, but between either of them and the paper's
+stored output, built at `e56a51b17`. Counting where figures and tables are
+actually serialised over the same 400 documents settles it:
+
+| build | body | back |
+|---|---|---|
+| `e56a51b17` (paper) | 449 figures, 2 tables, 3 cells | **2,941 figures, 826 tables** |
+| `3613fd1ff` (ours) | **3,137 figures, 828 tables, 50,472 cells** | 76 figures, 0 tables |
+
+The older build put almost every typed-area figure and table in the annex;
+`d7d4dd22c` ("typed areas: keep body figures in the body and annex figures in
+the annex") moved them to the body. That is why 83% of `<body>` blocks differ
+between the two, why the difference survives stripping figures, coordinates,
+attributes and citation markers, and why the emitted-figure set the precision
+denominator counts is not comparable across the two builds. The engine is a
+second-order effect here.
+
+What the engine does change sits outside the scored region: 12.5% fewer
+`<biblStruct>` (25,781 -> 22,549) and 13% fewer author entries (130,221 ->
+112,659) across 400 documents, from the DeLFT `reference-segmenter`, `citation`
+and name models. `teiHeader` differs in 100% of documents and `<back>` in 98%.
+
+Body text is barely affected by any of it, because the converter selects
+`tei:p[not(ancestor::tei:figure) and not(ancestor::tei:table)]`: over 800
+documents the scored text is identical in 76% and has mean NS 0.994. Paragraphs
+move by -0.5%, section heads by -0.2%, tables and funders by ~1%.
 
 The fix is kept: it matches the reference implementation's semantics and is
 covered by tests, but it is not the cause of the gap, which remains open. The
