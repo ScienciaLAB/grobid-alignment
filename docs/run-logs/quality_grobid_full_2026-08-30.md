@@ -114,3 +114,51 @@ To close this, restore under `evaluation/tableExtraction/data/`:
 plus the two TATR checkpoints in `configs/`
 (`pubtables1m_structure_detr_r18.pth`, `pubtables1m_detection_detr_r18.pth`).
 Re-running then costs one GROBID pass over those PDFs plus `run_eval.sh`.
+
+---
+
+# Addendum: training-data contamination removed, 2026-08-30 (evening)
+
+`data/data_contamination/grobid_training_overlap.csv` lists documents that
+appear in both an evaluation corpus and \texttt{GROBID}'s own training data,
+matched by DOI and PDF checksum. 17 fall in PMC_1943_lifescience; **none** in
+PMC_2595_chem_phy. All 17 are now excluded from every reported score.
+
+Applied to **all six systems**, not just ours, so the paired comparisons stay
+valid. Lexical and structural results carry `per_doc` entries keyed by `file`,
+so they were filtered and re-aggregated in place rather than re-run; the figure
+metric aggregates over documents and was genuinely re-run against a filtered
+TEI/JATS set. Materials Science is untouched (0 excluded).
+
+Bioinformatics n: 1,943 -> 1,926 for every system (MinerU 1,937 -> 1,920 and
+olmOCR 1,942 -> 1,925 on the lexical set, which already had their own failures).
+
+## Effect: negligible
+
+| Bioinformatics | all 1,943 | n = 1,926 |
+|---|---|---|
+| GROBID+PP NS | 0.9211 | 0.9209 |
+| GROBID NS | 0.8964 | 0.8961 |
+| GROBID+PP WER | 0.1326 | 0.1329 |
+| GROBID WER | 0.1670 | 0.1675 |
+| GROBID+PP Para R | 0.9036 | 0.9031 |
+
+The masked-versus-plain difference is unchanged: NS +0.0248 (was +0.0247),
+WER -0.0346 (was -0.0344, so the paper now says -0.035), Para P +0.0346.
+
+Figures move in the 4th decimal only; the single rounded change is plain
+GROBID precision, 0.711 -> 0.710.
+
+**No significance verdict flips.** Recomputed paired Wilcoxon, Holm-corrected:
+every marker in Table 3 holds, including the two section-order `ns` cells
+(LS p = 0.228, MS p = 0.126).
+
+## Caveat on the list itself
+
+The 17 rows are three out-of-order entries followed by a clean alphabetical run
+from `Acc_Chem_Res` to `BMC_Endocr_Disord`. That is the shape of a scan that
+stopped early rather than one that finished, and no scanner process was running
+when this was applied. If the list grows past `B`, every number here has to be
+recomputed. The filtering is scripted (`decontaminate.py` plus `decon_all.sh` in
+the session scratchpad) and takes about a minute, so a rerun is cheap; the
+figure re-run adds a few minutes.
