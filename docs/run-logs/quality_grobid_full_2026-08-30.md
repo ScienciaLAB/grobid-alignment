@@ -1,0 +1,91 @@
+# Quality re-evaluation on the GROBID *full* (deep-learning) image, 2026-08-30
+
+Companion to `cost_bench_grobid_full_2026-08-30.md`: the same four runs, scored
+with the paper's own pipeline (`convert_grobid_tei_xml.py` ->
+`evaluation_script.py --fast` -> `structure_eval.py`), plus
+`figure_caption_evaluation.py` and `compute_statistical_significance.py`.
+Baselines (Docling, MinerU, olmOCR, dots.ocr) are unchanged and reused.
+
+## Body text (Table 3)
+
+| corpus | system | NS | WER | Sec F1 | Sec tau | P->S | Para P | Para R |
+|---|---|---|---|---|---|---|---|---|
+| LS | GROBID+PP | 0.9211 | 0.1326 | 0.8664 | 0.9874 | 0.9706 | 0.8809 | 0.9036 |
+| LS | GROBID    | 0.8964 | 0.1670 | 0.8548 | 0.9871 | 0.9610 | 0.8464 | 0.8854 |
+| MS | GROBID+PP | 0.9105 | 0.1534 | 0.8459 | 0.9975 | 0.9803 | 0.8015 | 0.9100 |
+| MS | GROBID    | 0.8985 | 0.1682 | 0.8326 | 0.9971 | 0.9704 | 0.7682 | 0.8144 |
+
+Largest single change against the CRF numbers: MS Para R -0.0046. LS moves in
+the 4th decimal only.
+
+## The claim is unchanged
+
+The paper's argument is the *difference* between the two systems, and it barely
+moves. LS is identical to four decimals:
+
+| | grobid-full | CRF (paper) |
+|---|---|---|
+| LS NS | +0.0247 | +0.0247 |
+| LS WER | -0.0344 | -0.0344 |
+| LS Para P | +0.0345 | +0.0345 |
+| LS Para R | +0.0182 | +0.0182 |
+| MS NS | +0.0120 | +0.0128 |
+| MS WER | -0.0148 | -0.0157 |
+| MS Para P | +0.0333 | +0.0341 |
+| MS Para R | +0.0956 | +0.0965 |
+
+## Significance: no verdict flips
+
+Recomputed paired Wilcoxon, Holm-corrected. Every GROBID+PP vs GROBID verdict
+matches the markers already in Table 3, including the two `ns` cells:
+
+```
+LS  NS dz -0.477 p 2.4e-118 |  WER +0.481 2.3e-131 | SecF1 -0.213 8.9e-23
+    tau -0.030 p 0.228 ns   |  P->S -0.187 2.0e-21 | ParaP -0.454 1.6e-85
+    ParaR -0.391 1.1e-73
+MS  NS dz -0.403 p 4.6e-159 |  WER +0.390 7.5e-170 | SecF1 -0.316 6.4e-66
+    tau -0.037 p 0.126 ns   |  P->S -0.194 1.1e-32 | ParaP -0.630 4.9e-276
+    ParaR -1.072 p ~0
+```
+
+MS Para R d_z is 1.072 against the 1.08 previously reported; the paper now says
+1.07.
+
+## Figures
+
+| corpus | system | P | R | F1 | caption fidelity |
+|---|---|---|---|---|---|
+| LS | GROBID+PP | 0.709 | 0.855 | 0.775 | 0.912 |
+| LS | GROBID    | 0.711 | 0.726 | 0.718 | 0.903 |
+| MS | GROBID+PP | 0.813 | 0.971 | 0.885 | 0.956 |
+| MS | GROBID    | 0.799 | 0.927 | 0.858 | 0.934 |
+
+LS is within 0.005 of the CRF numbers. **MS precision is not**: 0.856 -> 0.813
+for GROBID+PP and 0.848 -> 0.799 for plain. Both systems drop by a similar
+amount, so it is not a masking effect. Two candidate causes, not yet separated:
+the engine (figure elements differ between the two configurations in 5.15% of
+LS documents, measured below), and the fact that the paper's MS figure numbers
+were reconciled by the standalone `reconcile_typed_figures.py` whereas these
+runs use the in-GROBID duplicate removal committed as `62335317c`, which uses a
+50% overlap rule. Worth isolating before the camera-ready.
+
+The F1 ordering is unaffected: GROBID+PP leads plain on both corpora.
+
+## Table extraction: NOT re-run
+
+`evaluation/tableExtraction/` holds only the derived `predictions_grobid.json`
+per dataset. The TEI, the PDFs and the four ground-truth sets (`pub`, `arx`,
+`brgm`, `idcar`) are not on disk, and the README sources the TEI from an
+expired SwissTransfer link. Those rows therefore remain CRF-derived, and the
+Table 4 caption now says so.
+
+The table model is Wapiti CRF in both configurations, so the effect should be
+small, but it is not nil: comparing DL against CRF on the same build over the
+1,943 LS documents, table elements are identical in 97.99% of documents (39
+differ) and figure elements in 94.85% (100 differ).
+
+To close this, restore under `evaluation/tableExtraction/data/`:
+`pub/`, `arx/`, `brgm/`, `idcar/`, each with `test/ html/ word/ pdfs/ images/`,
+plus the two TATR checkpoints in `configs/`
+(`pubtables1m_structure_detr_r18.pth`, `pubtables1m_detection_detr_r18.pth`).
+Re-running then costs one GROBID pass over those PDFs plus `run_eval.sh`.
