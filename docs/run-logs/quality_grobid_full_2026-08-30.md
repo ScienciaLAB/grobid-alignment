@@ -120,44 +120,40 @@ Re-running then costs one GROBID pass over those PDFs plus `run_eval.sh`.
 # Addendum: training-data contamination removed, 2026-08-30 (evening)
 
 `data/data_contamination/grobid_training_overlap.csv` resolves the evaluation
-corpora against GROBID's own training data by DOI and PDF checksum. The 17
-Bioinformatics rows fall into two groups:
+corpora against GROBID's own training data by DOI and PDF checksum. 17
+Bioinformatics articles overlap; Materials Science has none.
 
-- **3 with `annotated = yes`**, whose `grobid_models` column lists the models
-  trained on them, including `segmentation` and `fulltext` in two cases. These
-  are genuine contamination.
-- **14 with `annotated = no`** and an *empty* `grobid_models` column: the PDF
-  sits in the GROBID corpus but was never annotated, so no model saw a label
-  from it.
+**All 17 are excluded** from every reported score, and from **all six systems**
+rather than only ours, so the paired comparisons stay valid. Bioinformatics n:
+1,943 -> 1,926 (MinerU 1,937 -> 1,920 and olmOCR 1,942 -> 1,925 on the lexical
+set, which already carried their own failures). Materials Science is untouched.
 
-**Only the 3 annotated documents are excluded** (author's decision). Materials
-Science has no overlap of either kind and is untouched. Bioinformatics n:
-1,943 -> 1,940 for every system.
-
-Applied to **all six systems**, not just ours, so the paired comparisons stay
-valid. Lexical and structural results carry `per_doc` entries keyed by `file`
-and were filtered and re-aggregated in place; the figure metric aggregates over
+Lexical and structural results carry `per_doc` entries keyed by `file` and were
+filtered and re-aggregated in place; the figure metric aggregates over
 documents and was re-run against a filtered TEI/JATS set.
 
-## Effect: below the printed precision
+## Effect: negligible
 
-Every Bioinformatics cell in Table 3 is unchanged at four decimals except in
-the 4th place, and the masked-versus-plain differences are identical to the
-uncorrected run: NS +0.0247, WER -0.0344, Para P +0.0345, Para R +0.0182.
-Figures move by at most 0.0006 (GROBID+PP precision 0.7088 -> 0.7094).
+| Bioinformatics | 1,943 | 1,926 |
+|---|---|---|
+| GROBID+PP NS | 0.9211 | 0.9209 |
+| GROBID NS | 0.8964 | 0.8961 |
+| GROBID+PP WER | 0.1326 | 0.1329 |
+| GROBID WER | 0.1670 | 0.1675 |
+| GROBID+PP Para R | 0.9036 | 0.9031 |
+
+Masked-versus-plain differences: NS +0.0248, WER -0.0346 (the paper rounds to
+-0.035, previously -0.034), Para P +0.0346. Figures move in the 4th decimal;
+the only rounded change is plain GROBID precision, 0.711 -> 0.710.
 
 **No significance verdict flips.** Every marker in Table 3 holds, including the
-section-order `ns` cell (p = 0.228).
-
-For reference, excluding all 17 instead of 3 also changes nothing material: NS
-moves by at most 0.0003, WER by 0.0005, and no verdict flips there either.
+two section-order `ns` cells (LS p = 0.228, MS p = 0.126).
 
 ## Caveat on the list itself
 
-The 14 unannotated rows run alphabetically from `Acc_Chem_Res` to
-`BMC_Endocr_Disord` and stop, which is the shape of a scan that ended early
-rather than one that finished. That does not affect the 3 annotated rows used
-here, but if the scan is resumed and finds further *annotated* overlaps, the
-numbers need recomputing. The filtering is scripted (`decontaminate.py` plus
-`decon_all.sh` in the session scratchpad) and takes about a minute, with a few
-more for the figure re-run.
+The rows run alphabetically from `Acc_Chem_Res` to `BMC_Endocr_Disord` after
+three out-of-order entries, which is the shape of a scan that stopped early
+rather than one that finished. If the list grows past `B`, every number here
+has to be recomputed. The filtering is scripted (`decontaminate.py` plus
+`decon_all.sh` in the session scratchpad): about a minute, plus a few for the
+figure re-run.
