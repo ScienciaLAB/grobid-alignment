@@ -1,9 +1,14 @@
-import os
 import argparse
 import json
-import requests
-from pathlib import Path
+import os
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+import requests
+
+RETRIES = 6
+RETRY_BACKOFF = 10  # seconds, multiplied by the attempt number
 
 
 def process_document(pdf_path, json_dir, output_dir, api_url):
@@ -50,32 +55,43 @@ def process_document(pdf_path, json_dir, output_dir, api_url):
         data["typedAreas"] = typed_areas_param
 
     #  Send Request to HF space
-    try:
-        with open(pdf_path, "rb") as f:
-            files = {"input": (pdf_name, f, "application/pdf")}
+    # A busy GROBID answers 503 as soon as its worker pool is full, so a run
+    # that shares the service with another job needs to back off and retry
+    # rather than record the document as failed.
+    for attempt in range(RETRIES):
+        try:
+            with open(pdf_path, "rb") as f:
+                files = {"input": (pdf_name, f, "application/pdf")}
 
-            response = requests.post(
-                endpoint,
-                files=files,
-                data=data,
-                headers={"Accept": "application/xml"},
-                timeout=300,  # 5 minute timeout per file
-            )
+                response = requests.post(
+                    endpoint,
+                    files=files,
+                    data=data,
+                    headers={"Accept": "application/xml"},
+                    timeout=300,  # 5 minute timeout per file
+                )
 
-        # Handle Response
-        if response.status_code == 200:
-            output_file = os.path.join(output_dir, f"{file_stem}.tei.xml")
-            with open(output_file, "w", encoding="utf-8") as f:
-                f.write(response.text)
-            return True, None
+            # Handle Response
+            if response.status_code == 200:
+                output_file = os.path.join(output_dir, f"{file_stem}.tei.xml")
+                with open(output_file, "w", encoding="utf-8") as f:
+                    f.write(response.text)
+                return True, None
 
-        elif response.status_code == 204:
-            return False, "Grobid returned 204 (No content extracted)"
-        else:
-            return False, f"HTTP Error {response.status_code}"
+            elif response.status_code == 204:
+                return False, "Grobid returned 204 (No content extracted)"
+            elif response.status_code in (429, 500, 502, 503, 504):
+                error = f"HTTP Error {response.status_code}"
+            else:
+                return False, f"HTTP Error {response.status_code}"
 
-    except Exception as e:
-        return False, f"Connection failed: {str(e)}"
+        except Exception as e:
+            error = f"Connection failed: {str(e)}"
+
+        if attempt < RETRIES - 1:
+            time.sleep(RETRY_BACKOFF * (attempt + 1))
+
+    return False, f"{error} after {RETRIES} attempts"
 
 
 def main():
