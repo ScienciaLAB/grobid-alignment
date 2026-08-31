@@ -169,3 +169,114 @@ This table summarizes overlaps between the PMC evaluation set and the training d
 | DocLayNet        | 228        | 0                         | ✅ Clean  |
 | M6Doc            | XX,XXX     | 0                         | ✅ Clean  |
 | CDLA             | ------     | ---------                 | -------- |
+| grobid-training  | see below  | 19 documents (5 annotated) | ⚠️ Overlap — see [GROBID Training Data Overlap](#grobid-training-data-overlap-added-2026-08-30) |
+
+> Note: the four datasets above are training data for the *baseline* systems. `grobid-training` is the
+> training corpus of GROBID itself, the system under evaluation, and is analysed separately below.
+
+---
+
+## GROBID Training Data Overlap (added 2026-08-30)
+
+Unlike olmOCR / DocLayNet / M6Doc / CDLA above — which are training sets for the *baseline* systems — this section
+covers the training corpus of GROBID itself, i.e. the system under evaluation.
+
+- Dataset: https://huggingface.co/datasets/sciencialab/grobid-training (gated; 2,484 PDFs)
+- Annotations checked against: `grobid-trainer/resources/dataset` (9,706 TEI/XML files)
+- Machine-readable exclusion list: `data/data_contamination/grobid_training_overlap.csv`
+
+### Method
+
+Three independent signals, run over all 2,484 training PDFs against every evaluation set:
+
+1. **MD5** of every training PDF vs. every evaluation PDF.
+2. **Article DOI** from JATS `article-meta` (4,512 evaluation DOIs) vs. DOIs on pages 1-2 of the training PDFs.
+   Every hit was verified to be the article's own DOI, not a citation.
+3. **Normalized title** substring match (punctuation- and hyphenation-insensitive).
+
+DOI and title matching surfaced no document that MD5 had not already found, so the overlap is *exact file reuse*,
+rather than the same article in a different rendition. The dataset manifest's own identifiers (the `doi` and
+`biorxiv` sources, 403 derivable DOIs) yielded zero hits — the overlap sits entirely in the opaque
+`original-collection` IDs, so a manifest-only check finds nothing.
+
+Annotation status was then verified directly against the TEI files, not taken from the manifest flag:
+filename matching (prefix and substring) plus tag-stripped content search on title and DOI. Positive control:
+the five annotated documents were recovered (5/5 by DOI, 4/5 by title); the other fourteen returned zero hits
+by every signal.
+
+### Result: 19 overlapping documents
+
+| Evaluation set | Size | Overlapping | In GROBID training data |
+|----------------|------|-------------|-------------------------|
+| PMC_1943_lifescience   | 1,943 | 17 | 3 |
+| PMC_2595_chem_phy      | 2,595 | 0  | 0 |
+| mixed_sample           | 10    | 0  | 0 |
+| mixed_problematic_pdfs | 5     | 1  | 1 |
+| mixed_multilang_sample | 5     | 1  | 1 |
+| mixed_thesis           | 1     | 0  | 0 |
+
+**5 of the 19 carry hand-annotated training data.** The remaining 14 are unannotated PDFs that sit in the
+collection but feed no model — being in a PDF collection is not training.
+
+#### Annotated — must be excluded
+
+| Evaluation set | File | DOI | GROBID models |
+|----------------|------|-----|---------------|
+| PMC_1943_lifescience   | `J_Eval_Clin_Pract_2010_Dec_16(6)_1301-1308_jep0016-1301.pdf` | 10.1111/j.1365-2753.2009.01332.x | affiliation-address, fulltext, header, name-citation, name-header, reference-segmenter, segmentation, table |
+| PMC_1943_lifescience   | `PLoS_Genet_2011_May_5_7(5)_e1002065_pgen.1002065.pdf`        | 10.1371/journal.pgen.1002065     | affiliation-address, fulltext, header, name-header, segmentation, table |
+| PMC_1943_lifescience   | `Sex_Dev_2010_Sep_3_4(4-5)_213-224_sxd0004-0213.pdf`          | 10.1159/000314917                | name-header, reference-segmenter, segmentation |
+| mixed_multilang_sample | `document.pdf`                                                | 10.1371/journal.pone.0037835     | header, segmentation |
+| mixed_problematic_pdfs | `s41588-024-01785-9.pdf`                                      | 10.1038/s41588-024-01785-9       | segmentation |
+
+#### Unannotated — in the PDF collection only, no model exposure
+
+`Acc_Chem_Res_..._ar900286y`, `Addict_Biol_..._adb0016-0082`, `Am_J_Kidney_Dis_..._main`,
+`Am_J_Obstet_Gynecol_..._main`, `Anaesthesia_..._anae0065-1153`, `Anal_Biochem_..._main`,
+`Anim_Behav_..._main`, `Ann_Epidemiol_..._main`, `Ann_Gen_Hosp_Psychiatry_..._1475-2832-3-10`,
+`Aphasiology_..._paph24-188`, `Appl_Radiat_Isot_..._main`, `Artif_Intell_..._main`,
+`Auton_Neurosci_..._main`, `BMC_Endocr_Disord_..._1472-6823-11-11` (all PMC_1943_lifescience;
+full filenames in the CSV).
+
+### Per-model exposure
+
+Denominators are distinct documents among the annotated `.tei.xml` files, counted from the TEI tree
+(not from the dataset manifest, whose PDF counts are lower for several models).
+
+| Model | Overlap | Docs in training data | Share |
+|-------|---------|-----------------------|-------|
+| table               | 2 | 22    | 9.09% |
+| name-citation       | 1 | 15    | 6.67% |
+| reference-segmenter | 2 | 128   | 1.56% |
+| fulltext            | 2 | 207   | 0.97% |
+| segmentation        | 5 | 944   | 0.53% |
+| header              | 3 | 855   | 0.35% |
+| name-header         | 3 | 1,134 | 0.26% |
+| affiliation-address | 2 | 1,128 | 0.18% |
+| figure, citation, date, shorttext, acknowledgment, funding-acknowledgement | 0 | — | clean |
+
+### Decision
+
+**Skip the 5 annotated documents in all reported evaluations.** Filter on
+`data/data_contamination/grobid_training_overlap.csv` where `annotated == yes`.
+
+Rationale for the asymmetry between the two framings, both of which should be stated in the paper:
+
+- *From the evaluation side* the effect is negligible — 3/1,943 documents in PMC_1943_lifescience,
+  0/2,595 in PMC_2595_chem_phy. Corpus-level scores do not move meaningfully.
+- *From the training side* it is not negligible for the small models. `table` (22 documents) and
+  `name-citation` (15) are tiny, so a single shared document is a meaningful fraction of what they saw.
+  The full-text/structure evaluation leans on `segmentation`, `fulltext` and `header`, where exposure
+  is 0.53%, 0.97% and 0.35%.
+
+The 14 unannotated documents need no action.
+
+### Notes and caveats
+
+- `raw/` files under the TEI tree are unannotated feature dumps, not training data. `pgen.1002065` has a
+  `reference-segmenter/corpus/raw` entry with no corresponding TEI, and is therefore correctly *not* counted
+  as reference-segmenter training data.
+- `evaluation/raw/` is a near-duplicate of `corpus/raw` (160 of 162 files shared, only 5 TEI), so it is not a
+  held-out annotated split and appearances there carry no additional meaning.
+- 5 of the 2,484 training PDFs yielded no extractable text and are covered by the MD5 signal only.
+- MD5 cannot detect the same article present as a different file rendition; the DOI and title passes found no
+  such case, but this remains the residual limitation.
