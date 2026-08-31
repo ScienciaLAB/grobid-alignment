@@ -61,6 +61,13 @@ LADaS uses a different taxonomy (36 classes) focused on historical and complex l
 | `MarginTextZone-Notes` | **Footnote (2)** | Margin notes are treated as footnotes. |
 | `AdvertisementZone`, `DigitizationArtefactZone`, `StampZone` | **(Ignored)** | Excluded from evaluation to prevent False Positives. |
 
+## Mask quality vs. an oracle detector
+
+mAP scores detection; it does not score how well a detector serves the masking
+pipeline. [oracle-mask.md](oracle-mask.md) compares each detector against the
+mask DocLayNet's ground truth would produce — how much of the "must be hidden"
+area it covers, and how much body text it destroys.
+
 ## Evaluation Metrics
 
 ### A. Quality Metrics (Detection Accuracy)
