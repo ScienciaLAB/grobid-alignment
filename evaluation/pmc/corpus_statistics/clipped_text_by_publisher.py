@@ -13,7 +13,9 @@ Science corpus, so the rate is reported within era buckets as well.
 Usage:
     python clipped_text_by_publisher.py --jats DIR --pre DIR --post DIR
 """
-import argparse, os, re
+import argparse
+import os
+import re
 from collections import defaultdict
 
 RX_PUB = re.compile(rb"<publisher-name[^>]*>(.*?)</publisher-name>", re.S)
