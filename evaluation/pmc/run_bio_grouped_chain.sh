@@ -14,13 +14,13 @@ R=/data/workspace/lfoppiano/grobid/grobid-alignment
 cd "$R"
 export PYTHONPATH="$R"
 
-MAT_OUT="$R/data/fulltext-evaluation/202603_PMC_2595_chem_phy/output/Grobid+PP-clipfix-grouped/raw"
+MAT_OUT="$R/data/fulltext-evaluation/202603_PMC_2595_chem_phy/output/Grobid+PP/raw"
 BIO="$R/data/fulltext-evaluation/202512_PMC_1943_lifescience/output"
 BIO_PDF="$R/data/sources/PMC_1943_lifescience/pdf"
 PADDLE_PY="$R/lm-inference/.venv-paddle/bin/python"
 
 echo "[$(date +%H:%M)] waiting for the Materials run to finish ..."
-while pgrep -f "run_grobid_typed_areas.py.*Grobid+PP-clipfix-grouped" >/dev/null; do
+while pgrep -f "run_grobid_typed_areas.py.*Grobid+PP" >/dev/null; do
   sleep 60
 done
 echo "[$(date +%H:%M)] Materials done: $(ls "$MAT_OUT" | wc -l) TEI files"
@@ -43,9 +43,9 @@ echo "[$(date +%H:%M)] building grouped masks ..."
 
 # 3. GROBID with the new masks
 echo "[$(date +%H:%M)] GROBID inference ..."
-mkdir -p "$BIO/Grobid+PP-clipfix-grouped/raw"
+mkdir -p "$BIO/Grobid+PP/raw"
 python evaluation/pmc/inference/run_grobid_typed_areas.py \
     "$BIO_PDF" "$BIO/paddle/masks-grouped" \
-    --url http://localhost:8070 -o "$BIO/Grobid+PP-clipfix-grouped/raw" -w 8 | tail -4
+    --url http://localhost:8070 -o "$BIO/Grobid+PP/raw" -w 8 | tail -4
 
-echo "[$(date +%H:%M)] BIO CHAIN COMPLETE: $(ls "$BIO/Grobid+PP-clipfix-grouped/raw" | wc -l) TEI files"
+echo "[$(date +%H:%M)] BIO CHAIN COMPLETE: $(ls "$BIO/Grobid+PP/raw" | wc -l) TEI files"

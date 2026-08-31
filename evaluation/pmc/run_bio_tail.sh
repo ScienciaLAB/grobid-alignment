@@ -11,13 +11,13 @@ set -uo pipefail
 R=/data/workspace/lfoppiano/grobid/grobid-alignment
 cd "$R"; export PYTHONPATH="$R"
 
-BIO="$R/data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid+PP-clipfix-grouped"
+BIO="$R/data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid+PP"
 MASKS="$R/data/fulltext-evaluation/202512_PMC_1943_lifescience/output/paddle/masks-grouped"
 PDF="$R/data/sources/PMC_1943_lifescience/pdf"
 GOLD_TXT="$R/data/sources/PMC_1943_lifescience/txt"
 GOLD_JATS="$R/data/sources/PMC_1943_lifescience/jats"
-OUT="$R/evaluation/pmc/results/grouped"
-FIG="$R/evaluation/pmc/results/figures"
+OUT="$R/evaluation/pmc/results/eacl/body-text"
+FIG="$R/evaluation/pmc/results/eacl/figures"
 mkdir -p "$BIO/raw" "$OUT" "$FIG"
 
 if ! curl -s -m 10 http://localhost:8070/api/isalive | grep -q true; then
@@ -37,12 +37,10 @@ echo "[$(date +%H:%M)] reconciling typed/native figures ..."
 python evaluation/pmc/output-processing/reconcile_typed_figures.py \
     -i "$BIO/raw" -o "$BIO/raw-reconciled"
 
-for tag in raw raw-reconciled; do
-  echo "[$(date +%H:%M)] === figure eval: $tag ==="
-  python evaluation/pmc/figure_caption_evaluation.py "$GOLD_JATS" "$BIO/$tag" \
-     --suffix .tei.xml --label "LIFE-SCI GROBID+PP grouped ($tag)" \
-     --json "$FIG/pmc_oa_2000_grobid_pp_grouped_${tag}_figcap.json" | tail -14
-done
+echo "[$(date +%H:%M)] === figure eval: reconciled ==="
+python evaluation/pmc/figure_caption_evaluation.py "$GOLD_JATS" "$BIO/raw-reconciled" \
+   --suffix .tei.xml --label "LIFE-SCI GROBID+PP (EACL)" \
+   --json "$FIG/pmc_oa_2000_grobid_pp_figcap.json" | tail -14
 
 echo "[$(date +%H:%M)] TEI -> txt ..."
 mkdir -p "$BIO/txt"
@@ -50,9 +48,9 @@ python evaluation/pmc/output-processing/convert_grobid_tei_xml.py -i "$BIO/raw" 
 
 echo "[$(date +%H:%M)] lexical ..."
 python evaluation/pmc/evaluation_script.py "$GOLD_TXT" "$BIO/txt" \
-    --output "$OUT/pmc_oa_2000_grobid_pp_grouped_eval_fast.json" --fast --workers 10 | tail -2
+    --output "$OUT/pmc_oa_2000_grobid_pp_eval.json" --fast --workers 10 | tail -2
 echo "[$(date +%H:%M)] structural ..."
 python evaluation/pmc/structure_eval.py "$GOLD_TXT" "$BIO/txt" \
-    --out "$OUT/pmc_oa_2000_grobid_pp_grouped_struct.json" --workers 10 | tail -12
+    --out "$OUT/pmc_oa_2000_grobid_pp_struct.json" --workers 10 | tail -12
 
 echo "[$(date +%H:%M)] BIO TAIL COMPLETE"
