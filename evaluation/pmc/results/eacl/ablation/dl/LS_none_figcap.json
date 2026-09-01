@@ -1,0 +1,66 @@
+{
+  "label": "LS_none",
+  "documents": 1943,
+  "tei_figures": 6458,
+  "tei_figures_all": 7178,
+  "tei_figures_captionless": 720,
+  "by_kind": {
+    "all": {
+      "gold_figures": 7025,
+      "recall@0.70": 0.7261,
+      "recall@0.90": 0.6894,
+      "caption_fidelity_matched": 0.9028,
+      "mean_sim_all": 0.7428
+    },
+    "figure": {
+      "gold_figures": 6976,
+      "recall@0.70": 0.7261,
+      "recall@0.90": 0.6892,
+      "caption_fidelity_matched": 0.9031,
+      "mean_sim_all": 0.7427
+    },
+    "scheme": {
+      "gold_figures": 49,
+      "recall@0.70": 0.7347,
+      "recall@0.90": 0.7143,
+      "caption_fidelity_matched": 0.8646,
+      "mean_sim_all": 0.7588
+    }
+  },
+  "prf_emitted": {
+    "0.70": {
+      "tp": 5101,
+      "fp": 2077,
+      "fn": 1924,
+      "precision": 0.7106,
+      "recall": 0.7261,
+      "f1": 0.7183
+    },
+    "0.90": {
+      "tp": 4843,
+      "fp": 2335,
+      "fn": 2182,
+      "precision": 0.6747,
+      "recall": 0.6894,
+      "f1": 0.682
+    }
+  },
+  "prf_captioned": {
+    "0.70": {
+      "tp": 5101,
+      "fp": 1357,
+      "fn": 1924,
+      "precision": 0.7899,
+      "recall": 0.7261,
+      "f1": 0.7567
+    },
+    "0.90": {
+      "tp": 4843,
+      "fp": 1615,
+      "fn": 2182,
+      "precision": 0.7499,
+      "recall": 0.6894,
+      "f1": 0.7184
+    }
+  }
+}
