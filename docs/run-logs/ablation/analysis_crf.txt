@@ -1,0 +1,122 @@
+
+===== LS  (n = 1926 documents, all four arms) =====
+
+arm                                      NS      WER   Sec F1  Sec tau     P->S   Para P   Para R
+-------------------------------------------------------------------------------------------------
+A  plain GROBID                      0.8960   0.1676   0.8558   0.9871   0.9612   0.8461   0.8850
+P  + paratext masked                 0.8982   0.1650   0.8616   0.9871   0.9680   0.8553   0.8854
+B  + fig/tab masked (no routing)     0.9206   0.1332   0.8673   0.9874   0.9709   0.8800   0.9037
+C  + fig/tab routed  = GROBID+PP     0.9208   0.1330   0.8673   0.9874   0.9709   0.8807   0.9033
+
+Paired contrasts (Wilcoxon signed-rank, Holm-corrected within metric; d_z = Cohen's d_z)
+
+  NS (higher better)
+    paratext masking   none     ->paratext   d=+0.0023  d_z=+0.090  p=5.62e-37 *   n=1926  improved=23.9%
+    fig/tab masking    paratext ->maskonly   d=+0.0224  d_z=+0.485  p=8.90e-105 *   n=1926  improved=60.4%
+    routing            maskonly ->grouped    d=+0.0002  d_z=+0.057  p=3.63e-06 *   n=1926  improved=6.5%
+    full extension     none     ->grouped    d=+0.0249  d_z=+0.479  p=1.54e-118 *   n=1926  improved=64.7%
+
+  WER (lower better)
+    paratext masking   none     ->paratext   d=-0.0026  d_z=-0.098  p=6.16e-39 *   n=1926  improved=24.1%
+    fig/tab masking    paratext ->maskonly   d=-0.0318  d_z=-0.474  p=1.25e-117 *   n=1926  improved=61.3%
+    routing            maskonly ->grouped    d=-0.0002  d_z=-0.049  p=5.74e-06 *   n=1926  improved=6.5%
+    full extension     none     ->grouped    d=-0.0346  d_z=-0.484  p=5.10e-132 *   n=1926  improved=65.9%
+
+  Sec F1 (higher better)
+    paratext masking   none     ->paratext   d=+0.0057  d_z=+0.154  p=7.85e-16 *   n=1926  improved=12.0%
+    fig/tab masking    paratext ->maskonly   d=+0.0058  d_z=+0.142  p=1.71e-09 *   n=1926  improved=21.4%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.000  p=1.00e+00 ns  n=1926  improved=0.0%
+    full extension     none     ->grouped    d=+0.0115  d_z=+0.218  p=1.50e-23 *   n=1926  improved=27.4%
+
+  Sec tau (higher better)
+    paratext masking   none     ->paratext   d=-0.0000  d_z=-0.010  p=1.00e+00 ns  n=1895  improved=0.5%
+    fig/tab masking    paratext ->maskonly   d=+0.0003  d_z=+0.042  p=3.39e-01 ns  n=1895  improved=1.3%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.000  p=1.00e+00 ns  n=1895  improved=0.0%
+    full extension     none     ->grouped    d=+0.0003  d_z=+0.033  p=3.79e-01 ns  n=1895  improved=1.6%
+
+  P->S (higher better)
+    paratext masking   none     ->paratext   d=+0.0069  d_z=+0.199  p=2.46e-20 *   n=1911  improved=6.4%
+    fig/tab masking    paratext ->maskonly   d=+0.0029  d_z=+0.073  p=1.17e-06 *   n=1910  improved=11.8%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.016  p=6.86e-01 ns  n=1910  improved=0.1%
+    full extension     none     ->grouped    d=+0.0097  d_z=+0.187  p=8.05e-22 *   n=1910  improved=17.0%
+
+  Para P (higher better)
+    paratext masking   none     ->paratext   d=+0.0092  d_z=+0.233  p=3.01e-35 *   n=1926  improved=16.1%
+    fig/tab masking    paratext ->maskonly   d=+0.0248  d_z=+0.367  p=1.38e-54 *   n=1926  improved=52.7%
+    routing            maskonly ->grouped    d=+0.0007  d_z=+0.090  p=6.10e-06 *   n=1926  improved=3.3%
+    full extension     none     ->grouped    d=+0.0346  d_z=+0.454  p=6.69e-85 *   n=1926  improved=59.2%
+
+  Para R (higher better)
+    paratext masking   none     ->paratext   d=+0.0004  d_z=+0.017  p=7.89e-01 ns  n=1926  improved=2.8%
+    fig/tab masking    paratext ->maskonly   d=+0.0183  d_z=+0.458  p=2.23e-81 *   n=1926  improved=42.2%
+    routing            maskonly ->grouped    d=-0.0004  d_z=-0.090  p=5.14e-04 !   n=1926  improved=0.2%
+    full extension     none     ->grouped    d=+0.0183  d_z=+0.392  p=6.20e-74 *   n=1926  improved=42.7%
+
+  Figure recovery (caption-matched, threshold 0.70)
+    arm                                      P       R      F1  fidelity  TEI figs
+    A  plain GROBID                      0.711   0.725   0.718     0.903      7163
+    P  + paratext masked                 0.731   0.730   0.731     0.915      7011
+    B  + fig/tab masked (no routing)     0.177   0.104   0.131     0.552      4117
+    C  + fig/tab routed  = GROBID+PP     0.710   0.855   0.775     0.911      8457
+
+
+===== MS  (n = 2595 documents, all four arms) =====
+
+arm                                      NS      WER   Sec F1  Sec tau     P->S   Para P   Para R
+-------------------------------------------------------------------------------------------------
+A  plain GROBID                      0.9017   0.1655   0.8332   0.9971   0.9706   0.7671   0.8181
+P  + paratext masked                 0.9018   0.1654   0.8339   0.9971   0.9727   0.7677   0.8181
+B  + fig/tab masked (no routing)     0.9146   0.1496   0.8478   0.9974   0.9806   0.8012   0.9148
+C  + fig/tab routed  = GROBID+PP     0.9145   0.1498   0.8478   0.9974   0.9806   0.8012   0.9146
+
+Paired contrasts (Wilcoxon signed-rank, Holm-corrected within metric; d_z = Cohen's d_z)
+
+  NS (higher better)
+    paratext masking   none     ->paratext   d=+0.0002  d_z=+0.037  p=1.31e-04 *   n=2595  improved=1.2%
+    fig/tab masking    paratext ->maskonly   d=+0.0128  d_z=+0.418  p=1.22e-175 *   n=2595  improved=56.1%
+    routing            maskonly ->grouped    d=-0.0001  d_z=-0.058  p=6.36e-03 !   n=2595  improved=0.9%
+    full extension     none     ->grouped    d=+0.0128  d_z=+0.414  p=8.58e-173 *   n=2595  improved=56.3%
+
+  WER (lower better)
+    paratext masking   none     ->paratext   d=-0.0001  d_z=-0.037  p=5.65e-05 *   n=2595  improved=1.2%
+    fig/tab masking    paratext ->maskonly   d=-0.0158  d_z=-0.387  p=2.78e-184 *   n=2595  improved=56.1%
+    routing            maskonly ->grouped    d=+0.0001  d_z=+0.050  p=1.78e-02 !   n=2595  improved=1.0%
+    full extension     none     ->grouped    d=-0.0158  d_z=-0.385  p=1.56e-181 *   n=2595  improved=56.2%
+
+  Sec F1 (higher better)
+    paratext masking   none     ->paratext   d=+0.0007  d_z=+0.119  p=1.03e-08 *   n=2595  improved=1.7%
+    fig/tab masking    paratext ->maskonly   d=+0.0139  d_z=+0.311  p=4.43e-66 *   n=2595  improved=20.8%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.000  p=1.00e+00 ns  n=2595  improved=0.0%
+    full extension     none     ->grouped    d=+0.0146  d_z=+0.325  p=7.59e-72 *   n=2595  improved=22.1%
+
+  Sec tau (higher better)
+    paratext masking   none     ->paratext   d=+0.0000  d_z=+0.000  p=1.00e+00 ns  n=2334  improved=0.0%
+    fig/tab masking    paratext ->maskonly   d=+0.0003  d_z=+0.033  p=4.33e-01 ns  n=2334  improved=0.5%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.000  p=1.00e+00 ns  n=2334  improved=0.0%
+    full extension     none     ->grouped    d=+0.0003  d_z=+0.033  p=4.33e-01 ns  n=2334  improved=0.5%
+
+  P->S (higher better)
+    paratext masking   none     ->paratext   d=+0.0022  d_z=+0.108  p=1.55e-07 *   n=2560  improved=1.5%
+    fig/tab masking    paratext ->maskonly   d=+0.0079  d_z=+0.167  p=1.26e-28 *   n=2560  improved=16.5%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.005  p=1.00e+00 ns  n=2560  improved=0.0%
+    full extension     none     ->grouped    d=+0.0101  d_z=+0.196  p=2.27e-35 *   n=2560  improved=17.8%
+
+  Para P (higher better)
+    paratext masking   none     ->paratext   d=+0.0005  d_z=+0.110  p=3.19e-08 *   n=2595  improved=1.7%
+    fig/tab masking    paratext ->maskonly   d=+0.0336  d_z=+0.612  p=4.52e-274 *   n=2595  improved=74.2%
+    routing            maskonly ->grouped    d=+0.0000  d_z=+0.008  p=9.66e-01 ns  n=2595  improved=0.5%
+    full extension     none     ->grouped    d=+0.0341  d_z=+0.621  p=2.25e-276 *   n=2595  improved=74.6%
+
+  Para R (higher better)
+    paratext masking   none     ->paratext   d=-0.0000  d_z=-0.006  p=8.59e-01 ns  n=2595  improved=0.2%
+    fig/tab masking    paratext ->maskonly   d=+0.0968  d_z=+1.082  p=0.00e+00 *   n=2595  improved=76.6%
+    routing            maskonly ->grouped    d=-0.0003  d_z=-0.077  p=2.23e-04 !   n=2595  improved=0.0%
+    full extension     none     ->grouped    d=+0.0965  d_z=+1.078  p=0.00e+00 *   n=2595  improved=76.4%
+
+  Figure recovery (caption-matched, threshold 0.70)
+    arm                                      P       R      F1  fidelity  TEI figs
+    A  plain GROBID                      0.846   0.934   0.888     0.940     21452
+    P  + paratext masked                 0.846   0.934   0.888     0.940     21449
+    B  + fig/tab masked (no routing)     0.154   0.091   0.115     0.629     11434
+    C  + fig/tab routed  = GROBID+PP     0.851   0.971   0.907     0.956     22143
+

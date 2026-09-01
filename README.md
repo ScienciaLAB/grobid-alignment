@@ -47,6 +47,7 @@ pip install -e ".[dev]"
 - [Layout detection results](docs/layout-detection/readme.md) — per-category AP scores and confusion matrices
 - [Oracle-mask analysis](docs/layout-detection/oracle-mask.md) — detector vs. ground-truth masks: coverage, precision and body-text damage
 - [End-to-end oracle mask](docs/layout-detection/oracle-mask-endtoend.md) — is detector quality the bottleneck? (PubLayNet GT boxes + PMC gold text)
+- [Component ablation](docs/component-ablation.md) — masking vs. routing: which half of the mechanism produces the gain?
 - [Data contamination analysis](docs/data-contamination.md) — DOI overlap between evaluation and training sets
 - [Equations extraction](docs/equations/readme.md) and [Tables extraction](docs/tables/readme.md) — experimental results
 
