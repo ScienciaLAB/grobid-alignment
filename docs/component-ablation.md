@@ -31,7 +31,11 @@ the same documents. Arms differ *only* in the typed-area payload:
 
 A->C reproduces the deployed extension and serves as a control against Table 3.
 Masks derive from the same caption-anchored PP-DocLayout-L output the paper
-uses, so the three masking arms withhold *identical* token sets.
+uses, so the three masking arms withhold *identical* token sets. All four
+payloads are stored in the data repository; the three variants are deterministic
+derivations of `masks-grouped`, produced by
+`evaluation/pmc/make_ablation_masks.py`, which the runner calls if they are
+absent.
 
 Corpora: Bioinformatics (1,943 PDFs, 1,926 after DOI decontamination) and
 Materials Science (2,595). 8 runs, 18,152 document passes, **zero failures**.
