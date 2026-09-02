@@ -12,7 +12,13 @@ Writes:
   gt_subset.json     v1.5 annotations restricted to the subset
   acad_pdf/          the 129 source PDFs
 """
-import argparse, collections, json, os, subprocess, urllib.parse
+
+import argparse
+import collections
+import json
+import os
+import subprocess
+import urllib.parse
 
 BASE = "https://huggingface.co/datasets/opendatalab/OmniDocBench"
 
@@ -34,16 +40,39 @@ def main():
         fetch(BASE + "/resolve/main/OmniDocBench.json", ann)
     d = json.load(open(ann))
 
-    listing = json.loads(subprocess.run(
-        ["curl", "-s", "-m", "60", BASE + "/api/../../api/datasets/opendatalab/"
-         "OmniDocBench/tree/v1_0/ori_pdfs?limit=1000"],
-        capture_output=True, text=True).stdout or "[]")
+    listing = json.loads(
+        subprocess.run(
+            [
+                "curl",
+                "-s",
+                "-m",
+                "60",
+                BASE + "/api/../../api/datasets/opendatalab/"
+                "OmniDocBench/tree/v1_0/ori_pdfs?limit=1000",
+            ],
+            capture_output=True,
+            text=True,
+        ).stdout
+        or "[]"
+    )
     if not listing:  # the api path above is awkward to build; use the plain one
-        listing = json.loads(subprocess.run(
-            ["curl", "-s", "-m", "60",
-             "https://huggingface.co/api/datasets/opendatalab/OmniDocBench"
-             "/tree/v1_0/ori_pdfs?limit=1000"], capture_output=True, text=True).stdout)
-    stems = {os.path.basename(x["path"])[:-4] for x in listing if x["path"].endswith(".pdf")}
+        listing = json.loads(
+            subprocess.run(
+                [
+                    "curl",
+                    "-s",
+                    "-m",
+                    "60",
+                    "https://huggingface.co/api/datasets/opendatalab/OmniDocBench"
+                    "/tree/v1_0/ori_pdfs?limit=1000",
+                ],
+                capture_output=True,
+                text=True,
+            ).stdout
+        )
+    stems = {
+        os.path.basename(x["path"])[:-4] for x in listing if x["path"].endswith(".pdf")
+    }
 
     sub = []
     for p in d:
@@ -55,8 +84,12 @@ def main():
 
     json.dump(sub, open(os.path.join(a.output, "gt_subset.json"), "w"))
     print("subset pages:", len(sub))
-    print("languages:", collections.Counter(
-        p["page_info"]["page_attribute"].get("language") for p in sub))
+    print(
+        "languages:",
+        collections.Counter(
+            p["page_info"]["page_attribute"].get("language") for p in sub
+        ),
+    )
 
     for p in sub:
         stem = p["page_info"]["image_path"].rsplit(".", 1)[0]
