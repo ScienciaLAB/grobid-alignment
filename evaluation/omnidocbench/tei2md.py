@@ -5,11 +5,20 @@ by blank lines because OmniDocBench's md_tex_filter splits predictions on
 '\n\n'. Applied identically to the plain and +PP arms, so any difference in
 the scores comes from GROBID, not from the conversion.
 """
-import glob, html, os, re, sys
+
+import glob
+import html
+import os
+import re
+import sys
 from lxml import etree
 
 NS = {"t": "http://www.tei-c.org/ns/1.0"}
-Q = lambda e: etree.QName(e).localname
+
+
+def Q(el):
+    """Local name of an element's tag, without the TEI namespace."""
+    return etree.QName(el).localname
 
 
 def txt(el):
@@ -66,7 +75,11 @@ def convert(path):
             tag = Q(el)
             if tag == "head" and Q(el.getparent()) == "div":
                 add(txt(el))
-            elif tag == "p" and el.getparent() is not None and Q(el.getparent()) in ("div", "note"):
+            elif (
+                tag == "p"
+                and el.getparent() is not None
+                and Q(el.getparent()) in ("div", "note")
+            ):
                 anc = {Q(a) for a in el.iterancestors()}
                 if "figure" not in anc:
                     add(txt(el))
@@ -75,8 +88,11 @@ def convert(path):
                 if f:
                     add("$$" + f + "$$")
             elif tag == "figure":
-                cap = " ".join(x for x in [txt(el.find("t:head", NS)),
-                                           txt(el.find("t:figDesc", NS))] if x)
+                cap = " ".join(
+                    x
+                    for x in [txt(el.find("t:head", NS)), txt(el.find("t:figDesc", NS))]
+                    if x
+                )
                 if el.get("type") == "table":
                     tbl = el.find("t:table", NS)
                     h = table_html(tbl) if tbl is not None else ""
