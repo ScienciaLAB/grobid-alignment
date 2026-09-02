@@ -39,6 +39,14 @@ run_corpus() { # <tag> <corpus_dir> <pdf_dir> <gold_txt> <jats_dir>
   done
 }
 
+# Mask payloads: all four are tracked in the data repo. The three ablation
+# variants are deterministic derivations of the deployed `masks-grouped`
+# output, regenerated here if a checkout does not carry them.
+for corpus in 202512_PMC_1943_lifescience 202603_PMC_2595_chem_phy; do
+  P="$R/data/fulltext-evaluation/$corpus/output/paddle"
+  [ -d "$P/masks-maskonly" ] || python evaluation/pmc/make_ablation_masks.py "$P/masks-grouped"
+done
+
 echo "=== DL ABLATION START $(date) ==="
 run_corpus LS "$R/data/fulltext-evaluation/202512_PMC_1943_lifescience" \
               "$R/data/sources/PMC_1943_lifescience/pdf" \
