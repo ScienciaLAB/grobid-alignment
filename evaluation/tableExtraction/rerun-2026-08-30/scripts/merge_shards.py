@@ -16,7 +16,7 @@ BENCH = "/Volumes/ExtremePro/sciencialab/grobid-alignment-project/table-extracti
 sys.path.insert(0, os.path.join(BENCH, "src"))
 sys.path.append(os.path.join(BENCH, "detr"))
 
-from evaluation.evaluator_opt import Evaluator, RankEntry
+from evaluation.evaluator_opt import Evaluator, RankEntry  # noqa: E402
 
 
 def main():
