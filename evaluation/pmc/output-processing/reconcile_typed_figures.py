@@ -69,8 +69,7 @@ def page_boxes(tag):
         box = (x, y, x + w, y + h)
         if page in per:
             a, b, c, d = per[page]
-            per[page] = (min(a, box[0]), min(b, box[1]),
-                         max(c, box[2]), max(d, box[3]))
+            per[page] = (min(a, box[0]), min(b, box[1]), max(c, box[2]), max(d, box[3]))
         else:
             per[page] = box
     return per
@@ -128,7 +127,8 @@ def reconcile(xml):
 
 def main():
     ap = argparse.ArgumentParser(
-        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("-i", "--input", required=True)
     ap.add_argument("-o", "--output", required=True)
     ap.add_argument("--suffix", default=".tei.xml")
@@ -142,8 +142,9 @@ def main():
         out, stats = reconcile(xml)
         for k in tot:
             tot[k] += stats[k]
-        with open(os.path.join(a.output, os.path.basename(src)), "w",
-                  encoding="utf-8") as f:
+        with open(
+            os.path.join(a.output, os.path.basename(src)), "w", encoding="utf-8"
+        ) as f:
             f.write(out)
     print(f"{len(files)} files -> {a.output}")
     print(f"  dropped captionless duplicate figures: {tot['dropped']}")

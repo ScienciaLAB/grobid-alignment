@@ -261,9 +261,15 @@ def main():
                 f"{r['mean_sim_all']:13.3f}"
             )
     for key, title in (
-        ("prf_emitted", "figure-extraction P/R/F1  [FP = ALL emitted non-table figures]"),
-        ("prf_captioned", "caption-binding P/R/F1    [FP = caption-bearing only; "
-                          "captionless output excluded -- not extraction precision]"),
+        (
+            "prf_emitted",
+            "figure-extraction P/R/F1  [FP = ALL emitted non-table figures]",
+        ),
+        (
+            "prf_captioned",
+            "caption-binding P/R/F1    [FP = caption-bearing only; "
+            "captionless output excluded -- not extraction precision]",
+        ),
     ):
         print(f"  {title}")
         print(
