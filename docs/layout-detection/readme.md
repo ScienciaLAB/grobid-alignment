@@ -53,9 +53,9 @@ LADaS uses a different taxonomy (36 classes) focused on historical and complex l
 | `FigureZone`, `GraphicZone`, `GraphicZone-Part`, `GraphicZone-TextualContent` | **Picture (7)** | Groups all graphical elements. |
 | `MainZone-P`, `MainZone-Date`, `MainZone-Signature`, `MainZone-Entry` | **Text (10)** | General paragraph text. |
 | `MainZone-ListItem`, `MainZone-Lg` | **List-item (4)** | **Key Advantage:** LADaS explicitly detects list items (unlike Paddle). |
-| `RunningTitleZone`, `NumberingZone`, `HeaderZone`, `FooterZone` | **Page-header (6)** OR **Page-footer (5)** | **Dynamic Mapping:** Mapped based on Y-coordinate. If `y < 50%` of page height, it is a **Header**; otherwise, it is a **Footer**. |
-| `MainZone-Head` | **Section-header (8)** | Titles within the text body. |
-| `TitlePageZone` | **Title (11)** | Main document title. |
+| `RunningTitleZone`, `NumberingZone` | **Page-header (6)** OR **Page-footer (5)** | **Dynamic Mapping:** resolved from the box's Y-coordinate; see `evaluation/layout-evaluation/ladas_layout_evaluation.py` for the thresholds in force. |
+| `MainZone-Head` | **Title (11)** OR **Section-header (8)** | **Dynamic Mapping:** resolved from the box's Y-coordinate; see `evaluation/layout-evaluation/ladas_layout_evaluation.py` for the threshold in force. |
+| `TitlePageZone-Index` | **Text (10)** | Front-matter index entries. Bare `TitlePageZone` is not in the map and is skipped. |
 | `FigureZone-FigDesc`, `TableZone-Head`, `GraphicZone-Head` | **Caption (1)** | Captions associated with figures/tables. |
 | `GraphicZone-Maths` | **Formula (3)** | Mathematical equations. |
 | `MarginTextZone-Notes` | **Footnote (2)** | Margin notes are treated as footnotes. |
@@ -93,16 +93,16 @@ The following table summarizes the **Mean Average Precision (MAP)** scores at Io
 
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS|
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | **0.653** | **0.565** | **0.263** | 0.000|
+| **Page-header** | **0.653** | **0.565** | **0.263** | 0.017|
 | **Picture** | **0.583**  | **0.551** | **0.520** | 0.472 |
-| **Text** | 0.725 | **0.518** | **0.475** | 0.580 |
+| **Text** | 0.725 | **0.518** | **0.475** | 0.570 |
 | **Table** | **0.617** | **0.496** | **0.354** | 0.415 |
-| **Section-header** | **0.688** | **0.430** | **0.342** | 0.379 |
+| **Section-header** | **0.688** | **0.430** | **0.342** | 0.326 |
 | **Caption** | **0.591** | **0.388** | **0.306** | 0.462 |
 | **Formula** | **0.401** | **0.290** | **0.307** | 0.462 |
-| **Page-footer** | **0.317** | **0.203** | **0.327** | 0.000 |
-| **Title** | 0.173 | **0.142** | **0.090** | 0.000 |
-| **Footnote** | **0.252** | **0.088** | **0.096** | 0.151 |
+| **Page-footer** | **0.317** | **0.203** | **0.327** | 0.068 |
+| **Title** | 0.173 | **0.142** | **0.090** | 0.020 |
+| **Footnote** | **0.251** | **0.088** | **0.096** | 0.151 |
 | **List-item** | **0.000** | **0.000** | **0.000** | 0.342 |
 
 ### Different IOU Analysis (Model-Level)
@@ -189,9 +189,9 @@ The following confusion matrix illustrates the correlation between the Ground Tr
 
 ### LADaS
 
-- The List-Item class (0.343): This is its defining feature. While Paddle models scored 0.00 by grouping lists into text, LADaS successfully identified list items. This capability allowed it to achieve a higher overall average than the Large Paddle model.
+- The List-Item class (0.343): This is its defining feature. While Paddle models scored 0.00 by grouping lists into text, LADaS successfully identified list items. This lifts its all-class average above PP-DocLayout-S (macro AP50 0.300 against 0.280), but it still trails PP-DocLayout-M (0.334) and PP-DocLayout-L (0.454).
 - It achieved the highest score of all models on Formulas (0.462), making it the superior choice for technical or scientific document analysis.
-- It scored 0.000 on Headers and Footers.
+- It scores near zero on Page-header (0.017) and Page-footer (0.068) despite predicting 13,752 `RunningTitleZone`/`NumberingZone` boxes: only 12% of ground-truth page-headers and 20% of page-footers have any such box at IoU >= 0.5, while ~60% match in the 0.25-0.5 band. LADaS finds the running heads; its zone boxes do not follow DocLayNet's box convention for them.
 
 #### LADaS confusion matrix
 
@@ -217,17 +217,17 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 **Resolution:** ~707x707 pixels (69% of original)
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.160 | 0.274 | 0.247 | 0.000 |
+| **Page-header** | 0.160 | 0.274 | 0.247 | 0.010 |
 | **Picture** | 0.570 | 0.533 | 0.515 | 0.490 |
-| **Text** | 0.561 | 0.398 | 0.405 | 0.562 |
-| **Table** | 0.600 | 0.451 | 0.326 | 0.416 |
-| **Section-header** | 0.070 | 0.047 | 0.034 | 0.171 |
-| **Caption** | 0.230 | 0.165 | 0.191 | 0.352 |
-| **Formula** | 0.230 | 0.161 | 0.155 | 0.429 |
-| **Page-footer** | 0.000 | 0.000 | 0.000 | 0.000 |
-| **Title** | 0.175 | 0.153 | 0.100 | 0.000 |
-| **Footnote** | 0.095 | 0.021 | 0.041 | 0.071 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.297 |
+| **Text** | 0.561 | 0.398 | 0.405 | 0.581 |
+| **Table** | 0.600 | 0.451 | 0.326 | 0.412 |
+| **Section-header** | 0.070 | 0.047 | 0.034 | 0.305 |
+| **Caption** | 0.230 | 0.165 | 0.191 | 0.468 |
+| **Formula** | 0.230 | 0.161 | 0.155 | 0.452 |
+| **Page-footer** | 0.000 | 0.000 | 0.000 | 0.060 |
+| **Title** | 0.175 | 0.153 | 0.100 | 0.022 |
+| **Footnote** | 0.095 | 0.021 | 0.041 | 0.128 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.335 |
 
 ### 2. Very Low Quality Simulation (~36 DPI)
 
@@ -235,17 +235,17 @@ The original dataset (approx. **72 DPI** / 1025x1025px) was downscaled using Ima
 
 | Category / Metric | PP-DocLayout-L | PP-DocLayout-M | PP-DocLayout-S | LADaS |
 | :--- | :---: | :---: | :---: | :---: |
-| **Page-header** | 0.648 | 0.557 | 0.489 | 0.000 |
-| **Picture** | 0.532 | 0.466 | 0.497 | 0.497 |
-| **Text** | 0.690 | 0.421 | 0.436 | 0.590 |
-| **Table** | 0.563 | 0.356 | 0.299 | 0.398 |
-| **Section-header** | 0.693 | 0.394 | 0.340 | 0.325 |
-| **Caption** | 0.542 | 0.314 | 0.273 | 0.463 |
-| **Formula** | 0.411 | 0.271 | 0.319 | 0.437 |
-| **Page-footer** | 0.736 | 0.539 | 0.380 | 0.000 |
-| **Title** | 0.186 | 0.152 | 0.106 | 0.000 |
-| **Footnote** | 0.258 | 0.101 | 0.104 | 0.106 |
-| **List-item** | 0.000 | 0.000 | 0.000 | 0.309 |
+| **Page-header** | 0.648 | 0.557 | 0.489 | 0.012 |
+| **Picture** | 0.532 | 0.466 | 0.497 | 0.500 |
+| **Text** | 0.690 | 0.421 | 0.436 | 0.582 |
+| **Table** | 0.563 | 0.356 | 0.299 | 0.401 |
+| **Section-header** | 0.693 | 0.394 | 0.340 | 0.289 |
+| **Caption** | 0.542 | 0.314 | 0.273 | 0.461 |
+| **Formula** | 0.411 | 0.271 | 0.319 | 0.439 |
+| **Page-footer** | 0.736 | 0.539 | 0.380 | 0.063 |
+| **Title** | 0.186 | 0.152 | 0.106 | 0.032 |
+| **Footnote** | 0.258 | 0.101 | 0.104 | 0.109 |
+| **List-item** | 0.000 | 0.000 | 0.000 | 0.312 |
 
 ### Visual Analysis per Model
 
