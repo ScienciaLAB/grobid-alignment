@@ -36,7 +36,9 @@ def content_list_to_text(data, normalize_math: bool = True) -> str:
             # Skip tables, images, equations, etc.
             continue
 
-        text = (block.get("text") or "").strip()
+        # one block = one paragraph = one output line (the scorers split on
+        # newlines), so internal line breaks are collapsed
+        text = " ".join((block.get("text") or "").split())
         if not text:
             continue
 

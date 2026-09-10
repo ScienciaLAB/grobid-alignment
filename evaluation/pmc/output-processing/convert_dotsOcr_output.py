@@ -43,7 +43,9 @@ def process_dotsOcr_json(input_dir, output_dir):
 
         for block in data:
             category = block.get("category", "").strip()
-            text = block.get("text", "").strip()
+            # one block = one paragraph = one output line (the scorers split on
+            # newlines), so internal line breaks are collapsed
+            text = " ".join((block.get("text") or "").split())
 
             if not text:
                 continue

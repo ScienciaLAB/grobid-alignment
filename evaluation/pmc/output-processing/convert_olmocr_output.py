@@ -2,6 +2,7 @@ import os
 import argparse
 import re
 
+from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.text_normalization import normalize_header
 
 EXCLUDED_HEADERS = {
@@ -15,6 +16,16 @@ EXCLUDED_HEADERS = {
 
 def is_excluded_header(text: str) -> bool:
     return normalize_header(text) in EXCLUDED_HEADERS
+
+
+_INLINE_MATH = re.compile(r"\\\((.+?)\\\)|\\\[(.+?)\\\]", re.DOTALL)
+
+
+def normalize_inline_math(text: str) -> str:
+    """olmOCR writes inline math as \\( ... \\) (and \\[ ... \\]); render it as
+    plain Unicode with the same normaliser used for MinerU and the reference."""
+    text = _INLINE_MATH.sub(lambda m: "$" + (m.group(1) or m.group(2)) + "$", text)
+    return normalize_latex(text)
 
 
 def is_header(text: str) -> bool:
@@ -179,6 +190,7 @@ def process_olmocr_md(input_dir, output_dir):
                 continue
 
             # Join the remaining lines into a single text body
+            new_lines = [normalize_inline_math(line) for line in new_lines]
             block_text = " ".join(new_lines)
 
             is_hdr = False
