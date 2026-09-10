@@ -199,6 +199,24 @@ def process_olmocr_md(input_dir, output_dir):
             if _CAPTION_RE.match(new_lines[0]):
                 continue
 
+            # A heading written on the line directly above its paragraph (no
+            # blank line): split it off, otherwise the paragraph would inherit
+            # the previous section's state (e.g. stay inside an excluded
+            # Abstract) and the heading would be lost.
+            if (
+                len(new_lines) > 1
+                and (is_header(new_lines[0]) or is_standalone_title(new_lines[0]))
+                and len(new_lines[1]) > 100
+            ):
+                head = re.sub(r"^#+\s*", "", new_lines[0]).strip()
+                if is_excluded_header(head):
+                    in_excluded_section = True
+                    continue
+                in_excluded_section = False
+                output_lines.append(f"## {head}")
+                output_lines.append("")
+                new_lines = new_lines[1:]
+
             # Join the remaining lines into a single text body
             new_lines = [
                 strip_markdown_emphasis(normalize_inline_math(line))

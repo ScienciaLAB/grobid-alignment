@@ -95,6 +95,10 @@ def strip_front_matter(text: str) -> str:
 # Lines that structurally precede the body (keywords / abstract labels).
 _STRONG_MARKER_RE = re.compile(r"^\W*(abstract|summary|keywords?|key words)\b", re.I)
 _TITLE_WORDS = 7  # a leading heading this long is a paper title, not a section title
+_BODY_SHARE = 0.4  # an "abstract" holding more than this share of the text is the body
+_MARKER_WINDOW = (
+    0.25  # abstract / keywords markers are looked for in the leading part only
+)
 
 
 def _is_strong_marker(line: str) -> bool:
@@ -192,6 +196,15 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
                         None,
                     )
                     end = sm + 1 if sm is not None else nh
+                    # a "Summary" that holds most of the document is the body of a
+                    # review / forum piece: drop the heading and its first paragraph only
+                    section_chars = sum(len(ln) for ln in lines[h + 1 : end])
+                    total_chars = sum(
+                        len(ln) for ln in lines if not ln.startswith("## ")
+                    )
+                    if total_chars and section_chars / total_chars > _BODY_SHARE:
+                        paras = [i for i in range(h + 1, end) if lines[i].strip()]
+                        end = paras[1] if len(paras) > 1 else end
                 del lines[h:end]
             heads = _headings(lines)
 
@@ -212,6 +225,9 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
     # the first body heading bounds the search for abstract / keywords markers
     body_heads = [i for i, _ in heads if i != title_head]
     region_end = body_heads[0] if body_heads else len(lines)
+    # keywords printed at the end of a paper (Angewandte, some ACS layouts) must
+    # not push the body start to the bibliography
+    region_end = min(region_end, max(runs[0] + 1, int(_MARKER_WINDOW * len(lines))))
     last_marker = max(
         (i for i in range(region_end) if _is_strong_marker(lines[i])), default=-1
     )
@@ -235,8 +251,11 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
 _REF_HEAD_RE = re.compile(r"REFERENCES?|BIBLIOGRAPHY|WORKS CITED|LITERAT\w* CITED")
 # Publisher boilerplate the parsers keep as sections; absent from the reference.
 _BOILERPLATE_HEAD_RE = re.compile(
-    r"^(SUBMIT YOUR (NEXT )?MANUSCRIPT|PUBLISHER.?S NOTE|SPONSORED DOCUMENT)"
+    r"^(SUBMIT YOUR (NEXT )?MANUSCRIPT|PUBLISHER.?S NOTE)"
 )
+# Elsevier's PMC watermark: GROBID promotes it to the heading of body sections
+# (228 life-science TEIs, ~1M chars), so only the heading line is dropped.
+_WATERMARK_HEAD_RE = re.compile(r"^SPONSORED DOCUMENT")
 # A bibliography entry line: numbered, with a year. Three in a row is a list.
 _ENTRY_RE = re.compile(
     r"^\s*(\[\d{1,4}\]|\d{1,4}[.)]|\(\d{1,4}\))\s+\S.{10,}\b(1[89]|20)\d{2}\b"
@@ -353,7 +372,9 @@ def drop_bibliography(text: str) -> str:
     for k, (i, h) in enumerate(heads):
         late = k >= n_heads / 2
         end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
-        if _BOILERPLATE_HEAD_RE.match(h):
+        if _WATERMARK_HEAD_RE.match(h):
+            drop[i] = True  # the watermark replaced a real heading; keep the text
+        elif _BOILERPLATE_HEAD_RE.match(h):
             for j in range(i, end):
                 drop[j] = True
         elif (
