@@ -1,124 +1,14 @@
 import os
 import json
 import glob
-import re
 import argparse
 
+from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.text_normalization import normalize_header
 
 # Headers to exclude: metadata (keywords), abstract and references.
 # Compared against normalize_header() output (uppercase, stripped of numbering).
 EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "ABSTRACT"}
-
-# --- Inline-LaTeX normalization -------------------------------------------
-# MinerU emits inline math as spaced-out LaTeX inside plain text blocks, e.g.
-# "$5 0 \\%$" for "50%", "$\\alpha _ { 2 }$" for "α2", "$T _ { c }$" for "Tc".
-# The JATS-derived ground truth is plain Unicode with flattened subscripts
-# (percentages as "50%", greek as unicode, "IC50"/"Tc"), so we map MinerU's
-# LaTeX to the same convention before scoring; otherwise raw markup mismatches
-# the reference character-by-character and unfairly depresses every text metric.
-_GREEK = {
-    r"\alpha": "α",
-    r"\beta": "β",
-    r"\gamma": "γ",
-    r"\delta": "δ",
-    r"\epsilon": "ε",
-    r"\varepsilon": "ε",
-    r"\zeta": "ζ",
-    r"\eta": "η",
-    r"\theta": "θ",
-    r"\vartheta": "θ",
-    r"\iota": "ι",
-    r"\kappa": "κ",
-    r"\lambda": "λ",
-    r"\mu": "μ",
-    r"\nu": "ν",
-    r"\xi": "ξ",
-    r"\pi": "π",
-    r"\rho": "ρ",
-    r"\sigma": "σ",
-    r"\tau": "τ",
-    r"\upsilon": "υ",
-    r"\phi": "φ",
-    r"\varphi": "φ",
-    r"\chi": "χ",
-    r"\psi": "ψ",
-    r"\omega": "ω",
-    r"\Gamma": "Γ",
-    r"\Delta": "Δ",
-    r"\Theta": "Θ",
-    r"\Lambda": "Λ",
-    r"\Xi": "Ξ",
-    r"\Pi": "Π",
-    r"\Sigma": "Σ",
-    r"\Phi": "Φ",
-    r"\Psi": "Ψ",
-    r"\Omega": "Ω",
-}
-_SYM = {
-    r"\%": "%",
-    r"\times": "×",
-    r"\div": "÷",
-    r"\pm": "±",
-    r"\mp": "∓",
-    r"\leq": "≤",
-    r"\le": "≤",
-    r"\geq": "≥",
-    r"\ge": "≥",
-    r"\neq": "≠",
-    r"\approx": "≈",
-    r"\sim": "~",
-    r"\propto": "∝",
-    r"\cdot": "·",
-    r"\circ": "°",
-    r"\deg": "°",
-    r"\prime": "′",
-    r"\infty": "∞",
-    r"\rightarrow": "→",
-    r"\to": "→",
-    r"\leftarrow": "←",
-    r"\ldots": "…",
-    r"\cdots": "…",
-    r"\bullet": "•",
-    r"\ast": "*",
-}
-# Longest command names first so e.g. \varepsilon wins over \epsilon.
-_TOKENS = sorted({**_GREEK, **_SYM}.items(), key=lambda kv: -len(kv[0]))
-_WRAPPERS = re.compile(
-    r"\\(?:mathrm|mathbf|mathit|mathsf|mathtt|mathcal|mathbb|mathfrak"
-    r"|boldsymbol|operatorname|text|textrm|textbf|rm|bf|it)\b"
-)
-_FRAC = re.compile(r"\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}")
-_SPACING = re.compile(r"\\quad|\\qquad|\\,|\\;|\\:|\\!|\\ |~|\\left|\\right")
-_CMD = re.compile(r"\\[a-zA-Z]+")
-_MATH = re.compile(r"\$\$(.+?)\$\$|\$(.+?)\$", re.DOTALL)
-
-
-def _normalize_span(body: str) -> str:
-    """Turn one inner LaTeX math string into plain Unicode text."""
-    s = body
-    for cmd, rep in _TOKENS:
-        s = s.replace(cmd, rep)
-    s = _WRAPPERS.sub("", s)
-    s = _FRAC.sub(r"\1/\2", s)
-    s = _SPACING.sub("", s)
-    s = _CMD.sub("", s)  # drop any remaining commands, keep their braced args
-    # flatten braces, sub/superscript markers, stray backslashes
-    for ch in ("{", "}", "^", "_", "\\"):
-        s = s.replace(ch, "")
-    # MinerU space-separates every atom inside math; collapse those spaces
-    return re.sub(r"\s+", "", s)
-
-
-def normalize_latex(text: str) -> str:
-    """Replace every ``$...$`` / ``$$...$$`` span with its plain-text rendering."""
-    if "$" not in text:
-        return text
-
-    def repl(m: "re.Match") -> str:
-        return _normalize_span(m.group(1) if m.group(1) is not None else m.group(2))
-
-    return _MATH.sub(repl, text)
 
 
 def is_excluded_header(text: str) -> bool:
@@ -136,8 +26,9 @@ def content_list_to_text(data, normalize_math: bool = True) -> str:
     excluded header (references/keywords/abstract) and all non-text blocks
     (tables, figures, equations).
     """
-    sections = {}
-    current_section = None
+    # ordered list of [heading, [paragraphs]] (heading None = text before the
+    # first header); never keyed by title, so repeated headings stay separate
+    sections = [[None, []]]
     in_excluded_section = False
 
     for block in data:
@@ -157,17 +48,18 @@ def content_list_to_text(data, normalize_math: bool = True) -> str:
                 in_excluded_section = True
                 continue
             clean_header = text.lstrip("# ").strip()
-            current_section = clean_header
             in_excluded_section = False
-            sections.setdefault(current_section, [])
+            sections.append([clean_header, []])
         else:  # body paragraph
             if in_excluded_section:
                 continue
-            sections.setdefault(current_section, []).append(text)
+            sections[-1][1].append(text)
 
     output_lines = []
-    for head, paras in sections.items():
+    for head, paras in sections:
         if head is None:
+            if not paras:
+                continue
             output_lines.append("\n".join(paras))
         else:
             output_lines.append(f"## {head}")

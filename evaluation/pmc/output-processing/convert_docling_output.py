@@ -35,18 +35,19 @@ def extract_docling_sections(input_dir, output_dir):
             return data[array_name][index]
 
         # reading-order items
-        ordered_items = []
+        items = []
         for child in body.get("children", []):
             item = get_ref(child)
             if item:
-                ordered_items.append(item)
+                items.append(item)
 
-            items = ordered_items[:]
-
-        sections = {}
-        current_section = ""
+        # ordered list of [heading, [paragraphs]]; sections are never merged,
+        # so a repeated heading (e.g. "Results" twice) stays a separate section
+        # in document order
+        sections = []
         found_section_headers = False
         raw_no_section_paragraphs = []
+        skip_section = False
 
         for item in items:
             label = item.get("label", "")
@@ -66,27 +67,27 @@ def extract_docling_sections(input_dir, output_dir):
 
                 # skip REFERENCES
                 if clean.upper() in ["REFERENCES", "RÉFÉRENCES", "' REFERENCES"]:
-                    current_section = "SKIP_REFERENCES"
+                    skip_section = True
                     continue
 
-                current_section = clean
-                sections.setdefault(current_section, [])
+                skip_section = False
+                sections.append([clean, []])
                 continue
 
             # NORMAL TEXT
             if label == "text":
-                if current_section == "SKIP_REFERENCES":
+                if skip_section:
                     continue
 
                 if not found_section_headers:
                     raw_no_section_paragraphs.append(text)
                 else:
-                    sections.setdefault(current_section, []).append(text)
+                    sections[-1][1].append(text)
                 continue
 
         if found_section_headers:
             output_lines = []
-            for head, paras in sections.items():
+            for head, paras in sections:
                 output_lines.append(f"## {head}\n")
                 output_lines.append("\n".join(paras))
                 output_lines.append("\n")

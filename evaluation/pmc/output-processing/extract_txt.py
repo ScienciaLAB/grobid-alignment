@@ -1,6 +1,17 @@
 """
 Extract all body text (including subsections, subtitles, and paragraphs)
 from PMC JATS XML files into simple structured text files.
+
+Projection rules (kept in step with the system converters):
+- figures, tables, display equations and their captions/labels are removed;
+- inline formulas keep only their rendered text: MathML text nodes as-is,
+  <tex-math> payloads with the LaTeX preamble stripped and the math mapped to
+  Unicode with the same normaliser used for MinerU output;
+- inline markup (<italic>, <sub>, <xref>, ...) is flattened without inserting
+  spaces, so "α<sub>2</sub>-integrin (<xref>1</xref>)" stays "α2-integrin (1)";
+- <ack> keeps its own <title> when it has one ("Acknowledgments" otherwise) and
+  drops Open Access / Creative Commons licence paragraphs, which are not text
+  a PDF parser is expected to emit as body text.
 """
 
 import os
@@ -9,9 +20,24 @@ import argparse
 from bs4 import BeautifulSoup
 from tqdm import tqdm
 
+from grobid_alignment_utils.latex_normalization import tex_math_to_text
 from grobid_alignment_utils.text_normalization import (
     normalize_text_light as normalize_text,
 )
+
+# Elements whose whole subtree is non-body text (paragraphs inside them are
+# never scored, on either side of the comparison).
+REMOVED_SUBTREES = [
+    "fig",
+    "fig-group",
+    "table-wrap",
+    "table-wrap-group",
+    "table",
+    "disp-formula",
+    "disp-formula-group",
+]
+
+LICENCE_RE = re.compile(r"^open access\b|creative commons", re.I)
 
 
 def is_not_real_text(tag):
@@ -43,13 +69,38 @@ def is_not_real_text(tag):
     return False
 
 
+def _flatten_formulas(soup):
+    """Replace inline formulas by their plain-text rendering.
+
+    <inline-formula><alternatives><tex-math/><inline-graphic/></alternatives>
+    becomes one text node holding the normalised math; MathML-only formulas are
+    left alone (their text nodes already read as the rendered symbols).
+    """
+    for tm in soup.find_all("tex-math"):
+        rendered = tex_math_to_text(tm.get_text())
+        holder = tm.parent if tm.parent.name == "alternatives" else tm
+        holder.replace_with(soup.new_string(rendered))
+    # A remaining <alternatives> (e.g. mml:math + inline-graphic) keeps only its
+    # first textual alternative so the graphic's alt text is not scored twice.
+    for alt in soup.find_all("alternatives"):
+        keep = alt.find(["math", "mml:math", "textual-form"])
+        if keep is not None:
+            alt.replace_with(keep)
+
+
+def _text(tag) -> str:
+    """Text of a paragraph or title with inline markup flattened, no separator."""
+    return normalize_text(tag.get_text(""))
+
+
 def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
 
     # Remove unwanted structures
-    for tag in soup.find_all(["fig", "fig-group", "table-wrap", "table"]):
+    for tag in soup.find_all(REMOVED_SUBTREES):
         tag.decompose()
+    _flatten_formulas(soup)
 
     body = soup.find("body")
     if body is None:
@@ -60,7 +111,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
     for p in body.find_all("p", recursive=False):
         if is_not_real_text(p):
             continue
-        txt = normalize_text(p.get_text(" ", strip=True))
+        txt = _text(p)
         if txt:
             parts.append(txt)
     parts.append("")
@@ -71,13 +122,13 @@ def xml_to_full_body_text(xml_path: str) -> str:
 
         title = sec.find("title", recursive=False)
         if title:
-            section_title = normalize_text(title.get_text(" ", strip=True))
+            section_title = _text(title)
             parts.append(f"## {section_title}")
 
         for p in sec.find_all("p", recursive=False):
             if is_not_real_text(p):
                 continue
-            txt = normalize_text(p.get_text(" ", strip=True))
+            txt = _text(p)
             if txt:
                 parts.append(txt)
 
@@ -99,14 +150,21 @@ def xml_to_full_body_text(xml_path: str) -> str:
             ref.decompose()
         # Acknowledgments
         for ack in back.find_all("ack", recursive=False):
-            parts.append("## Acknowledgments")
+            title = ack.find("title", recursive=False)
+            heading = _text(title) if title else "Acknowledgments"
+            paras = []
             for p in ack.find_all("p", recursive=False):
                 if is_not_real_text(p):
                     continue
-                txt = normalize_text(p.get_text(" ", strip=True))
-                if txt:
-                    parts.append(txt)
-            parts.append("")
+                txt = _text(p)
+                if txt and not LICENCE_RE.search(txt):
+                    paras.append(txt)
+            if paras:
+                parts.append(f"## {heading}")
+                parts.extend(paras)
+                parts.append("")
+            for subsec in ack.find_all("sec", recursive=False):
+                extract_from_section(subsec)
 
         # Any <sec> in back behaves like body <sec>
         for sec in back.find_all("sec", recursive=False):

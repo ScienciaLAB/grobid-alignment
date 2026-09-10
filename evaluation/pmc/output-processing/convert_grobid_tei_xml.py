@@ -37,8 +37,7 @@ def extract_tei_text(xml_path):
             "and not(ancestor::tei:formula)]",
             namespaces=NS,
         ):
-            text = " ".join(p.itertext()).strip()
-            text = " ".join(text.split())
+            text = " ".join("".join(p.itertext()).split())
             if text:
                 output_lines.append(text)
                 output_lines.append("")
@@ -74,8 +73,7 @@ def extract_tei_text(xml_path):
                 "and not(ancestor::tei:formula)]",
                 namespaces=NS,
             ):
-                text = " ".join(p.itertext()).strip()
-                text = " ".join(text.split())
+                text = " ".join("".join(p.itertext()).split())
                 if text:
                     output_lines.append(text)
                     output_lines.append("")

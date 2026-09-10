@@ -35,8 +35,10 @@ def process_dotsOcr_json(input_dir, output_dir):
             print(f"[ERROR] Reading {filename}: {e}")
             continue
 
-        sections = {}
-        current_section = None
+        # ordered list of [heading, [paragraphs]] (heading None = text before
+        # the first header); never keyed by title, so repeated headings are
+        # kept as separate sections in document order
+        sections = [[None, []]]
         in_excluded_section = False
 
         for block in data:
@@ -57,22 +59,23 @@ def process_dotsOcr_json(input_dir, output_dir):
 
                 # Strip markdown heading markers (e.g. "# ", "## ", "### ")
                 clean_header = text.lstrip("# ").strip()
-                current_section = clean_header
                 in_excluded_section = False
-                sections.setdefault(current_section, [])
+                sections.append([clean_header, []])
                 continue
 
             if category == "Text":
                 # Skip text belonging to an excluded section
                 if in_excluded_section:
                     continue
-                sections.setdefault(current_section, []).append(text)
+                sections[-1][1].append(text)
                 continue
 
         output_lines = []
 
-        for head, paras in sections.items():
+        for head, paras in sections:
             if head is None:
+                if not paras:
+                    continue
                 output_lines.append("\n".join(paras))
                 output_lines.append("")
             else:
