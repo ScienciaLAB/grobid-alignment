@@ -153,6 +153,33 @@ than in the reference, from adjacent text items with overlapping bounding
 boxes on the same page), and MinerU repeats sentences inside a paragraph.
 Both are genuine system behaviours and are left in.
 
+## 3c. dotsOCR page order
+
+The dotsOCR deployment (`lm-inference/deployments/dots_ocr/inference_dots_ocr.py`,
+line 181, October 2025) assembled the per-page JSON files written by the
+dots.ocr parser (`<doc>_page_<i>.json`, 0-based) with a plain `sorted()`, i.e.
+in lexicographic order: page_0, page_1, page_10, page_11, …, page_2, … Every
+document with more than ten pages therefore had its blocks out of order
+(47% of the life-science PDFs, 72% of chem/phys). This is also what
+truncated the old dotsOCR life-science projections: the March 2026 converter
+stopped at the first "References" heading, which in the scrambled order sat
+in the middle of the file.
+
+The converter now restores the order (`--pdf_dir` gives the page count):
+blocks are segmented into pages at the strongest y-resets (relative to the
+page height, no move to a right-hand column, Page-header / Page-footer
+bonuses, consecutive header lines excluded), the n−1 best breaks give n
+segments, and the known permutation is inverted. `_page_order.tsv` records
+pages and status per document.
+
+| corpus | reordered | References heading in the last quarter | body headings after References |
+|---|---|---|---|
+| LS | 914 of 1,943 | 386 → 652 of 896 | 395 → 99 |
+| CS | 1,860 of 2,595 | 365 → 1,843 of 1,853 | 976 → 1 |
+
+Most of the remaining life-science cases are appendices, supplementary
+sections and Elsevier PMC covers that legitimately follow the bibliography.
+
 ## 4. Paper text (proposed)
 
 Replace the sentences on the title filter and on "never the reference" in
