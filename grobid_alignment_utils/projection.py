@@ -18,14 +18,9 @@ import re
 from grobid_alignment_utils.text_normalization import normalize_header
 
 # Compared against normalize_header() output (upper-cased, numbering stripped).
+# Reference lists are not excluded here: drop_bibliography removes them and
+# keeps any annex that follows the entries.
 EXCLUDED_HEADERS = {
-    "REFERENCES",
-    "REFERENCE",
-    "RÉFÉRENCES",
-    "REFERENCES AND NOTES",
-    "BIBLIOGRAPHY",
-    "LITERATURE CITED",
-    "WORKS CITED",
     "KEYWORDS",
     "KEY WORDS",
     "ABSTRACT",
@@ -247,13 +242,26 @@ _ENTRY_RE = re.compile(
     r"^\s*(\[\d{1,4}\]|\d{1,4}[.)]|\(\d{1,4}\))\s+\S.{10,}\b(1[89]|20)\d{2}\b"
 )
 _ENTRY_RUN = 3
+# Any bibliography entry line (numbered or author-year style).
+_ENTRY_LINE_RE = re.compile(r"\b(1[89]|20)\d{2}\b")
+_ENTRY_HINT_RE = re.compile(
+    r"\bdoi\b|\bet al\b|\bpp?\.\s*\d|\d{1,5}\s*[-–]\s*\d{1,5}\b", re.I
+)
+_REF_EXACT = {
+    "REFERENCES",
+    "REFERENCE",
+    "RÉFÉRENCES",
+    "BIBLIOGRAPHY",
+    "LITERATURE CITED",
+    "WORKS CITED",
+}
 # A whole reference list flattened into one line (MinerU): many years and
 # volume/page patterns, or a line opening with the reference heading itself.
 _YEAR_RE = re.compile(r"\b(1[89]|20)\d{2}\b")
 _VOLPAGE_RE = re.compile(
     r"\b\d{1,4}\s*[:;,(]\s*\d{1,5}\s*[-–]\s*\d{1,5}\b|\b\d{4}\s*[;,]\s*\d{1,4}\b"
 )
-_BIB_BLOB_MIN_YEARS = 4
+_BIB_BLOB_MIN_YEARS = 5
 
 
 def is_reference_heading(text: str) -> bool:
@@ -261,38 +269,77 @@ def is_reference_heading(text: str) -> bool:
     return len(h.split()) <= 5 and _REF_HEAD_RE.search(h) is not None
 
 
+def _is_entry_line(line: str) -> bool:
+    if line.startswith("## ") or not line.strip():
+        return False
+    if _ENTRY_RE.match(line):
+        return True
+    return (
+        _ENTRY_LINE_RE.search(line) is not None
+        and _ENTRY_HINT_RE.search(line) is not None
+    )
+
+
+_EMPHASIS_RE = re.compile(r"\*\*|\*|`")
+
+
+def strip_markdown_emphasis(text: str) -> str:
+    """Remove Markdown bold/italic/code markers (``**x**``, ``*x*``, ```` `x` ````)."""
+    return _EMPHASIS_RE.sub("", text)
+
+
+_NUMBERING_RE = re.compile(r"\[\d{1,4}\]|(?:^|\s)\d{1,4}\.\s+[A-Z]")
+_HINT_RE = re.compile(
+    r"\bpp?\.\s*\d|\bdoi\b|\bet al\b|https?://|\[crossref\]|\[pubmed\]"
+    r"|\b\d{1,5}\s*[-–]\s*\d{1,5}\b",
+    re.I,
+)
+
+
+# Reference lists lifted from a garbled PDF text layer (Elsevier): author
+# names glued together, "CritchleyH.O.JonesR.L.LeaR.G.", no spaces or years.
+_GLUED_AUTHORS_RE = re.compile(
+    r"[A-Z][a-z]{2,}[A-Z]\.(?:[A-Z]\.)?(?=[A-Z][a-z]{2,}[A-Z]\.)"
+)
+
+
+def _is_bib_blob(line: str) -> bool:
+    """A whole reference list flattened into one line: opens with the
+    reference heading, or carries many years together with entry numbering
+    ([1] ... [2] ... or 1. Name ... 2. Name ...) and entry hints (page
+    ranges, pp., doi, et al., URLs)."""
+    if line.startswith("## ") or len(line) < 300:
+        return False
+    if is_reference_heading(" ".join(line.split()[:3])):
+        return True
+    if len(_GLUED_AUTHORS_RE.findall(line)) >= 4:
+        return True
+    if len(_YEAR_RE.findall(line)) < _BIB_BLOB_MIN_YEARS:
+        return False
+    if len(_VOLPAGE_RE.findall(line)) >= 3:
+        return True
+    return len(_NUMBERING_RE.findall(line)) >= 5 and len(_HINT_RE.findall(line)) >= 4
+
+
 def drop_bibliography(text: str) -> str:
     """Remove reference lists and trailing publisher boilerplate.
 
+    - a single line holding a whole reference list (many years and
+      volume/page patterns, or opening with the reference heading) is dropped;
+    - a run of at least _ENTRY_RUN consecutive numbered lines with a year is a
+      reference list that lost its heading; the run is dropped;
     - a section whose heading is a reference-list heading (in the second half
       of the document's headings, or an exact References/Bibliography title)
-      or a boilerplate heading is dropped up to the next heading;
-    - a run of at least _ENTRY_RUN consecutive numbered lines with a year is a
-      reference list that lost its heading; the run is dropped.
+      is dropped up to its last entry line; body text after the entries (an
+      annex or back matter whose heading the parser missed) is kept. Fewer
+      than two entry lines means the entries were not projected at all (e.g.
+      Docling list items) and only the heading is dropped. A boilerplate
+      section is dropped up to the next heading.
     """
     lines = text.splitlines()
     heads = _headings(lines)
     n_heads = len(heads)
-    drop = [False] * len(lines)
-    for k, (i, h) in enumerate(heads):
-        late = k >= n_heads / 2
-        if _BOILERPLATE_HEAD_RE.match(h) or (
-            _REF_HEAD_RE.search(h)
-            and len(h.split()) <= 5
-            and (late or h in EXCLUDED_HEADERS)
-        ):
-            end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
-            for j in range(i, end):
-                drop[j] = True
-    for i, ln in enumerate(lines):
-        if drop[i] or ln.startswith("## ") or len(ln) < 300:
-            continue
-        head_start = is_reference_heading(" ".join(ln.split()[:3]))
-        if head_start or (
-            len(_YEAR_RE.findall(ln)) >= _BIB_BLOB_MIN_YEARS
-            and len(_VOLPAGE_RE.findall(ln)) >= 3
-        ):
-            drop[i] = True
+    drop = [_is_bib_blob(ln) for ln in lines]
     run = []
     for i, ln in enumerate(lines + [""]):
         if ln.strip() and _ENTRY_RE.match(ln):
@@ -303,6 +350,22 @@ def drop_bibliography(text: str) -> str:
                 for j in run:
                     drop[j] = True
             run = []
+    for k, (i, h) in enumerate(heads):
+        late = k >= n_heads / 2
+        end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
+        if _BOILERPLATE_HEAD_RE.match(h):
+            for j in range(i, end):
+                drop[j] = True
+        elif (
+            _REF_HEAD_RE.search(h) and len(h.split()) <= 5 and (late or h in _REF_EXACT)
+        ):
+            entries = [
+                j for j in range(i + 1, end) if drop[j] or _is_entry_line(lines[j])
+            ]
+            after = entries[-1] + 1 if len(entries) >= 2 else i + 1
+            keep_from = next(_body_runs(lines[:end], after), end)
+            for j in range(i, keep_from):
+                drop[j] = True
     return "\n".join(ln for ln, d in zip(lines, drop) if not d).strip()
 
 

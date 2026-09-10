@@ -7,6 +7,7 @@ from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
     is_excluded_header,
+    strip_markdown_emphasis,
     strip_front_matter_with_rule,
     write_rule_log,
 )
@@ -40,6 +41,7 @@ def content_list_to_text(data, normalize_math: bool = True) -> tuple[str, str]:
 
         if normalize_math:
             text = normalize_latex(text)
+        text = strip_markdown_emphasis(text)
 
         if block.get("text_level"):  # truthy int -> heading
             if is_excluded_header(text):

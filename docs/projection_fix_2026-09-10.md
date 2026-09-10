@@ -109,22 +109,44 @@ exact title filter missed. Docling and MinerU kept BMC's "Submit your next
 manuscript" advertisement as a section, GROBID kept Elsevier's "Sponsored
 Document" watermark as a body div.
 
-`drop_bibliography` (all six converters, reference-free): a section whose
-heading contains References/Bibliography/Works cited/Literature cited (five
-words at most, in the second half of the headings or an exact title) is
-dropped, as are boilerplate sections; a run of three or more numbered lines
-carrying a year, and a single line with four or more years and three or more
-volume/page patterns, are reference lists that lost their heading and are
-dropped. The olmOCR converter closes a block at a lone "References" line.
+`drop_bibliography` (all six converters, reference-free):
+
+- a single line holding a whole reference list is dropped: it opens with the
+  reference heading, or has five or more years with three volume/page
+  patterns, or five numbering marks (`[n]` / `n. Name`) with four entry hints
+  (page ranges, pp., doi, et al., URLs), or four glued author names
+  (`CritchleyH.O.JonesR.L.`, the garbled Elsevier text layer that every
+  Markdown system reproduces);
+- a run of three or more numbered lines carrying a year is a list that lost
+  its heading and is dropped;
+- a section under a References/Bibliography/Literature-cited heading (five
+  words at most; in the second half of the headings or an exact title) is
+  dropped up to its **last entry line**: the annex or back matter that the
+  PDF places after the bibliography and whose heading the parser missed is
+  kept from its first run of body text. A References heading with fewer than
+  two projected entry lines (Docling files entries as list items, which are
+  not projected) loses only the heading;
+- "Submit your next manuscript", "Publisher's note" and "Sponsored Document"
+  sections are dropped up to the next heading.
+
+The olmOCR converter turns a lone "References" line inside a block into a
+heading; the Markdown converters strip `**`, `*` and backtick emphasis, which
+otherwise hides the volume/page patterns.
 
 | corpus | GROBID | olmOCR | Docling | dotsOCR | MinerU |
 |---|---|---|---|---|---|
-| LS leaked before → after | 13 → 7 | 577 → 9 | 7 → 5 | 30 → 15 | 68 → 7 |
-| CS leaked before → after | 9 → 9 | 1,919 → 9 | 16 → 14 | 39 → 17 | 47 → 10 |
+| LS bibliography leaked, before → after | 13 → 7 | 577 → 30 | 7 → 9 | 30 → 30 | 68 → 46 |
+| CS bibliography leaked, before → after | 9 → 9 | 1,919 → 14 | 16 → 18 | 39 → 30 | 47 → 16 |
+
+Appendix survival (JATS `<app-group>` first paragraph present in the raw
+output → present in the projected txt): LS 42→37 olmOCR, 36→38 dotsOCR,
+39→35 MinerU, 36→29 Docling, 43→38 GROBID of 57; CS 210→210, 208→198,
+210→202, 217→200, 212→209 of 489. The remaining Docling losses are appendix
+captions and footnotes, correctly excluded.
 
 Projected size after all rules (reference LS 54.1M chars, CS 83.3M): GROBID
-53.4M / 82.8M, olmOCR 47.7M / 80.9M, dotsOCR 52.7M / 81.5M, MinerU 52.3M /
-92.7M, Docling 51.0M / 101.9M. The Docling and MinerU excess on chem/phys is
+53.4M / 82.8M, olmOCR 54.0M / 81.4M, dotsOCR 52.8M / 82.5M, MinerU 52.7M /
+92.8M, Docling 51.1M / 103.4M. The Docling and MinerU excess on chem/phys is
 not projection: Docling emits overlapping layout regions whose text is
 repeated (on a typical document 16% of its 6-word shingles occur more often
 than in the reference, from adjacent text items with overlapping bounding

@@ -6,6 +6,7 @@ from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
     is_excluded_header,
+    strip_markdown_emphasis,
     strip_front_matter_with_rule,
     write_rule_log,
 )
@@ -40,7 +41,9 @@ def process_dotsOcr_json(input_dir, output_dir):
             category = block.get("category", "").strip()
             # one block = one paragraph = one output line (the scorers split on
             # newlines), so internal line breaks are collapsed
-            text = normalize_latex(" ".join((block.get("text") or "").split()))
+            text = strip_markdown_emphasis(
+                normalize_latex(" ".join((block.get("text") or "").split()))
+            )
 
             if not text:
                 continue

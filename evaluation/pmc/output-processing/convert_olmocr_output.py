@@ -6,6 +6,8 @@ from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
     is_excluded_header,
+    is_reference_heading,
+    strip_markdown_emphasis,
     strip_front_matter_with_rule,
     write_rule_log,
 )
@@ -146,12 +148,19 @@ def process_olmocr_md(input_dir, output_dir):
                     continue
 
                 # "References" written on its own line directly above the first
-                # entry (no blank line): the rest of the block is bibliography
-                if len(line_stripped) < 40 and is_excluded_header(
+                # entry (no blank line): emit it as a heading so the list is
+                # handled by drop_bibliography (which keeps a trailing annex)
+                if len(line_stripped) < 40 and is_reference_heading(
                     re.sub(r"^#+\s*", "", line_stripped)
                 ):
-                    in_excluded_section = True
-                    break
+                    if new_lines:
+                        output_lines.append(" ".join(new_lines))
+                        output_lines.append("")
+                        new_lines = []
+                    output_lines.append("## " + re.sub(r"^#+\s*", "", line_stripped))
+                    output_lines.append("")
+                    in_excluded_section = False
+                    continue
 
                 # Skip image embedding tags (markdown)
                 if line_stripped.startswith("!["):
@@ -191,7 +200,10 @@ def process_olmocr_md(input_dir, output_dir):
                 continue
 
             # Join the remaining lines into a single text body
-            new_lines = [normalize_inline_math(line) for line in new_lines]
+            new_lines = [
+                strip_markdown_emphasis(normalize_inline_math(line))
+                for line in new_lines
+            ]
             block_text = " ".join(new_lines)
 
             is_hdr = False
