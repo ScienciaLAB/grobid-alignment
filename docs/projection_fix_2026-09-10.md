@@ -95,6 +95,42 @@ transcription rather than the rule. Rule distribution (LS):
 `intro` 78–82%, `lead-scan` 17–47% (olmOCR highest: it emits fewer
 headings), `front-section` under 7%, `no-body-line` under 3%.
 
+## 3b. Tail of the document: bibliography and boilerplate
+
+Probe: the title of each document's third bibliography entry (from the JATS
+`<ref-list>`, seven or more words) searched in the projected text. Before
+the tail rules, olmOCR leaked the bibliography into 577 / 1,836 life-science
+and 1,919 / 2,525 chem/phys documents: olmOCR writes "References" on its own
+line directly above the first entry with no blank line, so the converter saw a
+multi-line block, not a heading. MinerU flattens whole reference lists into
+one line (up to 18k characters); dotsOCR and MinerU also used headings such
+as "References and Notes", "Literature cited" or "AcknowledReferences" that the
+exact title filter missed. Docling and MinerU kept BMC's "Submit your next
+manuscript" advertisement as a section, GROBID kept Elsevier's "Sponsored
+Document" watermark as a body div.
+
+`drop_bibliography` (all six converters, reference-free): a section whose
+heading contains References/Bibliography/Works cited/Literature cited (five
+words at most, in the second half of the headings or an exact title) is
+dropped, as are boilerplate sections; a run of three or more numbered lines
+carrying a year, and a single line with four or more years and three or more
+volume/page patterns, are reference lists that lost their heading and are
+dropped. The olmOCR converter closes a block at a lone "References" line.
+
+| corpus | GROBID | olmOCR | Docling | dotsOCR | MinerU |
+|---|---|---|---|---|---|
+| LS leaked before → after | 13 → 7 | 577 → 9 | 7 → 5 | 30 → 15 | 68 → 7 |
+| CS leaked before → after | 9 → 9 | 1,919 → 9 | 16 → 14 | 39 → 17 | 47 → 10 |
+
+Projected size after all rules (reference LS 54.1M chars, CS 83.3M): GROBID
+53.4M / 82.8M, olmOCR 47.7M / 80.9M, dotsOCR 52.7M / 81.5M, MinerU 52.3M /
+92.7M, Docling 51.0M / 101.9M. The Docling and MinerU excess on chem/phys is
+not projection: Docling emits overlapping layout regions whose text is
+repeated (on a typical document 16% of its 6-word shingles occur more often
+than in the reference, from adjacent text items with overlapping bounding
+boxes on the same page), and MinerU repeats sentences inside a paragraph.
+Both are genuine system behaviours and are left in.
+
 ## 4. Paper text (proposed)
 
 Replace the sentences on the title filter and on "never the reference" in
@@ -103,7 +139,8 @@ the projection paragraph with:
 > Full-page parsers also emit the front matter and the bibliography, which the
 > reference does not contain. Both are removed with rules that read only the
 > system's own output: sections titled References, Abstract, Keywords or
-> Authors are dropped, and the front matter is cut at the first
+> Authors are dropped, reference lists that lost their heading are recognised
+> by their numbered, dated entries, and the front matter is cut at the first
 > Introduction-like heading or, for papers that open without one, at the
 > first run of body text after the abstract and keywords markers, discarding a
 > title-like leading heading. The rule that fired is recorded per document.

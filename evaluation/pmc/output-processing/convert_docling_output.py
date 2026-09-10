@@ -4,6 +4,7 @@ import argparse
 
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
+    drop_bibliography,
     is_excluded_header,
     strip_front_matter_with_rule,
     write_rule_log,
@@ -103,6 +104,7 @@ def extract_docling_sections(input_dir, output_dir):
         full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
             "\n".join(output_lines)
         )
+        full_text = drop_bibliography(full_text)
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
         with open(output_path, "w", encoding="utf-8") as out:

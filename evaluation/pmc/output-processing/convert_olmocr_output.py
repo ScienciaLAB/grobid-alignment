@@ -4,6 +4,7 @@ import re
 
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
+    drop_bibliography,
     is_excluded_header,
     strip_front_matter_with_rule,
     write_rule_log,
@@ -144,6 +145,14 @@ def process_olmocr_md(input_dir, output_dir):
                 if not line_stripped:
                     continue
 
+                # "References" written on its own line directly above the first
+                # entry (no blank line): the rest of the block is bibliography
+                if len(line_stripped) < 40 and is_excluded_header(
+                    re.sub(r"^#+\s*", "", line_stripped)
+                ):
+                    in_excluded_section = True
+                    break
+
                 # Skip image embedding tags (markdown)
                 if line_stripped.startswith("!["):
                     continue
@@ -215,6 +224,7 @@ def process_olmocr_md(input_dir, output_dir):
         full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
             "\n".join(output_lines)
         )
+        full_text = drop_bibliography(full_text)
         with open(output_path, "w", encoding="utf-8") as out:
             out.write(full_text)
 

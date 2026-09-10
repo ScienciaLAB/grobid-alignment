@@ -234,6 +234,78 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
     return "\n".join(lines[body_start:]).strip(), rule
 
 
+# --- bibliography and trailing boilerplate ---------------------------------
+# A reference-list heading: "References", "References and Notes", "Literature
+# cited", "Bibliography", or a heading glued to one ("AcknowledReferences").
+_REF_HEAD_RE = re.compile(r"REFERENCES?|BIBLIOGRAPHY|WORKS CITED|LITERAT\w* CITED")
+# Publisher boilerplate the parsers keep as sections; absent from the reference.
+_BOILERPLATE_HEAD_RE = re.compile(
+    r"^(SUBMIT YOUR (NEXT )?MANUSCRIPT|PUBLISHER.?S NOTE|SPONSORED DOCUMENT)"
+)
+# A bibliography entry line: numbered, with a year. Three in a row is a list.
+_ENTRY_RE = re.compile(
+    r"^\s*(\[\d{1,4}\]|\d{1,4}[.)]|\(\d{1,4}\))\s+\S.{10,}\b(1[89]|20)\d{2}\b"
+)
+_ENTRY_RUN = 3
+# A whole reference list flattened into one line (MinerU): many years and
+# volume/page patterns, or a line opening with the reference heading itself.
+_YEAR_RE = re.compile(r"\b(1[89]|20)\d{2}\b")
+_VOLPAGE_RE = re.compile(
+    r"\b\d{1,4}\s*[:;,(]\s*\d{1,5}\s*[-–]\s*\d{1,5}\b|\b\d{4}\s*[;,]\s*\d{1,4}\b"
+)
+_BIB_BLOB_MIN_YEARS = 4
+
+
+def is_reference_heading(text: str) -> bool:
+    h = normalize_header(text)
+    return len(h.split()) <= 5 and _REF_HEAD_RE.search(h) is not None
+
+
+def drop_bibliography(text: str) -> str:
+    """Remove reference lists and trailing publisher boilerplate.
+
+    - a section whose heading is a reference-list heading (in the second half
+      of the document's headings, or an exact References/Bibliography title)
+      or a boilerplate heading is dropped up to the next heading;
+    - a run of at least _ENTRY_RUN consecutive numbered lines with a year is a
+      reference list that lost its heading; the run is dropped.
+    """
+    lines = text.splitlines()
+    heads = _headings(lines)
+    n_heads = len(heads)
+    drop = [False] * len(lines)
+    for k, (i, h) in enumerate(heads):
+        late = k >= n_heads / 2
+        if _BOILERPLATE_HEAD_RE.match(h) or (
+            _REF_HEAD_RE.search(h)
+            and len(h.split()) <= 5
+            and (late or h in EXCLUDED_HEADERS)
+        ):
+            end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
+            for j in range(i, end):
+                drop[j] = True
+    for i, ln in enumerate(lines):
+        if drop[i] or ln.startswith("## ") or len(ln) < 300:
+            continue
+        head_start = is_reference_heading(" ".join(ln.split()[:3]))
+        if head_start or (
+            len(_YEAR_RE.findall(ln)) >= _BIB_BLOB_MIN_YEARS
+            and len(_VOLPAGE_RE.findall(ln)) >= 3
+        ):
+            drop[i] = True
+    run = []
+    for i, ln in enumerate(lines + [""]):
+        if ln.strip() and _ENTRY_RE.match(ln):
+            run.append(i)
+            continue
+        if ln.strip() or i == len(lines):
+            if len(run) >= _ENTRY_RUN:
+                for j in run:
+                    drop[j] = True
+            run = []
+    return "\n".join(ln for ln, d in zip(lines, drop) if not d).strip()
+
+
 def write_rule_log(output_dir: str, rules: dict) -> None:
     """Record which front-matter rule fired per document (``_front_matter_rules.tsv``)."""
     import os

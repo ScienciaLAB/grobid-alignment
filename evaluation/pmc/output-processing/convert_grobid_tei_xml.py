@@ -2,6 +2,8 @@ import os
 import argparse
 from lxml import etree
 
+from grobid_alignment_utils.projection import drop_bibliography
+
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 
 # Sections to skip entirely
@@ -78,7 +80,7 @@ def extract_tei_text(xml_path):
                     output_lines.append(text)
                     output_lines.append("")
 
-    return "\n".join(output_lines).strip()
+    return drop_bibliography("\n".join(output_lines))
 
 
 def process_directory(input_dir, output_dir):

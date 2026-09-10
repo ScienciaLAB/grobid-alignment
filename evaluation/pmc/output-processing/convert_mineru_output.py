@@ -5,6 +5,7 @@ import argparse
 
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
+    drop_bibliography,
     is_excluded_header,
     strip_front_matter_with_rule,
     write_rule_log,
@@ -63,7 +64,8 @@ def content_list_to_text(data, normalize_math: bool = True) -> tuple[str, str]:
             output_lines.append("\n".join(paras))
         output_lines.append("")
 
-    return strip_front_matter_with_rule("\n".join(output_lines))
+    text, rule = strip_front_matter_with_rule("\n".join(output_lines))
+    return drop_bibliography(text), rule
 
 
 def process_mineru_output(input_dir, output_dir, normalize_math: bool = True):
