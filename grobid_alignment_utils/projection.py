@@ -95,7 +95,12 @@ def strip_front_matter(text: str) -> str:
 # Lines that structurally precede the body (keywords / abstract labels).
 _STRONG_MARKER_RE = re.compile(r"^\W*(abstract|summary|keywords?|key words)\b", re.I)
 _TITLE_WORDS = 7  # a leading heading this long is a paper title, not a section title
-_BODY_SHARE = 0.4  # an "abstract" holding more than this share of the text is the body
+_ABSTRACT_LABEL_RE = re.compile(
+    r"^\W*(background|objectives?|aims?|purpose|methods?|materials|design|setting"
+    r"|participants|patients|subjects|interventions?|measurements?|main outcome|results?"
+    r"|findings|conclusions?|interpretation|significance|keywords?|key words|funding)\b",
+    re.I,
+)
 _MARKER_WINDOW = (
     0.25  # abstract / keywords markers are looked for in the leading part only
 )
@@ -196,15 +201,15 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
                         None,
                     )
                     end = sm + 1 if sm is not None else nh
-                    # a "Summary" that holds most of the document is the body of a
-                    # review / forum piece: drop the heading and its first paragraph only
-                    section_chars = sum(len(ln) for ln in lines[h + 1 : end])
-                    total_chars = sum(
-                        len(ln) for ln in lines if not ln.startswith("## ")
-                    )
-                    if total_chars and section_chars / total_chars > _BODY_SHARE:
-                        paras = [i for i in range(h + 1, end) if lines[i].strip()]
-                        end = paras[1] if len(paras) > 1 else end
+                    # the abstract is the first paragraph plus any following
+                    # structured-abstract paragraphs ("Methods: ...", "Results: ...");
+                    # what follows without such a label is an unheaded introduction
+                    # (or, for a review "Summary", the body) and is kept
+                    paras = [i for i in range(h + 1, end) if lines[i].strip()]
+                    for k, i in enumerate(paras[1:], start=1):
+                        if not _ABSTRACT_LABEL_RE.match(lines[i]):
+                            end = i
+                            break
                 del lines[h:end]
             heads = _headings(lines)
 
@@ -245,27 +250,12 @@ def strip_front_matter_with_rule(text: str) -> tuple[str, str]:
     return "\n".join(lines[body_start:]).strip(), rule
 
 
-# --- bibliography and trailing boilerplate ---------------------------------
-# A reference-list heading: "References", "References and Notes", "Literature
-# cited", "Bibliography", or a heading glued to one ("AcknowledReferences").
+# --- bibliography ------------------------------------------------------------
+# Only what the system itself labelled as a reference list is removed: a
+# section under a References / Bibliography / Literature-cited heading. A
+# reference list a system emitted as body text without such a heading stays,
+# and is scored as the system's error, like any other mislabelling.
 _REF_HEAD_RE = re.compile(r"REFERENCES?|BIBLIOGRAPHY|WORKS CITED|LITERAT\w* CITED")
-# Publisher boilerplate the parsers keep as sections; absent from the reference.
-_BOILERPLATE_HEAD_RE = re.compile(
-    r"^(SUBMIT YOUR (NEXT )?MANUSCRIPT|PUBLISHER.?S NOTE)"
-)
-# Elsevier's PMC watermark: GROBID promotes it to the heading of body sections
-# (228 life-science TEIs, ~1M chars), so only the heading line is dropped.
-_WATERMARK_HEAD_RE = re.compile(r"^SPONSORED DOCUMENT")
-# A bibliography entry line: numbered, with a year. Three in a row is a list.
-_ENTRY_RE = re.compile(
-    r"^\s*(\[\d{1,4}\]|\d{1,4}[.)]|\(\d{1,4}\))\s+\S.{10,}\b(1[89]|20)\d{2}\b"
-)
-_ENTRY_RUN = 3
-# Any bibliography entry line (numbered or author-year style).
-_ENTRY_LINE_RE = re.compile(r"\b(1[89]|20)\d{2}\b")
-_ENTRY_HINT_RE = re.compile(
-    r"\bdoi\b|\bet al\b|\bpp?\.\s*\d|\d{1,5}\s*[-–]\s*\d{1,5}\b", re.I
-)
 _REF_EXACT = {
     "REFERENCES",
     "REFERENCE",
@@ -274,13 +264,7 @@ _REF_EXACT = {
     "LITERATURE CITED",
     "WORKS CITED",
 }
-# A whole reference list flattened into one line (MinerU): many years and
-# volume/page patterns, or a line opening with the reference heading itself.
-_YEAR_RE = re.compile(r"\b(1[89]|20)\d{2}\b")
-_VOLPAGE_RE = re.compile(
-    r"\b\d{1,4}\s*[:;,(]\s*\d{1,5}\s*[-–]\s*\d{1,5}\b|\b\d{4}\s*[;,]\s*\d{1,4}\b"
-)
-_BIB_BLOB_MIN_YEARS = 5
+_EMPHASIS_RE = re.compile(r"\*\*|\*|`")
 
 
 def is_reference_heading(text: str) -> bool:
@@ -288,104 +272,27 @@ def is_reference_heading(text: str) -> bool:
     return len(h.split()) <= 5 and _REF_HEAD_RE.search(h) is not None
 
 
-def _is_entry_line(line: str) -> bool:
-    if line.startswith("## ") or not line.strip():
-        return False
-    if _ENTRY_RE.match(line):
-        return True
-    return (
-        _ENTRY_LINE_RE.search(line) is not None
-        and _ENTRY_HINT_RE.search(line) is not None
-    )
-
-
-_EMPHASIS_RE = re.compile(r"\*\*|\*|`")
-
-
 def strip_markdown_emphasis(text: str) -> str:
     """Remove Markdown bold/italic/code markers (``**x**``, ``*x*``, ```` `x` ````)."""
     return _EMPHASIS_RE.sub("", text)
 
 
-_NUMBERING_RE = re.compile(r"\[\d{1,4}\]|(?:^|\s)\d{1,4}\.\s+[A-Z]")
-_HINT_RE = re.compile(
-    r"\bpp?\.\s*\d|\bdoi\b|\bet al\b|https?://|\[crossref\]|\[pubmed\]"
-    r"|\b\d{1,5}\s*[-–]\s*\d{1,5}\b",
-    re.I,
-)
-
-
-# Reference lists lifted from a garbled PDF text layer (Elsevier): author
-# names glued together, "CritchleyH.O.JonesR.L.LeaR.G.", no spaces or years.
-_GLUED_AUTHORS_RE = re.compile(
-    r"[A-Z][a-z]{2,}[A-Z]\.(?:[A-Z]\.)?(?=[A-Z][a-z]{2,}[A-Z]\.)"
-)
-
-
-def _is_bib_blob(line: str) -> bool:
-    """A whole reference list flattened into one line: opens with the
-    reference heading, or carries many years together with entry numbering
-    ([1] ... [2] ... or 1. Name ... 2. Name ...) and entry hints (page
-    ranges, pp., doi, et al., URLs)."""
-    if line.startswith("## ") or len(line) < 300:
-        return False
-    if is_reference_heading(" ".join(line.split()[:3])):
-        return True
-    if len(_GLUED_AUTHORS_RE.findall(line)) >= 4:
-        return True
-    if len(_YEAR_RE.findall(line)) < _BIB_BLOB_MIN_YEARS:
-        return False
-    if len(_VOLPAGE_RE.findall(line)) >= 3:
-        return True
-    return len(_NUMBERING_RE.findall(line)) >= 5 and len(_HINT_RE.findall(line)) >= 4
-
-
 def drop_bibliography(text: str) -> str:
-    """Remove reference lists and trailing publisher boilerplate.
+    """Remove the sections the system labelled as its reference list.
 
-    - a single line holding a whole reference list (many years and
-      volume/page patterns, or opening with the reference heading) is dropped;
-    - a run of at least _ENTRY_RUN consecutive numbered lines with a year is a
-      reference list that lost its heading; the run is dropped;
-    - a section whose heading is a reference-list heading (in the second half
-      of the document's headings, or an exact References/Bibliography title)
-      is dropped up to its last entry line; body text after the entries (an
-      annex or back matter whose heading the parser missed) is kept. Fewer
-      than two entry lines means the entries were not projected at all (e.g.
-      Docling list items) and only the heading is dropped. A boilerplate
-      section is dropped up to the next heading.
+    A section whose heading is a reference-list heading (five words at most,
+    in the second half of the document's headings or an exact References /
+    Bibliography title) is dropped up to the next heading.
     """
     lines = text.splitlines()
     heads = _headings(lines)
     n_heads = len(heads)
-    drop = [_is_bib_blob(ln) for ln in lines]
-    run = []
-    for i, ln in enumerate(lines + [""]):
-        if ln.strip() and _ENTRY_RE.match(ln):
-            run.append(i)
-            continue
-        if ln.strip() or i == len(lines):
-            if len(run) >= _ENTRY_RUN:
-                for j in run:
-                    drop[j] = True
-            run = []
+    drop = [False] * len(lines)
     for k, (i, h) in enumerate(heads):
         late = k >= n_heads / 2
-        end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
-        if _WATERMARK_HEAD_RE.match(h):
-            drop[i] = True  # the watermark replaced a real heading; keep the text
-        elif _BOILERPLATE_HEAD_RE.match(h):
+        if _REF_HEAD_RE.search(h) and len(h.split()) <= 5 and (late or h in _REF_EXACT):
+            end = heads[k + 1][0] if k + 1 < n_heads else len(lines)
             for j in range(i, end):
-                drop[j] = True
-        elif (
-            _REF_HEAD_RE.search(h) and len(h.split()) <= 5 and (late or h in _REF_EXACT)
-        ):
-            entries = [
-                j for j in range(i + 1, end) if drop[j] or _is_entry_line(lines[j])
-            ]
-            after = entries[-1] + 1 if len(entries) >= 2 else i + 1
-            keep_from = next(_body_runs(lines[:end], after), end)
-            for j in range(i, keep_from):
                 drop[j] = True
     return "\n".join(ln for ln, d in zip(lines, drop) if not d).strip()
 
