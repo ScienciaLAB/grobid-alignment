@@ -6,7 +6,6 @@ import argparse
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
-    is_excluded_header,
     strip_markdown_emphasis,
     strip_front_matter_with_rule,
     write_rule_log,
@@ -26,7 +25,6 @@ def content_list_to_text(data, normalize_math: bool = True) -> tuple[str, str]:
     # ordered list of [heading, [paragraphs]] (heading None = text before the
     # first header); never keyed by title, so repeated headings stay separate
     sections = [[None, []]]
-    in_excluded_section = False
 
     for block in data:
         if block.get("type") != "text":
@@ -44,15 +42,10 @@ def content_list_to_text(data, normalize_math: bool = True) -> tuple[str, str]:
         text = strip_markdown_emphasis(text)
 
         if block.get("text_level"):  # truthy int -> heading
-            if is_excluded_header(text):
-                in_excluded_section = True
-                continue
             clean_header = text.lstrip("# ").strip()
-            in_excluded_section = False
             sections.append([clean_header, []])
-        else:  # body paragraph
-            if in_excluded_section:
-                continue
+        else:  # body paragraph (abstract / keywords / reference sections are
+            # removed later by strip_front_matter and drop_bibliography)
             sections[-1][1].append(text)
 
     output_lines = []

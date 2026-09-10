@@ -5,7 +5,6 @@ import argparse
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
-    is_excluded_header,
     strip_markdown_emphasis,
     strip_front_matter_with_rule,
     write_rule_log,
@@ -107,7 +106,6 @@ def process_dotsOcr_json(input_dir, output_dir, pdf_dir=None):
         # the first header); never keyed by title, so repeated headings are
         # kept as separate sections in document order
         sections = [[None, []]]
-        in_excluded_section = False
 
         for block in data:
             category = block.get("category", "").strip()
@@ -125,20 +123,15 @@ def process_dotsOcr_json(input_dir, output_dir, pdf_dir=None):
                 continue
 
             if category == "Section-header":
-                if is_excluded_header(text):
-                    in_excluded_section = True
-                    continue
-
                 # Strip markdown heading markers (e.g. "# ", "## ", "### ")
                 clean_header = text.lstrip("# ").strip()
-                in_excluded_section = False
                 sections.append([clean_header, []])
                 continue
 
             if category == "Text":
-                # Skip text belonging to an excluded section
-                if in_excluded_section:
-                    continue
+                # abstract / keywords / reference sections are removed later by
+                # strip_front_matter and drop_bibliography, which know how far
+                # they extend; skipping here would swallow an unheaded introduction
                 sections[-1][1].append(text)
                 continue
 

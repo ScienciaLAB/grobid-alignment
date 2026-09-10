@@ -128,7 +128,6 @@ def process_olmocr_md(input_dir, output_dir):
         blocks = re.split(r"\n\s*\n", content)
 
         output_lines = []
-        in_excluded_section = False
 
         for block in blocks:
             block_stripped = block.strip()
@@ -159,7 +158,6 @@ def process_olmocr_md(input_dir, output_dir):
                         new_lines = []
                     output_lines.append("## " + re.sub(r"^#+\s*", "", line_stripped))
                     output_lines.append("")
-                    in_excluded_section = False
                     continue
 
                 # Skip image embedding tags (markdown)
@@ -209,10 +207,6 @@ def process_olmocr_md(input_dir, output_dir):
                 and len(new_lines[1]) > 100
             ):
                 head = re.sub(r"^#+\s*", "", new_lines[0]).strip()
-                if is_excluded_header(head):
-                    in_excluded_section = True
-                    continue
-                in_excluded_section = False
                 output_lines.append(f"## {head}")
                 output_lines.append("")
                 new_lines = new_lines[1:]
@@ -236,16 +230,11 @@ def process_olmocr_md(input_dir, output_dir):
 
             if is_hdr:
                 clean_header = re.sub(r"^#+\s*", "", new_lines[0]).strip()
-                if is_excluded_header(clean_header):
-                    in_excluded_section = True
-                    continue
-                else:
-                    in_excluded_section = False
-                    output_lines.append(f"## {clean_header}")
-                    output_lines.append("")
+                output_lines.append(f"## {clean_header}")
+                output_lines.append("")
             else:
-                if in_excluded_section:
-                    continue
+                # abstract / keywords / reference sections are removed later by
+                # strip_front_matter and drop_bibliography
                 output_lines.append(block_text)
                 output_lines.append("")
 

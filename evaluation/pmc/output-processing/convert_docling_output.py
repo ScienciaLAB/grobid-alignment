@@ -5,7 +5,6 @@ import argparse
 from grobid_alignment_utils.latex_normalization import normalize_latex
 from grobid_alignment_utils.projection import (
     drop_bibliography,
-    is_excluded_header,
     strip_front_matter_with_rule,
     write_rule_log,
 )
@@ -56,7 +55,6 @@ def extract_docling_sections(input_dir, output_dir):
         sections = []
         found_section_headers = False
         raw_no_section_paragraphs = []
-        skip_section = False
 
         for item in items:
             label = item.get("label", "")
@@ -74,20 +72,13 @@ def extract_docling_sections(input_dir, output_dir):
                 found_section_headers = True
                 clean = text.strip()
 
-                # skip references / abstract / keywords / author blocks
-                if is_excluded_header(clean):
-                    skip_section = True
-                    continue
-
-                skip_section = False
+                # abstract / keywords / reference sections are removed later by
+                # strip_front_matter and drop_bibliography
                 sections.append([clean, []])
                 continue
 
             # NORMAL TEXT
             if label == "text":
-                if skip_section:
-                    continue
-
                 if not found_section_headers:
                     raw_no_section_paragraphs.append(text)
                 else:
