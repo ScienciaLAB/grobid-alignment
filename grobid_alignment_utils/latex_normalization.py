@@ -82,6 +82,7 @@ _WRAPPERS = re.compile(
     r"|boldsymbol|operatorname|text|textrm|textbf|rm|bf|it)\b"
 )
 _FRAC = re.compile(r"\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}")
+_OVER = re.compile(r"\{([^{}]*)\\over\b([^{}]*)\}")  # TeX {a \over b}
 _SPACING = re.compile(r"\\quad|\\qquad|\\,|\\;|\\:|\\!|\\ |~|\\left|\\right")
 _CMD = re.compile(r"\\[a-zA-Z]+")
 _MATH = re.compile(r"\$\$(.+?)\$\$|\$(.+?)\$", re.DOTALL)
@@ -94,6 +95,8 @@ def _normalize_span(body: str) -> str:
         s = s.replace(cmd, rep)
     s = _WRAPPERS.sub("", s)
     s = _FRAC.sub(r"\1/\2", s)
+    s = _OVER.sub(r"\1/\2", s)
+    s = s.replace(r"\over", "/")
     s = _CMD.sub("", s)  # drop any remaining commands, keep their braced args
     # flatten braces, sub/superscript markers, stray backslashes
     for ch in ("{", "}", "^", "_", "\\"):

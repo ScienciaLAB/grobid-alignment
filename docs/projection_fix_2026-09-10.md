@@ -1,0 +1,137 @@
+# Projection fix, 2026-09-10
+
+*Scope: the converters that project the JATS reference and the six systems'
+outputs onto the common `## heading` / one-paragraph-per-line text format used
+by `evaluation/pmc/evaluation_script.py` and `structure_eval.py`. Branch
+`fix/projection-converters` in this repo and in the data submodule.*
+
+## 1. What was wrong
+
+| # | Where | Defect | Effect |
+|---|---|---|---|
+| 1 | `extract_txt.py` (reference) and `convert_grobid_tei_xml.py` | inline markup flattened with a space separator: `α<sub>2</sub>-integrin (<xref>1</xref>, <xref>2</xref>)` → `α 2 -integrin ( 1 , 2 )`; GROBID `(1, 2) .` | every citation and every sub/superscript mismatched on both sides; WER on the first paragraph of the AAPS example 0.119 → 0.043 after the fix |
+| 2 | `extract_txt.py` | Springer `<tex-math>` kept verbatim, LaTeX preamble included; `<disp-formula>` kept | 82 life-science references carried `\documentclass…` boilerplate (1,267 occurrences, ~5% of the AAPS document) that no system can emit |
+| 3 | `extract_txt.py` | `<ack>` always titled "Acknowledgments"; licence-only acks (Open Access / Creative Commons) kept as body | 444 life-science references contained a licence paragraph under a fake heading |
+| 4 | Docling, dotsOCR, MinerU converters | sections accumulated in a dict keyed by title | non-adjacent sections with the same title merged, the later one's paragraphs moved up; 256 LS reference documents have a repeated heading |
+| 5 | Docling converter | `items` assigned inside the loop | NameError on an empty body |
+| 6 | dotsOCR, MinerU converters | blocks with embedded newlines written verbatim | 12% / 4% of blocks counted as several paragraphs by the line-based scorers |
+| 7 | olmOCR converter | any line starting with `Table N` / `Fig` dropped together with the following line | body paragraphs such as "Table 2 lists…" deleted; only 2% of such reference paragraphs survived |
+| 8 | olmOCR, dotsOCR, Docling converters | inline LaTeX not normalised | reference and MinerU in Unicode, others in `\( \alpha_2 \)` |
+| 9 | `txt_files_processing.py` (all GPU systems) | front matter cut at the first model line fuzzy-matching the reference's first seven words | gold-informed post-processing applied to four systems and not to GROBID, contradicting the paper's "never the reference" |
+| 10 | stored olmOCR txt (life science) | produced by the March 2026 title-keyed converter, never regenerated | the published LS olmOCR structure numbers did not correspond to any tracked converter; LS dotsOCR txt was also truncated in 178 documents |
+
+Items 1 to 3 and 6 to 9 were found by auditing the code and the data after
+the user noticed the licence "Acknowledgments" section and the LaTeX preamble
+in `AAPS_J_2011_Mar_9_13(2)_230-239_12248_2011_Article_9260`.
+
+## 2. What changed
+
+Reference (`extract_txt.py`): no-separator join with a space inserted around
+block-level children (`list-item`, `disp-quote`, `def`, `fn`, …) and around
+removed subtrees; `disp-formula`, `disp-formula-group` and `array` removed;
+`tex-math` rendered to Unicode with `grobid_alignment_utils/latex_normalization.py`
+(preamble stripped, `\frac`/`\over` → `a/b`, Greek and operators mapped);
+graphic-only inline formulas leave a space; `<ack>` keeps its own title,
+licence paragraphs are dropped, `<ack><sec>` subsections are emitted.
+
+GROBID (`convert_grobid_tei_xml.py`): no-separator join.
+
+Markdown/JSON systems: ordered sections (no title-keyed dict); one block = one
+line; shared `EXCLUDED_HEADERS` (references, bibliography, abstract, keywords,
+authors); inline LaTeX normalised for every system; olmOCR captions detected as
+`Fig./Table N` followed by an upper-case word and dropped as a block only.
+
+Front matter (`grobid_alignment_utils/projection.py::strip_front_matter`),
+reference-free, applied inside each Markdown/JSON converter:
+
+1. `intro`: an Introduction / Background / Case report heading among the
+   leading headings (first 40%, at least six): everything before it is
+   removed. The first such heading wins unless its title repeats in the window
+   (structured abstracts), in which case the last repetition is the body one.
+2. `front-section`: an Abstract / Summary / Keywords heading among the first
+   four: everything above it, the heading and its content are removed; the
+   content of an abstract ends at the next heading or at a keywords line, so
+   an unheaded introduction after it survives.
+3. `lead-scan`: the body starts at the first run of body text (consecutive
+   non-heading lines without front-matter markers totalling ≥ 250 chars; Docling
+   emits line fragments) after the last abstract/keywords marker line that
+   precedes the first body heading. A title-like first heading (≥ 7 words, or
+   separated from the run by author lines) is dropped; any other heading
+   directly above the run is kept.
+4. `no-body-line`: nothing reads as body text; the document is kept from its
+   first heading.
+
+Badge headings the parsers promote from sidebars and page headers (Open
+Access, Check for updates, CC BY, Received/Accepted/Published, Editorial,
+Research Article, …) are removed wherever they occur. Weak markers
+(affiliation, e-mail, DOI, date words) are trusted only on lines shorter than
+400 characters because body paragraphs also mention hospitals and universities.
+
+Each converter writes `_front_matter_rules.tsv` next to its txt files.
+
+## 3. Validation of the front-matter rule
+
+Per system, whether the reference's first body paragraph (first eight words)
+is present in the projected text, and whether the paper title appears in the
+first 600 characters, for the former gold-anchored trim (old) and the
+reference-free rule (new). Documents with a first paragraph shorter than 60
+characters or a title shorter than six words are not counted.
+
+| corpus / system | docs | first paragraph kept old → new | title left old → new |
+|---|---|---|---|
+| LS olmOCR | 1,942 | 1,826 → 1,769 of 1,930 | 104 → 83 of 1,867 |
+| LS Docling | 1,943 | 1,670 → 1,585 of 1,931 | 72 → 49 of 1,868 |
+| LS dotsOCR | 1,943 | 1,712 → 1,692 of 1,931 | 29 → 16 of 1,868 |
+| LS MinerU | 1,940 | 1,741 → 1,719 of 1,928 | 97 → 16 of 1,865 |
+| CS olmOCR | 2,595 | 2,563 → 2,558 of 2,590 | 42 → 51 of 2,408 |
+| CS Docling | 2,595 | 2,407 → 2,404 of 2,590 | 54 → 44 of 2,408 |
+| CS dotsOCR | 2,595 | 2,478 → 2,485 of 2,590 | 39 → 33 of 2,408 |
+| CS MinerU | 2,594 | 2,538 → 2,533 of 2,589 | 40 → 27 of 2,407 |
+
+In an earlier, less refined run, 64 of the LS olmOCR documents that lost the
+first paragraph did not contain the reference's opening words anywhere in the
+projected text before the cut, so most of the remaining gap is olmOCR
+transcription rather than the rule. Rule distribution (LS):
+`intro` 78–82%, `lead-scan` 17–47% (olmOCR highest: it emits fewer
+headings), `front-section` under 7%, `no-body-line` under 3%.
+
+## 4. Paper text (proposed)
+
+Replace the sentences on the title filter and on "never the reference" in
+the projection paragraph with:
+
+> Full-page parsers also emit the front matter and the bibliography, which the
+> reference does not contain. Both are removed with rules that read only the
+> system's own output: sections titled References, Abstract, Keywords or
+> Authors are dropped, and the front matter is cut at the first
+> Introduction-like heading or, for papers that open without one, at the
+> first run of body text after the abstract and keywords markers, discarding a
+> title-like leading heading. The rule that fired is recorded per document.
+> GROBID needs neither step because its TEI marks the body structurally.
+> Inline mathematics is mapped from LaTeX to Unicode with the same normaliser
+> for the reference (Springer `<tex-math>`) and for every system.
+
+## 5. Open decisions (not changed here)
+
+1. Back matter: the reference keeps `<ack>` and `<back><sec>` but drops
+   `<notes>`, `<app-group>`, `<fn-group>`, `<glossary>`; the GROBID converter
+   keeps every back div except references, and the Markdown systems keep what
+   the model emitted. In chem/phys, GROBID is charged 1–3 unmatched sections
+   (funding, conflicts, contributions, data availability) on 2,483 of 2,595
+   documents. Either add `<notes>`/`<app-group>` to the reference or strip
+   those div types from all systems.
+2. Lists: `<list-item><p>` (2,345 LS / 4,306 CS paragraphs) is dropped from
+   the reference; GROBID never emits TEI lists, so that text sits in its
+   paragraphs; Docling and dotsOCR drop list items. Either keep list items in
+   the reference and in those converters, or strip them from GROBID.
+3. Citation markers: normalisation removes `[1, 2]` only; parenthetical
+   numeric citations stay on both sides, and the JATS source spaces them
+   differently from the PDF (`(1,2)` vs `(1, 2)`).
+4. Docling line-level fragments count as separate paragraphs in the structure
+   metrics (half of its chem/phys lines are under 30 characters and ignored;
+   the rest inflate its paragraph count).
+
+## 6. Results
+
+Written to `evaluation/pmc/results/projfix/` by the scratchpad `reeval.sh`;
+comparison against `results/eacl/body-text/` in the session report.

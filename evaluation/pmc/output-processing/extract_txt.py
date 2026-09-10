@@ -35,6 +35,29 @@ REMOVED_SUBTREES = [
     "table",
     "disp-formula",
     "disp-formula-group",
+    "array",
+]
+
+# Block-level elements that may sit inside a <p>; a space is inserted around
+# them so the no-separator join does not glue "...end of sentence" to the first
+# word of a list item or quotation.
+BLOCK_LEVEL = [
+    "p",
+    "title",
+    "label",
+    "list",
+    "list-item",
+    "def-list",
+    "def-item",
+    "term",
+    "def",
+    "disp-quote",
+    "statement",
+    "boxed-text",
+    "supplementary-material",
+    "caption",
+    "fn",
+    "break",
 ]
 
 LICENCE_RE = re.compile(r"^open access\b|creative commons", re.I)
@@ -80,6 +103,11 @@ def _flatten_formulas(soup):
         rendered = tex_math_to_text(tm.get_text())
         holder = tm.parent if tm.parent.name == "alternatives" else tm
         holder.replace_with(soup.new_string(rendered))
+    # A formula with no text left (graphic-only) must still separate its
+    # neighbouring words.
+    for f in soup.find_all("inline-formula"):
+        if not f.get_text().strip():
+            f.replace_with(soup.new_string(" "))
     # A remaining <alternatives> (e.g. mml:math + inline-graphic) keeps only its
     # first textual alternative so the graphic's alt text is not scored twice.
     for alt in soup.find_all("alternatives"):
@@ -97,10 +125,13 @@ def xml_to_full_body_text(xml_path: str) -> str:
     with open(xml_path, "r", encoding="utf-8") as f:
         soup = BeautifulSoup(f, "xml")
 
-    # Remove unwanted structures
+    # Remove unwanted structures (leaving a space so neighbours stay apart)
     for tag in soup.find_all(REMOVED_SUBTREES):
-        tag.decompose()
+        tag.replace_with(soup.new_string(" "))
     _flatten_formulas(soup)
+    for tag in soup.find_all(BLOCK_LEVEL):
+        tag.insert_before(soup.new_string(" "))
+        tag.insert_after(soup.new_string(" "))
 
     body = soup.find("body")
     if body is None:

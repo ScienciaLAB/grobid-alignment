@@ -4,19 +4,14 @@ import glob
 import argparse
 
 from grobid_alignment_utils.latex_normalization import normalize_latex
-from grobid_alignment_utils.text_normalization import normalize_header
-
-# Headers to exclude: metadata (keywords), abstract and references.
-# Compared against normalize_header() output (uppercase, stripped of numbering).
-EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "ABSTRACT"}
-
-
-def is_excluded_header(text: str) -> bool:
-    """True if the header should be excluded from output (references/keywords/abstract)."""
-    return normalize_header(text) in EXCLUDED_HEADERS
+from grobid_alignment_utils.projection import (
+    is_excluded_header,
+    strip_front_matter_with_rule,
+    write_rule_log,
+)
 
 
-def content_list_to_text(data, normalize_math: bool = True) -> str:
+def content_list_to_text(data, normalize_math: bool = True) -> tuple[str, str]:
     """Convert a MinerU *_content_list.json (a flat list of blocks) to body text.
 
     MinerU blocks carry a ``type`` (text/table/image/equation) and, for text
@@ -68,7 +63,7 @@ def content_list_to_text(data, normalize_math: bool = True) -> str:
             output_lines.append("\n".join(paras))
         output_lines.append("")
 
-    return "\n".join(output_lines).strip()
+    return strip_front_matter_with_rule("\n".join(output_lines))
 
 
 def process_mineru_output(input_dir, output_dir, normalize_math: bool = True):
@@ -82,6 +77,7 @@ def process_mineru_output(input_dir, output_dir, normalize_math: bool = True):
         glob.glob(os.path.join(input_dir, "**", "*_content_list.json"), recursive=True)
     )
     total_files = 0
+    rules = {}
 
     for json_path in json_files:
         filename = os.path.basename(json_path)
@@ -95,7 +91,9 @@ def process_mineru_output(input_dir, output_dir, normalize_math: bool = True):
             print(f"[ERROR] Reading {json_path}: {e}")
             continue
 
-        full_text = content_list_to_text(data, normalize_math=normalize_math)
+        full_text, rules[doc_name] = content_list_to_text(
+            data, normalize_math=normalize_math
+        )
 
         output_path = os.path.join(output_dir, f"{doc_name}.txt")
         with open(output_path, "w", encoding="utf-8") as out:
@@ -104,6 +102,7 @@ def process_mineru_output(input_dir, output_dir, normalize_math: bool = True):
         total_files += 1
         print(f"[OK] Saved: {output_path}")
 
+    write_rule_log(output_dir, rules)
     print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 

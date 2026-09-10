@@ -3,19 +3,19 @@ import argparse
 import re
 
 from grobid_alignment_utils.latex_normalization import normalize_latex
-from grobid_alignment_utils.text_normalization import normalize_header
+from grobid_alignment_utils.projection import (
+    is_excluded_header,
+    strip_front_matter_with_rule,
+    write_rule_log,
+)
 
-EXCLUDED_HEADERS = {
-    "REFERENCES",
-    "KEYWORDS",
-    "ABSTRACT",
-    "AUTHORS",
-    "AUTHOR",
-}
-
-
-def is_excluded_header(text: str) -> bool:
-    return normalize_header(text) in EXCLUDED_HEADERS
+# A caption block: "Fig. 1 Visual predictive check", "Table 2. Parameters",
+# "FIGURE 3 | ...". The label must be followed by an upper-case word (or
+# nothing), so body sentences such as "Table 2 lists the ..." are not captions.
+_CAPTION_RE = re.compile(
+    r"^(FIGURE|FIG\.?|TABLE|SCHEME)\s*[\dIVX]+[a-z]?\s*[.:|—–-]?\s*(?=[A-Z(\[]|$)",
+    re.IGNORECASE,
+)
 
 
 _INLINE_MATH = re.compile(r"\\\((.+?)\\\)|\\\[(.+?)\\\]", re.DOTALL)
@@ -105,9 +105,7 @@ def is_markdown_table_line(line: str) -> bool:
 def process_olmocr_md(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
-
-    # Regex to match FIGURE X, TABLE X, etc.
-    fig_table_re = re.compile(r"^(FIGURE|TABLE|Fig\.|Table)\s+\d+", re.IGNORECASE)
+    rules = {}
 
     for filename in os.listdir(input_dir):
         if not filename.endswith(".md"):
@@ -140,15 +138,10 @@ def process_olmocr_md(input_dir, output_dir):
 
             lines = block.split("\n")
             new_lines = []
-            skip_next = False
 
             for line in lines:
                 line_stripped = line.strip()
                 if not line_stripped:
-                    continue
-
-                if skip_next:
-                    skip_next = False
                     continue
 
                 # Skip image embedding tags (markdown)
@@ -179,14 +172,13 @@ def process_olmocr_md(input_dir, output_dir):
                 ):
                     continue
 
-                # If we hit a Figure or Table label, skip it and assume the NEXT line is the caption
-                if fig_table_re.match(line_stripped):
-                    skip_next = True
-                    continue
-
                 new_lines.append(line_stripped)
 
             if not new_lines:
+                continue
+
+            # Drop caption blocks (figures and tables are not scored)
+            if _CAPTION_RE.match(new_lines[0]):
                 continue
 
             # Join the remaining lines into a single text body
@@ -220,12 +212,15 @@ def process_olmocr_md(input_dir, output_dir):
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
 
-        full_text = "\n".join(output_lines).strip()
+        full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
+            "\n".join(output_lines)
+        )
         with open(output_path, "w", encoding="utf-8") as out:
             out.write(full_text)
 
         print(f"[OK] Saved: {output_path}")
 
+    write_rule_log(output_dir, rules)
     print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 

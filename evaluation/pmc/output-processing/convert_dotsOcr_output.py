@@ -2,24 +2,18 @@ import os
 import json
 import argparse
 
-from grobid_alignment_utils.text_normalization import normalize_header
-
-# Headers to exclude: metadata(keywords), abstract and references.
-# Compared against normalize_header() output (uppercase, stripped of numbering/markers).
-EXCLUDED_HEADERS = {"REFERENCES", "KEYWORDS", "ABSTRACT"}
-
-
-def is_excluded_header(text: str) -> bool:
-    """
-    Returns True if the header should be excluded from output
-    (references,keywords).
-    """
-    return normalize_header(text) in EXCLUDED_HEADERS
+from grobid_alignment_utils.latex_normalization import normalize_latex
+from grobid_alignment_utils.projection import (
+    is_excluded_header,
+    strip_front_matter_with_rule,
+    write_rule_log,
+)
 
 
 def process_dotsOcr_json(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
+    rules = {}
 
     for filename in os.listdir(input_dir):
         if not filename.endswith(".json"):
@@ -45,7 +39,7 @@ def process_dotsOcr_json(input_dir, output_dir):
             category = block.get("category", "").strip()
             # one block = one paragraph = one output line (the scorers split on
             # newlines), so internal line breaks are collapsed
-            text = " ".join((block.get("text") or "").split())
+            text = normalize_latex(" ".join((block.get("text") or "").split()))
 
             if not text:
                 continue
@@ -85,7 +79,9 @@ def process_dotsOcr_json(input_dir, output_dir):
                 output_lines.append("\n".join(paras))
                 output_lines.append("")
 
-        full_text = "\n".join(output_lines).strip()
+        full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
+            "\n".join(output_lines)
+        )
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
 
@@ -94,6 +90,7 @@ def process_dotsOcr_json(input_dir, output_dir):
 
         print(f"[OK] Saved: {output_path}")
 
+    write_rule_log(output_dir, rules)
     print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 
