@@ -77,8 +77,8 @@ def extract_docling_sections(input_dir, output_dir):
                 sections.append([clean, []])
                 continue
 
-            # NORMAL TEXT
-            if label == "text":
+            # NORMAL TEXT (list items are paragraphs too: the reference keeps them)
+            if label in ("text", "list_item"):
                 if not found_section_headers:
                     raw_no_section_paragraphs.append(text)
                 else:

@@ -11,7 +11,13 @@ Projection rules (kept in step with the system converters):
   spaces, so "α<sub>2</sub>-integrin (<xref>1</xref>)" stays "α2-integrin (1)";
 - <ack> keeps its own <title> when it has one ("Acknowledgments" otherwise) and
   drops Open Access / Creative Commons licence paragraphs, which are not text
-  a PDF parser is expected to emit as body text.
+  a PDF parser is expected to emit as body text;
+- paragraphs nested in lists, quotations, boxes and statements belong to their
+  section like any other paragraph (every system keeps that text);
+- back-matter <notes> (author contributions, funding, conflicts, data
+  availability) and <app-group> appendices are kept as sections, in document
+  order, because the systems keep them; <fn-group> footnotes and <glossary>
+  are not.
 """
 
 import os
@@ -116,6 +122,26 @@ def _flatten_formulas(soup):
             alt.replace_with(keep)
 
 
+def _section_paragraphs(sec):
+    """Paragraphs of a section in document order: direct <p> children and <p>
+    nested in lists, quotations, boxes, statements, definitions -- but not
+    those of a nested <sec> (emitted with that section) nor of figures/tables."""
+    out = []
+    for p in sec.find_all("p"):
+        if is_not_real_text(p):
+            continue
+        parent = p.parent
+        nested = False
+        while parent is not None and parent is not sec:
+            if parent.name in ("sec", "p", "ack", "notes", "app"):
+                nested = True
+                break
+            parent = parent.parent
+        if not nested:
+            out.append(p)
+    return out
+
+
 def _text(tag) -> str:
     """Text of a paragraph or title with inline markup flattened, no separator."""
     return normalize_text(tag.get_text(""))
@@ -138,10 +164,8 @@ def xml_to_full_body_text(xml_path: str) -> str:
         return ""
     parts = []
 
-    # Top-level paragraphs
-    for p in body.find_all("p", recursive=False):
-        if is_not_real_text(p):
-            continue
+    # Top-level paragraphs (including those nested in lists / boxes at body level)
+    for p in _section_paragraphs(body):
         txt = _text(p)
         if txt:
             parts.append(txt)
@@ -156,9 +180,7 @@ def xml_to_full_body_text(xml_path: str) -> str:
             section_title = _text(title)
             parts.append(f"## {section_title}")
 
-        for p in sec.find_all("p", recursive=False):
-            if is_not_real_text(p):
-                continue
+        for p in _section_paragraphs(sec):
             txt = _text(p)
             if txt:
                 parts.append(txt)
@@ -197,9 +219,14 @@ def xml_to_full_body_text(xml_path: str) -> str:
             for subsec in ack.find_all("sec", recursive=False):
                 extract_from_section(subsec)
 
-        # Any <sec> in back behaves like body <sec>
-        for sec in back.find_all("sec", recursive=False):
-            extract_from_section(sec)
+        # <sec>, <notes> and <app-group>/<app> in back behave like body <sec>,
+        # in document order
+        for el in back.find_all(["sec", "notes", "app-group"], recursive=False):
+            if el.name == "app-group":
+                for app in el.find_all("app", recursive=False):
+                    extract_from_section(app)
+            else:
+                extract_from_section(el)
 
     back = soup.find("back")
     extract_back(back)

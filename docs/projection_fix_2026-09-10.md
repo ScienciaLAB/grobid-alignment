@@ -197,25 +197,33 @@ the projection paragraph with:
 > Inline mathematics is mapped from LaTeX to Unicode with the same normaliser
 > for the reference (Springer `<tex-math>`) and for every system.
 
-## 5. Open decisions (not changed here)
+## 5. Protocol decisions taken (2026-09-10, evening)
 
-1. Back matter: the reference keeps `<ack>` and `<back><sec>` but drops
-   `<notes>`, `<app-group>`, `<fn-group>`, `<glossary>`; the GROBID converter
-   keeps every back div except references, and the Markdown systems keep what
-   the model emitted. In chem/phys, GROBID is charged 1–3 unmatched sections
-   (funding, conflicts, contributions, data availability) on 2,483 of 2,595
-   documents. Either add `<notes>`/`<app-group>` to the reference or strip
-   those div types from all systems.
-2. Lists: `<list-item><p>` (2,345 LS / 4,306 CS paragraphs) is dropped from
-   the reference; GROBID never emits TEI lists, so that text sits in its
-   paragraphs; Docling and dotsOCR drop list items. Either keep list items in
-   the reference and in those converters, or strip them from GROBID.
-3. Citation markers: normalisation removes `[1, 2]` only; parenthetical
-   numeric citations stay on both sides, and the JATS source spaces them
-   differently from the PDF (`(1,2)` vs `(1, 2)`).
-4. Docling line-level fragments count as separate paragraphs in the structure
-   metrics (half of its chem/phys lines are under 30 characters and ignored;
-   the rest inflate its paragraph count).
+The projection converts what a system labelled and does not repair its
+mistakes. Consequences applied to the code:
+
+- reference lists are removed only when the system put them under a
+  References / Bibliography / Literature-cited heading; a list emitted as
+  body text without such a heading stays and is scored as the system's error
+  (the content-based detectors, the annex recovery and the boilerplate /
+  "Sponsored Document" handling described in §3b were removed again);
+- the reference keeps everything the systems keep: paragraphs nested in
+  lists, quotations, boxes and statements; back-matter `<notes>` (author
+  contributions, funding, conflicts, data availability) and `<app-group>`
+  appendices, as sections in document order. Docling and dotsOCR keep list
+  items. `<fn-group>` footnotes and `<glossary>` stay out of the reference;
+  systems that emit footnotes as text are scored on them;
+- Docling's line-level fragments are Docling's, left in;
+- the olmOCR caption test checks the case of the word after "Fig./Table N"
+  explicitly: the earlier regex flag made it drop every "Figure 4 compares…"
+  paragraph (527 transcribed, 17 kept on chem/phys before the fix);
+- converters no longer skip abstract / keywords / author sections themselves;
+  the shared front-matter rule decides how far an abstract extends, so an
+  unheaded introduction written under "Abstract" survives.
+
+Still open: parenthetical numeric citations `(1, 2)` stay on both sides
+(`[1, 2]` only is stripped); corrections, editorials and reviewer lists
+score 0 for every system and could be reported separately.
 
 ## 6. Results
 

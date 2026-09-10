@@ -119,7 +119,7 @@ def process_dotsOcr_json(input_dir, output_dir, pdf_dir=None):
                 continue
 
             # Skip non-body categories entirely
-            if category not in ("Section-header", "Text"):
+            if category not in ("Section-header", "Text", "List-item"):
                 continue
 
             if category == "Section-header":
@@ -128,7 +128,7 @@ def process_dotsOcr_json(input_dir, output_dir, pdf_dir=None):
                 sections.append([clean_header, []])
                 continue
 
-            if category == "Text":
+            if category in ("Text", "List-item"):
                 # abstract / keywords / reference sections are removed later by
                 # strip_front_matter and drop_bibliography, which know how far
                 # they extend; skipping here would swallow an unheaded introduction

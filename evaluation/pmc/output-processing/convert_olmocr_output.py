@@ -16,9 +16,18 @@ from grobid_alignment_utils.projection import (
 # "FIGURE 3 | ...". The label must be followed by an upper-case word (or
 # nothing), so body sentences such as "Table 2 lists the ..." are not captions.
 _CAPTION_RE = re.compile(
-    r"^(FIGURE|FIG\.?|TABLE|SCHEME)\s*[\dIVX]+[a-z]?\s*[.:|—–-]?\s*(?=[A-Z(\[]|$)",
-    re.IGNORECASE,
+    r"^(FIGURE|FIG\.?|TABLE|SCHEME)\s*[\dIVX]+[a-z]?\s*[.:|—–-]?\s*", re.IGNORECASE
 )
+
+
+def is_caption(line: str) -> bool:
+    """ "Fig. 1 Visual predictive check", "Table 2. Parameters": the label is
+    followed by an upper-case word (or nothing). "Table 2 shows ..." is body."""
+    m = _CAPTION_RE.match(line)
+    if not m:
+        return False
+    rest = line[m.end() :]
+    return not rest or rest[0].isupper() or rest[0] in "(["
 
 
 _INLINE_MATH = re.compile(r"\\\((.+?)\\\)|\\\[(.+?)\\\]", re.DOTALL)
@@ -194,7 +203,7 @@ def process_olmocr_md(input_dir, output_dir):
                 continue
 
             # Drop caption blocks (figures and tables are not scored)
-            if _CAPTION_RE.match(new_lines[0]):
+            if is_caption(new_lines[0]):
                 continue
 
             # A heading written on the line directly above its paragraph (no
