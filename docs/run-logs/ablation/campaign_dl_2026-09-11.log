@@ -1,0 +1,17 @@
+[09:17:19] === ABLATION START build={"version":"0.9.2-SNAPSHOT","revision":"0.9.1-25-g460a4d522"}
+[09:17:19] LS/paratext inference (1943 docs)
+[09:53:28] LS/paratext: 1943 TEI, 2168.65 s wall
+[09:53:28] LS/maskonly inference (1943 docs)
+[10:27:14] LS/maskonly: 1943 TEI, 2026.17 s wall
+[10:27:14] MS/paratext inference (2595 docs)
+[11:36:50] MS/paratext: 2595 TEI, 4175.69 s wall
+[11:36:50] MS/maskonly inference (2595 docs)
+[12:49:27] MS/maskonly: 2595 TEI, 4357.39 s wall
+[12:49:27] inference done
+[13:46:48] scored LS/paratext
+[14:35:28] scored MS/paratext
+[14:35:45] scored LS/maskonly
+[14:37:36] STREAM_DONE LS
+[15:26:43] scored MS/maskonly
+[15:33:06] STREAM_DONE MS
+[15:33:06] ABLATION_DONE
