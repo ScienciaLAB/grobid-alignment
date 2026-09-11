@@ -225,7 +225,49 @@ Still open: parenthetical numeric citations `(1, 2)` stay on both sides
 (`[1, 2]` only is stripped); corrections, editorials and reviewer lists
 score 0 for every system and could be reported separately.
 
-## 6. Results
+## 6. Results (run of 2026-09-10 21:53 to 2026-09-11 05:59)
 
-Written to `evaluation/pmc/results/projfix/` by the scratchpad `reeval.sh`;
-comparison against `results/eacl/body-text/` in the session report.
+Scored with `evaluation_script.py --fast` and `structure_eval.py` on the
+frozen projection (main repo 491d525, data submodule a981a0426d). Files in
+`evaluation/pmc/results/projfix/`. Published numbers from
+`results/eacl/body-text/`.
+
+**Life science (1,943)** (published → re-projected)
+
+| system | NS | WER | CER | sec F1 | sec P | sec R | para P | para R |
+|---|---|---|---|---|---|---|---|---|
+| GROBID | 0.896 → 0.910 | 0.168 → 0.135 | 0.115 → 0.100 | 0.855 → 0.860 | 0.869 → 0.874 | 0.863 → 0.869 | 0.846 → 0.851 | 0.885 → 0.885 |
+| GROBID+PP | 0.921 → 0.935 | 0.133 → 0.099 | 0.084 → 0.068 | 0.866 → 0.872 | 0.888 → 0.893 | 0.864 → 0.870 | 0.881 → 0.885 | 0.903 → 0.904 |
+| Docling | 0.875 → 0.903 | 0.187 → 0.142 | 0.132 → 0.102 | 0.825 → 0.839 | 0.859 → 0.873 | 0.827 → 0.840 | 0.680 → 0.686 | 0.936 → 0.932 |
+| dotsOCR | 0.733 → 0.909 | 0.332 → 0.111 | 0.283 → 0.101 | 0.759 → 0.896 | 0.916 → 0.939 | 0.713 → 0.881 | 0.474 → 0.658 | 0.743 → 0.958 |
+| olmOCR | 0.863 → 0.899 | 0.210 → 0.125 | 0.157 → 0.117 | 0.637 → 0.814 | 0.630 → 0.881 | 0.701 → 0.786 | 0.661 → 0.805 | 0.959 → 0.936 |
+| MinerU | 0.869 → 0.942 | 0.217 → 0.099 | 0.148 → 0.066 | 0.794 → 0.864 | 0.822 → 0.941 | 0.804 → 0.833 | 0.714 → 0.849 | 0.972 → 0.970 |
+
+**Chem/phys (2,595)** (published → re-projected)
+
+| system | NS | WER | CER | sec F1 | sec P | sec R | para P | para R |
+|---|---|---|---|---|---|---|---|---|
+| GROBID | 0.898 → 0.927 | 0.168 → 0.121 | 0.105 → 0.075 | 0.833 → 0.869 | 0.761 → 0.916 | 0.943 → 0.840 | 0.768 → 0.875 | 0.814 → 0.831 |
+| GROBID+PP | 0.910 → 0.939 | 0.153 → 0.105 | 0.091 → 0.061 | 0.846 → 0.881 | 0.781 → 0.939 | 0.944 → 0.841 | 0.801 → 0.901 | 0.910 → 0.917 |
+| Docling | 0.753 → 0.771 | 0.418 → 0.371 | 0.343 → 0.320 | 0.799 → 0.684 | 0.826 → 0.841 | 0.789 → 0.599 | 0.595 → 0.633 | 0.912 → 0.874 |
+| dotsOCR | 0.626 → 0.950 | 0.484 → 0.059 | 0.414 → 0.057 | 0.886 → 0.798 | 0.886 → 0.974 | 0.906 → 0.702 | 0.564 → 0.760 | 0.939 → 0.972 |
+| olmOCR | 0.654 → 0.926 | 0.534 → 0.086 | 0.496 → 0.080 | 0.805 → 0.705 | 0.859 → 0.902 | 0.785 → 0.607 | 0.709 → 0.879 | 0.908 → 0.939 |
+| MinerU | 0.775 → 0.869 | 0.368 → 0.200 | 0.291 → 0.165 | 0.703 → 0.722 | 0.685 → 0.892 | 0.729 → 0.630 | 0.568 → 0.796 | 0.877 → 0.885 |
+
+Reading the table:
+
+- every system gains on the lexical metrics on both corpora; the largest
+  gains (dotsOCR, olmOCR, MinerU on chem/phys) are the stale / truncated /
+  page-scrambled projections that were scored for the paper, not the
+  systems;
+- the GROBID+PP lead over plain GROBID is preserved on every metric on both
+  corpora (WER gap 0.036 LS, 0.016 CS);
+- on chem/phys, section recall drops for every system (GROBID 0.943 → 0.840,
+  dotsOCR 0.906 → 0.702, olmOCR 0.785 → 0.607) and section precision rises:
+  the reference now contains the MDPI back-matter notes (Author
+  Contributions, Funding, Conflicts of Interest, Data Availability) as
+  sections; GROBID labels them as divs, the Markdown systems emit them as
+  run-in paragraphs under the last section. This is the "score the system's
+  own labelling" decision applied on both sides;
+- Docling on chem/phys stays far behind (NS 0.771, WER 0.371): its
+  overlapping layout regions repeat text (§3b), a Docling behaviour.
