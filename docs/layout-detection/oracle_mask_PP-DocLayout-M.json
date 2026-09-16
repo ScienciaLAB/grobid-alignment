@@ -1,0 +1,989 @@
+{
+  "gt": "/data/workspace/lfoppiano/data/doclaynet/COCO/val.json",
+  "pred": "/data/workspace/lfoppiano/data/preds/PP-DocLayout-M-72dpi",
+  "score_threshold": 0.5,
+  "full_coverage": 0.9,
+  "miss_coverage": 0.1,
+  "pages_without_prediction": 0,
+  "variants": {
+    "pipeline": {
+      "all": {
+        "pages": 6489,
+        "coverage": 0.771,
+        "precision": 0.7188,
+        "body_damage": 0.0658,
+        "gt_mask_page_share": 0.1292,
+        "pred_mask_page_share": 0.1386,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 1894,
+            "area_coverage": 0.6274,
+            "mean_box_coverage": 0.6035,
+            "suppressed_rate": 0.1975,
+            "missed_rate": 0.0892
+          },
+          "Page-footer": {
+            "gt_boxes": 5571,
+            "area_coverage": 0.3701,
+            "mean_box_coverage": 0.1374,
+            "suppressed_rate": 0.0196,
+            "missed_rate": 0.7792
+          },
+          "Page-header": {
+            "gt_boxes": 6683,
+            "area_coverage": 0.4371,
+            "mean_box_coverage": 0.5091,
+            "suppressed_rate": 0.0323,
+            "missed_rate": 0.2957
+          },
+          "Picture": {
+            "gt_boxes": 2775,
+            "area_coverage": 0.8916,
+            "mean_box_coverage": 0.7609,
+            "suppressed_rate": 0.7171,
+            "missed_rate": 0.1906
+          },
+          "Table": {
+            "gt_boxes": 2269,
+            "area_coverage": 0.7129,
+            "mean_box_coverage": 0.6646,
+            "suppressed_rate": 0.628,
+            "missed_rate": 0.286
+          }
+        }
+      },
+      "financial_reports": {
+        "pages": 1745,
+        "coverage": 0.8165,
+        "precision": 0.6434,
+        "body_damage": 0.1726,
+        "gt_mask_page_share": 0.2047,
+        "pred_mask_page_share": 0.2597,
+        "per_category": {
+          "Page-footer": {
+            "gt_boxes": 1699,
+            "area_coverage": 0.4403,
+            "mean_box_coverage": 0.2635,
+            "suppressed_rate": 0.0418,
+            "missed_rate": 0.5692
+          },
+          "Page-header": {
+            "gt_boxes": 1563,
+            "area_coverage": 0.3335,
+            "mean_box_coverage": 0.352,
+            "suppressed_rate": 0.0441,
+            "missed_rate": 0.4773
+          },
+          "Picture": {
+            "gt_boxes": 796,
+            "area_coverage": 0.8319,
+            "mean_box_coverage": 0.6398,
+            "suppressed_rate": 0.6093,
+            "missed_rate": 0.3367
+          },
+          "Table": {
+            "gt_boxes": 1380,
+            "area_coverage": 0.8291,
+            "mean_box_coverage": 0.7527,
+            "suppressed_rate": 0.7043,
+            "missed_rate": 0.1804
+          }
+        }
+      },
+      "government_tenders": {
+        "pages": 334,
+        "coverage": 0.5415,
+        "precision": 0.8183,
+        "body_damage": 0.0263,
+        "gt_mask_page_share": 0.116,
+        "pred_mask_page_share": 0.0768,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 9,
+            "area_coverage": 0.0443,
+            "mean_box_coverage": 0.028,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.8889
+          },
+          "Page-footer": {
+            "gt_boxes": 346,
+            "area_coverage": 0.4719,
+            "mean_box_coverage": 0.3519,
+            "suppressed_rate": 0.1012,
+            "missed_rate": 0.5665
+          },
+          "Page-header": {
+            "gt_boxes": 501,
+            "area_coverage": 0.1644,
+            "mean_box_coverage": 0.3706,
+            "suppressed_rate": 0.014,
+            "missed_rate": 0.4411
+          },
+          "Picture": {
+            "gt_boxes": 108,
+            "area_coverage": 0.7889,
+            "mean_box_coverage": 0.0999,
+            "suppressed_rate": 0.0926,
+            "missed_rate": 0.8981
+          },
+          "Table": {
+            "gt_boxes": 180,
+            "area_coverage": 0.5361,
+            "mean_box_coverage": 0.4853,
+            "suppressed_rate": 0.4778,
+            "missed_rate": 0.5
+          }
+        }
+      },
+      "laws_and_regulations": {
+        "pages": 1116,
+        "coverage": 0.8471,
+        "precision": 0.9437,
+        "body_damage": 0.005,
+        "gt_mask_page_share": 0.1499,
+        "pred_mask_page_share": 0.1346,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 337,
+            "area_coverage": 0.5393,
+            "mean_box_coverage": 0.6374,
+            "suppressed_rate": 0.3264,
+            "missed_rate": 0.2315
+          },
+          "Page-footer": {
+            "gt_boxes": 894,
+            "area_coverage": 0.1059,
+            "mean_box_coverage": 0.0413,
+            "suppressed_rate": 0.0011,
+            "missed_rate": 0.9128
+          },
+          "Page-header": {
+            "gt_boxes": 446,
+            "area_coverage": 0.7037,
+            "mean_box_coverage": 0.2445,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.6704
+          },
+          "Picture": {
+            "gt_boxes": 657,
+            "area_coverage": 0.9333,
+            "mean_box_coverage": 0.9346,
+            "suppressed_rate": 0.9224,
+            "missed_rate": 0.0183
+          },
+          "Table": {
+            "gt_boxes": 201,
+            "area_coverage": 0.7017,
+            "mean_box_coverage": 0.6213,
+            "suppressed_rate": 0.602,
+            "missed_rate": 0.3582
+          }
+        }
+      },
+      "manuals": {
+        "pages": 1853,
+        "coverage": 0.4214,
+        "precision": 0.7672,
+        "body_damage": 0.0167,
+        "gt_mask_page_share": 0.0489,
+        "pred_mask_page_share": 0.0269,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 4,
+            "area_coverage": 0.0,
+            "mean_box_coverage": 0.0,
+            "suppressed_rate": 0.0,
+            "missed_rate": 1.0
+          },
+          "Page-footer": {
+            "gt_boxes": 1859,
+            "area_coverage": 0.348,
+            "mean_box_coverage": 0.0748,
+            "suppressed_rate": 0.0005,
+            "missed_rate": 0.8698
+          },
+          "Page-header": {
+            "gt_boxes": 2882,
+            "area_coverage": 0.6225,
+            "mean_box_coverage": 0.6954,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.0416
+          },
+          "Picture": {
+            "gt_boxes": 101,
+            "area_coverage": 0.9115,
+            "mean_box_coverage": 0.8592,
+            "suppressed_rate": 0.8911,
+            "missed_rate": 0.1089
+          },
+          "Table": {
+            "gt_boxes": 304,
+            "area_coverage": 0.2752,
+            "mean_box_coverage": 0.3296,
+            "suppressed_rate": 0.3026,
+            "missed_rate": 0.648
+          }
+        }
+      },
+      "patents": {
+        "pages": 497,
+        "coverage": 0.8582,
+        "precision": 0.6236,
+        "body_damage": 0.2569,
+        "gt_mask_page_share": 0.2067,
+        "pred_mask_page_share": 0.2844,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 48,
+            "area_coverage": 0.959,
+            "mean_box_coverage": 0.76,
+            "suppressed_rate": 0.7292,
+            "missed_rate": 0.2292
+          },
+          "Page-footer": {
+            "gt_boxes": 72,
+            "area_coverage": 0.1037,
+            "mean_box_coverage": 0.0216,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.9722
+          },
+          "Page-header": {
+            "gt_boxes": 977,
+            "area_coverage": 0.6719,
+            "mean_box_coverage": 0.5608,
+            "suppressed_rate": 0.1433,
+            "missed_rate": 0.2897
+          },
+          "Picture": {
+            "gt_boxes": 725,
+            "area_coverage": 0.8601,
+            "mean_box_coverage": 0.7142,
+            "suppressed_rate": 0.5903,
+            "missed_rate": 0.1903
+          },
+          "Table": {
+            "gt_boxes": 148,
+            "area_coverage": 0.8636,
+            "mean_box_coverage": 0.7272,
+            "suppressed_rate": 0.7162,
+            "missed_rate": 0.2432
+          }
+        }
+      },
+      "scientific_articles": {
+        "pages": 944,
+        "coverage": 0.8028,
+        "precision": 0.8307,
+        "body_damage": 0.0299,
+        "gt_mask_page_share": 0.0868,
+        "pred_mask_page_share": 0.0839,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 1496,
+            "area_coverage": 0.6292,
+            "mean_box_coverage": 0.596,
+            "suppressed_rate": 0.1531,
+            "missed_rate": 0.0455
+          },
+          "Page-footer": {
+            "gt_boxes": 701,
+            "area_coverage": 0.0488,
+            "mean_box_coverage": 0.0259,
+            "suppressed_rate": 0.0014,
+            "missed_rate": 0.9629
+          },
+          "Page-header": {
+            "gt_boxes": 314,
+            "area_coverage": 0.0081,
+            "mean_box_coverage": 0.0164,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.9777
+          },
+          "Picture": {
+            "gt_boxes": 388,
+            "area_coverage": 0.9513,
+            "mean_box_coverage": 0.9609,
+            "suppressed_rate": 0.9562,
+            "missed_rate": 0.0077
+          },
+          "Table": {
+            "gt_boxes": 56,
+            "area_coverage": 0.7618,
+            "mean_box_coverage": 0.8796,
+            "suppressed_rate": 0.8571,
+            "missed_rate": 0.0893
+          }
+        }
+      }
+    },
+    "extended_labels": {
+      "all": {
+        "pages": 6489,
+        "coverage": 0.7756,
+        "precision": 0.7186,
+        "body_damage": 0.066,
+        "gt_mask_page_share": 0.1292,
+        "pred_mask_page_share": 0.1395,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 1894,
+            "area_coverage": 0.6437,
+            "mean_box_coverage": 0.6229,
+            "suppressed_rate": 0.2022,
+            "missed_rate": 0.0866
+          },
+          "Page-footer": {
+            "gt_boxes": 5571,
+            "area_coverage": 0.5112,
+            "mean_box_coverage": 0.5614,
+            "suppressed_rate": 0.0537,
+            "missed_rate": 0.1301
+          },
+          "Page-header": {
+            "gt_boxes": 6683,
+            "area_coverage": 0.4563,
+            "mean_box_coverage": 0.5854,
+            "suppressed_rate": 0.0425,
+            "missed_rate": 0.1757
+          },
+          "Picture": {
+            "gt_boxes": 2775,
+            "area_coverage": 0.8973,
+            "mean_box_coverage": 0.8013,
+            "suppressed_rate": 0.7488,
+            "missed_rate": 0.1467
+          },
+          "Table": {
+            "gt_boxes": 2269,
+            "area_coverage": 0.713,
+            "mean_box_coverage": 0.6647,
+            "suppressed_rate": 0.628,
+            "missed_rate": 0.2856
+          }
+        }
+      },
+      "financial_reports": {
+        "pages": 1745,
+        "coverage": 0.8214,
+        "precision": 0.6432,
+        "body_damage": 0.1732,
+        "gt_mask_page_share": 0.2047,
+        "pred_mask_page_share": 0.2614,
+        "per_category": {
+          "Page-footer": {
+            "gt_boxes": 1699,
+            "area_coverage": 0.5099,
+            "mean_box_coverage": 0.5341,
+            "suppressed_rate": 0.1477,
+            "missed_rate": 0.2484
+          },
+          "Page-header": {
+            "gt_boxes": 1563,
+            "area_coverage": 0.3776,
+            "mean_box_coverage": 0.4225,
+            "suppressed_rate": 0.0441,
+            "missed_rate": 0.3506
+          },
+          "Picture": {
+            "gt_boxes": 796,
+            "area_coverage": 0.8497,
+            "mean_box_coverage": 0.7586,
+            "suppressed_rate": 0.7048,
+            "missed_rate": 0.2085
+          },
+          "Table": {
+            "gt_boxes": 1380,
+            "area_coverage": 0.8292,
+            "mean_box_coverage": 0.7528,
+            "suppressed_rate": 0.7043,
+            "missed_rate": 0.1797
+          }
+        }
+      },
+      "government_tenders": {
+        "pages": 334,
+        "coverage": 0.5466,
+        "precision": 0.8094,
+        "body_damage": 0.0263,
+        "gt_mask_page_share": 0.116,
+        "pred_mask_page_share": 0.0784,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 9,
+            "area_coverage": 0.0443,
+            "mean_box_coverage": 0.028,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.8889
+          },
+          "Page-footer": {
+            "gt_boxes": 346,
+            "area_coverage": 0.5008,
+            "mean_box_coverage": 0.4798,
+            "suppressed_rate": 0.1012,
+            "missed_rate": 0.3757
+          },
+          "Page-header": {
+            "gt_boxes": 501,
+            "area_coverage": 0.167,
+            "mean_box_coverage": 0.392,
+            "suppressed_rate": 0.016,
+            "missed_rate": 0.4112
+          },
+          "Picture": {
+            "gt_boxes": 108,
+            "area_coverage": 0.8167,
+            "mean_box_coverage": 0.213,
+            "suppressed_rate": 0.1481,
+            "missed_rate": 0.7685
+          },
+          "Table": {
+            "gt_boxes": 180,
+            "area_coverage": 0.5361,
+            "mean_box_coverage": 0.4853,
+            "suppressed_rate": 0.4778,
+            "missed_rate": 0.5
+          }
+        }
+      },
+      "laws_and_regulations": {
+        "pages": 1116,
+        "coverage": 0.8494,
+        "precision": 0.9436,
+        "body_damage": 0.005,
+        "gt_mask_page_share": 0.1499,
+        "pred_mask_page_share": 0.135,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 337,
+            "area_coverage": 0.5393,
+            "mean_box_coverage": 0.6374,
+            "suppressed_rate": 0.3264,
+            "missed_rate": 0.2315
+          },
+          "Page-footer": {
+            "gt_boxes": 894,
+            "area_coverage": 0.4086,
+            "mean_box_coverage": 0.5599,
+            "suppressed_rate": 0.0011,
+            "missed_rate": 0.038
+          },
+          "Page-header": {
+            "gt_boxes": 446,
+            "area_coverage": 0.7345,
+            "mean_box_coverage": 0.5572,
+            "suppressed_rate": 0.1502,
+            "missed_rate": 0.2354
+          },
+          "Picture": {
+            "gt_boxes": 657,
+            "area_coverage": 0.9338,
+            "mean_box_coverage": 0.9375,
+            "suppressed_rate": 0.9254,
+            "missed_rate": 0.0152
+          },
+          "Table": {
+            "gt_boxes": 201,
+            "area_coverage": 0.7017,
+            "mean_box_coverage": 0.6213,
+            "suppressed_rate": 0.602,
+            "missed_rate": 0.3582
+          }
+        }
+      },
+      "manuals": {
+        "pages": 1853,
+        "coverage": 0.4252,
+        "precision": 0.7667,
+        "body_damage": 0.0167,
+        "gt_mask_page_share": 0.0489,
+        "pred_mask_page_share": 0.0271,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 4,
+            "area_coverage": 0.0,
+            "mean_box_coverage": 0.0,
+            "suppressed_rate": 0.0,
+            "missed_rate": 1.0
+          },
+          "Page-footer": {
+            "gt_boxes": 1859,
+            "area_coverage": 0.5819,
+            "mean_box_coverage": 0.5929,
+            "suppressed_rate": 0.0005,
+            "missed_rate": 0.0199
+          },
+          "Page-header": {
+            "gt_boxes": 2882,
+            "area_coverage": 0.6225,
+            "mean_box_coverage": 0.6954,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.0416
+          },
+          "Picture": {
+            "gt_boxes": 101,
+            "area_coverage": 0.9123,
+            "mean_box_coverage": 0.8685,
+            "suppressed_rate": 0.901,
+            "missed_rate": 0.099
+          },
+          "Table": {
+            "gt_boxes": 304,
+            "area_coverage": 0.2752,
+            "mean_box_coverage": 0.3296,
+            "suppressed_rate": 0.3026,
+            "missed_rate": 0.648
+          }
+        }
+      },
+      "patents": {
+        "pages": 497,
+        "coverage": 0.8633,
+        "precision": 0.6244,
+        "body_damage": 0.2569,
+        "gt_mask_page_share": 0.2067,
+        "pred_mask_page_share": 0.2857,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 48,
+            "area_coverage": 0.959,
+            "mean_box_coverage": 0.76,
+            "suppressed_rate": 0.7292,
+            "missed_rate": 0.2292
+          },
+          "Page-footer": {
+            "gt_boxes": 72,
+            "area_coverage": 0.6835,
+            "mean_box_coverage": 0.6097,
+            "suppressed_rate": 0.1389,
+            "missed_rate": 0.1806
+          },
+          "Page-header": {
+            "gt_boxes": 977,
+            "area_coverage": 0.6921,
+            "mean_box_coverage": 0.6695,
+            "suppressed_rate": 0.1433,
+            "missed_rate": 0.1146
+          },
+          "Picture": {
+            "gt_boxes": 725,
+            "area_coverage": 0.8653,
+            "mean_box_coverage": 0.7177,
+            "suppressed_rate": 0.5945,
+            "missed_rate": 0.1862
+          },
+          "Table": {
+            "gt_boxes": 148,
+            "area_coverage": 0.8636,
+            "mean_box_coverage": 0.7272,
+            "suppressed_rate": 0.7162,
+            "missed_rate": 0.2432
+          }
+        }
+      },
+      "scientific_articles": {
+        "pages": 944,
+        "coverage": 0.811,
+        "precision": 0.8317,
+        "body_damage": 0.0299,
+        "gt_mask_page_share": 0.0868,
+        "pred_mask_page_share": 0.0847,
+        "per_category": {
+          "Formula": {
+            "gt_boxes": 1496,
+            "area_coverage": 0.6476,
+            "mean_box_coverage": 0.6205,
+            "suppressed_rate": 0.1591,
+            "missed_rate": 0.0421
+          },
+          "Page-footer": {
+            "gt_boxes": 701,
+            "area_coverage": 0.585,
+            "mean_box_coverage": 0.5811,
+            "suppressed_rate": 0.0014,
+            "missed_rate": 0.127
+          },
+          "Page-header": {
+            "gt_boxes": 314,
+            "area_coverage": 0.0292,
+            "mean_box_coverage": 0.4729,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.2643
+          },
+          "Picture": {
+            "gt_boxes": 388,
+            "area_coverage": 0.9513,
+            "mean_box_coverage": 0.9609,
+            "suppressed_rate": 0.9562,
+            "missed_rate": 0.0077
+          },
+          "Table": {
+            "gt_boxes": 56,
+            "area_coverage": 0.7618,
+            "mean_box_coverage": 0.8796,
+            "suppressed_rate": 0.8571,
+            "missed_rate": 0.0893
+          }
+        }
+      }
+    },
+    "grouped": {
+      "all": {
+        "pages": 6489,
+        "coverage": 0.7688,
+        "precision": 0.7192,
+        "body_damage": 0.0686,
+        "gt_mask_page_share": 0.1326,
+        "pred_mask_page_share": 0.1417,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 1763,
+            "area_coverage": 0.6783,
+            "mean_box_coverage": 0.5048,
+            "suppressed_rate": 0.2456,
+            "missed_rate": 0.4095
+          },
+          "Formula": {
+            "gt_boxes": 1894,
+            "area_coverage": 0.6274,
+            "mean_box_coverage": 0.6035,
+            "suppressed_rate": 0.1975,
+            "missed_rate": 0.0892
+          },
+          "Page-footer": {
+            "gt_boxes": 5571,
+            "area_coverage": 0.3701,
+            "mean_box_coverage": 0.1374,
+            "suppressed_rate": 0.0196,
+            "missed_rate": 0.7792
+          },
+          "Page-header": {
+            "gt_boxes": 6683,
+            "area_coverage": 0.4377,
+            "mean_box_coverage": 0.5097,
+            "suppressed_rate": 0.0328,
+            "missed_rate": 0.2951
+          },
+          "Picture": {
+            "gt_boxes": 2775,
+            "area_coverage": 0.8918,
+            "mean_box_coverage": 0.7621,
+            "suppressed_rate": 0.7175,
+            "missed_rate": 0.1892
+          },
+          "Table": {
+            "gt_boxes": 2269,
+            "area_coverage": 0.7132,
+            "mean_box_coverage": 0.6649,
+            "suppressed_rate": 0.6302,
+            "missed_rate": 0.286
+          }
+        }
+      },
+      "financial_reports": {
+        "pages": 1745,
+        "coverage": 0.8143,
+        "precision": 0.6404,
+        "body_damage": 0.1793,
+        "gt_mask_page_share": 0.2056,
+        "pred_mask_page_share": 0.2614,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 323,
+            "area_coverage": 0.2571,
+            "mean_box_coverage": 0.3497,
+            "suppressed_rate": 0.257,
+            "missed_rate": 0.6099
+          },
+          "Page-footer": {
+            "gt_boxes": 1699,
+            "area_coverage": 0.4403,
+            "mean_box_coverage": 0.2635,
+            "suppressed_rate": 0.0418,
+            "missed_rate": 0.5692
+          },
+          "Page-header": {
+            "gt_boxes": 1563,
+            "area_coverage": 0.3335,
+            "mean_box_coverage": 0.352,
+            "suppressed_rate": 0.0441,
+            "missed_rate": 0.4773
+          },
+          "Picture": {
+            "gt_boxes": 796,
+            "area_coverage": 0.832,
+            "mean_box_coverage": 0.6398,
+            "suppressed_rate": 0.6093,
+            "missed_rate": 0.3367
+          },
+          "Table": {
+            "gt_boxes": 1380,
+            "area_coverage": 0.8294,
+            "mean_box_coverage": 0.753,
+            "suppressed_rate": 0.7072,
+            "missed_rate": 0.1804
+          }
+        }
+      },
+      "government_tenders": {
+        "pages": 334,
+        "coverage": 0.5416,
+        "precision": 0.8179,
+        "body_damage": 0.0265,
+        "gt_mask_page_share": 0.1161,
+        "pred_mask_page_share": 0.0769,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 5,
+            "area_coverage": 0.4274,
+            "mean_box_coverage": 0.438,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.4
+          },
+          "Formula": {
+            "gt_boxes": 9,
+            "area_coverage": 0.0443,
+            "mean_box_coverage": 0.028,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.8889
+          },
+          "Page-footer": {
+            "gt_boxes": 346,
+            "area_coverage": 0.4719,
+            "mean_box_coverage": 0.3519,
+            "suppressed_rate": 0.1012,
+            "missed_rate": 0.5665
+          },
+          "Page-header": {
+            "gt_boxes": 501,
+            "area_coverage": 0.1668,
+            "mean_box_coverage": 0.3716,
+            "suppressed_rate": 0.014,
+            "missed_rate": 0.4411
+          },
+          "Picture": {
+            "gt_boxes": 108,
+            "area_coverage": 0.7889,
+            "mean_box_coverage": 0.0999,
+            "suppressed_rate": 0.0926,
+            "missed_rate": 0.8981
+          },
+          "Table": {
+            "gt_boxes": 180,
+            "area_coverage": 0.5361,
+            "mean_box_coverage": 0.4853,
+            "suppressed_rate": 0.4778,
+            "missed_rate": 0.5
+          }
+        }
+      },
+      "laws_and_regulations": {
+        "pages": 1116,
+        "coverage": 0.8398,
+        "precision": 0.9416,
+        "body_damage": 0.0061,
+        "gt_mask_page_share": 0.1531,
+        "pred_mask_page_share": 0.1365,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 723,
+            "area_coverage": 0.4765,
+            "mean_box_coverage": 0.4365,
+            "suppressed_rate": 0.0401,
+            "missed_rate": 0.4481
+          },
+          "Formula": {
+            "gt_boxes": 337,
+            "area_coverage": 0.5393,
+            "mean_box_coverage": 0.6374,
+            "suppressed_rate": 0.3264,
+            "missed_rate": 0.2315
+          },
+          "Page-footer": {
+            "gt_boxes": 894,
+            "area_coverage": 0.1059,
+            "mean_box_coverage": 0.0413,
+            "suppressed_rate": 0.0011,
+            "missed_rate": 0.9128
+          },
+          "Page-header": {
+            "gt_boxes": 446,
+            "area_coverage": 0.7037,
+            "mean_box_coverage": 0.2445,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.6704
+          },
+          "Picture": {
+            "gt_boxes": 657,
+            "area_coverage": 0.9335,
+            "mean_box_coverage": 0.9347,
+            "suppressed_rate": 0.9224,
+            "missed_rate": 0.0183
+          },
+          "Table": {
+            "gt_boxes": 201,
+            "area_coverage": 0.7022,
+            "mean_box_coverage": 0.6222,
+            "suppressed_rate": 0.607,
+            "missed_rate": 0.3582
+          }
+        }
+      },
+      "manuals": {
+        "pages": 1853,
+        "coverage": 0.4194,
+        "precision": 0.7641,
+        "body_damage": 0.0171,
+        "gt_mask_page_share": 0.0493,
+        "pred_mask_page_share": 0.0271,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 151,
+            "area_coverage": 0.1984,
+            "mean_box_coverage": 0.2827,
+            "suppressed_rate": 0.0795,
+            "missed_rate": 0.6291
+          },
+          "Formula": {
+            "gt_boxes": 4,
+            "area_coverage": 0.0,
+            "mean_box_coverage": 0.0,
+            "suppressed_rate": 0.0,
+            "missed_rate": 1.0
+          },
+          "Page-footer": {
+            "gt_boxes": 1859,
+            "area_coverage": 0.348,
+            "mean_box_coverage": 0.0748,
+            "suppressed_rate": 0.0005,
+            "missed_rate": 0.8698
+          },
+          "Page-header": {
+            "gt_boxes": 2882,
+            "area_coverage": 0.6225,
+            "mean_box_coverage": 0.6954,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.0416
+          },
+          "Picture": {
+            "gt_boxes": 101,
+            "area_coverage": 0.9115,
+            "mean_box_coverage": 0.8592,
+            "suppressed_rate": 0.8911,
+            "missed_rate": 0.1089
+          },
+          "Table": {
+            "gt_boxes": 304,
+            "area_coverage": 0.2753,
+            "mean_box_coverage": 0.3297,
+            "suppressed_rate": 0.3026,
+            "missed_rate": 0.648
+          }
+        }
+      },
+      "patents": {
+        "pages": 497,
+        "coverage": 0.858,
+        "precision": 0.6171,
+        "body_damage": 0.2692,
+        "gt_mask_page_share": 0.2071,
+        "pred_mask_page_share": 0.2879,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 163,
+            "area_coverage": 0.64,
+            "mean_box_coverage": 0.5923,
+            "suppressed_rate": 0.3252,
+            "missed_rate": 0.319
+          },
+          "Formula": {
+            "gt_boxes": 48,
+            "area_coverage": 0.959,
+            "mean_box_coverage": 0.76,
+            "suppressed_rate": 0.7292,
+            "missed_rate": 0.2292
+          },
+          "Page-footer": {
+            "gt_boxes": 72,
+            "area_coverage": 0.1037,
+            "mean_box_coverage": 0.0216,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.9722
+          },
+          "Page-header": {
+            "gt_boxes": 977,
+            "area_coverage": 0.6747,
+            "mean_box_coverage": 0.5647,
+            "suppressed_rate": 0.1464,
+            "missed_rate": 0.2856
+          },
+          "Picture": {
+            "gt_boxes": 725,
+            "area_coverage": 0.8603,
+            "mean_box_coverage": 0.7187,
+            "suppressed_rate": 0.5917,
+            "missed_rate": 0.1848
+          },
+          "Table": {
+            "gt_boxes": 148,
+            "area_coverage": 0.8637,
+            "mean_box_coverage": 0.7272,
+            "suppressed_rate": 0.7162,
+            "missed_rate": 0.2432
+          }
+        }
+      },
+      "scientific_articles": {
+        "pages": 944,
+        "coverage": 0.8011,
+        "precision": 0.8486,
+        "body_damage": 0.0308,
+        "gt_mask_page_share": 0.1034,
+        "pred_mask_page_share": 0.0976,
+        "per_category": {
+          "Caption": {
+            "gt_boxes": 398,
+            "area_coverage": 0.7922,
+            "mean_box_coverage": 0.8041,
+            "suppressed_rate": 0.6432,
+            "missed_rate": 0.1307
+          },
+          "Formula": {
+            "gt_boxes": 1496,
+            "area_coverage": 0.6292,
+            "mean_box_coverage": 0.596,
+            "suppressed_rate": 0.1531,
+            "missed_rate": 0.0455
+          },
+          "Page-footer": {
+            "gt_boxes": 701,
+            "area_coverage": 0.0488,
+            "mean_box_coverage": 0.0259,
+            "suppressed_rate": 0.0014,
+            "missed_rate": 0.9629
+          },
+          "Page-header": {
+            "gt_boxes": 314,
+            "area_coverage": 0.0081,
+            "mean_box_coverage": 0.0164,
+            "suppressed_rate": 0.0,
+            "missed_rate": 0.9777
+          },
+          "Picture": {
+            "gt_boxes": 388,
+            "area_coverage": 0.9513,
+            "mean_box_coverage": 0.9609,
+            "suppressed_rate": 0.9562,
+            "missed_rate": 0.0077
+          },
+          "Table": {
+            "gt_boxes": 56,
+            "area_coverage": 0.7619,
+            "mean_box_coverage": 0.8797,
+            "suppressed_rate": 0.8571,
+            "missed_rate": 0.0893
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+    "text_block": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.12768859837563112,
+                "edit_whole": 0.12521946489871857,
+                "edit_sample_avg": 0.23657080406611886
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.12768859837563112,
+                "None": 0.16650434986519183,
+                "colorful_backgroud": 0.08592240383519693,
+                "data_source: academic_literature": 0.12768859837563112,
+                "language: english": 0.12768859837563112,
+                "layout: 1andmore_column": 0.097030636552117,
+                "layout: double_column": 0.15508401422421922,
+                "layout: other_layout": 0.10103980180329455,
+                "layout: single_column": 0.23131451277355888,
+                "layout: three_column": 0.07396768402154398,
+                "subset: v1.5": 0.12768859837563112
+            }
+        }
+    },
+    "display_formula": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.8503705233635177,
+                "edit_whole": 0.899515972894482,
+                "edit_sample_avg": 0.8673814816507972
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.8503705233635177,
+                "None": 0.9124823763375701,
+                "colorful_backgroud": 0.7604166666666666,
+                "data_source: academic_literature": 0.8503705233635177,
+                "language: english": 0.8503705233635177,
+                "layout: 1andmore_column": 0.7051722870496472,
+                "layout: double_column": 0.9499191924016973,
+                "layout: other_layout": 1.0,
+                "layout: single_column": 0.9166292541157481,
+                "subset: v1.5": 0.8503705233635177
+            }
+        }
+    },
+    "table": {
+        "all": {
+            "TEDS": {
+                "all": 0.5474778105140476
+            },
+            "TEDS_structure_only": {
+                "all": 0.6348948401819821
+            },
+            "Edit_dist": {
+                "ALL_page_avg": 0.3191076645524754,
+                "edit_whole": 0.3798187038291558,
+                "edit_sample_avg": 0.36635397367663003
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.31910766455247547,
+                "colorful_backgroud": 0.06861145703611457,
+                "data_source: academic_literature": 0.31910766455247547,
+                "language: english": 0.31910766455247547,
+                "layout: 1andmore_column": 0.25923308164863434,
+                "layout: double_column": 0.6155873976162514,
+                "layout: other_layout": 0.15901352363242438,
+                "layout: single_column": 0.6087072959555776,
+                "layout: three_column": 0.39896373056994816,
+                "subset: v1.5": 0.31910766455247547
+            },
+            "TEDS": {
+                "ALL": 0.5922259565009848,
+                "colorful_backgroud": 0.8769279692785491,
+                "data_source: academic_literature": 0.5922259565009848,
+                "language: english": 0.5922259565009848,
+                "layout: 1andmore_column": 0.6759712701074053,
+                "layout: double_column": 0.2735041976457677,
+                "layout: other_layout": 0.7428417009967404,
+                "layout: single_column": 0.23095533450040004,
+                "layout: three_column": 0.301807251342855,
+                "subset: v1.5": 0.5922259565009848
+            },
+            "TEDS_structure_only": {
+                "ALL": 0.6924976259915758,
+                "colorful_backgroud": 0.8983050847457628,
+                "data_source: academic_literature": 0.6924976259915758,
+                "language: english": 0.6924976259915758,
+                "layout: 1andmore_column": 0.7400699040037381,
+                "layout: double_column": 0.4598246962377397,
+                "layout: other_layout": 0.8438688957040872,
+                "layout: single_column": 0.42708615309216674,
+                "layout: three_column": 0.6060606060606061,
+                "subset: v1.5": 0.6924976259915758
+            }
+        },
+        "metric_debug": {
+            "TEDS": {
+                "stage": "TEDS",
+                "workers": 1,
+                "timeout_sec": 120.0,
+                "sample_count": 79,
+                "timeout_case_count": 0,
+                "timeout_cases": [],
+                "error_case_count": 0,
+                "error_cases": []
+            }
+        }
+    },
+    "reading_order": {
+        "all": {
+            "Edit_dist": {
+                "ALL_page_avg": 0.26078055807350686,
+                "edit_whole": 0.24239864864864866,
+                "edit_sample_avg": 0.2607805580735068
+            }
+        },
+        "group": {
+            "sample_count": {}
+        },
+        "page": {
+            "Edit_dist": {
+                "ALL": 0.26078055807350686,
+                "None": 0.1914825796190309,
+                "colorful_backgroud": 0.23101010101010097,
+                "data_source: academic_literature": 0.26078055807350686,
+                "language: english": 0.26078055807350686,
+                "layout: 1andmore_column": 0.2955821171036103,
+                "layout: double_column": 0.1557921374291343,
+                "layout: other_layout": 0.2685288256716828,
+                "layout: single_column": 0.395,
+                "layout: three_column": 0.13043478260869565,
+                "subset: v1.5": 0.26078055807350686
+            }
+        }
+    },
+    "match_debug": {
+        "workers": 8,
+        "page_count": 129,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "text_match_fallback_pages": {
+            "quick_match_timeout": [],
+            "page_timeout": []
+        },
+        "text_match_fallback_counts": {
+            "quick_match_timeout": 0,
+            "page_timeout": 0
+        }
+    }
+}

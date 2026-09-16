@@ -1,0 +1,13 @@
+
+By publisher
+group                                                       affected      n    rate
+Multidisciplinary Digital Publishing Institute  (MDPI)          1511   2523   59.9%
+Frontiers Media S.A.                                               1     60    1.7%
+Copernicus Publications                                            0      1    0.0%
+
+By publisher and era
+group                                                       affected      n    rate
+Multidisciplinary Digital Publishing Institute  (MDPI) >=2      1229   2034   60.4%
+Multidisciplinary Digital Publishing Institute  (MDPI) <=2       282    489   57.7%
+Frontiers Media S.A. >=2019                                        1     60    1.7%
+Copernicus Publications >=2019                                     0      1    0.0%

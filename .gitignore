@@ -216,6 +216,7 @@ __marimo__/
 
 .idea
 .claude
+.codex-tmp/
 
 **/.DS_Store
 # pdfalto build artifacts: the binaries themselves live in the GROBID branch

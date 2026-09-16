@@ -71,13 +71,20 @@ LADaS uses a different taxonomy (36 classes) focused on historical and complex l
 | `FigureZone`, `GraphicZone`, `GraphicZone-Part`, `GraphicZone-TextualContent` | **Picture (7)** | Groups all graphical elements. |
 | `MainZone-P`, `MainZone-Date`, `MainZone-Signature`, `MainZone-Entry` | **Text (10)** | General paragraph text. |
 | `MainZone-ListItem`, `MainZone-Lg` | **List-item (4)** | **Key Advantage:** LADaS explicitly detects list items (unlike Paddle). |
-| `RunningTitleZone`, `NumberingZone`, `HeaderZone`, `FooterZone` | **Page-header (6)** OR **Page-footer (5)** | **Dynamic Mapping:** Mapped based on Y-coordinate. If `y < 50%` of page height, it is a **Header**; otherwise, it is a **Footer**. |
-| `MainZone-Head` | **Section-header (8)** | Titles within the text body. |
-| `TitlePageZone` | **Title (11)** | Main document title. |
+| `RunningTitleZone`, `NumberingZone` | **Page-header (6)** OR **Page-footer (5)** | **Dynamic Mapping:** resolved from the box's Y-coordinate; see `evaluation/layout-evaluation/ladas_layout_evaluation.py` for the thresholds in force. |
+| `MainZone-Head` | **Title (11)** OR **Section-header (8)** | **Dynamic Mapping:** resolved from the box's Y-coordinate; see `evaluation/layout-evaluation/ladas_layout_evaluation.py` for the threshold in force. |
+| `TitlePageZone-Index` | **Text (10)** | Front-matter index entries. Bare `TitlePageZone` is not in the map and is skipped. |
 | `FigureZone-FigDesc`, `TableZone-Head`, `GraphicZone-Head` | **Caption (1)** | Captions associated with figures/tables. |
 | `GraphicZone-Maths` | **Formula (3)** | Mathematical equations. |
 | `MarginTextZone-Notes` | **Footnote (2)** | Margin notes are treated as footnotes. |
 | `AdvertisementZone`, `DigitizationArtefactZone`, `StampZone` | **(Ignored)** | Excluded from evaluation to prevent False Positives. |
+
+## Mask quality vs. an oracle detector
+
+mAP scores detection; it does not score how well a detector serves the masking
+pipeline. [oracle-mask.md](oracle-mask.md) compares each detector against the
+mask DocLayNet's ground truth would produce — how much of the "must be hidden"
+area it covers, and how much body text it destroys.
 
 ## Evaluation Metrics
 
