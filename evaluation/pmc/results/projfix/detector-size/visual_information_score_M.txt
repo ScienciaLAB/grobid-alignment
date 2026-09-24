@@ -1,0 +1,32 @@
+
+===== LS  n=1943  score source: raw-M
+  variant       median  rho vs dNS L  rho vs dNS M  rho vs dNS S
+  area_vis       0.106         0.070        -0.031         0.011
+  area_visf      0.108         0.070        -0.031         0.011
+  count_vis      0.875        -0.006        -0.077        -0.044
+  count_visf     1.167        -0.020        -0.074        -0.067
+  pages_vis      0.591        -0.002        -0.058        -0.026
+  pages_visf     0.647        -0.002        -0.058        -0.030
+
+  area_vis quartiles: 0.060 / 0.106 / 0.165
+  quartile       n           range  plain NS   dNS L   dNS M   dNS S  d_z L
+  Q1           486     0.000-0.060    0.9200 +0.0191 +0.0124 +0.0093   0.36
+  Q2           486     0.060-0.106    0.9212 +0.0241 +0.0138 +0.0110   0.58
+  Q3           485     0.106-0.165    0.9158 +0.0252 +0.0115 +0.0115   0.53
+  Q4           486     0.165-0.821    0.8833 +0.0328 +0.0045 +0.0160   0.50
+
+===== MS  n=2595  score source: raw-M
+  variant       median  rho vs dNS L  rho vs dNS M  rho vs dNS S
+  area_vis       0.098         0.296         0.080         0.021
+  area_visf      0.101         0.304         0.086         0.026
+  count_vis      1.067        -0.043        -0.137        -0.126
+  count_visf     1.471         0.067        -0.043        -0.045
+  pages_vis      0.556         0.149        -0.066        -0.092
+  pages_visf     0.650         0.174        -0.027        -0.049
+
+  area_vis quartiles: 0.062 / 0.098 / 0.132
+  quartile       n           range  plain NS   dNS L   dNS M   dNS S  d_z L
+  Q1           649     0.000-0.062    0.8864 +0.0039 +0.0010 +0.0005   0.25
+  Q2           649     0.062-0.098    0.9502 +0.0106 +0.0021 +0.0002   0.43
+  Q3           648     0.098-0.132    0.9401 +0.0145 +0.0023 +0.0003   0.46
+  Q4           649     0.132-0.365    0.9301 +0.0210 +0.0094 +0.0052   0.51

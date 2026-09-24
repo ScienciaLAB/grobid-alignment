@@ -191,3 +191,56 @@ Reading:
   gold objects per page where a reference exists) is a reasonable companion to
   the corpus average; it does not change any conclusion, it sharpens where the
   effect lives.
+
+## Defining "visual information" from the detector output
+
+Follow-up question: can the density axis be defined from the PaddlePaddle
+output alone? Yes. `evaluation/pmc/visual_information_score.py <M|S>` computes,
+from the raw PP-DocLayout boxes of every document (page sizes from `pdfinfo`,
+`docs/run-logs/detector-size/pagesize_*.tsv`), three candidate scores, each
+with and without formulas:
+
+- **area**: area of `image`, `chart`, `table` (and seal / header- / footer-image)
+  boxes over total page area;
+- **count**: such boxes per page;
+- **pages**: share of pages carrying at least one such box.
+
+Spearman correlation of each score with the per-document NS gain of GROBID+PP
+(L detector) over plain GROBID, score computed from the raw M output
+(`results/projfix/detector-size/visual_information_score_M.txt`; the S output
+gives the same ranking, `..._S.txt`):
+
+| score | LS | MS |
+|---|---|---|
+| area, image+chart+table | +0.07 | +0.30 |
+| area, + formula | +0.07 | +0.30 |
+| count per page | −0.01 | −0.04 |
+| pages with a visual element | −0.00 | +0.15 |
+
+Only the **area share** carries signal; counting objects or pages does not
+(a page with six small panels and a page with one full-width figure differ by
+an order of magnitude in masked text). Formulas add nothing because the
+extension does not mask them. Quartiles of the area share (M output):
+
+| corpus | quartile | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | d_z L |
+|---|---|---|---|---|---|---|---|---|
+| LS | Q1 | 0 – 6 % | 486 | 0.920 | +0.019 | +0.012 | +0.009 | 0.36 |
+| LS | Q2 | 6 – 11 % | 486 | 0.921 | +0.024 | +0.014 | +0.011 | 0.58 |
+| LS | Q3 | 11 – 17 % | 485 | 0.916 | +0.025 | +0.012 | +0.012 | 0.53 |
+| LS | Q4 | 17 – 82 % | 486 | 0.883 | +0.033 | +0.005 | +0.016 | 0.50 |
+| MS | Q1 | 0 – 6 % | 649 | 0.886 | +0.004 | +0.001 | +0.001 | 0.25 |
+| MS | Q2 | 6 – 10 % | 649 | 0.950 | +0.011 | +0.002 | +0.000 | 0.43 |
+| MS | Q3 | 10 – 13 % | 648 | 0.940 | +0.015 | +0.002 | +0.000 | 0.46 |
+| MS | Q4 | 13 – 37 % | 649 | 0.930 | +0.021 | +0.009 | +0.005 | 0.51 |
+
+Proposed definition for the paper: **visual information = share of the
+document's page area covered by detector boxes of class image, chart or
+table**, binned by corpus quartile (or the fixed cuts 5 / 10 / 20 % used in the
+previous section). It is reference-free, computable for any corpus from the
+detector output the pipeline already produces, and the L gain increases
+monotonically across its quartiles on both corpora (LS +0.019 to +0.033,
+MS +0.004 to +0.021). The caption-anchored *merged* masks of the previous
+section correlate a little better on LS (+0.16 vs +0.07) because they include
+the caption and the text between panels that the extension actually withholds,
+so when the L masks are available they are the preferable axis; the raw-box
+area is the portable one.
