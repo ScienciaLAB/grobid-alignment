@@ -137,3 +137,57 @@ caption fidelity, more emitted figures, more body text withheld); S finds
 - The 0.9.1-38 build also threw a deterministic tokenisation exception
   ("tokens got dissynchronized with tokenizations") on 7 Materials Science
   documents containing bullet characters, absent on 460a4d522.
+
+## NS gain by visual density
+
+Question raised after the campaign: NS averages over the whole document, so on
+a text-only paper the masking can only move it a little; does the gain grow
+with the amount of figures and tables? Per-document breakdown of the NS gain
+over plain GROBID (`evaluation/pmc/ns_by_visual_density.py`, output in
+`results/projfix/detector-size/ns_by_visual_density.txt`), two density axes:
+
+- **gold objects per page**: `<fig>` + `<table-wrap>` in the JATS, divided by PDF pages;
+- **masked area share**: PP-DocLayout-L figure+table box area over page area (A4 at 72 dpi),
+  reference-free, so it can be computed for any corpus.
+
+| corpus | axis | bin | n | plain NS | ΔNS L | ΔNS M | ΔNS S | ΔWER L | d_z L |
+|---|---|---|---|---|---|---|---|---|---|
+| LS | area share | < 5 % | 345 | 0.925 | +0.012 | +0.006 | +0.004 | −0.014 | 0.21 |
+| LS | area share | 5–10 % | 500 | 0.919 | +0.022 | +0.011 | +0.012 | −0.029 | 0.62 |
+| LS | area share | 10–20 % | 861 | 0.910 | +0.027 | +0.009 | +0.012 | −0.040 | 0.54 |
+| LS | area share | ≥ 20 % | 237 | 0.871 | +0.045 | +0.023 | +0.026 | −0.069 | 0.59 |
+| MS | area share | < 5 % | 425 | 0.849 | +0.001 | +0.001 | +0.000 | −0.001 | 0.16 |
+| MS | area share | 5–10 % | 345 | 0.952 | +0.010 | +0.004 | +0.003 | −0.013 | 0.44 |
+| MS | area share | 10–20 % | 1570 | 0.943 | +0.014 | +0.003 | +0.001 | −0.019 | 0.47 |
+| MS | area share | ≥ 20 % | 255 | 0.921 | +0.026 | +0.014 | +0.008 | −0.037 | 0.49 |
+| LS | objects/page | < 0.25 | 320 | 0.906 | +0.018 | +0.006 | +0.008 | −0.022 | 0.28 |
+| LS | objects/page | 0.25–0.5 | 591 | 0.914 | +0.027 | +0.019 | +0.016 | −0.038 | 0.62 |
+| LS | objects/page | 0.5–1 | 829 | 0.908 | +0.028 | +0.010 | +0.014 | −0.041 | 0.52 |
+| LS | objects/page | ≥ 1 | 203 | 0.914 | +0.020 | −0.004 | −0.001 | −0.033 | 0.37 |
+| MS | objects/page | < 0.25 | 493 | 0.857 | +0.004 | +0.004 | +0.003 | −0.005 | 0.20 |
+| MS | objects/page | 0.25–0.5 | 554 | 0.944 | +0.017 | +0.014 | +0.012 | −0.022 | 0.44 |
+| MS | objects/page | 0.5–1 | 1350 | 0.944 | +0.013 | +0.001 | −0.002 | −0.017 | 0.45 |
+| MS | objects/page | ≥ 1 | 198 | 0.933 | +0.020 | −0.007 | −0.009 | −0.028 | 0.54 |
+
+Spearman correlation between density and the per-document ΔNS of the L arm:
+area share +0.16 (LS) / +0.31 (MS); objects per page +0.07 / +0.24.
+
+Reading:
+
+- The gain does grow with visual density, and the masked-area share is the
+  better axis: from the sparsest to the densest quarter the L gain goes from
+  +0.012 to +0.045 (LS) and from +0.001 to +0.026 (MS), monotonically. Object
+  *counts* are a weaker proxy because they ignore size; on LS the ≥ 1 object
+  per page bin is not the one with the largest gain.
+- The sparsest Materials Science bin is where plain GROBID is worst (NS 0.849)
+  and the extension does nothing: those documents' errors are not about
+  figures and tables (mostly reading-order and clipped-text cases), so this is
+  the honest "no mechanism, no gain" region.
+- The small detectors invert at high density: on the ≥ 1 object per page bins
+  M and S are *below* plain GROBID (ΔNS −0.004 to −0.009), i.e. where there is
+  the most to gain their box errors cost more body text than the masking saves.
+  L stays positive in every bin.
+- For the paper, a three- or four-bin breakdown by masked-area share (or by
+  gold objects per page where a reference exists) is a reasonable companion to
+  the corpus average; it does not change any conclusion, it sharpens where the
+  effect lives.
