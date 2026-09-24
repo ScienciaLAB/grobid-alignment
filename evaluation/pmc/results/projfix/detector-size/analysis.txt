@@ -1,0 +1,152 @@
+===== Timing (this box: Xeon E5-2650 v4, 12c/24t, no GPU) =====
+
+-- detector --
+corpus	model	docs	pages	wall_s	s_per_doc	s_per_page
+LS	M	1943	22445	1841.72	0.948	0.0821
+MS	M	2595	41642	3375.36	1.301	0.0811
+LS	S	1943	22445	692.00	0.356	0.0308
+MS	S	2595	41642	1261.46	0.486	0.0303
+
+-- GROBID stage --
+corpus	model	docs_in	docs_out	pages	wall_s	s_per_doc
+LS	L	1943	1943	22445	2066.84	1.0637
+MS	L	2595	2595	41642	4033.91	1.5545
+LS	M	1943	1943	22445	2039.68	1.0498
+MS	M	2595	2595	41642	3953.73	1.5236
+LS	S	1943	1943	22445	2010.62	1.0348
+MS	S	2595	2595	41642	3982.00	1.5345
+
+Reference (paper, same machine): PP-DocLayout-L detector 4.73 / 6.49 s/doc (0.41 s/page); GROBID-full+typedAreas 1.086 / 1.590 s/doc (LS / MS).
+
+
+===== LS  (n = 1943 documents) =====
+
+system                                         NS       F1      WER   Sec F1  Sec tau     P->S   Para P   Para R
+----------------------------------------------------------------------------------------------------------------
+plain GROBID (projfix)                     0.9101   0.9179   0.1354   0.8602   0.9872   0.9601   0.8505   0.8855
+GROBID+PP L (projfix, build 460a4d5)       0.9353   0.9304   0.0994   0.8718   0.9873   0.9697   0.8850   0.9036
+GROBID+PP L (this run)                     0.9353   0.9304   0.0994   0.8718   0.9873   0.9697   0.8850   0.9036
+GROBID+PP M (this run)                     0.9206   0.9243   0.1150   0.8580   0.9870   0.9642   0.8659   0.8907
+GROBID+PP S (this run)                     0.9220   0.9247   0.1148   0.8592   0.9868   0.9640   0.8603   0.8950
+
+Paired contrasts (Wilcoxon signed-rank, Holm within metric; d_z = Cohen's d_z)
+
+  NS (higher better)
+    L -> M   d=-0.0147  d_z=-0.266  p=1.09e-86 WORSE  n=1943
+    L -> S   d=-0.0133  d_z=-0.318  p=1.18e-83 WORSE  n=1943
+    M -> S   d=+0.0014  d_z=+0.026  p=1.53e-01 ns     n=1943
+
+  F1 (higher better)
+    L -> M   d=-0.0061  d_z=-0.196  p=1.23e-83 WORSE  n=1943
+    L -> S   d=-0.0057  d_z=-0.313  p=1.23e-83 WORSE  n=1943
+    M -> S   d=+0.0004  d_z=+0.011  p=2.83e-01 ns     n=1943
+
+  WER (lower better)
+    L -> M   d=+0.0156  d_z=+0.272  p=5.51e-89 WORSE  n=1943
+    L -> S   d=+0.0154  d_z=+0.327  p=1.43e-88 WORSE  n=1943
+    M -> S   d=-0.0001  d_z=-0.002  p=5.86e-02 ns     n=1943
+
+  Sec F1 (higher better)
+    L -> M   d=-0.0138  d_z=-0.256  p=3.76e-40 WORSE  n=1943
+    L -> S   d=-0.0126  d_z=-0.257  p=4.53e-36 WORSE  n=1943
+    M -> S   d=+0.0012  d_z=+0.025  p=9.26e-01 ns     n=1943
+
+  Sec tau (higher better)
+    L -> M   d=-0.0003  d_z=-0.025  p=6.71e-04 WORSE  n=1912
+    L -> S   d=-0.0005  d_z=-0.038  p=7.06e-03 WORSE  n=1912
+    M -> S   d=-0.0002  d_z=-0.019  p=1.00e+00 ns     n=1912
+
+  P->S (higher better)
+    L -> M   d=-0.0054  d_z=-0.127  p=6.04e-11 WORSE  n=1925
+    L -> S   d=-0.0057  d_z=-0.129  p=8.73e-12 WORSE  n=1926
+    M -> S   d=-0.0002  d_z=-0.006  p=4.85e-01 ns     n=1925
+
+  Para P (higher better)
+    L -> M   d=-0.0191  d_z=-0.343  p=4.04e-61 WORSE  n=1943
+    L -> S   d=-0.0247  d_z=-0.444  p=3.10e-92 WORSE  n=1943
+    M -> S   d=-0.0056  d_z=-0.107  p=1.16e-08 WORSE  n=1943
+
+  Para R (higher better)
+    L -> M   d=-0.0129  d_z=-0.230  p=6.33e-38 WORSE  n=1943
+    L -> S   d=-0.0086  d_z=-0.195  p=1.39e-21 WORSE  n=1943
+    M -> S   d=+0.0043  d_z=+0.080  p=1.91e-03 better n=1943
+
+  Figures (caption-matched, threshold 0.70)
+    system                                         P       R      F1  fidelity  TEI figs
+    GROBID+PP L (projfix)                      0.709   0.855   0.775     0.912      8472
+    GROBID+PP L (this run)                     0.709   0.855   0.775     0.912      8472
+    GROBID+PP M (this run)                     0.575   0.753   0.652     0.846      9203
+    GROBID+PP S (this run)                     0.612   0.785   0.688     0.871      9012
+
+  Tables (JATS label/caption matched)
+    system                                         P       R      F1    gold    pred  matched
+    GROBID+PP L (this run)                     0.726   0.845   0.781    3812    4441     3222
+    GROBID+PP M (this run)                     0.609   0.711   0.656    3812    4453     2711
+    GROBID+PP S (this run)                     0.536   0.509   0.522    3812    3618     1940
+
+
+===== MS  (n = 2595 documents) =====
+
+system                                         NS       F1      WER   Sec F1  Sec tau     P->S   Para P   Para R
+----------------------------------------------------------------------------------------------------------------
+plain GROBID (projfix)                     0.9267   0.9275   0.1213   0.8686   0.9837   0.9708   0.8754   0.8308
+GROBID+PP L (projfix, build 460a4d5)       0.9392   0.9338   0.1047   0.8808   0.9837   0.9800   0.9008   0.9167
+GROBID+PP L (this run)                     0.9392   0.9338   0.1047   0.8808   0.9837   0.9800   0.9008   0.9167
+GROBID+PP M (this run)                     0.9304   0.9311   0.1133   0.8721   0.9836   0.9704   0.8919   0.8908
+GROBID+PP S (this run)                     0.9283   0.9305   0.1157   0.8723   0.9836   0.9717   0.8838   0.8884
+
+Paired contrasts (Wilcoxon signed-rank, Holm within metric; d_z = Cohen's d_z)
+
+  NS (higher better)
+    L -> M   d=-0.0088  d_z=-0.386  p=9.69e-154 WORSE  n=2595
+    L -> S   d=-0.0109  d_z=-0.462  p=1.88e-194 WORSE  n=2595
+    M -> S   d=-0.0021  d_z=-0.090  p=7.34e-20 WORSE  n=2595
+
+  F1 (higher better)
+    L -> M   d=-0.0027  d_z=-0.366  p=9.87e-133 WORSE  n=2595
+    L -> S   d=-0.0033  d_z=-0.413  p=5.20e-166 WORSE  n=2595
+    M -> S   d=-0.0006  d_z=-0.075  p=3.94e-12 WORSE  n=2595
+
+  WER (lower better)
+    L -> M   d=+0.0086  d_z=+0.395  p=7.88e-163 WORSE  n=2595
+    L -> S   d=+0.0110  d_z=+0.472  p=3.53e-201 WORSE  n=2595
+    M -> S   d=+0.0024  d_z=+0.101  p=4.48e-20 WORSE  n=2595
+
+  Sec F1 (higher better)
+    L -> M   d=-0.0086  d_z=-0.374  p=1.32e-73 WORSE  n=2595
+    L -> S   d=-0.0085  d_z=-0.375  p=1.32e-73 WORSE  n=2595
+    M -> S   d=+0.0001  d_z=+0.006  p=7.46e-01 ns     n=2595
+
+  Sec tau (higher better)
+    L -> M   d=-0.0001  d_z=-0.039  p=3.50e-05 WORSE  n=2516
+    L -> S   d=-0.0000  d_z=-0.005  p=2.14e-07 WORSE  n=2516
+    M -> S   d=+0.0001  d_z=+0.009  p=1.19e-01 ns     n=2516
+
+  P->S (higher better)
+    L -> M   d=-0.0096  d_z=-0.202  p=1.78e-38 WORSE  n=2570
+    L -> S   d=-0.0083  d_z=-0.189  p=1.59e-28 WORSE  n=2570
+    M -> S   d=+0.0013  d_z=+0.025  p=4.54e-02 better n=2570
+
+  Para P (higher better)
+    L -> M   d=-0.0089  d_z=-0.439  p=1.84e-139 WORSE  n=2595
+    L -> S   d=-0.0170  d_z=-0.593  p=3.24e-215 WORSE  n=2595
+    M -> S   d=-0.0081  d_z=-0.298  p=5.06e-64 WORSE  n=2595
+
+  Para R (higher better)
+    L -> M   d=-0.0259  d_z=-0.544  p=7.72e-150 WORSE  n=2595
+    L -> S   d=-0.0282  d_z=-0.604  p=1.23e-171 WORSE  n=2595
+    M -> S   d=-0.0024  d_z=-0.055  p=5.81e-04 WORSE  n=2595
+
+  Figures (caption-matched, threshold 0.70)
+    system                                         P       R      F1  fidelity  TEI figs
+    GROBID+PP L (projfix)                      0.813   0.971   0.885     0.956     23196
+    GROBID+PP L (this run)                     0.813   0.971   0.885     0.956     23196
+    GROBID+PP M (this run)                     0.716   0.905   0.800     0.915     24546
+    GROBID+PP S (this run)                     0.689   0.892   0.778     0.909     25132
+
+  Tables (JATS label/caption matched)
+    system                                         P       R      F1    gold    pred  matched
+    GROBID+PP L (this run)                     0.745   0.979   0.846    4111    5406     4025
+    GROBID+PP M (this run)                     0.634   0.802   0.708    4111    5206     3299
+    GROBID+PP S (this run)                     0.537   0.526   0.532    4111    4022     2162
+

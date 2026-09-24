@@ -17,6 +17,32 @@ on to `processTypedAreas` for routing. The ablation is therefore a **relabel of
 the mask JSON**: `type: "figure"|"table"` -> `type: "ignore"` withholds exactly
 the same tokens from the CRF but sends them nowhere.
 
+> **Re-run of 2026-09-11.** Arms P and B were re-run on the same build
+> (`0.9.1-25-g460a4d522`, DL configuration, service log
+> `run-logs/ablation/campaign_dl_2026-09-11.log`) and all four arms rescored on
+> the final projection (`docs/projection_fix_2026-09-10.md`). Results and the
+> paired-contrast analysis are in `evaluation/pmc/results/projfix/ablation/`.
+> Figure recovery and emitted-table counts reproduce the tables below to the
+> unit (LS 2,912 / 2,896 / 254 / 4,441; MS 4,122 / 4,125 / 17 / 5,406), so the
+> body-text numbers below differ from the paper only through the projection.
+> Body text, final projection (LS n = 1,926; MS n = 2,595):
+>
+> | corpus | arm | NS | WER | Sec F1 | Para P | Para R |
+> | :-- | :-- | --: | --: | --: | --: | --: |
+> | LS | A | 0.9097 | 0.1359 | 0.8601 | 0.8504 | 0.8849 |
+> | LS | P | 0.9119 | 0.1333 | 0.8657 | 0.8593 | 0.8852 |
+> | LS | B | 0.9349 | 0.0999 | 0.8717 | 0.8842 | 0.9035 |
+> | LS | C | 0.9352 | 0.0996 | 0.8717 | 0.8849 | 0.9031 |
+> | MS | A | 0.9267 | 0.1213 | 0.8686 | 0.8754 | 0.8308 |
+> | MS | P | 0.9269 | 0.1212 | 0.8693 | 0.8760 | 0.8307 |
+> | MS | B | 0.9394 | 0.1046 | 0.8808 | 0.9007 | 0.9169 |
+> | MS | C | 0.9392 | 0.1047 | 0.8808 | 0.9008 | 0.9167 |
+>
+> NS decomposition: LS paratext +0.0022 (d_z 0.09), fig/tab +0.0230 (0.48),
+> routing +0.0003 (0.08), full +0.0254 (0.48); MS +0.0002 (0.05), +0.0125
+> (0.42), -0.0002 (-0.07), +0.0125 (0.41). The tables that follow are the
+> original 2026-09-01 campaign under the earlier projection.
+
 ## Design
 
 Four arms, one GROBID build (`0.9.1-25-g460a4d522`), one config, one evaluator,

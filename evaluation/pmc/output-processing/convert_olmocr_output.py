@@ -2,19 +2,42 @@ import os
 import argparse
 import re
 
-from grobid_alignment_utils.text_normalization import normalize_header
+from grobid_alignment_utils.latex_normalization import normalize_latex
+from grobid_alignment_utils.projection import (
+    drop_bibliography,
+    is_excluded_header,
+    is_reference_heading,
+    strip_markdown_emphasis,
+    strip_front_matter_with_rule,
+    write_rule_log,
+)
 
-EXCLUDED_HEADERS = {
-    "REFERENCES",
-    "KEYWORDS",
-    "ABSTRACT",
-    "AUTHORS",
-    "AUTHOR",
-}
+# A caption block: "Fig. 1 Visual predictive check", "Table 2. Parameters",
+# "FIGURE 3 | ...". The label must be followed by an upper-case word (or
+# nothing), so body sentences such as "Table 2 lists the ..." are not captions.
+_CAPTION_RE = re.compile(
+    r"^(FIGURE|FIG\.?|TABLE|SCHEME)\s*[\dIVX]+[a-z]?\s*[.:|—–-]?\s*", re.IGNORECASE
+)
 
 
-def is_excluded_header(text: str) -> bool:
-    return normalize_header(text) in EXCLUDED_HEADERS
+def is_caption(line: str) -> bool:
+    """ "Fig. 1 Visual predictive check", "Table 2. Parameters": the label is
+    followed by an upper-case word (or nothing). "Table 2 shows ..." is body."""
+    m = _CAPTION_RE.match(line)
+    if not m:
+        return False
+    rest = line[m.end() :]
+    return not rest or rest[0].isupper() or rest[0] in "(["
+
+
+_INLINE_MATH = re.compile(r"\\\((.+?)\\\)|\\\[(.+?)\\\]", re.DOTALL)
+
+
+def normalize_inline_math(text: str) -> str:
+    """olmOCR writes inline math as \\( ... \\) (and \\[ ... \\]); render it as
+    plain Unicode with the same normaliser used for MinerU and the reference."""
+    text = _INLINE_MATH.sub(lambda m: "$" + (m.group(1) or m.group(2)) + "$", text)
+    return normalize_latex(text)
 
 
 def is_header(text: str) -> bool:
@@ -94,9 +117,7 @@ def is_markdown_table_line(line: str) -> bool:
 def process_olmocr_md(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
-
-    # Regex to match FIGURE X, TABLE X, etc.
-    fig_table_re = re.compile(r"^(FIGURE|TABLE|Fig\.|Table)\s+\d+", re.IGNORECASE)
+    rules = {}
 
     for filename in os.listdir(input_dir):
         if not filename.endswith(".md"):
@@ -116,7 +137,6 @@ def process_olmocr_md(input_dir, output_dir):
         blocks = re.split(r"\n\s*\n", content)
 
         output_lines = []
-        in_excluded_section = False
 
         for block in blocks:
             block_stripped = block.strip()
@@ -129,15 +149,24 @@ def process_olmocr_md(input_dir, output_dir):
 
             lines = block.split("\n")
             new_lines = []
-            skip_next = False
 
             for line in lines:
                 line_stripped = line.strip()
                 if not line_stripped:
                     continue
 
-                if skip_next:
-                    skip_next = False
+                # "References" written on its own line directly above the first
+                # entry (no blank line): emit it as a heading so the list is
+                # handled by drop_bibliography (which keeps a trailing annex)
+                if len(line_stripped) < 40 and is_reference_heading(
+                    re.sub(r"^#+\s*", "", line_stripped)
+                ):
+                    if new_lines:
+                        output_lines.append(" ".join(new_lines))
+                        output_lines.append("")
+                        new_lines = []
+                    output_lines.append("## " + re.sub(r"^#+\s*", "", line_stripped))
+                    output_lines.append("")
                     continue
 
                 # Skip image embedding tags (markdown)
@@ -168,17 +197,34 @@ def process_olmocr_md(input_dir, output_dir):
                 ):
                     continue
 
-                # If we hit a Figure or Table label, skip it and assume the NEXT line is the caption
-                if fig_table_re.match(line_stripped):
-                    skip_next = True
-                    continue
-
                 new_lines.append(line_stripped)
 
             if not new_lines:
                 continue
 
+            # Drop caption blocks (figures and tables are not scored)
+            if is_caption(new_lines[0]):
+                continue
+
+            # A heading written on the line directly above its paragraph (no
+            # blank line): split it off, otherwise the paragraph would inherit
+            # the previous section's state (e.g. stay inside an excluded
+            # Abstract) and the heading would be lost.
+            if (
+                len(new_lines) > 1
+                and (is_header(new_lines[0]) or is_standalone_title(new_lines[0]))
+                and len(new_lines[1]) > 100
+            ):
+                head = re.sub(r"^#+\s*", "", new_lines[0]).strip()
+                output_lines.append(f"## {head}")
+                output_lines.append("")
+                new_lines = new_lines[1:]
+
             # Join the remaining lines into a single text body
+            new_lines = [
+                strip_markdown_emphasis(normalize_inline_math(line))
+                for line in new_lines
+            ]
             block_text = " ".join(new_lines)
 
             is_hdr = False
@@ -193,27 +239,26 @@ def process_olmocr_md(input_dir, output_dir):
 
             if is_hdr:
                 clean_header = re.sub(r"^#+\s*", "", new_lines[0]).strip()
-                if is_excluded_header(clean_header):
-                    in_excluded_section = True
-                    continue
-                else:
-                    in_excluded_section = False
-                    output_lines.append(f"## {clean_header}")
-                    output_lines.append("")
+                output_lines.append(f"## {clean_header}")
+                output_lines.append("")
             else:
-                if in_excluded_section:
-                    continue
+                # abstract / keywords / reference sections are removed later by
+                # strip_front_matter and drop_bibliography
                 output_lines.append(block_text)
                 output_lines.append("")
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
 
-        full_text = "\n".join(output_lines).strip()
+        full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
+            "\n".join(output_lines)
+        )
+        full_text = drop_bibliography(full_text)
         with open(output_path, "w", encoding="utf-8") as out:
             out.write(full_text)
 
         print(f"[OK] Saved: {output_path}")
 
+    write_rule_log(output_dir, rules)
     print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 

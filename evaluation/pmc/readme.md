@@ -191,11 +191,30 @@ python evaluation/pmc/output-processing/convert_olmocr_output.py \
   --output data/evaluation/202512_2000_pmc/output/olmoCR/txt
 ```
 
-### Process txt files of the models to get rid of heading sections (authors, title, etc.)
+### Front matter, references and inline math (all Markdown/JSON converters)
 
-```shell
- python evaluation/pmc/output-processing/txt_files_processing.py --gt_dir data/evaluation/PMC_CS/txt --model_dir data/evaluation/PMC_CS/output/docling/txt   
-```
+The olmOCR, Docling, dotsOCR and MinerU converters share the rules in
+`grobid_alignment_utils/projection.py`. They read only the system's own output,
+never the reference:
+
+- sections titled References/Bibliography, Abstract, Keywords or Authors are
+  dropped (`EXCLUDED_HEADERS`);
+- the front matter (title, authors, affiliations, abstract, keywords) is
+  removed by `strip_front_matter`: everything before an Introduction/Background
+  heading among the leading headings; otherwise the Abstract/Keywords section
+  and what precedes it; otherwise, for papers with an unheaded introduction,
+  everything before the first run of body text (long lines without
+  affiliation, e-mail, date or abstract markers), dropping a title-like first
+  heading;
+- inline LaTeX (`$...$`, `\( ... \)`) is rendered to Unicode with
+  `grobid_alignment_utils/latex_normalization.py`, as it is for the reference's
+  `<tex-math>`.
+
+Each converter writes `_front_matter_rules.tsv` next to the txt files, recording
+which rule fired per document (`intro`, `front-section`, `lead-scan`,
+`no-body-line`) so the cut can be audited. The former gold-anchored trim
+(`txt_files_processing.py`, which cut the model text at the first line matching
+the reference's opening words) has been removed.
 
 ### Evaluate GROBID vs. PMC
 

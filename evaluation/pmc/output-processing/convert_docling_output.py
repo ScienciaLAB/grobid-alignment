@@ -2,10 +2,18 @@ import os
 import json
 import argparse
 
+from grobid_alignment_utils.latex_normalization import normalize_latex
+from grobid_alignment_utils.projection import (
+    drop_bibliography,
+    strip_front_matter_with_rule,
+    write_rule_log,
+)
+
 
 def extract_docling_sections(input_dir, output_dir):
     os.makedirs(output_dir, exist_ok=True)
     total_files = 0
+    rules = {}
 
     for filename in os.listdir(input_dir):
         if not filename.endswith(".json"):
@@ -35,22 +43,22 @@ def extract_docling_sections(input_dir, output_dir):
             return data[array_name][index]
 
         # reading-order items
-        ordered_items = []
+        items = []
         for child in body.get("children", []):
             item = get_ref(child)
             if item:
-                ordered_items.append(item)
+                items.append(item)
 
-            items = ordered_items[:]
-
-        sections = {}
-        current_section = ""
+        # ordered list of [heading, [paragraphs]]; sections are never merged,
+        # so a repeated heading (e.g. "Results" twice) stays a separate section
+        # in document order
+        sections = []
         found_section_headers = False
         raw_no_section_paragraphs = []
 
         for item in items:
             label = item.get("label", "")
-            text = (item.get("orig") or "").strip()
+            text = normalize_latex(" ".join((item.get("orig") or "").split()))
 
             if not text:
                 continue
@@ -64,35 +72,30 @@ def extract_docling_sections(input_dir, output_dir):
                 found_section_headers = True
                 clean = text.strip()
 
-                # skip REFERENCES
-                if clean.upper() in ["REFERENCES", "RÉFÉRENCES", "' REFERENCES"]:
-                    current_section = "SKIP_REFERENCES"
-                    continue
-
-                current_section = clean
-                sections.setdefault(current_section, [])
+                # abstract / keywords / reference sections are removed later by
+                # strip_front_matter and drop_bibliography
+                sections.append([clean, []])
                 continue
 
-            # NORMAL TEXT
-            if label == "text":
-                if current_section == "SKIP_REFERENCES":
-                    continue
-
+            # NORMAL TEXT (list items are paragraphs too: the reference keeps them)
+            if label in ("text", "list_item"):
                 if not found_section_headers:
                     raw_no_section_paragraphs.append(text)
                 else:
-                    sections.setdefault(current_section, []).append(text)
+                    sections[-1][1].append(text)
                 continue
 
-        if found_section_headers:
-            output_lines = []
-            for head, paras in sections.items():
-                output_lines.append(f"## {head}\n")
-                output_lines.append("\n".join(paras))
-                output_lines.append("\n")
-            full_text = "\n".join(output_lines).strip()
-        else:
-            full_text = "\n".join(raw_no_section_paragraphs).strip()
+        # text before the first heading is kept (untitled root section, as in
+        # every other converter); strip_front_matter decides what of it is body
+        output_lines = ["\n".join(raw_no_section_paragraphs), ""]
+        for head, paras in sections:
+            output_lines.append(f"## {head}\n")
+            output_lines.append("\n".join(paras))
+            output_lines.append("\n")
+        full_text, rules[os.path.splitext(filename)[0]] = strip_front_matter_with_rule(
+            "\n".join(output_lines)
+        )
+        full_text = drop_bibliography(full_text)
 
         output_path = os.path.join(output_dir, f"{os.path.splitext(filename)[0]}.txt")
         with open(output_path, "w", encoding="utf-8") as out:
@@ -100,6 +103,7 @@ def extract_docling_sections(input_dir, output_dir):
 
         print(f"Saved structured text for '{filename}' → {output_path}")
 
+    write_rule_log(output_dir, rules)
     print(f"\nAll files processed successfully. Total processed: {total_files}")
 
 
