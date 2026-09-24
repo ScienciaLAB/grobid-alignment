@@ -1,309 +1,187 @@
-# GROBID Text Extraction & PMC Comparison Pipeline
+# PMC fulltext evaluation pipeline
 
-## Overview
+How every number in [docs/evaluation/readme.md](../../docs/evaluation/readme.md)
+is produced: from the PMC PDFs and JATS to per-document scores for GROBID,
+GROBID+PP, Docling, dots.ocr, olmOCR and MinerU.
 
-This part of the project focuses on **extracting and structuring text from scientific documents** using **GROBID**, with additional comparison and alignment against **PubMed Central (PMC) XML files**.
-The main objective is to evaluate how well GROBID performs when extracting structured textual information from diverse and complex document sources.
+Results (read these first):
 
-## Getting started
+- [Fulltext results](../../docs/evaluation/readme.md) — body text, structure, figures, tables, cost
+- [Significance reports](statistics/projfix/) — rankings, confidence intervals, pairwise tests
+- Per-document JSONs: [`results/projfix/`](results/projfix/) (systems), [`results/projfix/ablation/`](results/projfix/ablation/) (component ablation), [`results/projfix/detector-size/`](results/projfix/detector-size/) (detector size, visual density)
+- Analyses: [component ablation](../../docs/component-ablation.md), [detector size and visual density](../../docs/detector-size.md)
 
-### Get the data
+## Layout of the data submodule
 
-Download pmc dataset + Unzip the downloaded dataset and filter it to extract pdfs and nxml and match each PDF to it related nxml file
-
-```shell
-python download_process_data.py
+```
+data/sources/<corpus>/{pdf,jats,txt}                    source PDFs, JATS, reference text
+data/fulltext-evaluation/<corpus>/output/<system>/raw   the system's own output (TEI, Markdown, JSON)
+data/fulltext-evaluation/<corpus>/output/<system>/txt   projected plain text that is scored
+data/fulltext-evaluation/<corpus>/output/paddle/        detector output (raw-*) and typed-area masks (masks-*)
 ```
 
-### Extract text from PMC XMLs (ground truth)
+with `<corpus>` = `PMC_1943_lifescience` / `202512_PMC_1943_lifescience` (LS)
+and `PMC_2595_chem_phy` / `202603_PMC_2595_chem_phy` (MS), and `<system>` one of
+`Grobid`, `Grobid+PP`, `docling`, `dotsOCR`, `olmoCR`, `MinerU`. Set
+`PYTHONPATH` to the repository root for every command below.
+
+## 1. Data and reference text
 
 ```shell
+python evaluation/pmc/download_process_data.py          # PMC OA download, PDF <-> JATS matching
 python evaluation/pmc/output-processing/extract_txt.py \
-  data/evaluation/pmc_oa/XMLs \
-  data/evaluation/pmc_oa/txt
+  data/sources/PMC_1943_lifescience/jats data/sources/PMC_1943_lifescience/txt
 ```
 
-### Run Grobid inference
+`extract_txt.py` keeps the JATS body with its section and paragraph nesting,
+notes and appendices, drops front matter, references and boilerplate, and
+renders `<tex-math>` to Unicode. The rules are documented in
+[`docs/projection_fix_2026-09-10.md`](../../docs/projection_fix_2026-09-10.md).
 
-This script is needed because we measure the execution time at document level
+## 2. Inference
+
+### GROBID (plain)
+
+A GROBID service (build `0.9.1-25-g460a4d522` of the
+`feature/add-ignore-areas-api` branch, DL configuration as in
+`docs/run-logs/ablation/grobid-dl.yaml`) on `http://localhost:8070`. Before any
+run, check the build honours typed areas: the same PDF with and without a
+`typedAreas` payload must give different TEI
+(`docs/run-logs/detector-size/verify_typed_areas.py`).
 
 ```shell
-python evaluation/pmc/inference/run_grobid_inference.py \
-  --input data/evaluation/pmc_oa/pdf \
-  --output data/evaluation/202512_2000_pmc/output/Grobid/raw \
-  --threads 3
+python evaluation/pmc/inference/run_grobid_tei.py \
+  data/sources/PMC_1943_lifescience/pdf \
+  data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid/raw \
+  --server http://localhost:8070 --threads 10
 ```
 
-### Run GROBID with typed areas
-
-Sends pre-prepared JSON areas (tables, figures, equations, headers, footers) to GROBID via the `typedAreas` parameter. The areas can come from PaddleOCR layout detection, caption merging, or any other source.
+### GROBID+PP: detector, masks, GROBID with typed areas
 
 ```shell
+# 1. PP-DocLayout-L, raw box types (NOT --only grobid: caption boxes are needed for grouping)
+(cd lm-inference && .venv-paddle/bin/python -m local.paddle_inference_batch \
+    ../data/sources/PMC_1943_lifescience/pdf \
+    -o ../data/fulltext-evaluation/202512_PMC_1943_lifescience/output/paddle/raw \
+    --model-name PP-DocLayout-L -w 4 --cleanup-images)
+
+# 2. caption-anchored masks: figure/table regions grouped around their captions, plus paratext
+(cd lm-inference && python -m local.caption_merging \
+    ../data/fulltext-evaluation/202512_PMC_1943_lifescience/output/paddle/raw \
+    -o ../data/fulltext-evaluation/202512_PMC_1943_lifescience/output/paddle/masks-grouped \
+    --strategy grouping)
+
+# 3. GROBID with the masks as typedAreas
 python evaluation/pmc/inference/run_grobid_typed_areas.py \
-  data/evaluation/pmc_oa/pdf \
-  data/evaluation/202512_2000_pmc/output/paddle_L_PMC_IGNORED \
+  data/sources/PMC_1943_lifescience/pdf \
+  data/fulltext-evaluation/202512_PMC_1943_lifescience/output/paddle/masks-grouped \
   --url http://localhost:8070 \
-  --output data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
-  --workers 4
+  -o data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid+PP/raw -w 10
 ```
 
-### Convert GROBID TEI XML to text:
+`--model-name PP-DocLayout-M` / `-S` gives the smaller-detector variants of
+[`docs/detector-size.md`](../../docs/detector-size.md) (outputs `paddle/raw-M`,
+`masks-grouped-M`, `Grobid+PP-M`, and likewise for S). The ablation payloads
+(`masks-none`, `masks-paratext`, `masks-maskonly`) are derived from
+`masks-grouped` by `evaluation/pmc/make_ablation_masks.py`.
 
-```shell
-python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
-  -i data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
-  -o data/evaluation/202512_2000_pmc/output/Grobid/grobid_txt
-```
-
-### Evaluate GROBID with paratext vs. PMC
-
-```shell
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_ignore_areas \
-  --output data/evaluation/202512_2000_pmc/results/grobid_eval_ignore_areas.json
-```
-
-### Run GROBID with caption merging (distance strategy)
-
-Uses the caption merging script to link captions to figures/tables, then sends the merged areas to GROBID.
-This combines paratext detection with caption-to-figure/table linking for better area coverage.
-
-```shell
-# 1. Run PaddleOCR layout detection
-python -m local.paddle_inference_batch data/evaluation/pmc_oa/pdf \
-  -o data/evaluation/202512_2000_pmc/output/paddle_L_PMC \
-  --model-name PP-DocLayout-L --cleanup-images
-
-# 2. Merge captions with figures/tables using distance strategy
-python -m local.caption_merging \
-  data/evaluation/202512_2000_pmc/output/paddle_L_PMC \
-  -o data/evaluation/202512_2000_pmc/output/paddle_L_PMC_caption_merged
-
-# 3. Send to GROBID with merged typed areas
-python evaluation/pmc/inference/run_grobid_typed_areas.py \
-  data/evaluation/pmc_oa/pdf \
-  data/evaluation/202512_2000_pmc/output/paddle_L_PMC_caption_merged \
-  --url http://localhost:8070 \
-  --output data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_caption_merged \
-  --workers 4
-
-# 4. Convert to text
-python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
-  -i data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_caption_merged \
-  -o data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_caption_merged
-
-# 5. Evaluate
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/Grobid/PMC_txt_caption_merged \
-  --output data/evaluation/202512_2000_pmc/results/grobid_caption_merged_eval.json
-```
-
-Results: NED 0.8299, F1 0.9130 (see `data/evaluation/202512_2000_pmc/results/grobid_no_ignore_areas_caption_eval.json`)
-
-______________________________________________________________________
-
-### Run dotsocr to process pdfs
+### GPU systems (modal.com endpoints from `lm-inference/deployments`)
 
 ```shell
 python evaluation/pmc/inference/run_dotsOCR_inference.py \
-  --pdf_folder data/evaluation/pmc_oa/pdf \
-  --output_dir data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
-  --endpoint https://sk-datascience--dots-ocr-vllm-official-app-parse-documen-74f399.modal.run \
-  --prompt_mode prompt_layout_all_en \
-  --page_threads 64 \
-  --output_format json_content \
-  --csv_output data/evaluation/202512_2000_pmc/results/dotsocr_results.csv \
-  --threads 4
-```
+  --pdf_folder data/sources/PMC_1943_lifescience/pdf \
+  --output_dir data/fulltext-evaluation/202512_PMC_1943_lifescience/output/dotsOCR/raw \
+  --endpoint <dots.ocr endpoint> --prompt_mode prompt_layout_all_en --page_threads 64 \
+  --output_format json_content --csv_output results/dotsocr_results.csv --threads 4
 
-### Run olmocr to process pdfs
-
-```shell
 python evaluation/pmc/inference/run_olmoocr_inference.py \
-  --pdf_folder data/evaluation/pmc_oa/pdf \
-  --output_dir data/evaluation/202512_2000_pmc/output/olmoCR/raw \
-  --endpoint https://sana-khamassi5678--olmocr-v2-inference-upload.modal.run \
-  --csv_output data/evaluation/202512_2000_pmc/results/olmocr_results.csv \
-  --threads 4
-```
+  --pdf_folder data/sources/PMC_1943_lifescience/pdf \
+  --output_dir data/fulltext-evaluation/202512_PMC_1943_lifescience/output/olmoCR/raw \
+  --endpoint <olmOCR endpoint> --csv_output results/olmocr_results.csv --threads 4
 
-### Run docling to process pdfs
-
-```shell
 python evaluation/pmc/inference/run_granite_docling_inference.py \
-  --pdf_folder data/evaluation/pmc_oa/pdf \
-  --output_dir data/evaluation/202512_2000_pmc/output/docling/raw \
-  --endpoint https://sana-khamassi5678--docling-serve-modal-docling-serve-fas-691afb.modal.run/v1/convert/file \
-  --csv_output data/evaluation/202512_2000_pmc/results/docling_results.csv \
-  --threads 4
+  --pdf_folder data/sources/PMC_1943_lifescience/pdf \
+  --output_dir data/fulltext-evaluation/202512_PMC_1943_lifescience/output/docling/raw \
+  --endpoint <docling-serve endpoint>/v1/convert/file --csv_output results/docling_results.csv --threads 4
 ```
 
-### Run qwen to process pdfs
+MinerU was run through `lm-inference/deployments/minerU` and assembled with
+`docs/run-logs/assemble_mineru.sh`. The per-request CSVs record latency only;
+the cost table uses the billed modal.com spend
+([`docs/run-logs/cost_bench_grobid_full_2026-08-30.md`](../../docs/run-logs/cost_bench_grobid_full_2026-08-30.md)).
+
+## 3. Projection to plain text
+
+Every system is projected with reference-free rules
+(`grobid_alignment_utils/projection.py`): the two GROBID systems from their
+TEI with one converter, the Markdown / JSON systems by dropping the front matter
+(everything before an Introduction heading, else the abstract / keywords block
+and what precedes it, else the leading non-body lines), the references and
+abstract sections, and rendering inline LaTeX to Unicode. Each converter writes
+`_front_matter_rules.tsv` next to the text files so the cut can be audited.
 
 ```shell
-python evaluation/pmc/inference/run_qwen_inference.py \
-  --pdf_folder data/evaluation/pmc_oa/pdf \
-  --output_dir data/evaluation/202512_2000_pmc/output/qwen/raw \
-  --endpoint https://sana-khamaassi--extract-pdf.modal.run \
-  --csv_output data/evaluation/202512_2000_pmc/results/qwen_results.csv \
-  --threads 4
+python evaluation/pmc/output-processing/convert_grobid_tei_xml.py -i <system>/raw -o <system>/txt     # Grobid, Grobid+PP
+python evaluation/pmc/output-processing/convert_docling_output.py --input docling/raw --output docling/txt
+python evaluation/pmc/output-processing/convert_dotsOcr_output.py --input dotsOCR/raw --output dotsOCR/txt
+python evaluation/pmc/output-processing/convert_olmocr_output.py  --input olmoCR/raw  --output olmoCR/txt
+python evaluation/pmc/output-processing/convert_mineru_output.py  --input MinerU/raw  --output MinerU/txt
 ```
 
-### Extract text from grobid output (TEI — the only supported path)
-
-Both plain GROBID and GROBID+PP outputs are projected from their TEI-XML with
-the same converter, so the two systems are always compared through identical
-projection rules (the former JSON path, `convert_grobid_output.py`, merged
-consecutive same-headed sections, dropped empty parent sections and excluded
-back matter — it has been removed; see `docs/evaluation_audit.md`). Run GROBID
-with `evaluation/pmc/inference/run_grobid_tei.py` (plain) or
-`run_grobid_typed_areas.py` (GROBID+PP), then:
+## 4. Scoring
 
 ```shell
-python evaluation/pmc/output-processing/convert_grobid_tei_xml.py \
-  -i data/fulltext-evaluation/<corpus>/output/<Grobid|Grobid+PP>/raw \
-  -o data/fulltext-evaluation/<corpus>/output/<Grobid|Grobid+PP>/txt
+GOLD=data/sources/PMC_1943_lifescience/txt
+TXT=data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid+PP/txt
+RAW=data/fulltext-evaluation/202512_PMC_1943_lifescience/output/Grobid+PP/raw
+JATS=data/sources/PMC_1943_lifescience/jats
+
+# lexical: NS, WER, CER (rapidfuzz; --fast is the protocol)
+python evaluation/pmc/evaluation_script.py $GOLD $TXT --fast --workers 10 \
+  --output evaluation/pmc/results/projfix/pmc_oa_2000_grobid_pp_eval.json
+
+# structural: section F1 / order, paragraph assignment / precision / recall
+python evaluation/pmc/structure_eval.py $GOLD $TXT --workers 10 \
+  --out evaluation/pmc/results/projfix/pmc_oa_2000_grobid_pp_struct.json
+
+# figures (TEI systems): caption-matched against JATS <fig>
+python evaluation/pmc/figure_caption_evaluation.py $JATS $RAW --suffix .tei.xml \
+  --label "LS GROBID+PP" --json evaluation/pmc/results/projfix/ablation/LS_grouped_figcap.json
+
+# tables (TEI systems): label / caption matched against JATS <table-wrap>
+python evaluation/pmc/table_evaluation.py $JATS $RAW -w 10 \
+  -o evaluation/pmc/results/projfix/tables/LS_grobid_pp_tables.json
 ```
 
-### Extract text from docling output
+Plain GROBID's TEI carries the `.grobid.tei.xml` suffix; both suffixes are
+accepted by the figure and table evaluators.
+
+## 5. Significance and reports
 
 ```shell
-python evaluation/pmc/output-processing/convert_docling_output.py \
-  --input data/evaluation/202512_2000_pmc/output/docling/raw \
-  --output data/evaluation/202512_2000_pmc/output/docling/txt
+python evaluation/pmc/compute_statistical_significance.py \
+  --results-dir evaluation/pmc/results/projfix --out-dir evaluation/pmc/statistics/projfix --metric-set lexical
+python evaluation/pmc/compute_statistical_significance.py \
+  --results-dir evaluation/pmc/results/projfix --out-dir evaluation/pmc/statistics/projfix --metric-set structure
 ```
 
-### Extract text from dotsocr output
+Paired Wilcoxon and paired t tests on the documents both systems processed,
+Holm-corrected within metric; Bioinformatics restricted to the 1,926
+decontaminated documents (`statistics/projfix/bioinformatics_excluded_17.json`).
+Figure-level significance: `run_figure_caption_eval.sh`,
+`figure_caption_significance.py`.
 
-```shell
-python evaluation/pmc/output-processing/convert_dotsOcr_output.py \
-  --input data/evaluation/202512_2000_pmc/output/dotsOCR/raw \
-  --output data/evaluation/202512_2000_pmc/output/dotsOCR/txt
-```
+## 6. Campaign runners and analyses
 
-### Extract text from olmocr output
+- Component ablation: `docs/run-logs/run_ablation_dl.sh`, analysis `docs/run-logs/analyse_ablation_dl.py`
+- Detector size (L / M / S): `docs/run-logs/detector-size/campaign.sh`, analysis `analyse.py` in the same directory
+- NS gain by visual density: `evaluation/pmc/ns_by_visual_density.py`, `visual_information_score.py`, `ns_by_visual_density_all_systems.py`
+- Corpus statistics: `evaluation/pmc/corpus_statistics/compute_corpus_statistics.py --xml-dir <jats> --name PMC_OA --output-dir evaluation/pmc/corpus_statistics/results/`
+- Charts: `evaluation/pmc/charts.ipynb`
 
-```shell
-python evaluation/pmc/output-processing/convert_olmocr_output.py \
-  --input data/evaluation/202512_2000_pmc/output/olmoCR/raw \
-  --output data/evaluation/202512_2000_pmc/output/olmoCR/txt
-```
+## Environment variables
 
-### Front matter, references and inline math (all Markdown/JSON converters)
-
-The olmOCR, Docling, dotsOCR and MinerU converters share the rules in
-`grobid_alignment_utils/projection.py`. They read only the system's own output,
-never the reference:
-
-- sections titled References/Bibliography, Abstract, Keywords or Authors are
-  dropped (`EXCLUDED_HEADERS`);
-- the front matter (title, authors, affiliations, abstract, keywords) is
-  removed by `strip_front_matter`: everything before an Introduction/Background
-  heading among the leading headings; otherwise the Abstract/Keywords section
-  and what precedes it; otherwise, for papers with an unheaded introduction,
-  everything before the first run of body text (long lines without
-  affiliation, e-mail, date or abstract markers), dropping a title-like first
-  heading;
-- inline LaTeX (`$...$`, `\( ... \)`) is rendered to Unicode with
-  `grobid_alignment_utils/latex_normalization.py`, as it is for the reference's
-  `<tex-math>`.
-
-Each converter writes `_front_matter_rules.tsv` next to the txt files, recording
-which rule fired per document (`intro`, `front-section`, `lead-scan`,
-`no-body-line`) so the cut can be audited. The former gold-anchored trim
-(`txt_files_processing.py`, which cut the model text at the first line matching
-the reference's opening words) has been removed.
-
-### Evaluate GROBID vs. PMC
-
-```shell
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/Grobid/txt \
-  --output data/evaluation/202512_2000_pmc/results/grobid_eval.json
-```
-
-### Evaluate dotsocr text
-
-```shell
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/dotsOCR/txt \
-  --output data/evaluation/202512_2000_pmc/results/dotsOcr_eval.json
-```
-
-### Evaluate docling text
-
-```shell
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/docling/txt \
-  --output data/evaluation/202512_2000_pmc/results/docling_eval.json
-```
-
-### Evaluate olmocr text
-
-```shell
-python evaluation/pmc/evaluation_script.py \
-  data/evaluation/pmc_oa/txt \
-  data/evaluation/202512_2000_pmc/output/olmoCR/txt \
-  --output data/evaluation/202512_2000_pmc/results/olmocr_eval.json
-```
-
-### Evaluate grobid table
-
-```shell
-python evaluation/pmc/table_evaluation.py \
-  data/evaluation/pmc_oa/XMLs \
-  data/evaluation/202512_2000_pmc/output/Grobid/Grobid_9a50a78/raw \
-  --output data/evaluation/202512_2000_pmc/results/grobid_table_eval.json \ 
-  --workers 6
-```
-
-### Evaluate grobid table paratext
-
-```shell
-python evaluation/pmc/table_evaluation.py \data/evaluation/pmc_oa/XMLs \                                   
-data/evaluation/202512_2000_pmc/output/Grobid/PMC_xml_ignore_areas \
---output data/evaluation/202512_2000_pmc/results/grobid_table_ignore_areas_eval.json \
---workers 6
-```
-
-### Evaluate tables and figures counts accros the GT, grobid and paddle paddle
-
-```shell
-python evaluation/pmc/paddle_eval.py \      
-  data/evaluation/pmc_oa/XMLs \
-  data/evaluation/202512_2000_pmc/output/Grobid/Grobid_9a50a78/raw \
-  data/evaluation/202512_2000_pmc/output/paddle_L_PMC_IGNORED \
-  --output data/evaluation/202512_2000_pmc/results/count_tab_fig_comparison.json \
-  --workers 6
-```
-
-### Extarct statistics from pmc xml files
-
-```shell
-    python evaluation/pmc/corpus_statistics/compute_corpus_statistics.py \
-    --xml-dir data/evaluation/pmc_oa/XMLs \
-    --name PMC_OA \
-    --output-dir evaluation/pmc/corpus_statistics/results/
-
-```
-
-### Generate charts from json statistics output file
-
-```shell
-python evaluation/pmc/corpus_statistics/visualization.py \
-  --stats-json evaluation/pmc/corpus_statistics/results/PMC_CS_statistics.json \
-  --output-dir evaluation/pmc/corpus_statistics/results/figures/
-```
-
-## Environment Variables
-
-This project uses the following environment variables:
-
-| Variable      | Description                       | Example Value                          |
-| ------------- | --------------------------------- | -------------------------------------- |
-| GROBID_SERVER | URL of your running GROBID server | https://\*\*\*\*\*\*\*\*\*\*\*\*.hf.space |
+| Variable | Description |
+| --- | --- |
+| `GROBID_SERVER` | URL of the GROBID service, if not `http://localhost:8070` |
+| `PYTHONPATH` | the repository root (the scripts import `grobid_alignment_utils`) |

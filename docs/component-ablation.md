@@ -1,5 +1,73 @@
 # Component ablation: masking vs. routing
 
+## Results
+
+Final projection (`docs/projection_fix_2026-09-10.md`), re-run of 2026-09-11 on
+build `0.9.1-25-g460a4d522`, DL configuration
+(`run-logs/ablation/campaign_dl_2026-09-11.log`); per-document JSONs and the
+paired-contrast analysis in `evaluation/pmc/results/projfix/ablation/`.
+Four arms that differ only in the typed-area payload sent to GROBID:
+**A** plain GROBID, **P** paratext masked, **B** paratext + figure/table
+masked but routed nowhere, **C** paratext + figure/table masked and routed
+(= GROBID+PP). LS n = 1,926, MS n = 2,595.
+
+| corpus | arm | NS | WER | Sec F1 | Para P | Para R |
+| :-- | :-- | --: | --: | --: | --: | --: |
+| LS | A plain GROBID | 0.9097 | 0.1359 | 0.8601 | 0.8504 | 0.8849 |
+| LS | P + paratext masked | 0.9119 | 0.1333 | 0.8657 | 0.8593 | 0.8852 |
+| LS | B + fig/tab masked, not routed | 0.9349 | 0.0999 | 0.8717 | 0.8842 | 0.9035 |
+| LS | C + fig/tab routed (GROBID+PP) | 0.9352 | 0.0996 | 0.8717 | 0.8849 | 0.9031 |
+| MS | A plain GROBID | 0.9267 | 0.1213 | 0.8686 | 0.8754 | 0.8308 |
+| MS | P + paratext masked | 0.9269 | 0.1212 | 0.8693 | 0.8760 | 0.8307 |
+| MS | B + fig/tab masked, not routed | 0.9394 | 0.1046 | 0.8808 | 0.9007 | 0.9169 |
+| MS | C + fig/tab routed (GROBID+PP) | 0.9392 | 0.1047 | 0.8808 | 0.9008 | 0.9167 |
+
+Decomposition of the NS gain (paired Wilcoxon, Holm-corrected within metric):
+
+| corpus | step | ΔNS | d_z |
+| :-- | :-- | --: | --: |
+| LS | paratext masking (A→P) | +0.0022 | 0.09 |
+| LS | figure/table masking (P→B) | **+0.0230** | 0.48 |
+| LS | routing (B→C) | +0.0003 | 0.08 |
+| LS | full extension (A→C) | +0.0254 | 0.48 |
+| MS | paratext masking (A→P) | +0.0002 | 0.05 |
+| MS | figure/table masking (P→B) | **+0.0125** | 0.42 |
+| MS | routing (B→C) | −0.0002 | −0.07 |
+| MS | full extension (A→C) | +0.0125 | 0.41 |
+
+Figures and tables (unchanged by the projection; caption-matched figure F1 at
+0.70 and `<figure type="table">` elements emitted):
+
+| corpus | arm | figure F1 | tables emitted |
+| :-- | :-- | --: | --: |
+| LS | A plain GROBID | 0.718 | 2,912 |
+| LS | **B masked, not routed** | **0.131** | **254** |
+| LS | C routed (GROBID+PP) | 0.775 | 4,441 |
+| MS | A plain GROBID | 0.858 | 4,122 |
+| MS | **B masked, not routed** | **0.111** | **17** |
+| MS | C routed (GROBID+PP) | 0.885 | 5,406 |
+
+**Masking produces the whole body-text gain; routing contributes nothing to
+body text but is what keeps the figures and tables.** The full campaign
+tables under the earlier projection follow below, after the design.
+
+## What this says
+
+The two halves do different jobs, and neither is redundant:
+
+1. **Masking produces the body-text gain** -- all of it, on both corpora. Every
+   headline number in Table 3 is attributable to withholding tokens from the
+   fulltext CRF, not to what happens to them afterwards.
+2. **Routing makes masking non-destructive.** Its body-text contribution is
+   ~0.02% of the total and slightly negative on MS, but without it the extension
+   would trade paragraph structure for the near-total loss of figures and
+   tables. Routing is what makes the masking *affordable*, not what makes it
+   work.
+
+This also sharpens §5.2: GriTS-Top 0.27 -> 0.78 on BRGM under an unchanged table
+model is attributable specifically to the routing half, since the masking half
+on its own emits almost no tables at all.
+
 ## Question
 
 `GROBID+PP` does two things at once, and §5.1 of the paper concedes it never
@@ -16,32 +84,6 @@ No code change is needed. `Document.filterLayoutTokensByTypedAreas`
 on to `processTypedAreas` for routing. The ablation is therefore a **relabel of
 the mask JSON**: `type: "figure"|"table"` -> `type: "ignore"` withholds exactly
 the same tokens from the CRF but sends them nowhere.
-
-> **Re-run of 2026-09-11.** Arms P and B were re-run on the same build
-> (`0.9.1-25-g460a4d522`, DL configuration, service log
-> `run-logs/ablation/campaign_dl_2026-09-11.log`) and all four arms rescored on
-> the final projection (`docs/projection_fix_2026-09-10.md`). Results and the
-> paired-contrast analysis are in `evaluation/pmc/results/projfix/ablation/`.
-> Figure recovery and emitted-table counts reproduce the tables below to the
-> unit (LS 2,912 / 2,896 / 254 / 4,441; MS 4,122 / 4,125 / 17 / 5,406), so the
-> body-text numbers below differ from the paper only through the projection.
-> Body text, final projection (LS n = 1,926; MS n = 2,595):
->
-> | corpus | arm | NS | WER | Sec F1 | Para P | Para R |
-> | :-- | :-- | --: | --: | --: | --: | --: |
-> | LS | A | 0.9097 | 0.1359 | 0.8601 | 0.8504 | 0.8849 |
-> | LS | P | 0.9119 | 0.1333 | 0.8657 | 0.8593 | 0.8852 |
-> | LS | B | 0.9349 | 0.0999 | 0.8717 | 0.8842 | 0.9035 |
-> | LS | C | 0.9352 | 0.0996 | 0.8717 | 0.8849 | 0.9031 |
-> | MS | A | 0.9267 | 0.1213 | 0.8686 | 0.8754 | 0.8308 |
-> | MS | P | 0.9269 | 0.1212 | 0.8693 | 0.8760 | 0.8307 |
-> | MS | B | 0.9394 | 0.1046 | 0.8808 | 0.9007 | 0.9169 |
-> | MS | C | 0.9392 | 0.1047 | 0.8808 | 0.9008 | 0.9167 |
->
-> NS decomposition: LS paratext +0.0022 (d_z 0.09), fig/tab +0.0230 (0.48),
-> routing +0.0003 (0.08), full +0.0254 (0.48); MS +0.0002 (0.05), +0.0125
-> (0.42), -0.0002 (-0.07), +0.0125 (0.41). The tables that follow are the
-> original 2026-09-01 campaign under the earlier projection.
 
 ## Design
 
@@ -126,7 +168,11 @@ Figure metrics likewise reproduce Table 4 (`tab:figures-body`) and
 0.711/0.726/0.718/0.903 (paper prints P 0.710) and 0.709/0.855/0.775/0.912;
 MS 0.799/0.927/0.858/0.934 and 0.813/0.971/0.885/0.956.
 
-## Results: body text
+## Results of the 2026-09-01 campaign: body text (earlier projection)
+
+These tables are the original 2026-09-01 campaign scored under the earlier
+projection; the signs and sizes of every contrast match the final-projection
+results above.
 
 ### Bioinformatics (n = 1,926)
 
@@ -175,7 +221,7 @@ The two masking terms are unequal and split by corpus. Paratext masking is worth
 figure/table masking, **+0.0959 with d_z = 1.08** -- i.e. the paper's headline
 structural result is entirely a masking effect.
 
-## Results: figures and tables
+## Results of the 2026-09-01 campaign: figures and tables
 
 This is where routing earns its place. Figure recovery, caption-matched at 0.70:
 
@@ -206,23 +252,6 @@ routing them removes the evidence GROBID's own figure and table models rely on:
 MS tables collapse from 4,122 to 17 (1,391 documents with a table down to 13),
 figure recall from 0.927 to 0.091. Arm B buys its body-text gain by *deleting*
 the document's figures and tables.
-
-## What this says
-
-The two halves do different jobs, and neither is redundant:
-
-1. **Masking produces the body-text gain** -- all of it, on both corpora. Every
-   headline number in Table 3 is attributable to withholding tokens from the
-   fulltext CRF, not to what happens to them afterwards.
-2. **Routing makes masking non-destructive.** Its body-text contribution is
-   ~0.02% of the total and slightly negative on MS, but without it the extension
-   would trade paragraph structure for the near-total loss of figures and
-   tables. Routing is what makes the masking *affordable*, not what makes it
-   work.
-
-This also sharpens §5.2: GriTS-Top 0.27 -> 0.78 on BRGM under an unchanged table
-model is attributable specifically to the routing half, since the masking half
-on its own emits almost no tables at all.
 
 ## Cross-engine robustness
 

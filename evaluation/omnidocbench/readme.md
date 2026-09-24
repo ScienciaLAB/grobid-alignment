@@ -3,6 +3,63 @@
 GROBID and GROBID+PP scored on the part of OmniDocBench they are actually
 defined over. Run 2026-09-02.
 
+## Results
+
+OmniDocBench v1.5 end-to-end metrics, `quick_match`, 129 pages, 79 GT tables.
+
+| metric | | GROBID | GROBID+PP | Δ |
+|---|---|---|---|---|
+| TextEdit | ↓ | **0.116** | 0.128 | +0.012 |
+| FormulaEdit | ↓ | **0.798** | 0.850 | +0.052 |
+| TableEdit | ↓ | 0.581 | **0.319** | −0.262 |
+| TableTEDS | ↑ | 31.47 | **54.75** | **+23.28** |
+| TableTEDS-S | ↑ | 36.45 | **63.49** | **+27.04** |
+| ReadOrderEdit | ↓ | 0.267 | **0.261** | −0.006 |
+
+Structural output over the 129 pages:
+
+| | GROBID | GROBID+PP | GT |
+|---|---|---|---|
+| tables emitted | 46 | **75** | 79 |
+| …with row structure | 46 | 73 | — |
+| table rows | 708 | 1,060 | — |
+| figures emitted | 81 | 97 | 94 |
+| formulas emitted | 36 | 32 | 48 |
+
+### Reading the numbers
+
+- **Tables are the headline.** TEDS 31.5 → 54.7 and structure-only 36.5 → 63.5,
+  with tables emitted going 46 → 75 against 79 in the ground truth. This
+  independently reproduces the table-structure claim of the paper (§tables,
+  GriTS-Top 0.27 → 0.78 on Table-BRGM) on an external benchmark the project had
+  not previously touched, and it is the routing half of the mechanism doing the
+  work: the table model is unchanged, it is simply handed a bounded region.
+- **TextEdit degrades slightly, and the metric explains why.** OmniDocBench's
+  `text_block` metric filters `figure_caption`, `table_caption`, `*_footnote`,
+  `header`, `footer`, `page_footnote`, `page_number` and `equation_caption` out
+  of the ground truth (`src/dataset/end2end_dataset.py:2260`). Those are exactly
+  the categories the masking suppresses, so the *benefit* of paratext masking is
+  invisible to this metric by construction while its marginal cost still
+  registers. This is a metric-design difference from the PMC protocol, not a
+  contradiction of the +0.025/+0.012 NS gains reported there.
+- **Formulas are a known floor.** GROBID emits the raw PDF text of an equation,
+  not LaTeX, so display-formula edit distance is bad in both arms and gets no
+  help from masking.
+
+### No Overall score
+
+The v1.5/v1.6 Overall is `((1 − TextEdit)·100 + TableTEDS + FormulaCDM) / 3`.
+**FormulaCDM was not computed** — CDM needs Ghostscript, ImageMagick and a TeX
+Live install, none of which are present on this machine. With CDM treated as 0
+the floor is GROBID **40.0** and GROBID+PP **47.3**; each +10 CDM points adds
++3.3 to both.
+
+Do not put these in the same column as the published leaderboard scores. Those
+are the full 1,651-page v1.5; this is a 129-page single-page English academic
+slice, and no reference system has been run on it yet. To make the comparison
+legitimate, run Docling (and/or dots.ocr) over `acad_pdf/` through the same
+`tei2md`-free markdown path and score with the same configs.
+
 ## Why a subset
 
 The published benchmark cannot be run as-is:
@@ -73,63 +130,6 @@ python pdf_validation.py --config configs/grobid_pp.yaml
 
 All stages: 129/129 success, 0 failures, both arms.
 Detector cost 0.87 s/page on CPU (112 s total, 4 workers).
-
-## Results
-
-OmniDocBench v1.5 end-to-end metrics, `quick_match`, 129 pages, 79 GT tables.
-
-| metric | | GROBID | GROBID+PP | Δ |
-|---|---|---|---|---|
-| TextEdit | ↓ | **0.116** | 0.128 | +0.012 |
-| FormulaEdit | ↓ | **0.798** | 0.850 | +0.052 |
-| TableEdit | ↓ | 0.581 | **0.319** | −0.262 |
-| TableTEDS | ↑ | 31.47 | **54.75** | **+23.28** |
-| TableTEDS-S | ↑ | 36.45 | **63.49** | **+27.04** |
-| ReadOrderEdit | ↓ | 0.267 | **0.261** | −0.006 |
-
-Structural output over the 129 pages:
-
-| | GROBID | GROBID+PP | GT |
-|---|---|---|---|
-| tables emitted | 46 | **75** | 79 |
-| …with row structure | 46 | 73 | — |
-| table rows | 708 | 1,060 | — |
-| figures emitted | 81 | 97 | 94 |
-| formulas emitted | 36 | 32 | 48 |
-
-### Reading the numbers
-
-- **Tables are the headline.** TEDS 31.5 → 54.7 and structure-only 36.5 → 63.5,
-  with tables emitted going 46 → 75 against 79 in the ground truth. This
-  independently reproduces the table-structure claim of the paper (§tables,
-  GriTS-Top 0.27 → 0.78 on Table-BRGM) on an external benchmark the project had
-  not previously touched, and it is the routing half of the mechanism doing the
-  work: the table model is unchanged, it is simply handed a bounded region.
-- **TextEdit degrades slightly, and the metric explains why.** OmniDocBench's
-  `text_block` metric filters `figure_caption`, `table_caption`, `*_footnote`,
-  `header`, `footer`, `page_footnote`, `page_number` and `equation_caption` out
-  of the ground truth (`src/dataset/end2end_dataset.py:2260`). Those are exactly
-  the categories the masking suppresses, so the *benefit* of paratext masking is
-  invisible to this metric by construction while its marginal cost still
-  registers. This is a metric-design difference from the PMC protocol, not a
-  contradiction of the +0.025/+0.012 NS gains reported there.
-- **Formulas are a known floor.** GROBID emits the raw PDF text of an equation,
-  not LaTeX, so display-formula edit distance is bad in both arms and gets no
-  help from masking.
-
-### No Overall score
-
-The v1.5/v1.6 Overall is `((1 − TextEdit)·100 + TableTEDS + FormulaCDM) / 3`.
-**FormulaCDM was not computed** — CDM needs Ghostscript, ImageMagick and a TeX
-Live install, none of which are present on this machine. With CDM treated as 0
-the floor is GROBID **40.0** and GROBID+PP **47.3**; each +10 CDM points adds
-+3.3 to both.
-
-Do not put these in the same column as the published leaderboard scores. Those
-are the full 1,651-page v1.5; this is a 129-page single-page English academic
-slice, and no reference system has been run on it yet. To make the comparison
-legitimate, run Docling (and/or dots.ocr) over `acad_pdf/` through the same
-`tei2md`-free markdown path and score with the same configs.
 
 ## Published scores, for the taxonomy table
 

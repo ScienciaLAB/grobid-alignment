@@ -1,5 +1,21 @@
 # Data Overlap & DOI-Based Contamination Analysis
 
+## Result
+
+| Training set of | Documents | Overlap with the evaluation corpora | Action |
+|---|---|---|---|
+| olmOCR (olmOCR-mix-0225) | 22,721 DOIs | 0 | none |
+| Docling / layout (DocLayNet) | 228 DOIs | 0 | none |
+| M6Doc | — | 0 | none |
+| **GROBID** (grobid-training, 2,484 PDFs) | 9,706 annotated files | **19 PDFs by MD5** (17 Bioinformatics, 0 Materials, 2 in the small mixed samples); 5 carry annotations | **all 17 Bioinformatics documents excluded** from every reported number (n = 1,926 of 1,943); list in `evaluation/pmc/statistics/projfix/bioinformatics_excluded_17.json` |
+
+The overlap with GROBID's own training collection is exact file reuse found by
+MD5; DOI and title matching found no further case. Exposure is negligible from
+the evaluation side (17 of 1,943 documents) but not for the smallest GROBID
+models (`table`: 2 of 22 training documents), which is why the exclusion is
+applied to the whole overlap rather than to the 5 annotated documents only.
+Datasets, method and per-model exposure follow.
+
 ## Goal
 
 Our goal is to determine whether the evaluation dataset PMC_Sample_2025 (PubMed Central / PubNet) contains documents

@@ -10,27 +10,6 @@ Results: `evaluation/pmc/results/projfix/detector-size/`
 `grobid_timing.tsv`, `analysis.txt`). Run log and scripts:
 `docs/run-logs/detector-size/`.
 
-## Setup
-
-- Detector: `lm-inference/local/paddle_inference_batch.py`, raw box types
-  (no `--only`), 72 dpi, 4 worker processes, CPU only, `--cleanup-images`.
-  Output `output/paddle/raw-{M,S}` per corpus.
-- Masks: `local.caption_merging --strategy grouping` (caption-anchored, the
-  deployed strategy) -> `output/paddle/masks-grouped-{M,S}`. The L arm reuses
-  the deployed `masks-grouped`.
-- GROBID: build `0.9.1-25-g460a4d522` (`feature/add-ignore-areas-api`, the
-  ablation and paper build), DL configuration `grobid-dl.yaml` of
-  `run-logs/ablation`, concurrency 10, client 10 threads,
-  `run_grobid_typed_areas.py`. Output `output/Grobid+PP-{L,M,S}/raw`.
-- Scoring: `convert_grobid_tei_xml.py` -> `evaluation_script.py --fast`,
-  `structure_eval.py`, `figure_caption_evaluation.py` (raw TEI, as in the
-  component ablation), `table_evaluation.py` (JATS label/caption matching).
-- Corpora: Bioinformatics (LS) 1,943 documents / 22,445 pages; Materials
-  Science (MS) 2,595 / 41,642. Zero failures in every stage.
-- Control: the L arm re-run through the same service reproduces the projfix
-  `grouped` arm to four decimals on every metric (NS 0.9353 / 0.9392, WER
-  0.0994 / 0.1047), so the M/S contrasts below are same-build, paired.
-
 ## Speed
 
 Machine: Intel Xeon E5-2650 v4, 12 cores / 24 threads, no GPU, otherwise idle.
@@ -122,6 +101,27 @@ caption fidelity, more emitted figures, more body text withheld); S finds
   matches only 51% / 53% of the gold tables against L's 85% / 98%.
 - The GROBID stage cost is identical across arms, so the trade-off is purely
   the detector's.
+
+## Setup
+
+- Detector: `lm-inference/local/paddle_inference_batch.py`, raw box types
+  (no `--only`), 72 dpi, 4 worker processes, CPU only, `--cleanup-images`.
+  Output `output/paddle/raw-{M,S}` per corpus.
+- Masks: `local.caption_merging --strategy grouping` (caption-anchored, the
+  deployed strategy) -> `output/paddle/masks-grouped-{M,S}`. The L arm reuses
+  the deployed `masks-grouped`.
+- GROBID: build `0.9.1-25-g460a4d522` (`feature/add-ignore-areas-api`, the
+  ablation and paper build), DL configuration `grobid-dl.yaml` of
+  `run-logs/ablation`, concurrency 10, client 10 threads,
+  `run_grobid_typed_areas.py`. Output `output/Grobid+PP-{L,M,S}/raw`.
+- Scoring: `convert_grobid_tei_xml.py` -> `evaluation_script.py --fast`,
+  `structure_eval.py`, `figure_caption_evaluation.py` (raw TEI, as in the
+  component ablation), `table_evaluation.py` (JATS label/caption matching).
+- Corpora: Bioinformatics (LS) 1,943 documents / 22,445 pages; Materials
+  Science (MS) 2,595 / 41,642. Zero failures in every stage.
+- Control: the L arm re-run through the same service reproduces the projfix
+  `grouped` arm to four decimals on every metric (NS 0.9353 / 0.9392, WER
+  0.0994 / 0.1047), so the M/S contrasts below are same-build, paired.
 
 ## Campaign notes
 

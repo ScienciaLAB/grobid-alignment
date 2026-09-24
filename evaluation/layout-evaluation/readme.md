@@ -1,6 +1,16 @@
 # Layout Evaluation
 
-This README describes how to run layout evaluation scripts for document layout models using the DocLayNet validation set in COCO format.
+How to score the layout detectors on the DocLayNet validation set (COCO format).
+
+**Results first:** per-model and per-category AP, throughput, confusion
+matrices and the lower-DPI runs are in
+[`docs/layout-detection/readme.md`](../../docs/layout-detection/readme.md);
+the mask-quality view (coverage, precision, body damage against an oracle) in
+[`docs/layout-detection/oracle-mask.md`](../../docs/layout-detection/oracle-mask.md).
+The canonical reproduction recipe (data fetch, sharded inference, scoring)
+is [`benchmark/README.md`](benchmark/README.md) and the
+[Reproducing the benchmark](../../docs/layout-detection/readme.md#reproducing-the-benchmark)
+section; the commands below are the scoring step for each model.
 
 ______________________________________________________________________
 

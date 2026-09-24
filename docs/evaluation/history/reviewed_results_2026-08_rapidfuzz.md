@@ -1,6 +1,8 @@
+> **Superseded.** August 2026 rapidfuzz recompute on the pre-projection-fix data; the numbers no longer match the current protocol. Current results: [`../readme.md`](../readme.md).
+
 # Reviewed results — rapidfuzz recompute
 
-All systems re-evaluated with a **single consistent `evaluation_script.py --fast`** (rapidfuzz Levenshtein) on the **current (post-reorg) data**, so every system is on one comparable basis. Per-doc + aggregate JSONs live under **`evaluation/pmc/results/`**, split by basis: `results/rapidfuzz/pmc_<corpus>_<system>_eval_fast.json` for these rapidfuzz runs, and `results/stdlib/pmc_<corpus>_<system>_eval.json` for the stdlib (`SequenceMatcher`) runs used by the [statistical-significance report](../../evaluation/pmc/statistics/).
+All systems re-evaluated with a **single consistent `evaluation_script.py --fast`** (rapidfuzz Levenshtein) on the **current (post-reorg) data**, so every system is on one comparable basis. Per-doc + aggregate JSONs live under **`evaluation/pmc/results/`**, split by basis: `results/rapidfuzz/pmc_<corpus>_<system>_eval_fast.json` for these rapidfuzz runs, and `results/stdlib/pmc_<corpus>_<system>_eval.json` for the stdlib (`SequenceMatcher`) runs used by the [statistical-significance report](../../../evaluation/pmc/statistics/).
 
 **Metric notes.** Primary metric = **normalized similarity** (fidelity). **Coverage** = completeness, **reading-order** (header/paragraph) = structure. **F1/precision/recall dropped** — computed on `set(tokens)`, which collapses repeated tokens (~0.95 correlated with similarity). WER/CER are largely redundant with similarity (r≈−0.95) and shown only for reference.
 

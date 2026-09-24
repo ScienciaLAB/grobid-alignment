@@ -1,5 +1,32 @@
 # Layout Analysis Evaluation: PaddlePaddle and LADaS
 
+## Results
+
+Model-level average precision on the DocLayNet validation split (6,489 pages,
+native 1025×1025, 11 classes after mapping) and CPU cost (single-stream latency, and wall time of one full pass over the
+6,489 pages at 12 shards × 1 thread), all measured on the same Xeon E5-2650 v4
+(2026-08-25/26):
+
+| Model | AP@0.50 | AP@0.75 | mAP@0.50:0.95 | single-stream s/page | full pass, 12 cores |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| PP-DocLayoutV3 | **0.591** | **0.327** | **0.375** | — | 4,165 s |
+| PP-DocLayout-L (deployed) | 0.455 | 0.202 | 0.236 | 0.47 | 1,730 s |
+| PP-DocLayout-M | 0.334 | 0.157 | 0.180 | 0.15 | 325 s |
+| PP-DocLayout-S | 0.280 | 0.142 | 0.155 | **0.06** | **80 s** |
+| LADaS | 0.300 | 0.121 | 0.141 | 1.06 | 7,250 s (3 × 4 threads) |
+
+On the five classes the masking pipeline uses (Picture, Table, Formula,
+Page-header, Page-footer) PP-DocLayout-L scores mean AP@0.50 0.552, and every
+Paddle model scores 0.000 on List-item, a taxonomy gap rather than a detection
+failure. V3 is the better detector but its 25-class vocabulary renames the
+formula classes, and the [oracle-mask analysis](oracle-mask.md) shows the
+deployed L already covers 82% of the area an oracle would mask on scientific
+articles, so the pipeline's headroom is not in the detector
+([end-to-end oracle](oracle-mask-endtoend.md): +0.0007 NS). Behind GROBID+PP,
+M and S keep less than half of L's body-text gain
+([detector size](../detector-size.md)). Per-category AP, confusion matrices,
+lower-DPI runs and the reproduction recipe follow.
+
 ## Objective
 
 To benchmark four **PaddlePaddle** layout detectors — PP-DocLayout Large, Medium and Small plus **PP-DocLayoutV3** — and the **LADaS** baseline on the task of Document Layout Analysis.

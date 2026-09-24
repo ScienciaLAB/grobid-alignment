@@ -10,92 +10,7 @@ This document summarizes the steps to properly evaluate GROBID and paddlepaddle 
 
 ______________________________________________________________________
 
-## 1. How to Run the Evaluation (Step-by-Step)
-
-Before running the evaluation, please ensure the initial environment setup.
-
-### Initial Setup and Prerequisites
-
-1. **Download the Ground Truth Datasets**:
-   After cloning the repository, you must download the ground truth datasets and place them in the `data/` folder.
-
-   - Rename the dataset directories accordingly: `pub`, `arx`, `brgm`, and `idcar`.
-   - Ensure that each dataset folder contains the following subfolders: `test`, `html`, `word`, `pdfs`, `images`.
-
-1. **Update the Evaluation Script Path**:
-   The author of the benchmark hardcoded their local path in the evaluation script. You must modify it to match your system.
-
-   - Open `src/evaluation/run_eval.sh`.
-   - Find the line with `DATA="..."` and change it to the actual path where your ground truth data is stored.
-
-1. **Download Missing Models**:
-   The pre-trained model weights are required but not included. Download the following files and place them inside the `configs/` folder:
-
-   - [pubtables1m_structure_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/main/pubtables1m_structure_detr_r18.pth)
-   - [pubtables1m_detection_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/ecadece25c0addadaa68b50cfff4a87b98b4c602/pubtables1m_detection_detr_r18.pth)
-
-______________________________________________________________________
-
-### Step 1: Convert XML to Predictions JSON
-
-Once the setup is complete, you can generate the predictions.
-
-```bash
-cd ../Evaluation/tableExtraction/table-extraction-benchmark
-source .venv/bin/activate
-
-python src/inference/external_models/generate_grobid_pred.py \
-  --dataset idcar \
-  --XML_dir ../data/new_data/idcar/stad_grobid/ \
-  --im ../Evaluation/tableExtraction/ground_truth/idcar/images/ \
-  --save_dir grobid-alignment/Evaluation/tableExtraction/predictions/idcar/
-```
-
-### Step 2: Run the Evaluation
-
-```bash
-# Make sure the results directory exists
-mkdir -p /Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
-
-/Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/table-extraction-benchmark/src/evaluation/run_eval.sh \
-  grobid \
-  idcar \
-  grobid-alignment/Evaluation/tableExtraction/predictions/idcar/ \
-  token \
-  /grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
-```
-
-*(You can change `token` to `bbox` depending on which evaluation mode you want to run, and `idcar` to whichever dataset you are evaluating).*
-
-______________________________________________________________________
-
-## 2. Explanation of Evaluation Metrics
-
-The metrics in the evaluation results are derived from the framework established in the paper *"Benchmarking Table Extraction from Heterogeneous Scientific Documents."* They evaluate three specific sub-tasks: Table Detection (TD), Table Structure Recognition (TSR), and the End-to-End Extraction pipeline.
-
-### Table Detection (TD) Metrics
-
-These measure how well the tool found the physical location of the table on the page using bounding boxes.
-
-- **Precision / Recall / F-score**: Standard metrics where a "correct" match is defined by an Intersection-over-Union (IoU) of > 0.5 between the predicted box and the ground truth.
-- **EPrecision / ERecall / EF-score**: These are "Expected" metrics. Unlike standard metrics that use a binary "pass/fail" at a 0.5 threshold, these are stricter. They incorporate the actual Jaccard index (IoU) to reward boxes that align perfectly with the borders and penalize those that are slightly off, even if they technically "passed" the 0.5 threshold.
-- **EPrecision5 / ERecall5 / EF5-score**: These represent the Expected metrics ($E\_{0.5}$) specifically calculated starting from an IoU threshold of 0.5. They are even more rigorous than standard scores because they emphasize high-precision bounding box alignment.
-
-### Table Structure Recognition (TSR) Metrics
-
-These evaluate if the internal "grid" (rows and columns) and the text inside the cells were captured correctly.
-
-- **GriTS_Top (Topology)**: Measures the correctness of the table's shape—whether the tool correctly identified the number of rows, columns, and which cells span multiple rows or columns.
-- **GriTS_Con (Content)**: Measures the textual accuracy within the cells, comparing the extracted strings to the ground truth using a longest common subsequence approach.
-- **TEDS (Tree Edit Distance-based Similarity)**: Treats the table as an HTML tree and calculates the "edit distance" (insertions, deletions, or changes) required to transform the predicted table into the ground truth. It is sensitive to both structural and content errors.
-
-### End-to-End Extraction (TE) Integration
-
-The researchers propose a method to propagate detection errors into the structure score (e.g., $P\_{TSR}$, $R\_{TSR}$). This integrates both table detection and structure recognition to evaluate the full end-to-end pipeline.
-
-______________________________________________________________________
-
-## 3. Results
+## 1. Results
 
 When we run the evaluation, the output displayed more detailed metrics. However, the benchmark paper's `results.csv` uses a different naming convention.
 
@@ -179,3 +94,88 @@ Here is exactly how we map the output to the `results.csv` format:
 | **GriTS_Top** | 0.7814 | 0.8244 | 0.7944 | 0.8025 | 0.8275 | 0.7956 |
 | **GriTS_Con** | 0.6169 | 0.6260 | 0.6865 | 0.6457 | 0.6328 | 0.6971 |
 | **TEDS** | 0.5353 | 0.5497 | 0.6563 | 0.5616 | 0.5556 | 0.6664 |
+
+## 2. Explanation of Evaluation Metrics
+
+The metrics in the evaluation results are derived from the framework established in the paper *"Benchmarking Table Extraction from Heterogeneous Scientific Documents."* They evaluate three specific sub-tasks: Table Detection (TD), Table Structure Recognition (TSR), and the End-to-End Extraction pipeline.
+
+### Table Detection (TD) Metrics
+
+These measure how well the tool found the physical location of the table on the page using bounding boxes.
+
+- **Precision / Recall / F-score**: Standard metrics where a "correct" match is defined by an Intersection-over-Union (IoU) of > 0.5 between the predicted box and the ground truth.
+- **EPrecision / ERecall / EF-score**: These are "Expected" metrics. Unlike standard metrics that use a binary "pass/fail" at a 0.5 threshold, these are stricter. They incorporate the actual Jaccard index (IoU) to reward boxes that align perfectly with the borders and penalize those that are slightly off, even if they technically "passed" the 0.5 threshold.
+- **EPrecision5 / ERecall5 / EF5-score**: These represent the Expected metrics ($E\_{0.5}$) specifically calculated starting from an IoU threshold of 0.5. They are even more rigorous than standard scores because they emphasize high-precision bounding box alignment.
+
+### Table Structure Recognition (TSR) Metrics
+
+These evaluate if the internal "grid" (rows and columns) and the text inside the cells were captured correctly.
+
+- **GriTS_Top (Topology)**: Measures the correctness of the table's shape—whether the tool correctly identified the number of rows, columns, and which cells span multiple rows or columns.
+- **GriTS_Con (Content)**: Measures the textual accuracy within the cells, comparing the extracted strings to the ground truth using a longest common subsequence approach.
+- **TEDS (Tree Edit Distance-based Similarity)**: Treats the table as an HTML tree and calculates the "edit distance" (insertions, deletions, or changes) required to transform the predicted table into the ground truth. It is sensitive to both structural and content errors.
+
+### End-to-End Extraction (TE) Integration
+
+The researchers propose a method to propagate detection errors into the structure score (e.g., $P\_{TSR}$, $R\_{TSR}$). This integrates both table detection and structure recognition to evaluate the full end-to-end pipeline.
+
+______________________________________________________________________
+
+## 3. How to Run the Evaluation (Step-by-Step)
+
+Before running the evaluation, please ensure the initial environment setup.
+
+### Initial Setup and Prerequisites
+
+1. **Download the Ground Truth Datasets**:
+   After cloning the repository, you must download the ground truth datasets and place them in the `data/` folder.
+
+   - Rename the dataset directories accordingly: `pub`, `arx`, `brgm`, and `idcar`.
+   - Ensure that each dataset folder contains the following subfolders: `test`, `html`, `word`, `pdfs`, `images`.
+
+1. **Update the Evaluation Script Path**:
+   The author of the benchmark hardcoded their local path in the evaluation script. You must modify it to match your system.
+
+   - Open `src/evaluation/run_eval.sh`.
+   - Find the line with `DATA="..."` and change it to the actual path where your ground truth data is stored.
+
+1. **Download Missing Models**:
+   The pre-trained model weights are required but not included. Download the following files and place them inside the `configs/` folder:
+
+   - [pubtables1m_structure_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/main/pubtables1m_structure_detr_r18.pth)
+   - [pubtables1m_detection_detr_r18.pth](https://huggingface.co/bsmock/tatr-pubtables1m-v1.0/blob/ecadece25c0addadaa68b50cfff4a87b98b4c602/pubtables1m_detection_detr_r18.pth)
+
+______________________________________________________________________
+
+### Step 1: Convert XML to Predictions JSON
+
+Once the setup is complete, you can generate the predictions.
+
+```bash
+cd ../Evaluation/tableExtraction/table-extraction-benchmark
+source .venv/bin/activate
+
+python src/inference/external_models/generate_grobid_pred.py \
+  --dataset idcar \
+  --XML_dir ../data/new_data/idcar/stad_grobid/ \
+  --im ../Evaluation/tableExtraction/ground_truth/idcar/images/ \
+  --save_dir grobid-alignment/Evaluation/tableExtraction/predictions/idcar/
+```
+
+### Step 2: Run the Evaluation
+
+```bash
+# Make sure the results directory exists
+mkdir -p /Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
+
+/Users/mandamac1/Downloads/grobid-alignment/Evaluation/tableExtraction/table-extraction-benchmark/src/evaluation/run_eval.sh \
+  grobid \
+  idcar \
+  grobid-alignment/Evaluation/tableExtraction/predictions/idcar/ \
+  token \
+  /grobid-alignment/Evaluation/tableExtraction/results/idcar/token/
+```
+
+*(You can change `token` to `bbox` depending on which evaluation mode you want to run, and `idcar` to whichever dataset you are evaluating).*
+
+______________________________________________________________________

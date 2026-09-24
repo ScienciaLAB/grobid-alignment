@@ -1,145 +1,154 @@
-# Evaluation metrics
+# Fulltext evaluation results
 
-## Overview
+Six systems on two PubMed Central corpora, scored against the JATS reference
+body text. This page is the canonical results page; the numbers come from
+`evaluation/pmc/results/projfix/` (per-document JSONs) and the significance
+reports in `evaluation/pmc/statistics/projfix/`. How they are produced is in
+[`evaluation/pmc/readme.md`](../../evaluation/pmc/readme.md).
 
-This evaluation compares document parsing models across two PMC datasets: **Bioinformatics** (1,943 documents) and **Material Science** (2,595 documents).
+| | Bioinformatics (LS) | Materials Science (MS) |
+|---|---|---|
+| documents | 1,943 PDFs, **1,926 scored** (17 excluded, see below) | 2,595 |
+| pages | 22,445 (11.6 / doc) | 41,642 (16.0 / doc) |
+| source | PMC open-access, life-science and medical journals | PMC open-access, materials / physics / chemistry |
 
-**Models evaluated:**
+Systems: **GROBID** (0.9.2-SNAPSHOT, build `0.9.1-25-g460a4d522`, DL
+configuration, CPU), **GROBID+PP** (the same build with PP-DocLayout-L
+typed areas), **Docling**, **dots.ocr**, **olmOCR** and **MinerU 2.5**
+(GPU, via modal.com; MinerU's inline LaTeX is rendered to Unicode before
+scoring, as the reference's `<tex-math>` is).
 
-- **dots.ocr** (A100-40GB)
-- **olmOCR** (A100-40GB)
-- **Docling** (A100-40GB)
-- **MinerU** (MinerU2.5-2509, A100-40GB)
-- **Grobid v0.8.2** (CPU)
-- **Grobid dev v0.8.3-SNAPSHOT** (CPU)
+## Body text
 
-## Performances and costs
+Normalised similarity (NS, rapidfuzz Levenshtein ratio on the normalised body
+text), word and character error rate. Means over documents; LS on the 1,926
+decontaminated documents.
 
-### PMC (Bioinformatics)
-
-| Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime  | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
-|---------|-----------|-----------|--------------------------|----------------|------------------|------------------------------|----------------------------------|
-| dots.ocr | A100-40GB | 1943      | ~12s (estimated)         | 06:45:00       | $25.84           | $0.0133                      | $13,300                            |
-| olmOCR  | A100-40GB | 1943      | ~11s (estimated)         | 05:56:00       | $21.46           | $0.01105                      | $11,050.00                            |
-| Docling | A100-40GB | 1943      | 7.41s                    | 04:07:00       | $6               | $0.00309                      | $3,090.00                            |
-| Grobid  | CPU(15 cores)      | 1943      | 1.64s                    | 0:53:57        | $0.813               | $0.000419                            | $419                                |
-
-### PMC (Material science)
-
-| Model   | GPU       | Documents | Avg Runtime per Document | Total Runtime | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
-|---------|-----------|-----------|--------------------------|---------------|------------------|------------------------------|----------------------------------|
-| dots.ocr | A100-40GB | 2595      | 14.96 seconds            | 10:47:11      | $36.24           | $0.01397                     | $13,971.10                       |
-| olmOCR | A100-40GB | 2595      | 13.54 seconds            | 09:45:23      | $33.27           | $0.01282                     | $12,823.12                       |
-| Docling | A100-40GB | 2595      | 6.96 seconds             | 05:01:00      | $9.46            | $0.00365                     | $3,645.47                        |
-| Grobid  | CPU(15 cores)      | 2595      | 1.96 seconds             | 01:24:44      | $1.299                | $0.000501                            | $501                                |
-
-### Small sample
-
-| Model   | GPU       | Documents | Avg Runtime per Document | Total Cost (USD) | Avg. Cost per Document (USD) | Cost per million documents (USD) |
-|---------|-----------|-----------|--------------------------|------------------|------------------------------|----------------------------------|
-| dots.ocr | A100-40GB | 10        | 31.5s                    | 0.218562         | 0.021856                     | 21856                            |
-| olmOCR | A100-40GB | 10        | 50s                      | 0.592682         | 0.059268                     | 59268                            |
-| Docling | A100-40GB | 10        | 21s                      | 0.122770         | 0.012277                     | 12277                            |
-| Grobid  | -         | 10        | 4.9s                     | N/A              | N/A                          |                                  |
-| Qwen.   | A100-40GB | 10        | 292s (4:52)              | 1.583722         | 0.158372                     | 158372                           |
-
-### Cost & Runtime Visualization
-
-<div align="center">
-
-| Runtime Comparison | Total Cost | Cost per 1 million documents |
-|:------------------:|:----------:|:---------------:|
-| ![Runtime](images/runtime_comparison.png) | ![Cost](images/cost_comparison.png) | ![Cost per Million](images/cost_per_million.png) |
-
-</div>
-
-## Text extraction quality comparison
-
-### PMC (Bioinformatics)
-
-| System | normalized similarity ↑ | ROUGE-L ↑ | Reading Order Header Level ↑ | Reading Order paragraph Level ↑ | Coverage ↑ | word error rate ↓ | character error rate ↓ | Documents Evaluated | Documents Failed |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Grobid dev + predetected zones: figure, table (caption merged, threshold) | 0.8300 | 0.9359 | 0.5755 | 0.6839 | 0.8471 | 0.1735 | 0.3039 | 1943 | 0 |
-| Grobid dev | 0.8222 | 0.9306 | 0.4246 | 0.6846 | 0.8416 | 0.1847 | 0.3198 | 1943 | 0 |
-| Grobid dev + predetected zones: figure, table | 0.8217 | 0.9297 | 0.5702 | 0.6817 | 0.8458 | 0.1873 | 0.3232 | 1943 | 0 |
-| Grobid v0.8.2 | 0.8159 | 0.9282 | 0.4484 | 0.6725 | 0.8332 | 0.1898 | 0.3307 | 1943 | 0 |
-| Docling | 0.7942 | 0.9105 | 0.4241 | 0.6264 | 0.8087 | 0.1995 | 0.3465 | 1943 | 0 |
-| Grobid dev + predetected zones: figure, table, paratext | 0.7853 | 0.9247 | 0.569 | 0.6781 | 0.804 | 0.1951 | 0.3873 | 1943 | 0 |
-| olmOCR | 0.7806 | 0.8906 | 0.1747 | 0.4427 | 0.8275 | 0.2747 | 0.4163 | 1942 | 1 |
-| MinerU (LaTeX-normalized) | 0.7758 | 0.9145 | 0.2182 | 0.5943 | 0.8056 | 0.2299 | 0.4061 | 1936 | 4† |
-| dots.ocr | 0.7151 | 0.8656 | 0.2073 | 0.6401 | 0.7396 | 0.3418 | 0.4726 | 1943 | 0 |
-| MinerU | 0.6592 | 0.8881 | 0.2161 | 0.5831 | 0.7024 | 0.3594 | 0.6039 | 1935 | 5\* |
-
-> \*MinerU (MinerU2.5-2509): all metrics are on the **same basis as the other rows** — stdlib `difflib.SequenceMatcher` with its default `autojunk` heuristic (normalized similarity is `.ratio()`, non-`--fast`; coverage/WER/CER are difflib). 5 docs timed out (>180 s) and 3 had no MinerU output → 1,935 of 1,943 evaluated. Its low similarity (0.66) is depressed by **two compounding effects**: (1) MinerU emits LaTeX/inline math (`$…$`) that bloats its text vs the plain-text ground truth, and (2) difflib's `autojunk` heuristic discards high-frequency characters (spaces, common letters) on long documents, which collapses the gestalt ratio for every long-doc row — MinerU's longer output is hit hardest. On the rapidfuzz Levenshtein basis (see `reviewed_results.md`), MinerU scores 0.83.
-
-> †MinerU (LaTeX-normalized): same MinerU output and same stdlib basis, but the converter (`convert_mineru_output.py`) now maps inline LaTeX (`$…$`) to plain Unicode before scoring — e.g. `$5 0 \%$`→`50%`, `$\alpha _ { 2 }$`→`α2` — matching the plain-text ground-truth convention. This lifts similarity 0.66→**0.78**, coverage 0.70→0.81, and roughly halves WER/CER, moving MinerU from last to mid-pack (above the VLMs). The remaining gap to GROBID/Docling is genuine, no longer a markup artifact.
-
-### PMC (Material science)
-
-| System | normalized similarity ↑ | ROUGE-L ↑ | Reading Order Header Level ↑ | Reading Order paragraph Level ↑ | Coverage ↑ | word error rate ↓ | character error rate ↓ | Documents Evaluated | Documents Failed |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Grobid dev + predetected zones: figure, table (caption merged, threshold) | 0.6838 | 0.8574 | 0.6709 | 0.6288 | 0.7365 | 0.3590 | 0.6049 | 2595 | 0 |
-| Grobid dev + predetected zones: figure, table (caption merged, distance) | 0.6836 | 0.8574 | 0.6705 | 0.6286 | 0.7357 | 0.3587 | 0.6048 | 2595 | 0 |
-| Grobid v0.8.2 | 0.6653 | 0.8474 | 0.4436 | 0.6488 | 0.7377 | 0.398 | 0.6521 | 2595 | 0 |
-| Grobid dev | 0.6615 | 0.8444 | 0.4414 | 0.637 | 0.7344 | 0.4034 | 0.6562 | 2595 | 0 |
-| Docling | 0.6129 | 0.8272 | 0.4341 | 0.6383 | 0.6775 | 0.4379 | 0.7261 | 2595 | 0 |
-| MinerU (LaTeX-normalized) | 0.6056 | 0.8395 | 0.2614 | 0.6007 | 0.6724 | 0.3895 | 0.7357 | 2582 | 12† |
-| olmOCR | 0.5657 | 0.7763 | 0.4101 | 0.5892 | 0.6595 | 0.5435 | 0.7987 | 2595 | 0 |
-| dots.ocr | 0.5406 | 0.7599 | 0.2231 | 0.5992 | 0.5618 | 0.5468 | 0.7398 | 2595 | 0 |
-| MinerU | 0.4343 | 0.8113 | 0.2589 | 0.5909 | 0.5072 | 0.6027 | 0.9132 | 2582 | 12\*\* |
-| Grobid dev + predetected zones: figure, table, paratext | TBC | TBC | TBC | TBC | TBC | TBC | TBC | TBC | TBC |
-| Grobid dev + predetected zones: figure, table | TBC | TBC | TBC | TBC | TBC | TBC | TBC | TBC | TBC |
-
-> \*\*MinerU (MinerU2.5-2509): same stdlib basis (`difflib.SequenceMatcher`, autojunk on) as the other rows; 12 docs timed out (>180 s) → 2,582 of 2,594 evaluated. Its similarity (0.43), coverage (0.51) and CER (0.91) are **not comparable** to the other systems here: MinerU's output format does not separate inline math from prose (formulas are emitted as inline `$…$` inside text blocks), so its plain text carries raw LaTeX that mismatches the plain-text ground truth, and difflib's autojunk heuristic then collapses the character-level match on these long, math-dense documents. That ROUGE-L stays high (0.81) while similarity craters (0.43) confirms the content is largely present — the gap is a rendering/format artifact, not missing text. On the rapidfuzz Levenshtein basis MinerU scores ≈ 0.72 here (see `reviewed_results.md`).
-
-> †MinerU (LaTeX-normalized): same MinerU output and same stdlib basis, but the converter (`convert_mineru_output.py`) maps inline LaTeX (`$…$`) to plain Unicode before scoring (`$5 0 \%$`→`50%`, `$\alpha _ { 2 }$`→`α2`), matching the ground-truth convention. Similarity 0.43→**0.61**, coverage 0.51→0.67, WER/CER roughly halved — MinerU rises to mid-pack (above the VLMs, just below Docling). The residual gap to GROBID is genuine, not a markup artifact.
-
-### Small sample
-
-| System | normalized similarity ↑ | BLEU ↑ | ROUGE-L ↑ | Exact Match ↑ | Reading Order ↑ | Documents Evaluated |
+| System | LS NS ↑ | LS WER ↓ | LS CER ↓ | MS NS ↑ | MS WER ↓ | MS CER ↓ |
 |---|---|---|---|---|---|---|
-| Docling | 0.7546 | 0.8273 | 0.9309 | 0.0 | 0.9989 | 10 |
-| dots.ocr | 0.7231 | 0.7358 | 0.8490 | 0.0 | 0.9094 | 10 |
-| Grobid | 0.7596 | 0.7957 | 0.8785 | 0.0 | 0.9893 | 10 |
-| olmOCR | 0.7075 | 0.7820 | 0.8990 | 0.0 | 0.9989 | 10 |
+| GROBID | 0.910 | 0.136 | 0.100 | 0.927 | 0.121 | 0.075 |
+| **GROBID+PP** | **0.935** | **0.100** | **0.069** | **0.939** | **0.105** | **0.061** |
+| Docling | 0.903 | 0.143 | 0.102 | 0.771 | 0.371 | 0.320 |
+| dots.ocr | 0.910 | 0.111 | 0.101 | **0.950** | **0.059** | **0.057** |
+| olmOCR | 0.899 | 0.125 | 0.118 | 0.926 | 0.086 | 0.080 |
+| MinerU | **0.942** | **0.099** | **0.066** | 0.869 | 0.200 | 0.165 |
 
-### Quality Metrics Visualization
+Ranking by NS: LS MinerU > GROBID+PP > dots.ocr ≈ GROBID > Docling > olmOCR;
+MS dots.ocr > GROBID+PP > GROBID ≈ olmOCR > MinerU > Docling. Every pairwise
+difference is significant at Holm-adjusted p < 0.05 (paired Wilcoxon over
+the common documents; effect sizes and confidence intervals in the
+[lexical reports](../../evaluation/pmc/statistics/projfix/lexical/)).
+GROBID+PP over GROBID: +0.025 NS on LS (d_z 0.48, 65% of documents improve)
+and +0.012 on MS (d_z 0.40, 56%).
 
-<div align="center">
+## Structure
 
-#### PMC Bioinformatics
+Section F1 (matched section titles), section order (Kendall τ over matched
+sections), paragraph-to-section assignment accuracy, paragraph precision and
+recall (matched paragraphs over predicted / reference paragraphs).
 
-| Radar Chart | Metric Comparison |
-|:-----------:|:-----------------:|
-| ![Radar Bio](images/radar_bio.png) | ![Metrics Bio](images/metrics_bar_bio.png) |
+| System | corpus | Sec F1 ↑ | Sec τ ↑ | P→S ↑ | Para P ↑ | Para R ↑ |
+|---|---|---|---|---|---|---|
+| GROBID | LS | 0.860 | 0.987 | 0.960 | 0.850 | 0.885 |
+| **GROBID+PP** | LS | 0.872 | 0.987 | 0.970 | **0.885** | 0.903 |
+| Docling | LS | 0.838 | 0.988 | 0.977 | 0.685 | 0.932 |
+| dots.ocr | LS | **0.896** | 0.934 | 0.983 | 0.658 | 0.959 |
+| olmOCR | LS | 0.814 | **0.993** | 0.970 | 0.805 | 0.935 |
+| MinerU | LS | 0.863 | 0.987 | **0.988** | 0.849 | **0.970** |
+| GROBID | MS | 0.869 | 0.984 | 0.971 | 0.875 | 0.831 |
+| **GROBID+PP** | MS | **0.881** | 0.984 | 0.980 | **0.901** | 0.917 |
+| Docling | MS | 0.684 | **0.999** | 0.987 | 0.633 | 0.874 |
+| dots.ocr | MS | 0.799 | 0.996 | 0.990 | 0.760 | **0.972** |
+| olmOCR | MS | 0.705 | 0.999 | 0.959 | 0.879 | 0.939 |
+| MinerU | MS | 0.722 | 0.999 | **0.992** | 0.797 | 0.885 |
 
-#### PMC Material Science
+GROBID+PP has the best section F1 and paragraph precision on MS and the best
+paragraph precision on LS; the GPU systems trade paragraph precision for
+recall (they split paragraphs more). The largest single effect of the
+extension is MS paragraph recall, 0.831 → 0.917 (d_z 1.08), which the
+[ablation](../component-ablation.md) attributes entirely to masking.
+Structural significance reports: [`statistics/projfix/structure/`](../../evaluation/pmc/statistics/projfix/structure/).
 
-| Radar Chart | Metric Comparison |
-|:-----------:|:-----------------:|
-| ![Radar Mat](images/radar_mat.png) | ![Metrics Mat](images/metrics_bar_mat.png) |
+## Figures and tables
 
-</div>
+Only the two TEI-producing systems are scored here. Figures are matched to
+the JATS `<fig>` elements by caption similarity (threshold 0.70; precision over
+all emitted figures); tables to `<table-wrap>` by label, then caption.
 
-### Grobid Version Comparison (v0.8.2 vs dev)
+| | LS figures P / R / F1 | MS figures P / R / F1 | LS tables P / R / F1 | MS tables P / R / F1 |
+|---|---|---|---|---|
+| GROBID | 0.711 / 0.726 / 0.718 | 0.799 / 0.927 / 0.858 | **0.953** / 0.728 / **0.826** | **0.849** / 0.852 / **0.851** |
+| **GROBID+PP** | 0.709 / **0.855** / **0.775** | **0.813** / **0.971** / **0.885** | 0.726 / **0.845** / 0.781 | 0.745 / **0.979** / 0.846 |
 
-#### Radar Comparison
+Routing raises figure recall and F1 on both corpora and table recall by 12 and
+13 points, but GROBID+PP emits 4,441 and 5,406 table elements against 2,912
+and 4,122 for plain GROBID (typed regions and GROBID's native tables are both
+kept, unlike figures, which are reconciled), so table precision drops and
+table F1 is lower on LS and level on MS. Deduplicating the typed and native
+tables is the open item here.
 
-<div align="center">
+Gold: 7,025 / 19,415 figures and 3,812 / 4,111 tables (LS / MS). Per-document
+JSONs: `results/projfix/ablation/{LS,MS}_{none,grouped}_figcap.json` and
+`results/projfix/tables/`. On the external OmniDocBench academic subset the
+same mechanism lifts TableTEDS from 31.5 to 54.7
+([OmniDocBench](../../evaluation/omnidocbench/readme.md)); on the table
+extraction benchmark, GriTS-Top rises from 0.27 to 0.78 on BRGM
+([table extraction](../../evaluation/tableExtraction/README.md)).
 
-| PMC Bioinformatics | PMC Material Science |
-|:------------------:|:--------------------:|
-| ![Grobid Radar Bio](images/grobid_radar_bio.png) | ![Grobid Radar Mat](images/grobid_radar_mat.png) |
+## Cost
 
-</div>
-**Data Alignment and Naming Challenges:**
+Measured, not estimated. CPU rows: wall time on a 12-core Intel Xeon E5-2650 v4
+without GPU at concurrency 10, priced at Modal's CPU + memory rate for 10 cores
+and 16 GiB. GPU rows: total billed modal.com spend of the campaign divided by
+documents, so they include container start-up and idle time. Details in
+[`run-logs/cost_bench_grobid_full_2026-08-30.md`](../run-logs/cost_bench_grobid_full_2026-08-30.md).
 
-- During the evaluation phase, we encountered problems between the naming conventions of the predicted files (generated
-  from PDFs) and the Ground Truth (XML) files. This resulted in an alignment challenge where corresponding files could
-  not be automatically paired by standard filename matching.
-- Format Inconsistencies: Variations in separators (. vs \_) and prefixes (PMC123 vs 123).
-- Divergent IDs: Many PDFs used Publisher IDs (e.g: nanomaterials-05...) while XMLs used PMC IDs (e.g: 6027332), making
-  automatic matching impossible without an external index.
-- We implemented a normalization script to strip non-alphanumeric characters and prefixes, allowing us to align files
-  with matching content strings.
-- Successfully Mapped Evaluated: 443 unmatched: 2,181 (Due to divergent naming conventions)
+| System | Hardware | Concurrency | s/doc LS / MS | $ per 1M docs LS | $ per 1M docs MS |
+|---|---|---|---|---|---|
+| GROBID | CPU, 10 cores / 16 GiB | 10 | 1.23 / 1.63 | 205 | 272 |
+| **GROBID+PP** | CPU, 10 cores / 16 GiB | 10 | 5.8 / 8.1 | **968** | **1,345** |
+| Docling | first available GPU | 4 / 16 | 7.6 / 7.0 | 3,090 | 3,645 |
+| olmOCR | A100-40GB | 4 / 1 | 11.0 / 13.5 | 11,050 | 12,823 |
+| dots.ocr | A100-40GB | 4 / 1 | 12.5 / 15.0 | 13,300 | 13,971 |
+| MinerU | A100-40GB | 4 / 1 | 10.8 / 13.8 | 33,600 (50-document sample, both corpora) |
+
+The detector is 80% of GROBID+PP's cost (4.73 / 6.49 s/doc of 5.8 / 8.1);
+with typed areas the GROBID stage itself is slightly faster than plain GROBID
+(1.09 / 1.59 s/doc) because the withheld tokens never reach the fulltext
+model. Docling on the same CPU costs 7 to 11 times more than GROBID+PP.
+
+## Related analyses
+
+- [Component ablation](../component-ablation.md): masking produces the body-text gain, routing keeps the figures and tables.
+- [Detector size](../detector-size.md): PP-DocLayout-M and -S are 5x and 13x faster than L but keep under half of the gain; the same page breaks every system down by the visual density of the document.
+- [Oracle masks](../layout-detection/oracle-mask-endtoend.md): with ground-truth boxes instead of the detector the gain moves by +0.0007 NS, so the detector is not the bottleneck.
+- [Data contamination](../data-contamination.md): the 17 excluded LS documents.
+
+## Protocol
+
+- **Reference**: the JATS body (`<body>`), sections and paragraphs kept with
+  their nesting, notes and appendices included, front matter, references and
+  the back matter's boilerplate excluded; `<tex-math>` rendered to Unicode.
+  `evaluation/pmc/output-processing/extract_txt.py`.
+- **Projection**: every system is projected to the same plain-text form by
+  reference-free rules (`grobid_alignment_utils/projection.py`): GROBID and
+  GROBID+PP from their TEI with one converter, the Markdown systems by
+  dropping the front matter (up to the Introduction heading, or the leading
+  non-body lines), the references and abstract sections. The rules and
+  their validation are in [`projection_fix_2026-09-10.md`](../projection_fix_2026-09-10.md).
+- **Lexical**: `evaluation_script.py --fast` (rapidfuzz). NS is
+  `1 − normalised Levenshtein distance`; WER and CER from the same alignment.
+  The stdlib `difflib` estimator used in July 2026 is flawed on long documents
+  ([audit](../evaluation_audit.md)) and no longer used.
+- **Structural**: `structure_eval.py`; the July header/paragraph reading-order
+  metrics were replaced ([audit](../evaluation_audit.md), §2.5–2.6).
+- **Figures / tables**: `figure_caption_evaluation.py`, `table_evaluation.py`.
+- **Significance**: `compute_statistical_significance.py`, paired Wilcoxon
+  and paired t on common documents, Holm correction within metric.
+- **Exclusions**: the 17 LS documents found in GROBID's training PDF
+  collection (`evaluation/pmc/statistics/projfix/bioinformatics_excluded_17.json`);
+  documents a system failed on are excluded from that system's mean and
+  listed in each JSON (`n_docs_failed`).
+
+Superseded pages, kept for the record: [July 2026 stdlib numbers](history/results_2026-07_stdlib_emnlp.md)
+and [August 2026 rapidfuzz recompute](history/reviewed_results_2026-08_rapidfuzz.md).

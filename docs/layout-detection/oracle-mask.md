@@ -1,5 +1,26 @@
 # Oracle-mask analysis on DocLayNet
 
+## Results at a glance
+
+Each detector's mask against the mask DocLayNet's ground-truth boxes would
+produce, on the pipeline's own label map: share of the oracle mask area the
+detector covers, share of the detector's mask that lies inside the oracle
+mask, and share of body-text area it wrongly hides.
+
+| Detector | pages | mask coverage | mask precision | body damage |
+| :--- | :--- | :---: | :---: | :---: |
+| PP-DocLayout-L (deployed) | scientific articles | 0.818 | 0.810 | 0.036 |
+| PP-DocLayout-M | scientific articles | 0.803 | 0.831 | 0.030 |
+| PP-DocLayout-S | scientific articles | 0.787 | 0.893 | 0.012 |
+| PP-DocLayoutV3, corrected label map | scientific articles | 0.819 | 0.955 | 0.001 |
+| PP-DocLayout-L | all categories | 0.819 | 0.796 | 0.030 |
+
+Figures are effectively solved (96% of figure area covered), tables are not
+(76%), and equations are the hole (65%); body damage is small but not zero.
+Adding Paddle's `number` label to the paratext group lifts page-footer
+coverage from 13% to 64% at no cost. Full tables by category and label map,
+and the reasoning, follow.
+
 ## Why not mAP
 
 The masking pipeline (`local/paddle_inference_batch.py --only grobid` →
