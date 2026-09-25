@@ -233,6 +233,15 @@ extension does not mask them. Quartiles of the area share (M output):
 | MS | Q3 | 10 – 13 % | 648 | 0.940 | +0.015 | +0.002 | +0.000 | 0.46 |
 | MS | Q4 | 13 – 37 % | 649 | 0.930 | +0.021 | +0.009 | +0.005 | 0.51 |
 
+Quartile cuts are computed **per corpus**, so each bin holds a quarter of
+that corpus but "Q4" is not the same density in both: Bioinformatics has a long
+upper tail (p90 0.22, max 0.82, 15% of documents above 20%) while Materials
+Science is more compact (p90 0.17, max 0.37, 4% above 20%), with more but
+smaller figures spread over more pages, and a heavier tail of nearly text-only
+documents (p10 0.004 vs 0.022). Use the quartile tables to ask whether the
+effect grows *within* a corpus, and the fixed 5 / 10 / 20 % cuts of the
+previous section to compare the corpora *at a given density*.
+
 Proposed definition for the paper: **visual information = share of the
 document's page area covered by detector boxes of class image, chart or
 table**, binned by corpus quartile (or the fixed cuts 5 / 10 / 20 % used in the
