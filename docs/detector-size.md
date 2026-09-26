@@ -255,6 +255,45 @@ the caption and the text between panels that the extension actually withholds,
 so when the L masks are available they are the preferable axis; the raw-box
 area is the portable one.
 
+## The top of the distribution
+
+The top bin spans 14.4 – 82 % on Bioinformatics, so its mean could hide a
+plateau or a drop on the most figure-heavy papers. Splitting it at the pooled
+90th and 95th percentiles (19.3 and 22.8 %,
+`ns_by_visual_density_pooled.py --split-top`, output
+`results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`):
+
+| corpus | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | ΔWER L | d_z L | docs improved (L) |
+|---|---|---|---|---|---|---|---|---|---|
+| LS | 14.4 – 19.3 % | 318 | 0.907 | +0.025 | +0.007 | +0.012 | −0.040 | 0.48 | 64 % |
+| LS | 19.3 – 22.8 % | 156 | 0.884 | +0.030 | +0.015 | +0.014 | −0.047 | 0.51 | 63 % |
+| LS | 22.9 – 82.1 % | 166 | 0.862 | **+0.041** | −0.003 | +0.022 | −0.063 | 0.52 | 71 % |
+| MS | 14.4 – 19.2 % | 363 | 0.936 | +0.019 | +0.007 | +0.004 | −0.026 | 0.50 | 69 % |
+| MS | 19.3 – 22.8 % | 71 | 0.928 | +0.022 | +0.011 | +0.004 | −0.031 | 0.59 | 75 % |
+| MS | 22.9 – 36.5 % | 61 | 0.865 | **+0.047** | +0.033 | +0.023 | −0.069 | 0.63 | 79 % |
+
+The gain does not plateau: the top 5 % is the bin with the largest gain on
+both corpora (+0.041 and +0.047 NS, −0.063 and −0.069 WER), the largest
+effect size, and the highest share of documents that improve (71 % and 79 %).
+It is also where plain GROBID is weakest (NS 0.862 / 0.865), so the mechanism
+does most where the most is at stake. The small detectors behave differently
+there: M is *negative* on the LS top 5 % (its boxes cost more body text than
+they save), S keeps half of L's gain.
+
+What the most visually dense documents are (top 12 per corpus listed in the
+output file): on Bioinformatics they are ordinary research articles with
+figures or tables on most pages (a 28-page herpetofauna survey with 50 figures,
+a 10-page paper with 10 figures, clinical papers with 3–4 tables and figures
+in 9–12 pages); on Materials Science mostly review articles (28 of the 60
+top-bin documents) and research articles with 7–18 figures. Two kinds of
+artefact sit in the tail and are worth knowing about: documents the detector
+sees as a full-page image on every page (one 4-page Bioinformatics paper at
+82 %, zero gold figures; GROBID reads its text layer fine, NS 0.989 either
+way), and the "Acknowledgement to Reviewers" editorials of Materials Science,
+name lists that the detector labels as tables (NS 0.12–0.23 for every system,
+unchanged by masking). They are 2 of 164 and 3 of 60 top-bin documents and do
+not move the means.
+
 ## All systems by visual-information bin
 
 `evaluation/pmc/ns_by_visual_density_pooled.py` applies the same bins (pooled

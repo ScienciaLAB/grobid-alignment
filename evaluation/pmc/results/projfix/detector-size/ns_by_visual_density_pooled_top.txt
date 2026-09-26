@@ -1,0 +1,91 @@
+pooled n=4538; cuts (pooled percentiles of the visual-area share): 6.1 % / 10.1 % / 14.4 % / 19.3 % / 22.8 %
+
+===== LS: all systems, n=1922 documents common to all systems
+
+  NS
+  area share           n     GROBID  GROBID+PP    Docling   dots.ocr     olmOCR     MinerU
+  0.0 – 6.1 %        489     0.9189     0.9384     0.8914     0.8754     0.9155     0.9402
+  6.1 – 10.1 %       411     0.9200     0.9443     0.9086     0.9082     0.9091     0.9501
+  10.1 – 14.3 %      387     0.9205     0.9465     0.9103     0.9286     0.9041     0.9492
+  14.4 – 19.3 %      316     0.9071     0.9321     0.9085     0.9312     0.8850     0.9405
+  19.3 – 22.8 %      155     0.8849     0.9144     0.9115     0.9285     0.8748     0.9310
+  22.9 – 82.1 %      164     0.8607     0.9018     0.8925     0.9143     0.8602     0.9181
+  all               1922     0.9098     0.9352     0.9034     0.9099     0.8988     0.9416
+
+  WER
+  area share           n     GROBID  GROBID+PP    Docling   dots.ocr     olmOCR     MinerU
+  0.0 – 6.1 %        489     0.1158     0.0915     0.1501     0.1527     0.1037     0.0968
+  6.1 – 10.1 %       411     0.1254     0.0931     0.1391     0.1124     0.1137     0.0908
+  10.1 – 14.3 %      387     0.1255     0.0887     0.1366     0.0875     0.1176     0.0909
+  14.4 – 19.3 %      316     0.1434     0.1033     0.1389     0.0843     0.1433     0.1013
+  19.3 – 22.8 %      155     0.1689     0.1228     0.1342     0.0862     0.1516     0.1131
+  22.9 – 82.1 %      164     0.2004     0.1368     0.1590     0.1087     0.1733     0.1325
+  all               1922     0.1359     0.0996     0.1427     0.1106     0.1249     0.0994
+
+===== LS: GROBID+PP gain over plain GROBID by detector, n=1943
+  area share           n  plain NS   dNS L   dNS M   dNS S  plain WER  dWER L  d_z L  impr. L
+  0.0 – 6.1 %        496    0.9194 +0.0195 +0.0127 +0.0097     0.1152 -0.0242   0.36      58%
+  6.1 – 10.1 %       416    0.9200 +0.0241 +0.0138 +0.0109     0.1252 -0.0321   0.57      66%
+  10.1 – 14.3 %      391    0.9207 +0.0257 +0.0118 +0.0111     0.1252 -0.0366   0.56      69%
+  14.4 – 19.3 %      318    0.9072 +0.0251 +0.0065 +0.0116     0.1431 -0.0400   0.48      64%
+  19.3 – 22.8 %      156    0.8840 +0.0301 +0.0146 +0.0138     0.1696 -0.0466   0.51      63%
+  22.9 – 82.1 %      166    0.8619 +0.0406 -0.0029 +0.0224     0.1988 -0.0627   0.52      71%
+
+  LS: 12 most visually dense documents (detector area share, pages, gold figures / tables, NS plain -> L, JATS article type, title)
+     82.1 %  p=  4  fig=  0 tab= 0  NS 0.989 -> 0.992  [research-article] Level of Construal, Mind Wandering, and Repetitive Thought
+     57.1 %  p=  7  fig=  4 tab= 0  NS 0.958 -> 0.831  [research-article] The caBIG&#xAE; Life Science Business Architecture Model
+     54.4 %  p= 23  fig=  2 tab= 2  NS 0.970 -> 0.975  [research-article] Intrusive Images in Psychological Disorders
+     54.3 %  p=  4  fig=  0 tab= 3  NS 0.936 -> 0.997  [review-article] Preventing transmission of infectious agents in the pediatric in-patie
+     44.1 %  p=  5  fig=  0 tab= 3  NS 0.270 -> 0.299  [research-article] Nomenclature for factors of the HLA system, update December 2009
+     41.7 %  p=  6  fig=  0 tab= 3  NS 0.873 -> 0.826  [research-article] Mindfulness-Based Cognitive Therapy
+     38.5 %  p=  9  fig=  3 tab= 3  NS 0.886 -> 0.809  [research-article] Treatment of follicular non-Hodgkin's lymphoma with or without rituxim
+     38.5 %  p= 12  fig=  5 tab= 2  NS 0.562 -> 0.769  [research-article] Molecular phylogeny and taxonomy of Eurasian Neoerysiphe species infec
+     37.8 %  p= 12  fig=  4 tab= 4  NS 0.587 -> 0.917  [research-article] Provider perceptions of barriers to the emergency use of tPA for Acute
+     37.6 %  p= 10  fig= 10 tab= 2  NS 0.879 -> 0.894  [research-article] Neuronal stimulation with 5-hydroxytryptamine 4 receptor induces anti-
+     36.9 %  p= 28  fig= 50 tab= 4  NS 0.926 -> 0.933  [research-article] The conservation status of the herpetofauna of Honduras
+     36.8 %  p= 12  fig=  6 tab= 4  NS 0.505 -> 0.493  [research-article] Toward a Multi-Scale Computational Model of Arterial Adaptation in Hyp
+
+===== MS: all systems, n=2594 documents common to all systems
+
+  NS
+  area share           n     GROBID  GROBID+PP    Docling   dots.ocr     olmOCR     MinerU
+  0.0 – 6.1 %        638     0.8854     0.8891     0.8131     0.9115     0.9330     0.9083
+  6.1 – 10.1 %       718     0.9491     0.9602     0.7840     0.9682     0.9283     0.8697
+  10.1 – 14.3 %      743     0.9407     0.9552     0.7485     0.9667     0.9263     0.8527
+  14.4 – 19.2 %      363     0.9363     0.9555     0.7220     0.9587     0.9153     0.8399
+  19.3 – 22.8 %       71     0.9278     0.9502     0.7536     0.9485     0.9241     0.8493
+  22.9 – 36.5 %       61     0.8645     0.9112     0.7608     0.8925     0.8846     0.8545
+  all               2594     0.9267     0.9392     0.7709     0.9502     0.9259     0.8692
+
+  WER
+  area share           n     GROBID  GROBID+PP    Docling   dots.ocr     olmOCR     MinerU
+  0.0 – 6.1 %        638     0.1465     0.1421     0.2546     0.1058     0.0804     0.1302
+  6.1 – 10.1 %       718     0.0974     0.0835     0.3604     0.0375     0.0810     0.1989
+  10.1 – 14.3 %      743     0.1151     0.0955     0.4278     0.0392     0.0831     0.2300
+  14.4 – 19.2 %      363     0.1218     0.0963     0.4746     0.0498     0.0992     0.2498
+  19.3 – 22.8 %       71     0.1317     0.1007     0.4194     0.0606     0.0871     0.2380
+  22.9 – 36.5 %       61     0.2015     0.1322     0.3703     0.1365     0.1382     0.2143
+  all               2594     0.1214     0.1048     0.3715     0.0595     0.0855     0.1995
+
+===== MS: GROBID+PP gain over plain GROBID by detector, n=2595
+  area share           n  plain NS   dNS L   dNS M   dNS S  plain WER  dWER L  d_z L  impr. L
+  0.0 – 6.1 %        639    0.8856 +0.0036 +0.0010 +0.0002     0.1464 -0.0044   0.25      25%
+  6.1 – 10.1 %       718    0.9491 +0.0110 +0.0025 +0.0009     0.0974 -0.0139   0.44      62%
+  10.1 – 14.3 %      743    0.9407 +0.0145 +0.0025 +0.0002     0.1151 -0.0196   0.46      66%
+  14.4 – 19.2 %      363    0.9363 +0.0192 +0.0069 +0.0037     0.1218 -0.0256   0.50      69%
+  19.3 – 22.8 %       71    0.9278 +0.0224 +0.0114 +0.0042     0.1317 -0.0310   0.59      75%
+  22.9 – 36.5 %       61    0.8645 +0.0467 +0.0326 +0.0232     0.2015 -0.0693   0.63      79%
+
+  MS: 12 most visually dense documents (detector area share, pages, gold figures / tables, NS plain -> L, JATS article type, title)
+     36.5 %  p= 17  fig=  7 tab= 8  NS 0.748 -> 0.765  [research-article] Theoretical Investigation of Fast Neutron and Gamma Radiation Properti
+     36.0 %  p=  5  fig=  0 tab= 0  NS 0.233 -> 0.233  [editorial] Acknowledgement to Reviewers of Nanomaterials in 2015
+     34.0 %  p= 18  fig= 11 tab= 0  NS 0.948 -> 0.954  [research-article] Structural Dynamics in the Presence of Water of Graphene Bilayers with
+     31.2 %  p= 16  fig= 12 tab= 1  NS 0.968 -> 0.988  [review-article] Enhancing efficiency and stability in perovskite solar cells: innovati
+     31.0 %  p=  7  fig=  0 tab= 0  NS 0.122 -> 0.122  [editorial] Acknowledgement to Reviewers of Nanomaterials in 2016
+     30.6 %  p= 23  fig=  9 tab= 4  NS 0.945 -> 0.943  [review-article] Molten sodium batteries: advances in chemistries, electrolytes, and in
+     30.0 %  p= 11  fig= 15 tab= 0  NS 0.849 -> 0.929  [editorial] Advanced Carbon Nanostructures: Synthesis, Properties, and Application
+     29.6 %  p= 33  fig=  1 tab= 5  NS 0.925 -> 0.916  [review-article] Nanomaterials in Plants: A Review of Hazard and Applications in the Ag
+     29.3 %  p= 19  fig=  8 tab= 7  NS 0.965 -> 0.918  [research-article] CoMB-Deep: Composite Deep Learning-Based Pipeline for Classifying Chil
+     29.1 %  p= 17  fig=  9 tab= 3  NS 0.919 -> 0.955  [research-article] Silver Nanoparticles Functionalized Nanosilica Grown over Graphene Oxi
+     28.9 %  p= 19  fig= 18 tab= 4  NS 0.658 -> 0.947  [research-article] Graphene Nanoparticle-Based, Nitrate Ion Sensor Characteristics
+     28.8 %  p= 14  fig= 10 tab= 3  NS 0.855 -> 0.887  [research-article] Bimetallic Coordination in Two-Dimensional Metal&#x2013;Organic Framew

@@ -24,10 +24,11 @@ def per_doc(p):
     return {str(r.get("file")).replace(".txt", ""): r for r in json.load(open(p))["per_doc"]}
 
 
-SC = {tag: scores(f"{R}/data/fulltext-evaluation/{cdir}/output/paddle/raw-M",
-                  page_sizes(tag, f"{R}/data/sources/{sdir}/pdf")) for tag, (cdir, sdir) in CORP.items()}
+SC_SIZES = {tag: page_sizes(tag, f"{R}/data/sources/{sdir}/pdf") for tag, (cdir, sdir) in CORP.items()}
+SC = {tag: scores(f"{R}/data/fulltext-evaluation/{cdir}/output/paddle/raw-M", SC_SIZES[tag]) for tag, (cdir, sdir) in CORP.items()}
 pooled = np.concatenate([[d["area_vis"] for d in sc.values()] for sc in SC.values()])
-CUTS = np.quantile(pooled, [0.25, 0.5, 0.75])
+SPLIT_TOP = "--split-top" in sys.argv   # split the top quarter at p90 and p95
+CUTS = np.quantile(pooled, [0.25, 0.5, 0.75, 0.9, 0.95] if SPLIT_TOP else [0.25, 0.5, 0.75])
 EDGES = [-1, *CUTS, 9]
 
 
@@ -40,7 +41,7 @@ def labels(v):
     return out
 
 
-print(f"pooled n={len(pooled)}; cuts (quartiles of the pooled visual-area share): "
+print(f"pooled n={len(pooled)}; cuts (pooled percentiles of the visual-area share): "
       + " / ".join(f"{c*100:.1f} %" for c in CUTS))
 
 
@@ -77,10 +78,23 @@ for tag, (cdir, sdir) in CORP.items():
     v = np.array([sc[i]["area_vis"] for i in ids])
     ns0 = np.array([plain[i]["normalized_similarity"] for i in ids])
     print(f"\n===== {tag}: GROBID+PP gain over plain GROBID by detector, n={len(ids)}")
-    print(f"  {'area share':16s}{'n':>6s}{'plain NS':>10s}{'dNS L':>8s}{'dNS M':>8s}{'dNS S':>8s}{'plain WER':>11s}{'dWER L':>8s}{'d_z L':>7s}")
+    print(f"  {'area share':16s}{'n':>6s}{'plain NS':>10s}{'dNS L':>8s}{'dNS M':>8s}{'dNS S':>8s}{'plain WER':>11s}{'dWER L':>8s}{'d_z L':>7s}{'impr. L':>9s}")
     for lab, m in zip(labels(v), bins(v)):
         sel = [i for i, k in zip(ids, m) if k]
         d = {a: np.array([arms[a][i]["normalized_similarity"] for i in sel]) - ns0[m] for a in "LMS"}
         dw = np.array([arms["L"][i]["wer"] for i in sel]) - np.array([plain[i]["wer"] for i in sel])
         print(f"  {lab:16s}{len(sel):6d}{ns0[m].mean():10.4f}{d['L'].mean():+8.4f}{d['M'].mean():+8.4f}{d['S'].mean():+8.4f}"
-              f"{np.mean([plain[i]['wer'] for i in sel]):11.4f}{dw.mean():+8.4f}{d['L'].mean()/d['L'].std(ddof=1):7.2f}")
+              f"{np.mean([plain[i]['wer'] for i in sel]):11.4f}{dw.mean():+8.4f}{d['L'].mean()/d['L'].std(ddof=1):7.2f}{np.mean(d['L'] > 1e-9)*100:8.0f}%")
+    if SPLIT_TOP:
+        import re
+        print(f"\n  {tag}: 12 most visually dense documents (detector area share, pages, gold figures / tables, NS plain -> L, JATS article type, title)")
+        for j in np.argsort(-v)[:12]:
+            i = ids[j]
+            jats = f"{R}/data/sources/{sdir}/jats/{i}.nxml"
+            jats = jats if os.path.exists(jats) else jats[:-5] + ".xml"
+            t = open(jats, errors="ignore").read() if os.path.exists(jats) else ""
+            m = re.search(r"<article-title[^>]*>(.*?)</article-title>", t, re.S)
+            title = re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else "?"
+            at = re.search(r'article-type="([^"]+)"', t)
+            print(f"    {v[j]*100:5.1f} %  p={SC_SIZES[tag][i][0]:3d}  fig={len(re.findall(r'<fig[ >]', t)):3d} tab={len(re.findall(r'<table-wrap[ >]', t)):2d}  "
+                  f"NS {ns0[j]:.3f} -> {arms['L'][i]['normalized_similarity']:.3f}  [{at.group(1) if at else '?'}] {title[:70]}")
