@@ -258,19 +258,35 @@ area is the portable one.
 ## The top of the distribution
 
 The top bin runs from 14.4 % to 82 % on Bioinformatics, so its mean could hide
-a plateau or a drop on the most figure-heavy papers. Splitting it at the pooled
-90th and 95th percentiles (19.3 and 22.9 %,
-`ns_by_visual_density_pooled.py --split-top`, output
-`results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`):
+a plateau or a drop on the most figure-heavy papers. The tables below split
+it at the pooled 90th and 95th percentiles (19.3 and 22.9 %), giving six bins
+with the same cut points on both corpora
+(`ns_by_visual_density_pooled.py --split-top`; the same numbers as plain text
+in `results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`).
 
-| corpus | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | ΔWER L | d_z L | docs improved (L) |
+### GROBID+PP gain over plain GROBID by detector, six bins
+
+Bioinformatics (LS, all 1,943 documents):
+
+| area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | plain WER | ΔWER L | d_z L | docs improved (L) |
 |---|---|---|---|---|---|---|---|---|---|
-| LS | 14.4 – 19.3 % | 318 | 0.907 | +0.025 | +0.007 | +0.012 | −0.040 | 0.48 | 64 % |
-| LS | 19.3 – 22.9 % | 156 | 0.884 | +0.030 | +0.015 | +0.014 | −0.047 | 0.51 | 63 % |
-| LS | > 22.9 % | 166 | 0.862 | **+0.041** | −0.003 | +0.022 | −0.063 | 0.52 | 71 % |
-| MS | 14.4 – 19.3 % | 363 | 0.936 | +0.019 | +0.007 | +0.004 | −0.026 | 0.50 | 69 % |
-| MS | 19.3 – 22.9 % | 71 | 0.928 | +0.022 | +0.011 | +0.004 | −0.031 | 0.59 | 75 % |
-| MS | > 22.9 % | 61 | 0.865 | **+0.047** | +0.033 | +0.023 | −0.069 | 0.63 | 79 % |
+| 0 – 6.1 % | 496 | 0.919 | +0.020 | +0.013 | +0.010 | 0.115 | −0.024 | 0.36 | 58 % |
+| 6.1 – 10.1 % | 416 | 0.920 | +0.024 | +0.014 | +0.011 | 0.125 | −0.032 | 0.57 | 66 % |
+| 10.1 – 14.4 % | 391 | 0.921 | +0.026 | +0.012 | +0.011 | 0.125 | −0.037 | 0.56 | 69 % |
+| 14.4 – 19.3 % | 318 | 0.907 | +0.025 | +0.007 | +0.012 | 0.143 | −0.040 | 0.48 | 64 % |
+| 19.3 – 22.9 % | 156 | 0.884 | +0.030 | +0.015 | +0.014 | 0.170 | −0.047 | 0.51 | 63 % |
+| > 22.9 % | 166 | 0.862 | **+0.041** | −0.003 | +0.022 | 0.199 | −0.063 | 0.52 | 71 % |
+
+Materials Science (MS, all 2,595 documents):
+
+| area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | plain WER | ΔWER L | d_z L | docs improved (L) |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 – 6.1 % | 639 | 0.886 | +0.004 | +0.001 | +0.000 | 0.146 | −0.004 | 0.25 | 25 % |
+| 6.1 – 10.1 % | 718 | 0.949 | +0.011 | +0.003 | +0.001 | 0.097 | −0.014 | 0.44 | 62 % |
+| 10.1 – 14.4 % | 743 | 0.941 | +0.015 | +0.003 | +0.000 | 0.115 | −0.020 | 0.46 | 66 % |
+| 14.4 – 19.3 % | 363 | 0.936 | +0.019 | +0.007 | +0.004 | 0.122 | −0.026 | 0.50 | 69 % |
+| 19.3 – 22.9 % | 71 | 0.928 | +0.022 | +0.011 | +0.004 | 0.132 | −0.031 | 0.59 | 75 % |
+| > 22.9 % | 61 | 0.865 | **+0.047** | +0.033 | +0.023 | 0.202 | −0.069 | 0.63 | 79 % |
 
 The gain does not plateau: the top 5 % is the bin with the largest gain on
 both corpora (+0.041 and +0.047 NS, −0.063 and −0.069 WER), the largest
@@ -280,19 +296,113 @@ does most where the most is at stake. The small detectors behave differently
 there: M is *negative* on the LS top 5 % (its boxes cost more body text than
 they save), S keeps half of L's gain.
 
-What the most visually dense documents are (top 12 per corpus listed in the
-output file): on Bioinformatics they are ordinary research articles with
-figures or tables on most pages (a 28-page herpetofauna survey with 50 figures,
-a 10-page paper with 10 figures, clinical papers with 3–4 tables and figures
-in 9–12 pages); on Materials Science mostly review articles (28 of the 60
-top-bin documents) and research articles with 7–18 figures. Two kinds of
-artefact sit in the tail and are worth knowing about: documents the detector
-sees as a full-page image on every page (one 4-page Bioinformatics paper at
-82 %, zero gold figures; GROBID reads its text layer fine, NS 0.989 either
-way), and the "Acknowledgement to Reviewers" editorials of Materials Science,
-name lists that the detector labels as tables (NS 0.12–0.23 for every system,
-unchanged by masking). They are 2 of 164 and 3 of 60 top-bin documents and do
-not move the means.
+### All systems, six bins
+
+Documents common to all systems (LS on the 1,926 decontaminated documents,
+1,922 after intersection; MS 2,594). Best system per bin in bold.
+
+NS, Bioinformatics (LS):
+
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| 0 – 6.1 % | 489 | 0.919 | 0.938 | 0.891 | 0.875 | 0.916 | **0.940** |
+| 6.1 – 10.1 % | 411 | 0.920 | 0.944 | 0.909 | 0.908 | 0.909 | **0.950** |
+| 10.1 – 14.4 % | 387 | 0.921 | 0.947 | 0.910 | 0.929 | 0.904 | **0.949** |
+| 14.4 – 19.3 % | 316 | 0.907 | 0.932 | 0.909 | 0.931 | 0.885 | **0.941** |
+| 19.3 – 22.9 % | 155 | 0.885 | 0.914 | 0.912 | 0.929 | 0.875 | **0.931** |
+| > 22.9 % | 164 | 0.861 | 0.902 | 0.893 | 0.914 | 0.860 | **0.918** |
+| all | 1922 | 0.910 | 0.935 | 0.903 | 0.910 | 0.899 | **0.942** |
+
+WER, Bioinformatics (LS):
+
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| 0 – 6.1 % | 489 | 0.116 | **0.092** | 0.150 | 0.153 | 0.104 | 0.097 |
+| 6.1 – 10.1 % | 411 | 0.125 | 0.093 | 0.139 | 0.112 | 0.114 | **0.091** |
+| 10.1 – 14.4 % | 387 | 0.126 | 0.089 | 0.137 | **0.088** | 0.118 | 0.091 |
+| 14.4 – 19.3 % | 316 | 0.143 | 0.103 | 0.139 | **0.084** | 0.143 | 0.101 |
+| 19.3 – 22.9 % | 155 | 0.169 | 0.123 | 0.134 | **0.086** | 0.152 | 0.113 |
+| > 22.9 % | 164 | 0.200 | 0.137 | 0.159 | **0.109** | 0.173 | 0.133 |
+| all | 1922 | 0.136 | 0.100 | 0.143 | 0.111 | 0.125 | **0.099** |
+
+NS, Materials Science (MS):
+
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| 0 – 6.1 % | 638 | 0.885 | 0.889 | 0.813 | 0.912 | **0.933** | 0.908 |
+| 6.1 – 10.1 % | 718 | 0.949 | 0.960 | 0.784 | **0.968** | 0.928 | 0.870 |
+| 10.1 – 14.4 % | 743 | 0.941 | 0.955 | 0.749 | **0.967** | 0.926 | 0.853 |
+| 14.4 – 19.3 % | 363 | 0.936 | 0.956 | 0.722 | **0.959** | 0.915 | 0.840 |
+| 19.3 – 22.9 % | 71 | 0.928 | **0.950** | 0.754 | 0.949 | 0.924 | 0.849 |
+| > 22.9 % | 61 | 0.865 | **0.911** | 0.761 | 0.893 | 0.885 | 0.855 |
+| all | 2594 | 0.927 | 0.939 | 0.771 | **0.950** | 0.926 | 0.869 |
+
+WER, Materials Science (MS):
+
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| 0 – 6.1 % | 638 | 0.147 | 0.142 | 0.255 | 0.106 | **0.080** | 0.130 |
+| 6.1 – 10.1 % | 718 | 0.097 | 0.084 | 0.360 | **0.038** | 0.081 | 0.199 |
+| 10.1 – 14.4 % | 743 | 0.115 | 0.096 | 0.428 | **0.039** | 0.083 | 0.230 |
+| 14.4 – 19.3 % | 363 | 0.122 | 0.096 | 0.475 | **0.050** | 0.099 | 0.250 |
+| 19.3 – 22.9 % | 71 | 0.132 | 0.101 | 0.419 | **0.061** | 0.087 | 0.238 |
+| > 22.9 % | 61 | 0.202 | **0.132** | 0.370 | 0.137 | 0.138 | 0.214 |
+| all | 2594 | 0.121 | 0.105 | 0.372 | **0.060** | 0.086 | 0.200 |
+
+On the Materials Science top 5 % GROBID+PP is the best system on both NS and
+WER, ahead of dots.ocr; on Bioinformatics MinerU keeps the lead on NS and
+dots.ocr on WER in every bin above 10 %.
+
+### The most visually dense documents
+
+Top 12 per corpus by detector area share: pages, gold figures and tables from
+the JATS, NS of plain GROBID → GROBID+PP (L), JATS article type, title.
+
+Bioinformatics:
+
+| area | pages | fig | tab | NS plain → L | type | title |
+|---|---|---|---|---|---|---|
+| 82.1 % | 4 | 0 | 0 | 0.989 → 0.992 | research | Level of Construal, Mind Wandering, and Repetitive Thought |
+| 57.1 % | 7 | 4 | 0 | 0.958 → 0.831 | research | The caBIG Life Science Business Architecture Model |
+| 54.4 % | 23 | 2 | 2 | 0.970 → 0.975 | research | Intrusive Images in Psychological Disorders |
+| 54.3 % | 4 | 0 | 3 | 0.936 → 0.997 | review | Preventing transmission of infectious agents in the pediatric in-patient… |
+| 44.1 % | 5 | 0 | 3 | 0.270 → 0.299 | research | Nomenclature for factors of the HLA system, update December 2009 |
+| 41.7 % | 6 | 0 | 3 | 0.873 → 0.826 | research | Mindfulness-Based Cognitive Therapy |
+| 38.5 % | 9 | 3 | 3 | 0.886 → 0.809 | research | Treatment of follicular non-Hodgkin's lymphoma with or without rituximab… |
+| 38.5 % | 12 | 5 | 2 | 0.562 → 0.769 | research | Molecular phylogeny and taxonomy of Eurasian Neoerysiphe species… |
+| 37.8 % | 12 | 4 | 4 | 0.587 → 0.917 | research | Provider perceptions of barriers to the emergency use of tPA… |
+| 37.6 % | 10 | 10 | 2 | 0.879 → 0.894 | research | Neuronal stimulation with 5-hydroxytryptamine 4 receptor… |
+| 36.9 % | 28 | 50 | 4 | 0.926 → 0.933 | research | The conservation status of the herpetofauna of Honduras |
+| 36.8 % | 12 | 6 | 4 | 0.505 → 0.493 | research | Toward a Multi-Scale Computational Model of Arterial Adaptation… |
+
+Materials Science:
+
+| area | pages | fig | tab | NS plain → L | type | title |
+|---|---|---|---|---|---|---|
+| 36.5 % | 17 | 7 | 8 | 0.748 → 0.765 | research | Theoretical Investigation of Fast Neutron and Gamma Radiation Properties… |
+| 36.0 % | 5 | 0 | 0 | 0.233 → 0.233 | editorial | Acknowledgement to Reviewers of Nanomaterials in 2015 |
+| 34.0 % | 18 | 11 | 0 | 0.948 → 0.954 | research | Structural Dynamics in the Presence of Water of Graphene Bilayers… |
+| 31.2 % | 16 | 12 | 1 | 0.968 → 0.988 | review | Enhancing efficiency and stability in perovskite solar cells… |
+| 31.0 % | 7 | 0 | 0 | 0.122 → 0.122 | editorial | Acknowledgement to Reviewers of Nanomaterials in 2016 |
+| 30.6 % | 23 | 9 | 4 | 0.945 → 0.943 | review | Molten sodium batteries: advances in chemistries, electrolytes… |
+| 30.0 % | 11 | 15 | 0 | 0.849 → 0.929 | editorial | Advanced Carbon Nanostructures: Synthesis, Properties, and Applications |
+| 29.6 % | 33 | 1 | 5 | 0.925 → 0.916 | review | Nanomaterials in Plants: A Review of Hazard and Applications… |
+| 29.3 % | 19 | 8 | 7 | 0.965 → 0.918 | research | CoMB-Deep: Composite Deep Learning-Based Pipeline for Classifying… |
+| 29.1 % | 17 | 9 | 3 | 0.919 → 0.955 | research | Silver Nanoparticles Functionalized Nanosilica Grown over Graphene Oxide… |
+| 28.9 % | 19 | 18 | 4 | 0.658 → 0.947 | research | Graphene Nanoparticle-Based, Nitrate Ion Sensor Characteristics |
+| 28.8 % | 14 | 10 | 3 | 0.855 → 0.887 | research | Bimetallic Coordination in Two-Dimensional Metal–Organic Frameworks… |
+
+The densest documents are ordinary papers: on Bioinformatics, research
+articles with figures or tables on most pages (a 28-page herpetofauna survey
+with 50 figures, a 10-page paper with 10 figures, clinical papers with 3–4
+tables in 9–12 pages); on Materials Science mostly review articles (28 of the
+60 top-bin documents) and research articles with 7–18 figures. Two kinds of
+artefact sit in the tail: documents the detector sees as a full-page image on
+every page (the 4-page Bioinformatics paper at 82 %, zero gold figures; GROBID
+reads its text layer fine, NS 0.989 either way), and the "Acknowledgement to
+Reviewers" editorials of Materials Science, name lists that the detector
+labels as tables (NS 0.12–0.23 for every system, unchanged by masking). They
+are 2 of 164 and 3 of 60 top-bin documents and do not move the means.
 
 ## All systems by visual-information bin
 
