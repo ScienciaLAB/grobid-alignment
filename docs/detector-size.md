@@ -222,26 +222,12 @@ Only the **area share** carries signal; counting objects or pages does not
 an order of magnitude in masked text). Formulas add nothing because the
 extension does not mask them.
 
-Bins are defined **once for both corpora**: the cuts are the quartiles of the
-*pooled* distribution of the area share over all 4,538 documents
-(bins start at 6.1 / 10.1 / 14.4 % of page area, `evaluation/pmc/ns_by_visual_density_pooled.py`,
-output `results/projfix/detector-size/ns_by_visual_density_pooled.txt`). Each
-bin therefore holds about 1,135 documents overall and the same cut points on
-both corpora (labels are the cut points; the top bin runs to 82 % on LS and 37 % on MS); per corpus the counts are uneven because the distributions
-differ (Bioinformatics has the figure-heavy tail: 640 documents above 14.4 %
-against 495 in Materials, which instead has more documents in the middle
-bins). GROBID+PP gain over plain GROBID by detector, all documents:
-
-| corpus | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | plain WER | ΔWER L | d_z L |
-|---|---|---|---|---|---|---|---|---|---|
-| LS | 0 – 6.1 % | 496 | 0.919 | +0.020 | +0.013 | +0.010 | 0.115 | −0.024 | 0.36 |
-| LS | 6.1 – 10.1 % | 416 | 0.920 | +0.024 | +0.014 | +0.011 | 0.125 | −0.032 | 0.57 |
-| LS | 10.1 – 14.4 % | 391 | 0.921 | +0.026 | +0.012 | +0.011 | 0.125 | −0.037 | 0.56 |
-| LS | > 14.4 % | 640 | 0.890 | +0.030 | +0.006 | +0.015 | 0.164 | −0.048 | 0.49 |
-| MS | 0 – 6.1 % | 639 | 0.886 | +0.004 | +0.001 | +0.000 | 0.146 | −0.004 | 0.25 |
-| MS | 6.1 – 10.1 % | 718 | 0.949 | +0.011 | +0.003 | +0.001 | 0.097 | −0.014 | 0.44 |
-| MS | 10.1 – 14.4 % | 743 | 0.941 | +0.015 | +0.003 | +0.000 | 0.115 | −0.020 | 0.46 |
-| MS | > 14.4 % | 495 | 0.926 | +0.023 | +0.011 | +0.006 | 0.133 | −0.032 | 0.51 |
+Bins are defined **once for both corpora**: the cut points are percentiles of
+the *pooled* distribution of the area share over all 4,538 documents (25 / 50 /
+75 / 90 / 95th: 6.1 / 10.1 / 14.4 / 19.3 / 22.9 % of page area), so a bin is the
+same density range on both corpora. Per corpus the counts are uneven because
+the distributions differ (Bioinformatics has the figure-heavy tail). All tables
+of the next section use these six bins.
 
 Proposed definition for the paper: **visual information = share of the
 document's page area covered by detector boxes of class image, chart or
@@ -255,14 +241,14 @@ the caption and the text between panels that the extension actually withholds,
 so when the L masks are available they are the preferable axis; the raw-box
 area is the portable one.
 
-## The top of the distribution
+## Results by visual-information bin
 
-The top bin runs from 14.4 % to 82 % on Bioinformatics, so its mean could hide
-a plateau or a drop on the most figure-heavy papers. The tables below split
-it at the pooled 90th and 95th percentiles (19.3 and 22.9 %), giving six bins
-with the same cut points on both corpora
-(`ns_by_visual_density_pooled.py --split-top`; the same numbers as plain text
-in `results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`).
+Six bins, same cut points on both corpora (pooled 25 / 50 / 75 / 90 / 95th
+percentiles). The top quarter is split at 19.3 and 22.9 % because a single
+"> 14.4 %" bin would run to 82 % on Bioinformatics and could hide a plateau
+or a drop on the most figure-heavy papers. Script
+`evaluation/pmc/ns_by_visual_density_pooled.py --split-top`; the same numbers
+as plain text in `results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`.
 
 ### GROBID+PP gain over plain GROBID by detector, six bins
 
@@ -404,47 +390,17 @@ Reviewers" editorials of Materials Science, name lists that the detector
 labels as tables (NS 0.12–0.23 for every system, unchanged by masking). They
 are 2 of 164 and 3 of 60 top-bin documents and do not move the means.
 
-## All systems by visual-information bin
-
-`evaluation/pmc/ns_by_visual_density_pooled.py` applies the same bins (pooled
-quartile cuts 6.1 / 10.1 / 14.4 %) to every system of the paper, on the
-documents common to all systems (Bioinformatics on the 1,926 decontaminated
-documents, 1,922 after the intersection; Materials 2,594). NS and WER tables
-with counts in `results/projfix/detector-size/ns_by_visual_density_pooled.txt`
-(the per-corpus-quartile version of the same table is kept in
-`ns_by_visual_density_all_systems.txt`).
-
-NS, Bioinformatics (LS):
-
-| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
-|---|---|---|---|---|---|---|---|
-| 0 – 6.1 % | 489 | 0.919 | 0.938 | 0.891 | 0.875 | 0.916 | **0.940** |
-| 6.1 – 10.1 % | 411 | 0.920 | 0.944 | 0.909 | 0.908 | 0.909 | **0.950** |
-| 10.1 – 14.4 % | 387 | 0.921 | 0.947 | 0.910 | 0.929 | 0.904 | **0.949** |
-| > 14.4 % | 635 | 0.890 | 0.920 | 0.905 | 0.926 | 0.876 | **0.932** |
-| all | 1922 | 0.910 | 0.935 | 0.903 | 0.910 | 0.899 | **0.942** |
-
-NS, Materials Science (MS):
-
-| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
-|---|---|---|---|---|---|---|---|
-| 0 – 6.1 % | 638 | 0.885 | 0.889 | 0.813 | 0.912 | **0.933** | 0.908 |
-| 6.1 – 10.1 % | 718 | 0.949 | 0.960 | 0.784 | **0.968** | 0.928 | 0.870 |
-| 10.1 – 14.4 % | 743 | 0.941 | 0.955 | 0.749 | **0.967** | 0.926 | 0.853 |
-| > 14.4 % | 495 | 0.926 | 0.949 | 0.731 | **0.949** | 0.913 | 0.843 |
-| all | 2594 | 0.927 | 0.939 | 0.771 | **0.950** | 0.926 | 0.869 |
-
-Reading:
+### Reading
 
 - **GROBID+PP's margin over plain GROBID widens with visual density on both
-  corpora** (LS +0.020 → +0.030, MS +0.004 → +0.023), which is the mechanism
+  corpora** (LS +0.020 → +0.041, MS +0.004 → +0.047 from the sparsest to the densest bin), which is the mechanism
   working as intended. Every system's ranking, however, is nearly the same in
   each bin as on the whole corpus: the breakdown sharpens the story, it
   does not reorder the systems.
 - **The systems respond to density in different directions.** GROBID, olmOCR
   and MinerU lose NS in the densest bin on both corpora; Docling is flat
-  on LS and collapses on MS (0.813 → 0.731, WER 0.25 → 0.45); dots.ocr is the
-  one system whose NS *rises* with density on LS (0.875 → 0.926), being the
+  on LS and collapses on MS (0.813 → 0.761, WER 0.25 → 0.37); dots.ocr is the
+  one system whose NS *rises* with density on LS (0.875 → 0.914), being the
   weakest system on text-only documents and the best of the GPU systems on
   the densest ones.
 - **The sparsest Materials bin is a different failure mode.** Everything
@@ -453,7 +409,7 @@ Reading:
   the bin: these are documents with a damaged text stream (clipped or
   mis-ordered text), where rendering the page wins and no amount of
   figure masking helps. On LS the same bin is ordinary.
-- **Where GROBID+PP loses, it loses to the same system in every bin**: MinerU
-  on LS (by 0.002 to 0.012), dots.ocr on MS above 6.1 % (by 0.000 to 0.012).
-  In the densest bin the gap to the best GPU system is 0.012 (LS) and level
-  (MS, 0.949 vs 0.949).
+- **Where GROBID+PP loses, it loses to the same system**: MinerU on LS in
+  every bin (by 0.002 to 0.017), dots.ocr on MS between 6.1 and 19.3 % (by
+  0.003 to 0.012). Above 19.3 % on MS GROBID+PP is the best system on both NS
+  and WER.
