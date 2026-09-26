@@ -227,7 +227,7 @@ Bins are defined **once for both corpora**: the cuts are the quartiles of the
 (6.1 / 10.1 / 14.4 % of page area, `evaluation/pmc/ns_by_visual_density_pooled.py`,
 output `results/projfix/detector-size/ns_by_visual_density_pooled.txt`). Each
 bin therefore holds about 1,135 documents overall and the same cut points on
-both corpora (labels give the observed range of each corpus in the bin); per corpus the counts are uneven because the distributions
+both corpora (labels are the cut points; the top bin runs to 82 % on LS and 37 % on MS); per corpus the counts are uneven because the distributions
 differ (Bioinformatics has the figure-heavy tail: 640 documents above 14.4 %
 against 495 in Materials, which instead has more documents in the middle
 bins). GROBID+PP gain over plain GROBID by detector, all documents:
@@ -236,12 +236,12 @@ bins). GROBID+PP gain over plain GROBID by detector, all documents:
 |---|---|---|---|---|---|---|---|---|---|
 | LS | 0 – 6.1 % | 496 | 0.919 | +0.020 | +0.013 | +0.010 | 0.115 | −0.024 | 0.36 |
 | LS | 6.1 – 10.1 % | 416 | 0.920 | +0.024 | +0.014 | +0.011 | 0.125 | −0.032 | 0.57 |
-| LS | 10.1 – 14.3 % | 391 | 0.921 | +0.026 | +0.012 | +0.011 | 0.125 | −0.037 | 0.56 |
-| LS | 14.4 – 82.1 % | 640 | 0.890 | +0.030 | +0.006 | +0.015 | 0.164 | −0.048 | 0.49 |
+| LS | 10.1 – 14.4 % | 391 | 0.921 | +0.026 | +0.012 | +0.011 | 0.125 | −0.037 | 0.56 |
+| LS | > 14.4 % | 640 | 0.890 | +0.030 | +0.006 | +0.015 | 0.164 | −0.048 | 0.49 |
 | MS | 0 – 6.1 % | 639 | 0.886 | +0.004 | +0.001 | +0.000 | 0.146 | −0.004 | 0.25 |
 | MS | 6.1 – 10.1 % | 718 | 0.949 | +0.011 | +0.003 | +0.001 | 0.097 | −0.014 | 0.44 |
-| MS | 10.1 – 14.3 % | 743 | 0.941 | +0.015 | +0.003 | +0.000 | 0.115 | −0.020 | 0.46 |
-| MS | 14.4 – 36.5 % | 495 | 0.926 | +0.023 | +0.011 | +0.006 | 0.133 | −0.032 | 0.51 |
+| MS | 10.1 – 14.4 % | 743 | 0.941 | +0.015 | +0.003 | +0.000 | 0.115 | −0.020 | 0.46 |
+| MS | > 14.4 % | 495 | 0.926 | +0.023 | +0.011 | +0.006 | 0.133 | −0.032 | 0.51 |
 
 Proposed definition for the paper: **visual information = share of the
 document's page area covered by detector boxes of class image, chart or
@@ -257,20 +257,20 @@ area is the portable one.
 
 ## The top of the distribution
 
-The top bin spans 14.4 – 82 % on Bioinformatics, so its mean could hide a
-plateau or a drop on the most figure-heavy papers. Splitting it at the pooled
-90th and 95th percentiles (19.3 and 22.8 %,
+The top bin runs from 14.4 % to 82 % on Bioinformatics, so its mean could hide
+a plateau or a drop on the most figure-heavy papers. Splitting it at the pooled
+90th and 95th percentiles (19.3 and 22.9 %,
 `ns_by_visual_density_pooled.py --split-top`, output
 `results/projfix/detector-size/ns_by_visual_density_pooled_top.txt`):
 
 | corpus | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | ΔWER L | d_z L | docs improved (L) |
 |---|---|---|---|---|---|---|---|---|---|
 | LS | 14.4 – 19.3 % | 318 | 0.907 | +0.025 | +0.007 | +0.012 | −0.040 | 0.48 | 64 % |
-| LS | 19.3 – 22.8 % | 156 | 0.884 | +0.030 | +0.015 | +0.014 | −0.047 | 0.51 | 63 % |
-| LS | 22.9 – 82.1 % | 166 | 0.862 | **+0.041** | −0.003 | +0.022 | −0.063 | 0.52 | 71 % |
-| MS | 14.4 – 19.2 % | 363 | 0.936 | +0.019 | +0.007 | +0.004 | −0.026 | 0.50 | 69 % |
-| MS | 19.3 – 22.8 % | 71 | 0.928 | +0.022 | +0.011 | +0.004 | −0.031 | 0.59 | 75 % |
-| MS | 22.9 – 36.5 % | 61 | 0.865 | **+0.047** | +0.033 | +0.023 | −0.069 | 0.63 | 79 % |
+| LS | 19.3 – 22.9 % | 156 | 0.884 | +0.030 | +0.015 | +0.014 | −0.047 | 0.51 | 63 % |
+| LS | > 22.9 % | 166 | 0.862 | **+0.041** | −0.003 | +0.022 | −0.063 | 0.52 | 71 % |
+| MS | 14.4 – 19.3 % | 363 | 0.936 | +0.019 | +0.007 | +0.004 | −0.026 | 0.50 | 69 % |
+| MS | 19.3 – 22.9 % | 71 | 0.928 | +0.022 | +0.011 | +0.004 | −0.031 | 0.59 | 75 % |
+| MS | > 22.9 % | 61 | 0.865 | **+0.047** | +0.033 | +0.023 | −0.069 | 0.63 | 79 % |
 
 The gain does not plateau: the top 5 % is the bin with the largest gain on
 both corpora (+0.041 and +0.047 NS, −0.063 and −0.069 WER), the largest
@@ -310,8 +310,8 @@ NS, Bioinformatics (LS):
 |---|---|---|---|---|---|---|---|
 | 0 – 6.1 % | 489 | 0.919 | 0.938 | 0.891 | 0.875 | 0.916 | **0.940** |
 | 6.1 – 10.1 % | 411 | 0.920 | 0.944 | 0.909 | 0.908 | 0.909 | **0.950** |
-| 10.1 – 14.3 % | 387 | 0.921 | 0.947 | 0.910 | 0.929 | 0.904 | **0.949** |
-| 14.4 – 82.1 % | 635 | 0.890 | 0.920 | 0.905 | 0.926 | 0.876 | **0.932** |
+| 10.1 – 14.4 % | 387 | 0.921 | 0.947 | 0.910 | 0.929 | 0.904 | **0.949** |
+| > 14.4 % | 635 | 0.890 | 0.920 | 0.905 | 0.926 | 0.876 | **0.932** |
 | all | 1922 | 0.910 | 0.935 | 0.903 | 0.910 | 0.899 | **0.942** |
 
 NS, Materials Science (MS):
@@ -320,8 +320,8 @@ NS, Materials Science (MS):
 |---|---|---|---|---|---|---|---|
 | 0 – 6.1 % | 638 | 0.885 | 0.889 | 0.813 | 0.912 | **0.933** | 0.908 |
 | 6.1 – 10.1 % | 718 | 0.949 | 0.960 | 0.784 | **0.968** | 0.928 | 0.870 |
-| 10.1 – 14.3 % | 743 | 0.941 | 0.955 | 0.749 | **0.967** | 0.926 | 0.853 |
-| 14.4 – 36.5 % | 495 | 0.926 | 0.949 | 0.731 | **0.949** | 0.913 | 0.843 |
+| 10.1 – 14.4 % | 743 | 0.941 | 0.955 | 0.749 | **0.967** | 0.926 | 0.853 |
+| > 14.4 % | 495 | 0.926 | 0.949 | 0.731 | **0.949** | 0.913 | 0.843 |
 | all | 2594 | 0.927 | 0.939 | 0.771 | **0.950** | 0.926 | 0.869 |
 
 Reading:

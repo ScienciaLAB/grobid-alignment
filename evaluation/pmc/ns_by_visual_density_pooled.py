@@ -33,16 +33,10 @@ EDGES = [-1, *CUTS, 9]
 
 
 def labels(v):
-    """bin labels as the observed area-share range of this corpus, in % of page area"""
-    out = []
-    for lo, hi in zip(EDGES[:-1], EDGES[1:]):
-        m = (v > lo) & (v <= hi)
-        out.append(f"{v[m].min()*100:.1f} – {v[m].max()*100:.1f} %" if m.any() else "(empty)")
+    """bin labels from the cut points (% of page area), identical on both corpora"""
+    c = [x * 100 for x in CUTS]
+    out = [f"0 – {c[0]:.1f} %"] + [f"{a:.1f} – {b:.1f} %" for a, b in zip(c[:-1], c[1:])] + [f"> {c[-1]:.1f} %"]
     return out
-
-
-print(f"pooled n={len(pooled)}; cuts (pooled percentiles of the visual-area share): "
-      + " / ".join(f"{c*100:.1f} %" for c in CUTS))
 
 
 def bins(v):
