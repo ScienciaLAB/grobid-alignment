@@ -11,7 +11,7 @@
 set -uo pipefail
 R=/data/workspace/lfoppiano/grobid/grobid-alignment-project/grobid-alignment
 cd "$R"; export PYTHONPATH="$R"
-SP=/tmp/claude-654312/-data-workspace-lfoppiano-grobid-grobid-alignment-project/0cad6312-48c2-4201-b1f1-fcbf2ff6666c/scratchpad
+SP=${SP:-/tmp/ablation}   # scratch dir for outputs and results
 OUT=$SP/ablation
 mkdir -p "$OUT/results"
 W=16

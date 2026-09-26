@@ -1948,4 +1948,4 @@ Sending to: http://localhost:8070
 Processing Complete.
 Success: 1943
 Failed: 0
-XML files saved to: /tmp/claude-654312/-data-workspace-lfoppiano-grobid-grobid-alignment-project/41de216a-ff64-40d4-8351-cb3c65f22f5f/scratchpad/bench_out/typed_LS
+XML files saved to: <scratch>/bench_out/typed_LS

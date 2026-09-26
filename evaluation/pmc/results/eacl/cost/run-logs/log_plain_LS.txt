@@ -1,4 +1,4 @@
-1943 PDFs to process -> /tmp/claude-654312/-data-workspace-lfoppiano-grobid-grobid-alignment-project/41de216a-ff64-40d4-8351-cb3c65f22f5f/scratchpad/bench_out/plain_LS
+1943 PDFs to process -> <scratch>/bench_out/plain_LS
 100/1943 ok=100 fail=0 wall=133s
 200/1943 ok=200 fail=0 wall=270s
 300/1943 ok=300 fail=0 wall=430s

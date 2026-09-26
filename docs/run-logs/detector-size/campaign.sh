@@ -10,7 +10,7 @@
 #   5. analysis
 set -uo pipefail
 R=/data/workspace/lfoppiano/grobid/grobid-alignment-project/grobid-alignment
-SP=/tmp/claude-654312/-data-workspace-lfoppiano-grobid-grobid-alignment-project/2038a805-d167-4de6-b9fa-62fe33733006/scratchpad/detector-size
+SP=${SP:-/tmp/detector-size}   # scratch dir for logs and timing tables
 RES=$R/evaluation/pmc/results/projfix/detector-size
 LOG=$SP/campaign.log
 PADDLE_PY=$R/lm-inference/.venv-paddle/bin/python

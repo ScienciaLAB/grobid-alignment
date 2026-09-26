@@ -206,5 +206,5 @@ The rows run alphabetically from `Acc_Chem_Res` to `BMC_Endocr_Disord` after
 three out-of-order entries, which is the shape of a scan that stopped early
 rather than one that finished. If the list grows past `B`, every number here
 has to be recomputed. The filtering is scripted (`decontaminate.py` plus
-`decon_all.sh` in the session scratchpad): about a minute, plus a few for the
+`decon_all.sh` in the scratch directory): about a minute, plus a few for the
 figure re-run.

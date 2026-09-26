@@ -4,7 +4,7 @@ Machine: Intel Xeon E5-2650 v4 (12c/24t), no GPU, otherwise idle.
 Service: GROBID `feature/add-ignore-areas-api` @ `e56a51b17` (0.9.2-SNAPSHOT),
 clip-fixed pdfalto (`-discardClippedText`), backend concurrency 10.
 Client: 10 threads, sequential runs, full corpora, output file counts verified
-(script: session scratchpad `cost_bench2.sh`; harness = `run_grobid_tei.py` /
+(script: scratch directory `cost_bench2.sh`; harness = `run_grobid_tei.py` /
 `run_grobid_typed_areas.py` with the stored detector JSONs).
 
 | run | wall | docs | s/doc | $/1M via Eq. 1 (10 cores + 16 GiB, $1.6652e-4/s) |

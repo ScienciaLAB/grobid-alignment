@@ -5,7 +5,7 @@ normalisation helpers in `grobid_alignment_utils/text_normalization.py`, and the
 `--fast` (rapidfuzz) path, checked against the paper's §4.2 + Appendix "Metric
 Definitions" (`paper/overleaf-eacl-2027/acl_latex.tex`). Every claim below is
 backed by a probe that was actually run; probe scripts are in the session
-scratchpad under `eval_audit/` (`probe1.py`, `probe2a.py`, `probe2b.py`,
+scratch directory under `eval_audit/` (`probe1.py`, `probe2a.py`, `probe2b.py`,
 `probe3.py`). Correlations are computed on the per-document results of
 `results/clipfix/pmc_CS_2595_grobid_pp_clipfix_eval_fast.json` (n = 2,595).*
 
