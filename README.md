@@ -91,7 +91,7 @@ M6Doc training sets; 17 Bioinformatics PDFs are in GROBID's training collection
 
 - [Fulltext evaluation results](docs/evaluation/readme.md) — body text, structure, figures, tables and cost for all systems on both corpora, with the evaluation protocol and significance reports
 - [Component ablation](docs/component-ablation.md) — masking vs. routing: which half of the mechanism produces the gain
-- [Detector size and visual density](docs/detector-size.md) — PP-DocLayout-L / M / S behind GROBID+PP; NS gain by visual density; all systems by visual-information quartile
+- [Detector size and visual density](docs/detector-size.md) — PP-DocLayout-L / M / S behind GROBID+PP; NS gain by visual density; all systems by visual-information bin (same cuts on both corpora)
 - [Layout detection on DocLayNet](docs/layout-detection/readme.md) — per-category AP, throughput and confusion matrices for the PaddlePaddle detectors and LADaS
 - [Oracle-mask analysis](docs/layout-detection/oracle-mask.md) and [end-to-end oracle mask](docs/layout-detection/oracle-mask-endtoend.md) — detector vs. ground-truth masks; is detector quality the bottleneck?
 - [OmniDocBench, scientific-article subset](evaluation/omnidocbench/readme.md) — GROBID vs. GROBID+PP on an external benchmark (TableTEDS 31.5 → 54.7)

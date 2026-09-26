@@ -220,89 +220,91 @@ gives the same ranking, `..._S.txt`):
 Only the **area share** carries signal; counting objects or pages does not
 (a page with six small panels and a page with one full-width figure differ by
 an order of magnitude in masked text). Formulas add nothing because the
-extension does not mask them. Quartiles of the area share (M output):
+extension does not mask them.
 
-| corpus | quartile | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | d_z L |
-|---|---|---|---|---|---|---|---|---|
-| LS | Q1 | 0 – 6 % | 486 | 0.920 | +0.019 | +0.012 | +0.009 | 0.36 |
-| LS | Q2 | 6 – 11 % | 486 | 0.921 | +0.024 | +0.014 | +0.011 | 0.58 |
-| LS | Q3 | 11 – 17 % | 485 | 0.916 | +0.025 | +0.012 | +0.012 | 0.53 |
-| LS | Q4 | 17 – 82 % | 486 | 0.883 | +0.033 | +0.005 | +0.016 | 0.50 |
-| MS | Q1 | 0 – 6 % | 649 | 0.886 | +0.004 | +0.001 | +0.001 | 0.25 |
-| MS | Q2 | 6 – 10 % | 649 | 0.950 | +0.011 | +0.002 | +0.000 | 0.43 |
-| MS | Q3 | 10 – 13 % | 648 | 0.940 | +0.015 | +0.002 | +0.000 | 0.46 |
-| MS | Q4 | 13 – 37 % | 649 | 0.930 | +0.021 | +0.009 | +0.005 | 0.51 |
+Bins are defined **once for both corpora**: the cuts are the quartiles of the
+*pooled* distribution of the area share over all 4,538 documents
+(6.1 / 10.1 / 14.4 % of page area, `evaluation/pmc/ns_by_visual_density_pooled.py`,
+output `results/projfix/detector-size/ns_by_visual_density_pooled.txt`). Each
+bin therefore holds about 1,135 documents overall and the same density range
+on both corpora; per corpus the counts are uneven because the distributions
+differ (Bioinformatics has the figure-heavy tail: 640 documents above 14.4 %
+against 495 in Materials, which instead has more documents in the middle
+bins). GROBID+PP gain over plain GROBID by detector, all documents:
 
-Quartile cuts are computed **per corpus**, so each bin holds a quarter of
-that corpus but "Q4" is not the same density in both: Bioinformatics has a long
-upper tail (p90 0.22, max 0.82, 15% of documents above 20%) while Materials
-Science is more compact (p90 0.17, max 0.37, 4% above 20%), with more but
-smaller figures spread over more pages, and a heavier tail of nearly text-only
-documents (p10 0.004 vs 0.022). Use the quartile tables to ask whether the
-effect grows *within* a corpus, and the fixed 5 / 10 / 20 % cuts of the
-previous section to compare the corpora *at a given density*.
+| corpus | area share | n | plain NS | ΔNS L | ΔNS M | ΔNS S | plain WER | ΔWER L | d_z L |
+|---|---|---|---|---|---|---|---|---|---|
+| LS | < 6.1 % | 496 | 0.919 | +0.020 | +0.013 | +0.010 | 0.115 | −0.024 | 0.36 |
+| LS | 6.1 – 10.1 % | 416 | 0.920 | +0.024 | +0.014 | +0.011 | 0.125 | −0.032 | 0.57 |
+| LS | 10.1 – 14.4 % | 391 | 0.921 | +0.026 | +0.012 | +0.011 | 0.125 | −0.037 | 0.56 |
+| LS | ≥ 14.4 % | 640 | 0.890 | +0.030 | +0.006 | +0.015 | 0.164 | −0.048 | 0.49 |
+| MS | < 6.1 % | 639 | 0.886 | +0.004 | +0.001 | +0.000 | 0.146 | −0.004 | 0.25 |
+| MS | 6.1 – 10.1 % | 718 | 0.949 | +0.011 | +0.003 | +0.001 | 0.097 | −0.014 | 0.44 |
+| MS | 10.1 – 14.4 % | 743 | 0.941 | +0.015 | +0.003 | +0.000 | 0.115 | −0.020 | 0.46 |
+| MS | ≥ 14.4 % | 495 | 0.926 | +0.023 | +0.011 | +0.006 | 0.133 | −0.032 | 0.51 |
 
 Proposed definition for the paper: **visual information = share of the
 document's page area covered by detector boxes of class image, chart or
-table**, binned by corpus quartile (or the fixed cuts 5 / 10 / 20 % used in the
-previous section). It is reference-free, computable for any corpus from the
-detector output the pipeline already produces, and the L gain increases
-monotonically across its quartiles on both corpora (LS +0.019 to +0.033,
-MS +0.004 to +0.021). The caption-anchored *merged* masks of the previous
+table**, binned at the pooled quartile cuts 6.1 / 10.1 / 14.4 % (the fixed
+5 / 10 / 20 % cuts of the previous section give the same picture). It is
+reference-free, computable for any corpus from the detector output the
+pipeline already produces, and the L gain increases monotonically across the
+bins on both corpora (LS +0.020 to +0.030, MS +0.004 to +0.023). The caption-anchored *merged* masks of the previous
 section correlate a little better on LS (+0.16 vs +0.07) because they include
 the caption and the text between panels that the extension actually withholds,
 so when the L masks are available they are the preferable axis; the raw-box
 area is the portable one.
 
-## All systems by visual-information quartile
+## All systems by visual-information bin
 
-`evaluation/pmc/ns_by_visual_density_all_systems.py` applies the same axis
-(image/chart/table area share from the raw PP-DocLayout-M output, corpus
-quartiles) to every system of the paper, on the documents common to all
-systems (Bioinformatics on the 1,926 decontaminated documents, 1,922 after the
-intersection; Materials 2,594). Full NS and WER tables in
-`results/projfix/detector-size/ns_by_visual_density_all_systems.txt`.
+`evaluation/pmc/ns_by_visual_density_pooled.py` applies the same bins (pooled
+quartile cuts 6.1 / 10.1 / 14.4 %) to every system of the paper, on the
+documents common to all systems (Bioinformatics on the 1,926 decontaminated
+documents, 1,922 after the intersection; Materials 2,594). NS and WER tables
+with counts in `results/projfix/detector-size/ns_by_visual_density_pooled.txt`
+(the per-corpus-quartile version of the same table is kept in
+`ns_by_visual_density_all_systems.txt`).
 
 NS, Bioinformatics (LS):
 
-| quartile | area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
-|---|---|---|---|---|---|---|---|---|
-| Q1 | 0 – 6 % | 481 | 0.919 | **0.939** | 0.893 | 0.875 | 0.916 | 0.940 |
-| Q2 | 6 – 11 % | 480 | 0.921 | 0.946 | 0.907 | 0.910 | 0.909 | **0.949** |
-| Q3 | 11 – 17 % | 480 | 0.915 | 0.941 | 0.914 | 0.932 | 0.900 | **0.950** |
-| Q4 | 17 – 82 % | 481 | 0.883 | 0.916 | 0.900 | 0.923 | 0.871 | **0.927** |
-| all | | 1922 | 0.910 | 0.935 | 0.903 | 0.910 | 0.899 | **0.942** |
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| < 6.1 % | 489 | 0.919 | 0.938 | 0.891 | 0.875 | 0.916 | **0.940** |
+| 6.1 – 10.1 % | 411 | 0.920 | 0.944 | 0.909 | 0.908 | 0.909 | **0.950** |
+| 10.1 – 14.4 % | 387 | 0.921 | 0.947 | 0.910 | 0.929 | 0.904 | **0.949** |
+| ≥ 14.4 % | 635 | 0.890 | 0.920 | 0.905 | 0.926 | 0.876 | **0.932** |
+| all | 1922 | 0.910 | 0.935 | 0.903 | 0.910 | 0.899 | **0.942** |
 
 NS, Materials Science (MS):
 
-| quartile | area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
-|---|---|---|---|---|---|---|---|---|
-| Q1 | 0 – 6 % | 649 | 0.886 | 0.890 | 0.813 | 0.912 | **0.932** | 0.908 |
-| Q2 | 6 – 10 % | 648 | 0.950 | 0.961 | 0.786 | **0.969** | 0.930 | 0.870 |
-| Q3 | 10 – 13 % | 648 | 0.940 | 0.955 | 0.750 | **0.967** | 0.927 | 0.852 |
-| Q4 | 13 – 36 % | 649 | 0.930 | 0.951 | 0.735 | **0.953** | 0.914 | 0.847 |
-| all | | 2594 | 0.927 | 0.939 | 0.771 | **0.950** | 0.926 | 0.869 |
+| area share | n | GROBID | GROBID+PP | Docling | dots.ocr | olmOCR | MinerU |
+|---|---|---|---|---|---|---|---|
+| < 6.1 % | 638 | 0.885 | 0.889 | 0.813 | 0.912 | **0.933** | 0.908 |
+| 6.1 – 10.1 % | 718 | 0.949 | 0.960 | 0.784 | **0.968** | 0.928 | 0.870 |
+| 10.1 – 14.4 % | 743 | 0.941 | 0.955 | 0.749 | **0.967** | 0.926 | 0.853 |
+| ≥ 14.4 % | 495 | 0.926 | 0.949 | 0.731 | **0.949** | 0.913 | 0.843 |
+| all | 2594 | 0.927 | 0.939 | 0.771 | **0.950** | 0.926 | 0.869 |
 
 Reading:
 
 - **GROBID+PP's margin over plain GROBID widens with visual density on both
-  corpora** (LS +0.019 → +0.033, MS +0.004 → +0.021), which is the mechanism
+  corpora** (LS +0.020 → +0.030, MS +0.004 → +0.023), which is the mechanism
   working as intended. Every system's ranking, however, is nearly the same in
-  each quartile as on the whole corpus: the breakdown sharpens the story, it
+  each bin as on the whole corpus: the breakdown sharpens the story, it
   does not reorder the systems.
 - **The systems respond to density in different directions.** GROBID, olmOCR
-  and MinerU lose NS in the densest quartile on both corpora; Docling is flat
-  on LS and collapses on MS (0.813 → 0.735, WER 0.26 → 0.45); dots.ocr is the
-  one system whose NS *rises* with density on LS (0.875 → 0.923), being the
+  and MinerU lose NS in the densest bin on both corpora; Docling is flat
+  on LS and collapses on MS (0.813 → 0.731, WER 0.25 → 0.45); dots.ocr is the
+  one system whose NS *rises* with density on LS (0.875 → 0.926), being the
   weakest system on text-only documents and the best of the GPU systems on
   the densest ones.
-- **The sparsest Materials quartile is a different failure mode.** Everything
+- **The sparsest Materials bin is a different failure mode.** Everything
   that reads the PDF text layer (GROBID, GROBID+PP, Docling) is at its worst
-  there (0.886 / 0.890 / 0.813) while olmOCR is at its best (0.932) and leads
+  there (0.885 / 0.889 / 0.813) while olmOCR is at its best (0.933) and leads
   the bin: these are documents with a damaged text stream (clipped or
   mis-ordered text), where rendering the page wins and no amount of
-  figure masking helps. On LS the same quartile is ordinary.
+  figure masking helps. On LS the same bin is ordinary.
 - **Where GROBID+PP loses, it loses to the same system in every bin**: MinerU
-  on LS (by 0.002 to 0.011), dots.ocr on MS Q2–Q4 (by 0.002 to 0.013). Where
-  visual density is highest, the gap to the best GPU system is 0.011 (LS Q4)
-  and 0.002 (MS Q4).
+  on LS (by 0.002 to 0.012), dots.ocr on MS above 6.1 % (by 0.000 to 0.012).
+  In the densest bin the gap to the best GPU system is 0.012 (LS) and level
+  (MS, 0.949 vs 0.949).

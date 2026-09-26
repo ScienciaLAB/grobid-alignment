@@ -1,0 +1,75 @@
+"""NS of every system, and the GROBID+PP gain per detector size, by visual
+information bin -- with ONE set of cuts for both corpora.
+
+Cuts are the quartiles of the pooled distribution of the visual-area score
+(image/chart/table box area share from the raw PP-DocLayout-M output, see
+visual_information_score.py), so the bins are the same percentages on both
+corpora and balanced over the pooled set. Document counts are printed for
+every bin. Bioinformatics restricted to the 1,926 decontaminated documents
+for the all-systems table (as in the paper); the L/M/S table uses all 1,943.
+"""
+import json, os, sys
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from visual_information_score import R, CORP, page_sizes, scores
+
+RES = os.path.join(R, "evaluation/pmc/results/projfix")
+SYSTEMS = [("GROBID", "grobid"), ("GROBID+PP", "grobid_pp"), ("Docling", "docling"),
+           ("dots.ocr", "dotsOcr"), ("olmOCR", "olmocr"), ("MinerU", "mineru")]
+PREFIX = {"LS": "pmc_oa_2000", "MS": "pmc_CS_2595"}
+
+
+def per_doc(p):
+    return {str(r.get("file")).replace(".txt", ""): r for r in json.load(open(p))["per_doc"]}
+
+
+SC = {tag: scores(f"{R}/data/fulltext-evaluation/{cdir}/output/paddle/raw-M",
+                  page_sizes(tag, f"{R}/data/sources/{sdir}/pdf")) for tag, (cdir, sdir) in CORP.items()}
+pooled = np.concatenate([[d["area_vis"] for d in sc.values()] for sc in SC.values()])
+CUTS = np.quantile(pooled, [0.25, 0.5, 0.75])
+EDGES = [-1, *CUTS, 9]
+LABELS = [f"< {CUTS[0]*100:.1f} %", f"{CUTS[0]*100:.1f} – {CUTS[1]*100:.1f} %",
+          f"{CUTS[1]*100:.1f} – {CUTS[2]*100:.1f} %", f"≥ {CUTS[2]*100:.1f} %"]
+print(f"pooled n={len(pooled)}; cuts (quartiles of the pooled visual-area share): "
+      + " / ".join(f"{c*100:.1f} %" for c in CUTS))
+
+
+def bins(v):
+    return [(v > lo) & (v <= hi) for lo, hi in zip(EDGES[:-1], EDGES[1:])]
+
+
+for tag, (cdir, sdir) in CORP.items():
+    sc = SC[tag]
+    # --- all systems, common documents (LS decontaminated)
+    sysd = {n: per_doc(f"{RES}/{PREFIX[tag]}_{k}_eval.json") for n, k in SYSTEMS}
+    ids = set(sc)
+    for d in sysd.values():
+        ids &= set(d)
+    if tag == "LS":
+        dec = f"{R}/data/fulltext-evaluation/{cdir}/output/Grobid/raw-decontaminated"
+        ids &= {f.replace(".grobid.tei.xml", "") for f in os.listdir(dec)}
+    ids = sorted(ids)
+    v = np.array([sc[i]["area_vis"] for i in ids])
+    print(f"\n===== {tag}: all systems, n={len(ids)} documents common to all systems")
+    for metric, lbl in [("normalized_similarity", "NS"), ("wer", "WER")]:
+        print(f"\n  {lbl}")
+        print(f"  {'bin':16s}{'n':>6s}" + "".join(f"{n:>11s}" for n, _ in SYSTEMS))
+        for lab, m in zip(LABELS, bins(v)):
+            sel = [i for i, k in zip(ids, m) if k]
+            print(f"  {lab:16s}{len(sel):6d}" + "".join(f"{np.mean([sysd[n][i][metric] for i in sel]):11.4f}" for n, _ in SYSTEMS))
+        print(f"  {'all':16s}{len(ids):6d}" + "".join(f"{np.mean([sysd[n][i][metric] for i in ids]):11.4f}" for n, _ in SYSTEMS))
+    # --- GROBID+PP gain by detector size, all documents
+    plain = per_doc(f"{RES}/ablation/{tag}_none_eval.json")
+    arms = {m: per_doc(f"{RES}/detector-size/{tag}_{m}_eval.json") for m in "LMS"}
+    ids = sorted(set(sc) & set(plain) & set(arms["L"]) & set(arms["M"]) & set(arms["S"]))
+    v = np.array([sc[i]["area_vis"] for i in ids])
+    ns0 = np.array([plain[i]["normalized_similarity"] for i in ids])
+    print(f"\n===== {tag}: GROBID+PP gain over plain GROBID by detector, n={len(ids)}")
+    print(f"  {'bin':16s}{'n':>6s}{'plain NS':>10s}{'dNS L':>8s}{'dNS M':>8s}{'dNS S':>8s}{'plain WER':>11s}{'dWER L':>8s}{'d_z L':>7s}")
+    for lab, m in zip(LABELS, bins(v)):
+        sel = [i for i, k in zip(ids, m) if k]
+        d = {a: np.array([arms[a][i]["normalized_similarity"] for i in sel]) - ns0[m] for a in "LMS"}
+        dw = np.array([arms["L"][i]["wer"] for i in sel]) - np.array([plain[i]["wer"] for i in sel])
+        print(f"  {lab:16s}{len(sel):6d}{ns0[m].mean():10.4f}{d['L'].mean():+8.4f}{d['M'].mean():+8.4f}{d['S'].mean():+8.4f}"
+              f"{np.mean([plain[i]['wer'] for i in sel]):11.4f}{dw.mean():+8.4f}{d['L'].mean()/d['L'].std(ddof=1):7.2f}")
