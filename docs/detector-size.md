@@ -224,7 +224,7 @@ extension does not mask them.
 
 Bins are defined **once for both corpora**: the cuts are the quartiles of the
 *pooled* distribution of the area share over all 4,538 documents
-(6.1 / 10.1 / 14.4 % of page area, `evaluation/pmc/ns_by_visual_density_pooled.py`,
+(bins start at 6.1 / 10.1 / 14.4 % of page area, `evaluation/pmc/ns_by_visual_density_pooled.py`,
 output `results/projfix/detector-size/ns_by_visual_density_pooled.txt`). Each
 bin therefore holds about 1,135 documents overall and the same cut points on
 both corpora (labels are the cut points; the top bin runs to 82 % on LS and 37 % on MS); per corpus the counts are uneven because the distributions

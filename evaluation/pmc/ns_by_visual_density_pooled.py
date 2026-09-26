@@ -32,11 +32,15 @@ CUTS = np.quantile(pooled, [0.25, 0.5, 0.75, 0.9, 0.95] if SPLIT_TOP else [0.25,
 EDGES = [-1, *CUTS, 9]
 
 
+BOUNDS = [pooled[pooled > c].min() * 100 for c in CUTS]   # observed lower bound of each upper bin
+
+
 def labels(v):
-    """bin labels from the cut points (% of page area), identical on both corpora"""
-    c = [x * 100 for x in CUTS]
-    out = [f"0 – {c[0]:.1f} %"] + [f"{a:.1f} – {b:.1f} %" for a, b in zip(c[:-1], c[1:])] + [f"> {c[-1]:.1f} %"]
-    return out
+    """bin labels: the observed lower bound (pooled) of each bin in % of page area,
+    identical on both corpora; the top bin is open-ended"""
+    return ([f"0 – {BOUNDS[0]:.1f} %"]
+            + [f"{a:.1f} – {b:.1f} %" for a, b in zip(BOUNDS[:-1], BOUNDS[1:])]
+            + [f"> {BOUNDS[-1]:.1f} %"])
 
 
 def bins(v):
