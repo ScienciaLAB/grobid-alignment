@@ -29,14 +29,25 @@ SC = {tag: scores(f"{R}/data/fulltext-evaluation/{cdir}/output/paddle/raw-M",
 pooled = np.concatenate([[d["area_vis"] for d in sc.values()] for sc in SC.values()])
 CUTS = np.quantile(pooled, [0.25, 0.5, 0.75])
 EDGES = [-1, *CUTS, 9]
-LABELS = [f"< {CUTS[0]*100:.1f} %", f"{CUTS[0]*100:.1f} – {CUTS[1]*100:.1f} %",
-          f"{CUTS[1]*100:.1f} – {CUTS[2]*100:.1f} %", f"≥ {CUTS[2]*100:.1f} %"]
+
+
+def labels(v):
+    """bin labels as the observed area-share range of this corpus, in % of page area"""
+    out = []
+    for lo, hi in zip(EDGES[:-1], EDGES[1:]):
+        m = (v > lo) & (v <= hi)
+        out.append(f"{v[m].min()*100:.1f} – {v[m].max()*100:.1f} %" if m.any() else "(empty)")
+    return out
+
+
 print(f"pooled n={len(pooled)}; cuts (quartiles of the pooled visual-area share): "
       + " / ".join(f"{c*100:.1f} %" for c in CUTS))
 
 
 def bins(v):
     return [(v > lo) & (v <= hi) for lo, hi in zip(EDGES[:-1], EDGES[1:])]
+
+
 
 
 for tag, (cdir, sdir) in CORP.items():
@@ -54,8 +65,8 @@ for tag, (cdir, sdir) in CORP.items():
     print(f"\n===== {tag}: all systems, n={len(ids)} documents common to all systems")
     for metric, lbl in [("normalized_similarity", "NS"), ("wer", "WER")]:
         print(f"\n  {lbl}")
-        print(f"  {'bin':16s}{'n':>6s}" + "".join(f"{n:>11s}" for n, _ in SYSTEMS))
-        for lab, m in zip(LABELS, bins(v)):
+        print(f"  {'area share':16s}{'n':>6s}" + "".join(f"{n:>11s}" for n, _ in SYSTEMS))
+        for lab, m in zip(labels(v), bins(v)):
             sel = [i for i, k in zip(ids, m) if k]
             print(f"  {lab:16s}{len(sel):6d}" + "".join(f"{np.mean([sysd[n][i][metric] for i in sel]):11.4f}" for n, _ in SYSTEMS))
         print(f"  {'all':16s}{len(ids):6d}" + "".join(f"{np.mean([sysd[n][i][metric] for i in ids]):11.4f}" for n, _ in SYSTEMS))
@@ -66,8 +77,8 @@ for tag, (cdir, sdir) in CORP.items():
     v = np.array([sc[i]["area_vis"] for i in ids])
     ns0 = np.array([plain[i]["normalized_similarity"] for i in ids])
     print(f"\n===== {tag}: GROBID+PP gain over plain GROBID by detector, n={len(ids)}")
-    print(f"  {'bin':16s}{'n':>6s}{'plain NS':>10s}{'dNS L':>8s}{'dNS M':>8s}{'dNS S':>8s}{'plain WER':>11s}{'dWER L':>8s}{'d_z L':>7s}")
-    for lab, m in zip(LABELS, bins(v)):
+    print(f"  {'area share':16s}{'n':>6s}{'plain NS':>10s}{'dNS L':>8s}{'dNS M':>8s}{'dNS S':>8s}{'plain WER':>11s}{'dWER L':>8s}{'d_z L':>7s}")
+    for lab, m in zip(labels(v), bins(v)):
         sel = [i for i, k in zip(ids, m) if k]
         d = {a: np.array([arms[a][i]["normalized_similarity"] for i in sel]) - ns0[m] for a in "LMS"}
         dw = np.array([arms["L"][i]["wer"] for i in sel]) - np.array([plain[i]["wer"] for i in sel])
