@@ -53,7 +53,10 @@ def holm(p):
 
 def timing():
     print("===== Timing (this box: Xeon E5-2650 v4, 12c/24t, no GPU) =====\n")
-    for name, f in [("detector", "detector_timing.tsv"), ("GROBID stage", "grobid_timing.tsv")]:
+    for name, f in [
+        ("detector", "detector_timing.tsv"),
+        ("GROBID stage", "grobid_timing.tsv"),
+    ]:
         p = os.path.join(SP, f)
         if os.path.exists(p):
             print(f"-- {name} --")
@@ -87,29 +90,36 @@ def report(tag):
     for m in MODELS:
         ids &= set(rows[m][0]) & set(rows[m][1])
     ids = sorted(ids)
-    metrics = [(k, l, s, 0) for k, l, s in LEX] + [(k, l, s, 1) for k, l, s in STR]
+    metrics = [(k, label, s, 0) for k, label, s in LEX] + [
+        (k, label, s, 1) for k, label, s in STR
+    ]
     print(f"\n===== {tag}  (n = {len(ids)} documents) =====\n")
-    hdr = f"{'system':40s}" + "".join(f"{l:>9s}" for _, l, _, _ in metrics)
+    hdr = f"{'system':40s}" + "".join(f"{label:>9s}" for _, label, _, _ in metrics)
     print(hdr)
     print("-" * len(hdr))
     for name, (e, s) in ref.items():
         if e is None or s is None:
             continue
         row = f"{name:40s}"
-        for k, l, sign, which in metrics:
+        for k, label, sign, which in metrics:
             row += f"{(e if which == 0 else s)['aggregate'].get(k, float('nan')):9.4f}"
         print(row)
     vec = {}
     for m in MODELS:
         row = f"{'GROBID+PP ' + m + ' (this run)':40s}"
-        for k, l, sign, which in metrics:
+        for k, label, sign, which in metrics:
             src = rows[m][which]
-            v = np.array([src[i].get(k) if src[i].get(k) is not None else np.nan for i in ids], float)
+            v = np.array(
+                [src[i].get(k) if src[i].get(k) is not None else np.nan for i in ids],
+                float,
+            )
             vec[(m, k)] = v
             row += f"{np.nanmean(v):9.4f}"
         print(row)
-    print("\nPaired contrasts (Wilcoxon signed-rank, Holm within metric; d_z = Cohen's d_z)\n")
-    for k, l, sign, which in metrics:
+    print(
+        "\nPaired contrasts (Wilcoxon signed-rank, Holm within metric; d_z = Cohen's d_z)\n"
+    )
+    for k, label, sign, which in metrics:
         deltas, ps, dzs, ns = [], [], [], []
         for a, b, _ in CONTRASTS:
             x, y = vec[(a, k)], vec[(b, k)]
@@ -127,16 +137,21 @@ def report(tag):
                     ps.append(1.0)
                 dzs.append(d.mean() / d.std(ddof=1) if d.std(ddof=1) > 0 else 0.0)
         adj = holm(np.array(ps))
-        print(f"  {l} ({'higher better' if sign > 0 else 'lower better'})")
+        print(f"  {label} ({'higher better' if sign > 0 else 'lower better'})")
         for (a, b, name), d, p, dz, n in zip(CONTRASTS, deltas, adj, dzs, ns):
             star = "ns" if p >= 0.05 else ("better" if (d * sign) > 0 else "WORSE")
             print(f"    {name:8s} d={d:+.4f}  d_z={dz:+.3f}  p={p:.2e} {star:6s} n={n}")
         print()
 
     print("  Figures (caption-matched, threshold 0.70)")
-    print(f"    {'system':40s}{'P':>8s}{'R':>8s}{'F1':>8s}{'fidelity':>10s}{'TEI figs':>10s}")
-    for name, path in [("GROBID+PP L (projfix)", os.path.join(ABL, f"{tag}_grouped_figcap.json"))] + [
-        (f"GROBID+PP {m} (this run)", os.path.join(RES, f"{tag}_{m}_figcap.json")) for m in MODELS
+    print(
+        f"    {'system':40s}{'P':>8s}{'R':>8s}{'F1':>8s}{'fidelity':>10s}{'TEI figs':>10s}"
+    )
+    for name, path in [
+        ("GROBID+PP L (projfix)", os.path.join(ABL, f"{tag}_grouped_figcap.json"))
+    ] + [
+        (f"GROBID+PP {m} (this run)", os.path.join(RES, f"{tag}_{m}_figcap.json"))
+        for m in MODELS
     ]:
         fc = load(path)
         if fc is None or not fc.get("documents"):
@@ -148,7 +163,9 @@ def report(tag):
             f"{fc['by_kind']['all']['caption_fidelity_matched']:10.3f}{fc['tei_figures_all']:10d}"
         )
     print("\n  Tables (JATS label/caption matched)")
-    print(f"    {'system':40s}{'P':>8s}{'R':>8s}{'F1':>8s}{'gold':>8s}{'pred':>8s}{'matched':>9s}")
+    print(
+        f"    {'system':40s}{'P':>8s}{'R':>8s}{'F1':>8s}{'gold':>8s}{'pred':>8s}{'matched':>9s}"
+    )
     for m in MODELS:
         t = load(os.path.join(RES, f"{tag}_{m}_tables.json"))
         if t is None:

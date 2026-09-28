@@ -26,7 +26,7 @@ plain, typed = call(False), call(True)
 for name, t in [("plain", plain), ("typed", typed)]:
     print(
         f"{name:6s} md5={hashlib.md5(t.encode()).hexdigest()[:10]} "
-        f"figures={len(re.findall('<figure(?! type)', t))} tables={len(re.findall('<figure type=\"table\"', t))} "
+        f"figures={len(re.findall('<figure(?! type)', t))} tables={len(re.findall('<figure type="table"', t))} "
         f"body_chars={len(re.search('<body>(.*)</body>', t, re.S).group(1)) if '<body>' in t else 0}"
     )
 print("TYPED AREAS EFFECTIVE" if plain != typed else "NO EFFECT -- typedAreas ignored")
