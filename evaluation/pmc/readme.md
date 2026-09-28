@@ -11,7 +11,11 @@ Results (read these first):
 - Per-document JSONs: [`results/projfix/`](results/projfix/) (systems), [`results/projfix/ablation/`](results/projfix/ablation/) (component ablation), [`results/projfix/detector-size/`](results/projfix/detector-size/) (detector size, visual density)
 - Analyses: [component ablation](../../docs/component-ablation.md), [detector size and visual density](../../docs/detector-size.md)
 
-## Layout of the data submodule
+## Layout of the data bucket
+
+The data live in the Hugging Face bucket
+[`sciencialab/grobid-alignment-data`](https://huggingface.co/buckets/sciencialab/grobid-alignment-data),
+synced to `data/` (see [Getting started](../../README.md#getting-started)).
 
 ```
 data/sources/<corpus>/{pdf,jats,txt}                    source PDFs, JATS, reference text

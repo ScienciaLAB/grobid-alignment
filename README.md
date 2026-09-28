@@ -106,7 +106,7 @@ M6Doc training sets; 17 Bioinformatics PDFs are in GROBID's training collection
 - [Layout detection evaluation](evaluation/layout-evaluation/readme.md) — scoring the detectors on DocLayNet; [benchmark harness](evaluation/layout-evaluation/benchmark/README.md)
 - [OlmOCR-Bench](evaluation/olmo-bench/readme.md) — benchmark dataset and URL extraction
 - [lm-inference](https://github.com/ScienciaLAB/lm-inference) (submodule) — layout detection and caption merging locally; GPU systems via modal.com
-- [grobid-alignment-data](https://github.com/ScienciaLAB/grobid-alignment-data) (submodule `data/`) — source PDFs and JATS, every system's raw output and projected text, detector outputs and masks
+- [grobid-alignment-data](https://huggingface.co/buckets/sciencialab/grobid-alignment-data) (Hugging Face bucket, synced to `data/`) — source PDFs and JATS, every system's raw output and projected text, detector outputs and masks
 
 ### Working notes (chronological)
 
@@ -119,14 +119,26 @@ M6Doc training sets; 17 Bioinformatics PDFs are in GROBID's training collection
 
 ## Getting started
 
-This repo uses git submodules (`data/` for the datasets and outputs,
-`lm-inference/` for the detector and GPU inference code):
+This repo uses a git submodule (`lm-inference/` for the detector and GPU
+inference code):
 
 ```shell
 git clone git@github.com:ScienciaLAB/grobid-alignment.git
 cd grobid-alignment
 git submodule update --init --recursive
 ```
+
+The datasets and outputs live in the Hugging Face bucket
+[`sciencialab/grobid-alignment-data`](https://huggingface.co/buckets/sciencialab/grobid-alignment-data),
+which is synced to `data/` (about 23 GB):
+
+```shell
+pip install -U huggingface_hub
+hf buckets sync hf://buckets/sciencialab/grobid-alignment-data ./data
+```
+
+`--include` restricts the sync to a part of the bucket, e.g.
+`--include "sources/PMC_1943_lifescience/*"`.
 
 Create a Python environment and install the dependencies:
 

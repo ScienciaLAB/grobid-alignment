@@ -219,6 +219,10 @@ __marimo__/
 .codex-tmp/
 
 **/.DS_Store
+# datasets and outputs: synced from the Hugging Face bucket
+# sciencialab/grobid-alignment-data, not tracked here
+/data/
+
 # pdfalto build artifacts: the binaries themselves live in the GROBID branch
 # (grobidOrg/grobid pr/pdfalto-discard-clipped-text), not here
 pdfalto-bin-*.zip
