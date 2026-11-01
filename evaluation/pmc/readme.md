@@ -8,7 +8,7 @@ Results (read these first):
 
 - [Fulltext results](../../docs/evaluation/readme.md) — body text, structure, figures, tables, cost
 - [Significance reports](statistics/projfix/) — rankings, confidence intervals, pairwise tests
-- Per-document JSONs: [`results/projfix/`](results/projfix/) (systems), [`results/projfix/ablation/`](results/projfix/ablation/) (component ablation), [`results/projfix/detector-size/`](results/projfix/detector-size/) (detector size, visual density)
+- Per-document JSONs: [`results/projfix/`](results/projfix/) (systems), [`results/projfix/ablation/`](results/projfix/ablation/) (component ablation), [`results/projfix/detector-size/`](results/projfix/detector-size/) (detector size, visual density), [`results/projfix/page-break/`](results/projfix/page-break/) (page-break paragraph check)
 - Analyses: [component ablation](../../docs/component-ablation.md), [detector size and visual density](../../docs/detector-size.md)
 
 ## Layout of the data bucket

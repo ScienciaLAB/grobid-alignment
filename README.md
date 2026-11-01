@@ -115,6 +115,7 @@ M6Doc training sets; 17 Bioinformatics PDFs are in GROBID's training collection
 - [Figure fix](docs/figure_fix_2026-08-25.md) and [review response](docs/review_response_2026-08-25.md) (2026-08-25) — caption-anchored masks and typed/native figure reconciliation
 - [Cost benchmarks](docs/run-logs/cost_bench_grobid_full_2026-08-30.md) (2026-08-30) and [GROBID-full quality run](docs/run-logs/quality_grobid_full_2026-08-30.md)
 - [Projection fix](docs/projection_fix_2026-09-10.md) (2026-09-10) — the final reference-free projection rules
+- [Page breaks and the paragraph metrics](docs/page-break-paragraphs.md) (2026-11-01) — how much of the paragraph-precision lead is page-level output; large for Docling and dots.ocr, nil for MinerU, lead survives
 - [Repository cleanup plan](docs/repo_cleanup_plan.md)
 - Superseded results pages: [July 2026 stdlib numbers](docs/evaluation/history/results_2026-07_stdlib_emnlp.md), [August 2026 rapidfuzz recompute](docs/evaluation/history/reviewed_results_2026-08_rapidfuzz.md)
 
