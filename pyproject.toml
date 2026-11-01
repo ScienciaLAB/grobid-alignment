@@ -10,38 +10,41 @@ requires-python = ">=3.11"
 dependencies = [
     "PyMuPDF==1.23.8",
     "Pillow==10.1.0",
-    "opencv-python==4.8.1.78",
     "requests==2.31.0",
-    "dataclasses-json==0.6.1",
     "seaborn==0.13.2",
     "beautifulsoup4",
     "tqdm",
     "rouge-score",
     "scipy",
     "python-dotenv",
-    "grobid-client",
+    "grobid-client-python",
     "matplotlib",
     "pypdf",
     "pycocotools",
     "numpy>=1.24",
     "rapidfuzz>=3.0.0",
     "langdetect>=1.0.9",
-    "bertopic>=0.16",
-    "keybert>=0.8",
-    "sentence-transformers>=2.2",
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pre-commit",
+# topic modelling in evaluation/pmc/corpus_statistics (pulls in torch)
+corpus-stats = [
+    "bertopic>=0.16",
+    "keybert>=0.8",
+    "sentence-transformers>=2.2",
+    "scikit-learn",
+]
+test = [
     "pytest",
     "pytest-cov",
-    "pytest-runner",
     "pytest-xdist",
     "pytest-mock",
     "coverage",
-    "twine",
+]
+dev = [
+    "pre-commit",
     "ruff<0.16.0",
+    "twine",
 ]
 
 [tool.setuptools.packages.find]

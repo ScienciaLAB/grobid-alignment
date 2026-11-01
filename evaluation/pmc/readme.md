@@ -180,7 +180,7 @@ Figure-level significance: `run_figure_caption_eval.sh`,
 - Component ablation: `docs/run-logs/run_ablation_dl.sh`, analysis `docs/run-logs/analyse_ablation_dl.py`
 - Detector size (L / M / S): `docs/run-logs/detector-size/campaign.sh`, analysis `analyse.py` in the same directory
 - NS gain by visual density: `evaluation/pmc/ns_by_visual_density.py`, `visual_information_score.py`, `ns_by_visual_density_all_systems.py`
-- Corpus statistics: `evaluation/pmc/corpus_statistics/compute_corpus_statistics.py --xml-dir <jats> --name PMC_OA --output-dir evaluation/pmc/corpus_statistics/results/`
+- Corpus statistics: `evaluation/pmc/corpus_statistics/compute_corpus_statistics.py --xml-dir <jats> --name PMC_OA --output-dir evaluation/pmc/corpus_statistics/results/` (needs `pip install -e ".[corpus-stats]"` for the topic models)
 - Charts: `evaluation/pmc/charts.ipynb`
 
 ## Environment variables

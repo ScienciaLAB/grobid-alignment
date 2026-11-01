@@ -147,8 +147,12 @@ Create a Python environment and install the dependencies:
 ```shell
 python -m venv venv
 source venv/bin/activate
-pip install -e ".[dev]"
+pip install -e .
 ```
+
+Extras: `.[corpus-stats]` adds the topic models used by
+`evaluation/pmc/corpus_statistics` (pulls in torch), `.[test]` the pytest
+stack, `.[dev]` the linting tools.
 
 GROBID+PP needs a GROBID service built from the
 [`feature/add-ignore-areas-api`](https://github.com/kermitt2/grobid/tree/feature/add-ignore-areas-api)
