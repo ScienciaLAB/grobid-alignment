@@ -1,0 +1,66 @@
+{
+  "label": "MS Grobid-Indra",
+  "documents": 2595,
+  "tei_figures": 18685,
+  "tei_figures_all": 19116,
+  "tei_figures_captionless": 431,
+  "by_kind": {
+    "all": {
+      "gold_figures": 19415,
+      "recall@0.70": 0.768,
+      "recall@0.90": 0.6714,
+      "caption_fidelity_matched": 0.8659,
+      "mean_sim_all": 0.7698
+    },
+    "figure": {
+      "gold_figures": 19121,
+      "recall@0.70": 0.7684,
+      "recall@0.90": 0.6709,
+      "caption_fidelity_matched": 0.8657,
+      "mean_sim_all": 0.77
+    },
+    "scheme": {
+      "gold_figures": 294,
+      "recall@0.70": 0.7415,
+      "recall@0.90": 0.7007,
+      "caption_fidelity_matched": 0.8812,
+      "mean_sim_all": 0.7583
+    }
+  },
+  "prf_emitted": {
+    "0.70": {
+      "tp": 14911,
+      "fp": 4205,
+      "fn": 4504,
+      "precision": 0.78,
+      "recall": 0.768,
+      "f1": 0.774
+    },
+    "0.90": {
+      "tp": 13035,
+      "fp": 6081,
+      "fn": 6380,
+      "precision": 0.6819,
+      "recall": 0.6714,
+      "f1": 0.6766
+    }
+  },
+  "prf_captioned": {
+    "0.70": {
+      "tp": 14911,
+      "fp": 3774,
+      "fn": 4504,
+      "precision": 0.798,
+      "recall": 0.768,
+      "f1": 0.7827
+    },
+    "0.90": {
+      "tp": 13035,
+      "fp": 5650,
+      "fn": 6380,
+      "precision": 0.6976,
+      "recall": 0.6714,
+      "f1": 0.6843
+    }
+  }
+}
