@@ -34,6 +34,10 @@ corpus-stats = [
     "sentence-transformers>=2.2",
     "scikit-learn",
 ]
+# scan noise in evaluation/pmc/ocr/add_noise.py
+noise = [
+    "augraphy==8.2.6",
+]
 test = [
     "pytest",
     "pytest-cov",
