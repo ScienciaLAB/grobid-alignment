@@ -14,6 +14,7 @@ that GROBID can read. The method and results are in
 | `run_indra.py` | runs Indra on the scans |
 | `run_doctr.py` | runs docTR on the scans |
 | `text_layer.py` | writes the words of Indra or docTR on the scan as invisible text (used by `run_indra.py` and `run_doctr.py`) |
+| `evaluate_ocr.py` | compares OCR text with the ground truth: NS, WER and CER |
 
 ## Install
 
@@ -72,3 +73,35 @@ python evaluation/pmc/ocr/add_noise.py \
 ```
 
 The noisy PDFs are written to `data/sources/noisy_pdf/PMC_2595_chem_phy`.
+
+## Evaluate Indra on Arabic
+
+This test looks at the OCR text alone, without GROBID. The dataset comes from
+[`output/synthetic`](https://github.com/ScienciaLAB/arabic-papers/tree/main/output/synthetic)
+in the repository `ScienciaLAB/arabic-papers`. Put its files in
+`data/sources/synthetic_71_arabic`:
+
+| Folder or file | What it holds |
+|---|---|
+| `pdf/` | the 71 papers |
+| `txt/` | the ground truth, one `.txt` per PDF with the same name |
+| `json/` | the position and type of every line |
+| `manifest.csv` | the list of papers and how each one was made |
+
+From the repository root:
+
+```shell
+# 1. run Indra: one .txt per PDF
+indra-ocr data/sources/synthetic_71_arabic/pdf/*.pdf \
+  --format text --mode ocr --no-math \
+  --out data/output_ocr/synthetic_71_arabic/indra_txt
+
+# 2. compare with the ground truth
+python evaluation/pmc/ocr/evaluate_ocr.py \
+  data/sources/synthetic_71_arabic/txt \
+  data/output_ocr/synthetic_71_arabic/indra_txt \
+  --output evaluation/pmc/results/ocr/arabic_synthetic_Indra.json
+```
+
+Keep `--mode ocr`: without it, Indra may copy the text layer of the PDF instead of
+reading the page.
