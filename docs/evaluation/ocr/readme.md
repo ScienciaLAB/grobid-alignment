@@ -1,8 +1,16 @@
-# OCR evaluation: Tesseract and Indra on scanned PDFs
+# OCR evaluation: Tesseract, Indra and docTR on scanned PDFs
 
 Two OCR engines that run on CPU are compared, **Tesseract** and **Indra**, on the
 two PMC corpora: life science (LS, 1,943 papers, 22,445 pages) and chem/phys (MS,
 2,595 papers, 41,642 pages).
+
+A third engine, **docTR**, is much slower on CPU, so it was run on only 329 of the clean
+scans. It is compared with the other two on those same papers.
+
+- [Results on clean scans](#results): Tesseract and Indra, all papers
+- [docTR](#doctr-on-a-part-of-the-clean-scans): all three engines, 329 papers
+- [Noisy scans](#noisy-scans): Tesseract and Indra, all papers
+- [Arabic](#arabic-indra-only): Indra only, 71 papers
 
 ## Method
 
@@ -130,3 +138,294 @@ and the layout detector are not included.
 **What we found**
 
 - Indra is 2.7 times faster than Tesseract on both corpora.
+
+## docTR on a part of the clean scans
+
+docTR (`python-doctr` 1.2.0, with its layout model and reading order on) is much slower on
+CPU, so it was run on only a part of the clean scans: 152 LS and 177 MS papers. All three
+engines are compared here **on these same papers**.
+
+| Corpus | System | OCR | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|---|
+| LS | GROBID | Tesseract | 0.863 | 0.193 | 0.155 | 0.733 | 0.737 | 0.806 | 0.758 |
+|  |  | Indra | **0.900** | **0.140** | **0.116** | **0.764** | **0.788** | **0.835** | **0.778** |
+|  |  | docTR | 0.835 | 0.219 | 0.177 | 0.700 | 0.640 | 0.720 | 0.719 |
+| LS | GROBID+PP | Tesseract | 0.916 | 0.113 | 0.088 | 0.753 | 0.792 | 0.843 | 0.805 |
+|  |  | Indra | **0.933** | **0.092** | **0.073** | **0.771** | **0.829** | **0.853** | **0.825** |
+|  |  | docTR | 0.870 | 0.167 | 0.134 | 0.716 | 0.680 | 0.751 | 0.791 |
+| MS | GROBID | Tesseract | 0.871 | 0.174 | 0.134 | 0.771 | 0.734 | 0.768 | 0.892 |
+|  |  | Indra | 0.850 | 0.177 | 0.154 | 0.767 | **0.814** | **0.779** | **0.908** |
+|  |  | docTR | **0.877** | **0.152** | **0.127** | **0.784** | 0.743 | 0.762 | 0.879 |
+| MS | GROBID+PP | Tesseract | 0.906 | 0.117 | 0.095 | 0.787 | 0.794 | **0.851** | **0.928** |
+|  |  | Indra | 0.876 | 0.146 | 0.125 | 0.787 | **0.855** | 0.842 | **0.928** |
+|  |  | docTR | **0.909** | **0.111** | **0.092** | **0.808** | 0.794 | 0.842 | 0.923 |
+
+**What we found**
+
+- On LS, docTR is the weakest of the three on every metric. With GROBID+PP, its NS is 0.870,
+  against 0.916 with Tesseract and 0.933 with Indra.
+- On MS, docTR and Tesseract give about the same text: the difference in NS is within the
+  margin of error.
+- On MS, docTR has a better mean NS than Indra, but only because of a few papers. With
+  GROBID, Indra falls below 0.5 on 13 of the 177 papers, against 4 for docTR. On the
+  typical paper Indra is still slightly better (median NS 0.917 against 0.908).
+
+## Noisy scans
+
+The scans above are clean. Here the same scans get one noise per paper, and the same
+steps are run again, on the same papers, for both OCR engines and both corpora.
+
+### Noises
+
+The papers are split at random into seven equal groups, one noise each (277 or 278 LS
+papers, 370 or 371 MS papers). The noises are added by
+[`add_noise.py`](../../../evaluation/pmc/ocr/add_noise.py), which also holds the settings.
+
+| Noise | What it looks like | Made with |
+|---|---|---|
+| BadPhotoCopy | dirty photocopy specks | Augraphy |
+| ShadowCast | a shadow on one side of the page | Augraphy |
+| LightingGradient | uneven light, one part darker | Augraphy |
+| DirtyDrum | thin dirty lines from the copier | Augraphy |
+| Letterpress | ink faded in patches | Augraphy |
+| BleedThrough | the back of the page showing through | Augraphy |
+| Geometric | page rotated by 1 to 2 degrees | OpenCV |
+
+For GROBID+PP, the layout boxes are detected on the noisy pages themselves
+(PP-DocLayout-L), not taken from the original PDFs.
+
+### All noises together (LS, Tesseract)
+
+1,943 papers for both systems; text and structure are means over 1,926, as above.
+
+| Metric | GROBID clean | GROBID noisy | GROBID+PP clean | GROBID+PP noisy |
+|---|---|---|---|---|
+| NS ↑ | 0.849 | 0.740 | 0.895 | 0.771 |
+| WER ↓ | 0.206 | 0.351 | 0.135 | 0.297 |
+| CER ↓ | 0.167 | 0.273 | 0.109 | 0.234 |
+| Sec F1 ↑ | 0.731 | 0.594 | 0.745 | 0.601 |
+| Para P ↑ | 0.721 | 0.645 | 0.775 | 0.689 |
+| Para R ↑ | 0.797 | 0.634 | 0.825 | 0.651 |
+| Figures F1 ↑ | 0.505 | 0.362 | 0.635 | 0.450 |
+| Tables F1 ↑ | 0.790 | 0.672 | 0.805 | 0.671 |
+
+### All noises together (LS, Indra)
+
+1,943 papers for both systems; text and structure are means over 1,926, as above.
+
+| Metric | GROBID clean | GROBID noisy | GROBID+PP clean | GROBID+PP noisy |
+|---|---|---|---|---|
+| NS ↑ | 0.888 | 0.878 | 0.919 | 0.902 |
+| WER ↓ | 0.147 | 0.164 | 0.106 | 0.129 |
+| CER ↓ | 0.122 | 0.133 | 0.085 | 0.102 |
+| Sec F1 ↑ | 0.751 | 0.693 | 0.761 | 0.701 |
+| Para P ↑ | 0.773 | 0.741 | 0.819 | 0.783 |
+| Para R ↑ | 0.825 | 0.799 | 0.846 | 0.810 |
+| Figures F1 ↑ | 0.587 | 0.541 | 0.691 | 0.622 |
+| Tables F1 ↑ | 0.826 | 0.813 | 0.828 | 0.794 |
+
+### Per noise (LS, Tesseract, GROBID)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.835 → 0.522 | 0.216 → 0.533 | 0.180 → 0.479 | 0.732 → 0.426 | 0.717 → 0.562 | 0.785 → 0.387 | 0.547 → 0.246 | 0.778 → 0.499 |
+| ShadowCast | 0.865 → 0.612 | 0.183 → 0.450 | 0.149 → 0.391 | 0.741 → 0.468 | 0.730 → 0.544 | 0.798 → 0.439 | 0.500 → 0.241 | 0.781 → 0.639 |
+| LightingGradient | 0.857 → 0.762 | 0.193 → 0.286 | 0.157 → 0.242 | 0.732 → 0.610 | 0.720 → 0.656 | 0.803 → 0.637 | 0.482 → 0.336 | 0.774 → 0.555 |
+| DirtyDrum | 0.847 → 0.798 | 0.210 → 0.312 | 0.170 → 0.235 | 0.734 → 0.610 | 0.731 → 0.651 | 0.811 → 0.698 | 0.506 → 0.376 | 0.805 → 0.692 |
+| Geometric | 0.850 → 0.821 | 0.206 → 0.397 | 0.166 → 0.196 | 0.726 → 0.668 | 0.717 → 0.698 | 0.800 → 0.759 | 0.524 → 0.439 | 0.793 → 0.782 |
+| Letterpress | 0.833 → 0.810 | 0.228 → 0.277 | 0.186 → 0.210 | 0.725 → 0.654 | 0.714 → 0.681 | 0.785 → 0.727 | 0.493 → 0.369 | 0.795 → 0.678 |
+| BleedThrough | 0.856 → 0.854 | 0.202 → 0.203 | 0.160 → 0.161 | 0.724 → 0.725 | 0.716 → 0.723 | 0.794 → 0.795 | 0.484 → 0.487 | 0.803 → 0.806 |
+
+### Per noise (LS, Tesseract, GROBID+PP)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.880 → 0.513 | 0.150 → 0.531 | 0.126 → 0.488 | 0.748 → 0.419 | 0.773 → 0.583 | 0.818 → 0.384 | 0.612 → 0.218 | 0.823 → 0.478 |
+| ShadowCast | 0.909 → 0.639 | 0.119 → 0.409 | 0.095 → 0.362 | 0.759 → 0.475 | 0.780 → 0.584 | 0.832 → 0.454 | 0.634 → 0.331 | 0.809 → 0.608 |
+| LightingGradient | 0.901 → 0.785 | 0.127 → 0.248 | 0.101 → 0.216 | 0.745 → 0.612 | 0.778 → 0.701 | 0.833 → 0.656 | 0.640 → 0.411 | 0.749 → 0.518 |
+| DirtyDrum | 0.898 → 0.839 | 0.134 → 0.232 | 0.106 → 0.176 | 0.744 → 0.615 | 0.775 → 0.692 | 0.833 → 0.711 | 0.647 → 0.486 | 0.813 → 0.677 |
+| Geometric | 0.901 → 0.868 | 0.129 → 0.326 | 0.103 → 0.138 | 0.739 → 0.681 | 0.776 → 0.752 | 0.826 → 0.788 | 0.639 → 0.560 | 0.843 → 0.816 |
+| Letterpress | 0.884 → 0.855 | 0.147 → 0.201 | 0.121 → 0.150 | 0.742 → 0.666 | 0.770 → 0.737 | 0.818 → 0.748 | 0.644 → 0.481 | 0.798 → 0.748 |
+| BleedThrough | 0.895 → 0.896 | 0.136 → 0.134 | 0.109 → 0.108 | 0.740 → 0.740 | 0.771 → 0.776 | 0.817 → 0.819 | 0.628 → 0.632 | 0.805 → 0.819 |
+
+### Per noise (LS, Indra, GROBID)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.879 → 0.874 | 0.156 → 0.168 | 0.132 → 0.136 | 0.758 → 0.728 | 0.769 → 0.728 | 0.814 → 0.789 | 0.606 → 0.556 | 0.806 → 0.786 |
+| ShadowCast | 0.903 → 0.901 | 0.130 → 0.131 | 0.106 → 0.107 | 0.765 → 0.762 | 0.785 → 0.784 | 0.830 → 0.830 | 0.574 → 0.559 | 0.825 → 0.839 |
+| LightingGradient | 0.894 → 0.898 | 0.141 → 0.136 | 0.117 → 0.112 | 0.748 → 0.746 | 0.768 → 0.772 | 0.828 → 0.830 | 0.572 → 0.574 | 0.800 → 0.812 |
+| DirtyDrum | 0.889 → 0.846 | 0.147 → 0.217 | 0.123 → 0.168 | 0.757 → 0.651 | 0.782 → 0.688 | 0.836 → 0.754 | 0.580 → 0.475 | 0.819 → 0.753 |
+| Geometric | 0.889 → 0.882 | 0.147 → 0.156 | 0.122 → 0.127 | 0.736 → 0.728 | 0.771 → 0.747 | 0.821 → 0.817 | 0.594 → 0.535 | 0.833 → 0.818 |
+| Letterpress | 0.877 → 0.879 | 0.162 → 0.160 | 0.135 → 0.132 | 0.753 → 0.748 | 0.771 → 0.775 | 0.820 → 0.818 | 0.595 → 0.590 | 0.832 → 0.826 |
+| BleedThrough | 0.889 → 0.864 | 0.147 → 0.183 | 0.121 → 0.150 | 0.740 → 0.491 | 0.766 → 0.693 | 0.826 → 0.755 | 0.591 → 0.507 | 0.863 → 0.849 |
+
+### Per noise (LS, Indra, GROBID+PP)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.909 → 0.852 | 0.116 → 0.180 | 0.095 → 0.151 | 0.766 → 0.715 | 0.819 → 0.757 | 0.838 → 0.757 | 0.689 → 0.442 | 0.844 → 0.727 |
+| ShadowCast | 0.935 → 0.934 | 0.089 → 0.089 | 0.068 → 0.069 | 0.777 → 0.773 | 0.825 → 0.824 | 0.854 → 0.853 | 0.695 → 0.692 | 0.832 → 0.837 |
+| LightingGradient | 0.925 → 0.927 | 0.101 → 0.096 | 0.078 → 0.075 | 0.756 → 0.755 | 0.821 → 0.821 | 0.851 → 0.854 | 0.687 → 0.696 | 0.774 → 0.781 |
+| DirtyDrum | 0.921 → 0.874 | 0.105 → 0.176 | 0.084 → 0.132 | 0.768 → 0.660 | 0.823 → 0.728 | 0.855 → 0.763 | 0.703 → 0.524 | 0.832 → 0.719 |
+| Geometric | 0.920 → 0.918 | 0.106 → 0.109 | 0.085 → 0.085 | 0.748 → 0.745 | 0.818 → 0.799 | 0.842 → 0.833 | 0.685 → 0.674 | 0.859 → 0.844 |
+| Letterpress | 0.909 → 0.909 | 0.118 → 0.119 | 0.095 → 0.095 | 0.761 → 0.761 | 0.817 → 0.816 | 0.839 → 0.838 | 0.700 → 0.699 | 0.814 → 0.812 |
+| BleedThrough | 0.917 → 0.900 | 0.108 → 0.133 | 0.087 → 0.106 | 0.751 → 0.502 | 0.814 → 0.738 | 0.843 → 0.771 | 0.677 → 0.637 | 0.846 → 0.837 |
+
+**What we found (LS)**
+
+- Indra holds up much better than Tesseract. With GROBID, noise lowers NS by 0.010 with
+  Indra (0.888 to 0.878) and by 0.109 with Tesseract (0.849 to 0.740). With GROBID+PP,
+  NS on noisy pages is 0.902 with Indra and 0.771 with Tesseract.
+- The two noises that hurt Tesseract most, BadPhotoCopy and ShadowCast, barely change the
+  text with Indra: with GROBID, NS drops by 0.005 and 0.002, against 0.313 and 0.253.
+- Indra is weakest on DirtyDrum and BleedThrough. On BleedThrough its text is still
+  slightly better than Tesseract's, but it loses many headings: with GROBID, Sec F1 falls
+  from 0.740 to 0.491, while Tesseract stays at 0.725 and is almost unaffected by this
+  noise. Paragraph scores are also lower than Tesseract's there. In the three papers we
+  looked at, Indra also reads the faint text from the back of the page and adds it to the
+  headings ("Introduction notou born"), so they no longer match.
+- On noisy pages GROBID+PP still gives better text and finds more figures than GROBID
+  alone, with both engines.
+- BadPhotoCopy is the one noise where GROBID+PP gives worse text than GROBID alone: NS is
+  0.852 against 0.874 with Indra, and 0.513 against 0.522 with Tesseract. It also finds
+  fewer figures there (F1 0.442 against 0.556 with Indra).
+
+### All noises together (MS, Tesseract)
+
+2,595 papers for both systems.
+
+| Metric | GROBID clean | GROBID noisy | GROBID+PP clean | GROBID+PP noisy |
+|---|---|---|---|---|
+| NS ↑ | 0.870 | 0.742 | 0.910 | 0.765 |
+| WER ↓ | 0.177 | 0.351 | 0.113 | 0.306 |
+| CER ↓ | 0.135 | 0.262 | 0.090 | 0.236 |
+| Sec F1 ↑ | 0.773 | 0.632 | 0.795 | 0.648 |
+| Para P ↑ | 0.715 | 0.635 | 0.782 | 0.689 |
+| Para R ↑ | 0.755 | 0.592 | 0.843 | 0.649 |
+| Figures F1 ↑ | 0.710 | 0.548 | 0.799 | 0.611 |
+| Tables F1 ↑ | 0.885 | 0.813 | 0.889 | 0.771 |
+
+### Per noise (MS, Tesseract, GROBID)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.862 → 0.471 | 0.183 → 0.580 | 0.142 → 0.531 | 0.785 → 0.427 | 0.706 → 0.486 | 0.743 → 0.299 | 0.717 → 0.316 | 0.881 → 0.630 |
+| ShadowCast | 0.877 → 0.621 | 0.170 → 0.436 | 0.127 → 0.380 | 0.772 → 0.479 | 0.713 → 0.497 | 0.762 → 0.383 | 0.718 → 0.371 | 0.884 → 0.754 |
+| LightingGradient | 0.856 → 0.738 | 0.190 → 0.304 | 0.148 → 0.264 | 0.767 → 0.642 | 0.713 → 0.640 | 0.737 → 0.568 | 0.711 → 0.518 | 0.876 → 0.757 |
+| DirtyDrum | 0.868 → 0.830 | 0.180 → 0.257 | 0.137 → 0.179 | 0.763 → 0.654 | 0.713 → 0.653 | 0.763 → 0.675 | 0.700 → 0.601 | 0.901 → 0.882 |
+| Geometric | 0.882 → 0.812 | 0.163 → 0.486 | 0.122 → 0.192 | 0.776 → 0.698 | 0.726 → 0.736 | 0.768 → 0.724 | 0.707 → 0.597 | 0.868 → 0.859 |
+| Letterpress | 0.870 → 0.856 | 0.178 → 0.210 | 0.134 → 0.149 | 0.776 → 0.753 | 0.722 → 0.736 | 0.753 → 0.742 | 0.696 → 0.655 | 0.889 → 0.863 |
+| BleedThrough | 0.872 → 0.865 | 0.176 → 0.186 | 0.133 → 0.141 | 0.775 → 0.772 | 0.711 → 0.698 | 0.761 → 0.756 | 0.718 → 0.717 | 0.895 → 0.891 |
+
+### Per noise (MS, Tesseract, GROBID+PP)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.901 → 0.465 | 0.123 → 0.573 | 0.100 → 0.536 | 0.804 → 0.435 | 0.773 → 0.522 | 0.831 → 0.313 | 0.796 → 0.311 | 0.898 → 0.554 |
+| ShadowCast | 0.918 → 0.645 | 0.104 → 0.396 | 0.082 → 0.355 | 0.796 → 0.498 | 0.784 → 0.542 | 0.854 → 0.420 | 0.800 → 0.465 | 0.888 → 0.729 |
+| LightingGradient | 0.896 → 0.758 | 0.128 → 0.270 | 0.105 → 0.243 | 0.790 → 0.657 | 0.782 → 0.682 | 0.825 → 0.617 | 0.804 → 0.575 | 0.881 → 0.704 |
+| DirtyDrum | 0.912 → 0.836 | 0.111 → 0.218 | 0.089 → 0.166 | 0.779 → 0.654 | 0.776 → 0.706 | 0.848 → 0.707 | 0.792 → 0.645 | 0.902 → 0.756 |
+| Geometric | 0.920 → 0.849 | 0.102 → 0.429 | 0.080 → 0.152 | 0.799 → 0.722 | 0.788 → 0.797 | 0.851 → 0.804 | 0.797 → 0.695 | 0.878 → 0.872 |
+| Letterpress | 0.909 → 0.895 | 0.115 → 0.144 | 0.091 → 0.106 | 0.798 → 0.772 | 0.786 → 0.801 | 0.842 → 0.829 | 0.796 → 0.759 | 0.883 → 0.882 |
+| BleedThrough | 0.916 → 0.910 | 0.106 → 0.113 | 0.085 → 0.091 | 0.799 → 0.800 | 0.781 → 0.773 | 0.848 → 0.851 | 0.808 → 0.805 | 0.892 → 0.891 |
+
+### All noises together (MS, Indra)
+
+2,595 papers for both systems.
+
+| Metric | GROBID clean | GROBID noisy | GROBID+PP clean | GROBID+PP noisy |
+|---|---|---|---|---|
+| NS ↑ | 0.892 | 0.876 | 0.916 | 0.889 |
+| WER ↓ | 0.135 | 0.164 | 0.105 | 0.145 |
+| CER ↓ | 0.111 | 0.132 | 0.084 | 0.115 |
+| Sec F1 ↑ | 0.777 | 0.722 | 0.799 | 0.737 |
+| Para P ↑ | 0.825 | 0.780 | 0.865 | 0.816 |
+| Para R ↑ | 0.798 | 0.769 | 0.868 | 0.825 |
+| Figures F1 ↑ | 0.774 | 0.733 | 0.866 | 0.797 |
+| Tables F1 ↑ | 0.862 | 0.846 | 0.890 | 0.856 |
+
+### Per noise (MS, Indra, GROBID)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.889 → 0.880 | 0.137 → 0.150 | 0.115 → 0.122 | 0.778 → 0.770 | 0.826 → 0.774 | 0.790 → 0.759 | 0.796 → 0.768 | 0.868 → 0.860 |
+| ShadowCast | 0.902 → 0.904 | 0.125 → 0.124 | 0.102 → 0.100 | 0.775 → 0.776 | 0.827 → 0.829 | 0.807 → 0.809 | 0.784 → 0.791 | 0.861 → 0.856 |
+| LightingGradient | 0.882 → 0.887 | 0.145 → 0.140 | 0.122 → 0.117 | 0.773 → 0.782 | 0.821 → 0.831 | 0.790 → 0.793 | 0.773 → 0.773 | 0.852 → 0.850 |
+| DirtyDrum | 0.882 → 0.838 | 0.146 → 0.212 | 0.121 → 0.166 | 0.756 → 0.638 | 0.808 → 0.669 | 0.784 → 0.679 | 0.754 → 0.627 | 0.881 → 0.834 |
+| Geometric | 0.908 → 0.898 | 0.119 → 0.140 | 0.096 → 0.107 | 0.793 → 0.779 | 0.846 → 0.823 | 0.819 → 0.795 | 0.774 → 0.722 | 0.839 → 0.810 |
+| Letterpress | 0.894 → 0.898 | 0.133 → 0.129 | 0.109 → 0.104 | 0.788 → 0.784 | 0.833 → 0.844 | 0.797 → 0.797 | 0.763 → 0.760 | 0.866 → 0.853 |
+| BleedThrough | 0.890 → 0.825 | 0.137 → 0.254 | 0.113 → 0.203 | 0.779 → 0.524 | 0.814 → 0.691 | 0.797 → 0.748 | 0.773 → 0.702 | 0.868 → 0.853 |
+
+### Per noise (MS, Indra, GROBID+PP)
+
+Clean → noisy, on the same papers.
+
+| Noise | NS ↑ | WER ↓ | CER ↓ | Sec F1 ↑ | Para P ↑ | Para R ↑ | Figures F1 ↑ | Tables F1 ↑ |
+|---|---|---|---|---|---|---|---|---|
+| BadPhotoCopy | 0.908 → 0.869 | 0.115 → 0.157 | 0.094 → 0.132 | 0.797 → 0.775 | 0.858 → 0.802 | 0.860 → 0.792 | 0.864 → 0.681 | 0.900 → 0.829 |
+| ShadowCast | 0.928 → 0.931 | 0.092 → 0.090 | 0.072 → 0.070 | 0.800 → 0.803 | 0.874 → 0.877 | 0.882 → 0.891 | 0.873 → 0.883 | 0.892 → 0.894 |
+| LightingGradient | 0.906 → 0.911 | 0.116 → 0.111 | 0.095 → 0.090 | 0.797 → 0.804 | 0.862 → 0.871 | 0.856 → 0.866 | 0.873 → 0.885 | 0.884 → 0.883 |
+| DirtyDrum | 0.904 → 0.830 | 0.118 → 0.212 | 0.096 → 0.171 | 0.774 → 0.636 | 0.846 → 0.709 | 0.854 → 0.705 | 0.855 → 0.670 | 0.901 → 0.762 |
+| Geometric | 0.934 → 0.922 | 0.088 → 0.110 | 0.067 → 0.080 | 0.810 → 0.806 | 0.885 → 0.860 | 0.886 → 0.855 | 0.869 → 0.822 | 0.878 → 0.874 |
+| Letterpress | 0.918 → 0.920 | 0.103 → 0.102 | 0.082 → 0.080 | 0.809 → 0.808 | 0.875 → 0.884 | 0.871 → 0.878 | 0.864 → 0.867 | 0.884 → 0.898 |
+| BleedThrough | 0.917 → 0.838 | 0.104 → 0.231 | 0.083 → 0.184 | 0.805 → 0.528 | 0.858 → 0.710 | 0.868 → 0.785 | 0.864 → 0.790 | 0.890 → 0.860 |
+
+**What we found (MS)**
+
+- Indra holds up much better than Tesseract, as on LS. With GROBID, noise lowers NS by
+  0.016 with Indra (0.892 to 0.876) and by 0.128 with Tesseract (0.870 to 0.742). With
+  GROBID+PP, NS on noisy pages is 0.889 with Indra and 0.765 with Tesseract.
+- BadPhotoCopy and ShadowCast are again the worst noises for Tesseract. With GROBID, Indra
+  loses 0.009 NS on BadPhotoCopy and nothing on ShadowCast.
+- Indra is weakest on BleedThrough and DirtyDrum, as on LS. BleedThrough is the one noise
+  where Tesseract is clearly better: with GROBID, NS is 0.865 with Tesseract and 0.825 with
+  Indra, and Sec F1 is 0.772 and 0.524. On DirtyDrum the two are close.
+- On noisy pages GROBID+PP still gives better text and finds more figures than GROBID
+  alone, with both engines.
+
+## Arabic: Indra only
+
+Indra's documentation lists Arabic among its supported languages. Here we evaluate only indra on arabic synthetic daat. Only the OCR text is evaluated: GROBID is not used,
+and no other OCR engine was run.
+
+**Data.** 71 synthetic Arabic papers with their exact text,
+from [`ScienciaLAB/arabic-papers`](https://github.com/ScienciaLAB/arabic-papers/tree/main/output/synthetic).
+They also contain some English (abstracts, references, emails).
+
+**OCR.** `indra-ocr` 1.3.1, default model, maths off, 200 dpi (its default). The papers are
+read as page images (`--mode ocr`), because the text layer of many of these PDFs is broken
+on purpose.
+
+**Scoring.** The text of each paper is compared with its ground truth, in reading order.
+Letters, vowel marks and punctuation all count.
+
+| Data | OCR | NS ↑ | WER ↓ | CER ↓ |
+|---|---|---|---|---|
+| Arabic synthetic, 71 papers | Indra | 0.944 | 0.109 | 0.056 |
+
+**What we found**
+
+- Indra reads Arabic well, with about 6 character errors per
+  100 characters and 11 word errors per 100 words.
+- Its main weakness is column order. In five two-column papers, the left column of page 2
+  is read before the right one, although Arabic starts on the right. The words are mostly
+  read correctly, but the scores of these papers are much worse (CER 0.15 to 0.45).
+- The most common reading error is a lost hamza (`أ` or `إ` read as `ا`), more than 800
+  times. Short vowel marks are also often dropped.
+
+The commands are in [`evaluation/pmc/ocr`](../../../evaluation/pmc/ocr/README.md#evaluate-indra-on-arabic).
