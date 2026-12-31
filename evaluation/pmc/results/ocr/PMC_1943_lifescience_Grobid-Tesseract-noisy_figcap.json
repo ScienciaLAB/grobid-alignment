@@ -1,0 +1,66 @@
+{
+  "label": "LS Grobid-Tesseract-noisy",
+  "documents": 1943,
+  "tei_figures": 7063,
+  "tei_figures_all": 7288,
+  "tei_figures_captionless": 225,
+  "by_kind": {
+    "all": {
+      "gold_figures": 7025,
+      "recall@0.70": 0.3688,
+      "recall@0.90": 0.2921,
+      "caption_fidelity_matched": 0.5776,
+      "mean_sim_all": 0.4342
+    },
+    "figure": {
+      "gold_figures": 6976,
+      "recall@0.70": 0.3693,
+      "recall@0.90": 0.2927,
+      "caption_fidelity_matched": 0.5781,
+      "mean_sim_all": 0.4344
+    },
+    "scheme": {
+      "gold_figures": 49,
+      "recall@0.70": 0.3061,
+      "recall@0.90": 0.2041,
+      "caption_fidelity_matched": 0.5136,
+      "mean_sim_all": 0.4088
+    }
+  },
+  "prf_emitted": {
+    "0.70": {
+      "tp": 2591,
+      "fp": 4697,
+      "fn": 4434,
+      "precision": 0.3555,
+      "recall": 0.3688,
+      "f1": 0.362
+    },
+    "0.90": {
+      "tp": 2052,
+      "fp": 5236,
+      "fn": 4973,
+      "precision": 0.2816,
+      "recall": 0.2921,
+      "f1": 0.2867
+    }
+  },
+  "prf_captioned": {
+    "0.70": {
+      "tp": 2591,
+      "fp": 4472,
+      "fn": 4434,
+      "precision": 0.3668,
+      "recall": 0.3688,
+      "f1": 0.3678
+    },
+    "0.90": {
+      "tp": 2052,
+      "fp": 5011,
+      "fn": 4973,
+      "precision": 0.2905,
+      "recall": 0.2921,
+      "f1": 0.2913
+    }
+  }
+}

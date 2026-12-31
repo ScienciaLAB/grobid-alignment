@@ -1,0 +1,2068 @@
+{
+  "aggregate": {
+    "total_documents": 152,
+    "total_gt_tables": 323,
+    "total_pred_tables": 197,
+    "matched_by_label": 180,
+    "matched_by_caption": 7,
+    "total_matched": 187,
+    "unmatched_gt": 136,
+    "unmatched_pred": 10,
+    "table_recall": 0.5789,
+    "table_precision": 0.9492,
+    "table_f1": 0.7192,
+    "docs_perfect_match": 76,
+    "perfect_match_rate": 0.5,
+    "n_failed": 0
+  },
+  "per_doc": [
+    {
+      "file": "AAPS_J_2011_Mar_9_13(2)_230-239_12248_2011_Article_9260",
+      "gt_tables": 5,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 5,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a0I",
+        "Table\u00a0II",
+        "Table\u00a0III",
+        "Table\u00a0IV",
+        "Table\u00a0V"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "ACS_Chem_Neurosci_2011_Apr_20_2(4)_223-230_cn200003f",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "AIDS_Behav_2011_May_7_15(4)_862-868_10461_2010_Article_9772",
+      "gt_tables": 5,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a04"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "AIDS_Care_2011_Feb_9_23(2)_237-244_caic23-237",
+      "gt_tables": 5,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 5."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "AIDS_Res_Ther_2011_May_16_8_18_1742-6405-8-18",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "AIDS_Res_Treat_2011_Nov_29_2011_738271_ART2011-738271",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "AJOB_Neurosci_2011_Jan_18_2(1)_45-46_uabn2-45",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "AMIA_Summits_Transl_Sci_Proc_2010_Mar_1_2010_76-80_amia-s2010_cri_076",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        ""
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "APMIS_2011_Feb_119(2)_111-118_apm0119-0111",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "ASN_Neuro_2011_Mar_24_3(1)_e00053_an003e053",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Abdom_Imaging_2011_Jun_26_36(3)_264-272_261_2011_Article_9685",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acad_Emerg_Med_2008_Apr_15(4)_305-313_acem0015-0305",
+      "gt_tables": 3,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1",
+        "Table 3"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acc_Chem_Res_2010_May_18_43(5)_673-683_ar900286y",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Accid_Anal_Prev_2011_May_43(3)_1062-1067_main",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Anaesthesiol_Scand_2011_Jan_55(1)_39-45_aas0055-0039",
+      "gt_tables": 5,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 3,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 2",
+        "Table 5",
+        "Table 4"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Biotheor_2011_Mar_21_59(1)_29-51_10441_2010_Article_9096",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Crystallogr_D_Biol_Crystallogr_2011_May_1_67(Pt_5)_463-470_d-67-00463",
+      "gt_tables": 4,
+      "pred_tables": 2,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 4,
+      "unmatched_pred": 2,
+      "missing_tables": [
+        "Table 1",
+        "Table 2",
+        "Table 3",
+        "Table 4"
+      ],
+      "extra_tables": [
+        "Table 1 (",
+        "Table 4 ("
+      ]
+    },
+    {
+      "file": "Acta_Crystallogr_Sect_E_Struct_Rep_Online_2011_May_7_67(Pt_6)_o1363-o1364_e-67-o1363",
+      "gt_tables": 9,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 9,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Crystallogr_Sect_F_Struct_Biol_Cryst_Commun_2011_Feb_23_67(Pt_3)_344-348_f-67-00344",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Diabetol_2011_Mar_21_48(1)_71-77_592_2010_Article_220",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Histochem_Cytochem_2011_Jun_29_44(3)_155-158_ahc-044-155",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Mater_2010_Oct_58(17)_5631-5638_main",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Neuropathol_2011_May_3_121(5)_623-634_401_2011_Article_805",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Obstet_Gynecol_Scand_2010_Jul_5_89(7)_975-979_sobs89-975",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Oncol_2011_Jun_16_50(5)_621-629_sonc50-621",
+      "gt_tables": 3,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 3,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II",
+        "Table III"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Orthop_2010_Jun_21_81(3)_405-406_ORT-1745-3674-81-405",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Otolaryngol_2011_May_3_131(5)_469-473_soto131-469",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Paediatr_2011_May_100(5)_653-660_apa0100-0653",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Physiol_(Oxf)_2011_Jul_202(3)_379-385_apha0202-0379",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Psychiatr_Scand_2009_Oct_120(4)_329-331_acp0120-0329",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Psychol_(Amst)_2010_Nov_135(3)_293-301_main",
+      "gt_tables": 6,
+      "pred_tables": 5,
+      "matched_by_label": 5,
+      "matched_by_caption": 0,
+      "total_matched": 5,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a02"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Radiol_2010_Nov_16_51(9)_982-989_srad51-982",
+      "gt_tables": 4,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Theriol_(Warsz)_2011_Jul_29_56(3)_239-253_13364_2010_Article_23",
+      "gt_tables": 3,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01",
+        "Table\u00a02"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Trop_2008_Sep_107(3)_230-237_main",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Acta_Vet_Scand_2011_May_31_53(1)_34_1751-0147-53-34",
+      "gt_tables": 5,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 3",
+        "Table 5"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Acupunct_Med_2010_Oct_18_24(4)_174-179_aim-28-4-174",
+      "gt_tables": 5,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 3,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 3",
+        "Table 4",
+        "Table 5"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Addict_Biol_2011_Jan_16(1)_82-91_adb0016-0082",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Addiction_2011_Jan_106(1)_162-167_add0106-0162",
+      "gt_tables": 5,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Adm_Policy_Ment_Health_2011_Mar_19_38(2)_65-76_10488_2010_Article_319",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Bioinformatics_2011_Mar_29_2011_743782_ABI2011-743782",
+      "gt_tables": 3,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 2",
+        "Table 3"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Cogn_Psychol_2011_Mar_4_7_1-6_acp-07-001",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Enzyme_Regul_2010_50(1)_12-18_main",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Health_Sci_Educ_Theory_Pract_2011_May_30_16(2)_151-165_10459_2010_Article_9250",
+      "gt_tables": 3,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01",
+        "Table\u00a03"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Hematol_2011_Sep_23_2011_402682_AH2011-402682",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Mater_2010_Dec_14_22(47)_5361-5365_adma0022-5361",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Pharmacol_Sci_2011_Mar_21_2011_326724_APS2011-326724",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Adv_Physiother_2010_Sep_14_12(3)_125-133_sphy12-125",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Aesthetic_Plast_Surg_2011_Feb_21_35(1)_116-121_266_2010_Article_9561",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Age_(Dordr)_2011_Mar_9_33(1)_15-31_11357_2010_Article_9156",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ageing_Int_2011_Jun_8_36(2)_159-191_12126_2010_Article_9085",
+      "gt_tables": 6,
+      "pred_tables": 5,
+      "matched_by_label": 5,
+      "matched_by_caption": 0,
+      "total_matched": 5,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ageing_Soc_2011_Jan_17_31(1)_34-51_S0144686X10000711a",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Aging_Cell_2011_Feb_10(1)_5-9_acel0010-0005",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Aging_Male_2011_Mar_27_14(1)_10-15_dagm14-010",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Aging_Ment_Health_2009_Nov_2_13(6)_899-904_camh13-899",
+      "gt_tables": 4,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Air_Qual_Atmos_Health_2010_Sep_8_3(3)_125-130_11869_2009_Article_60",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Alcohol_Alcohol_2011_Mar_16_May-Jun_46(3)_292-300_agr018",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a02."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Algorithms_Mol_Biol_2011_May_31_6_14_1748-7188-6-14",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Aliment_Pharmacol_Ther_2011_Mar_29_33(5)_525-540_apt0033-0525",
+      "gt_tables": 2,
+      "pred_tables": 3,
+      "matched_by_label": 0,
+      "matched_by_caption": 2,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 1,
+      "missing_tables": [],
+      "extra_tables": [
+        "Table 21 ("
+      ]
+    },
+    {
+      "file": "Allergy_2011_Mar_66(3)_351-359_all0066-0351",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Allergy_Asthma_Clin_Immunol_2011_May_31_7(1)_11_1710-1492-7-11",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Allergy_Asthma_Immunol_Res_2011_Jul_9_3(3)_212-214_aair-3-212",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Alzheimers_Res_Ther_2011_Feb_17_3_5_alzrt64",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_Heart_J_2010_May_159(5)_825-832_main",
+      "gt_tables": 4,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 4,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II",
+        "Table III",
+        "Table IV"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Bioeth_2011_Jul_23_10(7)_22-24_uajb10-22",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Cardiol_2008_Mar_1_101(5)_618-624_main",
+      "gt_tables": 3,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 2",
+        "Table 3"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Clin_Nutr_2011_Jun_6_93(6)_1285-1292_ajcn93501285",
+      "gt_tables": 4,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 3,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE 1",
+        "TABLE 2",
+        "TABLE 4"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Community_Psychol_2010_Sep_30_46(1-2)_152-166_10464_2010_Article_9335",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Epidemiol_2011_Mar_1_173(5)_539-543_kwq411",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Hum_Biol_2009_May_6_21(3)_337-345_ajhb0021-0337",
+      "gt_tables": 4,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE 3",
+        "TABLE 4"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Kidney_Dis_2010_Jun_55(6)_1088-1096_main",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 2,
+      "unmatched_pred": 2,
+      "missing_tables": [
+        "Table 1",
+        "Table 2"
+      ],
+      "extra_tables": [
+        "Table 1 Clinical",
+        "Table 2 Cardiac"
+      ]
+    },
+    {
+      "file": "Am_J_Med_Genet_B_Neuropsychiatr_Genet_2011_Mar_16_156(2)_145-157_ajmg0156-0145",
+      "gt_tables": 5,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 5,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE I",
+        "TABLE II",
+        "TABLE III",
+        "TABLE IV",
+        "TABLE V"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Obstet_Gynecol_2007_Jan_196(1)_62_e1-62_e5_main",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Pathol_2011_Mar_178(3)_1245-1256_main",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Physiol_Heart_Circ_Physiol_2010_Feb_11_298(2)_H580-H586_zh4H580",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Physiol_Renal_Physiol_2011_Jan_27_300(1)_F157-F166_zhF157",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_J_Transplant_2011_Jan_11(1)_152-155_ajt0011-0152",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Am_Sociol_2010_Dec_6_41(4)_368-374_12108_2010_Article_9113",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ambio_2010_May_8_39(3)_257-265_13280_2010_Article_33",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Box 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Amino_Acids_2011_May_30_40(5)_1271-1296_726_2011_Article_877",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Amphib_Reptile_Conserv_2004_Jan_3(1)_6-33_arc.0000012",
+      "gt_tables": 4,
+      "pred_tables": 8,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 0,
+      "unmatched_pred": 4,
+      "missing_tables": [],
+      "extra_tables": [
+        "Table 1 .",
+        "Table 2 .",
+        "Table 2 .",
+        "Table 4 ."
+      ]
+    },
+    {
+      "file": "Amyloid_2008_Mar_22_15(1)_29-39_damy15-29",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anaesthesia_2010_Nov_65(11)_1153-1161_anae0065-1153",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1",
+        "Table 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anal_Bioanal_Chem_2011_May_9_400(5)_1359-1366_216_2011_Article_4861",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anal_Biochem_2011_Mar_15_410(2)_272-280_main",
+      "gt_tables": 3,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anal_Chem_2011_May_15_83(10)_3778-3785_ac200103x",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anal_Chem_Insights_2011_Mar_23_6_29-36_aci-2011-029",
+      "gt_tables": 6,
+      "pred_tables": 5,
+      "matched_by_label": 5,
+      "matched_by_caption": 0,
+      "total_matched": 5,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 4."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anal_Lett_2008_Oct_2_41(15)_2844-2859_lanl41-2844",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anat_Cell_Biol_2011_Mar_31_44(1)_8-13_acb-44-8",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anemia_2011_Oct_13_2011_248527_ANE2011-248527",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anesthesiol_Res_Pract_2011_May_30_2011_579824_ARP2011-579824",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Angew_Chem_Int_Ed_Engl_2011_Jan_24_50(4)_873-877_anie0050-0873",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Angiogenesis_2011_May_29_14(2)_135-141_10456_2010_Article_9197",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anim_Behav_2011_Jan_81(1)_177-184_main",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Anim_Cogn_2011_May_8_14(3)_407-414_10071_2010_Article_375",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Anim_Genet_2011_Feb_42(1)_100-103_age0042-0100",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Animal_2010_Jul_21_4(7)_1227-1239_S1751731110000595a",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Behav_Med_2011_Feb_5_41(1)_83-91_12160_2010_Article_9230",
+      "gt_tables": 4,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a02"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Biomed_Eng_2011_May_11_39(5)_1563-1569_10439_2010_Article_240",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Bot_(Lond)_2008_Mar_18_101(4)_561-571_mcm320",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 0,
+      "matched_by_caption": 1,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "T"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Bot_2011_Jun_28_107(8)_1247-1258_mcr060",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Chim_2007_Nov_97(11-12)_1139-1142_adic0097-1139",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 0,
+      "matched_by_caption": 2,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Clin_Biochem_2011_Mar_48(2)_112-120_ACB-10-240",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Clin_Microbiol_Antimicrob_2011_May_5_10_16_1476-0711-10-16",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Dyslexia_2010_Dec_22_60(2)_151-174_11881_2010_Article_39",
+      "gt_tables": 5,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a04",
+        "Table\u00a05"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Emerg_Med_2010_Feb_55(2-13)_184-189_main",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Epidemiol_2011_May_21(5)_343-350_main",
+      "gt_tables": 4,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Gen_Hosp_Psychiatry_2004_May_26_3_10_1475-2832-3-10",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Gen_Psychiatry_2011_May_4_10_16_1744-859X-10-16",
+      "gt_tables": 3,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Hum_Biol_2009_Dec_10_Jan-Feb_36(1)_98-109_tahb36-98",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Hum_Genet_2010_Jul_74(4)_375-379_ahg0074-0375",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Med_2011_Feb_29_43(1)_60-68_sann43-060",
+      "gt_tables": 6,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 6,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table I",
+        "Table II",
+        "Table III",
+        "Table IV",
+        "Supplemental Table I",
+        "Supplemental Table II"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Microbiol_2011_Jun_12_61(2)_257-265_13213_2010_Article_130",
+      "gt_tables": 3,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a03"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_N_Y_Acad_Sci_2010_Sep_1206(1)_110-129_nyas1206-0110",
+      "gt_tables": 3,
+      "pred_tables": 4,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 1,
+      "missing_tables": [],
+      "extra_tables": [
+        "Table 2 ."
+      ]
+    },
+    {
+      "file": "Ann_Neurol_2011_Feb_69(2)_312-319_ana0069-0312",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Nucl_Med_2010_Apr_29_24(3)_125-135_12149_2009_Article_337",
+      "gt_tables": 5,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01",
+        "Table\u00a04"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Occup_Hyg_2011_Mar_29_55(2)_180-191_meq075",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Oncol_2011_May_6_22(5)_1189-1197_mdq582",
+      "gt_tables": 3,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1."
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Rheum_Dis_2011_May_8_70(8)_1428-1432_ard-70-8-1428",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Surg_Innov_Res_2011_Mar_20_5_2_1750-1164-5-2",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Surg_Oncol_2011_May_21_18(5)_1447-1452_10434_2010_Article_1489",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01",
+        "Table\u00a02"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Trop_Med_Parasitol_2010_Sep_104(6)_455-464_atm-104-06-455",
+      "gt_tables": 1,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Ann_Trop_Paediatr_2010_Sep_30(3)_197-204_atp-30-03-197",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE 1",
+        "TABLE 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Antimicrob_Agents_Chemother_2011_May_55(5)_2032-2041_zac2032",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Antonie_Van_Leeuwenhoek_2011_May_4_99(4)_817-824_10482_2011_Article_9555",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a02"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "AoB_Plants_2011_May_27_2011_plr012_plr012",
+      "gt_tables": 4,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Aphasiology_2010_Feb_16_24(2)_188-209_paph24-188",
+      "gt_tables": 5,
+      "pred_tables": 3,
+      "matched_by_label": 2,
+      "matched_by_caption": 1,
+      "total_matched": 3,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "TABLE 4",
+        "TABLE 5"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Apoptosis_2011_Jul_23_16(7)_708-721_10495_2011_Article_599",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Biochem_Biotechnol_2011_Jul_12_164(6)_793-803_12010_2011_Article_9174",
+      "gt_tables": 5,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Cogn_Psychol_2004_Jul_18(5)_519-532_acp0018-0519",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Environ_Microbiol_2011_May_77(9)_2905-2915_zam2905",
+      "gt_tables": 2,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Magn_Reson_2011_May_5_40(3)_321-330_723_2011_Article_219",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Microbiol_Biotechnol_2011_May_8_90(4)_1241-1252_253_2011_Article_3230",
+      "gt_tables": 3,
+      "pred_tables": 3,
+      "matched_by_label": 2,
+      "matched_by_caption": 1,
+      "total_matched": 3,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Psychophysiol_Biofeedback_2011_Jun_5_36(2)_135-145_10484_2011_Article_9149",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Radiat_Isot_2009_Sep_67(9)_1670-1675_main",
+      "gt_tables": 2,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1",
+        "Table 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Appl_Res_Qual_Life_2010_Mar_10_5(1)_35-47_11482_2009_Article_9091",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Biochem_Biophys_2011_May_1_509(1-4)_16-25_main",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Dis_Child_2011_Mar_30_96(6)_541-547_adc-96-6-0541",
+      "gt_tables": 5,
+      "pred_tables": 3,
+      "matched_by_label": 3,
+      "matched_by_caption": 0,
+      "total_matched": 3,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 3",
+        "Table 5"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Dis_Child_Fetal_Neonatal_Ed_2010_Oct_21_96(2)_F86-F91_fnn-96-2-F86",
+      "gt_tables": 4,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1",
+        "Table 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Drug_Inf_2011_Mar_4(1)_10-21_adi20004-0010",
+      "gt_tables": 9,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 5,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 2",
+        "Table 3",
+        "Table 5",
+        "Table 7",
+        "Table 8"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Environ_Contam_Toxicol_2011_May_15_60(4)_708-721_244_2010_Article_9582",
+      "gt_tables": 5,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 4,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01",
+        "Table\u00a03",
+        "Table\u00a04",
+        "Table\u00a05"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Gynecol_Obstet_2011_May_29_283(5)_1133-1137_404_2010_Article_1574",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Immunol_Ther_Exp_(Warsz)_2010_Feb_5_58(1)_77-80_5_2009_Article_56",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Microbiol_2011_Jan_27_193(1)_15-21_203_2010_Article_640",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Oral_Biol_2009_Dec_54(S1)_S86-S92_main",
+      "gt_tables": 4,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 2,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table 1",
+        "Table 2"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Orthop_Trauma_Surg_2011_May_16_131(5)_711-718_402_2010_Article_1218",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Sex_Behav_2011_Aug_4_40(4)_793-801_10508_2010_Article_9713",
+      "gt_tables": 3,
+      "pred_tables": 2,
+      "matched_by_label": 2,
+      "matched_by_caption": 0,
+      "total_matched": 2,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a03"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Toxicol_2011_Mar_15_85(3)_227-237_204_2010_Article_571",
+      "gt_tables": 2,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 1,
+      "unmatched_pred": 0,
+      "missing_tables": [
+        "Table\u00a01"
+      ],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Virol_2011_May_13_156(5)_921-923_705_2011_Article_956",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arch_Womens_Ment_Health_2011_Feb_25_14(1)_67-69_737_2010_Article_182",
+      "gt_tables": 0,
+      "pred_tables": 0,
+      "matched_by_label": 0,
+      "matched_by_caption": 0,
+      "total_matched": 0,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Artery_Res_2010_Sep_4(3)_75-80_main",
+      "gt_tables": 4,
+      "pred_tables": 4,
+      "matched_by_label": 4,
+      "matched_by_caption": 0,
+      "total_matched": 4,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arthritis_Care_Res_(Hoboken)_2010_May_62(5)_676-682_acr0062-0676",
+      "gt_tables": 6,
+      "pred_tables": 6,
+      "matched_by_label": 6,
+      "matched_by_caption": 0,
+      "total_matched": 6,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    },
+    {
+      "file": "Arthritis_Res_Ther_2011_Mar_7_13(2)_R40_ar3274",
+      "gt_tables": 1,
+      "pred_tables": 1,
+      "matched_by_label": 1,
+      "matched_by_caption": 0,
+      "total_matched": 1,
+      "unmatched_gt": 0,
+      "unmatched_pred": 0,
+      "missing_tables": [],
+      "extra_tables": []
+    }
+  ]
+}

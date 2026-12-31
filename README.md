@@ -98,6 +98,7 @@ M6Doc training sets; 17 Bioinformatics PDFs are in GROBID's training collection
 - [OmniDocBench, scientific-article subset](evaluation/omnidocbench/readme.md) — GROBID vs. GROBID+PP on an external benchmark (TableTEDS 31.5 → 54.7)
 - [Table extraction benchmark](evaluation/tableExtraction/README.md) — GROBID+PP on ICDAR, BRGM, PubTables and Table-arXiv
 - [Data contamination](docs/data-contamination.md) — DOI and MD5 overlap between the evaluation corpora and training sets
+- [OCR evaluation on scanned PDFs](docs/evaluation/ocr/readme.md) — Tesseract and Indra OCR in front of GROBID and GROBID+PP, compared with the original PDFs
 - [Equations](docs/equations/readme.md) and [tables](docs/tables/readme.md) extraction examples
 - Statistical significance reports: [`evaluation/pmc/statistics/projfix/`](evaluation/pmc/statistics/projfix/)
 
