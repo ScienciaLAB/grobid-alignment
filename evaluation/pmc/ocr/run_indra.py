@@ -11,7 +11,7 @@ Resumable: existing outputs are skipped. The time per document is written to
 <out_dir>/_run_log.jsonl.
 
 Usage:
-  run_indra.py <scanned_pdf_dir> <out_dir> [--words-dir DIR] [--workers 4]
+  run_indra.py <scanned_pdf_dir> <out_dir> [--words-dir DIR] [--workers 4] [--rtl]
 """
 
 import os
@@ -88,7 +88,7 @@ def read_pages(pdf):
     return pages
 
 
-def run_indra(pdf, out, words_json, height_scale):
+def run_indra(pdf, out, words_json, height_scale, rtl=False):
     start = time.perf_counter()
     pages = read_pages(pdf)
     ocr_seconds = time.perf_counter() - start
@@ -96,7 +96,7 @@ def run_indra(pdf, out, words_json, height_scale):
     tmp.write_text(json.dumps(pages))
     os.replace(tmp, words_json)
     tmp = out.with_suffix(".tmp")
-    add_text_layer(pdf, pages, tmp, height_scale)
+    add_text_layer(pdf, pages, tmp, height_scale, rtl)
     os.replace(tmp, out)
     return len(pages), ocr_seconds, time.perf_counter() - start
 
@@ -113,6 +113,7 @@ def main():
     )
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--height-scale", type=float, default=1.014)
+    ap.add_argument("--rtl", action="store_true", help="for Arabic: see text_layer.py")
     ap.add_argument("--limit", type=int, default=None)
     a = ap.parse_args()
 
@@ -136,6 +137,7 @@ def main():
                 a.out_dir / p.name,
                 words_dir / f"{p.stem}.json",
                 a.height_scale,
+                a.rtl,
             ): p
             for p in todo
         }
