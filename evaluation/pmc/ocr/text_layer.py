@@ -14,8 +14,12 @@ The words are written the way Tesseract's own PDF renderer writes them
 
 Only boxes are used, so every OCR engine goes through the same steps.
 
+Right-to-left text (--rtl): a PDF holds its letters as they are drawn, from left
+to right, and GROBID's PDF reader turns Arabic words around. OCR gives letters in
+reading order, so without --rtl every Arabic word comes out backwards.
+
 Usage:
-  text_layer.py <scan.pdf> <words.json> <out.pdf> [--height-scale 1.0]
+  text_layer.py <scan.pdf> <words.json> <out.pdf> [--height-scale 1.0] [--rtl]
 words.json holds one list of lines per page, boxes in pixels of the page image:
   [[{"box": [x0, y0, x1, y1], "words": [{"box": [...], "text": "..."}]}]]
 """
@@ -23,6 +27,7 @@ words.json holds one list of lines per page, boxes in pixels of the page image:
 import argparse
 import io
 import json
+import re
 import subprocess
 import tempfile
 from functools import cache
@@ -33,6 +38,11 @@ from PIL import Image
 
 BASELINE_SHARE = 0.238
 FONT = "/f-0-0"
+RTL_LETTER = re.compile("[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufefc]")
+# numbers and Latin text stay left to right inside a right-to-left word
+LTR_RUN = re.compile(
+    r"[0-9A-Za-z\u0660-\u0669]+(?:[.,:/@_-][0-9A-Za-z\u0660-\u0669]+)*"
+)
 
 
 @cache
@@ -52,11 +62,18 @@ def _hex(text):
     return text.encode("utf-16-be").hex().upper()
 
 
+def drawn_order(text):
+    """Letters of a right-to-left word in the order they are drawn on the page."""
+    if not RTL_LETTER.search(LTR_RUN.sub("", text)):
+        return text
+    return LTR_RUN.sub(lambda m: m.group()[::-1], text)[::-1]
+
+
 def _num(value):
     return f"{value:.2f}".rstrip("0").rstrip(".")
 
 
-def page_text_ops(lines, img_w, img_h, page_w, page_h, height_scale=1.0):
+def page_text_ops(lines, img_w, img_h, page_w, page_h, height_scale=1.0, rtl=False):
     """PDF drawing instructions for the text layer of one page."""
     sx, sy = page_w / img_w, page_h / img_h
     ops = []
@@ -72,6 +89,8 @@ def page_text_ops(lines, img_w, img_h, page_w, page_h, height_scale=1.0):
         prev_x = None
         for i, word in enumerate(words):
             text = word["text"].strip()
+            if rtl:
+                text = drawn_order(text)
             wx0, _, wx1, _ = word["box"]
             x = wx0 * sx
             # every glyph of the font is half an em wide: stretch to the box
@@ -95,7 +114,7 @@ def _image_size(page):
     raise ValueError("page has no image")
 
 
-def add_text_layer(scan_pdf, pages, out_pdf, height_scale=1.0):
+def add_text_layer(scan_pdf, pages, out_pdf, height_scale=1.0, rtl=False):
     """Write `pages` (lines and words per page) on `scan_pdf` into `out_pdf`."""
     pdf = pikepdf.open(scan_pdf)
     if len(pages) != len(pdf.pages):
@@ -105,7 +124,7 @@ def add_text_layer(scan_pdf, pages, out_pdf, height_scale=1.0):
     for page, lines in zip(pdf.pages, pages):
         img_w, img_h = _image_size(page)
         x0, y0, x1, y1 = (float(v) for v in page.mediabox)
-        ops = page_text_ops(lines, img_w, img_h, x1 - x0, y1 - y0, height_scale)
+        ops = page_text_ops(lines, img_w, img_h, x1 - x0, y1 - y0, height_scale, rtl)
         if not ops:
             continue
         if "/Font" not in page.obj.Resources:
@@ -121,9 +140,10 @@ def main():
     ap.add_argument("words_json", type=Path)
     ap.add_argument("out_pdf", type=Path)
     ap.add_argument("--height-scale", type=float, default=1.0)
+    ap.add_argument("--rtl", action="store_true", help="right-to-left text")
     a = ap.parse_args()
     pages = json.loads(a.words_json.read_text())
-    add_text_layer(a.scan_pdf, pages, a.out_pdf, a.height_scale)
+    add_text_layer(a.scan_pdf, pages, a.out_pdf, a.height_scale, a.rtl)
 
 
 if __name__ == "__main__":
