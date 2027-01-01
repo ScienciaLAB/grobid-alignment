@@ -1,8 +1,11 @@
 # GPU baselines at several documents per GPU (EACL response, Nov 2026)
 
 Reviewer TpTN: the generative baselines of the cost table were served at one
-document per A100 (`max_inputs=1`, four containers), so their cost is likely
-overstated. This run re-measures MinerU 2.5, olmOCR 2 and dots.ocr with
+document per A100 container (`max_inputs=1`, up to four autoscaled containers,
+four client threads queuing documents; the bills average 1.6-1.8
+container-seconds per wall-clock second for olmOCR and dots.ocr and four for
+MinerU, whose 40-53 s per request over four containers is the 10.8 / 13.8 s/doc
+of the cost table), so their cost is likely overstated. This run re-measures MinerU 2.5, olmOCR 2 and dots.ocr with
 **8 documents in flight on one GPU**, so that the vLLM server batches page
 requests across documents, on 100 documents per corpus from the September
 same-sample manifests.
@@ -80,6 +83,55 @@ the same rate. The campaign already ran dots.ocr's parser with 64 page threads
 per document, so one document kept the GPU busy; more documents per GPU add
 nothing, and more page requests in flight break the reference parser (above).
 
+
+## What the re-run cost on the Modal invoice
+
+Per app, Modal dashboard, 1 November 2026, against the GPU time logged by the
+container (`active_span_s + startup_s` at $0.000583/s):
+
+| system | invoice | = GPU-s | logged busy + load | busy share | invoice / doc | per 1M at that rate |
+|---|---|---|---|---|---|---|
+| olmOCR 2 | $7.34 | 12,590 (3.5 h) | 2,364 s = $1.38 | 19% | $0.037 (200 docs) | 36,700 |
+| MinerU 2.5 | $8.09 | 13,877 (3.9 h) | 2,115 s = $1.23 | 15% | $0.040 (201 docs) | 40,250 |
+| dots.ocr | $11.36 | 19,485 (5.4 h) | 6,043 s = $3.52 | 31% | $0.057 (200 docs) | 56,800 |
+
+The invoices split GPU / CPU / memory as olmOCR $6.63 / $0.14 / $0.57,
+MinerU $7.25 / $0.21 / $0.64, dots.ocr $10.35 / $0.56 / $0.44 (the web
+endpoint reserves 2 cores and 4 GiB and is part of the CPU and memory lines),
+so CPU and memory add 10.7% / 11.7% / 9.7% to the GPU line. Applied to the
+span figures, the all-in cost is **MinerU $6,425, olmOCR $7,110, dots.ocr
+$19,040 per million**, and GROBID+PP is 6.6x / 4.8x, 7.3x / 5.3x and
+19.7x / 14.2x cheaper (LS / MS): 5-7x and 14-20x in the paper.
+
+The rest of each invoice is the always-warm container (`min_containers=1`)
+idling from deploy to teardown and between the LS and MS batches, and for
+dots.ocr the two discarded attempts as well. Dividing these invoices by
+documents would give $36,700-56,800 per million, above the paper's billed
+rows, which is the same artefact as the $33,600 MinerU row of the paper (a
+100-document bill) and the reason the saturated figures are quoted as busy
+GPU-seconds at the rate card rather than as a bill.
+
+## Verification run, 2026-11-04: MinerU, 400 documents, invoice vs busy time
+
+Same deployment (8 documents per A100-40GB, flags unchanged), the 100 LS and
+100 MS sample documents sent twice in a row with 16 client threads, one probe
+document before the run, app torn down after it. Files
+`mineru_verify_p{1,2}_{LS,MS}.csv`.
+
+| batch | wall s | s/doc | failures |
+|---|---|---|---|
+| pass 1 LS | 735 | 7.4 | 0 |
+| pass 1 MS | 810 | 8.1 | 0 |
+| pass 2 LS | 699 | 7.0 | 0 |
+| pass 2 MS | 851 | 8.5 | 0 |
+| all 400 | 3,095 | 7.7 | 0 |
+
+Modal invoice for the app: **$2.50**, i.e. $0.00625 per document, **$6,250
+per million** with no modelling at all, against $6,425 per million from busy
+GPU-seconds at Modal's rates (the camera-ready figure) and $33,600 from the
+100-document one-document-per-GPU bill of the submitted paper. Busy GPU at
+the rate is $1.80 of the $2.50; the rest is model load, the probe, the CPU
+and memory lines and the minutes before and after the run.
 
 ## What changed in the deployments (`lm-inference/deployments/`)
 
