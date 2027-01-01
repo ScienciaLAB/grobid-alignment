@@ -10,7 +10,8 @@ scans. It is compared with the other two on those same papers.
 - [Results on clean scans](#results): Tesseract and Indra, all papers
 - [docTR](#doctr-on-a-part-of-the-clean-scans): all three engines, 329 papers
 - [Noisy scans](#noisy-scans): Tesseract and Indra, all papers
-- [Arabic](#arabic-indra-only): Indra only, 71 papers
+- [Arabic](#arabic-indra-only): Indra only, 71 papers. For GROBID on the same papers, see
+  the [Arabic evaluation](../arabic/readme.md)
 
 ## Method
 
@@ -437,7 +438,8 @@ Bold: the score got worse by 0.10 or more.
 ## Arabic: Indra only
 
 Indra's documentation lists Arabic among its supported languages. Here we evaluate only indra on arabic synthetic daat. Only the OCR text is evaluated: GROBID is not used,
-and no other OCR engine was run.
+and no other OCR engine was run. The results of GROBID and GROBID+PP on the same papers,
+alone and with Indra, are in the [Arabic evaluation](../arabic/readme.md).
 
 **Data.** 71 synthetic Arabic papers with their exact text,
 from [`ScienciaLAB/arabic-papers`](https://github.com/ScienciaLAB/arabic-papers/tree/main/output/synthetic).
